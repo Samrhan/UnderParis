@@ -1,0 +1,125 @@
+# Sources déclarées par le chasseur de profondeurs, lot v4_m08_m10 (vague 4). Consultation : 2026-12-12.
+# Réutilisées sans retéléchargement : wikipedia_fr, wikipedia_en, wikipedia_de (pages déjà en cache), wikidata_entites,
+# archiveorg_lemtropolitaind00bietgoog, archiveorg_lechemindefermt00biengoog, archiveorg_lechemindefermt01biengoog.
+# acces : ok / inaccessible (robots.txt, compte ou prêt) / introuvable.
+sources:
+- id: archiveorg_la-technique-moderne-vol-3
+  title: "La Technique moderne, t. III (1911), n° 4 (avril 1911), p. 215-217 et pl. II : « Consolidation d'un radier sous voie ferrée au moyen du béton armé » (ligne n° 8 Auteuil-Opéra, 3e lot, traversée de la Seine au pont Mirabeau)"
+  url: https://archive.org/details/la-technique-moderne-vol-3
+  format: JPEG (pages en pleine résolution, BookReader) + texte OCR djvu
+  license: inconnue (numérisation Google, ouvrage de 1911 ; pas de licence indiquée sur archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: b3b878880384c2e6f7b9b4479012fdfa8a335905d5f66dc64680685b4e0fea0d
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_la-technique-moderne-vol-3/
+  note: "sha256 donné pour page_n234.jpg (planche II dépliante, 17249 x 7106 px, profil longitudinal fig. 2 avec tableau des cotes du rail et du terrain). page_n232.jpg (texte p. 215) : 75764ba0ee87e95bf9b1b6eb4b3c46d589b11119ec8bb68a62ec07f05d89ee99. Pages n231 et n233 aussi en cache. 2 ancrages, 7 faits."
+- id: archiveorg_the-builder-london-100
+  title: "The Builder, vol. 100 (1911), 28 avril 1911, p. 515 : « Paris Metropolitan Railway. Auteuil-Opera line »"
+  url: https://archive.org/details/the-builder-london-100
+  format: JPEG (page BookReader) + texte OCR djvu
+  license: inconnue (numérisation Google)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 37157ff8fd1ea7e0e36e9f573c7e4548dbec1b34b405fb4bfa1a576fcff20c01
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_the-builder-london-100/
+  note: "sha256 de page_n762.jpg. Coupes types de station (fig. 2), station Rue Mirabeau (fig. 4), station Javel (fig. 5), cotées en dimensions seulement ; fig. 6 (coupe longitudinale de la traversée) à la page suivante, non téléchargée (la planche de La Technique moderne est plus complète). 3 faits."
+- id: archiveorg_le-cosmos-revue-des-sciences-et-de-leurs-applications-ser-4-v-60-1909
+  title: "Cosmos, 9 janvier 1909, « La traversée de la Seine par la ligne n° 8 au pont Mirabeau »"
+  url: https://archive.org/details/le-cosmos-revue-des-sciences-et-de-leurs-applications-ser-4-v-60-1909
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 736f2a391da6d98f4a9e9dbdfc2394d40c3e4e0c1a98cadecb5e3141ba111535
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_le-cosmos-revue-des-sciences-et-de-leurs-applications-ser-4-/
+  note: "Longueurs des cinq caissons (35,60 ; 39,80 ; 44 m ; total 196,40 m), largeur 9,10 m, radier des caissons de rive en rampe de 4 cm/m. Aucune cote de niveau. Non retenu en faits (doublon des faits cp_m10m14_f085-f087 ; complément possible)."
+- id: archiveorg_cosmos-vol-50
+  title: "Cosmos, vol. 50 (date non relevée) : article « La ligne n° 8 » (en fait ancienne ligne de Ceinture, actuelle ligne 3, canal Saint-Martin)"
+  url: https://archive.org/details/cosmos-vol-50
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_cosmos-vol-50/
+  note: "Hors lot (puits de 21 à 24 m sous le canal Saint-Martin, ligne 3). Signalé au lot M3, rien retenu ici."
+- id: archiveorg_revue-generale-de-lelectricite-vol-16
+  title: "Revue générale de l'électricité, vol. 16 (date non relevée) : programme des travaux du métropolitain (lignes 8, 9, 10)"
+  url: https://archive.org/details/revue-generale-de-lelectricite-vol-16
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_revue-generale-de-lelectricite-vol-16/
+  note: "Liste des chantiers seulement, aucune cote."
+- id: archiveorg_recherche
+  title: "archive.org, recherche plein texte (fts) du lot v4 (fichiers fts_v4_*.json)"
+  url: https://archive.org/services/search/beta/page_production/
+  format: JSON
+  license: sans objet (résultats de recherche)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_recherche/
+  note: "Treize requêtes ; empreinte par fichier."
+- id: archiveorg_isbn_9782862533827
+  title: "G. Roland, Stations de métro (2008)"
+  url: https://archive.org/details/isbn_9782862533827
+  format: livre en prêt
+  license: droits réservés
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (prêt sur compte, access-restricted-item)
+  file: data/raw/archiveorg_isbn_9782862533827/metadata.json
+  note: "Seule la notice a été lue. Le plein texte montre que le livre décrit les stations superposées des lignes 8 et 9 ; non consulté (compte requis)."
+- id: paris_v4_m10
+  title: "Ville de Paris, présentations publiques sur la ligne 10 (comité de quartier Émeriau-Zola 2025, présentation 2024, document 2022)"
+  url: https://cdn.paris.fr/paris/2025/08/08/presentation-ligne-10-cq-emeriau-zola-3UQn.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 4df29d66646b2a70c5732badaae9eee2331d3bc999ab9864df36b13d0f39f490
+  access: ok
+  access_state: ok
+  file: data/raw/paris_v4_m10/
+  note: "Trois PDF (empreintes dans les .sha256), aucune profondeur ni niveau de quai."
+- id: structurae
+  title: "Structurae, fiche « Station de métro Grands Boulevards »"
+  url: https://structurae.net/fr/ouvrages/station-de-metro-grands-boulevards
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: d76b075093b0d3b38b9ae86e00b265638c766d0ca432f9b0467599ef13713b20
+  access: ok
+  access_state: ok (partie technique réservée aux abonnés, non consultée)
+  file: data/raw/structurae/grands-boulevards-metro-station.html
+  note: "Reprend Wikipédia (ligne 9 sous la ligne 8) ; aucune cote."
+- id: wikipedia_de
+  title: "Wikipédia en allemand : 16 pages de stations de la ligne 10 et pages Métrolinie 8, 9, 10 ajoutées au cache"
+  url: https://de.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/
+  note: "Aucune profondeur de station ; faits d'ordre vertical (Bonne Nouvelle, Grands Boulevards, Strasbourg - Saint-Denis, Commerce). La page Métrolinie 10 parle de « mehr als 60 Meter Höhenunterschied » à Mirabeau : valeur manifestement fautive, non retenue."

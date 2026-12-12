@@ -1,0 +1,134 @@
+[
+ {
+  "id": "clh_276c_p1_5",
+  "verdict": "agreement",
+  "rationale": "Texte p.1 : « L'accès aux quais de la gare RER est permis depuis la salle d'échanges grâce à 4 ascenseurs » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p1_7",
+  "verdict": "agreement",
+  "rationale": "Texte p.1 : le projet « permettra à tous d'accéder à la salle d'échanges depuis les trois accès majeurs Place Marguerite de Navarre, Place Carrée et Porte Lescot » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p1_8",
+  "verdict": "agreement",
+  "rationale": "Même phrase, accès Place Carrée ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p1_12",
+  "verdict": "agreement",
+  "rationale": "Texte p.1 : « dans le pôle d'échanges RER Châtelet-Les Halles (niveau -4 du Forum) » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p1_13",
+  "verdict": "disagreement",
+  "rationale": "La citation « Forum des Images, niveau -3 du Forum des Halles » établit le niveau du Forum des Images, pas celui de la Place Carrée. L'entité clh_place_carree est rattachée parce que l'adresse se termine par « Sortie Place Carrée » : c'est une déduction (un nom de sortie ne donne pas un niveau), présentée sous preuve « texte » et annoncée en note comme une confirmation.",
+  "proposed_correction": "Retirer clh_place_carree de entites et la phrase « confirme la Place Carrée au niveau -3 » ; le niveau -3 de la Place Carrée est déjà porté par la coupe de la page 2."
+ },
+ {
+  "id": "clh_276c_p2_7",
+  "verdict": "agreement",
+  "rationale": "Texte p.2 : « Au niveau -4, ils accèderont à la salle d'échanges RER et à la station Châtelet des lignes 4 et 14 du métro » ; projeté ; sigma 0,9.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_10",
+  "verdict": "agreement",
+  "rationale": "Texte p.2 : « L'accès Place Marguerite de Navarre comprendra 4 escaliers mécaniques, 2 escaliers et 2 ascenseurs » ; projeté ; sigma 0,7. Niveaux desservis non dits, signalé en note.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_16",
+  "verdict": "agreement",
+  "rationale": "Texte p.2 : « pour accroître de plus de 50 % l'espace dédié à la circulation des voyageurs » ; projeté ; sigma 5,5 = 0,5 + 10 %. La citation commence après le mot « plus », qui fait de 50 % une borne inférieure (dit en note).",
+  "proposed_correction": "Citer « de plus de 50 % l'espace dédié à la circulation des voyageurs » (12 mots)."
+ },
+ {
+  "id": "clh_276c_p2_19",
+  "verdict": "agreement",
+  "rationale": "Texte p.2 : galerie créée en bordure de la salle, « reliant les accès Place Marguerite de Navarre et Place Carrée » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_20",
+  "verdict": "agreement",
+  "rationale": "Légende de la vue d'artiste (couche texte et image) : « Galerie latérale de circulation. À gauche, des commerces et services. En face la Place Carrée et à droite la salle d'échanges (vue d'artiste) ». Preuve « legende » juste.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_21",
+  "verdict": "agreement",
+  "rationale": "Texte p.2 : accès direct depuis le Forum « (suppression du double contrôle des billets) » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_22",
+  "verdict": "agreement",
+  "rationale": "Texte p.2 : « Un ascenseur sera mis en place pour les personnes à mobilité réduite » (Place Carrée) ; projeté ; sigma 0,6. Destination déduite, dite en note.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_24",
+  "verdict": "agreement",
+  "rationale": "Texte p.2 : « Les accès existants, desservant les niveaux -1, -2 et -3 du Forum, seront prolongés jusqu'à la salle d'échanges (niveau -4) » ; Porte Berger ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_28",
+  "verdict": "agreement",
+  "rationale": "Même phrase, Porte Rambuteau ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_45",
+  "verdict": "agreement",
+  "rationale": "Image (coupe « état existant », 300 dpi) : flèche rose partant de « Place Carrée » au niveau -3, une branche montant vers M 4 (-2), une branche descendant dans la bande -4 « Salle d'échanges », à l'extrémité gauche (ouest) de la salle. Preuve « observation_image » juste, sans valeur.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_54",
+  "verdict": "agreement",
+  "rationale": "Image (plan du niveau -4, 200 dpi) : quatre pictogrammes d'ascenseur à l'extrémité droite de la salle (côté Châtelet), étiquetés dans l'ordre A-B, D, D, A-B du bord Lescot au bord Berger ; le dernier jouxte la zone Marguerite de Navarre. Conforme à la note.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_59",
+  "verdict": "agreement",
+  "rationale": "Image (plan) : aplat jaune « Nouvelle galerie de circulation » longeant le long côté de la salle depuis la Place Carrée, puis en biais vers la zone rose Marguerite de Navarre ; « Projet de commerces et services » sur son côté extérieur. Libellé lu sur l'image.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_60",
+  "verdict": "agreement",
+  "rationale": "Image (plan du niveau -4) : cartouche « Parking Berger niveau C » dessiné de plain-pied contre les commerces projetés ; cohérent avec le texte (« une partie du parking Berger (niveau C) sera reconvertie »). Déduction de niveau étiquetée observation_image, sans valeur.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_64",
+  "verdict": "agreement",
+  "rationale": "Image (plan) : libellé « Trottoir roulant » avec flèche, sur un couloir blanc partant de l'angle de la zone Marguerite de Navarre vers « CHÂTELET » 1, 7, 11. Preuve « legende » juste. L'état « projete » est un choix prudent (ouvrage visiblement existant, en blanc), documenté par le lecteur.",
+  "proposed_correction": "État « existant » plus exact si une autre source confirme l'ouvrage avant travaux."
+ },
+ {
+  "id": "clh_276c_p2_66",
+  "verdict": "agreement",
+  "rationale": "Image (plan) : second couloir blanc plus au sud, cartouche « CHÂTELET » 4, 14, flèche vers le repère F. Conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_74",
+  "verdict": "agreement",
+  "rationale": "Image (coupe du parcours, 400 dpi) : une volée oblique rectiligne de « Place Marguerite de Navarre » au niveau -3, à travers -1 et -2, sous un volume incliné émergeant de la place ; seconde volée de -3 à -4. La nature des appareils (champ moyen) vient du texte, pas du dessin.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_276c_p2_81",
+  "verdict": "agreement",
+  "rationale": "Image (vue aérienne, 300 dpi) : pastille « PORTE BERGER » sur le sommet sud du contour pointillé « SALLE D'ÉCHANGES RER ». Position relative seulement, confiance 0,6.",
+  "proposed_correction": null
+ }
+]

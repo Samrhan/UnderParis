@@ -1,0 +1,239 @@
+# Sources déclarées par le chasseur de profondeurs, lot m10_m14. Consultation : 2026-12-12.
+# Sources déjà déclarées ailleurs et réutilisées sans retéléchargement : jonroma_rgcf_1935_m11, pref_idf_m14sud_ep_t2,
+# igedd_ae_m12_2014 (documentaliste_poles.yaml) ; wikidata_entites (SOURCES.yaml).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (lien mort ou non en ligne).
+sources:
+- id: wikipedia_fr
+  title: 'Wikipédia en français : pages des stations et des lignes 10 à 14 (pages /wiki/ seulement)'
+  url: https://fr.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/
+  note: 'Déjà en cache (une empreinte .sha256 par page ; l''empreinte de la page citée est dans chaque ancrage). 21 ancrages, 50 faits environ. Page ajoutée
+    par ce lot : « Société du chemin de fer électrique souterrain Nord-Sud de Paris » (sha256 7bc2cb42fba031a7c16af3e21e4784e746216b3125227045fb3061bc5317824f),
+    sans valeur chiffrée utile.'
+- id: wikipedia_en
+  title: 'Wikipédia en anglais : pages des stations et des lignes 10 à 14 (pages /wiki/ seulement)'
+  url: https://en.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/
+  note: 'Déjà en cache. 18 ancrages (dont 8 champs « Depth » d''infobox). Page ajoutée par ce lot : « Nord-Sud Company » (sha256 0dedd11b2cd40541cc74d73bff8f288abcb01c4613cd6e49de2891476d03bb39),
+    sans valeur utile.'
+- id: web_structurae_meteor_seine
+  title: 'Structurae : traversée sous-fluviale de Météor (ligne 14)'
+  url: https://structurae.net/fr/ouvrages/traversee-sous-fluviale-de-meteor
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 7b867a9ae242a0a4ec04932c39843cf10f13f19ac7ab9aa60f3b80129d9be4eb
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/traversee-sous-fluviale-de-meteor.html
+  interest: 4 caissons de 33,80 x 9,18 x 6,30 m ; souille de 14 m de profondeur. 4 faits.
+- id: web_structurae_invalides
+  title: 'Structurae : tunnel sous-fluvial des Invalides (ligne 13)'
+  url: https://structurae.net/fr/ouvrages/tunnel-sous-fluvial-des-invalides
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  date: '2026-12-12'
+  sha256: c74eec81d22646c773d4be302d946fdd1b1a103225af51c235b33f2c994b3e11
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/tunnel-sous-fluvial-des-invalides.html
+  interest: 4 unités immergées de 32 x 8,60 m ; renvoie au Bulletin annuel AFPC 1975, p. 223-232 (non en ligne). 1 fait.
+- id: web_ffgb_la_dhuys
+  title: 'Franki Foundations : Grand Paris Express, La Dhuys station (ligne 11)'
+  url: https://www.ffgb.be/en/projects/grand-paris-express-la-dhuys-station
+  format: HTML
+  license: Inconnue (site d'entreprise)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 3e4d63df2c70da9492b347aeb7e9ca84a2cce833814414d6402482f552a046cd
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_ffgb_la_dhuys/page.html
+  interest: Quais à 25 m sous la rue (état projeté) ; parois moulées de 12 à 17 m. 1 ancrage.
+- id: web_ffgb_place_carnot
+  title: 'Franki Foundations : Grand Paris Express, station Place Carnot (Romainville - Carnot, ligne 11)'
+  url: https://www.ffgb.be/en/projects/grand-paris-express-station-place-carnot
+  format: HTML
+  license: Inconnue (site d'entreprise)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 314762ca714fdcaa6b2f784478dfefb71bdc8519acf22495d7d785f0559072f0
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_ffgb_place_carnot/page.html
+  interest: Quai à 25 m (état projeté), parois moulées jusqu'à 42 m. 1 ancrage, en désaccord avec les 26 m de Wikipédia.
+- id: web_20minutes_aime_cesaire_2022
+  title: '20 Minutes, 9 mai 2022 : visite de la future station Aimé Césaire (ligne 12)'
+  url: https://www.20minutes.fr/paris/3277843-20220509-ratp-emmene-future-station-aime-cesaire-ligne-12-aubervilliers
+  format: HTML
+  license: Tous droits réservés (presse)
+  republishable: non
+  date: '2026-12-12'
+  sha256: a5d8b73afda492f3ac91026e2a70a4c5e27b91058112d02a99be0fe245e4586a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_20minutes_aime_cesaire_2022/page.html
+  interest: Quai à 22 m de profondeur. 1 ancrage.
+- id: web_pop_merimee_acr0000727
+  title: 'POP, base Mérimée, notice ACR0000727 : station Madeleine de la ligne 14 (Météor)'
+  url: https://pop.culture.gouv.fr/notice/merimee/ACR0000727
+  format: HTML
+  license: Non vérifiée (ministère de la Culture ; à vérifier, peut-être Licence Ouverte)
+  republishable: non
+  date: '2026-12-12'
+  sha256: bf185bbf2f1e3134e4e1be9aa618389a46970c7019bd3c94a19938fc9f9474ec
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_pop_merimee_acr0000727/notice.html
+  interest: Quais enterrés à 26 m sous la chaussée. 1 ancrage. Seule notice ACR trouvée pour une station de la ligne 14.
+- id: web_sortiraparis_315299_hopital_bicetre
+  title: 'Sortiraparis, juin 2024 : révélation de la gare Hôpital Bicêtre (ligne 14)'
+  url: https://www.sortiraparis.com/actualites/a-paris/articles/315299-prolongement-de-la-ligne-14-on-a-assiste-a-la-revelation-de-la-gare-hopital-bicetre-nos-photos
+  format: HTML
+  license: Tous droits réservés (presse)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 0337ec6c28fca56730a91626191e80d760f5b2a0d47166e60247285f87065a68
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_sortiraparis_315299_hopital_bicetre/page.html
+  interest: Quais à 26 m, trois niveaux. 1 ancrage, en désaccord avec les 22 m de l'infobox Wikipédia EN.
+- id: web_sortiraparis_303442_m14_gares
+  title: 'Sortiraparis, juin 2024 : les nouvelles gares du prolongement de la ligne 14'
+  url: https://www.sortiraparis.com/actualites/a-paris/articles/303442-grand-paris-express-tout-ce-qu-il-faut-savoir-sur-le-prolongement-de-la-ligne-14
+  format: HTML
+  license: Tous droits réservés (presse)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 1786e1ab47b81c52bb65ef9e9c26f326f8414eb40bc8a27e0385eeb19f3de677
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_sortiraparis_303442_m14_gares/page.html
+  interest: 'Saint-Denis - Pleyel : quais à 28 m ; Villejuif - Gustave Roussy : ligne 14 au niveau -7 à 36,7 m (citation de la SGP). 2 ancrages.'
+- id: archiveorg_biostor-270471
+  title: Soyer (1941), Étude géologique des nouveaux prolongements des lignes n° 8 et 10 du métropolitain, Bulletin du Muséum
+  url: https://archive.org/details/biostor-270471
+  format: PDF
+  license: CC BY-NC 3.0 (métadonnées archive.org / BioStor)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 3601f166549a0ed990806ce889599fa581d6e7a6af4d7f70c9ade7a34051410f
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_biostor-270471/biostor-270471.pdf
+  note: 'Fichier déjà présent dans data/raw/ (téléchargé par un autre lot) : non retéléchargé, seulement lu. Probablement déclaré aussi par cet autre lot.'
+  interest: 'Ligne 10 vers la gare d''Austerlitz : nappe entre 25,76 et 26,60, toit du Lutétien entre 20,17 et 21,55 ; aucune cote de rail. 2 faits.'
+- id: web_thuthuboutick_histmet_m14
+  title: « Géographie des stations de la ligne 14 » (site personnel)
+  url: https://www.thuthuboutick.fr/histmet/metro14.htm
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 99f5877aab8c94e8ff731e57921212d02209635add46c1dd9b4ad28039c19494
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_thuthuboutick_histmet/metro14.htm
+  interest: 'Lu : aucune profondeur ni altitude. Aucun fait.'
+- id: web_pssarchi_fr_94043_66463
+  title: 'PSS-archi : gare Hôpital Bicêtre'
+  url: https://www.pss-archi.eu/immeubles/FR-94043-66463.html
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: bede294b86d5d949563350b079fc3a1499bc0a02e9148ec91195a52b3be0fed8
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_pssarchi_fr_94043_66463/page.html
+  interest: 'Lu : hauteur du toit 8,50 m, pas de profondeur. Aucun fait.'
+- id: paray_m14sud_brochure_2017
+  title: Brochure du prolongement sud de la ligne 14 (juin 2017), hébergée par la ville de Paray-Vieille-Poste
+  url: https://www.paray-vieille-poste.fr/fileadmin/www.paray-vieille-poste.fr/MEDIA/Cadre_de_Vie/Deplacements_et_Transports/PDF/170621_PL14_Brochure_148x210-papHDstc.pdf
+  format: PDF
+  license: Inconnue (RATP / SGP)
+  republishable: non
+  date: '2026-12-12'
+  sha256: f79a198dab58f85844138554a257c5c4fd912c3bcd53990bd75a5635d9aae67e
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paray_m14sud_brochure_2017/170621_PL14_Brochure.pdf
+  interest: '12 p. : plans de situation des gares (p. 6-7), aucune profondeur. Aucun fait.'
+- id: web_viguier_kremlin_bicetre
+  title: 'Agence Viguier : gare du Kremlin-Bicêtre (référence de l''infobox EN de Hôpital Bicêtre)'
+  url: https://www.viguier.com/en/projets/gare-du-kremlin-bicetre
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: HTTP 404 (deux essais). La valeur de 22 m de l'infobox Wikipédia EN ne peut pas être vérifiée à sa source.
+- id: idfm_plaquettes_gares_m14
+  title: 'Île-de-France Mobilités : plaquettes de gares de la ligne 14 sud (dont PlaquetteGare_VLA.pdf) et portfolio des gares SGP 2021'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/b2290af5-686c-48e0-8917-502dccb88686_PlaquetteGare_VLA.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'robots.txt de www.iledefrance-mobilites.fr en 403 : hôte fermé (règle du projet). Non téléchargé. Repéré par la recherche : donnerait les
+    profondeurs de quais des gares du prolongement sud.'
+- id: ratp_patrimoine_lignes
+  title: 'ratp.fr : pages « histoire de la ligne » 10 à 14 et état des équipements'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-metro-ligne-14
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: Hôte noté par le documentaliste comme répondant 403 à l'agent du projet ; non retenté par ce lot.
+- id: annales_pc_1913_bechmann
+  title: Bechmann et Masson, « Double passage tubulaire sous la Seine [...] Nord-Sud », Annales des ponts et chaussées, 1913, p. 7-48
+  url: https://gallica.bnf.fr/
+  format: numérisation Gallica
+  license: Domaine public (numérisation BnF)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'gallica.bnf.fr : robots.txt en 403, hôte fermé. Source de référence pour les cotes de la traversée sous la Seine de la ligne 12 (citée par
+    Wikipédia).'
+- id: afpc_1975_invalides
+  title: « Métro, ligne 13, tunnel sous-fluvial des Invalides », Bulletin annuel AFPC 1975, p. 223-232
+  url: https://structurae.net/fr/ouvrages/tunnel-sous-fluvial-des-invalides
+  format: imprimé
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: 'Référence bibliographique seulement (Structurae) : aucun exemplaire en ligne trouvé.'

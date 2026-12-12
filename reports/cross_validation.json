@@ -1,0 +1,789 @@
+{
+ "n_anchors": 129,
+ "hash_anchors": "f3118ea3969ae104",
+ "median_error_naive": 3.314727910099819,
+ "median_error_fitted": 2.262250118858308,
+ "mean_error_naive": 4.759072953030278,
+ "mean_error_fitted": 3.0179846646329325,
+ "naive_bias": 0.6951171341082575,
+ "fitted_bias": 0.07381560077784764,
+ "deviation_type_score_z": 1.798905815745398,
+ "method": "une station retirée à la fois (tous ses ancrages), réajustement complet, écart à la valeur publiée",
+ "detail": [
+  {
+   "station": "abbesses",
+   "line": "M12",
+   "naive": 16.536842235491214,
+   "fitted": 2.6702753090691402
+  },
+  {
+   "station": "aime_cesaire",
+   "line": "M12",
+   "naive": 4.1096837290168935,
+   "fitted": -0.7662391479514561
+  },
+  {
+   "station": "anvers",
+   "line": "M2",
+   "naive": -3.943836295060663,
+   "fitted": 2.787990640262329
+  },
+  {
+   "station": "arts_et_metiers",
+   "line": "M11",
+   "naive": -16.712023948139187,
+   "fitted": -9.471143223397826
+  },
+  {
+   "station": "arts_et_metiers",
+   "line": "M3",
+   "naive": -7.593075706217888,
+   "fitted": -2.7943231951198513
+  },
+  {
+   "station": "auber",
+   "line": "RER A",
+   "naive": 5.949175694130416,
+   "fitted": 4.361917720541216
+  },
+  {
+   "station": "avenue_du_president_kennedy_maison_de_radio_france",
+   "line": "RER C",
+   "naive": -8.573418688605607,
+   "fitted": -2.6407284611452724
+  },
+  {
+   "station": "avenue_foch",
+   "line": "RER C",
+   "naive": 4.192363250785142,
+   "fitted": 1.8487573653055946
+  },
+  {
+   "station": "avenue_henri_martin",
+   "line": "RER C",
+   "naive": 2.1237243707724858,
+   "fitted": -2.866623738367551
+  },
+  {
+   "station": "bagneux_lucie_aubrac",
+   "line": "M4",
+   "naive": -0.49469905711768547,
+   "fitted": -5.7827501606689395
+  },
+  {
+   "station": "barbara",
+   "line": "M4",
+   "naive": 16.970532997545128,
+   "fitted": 10.729999999999329
+  },
+  {
+   "station": "belleville",
+   "line": "M11",
+   "naive": -8.386606324473092,
+   "fitted": 1.1200437467808086
+  },
+  {
+   "station": "belleville",
+   "line": "M2",
+   "naive": -7.74522236238807,
+   "fitted": 1.9532843566509186
+  },
+  {
+   "station": "bir_hakeim",
+   "line": "M6",
+   "naive": -2.929794173180724,
+   "fitted": -2.903038738924799
+  },
+  {
+   "station": "blanche",
+   "line": "M2",
+   "naive": -3.7123564611018622,
+   "fitted": -5.376173430011377
+  },
+  {
+   "station": "boissiere",
+   "line": "M6",
+   "naive": -3.5511388390824052,
+   "fitted": -1.0065758254145152
+  },
+  {
+   "station": "boulainvilliers",
+   "line": "RER C",
+   "naive": 8.66352630184597,
+   "fitted": 0.35444068405686835
+  },
+  {
+   "station": "bourse",
+   "line": "M3",
+   "naive": -2.493218145037133,
+   "fitted": -0.5259223837219764
+  },
+  {
+   "station": "buttes_chaumont",
+   "line": "M7bis",
+   "naive": 19.579450343099886,
+   "fitted": 1.7248083827992744
+  },
+  {
+   "station": "cambronne",
+   "line": "M6",
+   "naive": -0.8233906773560875,
+   "fitted": -1.7174331133276013
+  },
+  {
+   "station": "campo_formio",
+   "line": "M5",
+   "naive": -0.35920154136539395,
+   "fitted": -0.41709709252560856
+  },
+  {
+   "station": "champ_de_mars_tour_eiffel",
+   "line": "RER C",
+   "naive": 1.9513213247213805,
+   "fitted": 2.370311468514405
+  },
+  {
+   "station": "charles_de_gaulle_etoile",
+   "line": "M2",
+   "naive": 1.7215779327975227,
+   "fitted": -1.7110946154694417
+  },
+  {
+   "station": "chatelet",
+   "line": "M1",
+   "naive": -3.6194759121120157,
+   "fitted": -2.5135492617956032
+  },
+  {
+   "station": "chatelet",
+   "line": "M11",
+   "naive": 1.7228292630065951,
+   "fitted": 0.816810204495404
+  },
+  {
+   "station": "chatelet_les_halles",
+   "line": "RER A",
+   "naive": -0.8153788663059078,
+   "fitted": -1.9065897871126314
+  },
+  {
+   "station": "chatelet_les_halles",
+   "line": "RER B",
+   "naive": -0.8153788663059078,
+   "fitted": -1.9065897871126314
+  },
+  {
+   "station": "chatelet_les_halles",
+   "line": "RER D",
+   "naive": -0.9953788663059076,
+   "fitted": -2.086589787112631
+  },
+  {
+   "station": "chevilly_larue",
+   "line": "M14",
+   "naive": -0.2315693425148453,
+   "fitted": -1.84034330536403
+  },
+  {
+   "station": "cite",
+   "line": "M4",
+   "naive": 10.827434199000118,
+   "fitted": 0.8950815406367116
+  },
+  {
+   "station": "concorde",
+   "line": "M1",
+   "naive": -3.626123119560056,
+   "fitted": -2.7104476519410916
+  },
+  {
+   "station": "corvisart",
+   "line": "M6",
+   "naive": -1.698578217564176,
+   "fitted": -2.0267983239547576
+  },
+  {
+   "station": "couronnes",
+   "line": "M2",
+   "naive": -6.228052337127714,
+   "fitted": 0.15132447387716752
+  },
+  {
+   "station": "denfert_rochereau",
+   "line": "M6",
+   "naive": 3.238667765020466,
+   "fitted": 2.000273169938623
+  },
+  {
+   "station": "dupleix",
+   "line": "M6",
+   "naive": -1.0944875503114204,
+   "fitted": 1.2868003131187464
+  },
+  {
+   "station": "edgar_quinet",
+   "line": "M6",
+   "naive": -3.376411254153936,
+   "fitted": -2.558228362184863
+  },
+  {
+   "station": "eglise_de_pantin",
+   "line": "M5",
+   "naive": 3.1284612788893185,
+   "fitted": 1.67782605246677
+  },
+  {
+   "station": "europe",
+   "line": "M3",
+   "naive": -4.129904514905846,
+   "fitted": -3.2002583807419853
+  },
+  {
+   "station": "franklin_d_roosevelt",
+   "line": "M1",
+   "naive": -3.1176922128868583,
+   "fitted": 0.9740719051435249
+  },
+  {
+   "station": "front_populaire",
+   "line": "M12",
+   "naive": 2.2608733095967253,
+   "fitted": 0.9804379328856498
+  },
+  {
+   "station": "gambetta",
+   "line": "M3bis",
+   "naive": 0.8257060558550222,
+   "fitted": 2.0755214331747567
+  },
+  {
+   "station": "gare_du_nord",
+   "line": "M5",
+   "naive": 4.4839706268386195,
+   "fitted": 2.584962317826033
+  },
+  {
+   "station": "george_v",
+   "line": "M1",
+   "naive": -2.987534049426273,
+   "fitted": -0.6285597194387051
+  },
+  {
+   "station": "glaciere",
+   "line": "M6",
+   "naive": -0.5074378608215326,
+   "fitted": -6.187305982674161
+  },
+  {
+   "station": "goncourt",
+   "line": "M11",
+   "naive": 1.00496970321133,
+   "fitted": 4.319392824420348
+  },
+  {
+   "station": "haussmann_saint_lazare",
+   "line": "RER E",
+   "naive": -3.2823876911104097,
+   "fitted": -3.9098558482970547
+  },
+  {
+   "station": "havre_caumartin",
+   "line": "M3",
+   "naive": -4.97973043367357,
+   "fitted": 1.6650325500448453
+  },
+  {
+   "station": "hopital_bicetre",
+   "line": "M14",
+   "naive": 4.859158091479024,
+   "fitted": 3.145128693344013
+  },
+  {
+   "station": "hotel_de_ville",
+   "line": "M1",
+   "naive": -4.645176972635351,
+   "fitted": -0.7628152690267633
+  },
+  {
+   "station": "hotel_de_ville",
+   "line": "M11",
+   "naive": -2.8957957946452844,
+   "fitted": -1.8854887356667263
+  },
+  {
+   "station": "invalides",
+   "line": "RER C",
+   "naive": 2.2885092179503346,
+   "fitted": 1.3223551748374938
+  },
+  {
+   "station": "javel_andre_citroen",
+   "line": "M10",
+   "naive": -7.394816601112748,
+   "fitted": -8.887785963520418
+  },
+  {
+   "station": "jourdain",
+   "line": "M11",
+   "naive": 6.002147297727902,
+   "fitted": -3.3327127744893232
+  },
+  {
+   "station": "kleber",
+   "line": "M6",
+   "naive": -1.1699491790746563,
+   "fitted": -0.6867977718434304
+  },
+  {
+   "station": "la_defense_grande_arche",
+   "line": "RER E",
+   "naive": 4.543710050888336,
+   "fitted": 7.550000000000328
+  },
+  {
+   "station": "la_dhuys",
+   "line": "M11",
+   "naive": 16.178937608692706,
+   "fitted": 2.2332602193679065
+  },
+  {
+   "station": "la_motte_picquet_grenelle",
+   "line": "M6",
+   "naive": -0.7003784639772306,
+   "fitted": -0.14081076931901748
+  },
+  {
+   "station": "la_motte_picquet_grenelle",
+   "line": "M8",
+   "naive": -14.144692927600683,
+   "fitted": -9.801165474788728
+  },
+  {
+   "station": "lamarck_caulaincourt",
+   "line": "M12",
+   "naive": 9.93265283236979,
+   "fitted": -5.523608378767342
+  },
+  {
+   "station": "madeleine",
+   "line": "M14",
+   "naive": 1.8502958456108782,
+   "fitted": -0.11742089388317023
+  },
+  {
+   "station": "magenta",
+   "line": "RER E",
+   "naive": -5.6864761512048645,
+   "fitted": 1.0568582712740842
+  },
+  {
+   "station": "mairie_d_aubervilliers",
+   "line": "M12",
+   "naive": 8.96385864618293,
+   "fitted": 6.964489105665132
+  },
+  {
+   "station": "mairie_de_saint_ouen",
+   "line": "M14",
+   "naive": 0.6720189079737207,
+   "fitted": -1.079708982247098
+  },
+  {
+   "station": "maison_blanche",
+   "line": "M14",
+   "naive": 1.2695753363259215,
+   "fitted": 14.18656154483265
+  },
+  {
+   "station": "maison_blanche",
+   "line": "M7",
+   "naive": 0.6347156583711495,
+   "fitted": 1.4104525436513882
+  },
+  {
+   "station": "montparnasse_bienvenue",
+   "line": "M6",
+   "naive": -3.0330307040159923,
+   "fitted": -4.044290740896258
+  },
+  {
+   "station": "montreuil_hopital",
+   "line": "M11",
+   "naive": 10.308302175029027,
+   "fitted": -0.782493982689914
+  },
+  {
+   "station": "nation",
+   "line": "RER A",
+   "naive": -9.661457321013216,
+   "fitted": -4.229871296936
+  },
+  {
+   "station": "neuilly_porte_maillot",
+   "line": "RER C",
+   "naive": 2.4381565481781067,
+   "fitted": 1.098360372377634
+  },
+  {
+   "station": "opera",
+   "line": "M3",
+   "naive": -3.314727910099819,
+   "fitted": 1.6794851146318273
+  },
+  {
+   "station": "opera",
+   "line": "M7",
+   "naive": -2.622106579553666,
+   "fitted": 0.7998190671979373
+  },
+  {
+   "station": "opera",
+   "line": "M8",
+   "naive": -9.519691796251443,
+   "fitted": -0.7940515994897694
+  },
+  {
+   "station": "paris_austerlitz_rer",
+   "line": "RER C",
+   "naive": 2.1209245204218092,
+   "fitted": -2.2983338735638768
+  },
+  {
+   "station": "parmentier",
+   "line": "M3",
+   "naive": 3.434042599515397,
+   "fitted": 0.6226257050428359
+  },
+  {
+   "station": "passy",
+   "line": "M6",
+   "naive": -1.0791239197987466,
+   "fitted": -1.4229381148452802
+  },
+  {
+   "station": "pasteur",
+   "line": "M6",
+   "naive": -3.5039060215916393,
+   "fitted": 3.8085559147581947
+  },
+  {
+   "station": "pelleport",
+   "line": "M3bis",
+   "naive": 12.867609131425041,
+   "fitted": 5.697623878564713
+  },
+  {
+   "station": "pere_lachaise",
+   "line": "M2",
+   "naive": -1.0530402843093825,
+   "fitted": 1.3065618893065007
+  },
+  {
+   "station": "pere_lachaise",
+   "line": "M3",
+   "naive": -4.935025687344968,
+   "fitted": -0.6133811776388143
+  },
+  {
+   "station": "pigalle",
+   "line": "M12",
+   "naive": -6.596093606919993,
+   "fitted": -6.155285165530358
+  },
+  {
+   "station": "pigalle",
+   "line": "M2",
+   "naive": -3.713082698391929,
+   "fitted": -0.9363603180591582
+  },
+  {
+   "station": "place_d_italie",
+   "line": "M5",
+   "naive": 1.3504861178075132,
+   "fitted": 3.051504514096237
+  },
+  {
+   "station": "place_d_italie",
+   "line": "M6",
+   "naive": 0.6449265329797029,
+   "fitted": 3.903142874318334
+  },
+  {
+   "station": "place_des_fetes",
+   "line": "M11",
+   "naive": 11.101508987517875,
+   "fitted": -1.0738306311901624
+  },
+  {
+   "station": "pont_cardinet",
+   "line": "M14",
+   "naive": -0.17886562677765916,
+   "fitted": -5.060280910979159
+  },
+  {
+   "station": "pont_de_l_alma",
+   "line": "RER C",
+   "naive": 1.4568704891787476,
+   "fitted": 1.2761181786212958
+  },
+  {
+   "station": "pont_du_garigliano",
+   "line": "RER C",
+   "naive": -1.413120678503681,
+   "fitted": -0.8132584981979463
+  },
+  {
+   "station": "porte_de_clichy",
+   "line": "M14",
+   "naive": 6.247815098694447,
+   "fitted": 7.4295124877885
+  },
+  {
+   "station": "porte_de_vincennes",
+   "line": "M1",
+   "naive": -1.5409932375269193,
+   "fitted": -2.615252179679487
+  },
+  {
+   "station": "porte_des_lilas",
+   "line": "M11",
+   "naive": 6.126458705094535,
+   "fitted": -0.6739898722801172
+  },
+  {
+   "station": "porte_des_lilas",
+   "line": "M3bis",
+   "naive": 11.864070252501932,
+   "fitted": -1.667622183578601
+  },
+  {
+   "station": "porte_maillot",
+   "line": "RER E",
+   "naive": 1.4534035481751086,
+   "fitted": 1.1295110076321517
+  },
+  {
+   "station": "pyrenees",
+   "line": "M11",
+   "naive": 3.607319787787972,
+   "fitted": -1.9871092749963637
+  },
+  {
+   "station": "quai_de_la_rapee",
+   "line": "M5",
+   "naive": -0.6159348118985974,
+   "fitted": -1.8271203808302872
+  },
+  {
+   "station": "quatre_septembre",
+   "line": "M3",
+   "naive": -1.1765561263919935,
+   "fitted": 1.2167758548838243
+  },
+  {
+   "station": "rambuteau",
+   "line": "M11",
+   "naive": -4.651541395852931,
+   "fitted": -2.6710791185413854
+  },
+  {
+   "station": "raspail",
+   "line": "M6",
+   "naive": -3.6439782511463434,
+   "fitted": -2.491760475994738
+  },
+  {
+   "station": "reaumur_sebastopol",
+   "line": "M3",
+   "naive": 0.7378031784536851,
+   "fitted": 0.1355041470432674
+  },
+  {
+   "station": "republique",
+   "line": "M11",
+   "naive": -13.40841656836816,
+   "fitted": -1.6482612162410106
+  },
+  {
+   "station": "republique",
+   "line": "M3",
+   "naive": -1.2628053194682742,
+   "fitted": -2.3634508078221295
+  },
+  {
+   "station": "romainville_carnot",
+   "line": "M11",
+   "naive": 15.384850139090958,
+   "fitted": 9.393660985921969
+  },
+  {
+   "station": "rue_saint_maur",
+   "line": "M3",
+   "naive": -1.1678864096693928,
+   "fitted": -3.319928956506608
+  },
+  {
+   "station": "saint_denis_pleyel",
+   "line": "M14",
+   "naive": 5.529682464104244,
+   "fitted": 5.449165461208269
+  },
+  {
+   "station": "saint_fargeau",
+   "line": "M3bis",
+   "naive": 11.056922012885266,
+   "fitted": -0.6870107415703188
+  },
+  {
+   "station": "saint_jacques",
+   "line": "M6",
+   "naive": 0.7850702280941348,
+   "fitted": 0.4164408329644331
+  },
+  {
+   "station": "saint_lazare",
+   "line": "M3",
+   "naive": -4.2006976723033205,
+   "fitted": 1.8279225460273238
+  },
+  {
+   "station": "saint_marcel",
+   "line": "M5",
+   "naive": 0.41094358784808094,
+   "fitted": 4.060586377278625
+  },
+  {
+   "station": "saint_maur_creteil",
+   "line": "RER A",
+   "naive": -0.9000751863318897,
+   "fitted": -2.780160404578268
+  },
+  {
+   "station": "saint_michel",
+   "line": "M4",
+   "naive": 7.036143514948019,
+   "fitted": -0.7072024747119023
+  },
+  {
+   "station": "saint_ouen",
+   "line": "M14",
+   "naive": -0.9535449539277412,
+   "fitted": -2.7386336028966696
+  },
+  {
+   "station": "saint_ouen",
+   "line": "RER C",
+   "naive": 2.604032815711971,
+   "fitted": 6.462954054555478
+  },
+  {
+   "station": "saint_paul",
+   "line": "M1",
+   "naive": -2.783775566168835,
+   "fitted": 2.4539895357379216
+  },
+  {
+   "station": "sentier",
+   "line": "M3",
+   "naive": -7.179961355911853,
+   "fitted": -4.057507714601034
+  },
+  {
+   "station": "serge_gainsbourg",
+   "line": "M11",
+   "naive": 10.47440943489896,
+   "fitted": 2.5361874743443877
+  },
+  {
+   "station": "sevres_lecourbe",
+   "line": "M6",
+   "naive": -1.531738719618886,
+   "fitted": -5.207841046956759
+  },
+  {
+   "station": "telegraphe",
+   "line": "M11",
+   "naive": 14.56486562960255,
+   "fitted": -3.5631044832140475
+  },
+  {
+   "station": "temple",
+   "line": "M3",
+   "naive": -7.787771560013098,
+   "fitted": -2.262250118858308
+  },
+  {
+   "station": "thiais_orly",
+   "line": "M14",
+   "naive": 5.755623791740199,
+   "fitted": 5.601320696624754
+  },
+  {
+   "station": "trocadero",
+   "line": "M6",
+   "naive": -3.0787283740484384,
+   "fitted": -1.8780082668941702
+  },
+  {
+   "station": "villejuif_gustave_roussy",
+   "line": "M14",
+   "naive": 19.984968910945696,
+   "fitted": 16.53953639281417
+  },
+  {
+   "station": "villiers",
+   "line": "M3",
+   "naive": -0.8369428792636384,
+   "fitted": -3.473485621482773
+  },
+  {
+   "station": "point:Boulevard de Sébastopol",
+   "line": "M1",
+   "naive": 2.3803676527091078,
+   "fitted": 6.271500143680004
+  },
+  {
+   "station": "point:Avenue Ledru-Rollin",
+   "line": "M1",
+   "naive": 0.6071436969979409,
+   "fitted": 4.385044562809014
+  },
+  {
+   "station": "point:Rue Crozatier",
+   "line": "M1",
+   "naive": 0.8479889440285113,
+   "fitted": 3.0716163001993735
+  },
+  {
+   "station": "point:depuis:assemblee_nationale:concorde:60",
+   "line": "M12",
+   "naive": -4.240153869268546,
+   "fitted": -5.88239669957121
+  },
+  {
+   "station": "point:seine:assemblee_nationale:concorde",
+   "line": "M12",
+   "naive": 1.2610101945945242,
+   "fitted": 3.4129213546417354
+  },
+  {
+   "station": "point:depuis:assemblee_nationale:concorde:600",
+   "line": "M12",
+   "naive": -5.07958582425637,
+   "fitted": -5.428337115811349
+  },
+  {
+   "station": "point:Canal Saint-Martin",
+   "line": "M3",
+   "naive": 7.895047065357545,
+   "fitted": 7.164699448943143
+  },
+  {
+   "station": "point:seine:chatelet:cite",
+   "line": "M4",
+   "naive": 2.969802988920037,
+   "fitted": -0.07044121369034961
+  }
+ ],
+ "factor_sigma": 1.803589400498508
+}

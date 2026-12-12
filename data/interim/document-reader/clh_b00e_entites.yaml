@@ -1,0 +1,220 @@
+# Entités proposées par le lecteur de documents, lot clh_b00e
+# (conclusions et avis de la commission d'enquêtes, 19 juillet 2010, 27 pages).
+# Aucune n'existe dans ENTITES.yaml (comparaison faite avec les noms et les alias). ENTITES.yaml n'est pas modifié.
+# Dans clh_b00e.jsonl, ces identifiants n'apparaissent jamais dans `entites`, `de` ou `vers` : le fait est rattaché
+# aux entités existantes les plus proches et sa note porte « entite_proposee=<id> ».
+# La liste `faits` donne les faits à rattacher après fusion.
+# Les identifiants déjà proposés par un autre lot sont repris tels quels (champ `deja_propose_par`) ;
+# seuls clh_parking_rambuteau et clh_parking_saint_eustache sont nouveaux.
+source_id: clh_b00e
+proposed_entities:
+- id: clh_parking_berger
+  display_name: Parc de stationnement Berger (parc sud du Forum)
+  type: space
+  alias:
+  - parking Berger
+  - parc sud (Berger)
+  - stationnement Berger
+  - Niveaux A+B du parking Berger
+  - Niveau C du parking Berger
+  station: chatelet_les_halles
+  pages: [3, 6, 8, 10, 11]
+  proposed_already_by: [clh_276c, clh_concertation2007]
+  justification: >-
+    Parc de trois niveaux A, B et C (748 places). Le niveau C est repris par l'extension de la salle d'échanges
+    (donc au niveau -4, déduction) ; des volumes du parc au niveau -3 deviennent le mail ; la salle d'échanges
+    s'évacue aujourd'hui en partie vers lui. Si le modèle sépare les niveaux, prévoir trois sous-entités
+    (niveau A, niveau B, niveau C) ; le niveau C est peut-être l'objet proposé clh_parcs_stationnement_s4
+    (lot clh_concertation2007), ce que ce document ne permet pas d'établir.
+  facts: [clh_b00e_p3_2, clh_b00e_p6_4, clh_b00e_p8_1, clh_b00e_p8_13, clh_b00e_p10_11, clh_b00e_p10_12,
+          clh_b00e_p10_13, clh_b00e_p11_1, clh_b00e_p11_2, clh_b00e_p11_3, clh_b00e_p11_4, clh_b00e_p11_5,
+          clh_b00e_p11_6, clh_b00e_p11_7, clh_b00e_p11_8, clh_b00e_p11_9, clh_b00e_p11_11]
+- id: clh_parking_rambuteau
+  display_name: Parc de stationnement Rambuteau (parc nord du Forum)
+  type: space
+  alias:
+  - parc nord (Rambuteau)
+  station: chatelet_les_halles
+  pages: [11]
+  justification: L'un des trois parcs ouverts au public du Forum, au nord ; non touché par le projet transport.
+  facts: [clh_b00e_p11_9, clh_b00e_p11_10]
+- id: clh_parking_saint_eustache
+  display_name: Parc de stationnement Saint-Eustache
+  type: space
+  alias:
+  - parc Saint-Eustache
+  station: chatelet_les_halles
+  pages: [11]
+  justification: L'un des trois parcs ouverts au public du Forum (statut public, concession) ; position non donnée.
+  facts: [clh_b00e_p11_9]
+- id: clh_parking_novotel
+  display_name: Parc de stationnement Novotel
+  type: space
+  alias:
+  - parking Novotel
+  - stationnement du Novotel
+  - places concernées pour l'hôtel Novotel
+  station: chatelet_les_halles
+  pages: [8, 10]
+  proposed_already_by: [clh_concertation2007]
+  justification: Desservi depuis la rue des Halles par la trémie de la place Marguerite de Navarre ; une partie de ses places est prise par le nouvel accès.
+  facts: [clh_b00e_p8_16, clh_b00e_p10_8, clh_b00e_p10_10]
+- id: clh_rampe_parkings_navarre
+  display_name: Rampe d'accès aux parcs de stationnement, place Marguerite de Navarre
+  type: access
+  alias:
+  - trémie de parking existante
+  - rampe de circulation entre les différents niveaux de parking
+  station: chatelet_les_halles
+  pages: [10, 11]
+  proposed_already_by: [clh_concertation2007]
+  justification: Trémie existante qui dessert le parking Novotel et relie les niveaux du parking Berger ; démolie et réutilisée par l'accès Marguerite de Navarre.
+  facts: [clh_b00e_p10_9, clh_b00e_p10_10, clh_b00e_p10_11, clh_b00e_p11_8]
+- id: clh_mail_marguerite_de_navarre
+  display_name: Mail Marguerite de Navarre (niveau -3)
+  type: corridor
+  alias:
+  - mail Marguerite de Navarre
+  - mail de liaison Marguerite de Navarre
+  - mail de liaison avec le Forum
+  - nouveau mail de circulation
+  - galerie de liaison
+  station: chatelet_les_halles
+  pages: [3, 8, 10, 19]
+  proposed_already_by: [clh_276c]
+  justification: Circulation projetée au niveau -3 entre l'accès Marguerite de Navarre et les circulations de l'ancien forum, dans des volumes du parking Berger. « galerie de liaison » (p. 19) le désigne aussi ; à ne pas confondre avec la galerie de circulation du niveau -4.
+  facts: [clh_b00e_p3_1, clh_b00e_p8_14, clh_b00e_p10_1]
+- id: clh_galerie_circulation
+  display_name: Nouvelle galerie de circulation (niveau -4)
+  type: corridor
+  alias:
+  - galerie de circulation
+  station: chatelet_les_halles
+  pages: [8]
+  proposed_already_by: [clh_276c]
+  justification: Galerie projetée au niveau -4, « animée de services et de commerces », de l'accès Marguerite de Navarre à la Place Carrée. Sans doute l'objet proposé clh_galerie_laterale du lot clh_8e95 (à fusionner si confirmé).
+  facts: [clh_b00e_p8_3, clh_b00e_p8_4]
+- id: clh_edicule_saint_honore
+  display_name: Édicule de l'accès Marguerite de Navarre (émergence en surface)
+  type: space
+  alias:
+  - émergence-manifeste
+  station: chatelet_les_halles
+  pages: [8]
+  proposed_already_by: [clh_8e95]
+  justification: Émergence de l'accès sur la place, « qui devra être ultérieurement affinée » en 2010 ; l'identité avec la voûte décrite par le lot clh_8e95 (2011) est une interprétation.
+  facts: [clh_b00e_p8_17]
+- id: clh_seuil_saint_honore
+  display_name: Seuil Marguerite de Navarre (niveau -4)
+  type: space
+  alias:
+  - seuil Marguerite de Navarre
+  station: chatelet_les_halles
+  pages: [8]
+  proposed_already_by: [clh_8e95]
+  justification: Espace public nouveau du niveau -4 au pied de l'accès, compté dans les 11 600 m². L'identité avec le « seuil Saint-Honoré » du lot clh_8e95 est une interprétation (même accès, autre nom).
+  facts: [clh_b00e_p8_8]
+- id: clh_locaux_techniques_s4
+  display_name: Locaux techniques au niveau -4
+  type: space
+  alias:
+  - locaux techniques dont le PC de sécurité
+  station: chatelet_les_halles
+  pages: [10]
+  proposed_already_by: [clh_concertation2007]
+  justification: Locaux techniques de la salle d'échanges, dont le PC de sécurité, déménagés au projet.
+  facts: [clh_b00e_p10_4]
+- id: clh_rer_a
+  display_name: RER A à Châtelet-Les Halles
+  type: line
+  alias: [RER A]
+  station: chatelet_les_halles
+  pages: [7]
+  proposed_already_by: [clh_concertation2007]
+  justification: Tronçon central mis en service en décembre 1977.
+  facts: [clh_b00e_p7_2]
+- id: clh_rer_b
+  display_name: RER B à Châtelet-Les Halles
+  type: line
+  alias: [RER B]
+  station: chatelet_les_halles
+  pages: [7]
+  proposed_already_by: [clh_concertation2007]
+  justification: Tronçon central mis en service en décembre 1977.
+  facts: [clh_b00e_p7_2]
+
+proposed_alias:
+- entity: clh_sortie_1_porte_saint_honore
+  alias: [accès Marguerite de Navarre, nouvel accès place Marguerite de Navarre, accès Place Marguerite de Navarre,
+          accès Navarre, sortie place Marguerite-de-Navarre, Place Marguerite de Navarre]
+  justification: Pages 3, 5, 8, 9, 10, 16. Le document emploie le même nom pour la place en surface et pour l'accès ; les deux sont rattachés à cette entité, comme le veut l'alias existant « place Marguerite-de-Navarre ».
+- entity: clh_sortie_5_porte_berger
+  alias: [accès Berger, circulations verticales Berger]
+  justification: Pages 3, 8, 9, 10.
+- entity: clh_porte_rambuteau
+  alias: [circulations verticales Rambuteau]
+  justification: Page 8 (« accès Rambuteau » est déjà un alias).
+- entity: clh_place_carree
+  alias: [accès Place Carrée, Place carrée]
+  justification: Pages 8 et 19 ; l'accès RER de la Place Carrée est rattaché à la place.
+- entity: clh_porte_lescot
+  alias: [accès Porte Lescot]
+  justification: Pages 9 et 19.
+- entity: clh_voirie_souterraine
+  alias: [voiries souterraines des Halles, voiries souterraines]
+  justification: Pages 5, 6, 8, 19 (pluriel ; l'abréviation VSH est déjà un alias).
+- entity: clh_pole
+  alias: [pôle RER Châtelet-les-Halles, pôle de transport, pôle transport, pôle d'échanges RER, pôle de Châtelet]
+  justification: Pages 1, 3, 6, 15, 22.
+- entity: clh_gare_rer
+  alias: [gare RER de Châtelet – Les Halles, gare des Halles de Paris, station de RER]
+  justification: Pages 7, 8, 22.
+- entity: clh_salle_echanges
+  alias: [salle d'échanges RER]
+  justification: Pages 8, 10, 13.
+- entity: clh_forum
+  alias: [complexe souterrain du Forum des Halles]
+  justification: Page 5.
+- entity: clh_jardin
+  alias: [Jardin des Halles]
+  justification: Pages 6 et 8 (aucun fait extrait).
+
+captions_split_groups:
+- caption: 3 lignes RER et 5 lignes de métro
+  entities: [clh_pole, clh_gare_rer]
+  pages: [7]
+  facts: [clh_b00e_p7_5, clh_b00e_p7_6]
+  remark: Lignes non nommées ; le décompte du métro n'est rattaché qu'au pôle.
+- caption: passeront de 5 500 à 6 700 m²
+  entities: [clh_salle_echanges]
+  pages: [8]
+  facts: [clh_b00e_p8_5, clh_b00e_p8_6]
+- caption: passeront de 7 200 à 11 600 m²
+  entities: [clh_salle_echanges]
+  pages: [8]
+  facts: [clh_b00e_p8_7, clh_b00e_p8_8]
+- caption: accès routiers souterrains (à la voirie et au stationnement du Novotel)
+  entities: [clh_voirie_souterraine]
+  pages: [8]
+  facts: [clh_b00e_p8_15, clh_b00e_p8_16]
+- caption: circulations verticales Berger et Rambuteau
+  entities: [clh_sortie_5_porte_berger, clh_porte_rambuteau]
+  pages: [8]
+  facts: [clh_b00e_p8_20, clh_b00e_p8_21]
+- caption: accès Navarre, Rambuteau ou Berger
+  entities: [clh_sortie_1_porte_saint_honore, clh_porte_rambuteau, clh_sortie_5_porte_berger]
+  pages: [9]
+  facts: [clh_b00e_p9_4, clh_b00e_p9_5, clh_b00e_p9_6]
+- caption: deux accès Berger et Rambuteau
+  entities: [clh_sortie_5_porte_berger, clh_porte_rambuteau]
+  pages: [10]
+  facts: [clh_b00e_p10_2, clh_b00e_p10_3]
+- caption: les parcs nord (Rambuteau) et sud (Berger)
+  entities: [clh_forum]
+  pages: [11]
+  facts: [clh_b00e_p11_10, clh_b00e_p11_11]
+- caption: Niveaux A+B du parking Berger
+  entities: [clh_forum]
+  pages: [11]
+  facts: [clh_b00e_p11_1, clh_b00e_p11_2]
+  remark: Non éclaté, le tableau ne donne que la somme des deux niveaux.

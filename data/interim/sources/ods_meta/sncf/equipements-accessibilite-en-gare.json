@@ -1,0 +1,68 @@
+{
+ "portal": "sncf",
+ "dataset": "equipements-accessibilite-en-gare",
+ "title": "Equipements d’accessibilité en gare",
+ "license": "Open Data Commons Open Database License (ODbL)",
+ "modified": "2026-08-12T14:55:31+00:00",
+ "data_processed": "2026-08-12T14:55:31+00:00",
+ "num_records": 1717,
+ "publisher": "Gares & Connexions",
+ "themes": [
+  "Equipements et services en gares",
+  "Gares"
+ ],
+ "keywords": [
+  "Gares",
+  "Accessibilité",
+  "Equipement"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "uic",
+   "caption": "UIC",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "nom_de_la_gare",
+   "caption": "Nom de la gare",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "adresse",
+   "caption": "Adresse",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "codepostal",
+   "caption": "CodePostal",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "ville",
+   "caption": "Ville",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "accessibilite",
+   "caption": "Accessibilité",
+   "type": "text",
+   "description": null
+  }
+ ],
+ "attached_parts": [],
+ "description": "Liste des équipements d’accessibilité recensés dans les gares SNCF pour améliorer l’accessibilité des clients. Cette liste est mise à jour au fur et à mesure. Ces informations ne sont donc pas encore disponibles pour toutes les gares.",
+ "url_page": "https://ressources.data.sncf.com/explore/dataset/equipements-accessibilite-en-gare/information/",
+ "url_export_forbidden_by_robots": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/equipements-accessibilite-en-gare/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

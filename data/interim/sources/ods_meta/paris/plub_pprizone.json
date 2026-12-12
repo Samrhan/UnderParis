@@ -1,0 +1,25 @@
+{
+ "portal": "paris",
+ "dataset": "plub_pprizone",
+ "title": "PLU bioclimatique - Secteurs de risque - Inondations",
+ "license": "http://opendatacommons.org/licenses/odbl/",
+ "modified": "2025-06-05T13:19:45+00:00",
+ "data_processed": null,
+ "num_records": null,
+ "publisher": "Direction de l'Urbanisme - Ville de Paris",
+ "themes": null,
+ "keywords": [
+  "PLU",
+  "DU",
+  "Urbanisme et Logements",
+  "Données"
+ ],
+ "territory": "Paris",
+ "geometries": null,
+ "fields": [],
+ "attached_parts": [],
+ "description": "Plan Local d'Urbanisme Bioclimatique de Paris - Secteurs de risque - Inondations Version du PLU votée par le Conseil de Paris le 20 novembre 2024. Documentation complète : cf. \"Secteurs de risque - Inondations.pdf\" en pièce jointe. Données disponibles pour information et sans valeur réglementaire. Visualisation des données : [Voir cette carte](https://opendata.paris.fr/map/plu_bioclimatique_-_secteurs_de_risque_-_inondations/) Pour accéder au PLU officiel, consulter le [ Portail des Règles d'Urbanisme](https://regles-urbanisme.paris.fr/) de Paris. Pour accéder aux autres données du PLU disponibles sur l'Opendata, consulter [cette page](https://opendata.paris.fr/explore/?sort=modified&refine.keyword=PLU). Les documents et données du PLU sont également téléchargeables sur le [Géoportail National de l'Urbanisme](https://www.geoportail-urbanisme.gouv.fr/).",
+ "url_page": "https://opendata.paris.fr/explore/dataset/plub_pprizone/information/",
+ "url_export_forbidden_by_robots": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plub_pprizone/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

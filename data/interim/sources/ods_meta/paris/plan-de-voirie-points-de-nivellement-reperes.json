@@ -1,0 +1,27 @@
+{
+ "portal": "paris",
+ "dataset": "plan-de-voirie-points-de-nivellement-reperes",
+ "title": "Plan de voirie - Points de nivellement - Repères",
+ "license": "http://opendatacommons.org/licenses/odbl/",
+ "modified": "2026-12-11T15:34:03+00:00",
+ "data_processed": null,
+ "num_records": null,
+ "publisher": "Direction de la Voirie et des Déplacements - Ville de Paris",
+ "themes": null,
+ "keywords": [
+  "PVP",
+  "Altimétrie",
+  "Nivellement",
+  "DVD",
+  "Mobilité et Espace Public",
+  "Données"
+ ],
+ "territory": "Métropole du Grand Paris",
+ "geometries": null,
+ "fields": [],
+ "attached_parts": [],
+ "description": "Point d'altitude au sol - Pour faciliter la lecture du plan, plusieurs altitudes peuvent être associées à un point de nivellement (fil d'eau et nez de bordure de trottoir, par exemple) Jeu de données à exploiter avec celui du [Plan de voirie - Points de nivellement - Etiquettes](https://parisdata.opendatasoft.com/publish/plan-de-voirie-points-de-nivellement-etiquettes/#information) Le Plan de Voirie de Paris : Le Plan de Voirie de Paris (PVP) est destiné à l'instruction technique des projets sur la voie publique, conformément au règlement de voirie en vigueur. Chaque objet de l'espace public est représenté par un symbole référencé dans la charte graphique topographique. Le système de cordonnées planimétriques d’origine du PVP est le Lambert I-54 (Ville de Paris), re- projeté en RGF93.CC49 puis en RGF93 – Lambert 93 (WKID 2154) dans le système d’information de la Ville, puis dans le système de coordonnées international WGS84 Web Mercator Auxiliary Sphere (WKID 3857). Pour cette raison, les données ici présentent ne peuvent pas faire l’objet de travaux topographiques. Les mises à jour du Plan de Voirie sont désormais établies directement dans le système de coordonnées légal : NGF.IGN69 en altimétrie et RGF93.CC49 en planimétrie. Conformément au règlement de voirie, tous les intervenants sur le domaine public sont tenus de transmettre leurs plans de récolement à la Division des Plans de Voirie (DPV) dans un délai maximum de 21 jours ouvrés après l'achèvement des travaux. La DPV ",
+ "url_page": "https://opendata.paris.fr/explore/dataset/plan-de-voirie-points-de-nivellement-reperes/information/",
+ "url_export_forbidden_by_robots": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-points-de-nivellement-reperes/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

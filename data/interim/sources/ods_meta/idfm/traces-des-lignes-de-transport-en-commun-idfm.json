@@ -1,0 +1,122 @@
+{
+ "portal": "idfm",
+ "dataset": "traces-des-lignes-de-transport-en-commun-idfm",
+ "title": "Tracés des lignes de transport en commun d'Île-de-France (source GTFS)",
+ "license": "Licence ODbL Version Française",
+ "modified": "2026-12-11T16:01:12+00:00",
+ "data_processed": "2026-12-11T16:01:12+00:00",
+ "num_records": 2032,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Lignes"
+ ],
+ "keywords": [
+  "GTFS",
+  "Plateforme numérique",
+  "Opérateur de transport",
+  "Collectivité"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "route_id",
+   "caption": "ID",
+   "type": "text",
+   "description": "Identifiant technique de ligne"
+  },
+  {
+   "display_name": "route_short_name",
+   "caption": "Short Name",
+   "type": "text",
+   "description": "Nom court de ligne"
+  },
+  {
+   "display_name": "route_long_name",
+   "caption": "Long Name",
+   "type": "text",
+   "description": "Nom long de ligne"
+  },
+  {
+   "display_name": "route_type",
+   "caption": "Route Type",
+   "type": "text",
+   "description": "Type de ligne"
+  },
+  {
+   "display_name": "route_color",
+   "caption": "Color",
+   "type": "text",
+   "description": "Couleur de ligne"
+  },
+  {
+   "display_name": "route_url",
+   "caption": "Route URL",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "shape",
+   "caption": "Shape",
+   "type": "geo_shape",
+   "description": "Tracé de ligne"
+  },
+  {
+   "display_name": "id_ilico",
+   "caption": "id_ilico",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "operatorname",
+   "caption": "OperatorName",
+   "type": "text",
+   "description": "Libellé du transporteur principal (opérateur)"
+  },
+  {
+   "display_name": "networkname",
+   "caption": "NetworkName",
+   "type": "text",
+   "description": "Libellé du réseau commercial"
+  },
+  {
+   "display_name": "id_bus_contrat",
+   "caption": "ID_Bus_Contrat",
+   "type": "int",
+   "description": "Identifiant du contrat de bus. Ce champ n’est rempli que pour les contrats de type délégation 2ᵉ génération (FR1:TypeOfResponsibilityRole:15:LOC). Il reste vide dans les autres cas."
+  },
+  {
+   "display_name": "url",
+   "caption": "url",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "type",
+   "caption": "Type",
+   "type": "text",
+   "description": "Type de document"
+  },
+  {
+   "display_name": "long_name_first",
+   "caption": "long_name_first",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "geo_point_2d",
+   "caption": "geo_point_2d",
+   "type": "geo_point_2d",
+   "description": null
+  }
+ ],
+ "attached_parts": [],
+ "description": "Liste et tracés des lignes de transport en commun tirées du GTFS. Une documentation spécifique est disponible sur les données du GTFS. Elle permet de mieux appréhender les données GTFS, leur structure, les concepts métiers et les éventuelles précautions d'usage. Consulter la documentation sur les données Ile-de-France Mobilités",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/traces-des-lignes-de-transport-en-commun-idfm/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/traces-des-lignes-de-transport-en-commun-idfm/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

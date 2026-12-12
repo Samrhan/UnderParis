@@ -1,0 +1,968 @@
+# Sources du chasseur de profondeurs, lot v4_rer_a (RER A, vague 4). Ne modifie pas SOURCES.yaml.
+# Champs : id, titre, url, format, licence, republiable, date, sha256, acces, etat_acces, fichier, note.
+# Réutilisées sans nouveau téléchargement : hal_craup_3334_rer_a (documentaliste_poles.yaml), igedd_ae_eole_defense_2015, iesf_eole_2020.
+- id: web_archive_wpen_auber_2016
+  title: Wikipédia EN « Gare d'Auber », instantané Wayback du 2021-07-08
+  url: https://web.archive.org/web/20210708085016id_/https://en.wikipedia.org/wiki/Gare_d'Auber
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f61fddc3e3e5259c3be97638a0a14aa2a966d5e4139a565b0bb55db40dddd520
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wpen_auber_2016/Gare_d_Auber_2016.html
+  note: 'Demande 2016, servi 20210708085016. Contient la phrase « 30-metre underneath » disparue de la version actuelle : ancrage v4_ra_001 et 5 faits.'
+- id: web_archive_wp_v4ra:fr_nation_2016
+  title: Wikipédia FR « Gare de Nation », instantané 2016-03-30
+  url: https://web.archive.org/web/20160330045928id_/https://fr.wikipedia.org/wiki/Gare_de_Nation
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 3773bf9e947b20298b6c8d2945bcff18963f3272f2797510872d6102fa5145ec
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr_nation_2012.html
+  note: Nom de fichier trompeur (demande 2015, servi 20160330045928). Ancrage v4_ra_002 (25 m) et un fait.
+- id: web_archive_wp_v4ra:fr2010_nation
+  title: Wikipédia FR « Gare de Nation », instantané 2011-10-12
+  url: https://web.archive.org/web/20111012212330id_/http://fr.wikipedia.org/wiki/Gare_de_Nation
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 490a419545525812e2ec3cc8af74e4c829291a9f5eceb99f9da0b6f8cf0a468c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_nation.html
+  note: 'Sans la phrase des 25 m : lue, rien retenu.'
+- id: web_archive_wp_v4ra:fr_auber_2012
+  title: Wikipédia FR « Gare d'Auber », instantané 2019-04-01
+  url: https://web.archive.org/web/20190401223711id_/https://fr.wikipedia.org/wiki/Gare_d%27Auber
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 4024de8f86b0a24345e7c95c0ddece1690c6b00856905c259b6a3024ec8f8a44
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr_auber_2012.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_auber
+  title: Wikipédia FR « Gare d'Auber », même instantané 2019-04-01
+  url: https://web.archive.org/web/20190401223711id_/https://fr.wikipedia.org/wiki/Gare_d%27Auber
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 4024de8f86b0a24345e7c95c0ddece1690c6b00856905c259b6a3024ec8f8a44
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_auber.html
+  note: Doublon du précédent.
+- id: web_archive_wp_v4ra:fr_etoile_2012
+  title: Wikipédia FR « Gare de Charles-de-Gaulle - Étoile », instantané 2019-08-25
+  url: https://web.archive.org/web/20190825111829id_/https://fr.wikipedia.org/wiki/Gare_de_Charles-de-Gaulle_-_%C3%89toile
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 697ab600ce7648272c61a9dab41b85edf2d9d99663d436ed2f27c4522162cb0b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr_etoile_2012.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_etoile
+  title: Wikipédia FR « Gare de Charles-de-Gaulle - Étoile », même instantané
+  url: https://web.archive.org/web/20190825111829id_/https://fr.wikipedia.org/wiki/Gare_de_Charles-de-Gaulle_-_%C3%89toile
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 697ab600ce7648272c61a9dab41b85edf2d9d99663d436ed2f27c4522162cb0b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_etoile.html
+  note: Doublon.
+- id: web_archive_wp_v4ra:fr_rer_a_2012
+  title: Wikipédia FR « Ligne A du RER », instantané 2016-01-21
+  url: https://web.archive.org/web/20160121022202id_/https://fr.wikipedia.org/wiki/Ligne_A_du_RER_d%27%C3%8Ele-de-France
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 315329e81731ec0cac959193a658015702d9d447d5098e66fb4a0ccd8d585896
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr_rer_a_2012.html
+  note: Mêmes phrases que la version actuelle (25 m, puits 23 m).
+- id: web_archive_wp_v4ra:fr2010_rer_a
+  title: Wikipédia FR « Ligne A du RER », instantané 2011-10-13
+  url: https://web.archive.org/web/20111013095436id_/http://fr.wikipedia.org/wiki/Ligne_A_du_RER_d%27%C3%8Ele-de-France
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 706272c794930ad0b8269666d12d2963b52b82f13fe61cbeb9eff92abf415b06
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_rer_a.html
+  note: Idem.
+- id: web_archive_wp_v4ra:en_etoile_2015
+  title: Wikipédia EN « Charles de Gaulle – Étoile », instantané 2023-02-21
+  url: https://web.archive.org/web/20230221174824id_/https://en.wikipedia.org/wiki/Charles_de_Gaulle_%E2%80%93_%C3%89toile_(Paris_RER)
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 9c2a2227606e4a6bffd36925afb45497448a1b9caef4bae28ab2305e0e7d055e
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/en_etoile_2015.html
+  note: Seulement « 30 m deeper » (déjà en fait chasseur_rer_f16).
+- id: web_archive_wp_v4ra:en_nation_rer_2015
+  title: Wikipédia EN « Nation (Paris RER) », instantané 2017-02-07
+  url: https://web.archive.org/web/20170207012411id_/https://en.wikipedia.org/wiki/Nation_(Paris_RER)
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: b190e0bff3f875c8ae19d3e4d9d40b1e5c1c3d5771f9de475540a545db5fed2e
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/en_nation_rer_2015.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:en_ladefense_rer_2015
+  title: Wikipédia EN « La Défense (Paris RER) », instantané 2015-06-10
+  url: https://web.archive.org/web/20150610113540id_/http://en.wikipedia.org/wiki/La_D%C3%A9fense_(Paris_RER)
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 571292a4076a801eceab3e01aea919c033e11c3c665606231a1e3c5f17ec8674
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/en_ladefense_rer_2015.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:en_rer_a_2015
+  title: Wikipédia EN « RER A », instantané 2015-12-16
+  url: https://web.archive.org/web/20151216143023id_/https://en.wikipedia.org/wiki/RER_A
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: ad69a5296c8f64a4546472d0efc9d87080bd99472463e40f7d808deb5a682eaf
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/en_rer_a_2015.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:en_sgl_2015
+  title: Wikipédia EN « Saint-Germain-en-Laye (Paris RER) », instantané 2019-03-29
+  url: https://web.archive.org/web/20190329040952id_/https://en.wikipedia.org/wiki/Saint-Germain-en-Laye_(Paris_RER)
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a588f69f1d07f5822cccd0b80245dd9d98c8e06e30858a75aa1518ac2b070c88
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/en_sgl_2015.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:en_vincennes_2015
+  title: Wikipédia EN « Vincennes (Paris RER) », instantané 2015-12-11
+  url: https://web.archive.org/web/20151211211539id_/https://en.wikipedia.org/wiki/Vincennes_(Paris_RER)
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 0e7ab33e4350217d0ad6352b6ab0fa2f806d2abc6915a49ee4449c3d641eb744
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/en_vincennes_2015.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_ladefense
+  title: Wikipédia FR « Gare de la Défense », instantané 2011-09-01
+  url: https://web.archive.org/web/20110901025427id_/http://fr.wikipedia.org/wiki/Gare_de_la_D%C3%A9fense
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f7f79a83c9f28e3e684e71296099060cc6eb3c7f467db1a14f5007482eebfe08
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_ladefense.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_vincennes
+  title: Wikipédia FR « Gare de Vincennes », instantané 2011-10-12
+  url: https://web.archive.org/web/20111012233920id_/http://fr.wikipedia.org/wiki/Gare_de_Vincennes
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 72622881df96c223fe11505fb93a80f3af26893cb8b103260913888dde100b65
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_vincennes.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_nanterre_pref
+  title: Wikipédia FR « Gare de Nanterre-Préfecture », instantané 2013-09-27
+  url: https://web.archive.org/web/20130927171830id_/https://fr.wikipedia.org/wiki/Gare_de_Nanterre-Pr%C3%A9fecture
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a560a033400241a79921a76dd703e9dcfe5bbc693b9c2d491e335981dfaafd68
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_nanterre_pref.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_val_fontenay
+  title: Wikipédia FR « Gare du Val de Fontenay », instantané 2010-06-03
+  url: https://web.archive.org/web/20100603011244id_/http://fr.wikipedia.org/wiki/Gare_du_Val_de_Fontenay
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 67c05b97b7340cbb1e92718a950d9310be35441a9d0dacfd85a834fb6303529b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_val_fontenay.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_noisy_mont_est
+  title: Wikipédia FR « Gare de Noisy-le-Grand-Mont d'Est », instantané 2022-01-05
+  url: https://web.archive.org/web/20220105193456id_/https://fr.wikipedia.org/wiki/Gare_de_Noisy-le-Grand-Mont_d%27Est
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 3d13ab177a6d8b974b7eeb3287070792acfa8afd3e47722fd887ede8b372159b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_noisy_mont_est.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_fontenay_sb
+  title: Wikipédia FR « Gare de Fontenay-sous-Bois », instantané 2013-09-29
+  url: https://web.archive.org/web/20130929091606id_/https://fr.wikipedia.org/wiki/Gare_de_Fontenay-sous-Bois
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 41eafd11b88ce78dad7982e8d1a5d371d058c420f70ceb3479c9b4b6ea58cfdd
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_fontenay_sb.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_nogent
+  title: Wikipédia FR « Gare de Nogent-sur-Marne », instantané 2013-09-28
+  url: https://web.archive.org/web/20130928105155id_/https://fr.wikipedia.org/wiki/Gare_de_Nogent-sur-Marne
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 01597be9f53831b694f1e841bada497b4eb00530a02f1e9e7de488cfa48ff48e
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_nogent.html
+  note: Lue, rien.
+- id: web_archive_wp_v4ra:fr2010_gdl
+  title: Wikipédia FR « Paris-Gare-de-Lyon », instantané 2014-08-20
+  url: https://web.archive.org/web/20140820065602id_/http://fr.wikipedia.org/wiki/Paris-Gare-de-Lyon
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: be6961b01e68ebedfc8688c15d9ad4fcbd3b5d8f0c2c57625bfe6e02d58c01e0
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_gdl.html
+  note: 'Altitude 35 m (gare de surface) : non retenue.'
+- id: web_archive_wp_v4ra:fr2010_chatelet
+  title: Wikipédia FR « Gare de Châtelet - Les Halles », instantané 2010-04-25
+  url: https://web.archive.org/web/20100425235644id_/http://fr.wikipedia.org/wiki/Gare_de_Ch%C3%A2telet_-_Les_Halles
+  format: HTML
+  license: CC BY-SA 4.0 (contenu Wikipédia archivé)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: c4587ae8210e1302eba8043dea582711f11134c640102b37257014f486d9d3ec
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_wp_v4ra/fr2010_chatelet.html
+  note: Lue, rien de nouveau.
+- id: wikipedia_de:Bahnhof Charles de Gaulle – Étoile
+  title: 'Wikipédia DE : Bahnhof Charles de Gaulle – Étoile'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Charles_de_Gaulle_–_Étoile
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 953c60aa01d2e5d621476b06cda41b24c50c4649ed71e0b062ddd08a7b08ef03
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Charles de Gaulle – Étoile.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_de:Bahnhof La Défense
+  title: 'Wikipédia DE : Bahnhof La Défense'
+  url: https://de.wikipedia.org/wiki/Bahnhof_La_Défense
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 47fa2f58047ffe7fb2216a24eb3b7b59d20341cfc1960cd144737784a40cb868
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof La Défense.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_de:Bahnhof Saint-Germain-en-Laye
+  title: 'Wikipédia DE : Bahnhof Saint-Germain-en-Laye'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Saint-Germain-en-Laye
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 0e2ee2e992637606944afc0bc7d9cab907b24d4b5a3dc815929a05fd543f7aff
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Saint-Germain-en-Laye.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Rampe historique de 35 ‰ seulement.
+- id: wikipedia_de:Bahnhof Val de Fontenay
+  title: 'Wikipédia DE : Bahnhof Val de Fontenay'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Val_de_Fontenay
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: ce0067d14d307b5aac6b2a35de61eae5e4461d4ca397568271995fdfcae75ccd
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Val de Fontenay.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Fait v4_ra_f015 (RER E un étage au-dessus du RER A).
+- id: wikipedia_de:RER A
+  title: 'Wikipédia DE : RER A'
+  url: https://de.wikipedia.org/wiki/RER_A
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: c2e3da08bf64cb15f3d0a7b2c8040bdc368e47ec3cc1c19d238813562c5a250d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/RER A.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_fr:Gare de Saint-Germain-en-Laye
+  title: 'Wikipédia FR : Gare de Saint-Germain-en-Laye'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Saint-Germain-en-Laye
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 2401f71c4ee3121513d97bbef9b451139d9134f7f6e181b60ffda7a3db88ca3a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Saint-Germain-en-Laye.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Ancrage v4_ra_005 (82 m).
+- id: wikipedia_fr:Gare du Vésinet-Centre
+  title: 'Wikipédia FR : Gare du Vésinet-Centre'
+  url: https://fr.wikipedia.org/wiki/Gare_du_Vésinet-Centre
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 4a786c05a1720ad2c1e962daea8d968704d404b0e79405dcad444366c6160641
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare du Vésinet-Centre.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_fr:Gare de Chatou - Croissy
+  title: 'Wikipédia FR : Gare de Chatou - Croissy'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Chatou_-_Croissy
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 269376ae0c1b0a71270fcccb9e1a5fb40969f02e59204929a42fbec5dd1fdeff
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Chatou - Croissy.html
+  note: 'Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). 36 m, gare de surface : non retenue.'
+- id: wikipedia_fr:Gare de Noisy-Champs
+  title: 'Wikipédia FR : Gare de Noisy-Champs'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Noisy-Champs
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a5f4d1dd1122041a5ad6fb6e573e2ff95a4b7c4008ad605ac532b143a02c2cfd
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Noisy-Champs.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_fr:Gare de Bry-sur-Marne
+  title: 'Wikipédia FR : Gare de Bry-sur-Marne'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Bry-sur-Marne
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: c6bd604bb5d76e6e2608eae9f60ab5e2f56bb3b65829421f0327c2fa812d7a4e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Bry-sur-Marne.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_fr:Réseau express régional d'Île-de-France
+  title: 'Wikipédia FR : Réseau express régional d''Île-de-France'
+  url: https://fr.wikipedia.org/wiki/Réseau_express_régional_d'Île-de-France
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 7660f8e120223350148c034ad303d8dda1d8b3d99e5399a3ca66eec34f09634e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Réseau express régional d'Île-de-France.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_en:Saint-Germain-en-Laye station
+  title: 'Wikipédia EN : Saint-Germain-en-Laye station'
+  url: https://en.wikipedia.org/wiki/Saint-Germain-en-Laye_station
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: efa7f0626d4ce449908829f2a2a091067998d8e69aaca3e73e777c36a3c09a48
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/Saint-Germain-en-Laye station.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_en:Le Vésinet–Le Pecq station
+  title: 'Wikipédia EN : Le Vésinet–Le Pecq station'
+  url: https://en.wikipedia.org/wiki/Le_Vésinet–Le_Pecq_station
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 6988f4a70c87865fc8fa2cefe0d03850161620d68246daa785c341814da50b0b
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/Le Vésinet–Le Pecq station.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_en:Le Vésinet–Centre station
+  title: 'Wikipédia EN : Le Vésinet–Centre station'
+  url: https://en.wikipedia.org/wiki/Le_Vésinet–Centre_station
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: e2c2652eb5ede3db91cdcfc3b1bf02955c6f28c9b554075879dcd19c9537bc3e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/Le Vésinet–Centre station.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_en:Noisy–Champs station
+  title: 'Wikipédia EN : Noisy–Champs station'
+  url: https://en.wikipedia.org/wiki/Noisy–Champs_station
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 7fd49b72dbdc2d479f08e4b7c63ead869da5fc83bc30bb011fd2c7d7050204a3
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/Noisy–Champs station.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_en:Gare de Lyon
+  title: 'Wikipédia EN : Gare de Lyon'
+  url: https://en.wikipedia.org/wiki/Gare_de_Lyon
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 710f58a5cb0b240fc2a6e92e2efe5f6ac0effd72039462de8c755631598eed3a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/Gare de Lyon.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien. Déjà en cache avant ce lot (pas de .meta.json).
+- id: wikipedia_es:Estación de Auber
+  title: 'Wikipédia ES : Estación de Auber'
+  url: https://es.wikipedia.org/wiki/Estación_de_Auber
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 0a8ee2d20349bca8b353fef967cf9afd75feb03ff3dc3ca2ed52563f9392a7ef
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/es/Estación de Auber.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_es:Estación de Charles de Gaulle - Étoile
+  title: 'Wikipédia ES : Estación de Charles de Gaulle - Étoile'
+  url: https://es.wikipedia.org/wiki/Estación_de_Charles_de_Gaulle_-_Étoile
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: b9ee034679e94025760cf8db90313e1b48c3c5427c91b737c81742c0d5f59bc9
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/es/Estación de Charles de Gaulle - Étoile.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_nl:RER A
+  title: 'Wikipédia NL : RER A'
+  url: https://nl.wikipedia.org/wiki/RER_A
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 6e6fbeba5a5d90ed272a594665f27956ac75c96f29545510e0f911803b40c23b
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/nl/RER A.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_cs:Auber (stanice RER v Paříži)
+  title: 'Wikipédia CS : Auber (stanice RER v Paříži)'
+  url: https://cs.wikipedia.org/wiki/Auber_(stanice_RER_v_Paříži)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: aea5ccc5dd2e194b3a1dbd89f30767d8d6c726d16839c70a020729af8bf3c400
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/cs/Auber (stanice RER v Paříži).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_cs:Nation (stanice RER v Paříži)
+  title: 'Wikipédia CS : Nation (stanice RER v Paříži)'
+  url: https://cs.wikipedia.org/wiki/Nation_(stanice_RER_v_Paříži)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 175820a590b23b2bba622f652ab5d50acf671145d9a46cc52206e8cbacc8e2c9
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/cs/Nation (stanice RER v Paříži).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_cs:RER A
+  title: 'Wikipédia CS : RER A'
+  url: https://cs.wikipedia.org/wiki/RER_A
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 375321f355ee49f5f68b9803fc185da63445a1575142d954983ad5e4e5242f40
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/cs/RER A.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_it:RER A
+  title: 'Wikipédia IT : RER A'
+  url: https://it.wikipedia.org/wiki/RER_A
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 46905198fcad154ce707eb6a55683d85f8b4e471245d5355c22fb0564297f789
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/it/RER A.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_ja:オベール駅
+  title: 'Wikipédia JA : オベール駅'
+  url: https://ja.wikipedia.org/wiki/オベール駅
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 380272b97b2a5b761296307382239939b7add401337755024deda0e8883e8fa5
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/ja/オベール駅.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_nl:Station Auber
+  title: 'Wikipédia NL : Station Auber'
+  url: https://nl.wikipedia.org/wiki/Station_Auber
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 7a2e9cfec21374f1c91e0273cbb6332cf8757ce79fe98d74ec96ece0dac4177e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/nl/Station Auber.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_ru:Обер (станция RER)
+  title: 'Wikipédia RU : Обер (станция RER)'
+  url: https://ru.wikipedia.org/wiki/Обер_(станция_RER)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f20d69fcf038b0034484f81b1dc460c2002f52a36fea1983b17bc68c7283ef34
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/ru/Обер (станция RER).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, rien.
+- id: wikipedia_fr:Gare de Saint-Maur - Créteil
+  title: 'Wikipédia FR : Gare de Saint-Maur - Créteil'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Saint-Maur_-_Créteil
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 99edc3c37364b2642c34417adc453d710a21d7385d2965fbf2eee384bcb36809
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Saint-Maur - Créteil.html
+  note: 'Non déclarée jusqu''ici. Ancrage v4_ra_004 : citation de l''AVP SGP ligne 15 Sud (quais RER A à 44.40 NGF). Déjà en cache avant ce lot (pas de
+    .meta.json).'
+- id: wikidata:Q2582793
+  title: 'Wikidata : gare de Saint-Germain-en-Laye'
+  url: https://www.wikidata.org/wiki/Special:EntityData/Q2582793.json
+  format: JSON
+  license: CC0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 9be3a4e29f493fd5e903112d13eaf88e1b1ce5af0cf31a995b5d94039fec7b96
+  access: ok
+  access_state: ok
+  file: data/raw/wikidata_entites/Q2582793.json
+  note: 'P2044 = 82 m (même origine que Wikipédia FR), pas de P4511. Gares RER A déjà en cache (Auber, Nation, Étoile, La Défense, Vincennes, Nanterre-Préfecture,
+    Val de Fontenay, Noisy-le-Grand, Fontenay, Nogent, Nanterre-Université, Nanterre-Ville, Rueil) relues : ni P4511 ni P2044.'
+- id: defense92_rer_a_50ans
+  title: Defense-92.fr, « Il y a cinquante ans la RATP mettait la Défense à quatre minutes de l'Étoile » (2020-02-21)
+  url: https://www.defense-92.fr/transports/il-y-a-cinquante-ans-la-ratp-mettait-la-defense-a-quatre-minutes-de-letoile-63804
+  format: HTML
+  license: inconnue (site d'information local)
+  republishable: non
+  date: '2026-12-12'
+  sha256: cd0c0c555af667449ecb31b28fa480b19575ec24f7a5928129e9e058d0bbb27d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/defense92_rer_a_50ans/defense92_63804.html
+  note: 6 faits (gare de La Défense haute de 27 m, puits de 24 m et de 30 m, voûte d'Étoile de 21 m, caissons sous la Seine). Aucune profondeur de quai.
+- id: afgc_gare_cnit_2017
+  title: AFGC, GC'2017, « Le projet de gare RER sous le CNIT à La Défense » (setec tpi)
+  url: https://afgc.asso.fr/app/uploads/2017/04/5-3-Le-projet-de-gare-RER-sous-le-CNIT.pdf
+  format: PDF (diaporama)
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: cbe3a1c981503fa4132945b809524ce3ebc678ecf52409db83b856079c318d71
+  access: ok
+  access_state: ok
+  file: data/raw/docs/afgc_gare_cnit_2017/afgc_5-3_gare_cnit.pdf
+  note: Coupe p. 12 sans cote (fait d'observation). Aucune valeur.
+- id: tunnels_ferroviaires_fiches_v4ra
+  title: 'Inventaire des tunnels ferroviaires de France : fiches RER A 78551.4 à 78551.6, 78481.1, 94033.1 à 94033.3, 94080.1, 94067.1, 94052.1, 94068.1,
+    94068.2, 94017.3, 94015.2, 93051.1, 77337.1, 92050.1'
+  url: https://www.tunnels-ferroviaires.org/fiches/tu<dpt>/<numéro>.pdf
+  format: PDF
+  license: CC BY-NC-ND 4.0 (mention du site)
+  republishable: non
+  date: '2026-12-12'
+  sha256: voir les fichiers .sha256 du dossier
+  access: ok
+  access_state: ok
+  file: data/raw/docs/tunnels_ferroviaires_fiches/
+  note: 17 fiches nouvelles (92062.1 et 75101.1 relues). 5 ancrages (« altitude moyenne » des gares souterraines de Saint-Germain-en-Laye, Vincennes, Fontenay-sous-Bois,
+    Nogent, La Varenne) et 11 faits. Index des départements 77, 78, 93, 94 dans data/raw/docs/tunnels_ferroviaires_index/.
+- id: structurae:gare-auber
+  title: 'Structurae : gare Auber'
+  url: https://structurae.net/fr/ouvrages/gare-auber
+  format: HTML
+  license: inconnue (Structurae)
+  republishable: non
+  date: '2026-12-12'
+  sha256: b5a92bfcbe5940c61fac8675be5ec179bcc915a8cac8c4fbb87bc27db28e8b1a
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/gare-auber.html
+  note: Extrait de Wikipédia, aucune donnée technique hors écartement.
+- id: structurae:gare-charles-de-gaulle-etoile
+  title: 'Structurae : gare Charles de Gaulle - Étoile'
+  url: https://structurae.net/fr/ouvrages/gare-charles-de-gaulle-etoile
+  format: HTML
+  license: inconnue (Structurae)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 73db6452336e7d12525ccf106a26309e5a79b81707d7365dc4e7ad54b4c0e8b5
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/gare-charles-de-gaulle-etoile.html
+  note: Aucune donnée technique.
+- id: structurae:gare-de-la-defense
+  title: 'Structurae : gare de la Défense'
+  url: https://structurae.net/fr/ouvrages/gare-de-la-defense
+  format: HTML
+  license: inconnue (Structurae)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 31b528ea8ca336ae4e7facb4b8078e70bee3ae22f25008566895969de8db62e7
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/gare-de-la-defense.html
+  note: Aucune donnée technique.
+- id: structurae:gare-de-chatelet-les-halles
+  title: 'Structurae : gare de Châtelet - Les Halles'
+  url: https://structurae.net/fr/ouvrages/gare-de-chatelet-les-halles
+  format: HTML
+  license: inconnue (Structurae)
+  republishable: non
+  date: '2026-12-12'
+  sha256: f41619490f033dea42dc7ba3cf040ba1ff99021d50484a4db22cce09fb1769e7
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/gare-de-chatelet-les-halles.html
+  note: Lue, rien.
+- id: structurae:gare-nation
+  title: 'Structurae : URL devinée gare-nation'
+  url: https://structurae.net/fr/ouvrages/gare-nation
+  format: HTML
+  license: inconnue (Structurae)
+  republishable: non
+  date: '2026-12-12'
+  sha256: e346335b362896969882591b879ed6e197c7ed25de9bd62e783ab6df4a639208
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/gare-nation.html
+  note: 'Page générique : ouvrage introuvable sous ce nom.'
+- id: structurae:ligne-a-du-rer
+  title: 'Structurae : URL devinée ligne-a-du-rer'
+  url: https://structurae.net/fr/ouvrages/ligne-a-du-rer
+  format: HTML
+  license: inconnue (Structurae)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 0ea17e98460873c68380ad6e90ac39421ac2d1835edce6d4731d894641acaf14
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/ligne-a-du-rer.html
+  note: 'Page générique : introuvable.'
+- id: structurae:tunnel-du-rer-a-sous-la-seine
+  title: 'Structurae : URL devinée tunnel-du-rer-a-sous-la-seine'
+  url: https://structurae.net/fr/ouvrages/tunnel-du-rer-a-sous-la-seine
+  format: HTML
+  license: inconnue (Structurae)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 70e700690754ce655b777956a51419b547ae59e39a1112c50353db35f2c35746
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/tunnel-du-rer-a-sous-la-seine.html
+  note: 'Page générique : introuvable.'
+- id: avsg_archive_87_1972
+  title: Amis du Vieux Saint-Germain, « Une page d'archive n° 87 » (30 septembre 1972)
+  url: https://amisvieuxsaintgermain.org/wp-content/uploads/2024/01/avsg_une-page-d-archive-n-87_jp.comes_30-9-1972-le-dernier-train-vers-saint-lazare.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 899965ed3cc64dc2d28fbd8847a5fe5f3054243995839a232243cb21328d4f5e
+  access: ok
+  access_state: ok
+  file: data/raw/docs/avsg_archive_87_1972/avsg_87.pdf
+  note: Mentionne la gare entièrement souterraine, sans cote.
+- id: pss_archi_gdl
+  title: 'PSS-archi : gare de Lyon (FR-75056-4457)'
+  url: https://www.pss-archi.eu/immeubles/FR-75056-4457.html
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 8a5a757ee91f4f194589a7c8b5b112a5a089503cd411d033c1843100d16ba95b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pss_archi_gdl/FR-75056-4457.html
+  note: Lue, rien.
+- id: archiveorg_recherche:v4ra
+  title: 'Recherches archive.org (advancedsearch) : trois requêtes sur Auber et le RER'
+  url: https://archive.org/advancedsearch.php?q=%22gare+d%27Auber%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=50&output=json
+  format: JSON
+  license: —
+  republishable: non
+  date: '2026-12-12'
+  sha256: a0e54e3e10e82e24942c0006c5152c4d385be7a18c4fecf4b0ec677bf34f81d5
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_recherche/v4ra_988a86b2.json
+  note: 0 résultat pour les trois requêtes (fichiers v4ra_*.json).
+- id: informesdelaconstruccion_csic_3284
+  title: Informes de la Construcción (CSIC), article 3284
+  url: https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3284/3698/4627
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt illisible pour le module (erreur SSL, chaîne de certificats incomplète) : hôte considéré fermé, non contourné. Contenu inconnu.'
+- id: idfm_sgp_avp_l15s_livret2
+  title: SGP, AVP du maître d'ouvrage ligne 15 Sud, livret 2 (gares de Noisy-Champs à Vitry Centre)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/3575b730-567a-4a70-9b54-1f23c6879d11_160412_AVP_MOA_L15S_CH_4_1_2_a_4_1_9_Livret_2.pdf
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt en 403 : hôte fermé. Selon l''extrait d''un moteur de recherche (non retenu), quais RER A de Noisy-Champs vers +91,40 NGF. Meilleure
+    piste restante pour le RER A à l''est.'
+- id: idfm_sgp_avp_l14n16l17s_livret2
+  title: SGP, AVP lignes 14 Nord, 16, 17 Sud, livret 2, et AVPm livret 2
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/a3baf592-3c9e-476e-9d6b-206b5d100018_170616_AVP_du_maitre_d%27ouvrage_Lignes_14_Nord__16__17_Sud_-_Livret_2-1-194.pdf
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt en 403 : hôte fermé.'
+- id: ratp_fr_v4ra
+  title: 'RATP, « Le renouveau du RER A : Étoile entre dans une nouvelle ère »'
+  url: https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/le-renouveau-du-rer-a-charles-de-gaulle-etoile
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 403 aux automates.
+- id: ipfs_aleph_wpen_2017
+  title: Miroir IPFS 2017 de Wikipédia EN (Auber)
+  url: https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Auber_(Paris_RER).html
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 418. Remplacé par l'instantané Wayback.
+- id: ipfs_ssi_wpen
+  title: Miroir IPFS de Wikipédia EN (ipfs.ssi.eecc.de)
+  url: https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Gare_d'Auber
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt illisible (SSL) : fermé.'
+- id: wiki2_org
+  title: wiki2.org (miroir Wikipédia)
+  url: https://wiki2.org/en/Gare_d%27Auber
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt en 403 : fermé.'
+- id: everything_explained_today
+  title: everything.explained.today (miroir Wikipédia)
+  url: https://everything.explained.today/Auber_station/
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 403.
+- id: kiwix_freedombox
+  title: Kiwix wikipedia_en_all_maxi_2023-10 (kaweah.freedombox.rocks)
+  url: https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Gare_d%27Auber
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 404.
+- id: gallica
+  title: Gallica (BnF)
+  url: https://gallica.bnf.fr/
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt en 403 (statut en cache) : non tenté.'
+- id: persee
+  title: Persée
+  url: https://www.persee.fr/
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt « User-agent: * Disallow: / » : non tenté.'
+- id: cpdp_debatpublic
+  title: CPDP (débats Eole 2010, CDG Express)
+  url: https://cpdp.debatpublic.fr/
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'Statut en cache : délai de connexion dépassé (lot rer) ; non retenté.'
+- id: travaux_1970_1973_auber
+  title: Revue Travaux, articles sur la gare d'Auber (1970-1973, cités par Structurae)
+  url: null
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: Aucune copie en ligne trouvée.
+- id: aftes_1977_gare_de_lyon
+  title: AFTES, journées de Paris 1977, « Construction de la gare souterraine de Paris-Lyon »
+  url: null
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: Référence relevée ; aucune copie en ligne trouvée.
+- id: gerondeau_saga_du_rer
+  title: Gérondeau, La saga du RER (source de la phrase Auber « 30-metre »)
+  url: null
+  format: —
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: Livre, non consulté.

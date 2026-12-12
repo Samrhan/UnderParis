@@ -1,0 +1,200 @@
+[
+ {
+  "id": "clh_3e0e_p12_2",
+  "verdict": "agreement",
+  "rationale": "Texte : « en particulier du fait de sa faible hauteur sous plafond », citation exacte, sous le titre « La gare RER aujourd'hui » : existant justifié. Fait qualitatif, sans valeur, annoncé comme tel.",
+  "proposed_correction": "Remarque : un fait de type « dimension » sans valeur ne peut pas devenir une contrainte ; le type « espace » conviendrait mieux."
+ },
+ {
+  "id": "clh_3e0e_p27_1",
+  "verdict": "agreement",
+  "rationale": "Lecture confirmée à 600 dpi. Repère de niveau (triangle + trait) dans la marge droite de la coupe ; son trait est à l'échelle des autres repères au centimètre près (74,6 px/m à 600 dpi). R0 35.5 coïncide avec la ligne de sol de la place (trait de marche), mot « place » écrit dessous : c'est un niveau de sol fini, pas une dalle ni un plafond. Aucun référentiel écrit (ni NGF ni autre) sur la page ni dans la couche texte des 38 pages. « Existant » n'est écrit nulle part sur cette coupe, que les p. 32-33 titrent « coupe de l'accès projeté ». « Existant » admissible : c'est le sol de la voirie.",
+  "proposed_correction": "Garder la valeur ; écrire « référentiel non écrit, NGF supposé » ; porter le sigma à 0,5 m pour tout usage en altitude absolue (écart de 0,52 m entre R0 35,5 et le relief du projet, 34,98 m place Marguerite-de-Navarre). Les différences entre niveaux gardent 0,1 à 0,2 m."
+ },
+ {
+  "id": "clh_3e0e_p27_2",
+  "verdict": "agreement",
+  "rationale": "Lecture confirmée à 600 dpi. Repère de niveau (triangle + trait) dans la marge droite de la coupe ; son trait est à l'échelle des autres repères au centimètre près (74,6 px/m à 600 dpi). S1 31.1 n'est attaché à aucun élément dessiné : aucune dalle ni aucun trait à 31,1 dans la coupe, qui ne traverse pas le niveau -1. C'est un repère de niveau du Forum reporté en marge. Aucun référentiel écrit (ni NGF ni autre) sur la page ni dans la couche texte des 38 pages. « Existant » n'est écrit nulle part sur cette coupe, que les p. 32-33 titrent « coupe de l'accès projeté ». « Existant » admissible par le nom du niveau seulement.",
+  "proposed_correction": "Garder la valeur ; écrire « référentiel non écrit, NGF supposé » ; porter le sigma à 0,5 m pour tout usage en altitude absolue (écart de 0,52 m entre R0 35,5 et le relief du projet, 34,98 m place Marguerite-de-Navarre). Les différences entre niveaux gardent 0,1 à 0,2 m. Préciser en note « repère en marge, plancher non dessiné »."
+ },
+ {
+  "id": "clh_3e0e_p27_3",
+  "verdict": "agreement",
+  "rationale": "Lecture confirmée à 600 dpi. Repère de niveau (triangle + trait) dans la marge droite de la coupe ; son trait est à l'échelle des autres repères au centimètre près (74,6 px/m à 600 dpi). S2 27.0 n'est attaché à aucun élément dessiné : le trait le plus proche est le dessus du volume du palier, 0,8 m plus bas, et le plafond lumineux encore dessous. Ce n'est donc pas une cote de plafond. Cote répétée p. 26. Aucun référentiel écrit (ni NGF ni autre) sur la page ni dans la couche texte des 38 pages. « Existant » n'est écrit nulle part sur cette coupe, que les p. 32-33 titrent « coupe de l'accès projeté ». « Existant » admissible par le nom du niveau seulement.",
+  "proposed_correction": "Garder la valeur ; écrire « référentiel non écrit, NGF supposé » ; porter le sigma à 0,5 m pour tout usage en altitude absolue (écart de 0,52 m entre R0 35,5 et le relief du projet, 34,98 m place Marguerite-de-Navarre). Les différences entre niveaux gardent 0,1 à 0,2 m. Préciser en note « repère en marge, plancher non dessiné »."
+ },
+ {
+  "id": "clh_3e0e_p27_4",
+  "verdict": "agreement",
+  "rationale": "Lecture confirmée à 600 dpi. Repère de niveau (triangle + trait) dans la marge droite de la coupe ; son trait est à l'échelle des autres repères au centimètre près (74,6 px/m à 600 dpi). S3 21.5 coïncide avec le trait de marche du palier intermédiaire (libellé « palier »), que la p. 32 légende « Niveau Forum -3 » : niveau de plancher. Cote répétée p. 26. Aucun référentiel écrit (ni NGF ni autre) sur la page ni dans la couche texte des 38 pages. « Existant » n'est écrit nulle part sur cette coupe, que les p. 32-33 titrent « coupe de l'accès projeté ». Le niveau -3 du Forum existe ; le palier lui-même est projeté.",
+  "proposed_correction": "Garder la valeur ; écrire « référentiel non écrit, NGF supposé » ; porter le sigma à 0,5 m pour tout usage en altitude absolue (écart de 0,52 m entre R0 35,5 et le relief du projet, 34,98 m place Marguerite-de-Navarre). Les différences entre niveaux gardent 0,1 à 0,2 m."
+ },
+ {
+  "id": "clh_3e0e_p27_5",
+  "verdict": "agreement",
+  "rationale": "Lecture confirmée à 600 dpi. Repère de niveau (triangle + trait) dans la marge droite de la coupe ; son trait est à l'échelle des autres repères au centimètre près (74,6 px/m à 600 dpi). S4 17.6 coïncide avec le trait de marche de la salle (lignes de contrôle dessinées), que la p. 32 légende « Niveau salle d'échanges RER » : niveau de plancher. Cote répétée p. 26. Aucun référentiel écrit (ni NGF ni autre) sur la page ni dans la couche texte des 38 pages. « Existant » n'est écrit nulle part sur cette coupe, que les p. 32-33 titrent « coupe de l'accès projeté ». « Existant » justifié : sol de la salle existante, que le projet ne déplace pas.",
+  "proposed_correction": "Garder la valeur ; écrire « référentiel non écrit, NGF supposé » ; porter le sigma à 0,5 m pour tout usage en altitude absolue (écart de 0,52 m entre R0 35,5 et le relief du projet, 34,98 m place Marguerite-de-Navarre). Les différences entre niveaux gardent 0,1 à 0,2 m."
+ },
+ {
+  "id": "clh_3e0e_p27_6",
+  "verdict": "disagreement",
+  "rationale": "Valeur absente du document : 17,9 = 35,5 − 17,6, calculée par le lecteur. La citation ne porte qu'un des deux opérandes. L'étiquette « cote_sur_plan » est fausse pour une valeur calculée, et elle ferait survivre ce fait à un second rejet. L'arithmétique est juste et le fait est honnêtement nommé « déduit ».",
+  "proposed_correction": "Retirer du fichier de faits ; calculer cette différence à l'intégration à partir de p27_1, p27_4 et p27_5, sinon la même information est comptée deux fois dans l'ajustement."
+ },
+ {
+  "id": "clh_3e0e_p27_7",
+  "verdict": "disagreement",
+  "rationale": "Valeur absente du document : 14,0 = 35,5 − 21,5, calculée par le lecteur. La citation ne porte qu'un des deux opérandes. L'étiquette « cote_sur_plan » est fausse pour une valeur calculée, et elle ferait survivre ce fait à un second rejet. L'arithmétique est juste et le fait est honnêtement nommé « déduit ».",
+  "proposed_correction": "Retirer du fichier de faits ; calculer cette différence à l'intégration à partir de p27_1, p27_4 et p27_5, sinon la même information est comptée deux fois dans l'ajustement."
+ },
+ {
+  "id": "clh_3e0e_p27_8",
+  "verdict": "disagreement",
+  "rationale": "Valeur absente du document : 3,9 = 21,5 − 17,6, calculée par le lecteur. La citation ne porte qu'un des deux opérandes. L'étiquette « cote_sur_plan » est fausse pour une valeur calculée, et elle ferait survivre ce fait à un second rejet. L'arithmétique est juste et le fait est honnêtement nommé « déduit ».",
+  "proposed_correction": "Retirer du fichier de faits ; calculer cette différence à l'intégration à partir de p27_1, p27_4 et p27_5, sinon la même information est comptée deux fois dans l'ajustement."
+ },
+ {
+  "id": "clh_3e0e_p27_9",
+  "verdict": "agreement",
+  "rationale": "« +9m » relu sous le repère « 44.5 », au sommet de l'émergence ; 44,5 − 35,5 = 9,0 cohérent, et le repère est à l'échelle. Projeté justifié ; sigma 1,4 = 0,5 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p5_3",
+  "verdict": "agreement",
+  "rationale": "Texte : « Prolongement des accès existants Berger et Rambuteau du niveau -3 au niveau -4 salle d'échanges ». Citation exacte (12 mots), étiquette texte juste, éclatement du libellé groupé conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p5_4",
+  "verdict": "agreement",
+  "rationale": "Texte : « au niveau -4 salle d'échanges » ; recoupé par la coupe de la p. 10.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p8_7",
+  "verdict": "agreement",
+  "rationale": "Texte : « depuis 1900 – ouverture de la station Châtelet de la ligne 1 ». Citation exacte.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p9_1",
+  "verdict": "agreement",
+  "rationale": "Ellipse pointillée « Pôle Halles » relue : pictogrammes RER A B D, plan de la salle d'échanges, pastille M 4 à l'ouest.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p9_2",
+  "verdict": "agreement",
+  "rationale": "Ellipse « Pôle Rivoli » relue : pastilles M 4, M 14 et M 1.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p9_5",
+  "verdict": "agreement",
+  "rationale": "Libellé « trottoir roulant Châtelet » (image, sur trois lignes) ; bande brune du pôle Rivoli vers le pôle Châtelet (M 11, M 7).",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p10_7",
+  "verdict": "agreement",
+  "rationale": "Pastille violette « Porte Rambuteau » au nord du Forum ; légende exacte (12 mots).",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p10_8",
+  "verdict": "agreement",
+  "rationale": "Pastille verte « Rue Rambuteau », seule de sa couleur ; légende exacte.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p10_9",
+  "verdict": "agreement",
+  "rationale": "Pictogramme fauteuil « Ascenseur Rue de la Ferronnerie » ; légende exacte.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p10_11",
+  "verdict": "agreement",
+  "rationale": "Texte : « 2 accès principaux à la gare depuis le niveau -3 des espaces souterrains du Forum », puis les deux accès nommés.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p10_15",
+  "verdict": "agreement",
+  "rationale": "Coupe schématique relue : bande verte inférieure numérotée « -5 » et libellée « quais RER ».",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p20_2",
+  "verdict": "agreement",
+  "rationale": "Schéma « Projet Diagnostic 2 Berger et Anziutti » relu : six zones jaunes, bande grise latérale, traits pointillés à doubles flèches, rangées de 8, 8 et 7 édicules. Comptages confirmés.",
+  "proposed_correction": "Réserve : la page n'a pas de légende ; « lignes de contrôle » et le nom des zones viennent des p. 30 et 35 (confiance 0,5 adaptée)."
+ },
+ {
+  "id": "clh_3e0e_p32_3",
+  "verdict": "agreement",
+  "rationale": "Texte : « 2 escaliers mécaniques par sens ». sigma 0,7 = 0,5 + 10 %.",
+  "proposed_correction": "Réserve déjà notée par le lecteur : le texte ne dit pas à quelle volée le compte s'applique."
+ },
+ {
+  "id": "clh_3e0e_p33_2",
+  "verdict": "agreement",
+  "rationale": "Étiquette « Mail Marguerite de Navarre » relue ; allée gris-bleu entre le palier jaune et la « Place Basse », seuil hachuré, pointillés rouges vers « Sortie » et vers le pictogramme RER.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p30_1",
+  "verdict": "agreement",
+  "rationale": "Étiquette « Création de l'accès Rambuteau » fléchée vers la petite zone jaune en haut à gauche de la salle.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p30_3",
+  "verdict": "agreement",
+  "rationale": "Étiquette « Reconfiguration de l'accès Place Carrée » fléchée vers la zone jaune en bas à gauche, près du cartouche « Les Halles » et de la pastille 4.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p30_7",
+  "verdict": "agreement",
+  "rationale": "Étiquette « Réorganisation de la zone de correspondance vers Châtelet » fléchée vers la grande zone jaune à droite, bordée de deux lignes de contrôle.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p34_1",
+  "verdict": "agreement",
+  "rationale": "Texte : « Par accès : - 2 escaliers mécaniques », sous le titre « Accès Berger et Rambuteau ». sigma 0,7 = 0,5 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p35_3",
+  "verdict": "agreement",
+  "rationale": "Texte : « Réaménagement de l'accès Place Carrée ». Citation exacte.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p35_6",
+  "verdict": "agreement",
+  "rationale": "Plan titré « EXISTANT » : flèche « Accès Place Carrée » vers l'angle bas-gauche de la salle. Existant justifié par le cartouche.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_3e0e_p36_2",
+  "verdict": "agreement",
+  "rationale": "Plan « Accessibilité PMR » : pictogramme fauteuil et symbole bleu à deux cases à l'« Accès Lescot », départ du cheminement bleu.",
+  "proposed_correction": "Réserve : la nature « ascenseur » vient de la phrase de légende et du pictogramme, pas de l'étiquette citée."
+ },
+ {
+  "id": "clh_3e0e_p36_7",
+  "verdict": "agreement",
+  "rationale": "Pictogramme fauteuil avec pastille D contre la paroi droite de la salle ; les trois cheminements y aboutissent. Phrase de légende exacte (12 mots).",
+  "proposed_correction": "Réserve : « troisième rangée » n'est exact qu'en comptant la paroi haute comme première rangée ; le numéro de quai reste une déduction, à juste titre absente des entités."
+ },
+ {
+  "id": "clh_3e0e_p36_8",
+  "verdict": "agreement",
+  "rationale": "Pictogramme fauteuil avec pastilles A et B dans la zone de correspondance, en bas à droite ; les trois cheminements y aboutissent.",
+  "proposed_correction": "Même réserve sur le numéro de quai."
+ }
+]

@@ -1,0 +1,171 @@
+{
+ "file": "data/interim/relief/mnt.tif",
+ "sha256": "10723df4f7b73847a03d1ed0e3b802d735bebc8836c3e494316b0b4245b2ac30",
+ "crs": "EPSG:2154",
+ "step_m": 10,
+ "raw_step_m": 5,
+ "footprint_l93": [
+  638900,
+  6848900,
+  668600,
+  6873700
+ ],
+ "footprint_geo": [
+  2.17,
+  48.74,
+  2.57,
+  48.96
+ ],
+ "width_px": 2970,
+ "height_px": 2480,
+ "z_min": 18.64,
+ "z_max": 183.56,
+ "z_min_xy": [
+  661045.0,
+  6859005.0
+ ],
+ "z_max_xy": [
+  639815.0,
+  6853635.0
+ ],
+ "z_mean": 65.49,
+ "z_median": 52.7,
+ "nan_px": 0,
+ "nan_px_paris": 0,
+ "raw_z_min": 11.22,
+ "raw_z_max": 183.68,
+ "raw_anomalies_px": {
+  "nodata_-99999": 0,
+  "non_finished": 0,
+  "outside_range": 0,
+  "tiles": {}
+ },
+ "isolated_cells_median_deviation_3x3": {
+  "plus_of_3_m": 2201,
+  "plus_of_5_m": 179,
+  "plus_of_10_m": 3,
+  "ten_plus_strong": [
+   {
+    "x": 661045.0,
+    "y": 6859005.0,
+    "z": 18.64,
+    "deviation_m": 18.34
+   },
+   {
+    "x": 650555.0,
+    "y": 6858475.0,
+    "z": 52.48,
+    "deviation_m": 11.05
+   },
+   {
+    "x": 661395.0,
+    "y": 6872455.0,
+    "z": 46.83,
+    "deviation_m": 10.72
+   },
+   {
+    "x": 661395.0,
+    "y": 6872465.0,
+    "z": 47.75,
+    "deviation_m": 9.34
+   },
+   {
+    "x": 654965.0,
+    "y": 6866105.0,
+    "z": 42.19,
+    "deviation_m": 8.89
+   },
+   {
+    "x": 651285.0,
+    "y": 6858805.0,
+    "z": 65.22,
+    "deviation_m": 8.86
+   },
+   {
+    "x": 661395.0,
+    "y": 6872445.0,
+    "z": 46.55,
+    "deviation_m": 8.55
+   },
+   {
+    "x": 664715.0,
+    "y": 6857325.0,
+    "z": 60.83,
+    "deviation_m": 8.47
+   },
+   {
+    "x": 651485.0,
+    "y": 6858155.0,
+    "z": 52.59,
+    "deviation_m": 8.19
+   },
+   {
+    "x": 654755.0,
+    "y": 6864735.0,
+    "z": 88.34,
+    "deviation_m": 8.09
+   }
+  ]
+ },
+ "check_api_altimetry": {
+  "points": 200,
+  "points_compared": 200,
+  "mean_deviation_m": 0.08,
+  "deviation_median_abs_m": 0.164,
+  "emq_m": 0.746,
+  "p90_abs_m": 0.93,
+  "max_abs_m": 3.258,
+  "part_under_1m": 0.91
+ },
+ "source_by_code": {
+  "1": {
+   "part_footprint": 0.8289,
+   "origin": "Laser topo et laser topo/bathy",
+   "resolution": "1 m",
+   "precision": "Emq < 30 cm"
+  },
+  "2": {
+   "part_footprint": 0.0,
+   "origin": "Laser topo, laser bathy et sondeur multifaisceaux",
+   "resolution": "5 m",
+   "precision": "Emq < 50 cm"
+  },
+  "4": {
+   "part_footprint": 0.1253,
+   "origin": "Corrélation d’images d’hiver",
+   "resolution": "1 m",
+   "precision": "Emq < 70 cm"
+  },
+  "8": {
+   "part_footprint": 0.0458,
+   "origin": "BD ALTI®",
+   "resolution": "25 m",
+   "precision": "2 m < Emq < 8 m"
+  }
+ },
+ "source_by_code_bbox_paris": {
+  "1": 0.9442,
+  "4": 0.0545,
+  "8": 0.0013
+ },
+ "raw": {
+  "folder": "data/raw/ign_alti",
+  "files": [
+   "controle_api_altimetrie_200pts.json",
+   "rgealti_mnt_wms_5m_638900_6848900_648900_6858900.tif",
+   "rgealti_mnt_wms_5m_638900_6858900_648900_6868900.tif",
+   "rgealti_mnt_wms_5m_638900_6868900_648900_6873700.tif",
+   "rgealti_mnt_wms_5m_648900_6848900_658900_6858900.tif",
+   "rgealti_mnt_wms_5m_648900_6858900_658900_6868900.tif",
+   "rgealti_mnt_wms_5m_648900_6868900_658900_6873700.tif",
+   "rgealti_mnt_wms_5m_658900_6848900_668600_6858900.tif",
+   "rgealti_mnt_wms_5m_658900_6858900_668600_6868900.tif",
+   "rgealti_mnt_wms_5m_658900_6868900_668600_6873700.tif",
+   "rgealti_source_fra_638900_6848900_668600_6873700.geojson"
+  ],
+  "sha256sums": "data/raw/ign_alti/SHA256SUMS",
+  "batch_sha256": "17f5d21f1a345e33d036a2dc40a43d41143b4705f0cafc2f59914ed7b82abfcd"
+ },
+ "date_download": "2026-12-11",
+ "size_bytes": 8025480
+}

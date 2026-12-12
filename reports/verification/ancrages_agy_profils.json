@@ -1,0 +1,73 @@
+[
+ {
+  "id": "agy_pr_001",
+  "verdict": "agreement",
+  "rationale": "Seconde passe : le code mesure désormais le trait fin du rail ; la valeur du lot passe à 26.58. Ma remesure indépendante donne 27.06, soit un écart restant de -0.48 m (moins de 1 m) : accord. Le biais de −0,5 m du premier passage a disparu. Détail de la première passe : Vue 286, rangée 1, axe de « ST PAUL » x=1655 (400 dpi). Sol y=851,5 ; trait épais haut 874-897 ; trait fin tireté (rail) y=1029,5 ; trait épais bas 1042-1063 ; plan de comparaison 10,00 y=1431. Échelle retenue 0,042 m/px. Rail par le plan de comparaison : 26,86 ; rail calé sur le sol IGN 34,74 : 27,26 ; moyenne 27,06. Écart +0,90 m avec 26,16 : accord à la limite. Le lot est biaisé vers le bas (voir agy_pr_*)."
+ },
+ {
+  "id": "agy_pr_002",
+  "verdict": "agreement",
+  "rationale": "Seconde passe : le code mesure désormais le trait fin du rail ; la valeur du lot passe à 26.90. Ma remesure indépendante donne 27.06, soit un écart restant de -0.16 m (moins de 1 m) : accord. Le biais de −0,5 m du premier passage a disparu. Détail de la première passe : Vue 286, rangée 2, axe de « RUE MARBEUF » x=1185 (Franklin D. Roosevelt M1). Sol y=1993,5 ; rail tireté y=2187 ; dessous du trait bas y=2221 ; plan de comparaison y=2595. Rail : 27,14 par le plan, 26,98 par le sol ; retenu 27,06. Écart +0,55 m."
+ },
+ {
+  "id": "agy_pr_003",
+  "verdict": "agreement",
+  "rationale": "Seconde passe : le code mesure désormais le trait fin du rail ; la valeur du lot passe à 38.43. Ma remesure indépendante donne 38.79, soit un écart restant de -0.36 m (moins de 1 m) : accord. Le biais de −0,5 m du premier passage a disparu. Détail de la première passe : Vue 286, rangée 2, axe de « AVENUE DE L'ALMA » x=1760,5 (George V M1). Sol y=1704,5 ; rail tireté y=1909,5 ; dessous du trait bas y=1944. Rail : 38,79 par le plan comme par le sol. Écart +0,80 m."
+ },
+ {
+  "id": "agy_pr_004",
+  "verdict": "agreement",
+  "rationale": "Seconde passe : le code mesure désormais le trait fin du rail ; la valeur du lot passe à 49.61. Ma remesure indépendante donne 49.38, soit un écart restant de +0.23 m (moins de 1 m) : accord. Le biais de −0,5 m du premier passage a disparu. Détail de la première passe : Vue 286, rangée 3 (plan de comparaison hors page), axe de Kléber x≈899 (M6, ancien embranchement Étoile-Trocadéro). Sol y=2906,75 ; rail tireté y=3107,75 : 201 px, soit 8,44 m sous le sol IGN 57,82, rail 49,38. Écart +0,28 m."
+ },
+ {
+  "id": "agy_pr_005",
+  "verdict": "agreement",
+  "rationale": "Seconde passe : le code mesure désormais le trait fin du rail ; la valeur du lot passe à 51.85. Ma remesure indépendante donne 51.80, soit un écart restant de +0.05 m (moins de 1 m) : accord. Le biais de −0,5 m du premier passage a disparu. Détail de la première passe : Vue 286, rangée 3, axe de Boissière x≈1408 (M6). Sol y=2874,5 ; rail y=3054 : 7,54 m sous 59,34, rail 51,80. Écart +0,44 m."
+ },
+ {
+  "id": "agy_pr_006",
+  "verdict": "agreement",
+  "rationale": "Seconde passe : le code mesure désormais le trait fin du rail ; la valeur du lot passe à 52.19. Ma remesure indépendante donne 52.17, soit un écart restant de +0.02 m (moins de 1 m) : accord. Le biais de −0,5 m du premier passage a disparu. Détail de la première passe : Vue 286, rangée 3, axe de Trocadéro x≈1877,5 (M6). Sol y=2855,5 ; rail y=3045,5 : 7,98 m sous 60,15, rail 52,17. Écart +0,41 m. Contrôle d'échelle : la dénivelée de sol dessinée entre Boissière et Trocadéro (19 px, 0,80 m) égale la dénivelée IGN (0,82 m)."
+ },
+ {
+  "id": "agy_pr_007",
+  "verdict": "agreement",
+  "rationale": "Seconde passe : le code mesure désormais le trait fin du rail ; la valeur du lot passe à 54.18. Ma remesure indépendante donne 53.94, soit un écart restant de +0.24 m (moins de 1 m) : accord. Le biais de −0,5 m du premier passage a disparu. Détail de la première passe : Vue 306 (pl. XIV, hauteurs au 1/750), axe de Place Blanche x≈1053 (M2). Sol y=422 ; trait fin du rail y=572,5 ; trait épais bas 585-603. Échelle calée sur les sols de Blanche et d'Anvers : 0,0498 m/px (1/750 nominal : 0,0476). Rail 61,43 − 7,49 = 53,94 (53,5 à 54,3 selon l'échelle). Écart +0,24 m. Ce résultat ne dépend pas du niveau de référence 21,28."
+ },
+ {
+  "id": "agy_pr_008",
+  "verdict": "agreement",
+  "rationale": "Seconde passe : le code mesure désormais le trait fin du rail ; la valeur du lot passe à 56.71. Ma remesure indépendante donne 56.71, soit un écart restant de +0.00 m (moins de 1 m) : accord. Le biais de −0,5 m du premier passage a disparu. Détail de la première passe : Vue 306, Place Pigalle (axe x≈1482, entre les traits 1469 et 1496). Sol y=370,5 ; rail y=521 : 150,5 px, soit 7,49 m ; rail 56,71 (56,3 à 57,0). Écart +0,46 m."
+ },
+ {
+  "id": "agy_pr_009",
+  "verdict": "agreement",
+  "rationale": "Seconde passe : le code mesure désormais le trait fin du rail ; la valeur du lot passe à 60.33. Ma remesure indépendante donne 60.15, soit un écart restant de +0.18 m (moins de 1 m) : accord. Le biais de −0,5 m du premier passage a disparu. Détail de la première passe : Vue 306, Pl. d'Anvers (axe x≈1950). Sol y=301,5 ; rail y=447,5 : 146 px, soit 7,27 m ; rail 60,15 (59,8 à 60,5). Écart +0,44 m."
+ },
+ {
+  "id": "agy_pr_010",
+  "verdict": "agreement",
+  "rationale": "Vue 286, rangée 1, pan gauche, axe de « PORTE DE VINCEN[NES] » x=614 (traits 612-617), repère « Origine du 1er lot 0k091m80 ». Sol dessiné y=427,5 (x=595 : 424-430 ; x=634 : 425-431) ; trait fin du rail y=606,5 (605-608) ; trait épais bas 619-641. Profondeur 179 px × 0,042 = 7,52 m, rail = 51,1 − 7,52 = 43,6. Lot 43,64 : écart +0,04 m. Correspondance avec les quais actuels (data/raw/wikipedia/fr/Porte de Vincennes (métro de Paris).html) : en 1900, deux demi-stations sur la boucle (arrivée au sud, départ au nord). En 1934, la boucle est supprimée ; les quais sont allongés sous un plafond qui prolonge la voûte d'origine, et une des deux voies de chaque demi-station est abandonnée. Les quais actuels sont donc les quais de 1900, sur les mêmes voies : la cote de rail reste valable. Sigma 1,0 acceptable (station unique, échelle reprise des autres rangées)."
+ },
+ {
+  "id": "agy_pr_011",
+  "verdict": "agreement",
+  "rationale": "Vue 286, rangée 2, pan gauche, axe de « HOTEL DE VILLE » x≈693 (traits 689-697). Sol y=2039,25 (x=671 : 2036-2042 ; x=716 : 2036-2043) ; trait fin du rail y=2193,75 ; trait épais bas 2208-2228. Profondeur 154,5 px × 0,042 = 6,49 m, rail = 34,42 − 6,49 = 27,93. Lot 27,99 : écart +0,06 m. Cohérent avec un rail entre 27 et 29 sous Rivoli et avec Châtelet à 28,65."
+ },
+ {
+  "id": "agy_pr_012",
+  "verdict": "agreement",
+  "rationale": "Vue 306, rangée 2, axe de « RUE DE BELLEVILLE » x≈963. Sol dessiné en forte pente à l'axe (y=1874 à x=944, 1891,5 à x=983 ; 1882,5 retenu) ; rail en tireté y=2056 ; trait épais bas 2068-2084. Échelle 0,0498 m/px. Deux lectures possibles. (1) Profondeur sous le sol de la station : 8,64 m, rail 46,06. (2) Niveau commun ajusté sur les deux sols (54,75 à y=1907,6) : rail 47,36. Je retiens la lecture (2) : la lecture (1) ferait monter le rail de 1,3 m de Belleville à Couronnes, alors que le dessin le fait descendre de 26,5 px (1,32 m). Écart des sols de ±1,3 m expliqué par la pente du sol dessiné (environ 2,4 % à l'axe) : un décalage de 50 m entre l'axe de 1900 et le point OSM suffit. Lot 47,48 : écart +0,12 m avec ma lecture (2). Attribution sûre : nom lisible, ordre Belleville puis Couronnes vers Nation, quais de la ligne 2 inchangés. Sigma honnête : 1,5 m.",
+  "correction": {
+   "sigma": 1.5
+  }
+ },
+ {
+  "id": "agy_pr_013",
+  "verdict": "agreement",
+  "rationale": "Vue 306, rangée 2, axe de « RUE DES COURONNES » x≈1440. Sol y=1932,75 (1939 à x=1417, 1926,5 à x=1457) ; rail en tireté y=2082,5 ; trait épais bas 2094-2110. Lecture (2), niveau commun : rail 46,04. Lecture (1), profondeur propre de 7,46 m : rail 47,34, rejetée car elle contredit la pente du rail dessiné. Lot 46,19 : écart +0,15 m. Attribution sûre. Sigma honnête : 1,5 m (résidu de calage 1,23 m, échelle ±5 %, position de l'axe).",
+  "correction": {
+   "sigma": 1.5
+  }
+ }
+]

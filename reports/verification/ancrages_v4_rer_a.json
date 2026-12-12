@@ -1,0 +1,75 @@
+[
+  {
+    "id": "v4_ra_001",
+    "verdict": "agreement",
+    "rationale": "Relu (instantané Wayback 20210708 de Wikipédia EN « Gare d'Auber », section Engineering) : « it was necessary to excavate a cavity 40-metre wide, 20-metre high and 250-metre long—this 30-metre underneath the busy city centre », appel [1]:33 = Gérondeau, La Saga du RER (2003). Citation exacte (sha256 conforme). Objet : la phrase situe la cavité excavée (halle des trains + salle des billets superposée, 20 m de haut) ; « 30 m sous le centre » se lit le plus naturellement comme le fond de fouille (radier), le haut de la cavité étant alors vers 10 m. Si c'était la clé, le fond serait à 50 m, ce qui est exclu. Objet « inconnu » (traité comme quai, rail = 34,16 − 30 − 1,1 = 3,1 NGF) et lecture « radier » (rail ≈ 4,9) diffèrent de 1,8 m : sigma 5 m honnête, il couvre aussi l'arrondi et le repère (rue). Modèle actuel RER A à Auber : 7,41 NGF (26,8 m sous le sol 34,16, niveau_converti, sigma 7,7) : l'ancrage abaissera le rail de 2,5 à 4,5 m. Nom de source trompeur (« _2016 » pour un instantané de 2021), sans effet.",
+    "value_reread": 30,
+    "source_consulted": "data/raw/docs/web_archive_wpen_auber_2016/Gare_d_Auber_2016.html (+ .meta.json)"
+  },
+  {
+    "id": "v4_ra_002",
+    "verdict": "agreement",
+    "rationale": "Relu (instantané Wayback 20160330 de Wikipédia FR « Gare de Nation », section La gare ; fichier nommé fr_nation_2012.html, date réelle dans le .meta.json) : « Elle se situe à 25 m de profondeur, sous la place de la Nation. » Phrase sans référence. Objet non dit (« la gare ») : « inconnu » correct, sigma 2,5 m acceptable (le pipeline porte inconnu à 2 m minimum et ajoute le sigma du sol). Recoupe v4_ra_003 : 26 m rue → quais (même repère de fait, la place/rue ; objet probablement le niveau des quais) ; traitées toutes deux en quai, elles donnent un rail à 25,8 et 24,9 NGF, écart 0,9 m. Indépendance non prouvée (Wikipédia 2016 non sourcée, article HAL 2020) mais pas de signe de copie. Modèle actuel : 21,11 NGF (30,9 m sous la place) : 4 m trop bas.",
+    "value_reread": 25,
+    "source_consulted": "data/raw/docs/web_archive_wp_v4ra/fr_nation_2012.html"
+  },
+  {
+    "id": "v4_ra_003",
+    "verdict": "agreement",
+    "rationale": "Relu (PDF HAL halshs-02557524, page 11 du PDF, § 14) : « Il y a aussi 26 mètres de dénivelé à franchir entre la rue et les quais. » Citation exacte. Objet quai et repère rue dits : étiquettes justes. Sigma 1 m honnête pour un nombre rond d'article d'architecture (le sigma du sol s'ajoute dans le pipeline). Rail ≈ 52,0 − 26 − 1,1 = 24,9 NGF. republiable non : correct (licence non indiquée).",
+    "value_reread": 26,
+    "source_consulted": "data/raw/docs/hal_craup_3334_rer_a/craup-3334.pdf p. 11"
+  },
+  {
+    "id": "v4_ra_004",
+    "verdict": "agreement",
+    "rationale": "Relu (Wikipédia FR « Gare de Saint-Maur - Créteil », infobox, note 1) : « […] le RER A dont ses quais se situent à 44.40NGF, soit + 5m80 par rapport au niveau RDC. », référencée « AVANT-PROJET DU MAITRE D'OUVRAGE Livret 2 : Chapitres 4.1.2 à 4.1.9 – Gares de Noisy-Champs à Vitry Centre, p.64 » (document SGP ligne 15 Sud, 2015, sur iledefrance-mobilites.fr). Document officiel cité avec page ; objet : quais (niveau de quai) ; repère NGF. Seconde main : l'original n'a pas été relu (hôte fermé aux automates selon le chasseur ; non retenté). Recoupement interne fort : 44,40 − 5,80 = 38,60 contre sol IGN 38,50. Ajout récent à Wikipédia (« consulté le 30 novembre 2026 ») : à surveiller. Sigma 0,3 trop serré pour une seconde main non relue : porté à 0,5. Rail = 44,40 − 1,10 = 43,3 NGF ; le modèle (40,5, voie au sol MNT, classe surface) est 2,8 m trop bas : la gare est sur remblai/ouvrage, à reclasser.",
+    "value_reread": 44.4,
+    "source_consulted": "data/raw/wikipedia/fr/Gare de Saint-Maur - Créteil.html",
+    "correction": {
+      "sigma": 0.5
+    }
+  },
+  {
+    "id": "v4_ra_005",
+    "verdict": "invérifiable",
+    "rationale": "Lecture exacte (Wikipédia FR « Gare de Saint-Germain-en-Laye », Situation ferroviaire : « Établie à 82 mètres d'altitude, la gare en impasse et souterraine … PK 20,477 … [2] »), objet non dit. Gare absente de rail_stations.parquet (station_id nul) : ne peut ancrer aucune station du modèle. À garder en fait.",
+    "value_reread": 82,
+    "source_consulted": "data/raw/wikipedia/fr/Gare de Saint-Germain-en-Laye.html ; rail_stations.parquet"
+  },
+  {
+    "id": "v4_ra_006",
+    "verdict": "invérifiable",
+    "rationale": "Lecture exacte (fiche 78551.6 « Galerie de la Gare », p. 1 : « Altitude moyenne : 78 m » ; faux tunnel de 400 m = gare souterraine). Hors modèle (pas de station_id) et « altitude moyenne » d'inventaire d'amateurs sans objet dit (voir v4_ra_007 à 010). Fait, pas ancrage.",
+    "value_reread": 78,
+    "source_consulted": "data/raw/docs/tunnels_ferroviaires_fiches/78551.6.pdf"
+  },
+  {
+    "id": "v4_ra_007",
+    "verdict": "disagreement",
+    "rationale": "Lecture exacte (fiche 94080.1 « Galerie de Vincennes », p. 1 : « Altitude moyenne : 43 m » ; faux tunnel anti-bruit + gare souterraine). Objet non dit. Jugé sur pièces : la ligne est en tranchée ouverte des deux côtés de la gare ; le MNT IGN au droit des voies y donne le fond de tranchée vers 45,4-46,0 NGF à 450-600 m à l'ouest (43,1 à 900 m, la ligne descend vers Nation) et 47,5-48,5 à 600-900 m à l'est ; MNT aux coordonnées des têtes de la fiche : 51,7 et 52,7. Le rail en gare est donc vers 46-48. 43 m n'est ni le sol (54,2) ni le rail ; traité en quai par le pipeline (objet inconnu), il donnerait un rail à 41,9, 4 à 6 m sous le fond de tranchée voisin. Cohérent avec le lot rer (inventaire en désaccord de ~10 m avec Wikipédia à Austerlitz, valeurs gardées en faits, confiance 0,3) : à garder en fait, pas en ancrage.",
+    "value_reread": 43,
+    "source_consulted": "data/raw/docs/tunnels_ferroviaires_fiches/94080.1.pdf ; data/interim/relief/mnt.tif ; z_rail.parquet (sol des nœuds en tranchée)"
+  },
+  {
+    "id": "v4_ra_008",
+    "verdict": "invérifiable",
+    "rationale": "Lecture exacte (fiche 94033.3 « Galerie de Fontenay Gare », p. 1 : « Altitude moyenne : 55 m » ; dessous du bâtiment de la gare et d'un parking). Objet non dit. Sur pièces : compatible avec le fond de la tranchée ouverte voisine (MNT au droit des voies 55,6-56,1 à 0-150 m ; modèle 56,4), pas avec le sol (61,3). Mais la concordance ne dit pas l'objet, et l'inventaire s'est trompé de 5 m à Nogent et de 3-5 m à Vincennes (même lot) : rien ne permet de savoir quand il dit le rail. Le MNT de la tranchée ouverte est une meilleure donnée. Fait (confiance 0,3, comme au lot rer), pas ancrage.",
+    "value_reread": 55,
+    "source_consulted": "data/raw/docs/tunnels_ferroviaires_fiches/94033.3.pdf ; mnt.tif ; z_rail.parquet"
+  },
+  {
+    "id": "v4_ra_009",
+    "verdict": "disagreement",
+    "rationale": "Lecture exacte (fiche 94052.1 « Galerie de Nogent », p. 1 : « Altitude moyenne : 53 m » ; dessous du bâtiment de la gare). Objet non dit. Sur pièces : tranchée ouverte au nord (150-450 m) et au sud (300-600 m) de la gare, MNT au droit des voies 58,1 au nord, 56,6-54,5 au sud (la ligne descend vers la Marne) ; têtes de la fiche : MNT 58,0 et 57,4. Rail en gare vers 57-58. 53 m est 4-5 m trop bas (rail 51,9 si traité en quai, 6 m d'erreur), et n'est pas non plus le sol (63,6). Valeur contredite : pas un ancrage.",
+    "value_reread": 53,
+    "source_consulted": "data/raw/docs/tunnels_ferroviaires_fiches/94052.1.pdf ; mnt.tif ; z_rail.parquet"
+  },
+  {
+    "id": "v4_ra_010",
+    "verdict": "invérifiable",
+    "rationale": "Lecture exacte (fiche 94068.2 « Galerie de la Varenne Saint Hilaire », p. 1 : « Altitude moyenne : 41 m » ; dessous du bâtiment et d'un parking, voies au niveau du terrain). Sur pièces : voies de plain-pied des deux côtés (MNT au droit des voies 40,0-41,2, modèle 40,7 « cite ») et sol 41,4 : la valeur coïncide à la fois avec le sol et avec le rail, elle ne peut donc pas dire lequel. N'apporte rien au MNT déjà utilisé (sigma 0,5). Fait, pas ancrage.",
+    "value_reread": 41,
+    "source_consulted": "data/raw/docs/tunnels_ferroviaires_fiches/94068.2.pdf ; mnt.tif ; z_rail.parquet"
+  }
+]

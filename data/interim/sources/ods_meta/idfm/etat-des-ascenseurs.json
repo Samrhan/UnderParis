@@ -1,0 +1,105 @@
+{
+ "portal": "idfm",
+ "dataset": "etat-des-ascenseurs",
+ "title": "État des ascenseurs",
+ "license": "Licence Mobilité",
+ "modified": "2026-12-11T23:15:07+00:00",
+ "data_processed": "2026-12-11T23:15:07+00:00",
+ "num_records": 998,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Accessibilité"
+ ],
+ "keywords": [
+  "Ascenseurs",
+  "Chercheur ou journaliste",
+  "Plateforme numérique"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "zdcid",
+   "caption": "ZdcId",
+   "type": "text",
+   "description": "Identifiant de la zone de correspondance "
+  },
+  {
+   "display_name": "zdcxepsg2154",
+   "caption": "ZdCXEpsg2154",
+   "type": "int",
+   "description": "Coordonnée X longitude de la zone de correspondance "
+  },
+  {
+   "display_name": "zdcyepsg2154",
+   "caption": "ZdCYEpsg2154",
+   "type": "int",
+   "description": "Coordonnée Y latitude de la zone de correspondance "
+  },
+  {
+   "display_name": "liftid",
+   "caption": "liftId",
+   "type": "text",
+   "description": "Identifiant de l'ascenseur "
+  },
+  {
+   "display_name": "liftreason",
+   "caption": "liftReason",
+   "type": "text",
+   "description": "Cause de l'état de l'ascenseur en gare "
+  },
+  {
+   "display_name": "liftstatus",
+   "caption": "liftStatus",
+   "type": "text",
+   "description": "Etat de l'ascenseur en gare "
+  },
+  {
+   "display_name": "privateelevatorid",
+   "caption": "LiftPrivateId",
+   "type": "text",
+   "description": "Identifiant privé (interne) de l'ascenseur en gare"
+  },
+  {
+   "display_name": "liftsituation",
+   "caption": "liftSituation",
+   "type": "text",
+   "description": "Situation de l'ascenseur en gare "
+  },
+  {
+   "display_name": "liftdirection",
+   "caption": "liftDirection",
+   "type": "text",
+   "description": "Direction (sens de ligne) où se trouve l'ascenseur\n "
+  },
+  {
+   "display_name": "liftstateupdate",
+   "caption": "liftStateUpdate",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "zdcname",
+   "caption": "ZdcName",
+   "type": "text",
+   "description": "Nom de la zone de correspondance "
+  },
+  {
+   "display_name": "centroidzdc",
+   "caption": "ZdcCentroid",
+   "type": "geo_point_2d",
+   "description": "Point Geo de l'ascenseur "
+  }
+ ],
+ "attached_parts": [
+  "2022-IDFM-état des ascenseurs.pdf"
+ ],
+ "description": "Ce jeu de données liste l'ensemble des ascenseurs disponibles dans les gares et stations d'Île-de-France. Chaque ascenseur est présent sur une zone de correspondance du référentiel des arrêts d'Île-de-France. Les informations présentes sur ce jeu de données proviennent des tours de gare des agents RATP et SNCF, elles sont collectées et publiées toutes les 15 min, dépendamment des données reçues par les opérateurs. Documentation Une documentation relative aux ascenseurs est disponible. Consulter la documentation sur les ascenseurs",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/etat-des-ascenseurs/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/etat-des-ascenseurs/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

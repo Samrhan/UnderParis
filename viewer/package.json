@@ -1,0 +1,29 @@
+{
+  "name": "underparis-viewer",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Carte 3D locale du sous-sol de Paris (V0)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "captures": "npm run build && node scripts/captures.mjs"
+  },
+  "dependencies": {
+    "@deck.gl/core": "^9.4.2",
+    "@deck.gl/extensions": "^9.4.2",
+    "@deck.gl/layers": "^9.4.2",
+    "@deck.gl/mapbox": "^9.4.2",
+    "@deck.gl/mesh-layers": "^9.4.2",
+    "@luma.gl/core": "^9.4.3",
+    "@luma.gl/engine": "^9.4.3",
+    "maplibre-gl": "^6.22.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "license": "Apache-2.0"
+}

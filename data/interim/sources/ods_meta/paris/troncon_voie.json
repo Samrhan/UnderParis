@@ -1,0 +1,28 @@
+{
+ "portal": "paris",
+ "dataset": "troncon_voie",
+ "title": "Tronçons de Voies",
+ "license": "http://opendatacommons.org/licenses/odbl/",
+ "modified": "2026-12-07T05:16:02+00:00",
+ "data_processed": null,
+ "num_records": null,
+ "publisher": "Direction de l'Urbanisme - Ville de Paris",
+ "themes": null,
+ "keywords": [
+  "rue",
+  "voie",
+  "filaire",
+  "tronçons",
+  "DU",
+  "Urbanisme et Logements",
+  "Données"
+ ],
+ "territory": "Métropole du Grand Paris",
+ "geometries": null,
+ "fields": [],
+ "attached_parts": [],
+ "description": "Données géographiques linéaires. Les tronçons de voie donnent une représentation schématique du réseau des voies publiques et privées à partir de leur axe central. L’extrémité d’un tronçon correspond généralement à un croisement avec une autre voie (qu’il soit au même niveau ou non), ou à la fin d’une voie en impasse. Entendu géographique : Paris Dernière mise à jour : juin 2018 Fichiers joints : troncon_voie.pdf contient la description des données",
+ "url_page": "https://opendata.paris.fr/explore/dataset/troncon_voie/information/",
+ "url_export_forbidden_by_robots": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/troncon_voie/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

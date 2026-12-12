@@ -1,0 +1,208 @@
+# Sources déclarées par le chasseur de profondeurs, lot v4_m13 (vague 4, ligne 13). Consultation : 2026-12-12.
+# Réutilisées sans retéléchargement : wikipedia_fr, wikipedia_en (pages en cache), wikidata_entites (31 stations :
+# aucune P4511 ni P2044), archiveorg_biostor-271366 (Soyer 1955, déclaré par le documentaliste vague 3),
+# archiveorg_mmoires92frangoog (déjà en cache ; pages n920-n922 ajoutées par ce lot), structurae (dossier existant).
+# acces : ok / inaccessible (robots.txt, refus du serveur, compte) / introuvable / bloque.
+sources:
+- id: archiveorg_la-revue-electrique-vol-16
+  title: "La Revue électrique, t. XVI (1911), n° 182 du 28 juillet 1911, p. 78-83 : « Le Chemin de fer métropolitain Nord-Sud de Paris »"
+  url: https://archive.org/details/la-revue-electrique-vol-16
+  format: JPEG (pages BookReader pleine résolution) + texte OCR djvu
+  license: inconnue (numérisation Google, ouvrage de 1911 ; pas de licence indiquée sur archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 0c9bfbe341724293ff4b9c809ef8d5b08e0b13747b6d7257951b6e70e40ce124
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_la-revue-electrique-vol-16/
+  note: "sha256 de page_n86.jpg (p. 79). page_n89.jpg (p. 82) : 35b22857afdf4110648f2ed8f8ff9f630d15c086619e03e071012db19b4d3db4 ;
+    djvu.txt : 825947a86557e7d4b78288964114849764b9b862336a7cc2e437acd703a1f2ff ; page_n85, n90, page_numbers.json et metadata.json aussi en cache.
+    Ligne B (actuelle ligne 13) : règle des 12 m (ascenseurs), ligne B sous la ligne 2 place de Clichy, pente 4 %, quais
+    décalés à Liège, station double de La Fourche, boucle de Porte de Clichy sous l'égout. Ligne A (hors lot) : Pigalle
+    13 m, Abbesses 25 m, Lamarck 12 m sous le sol. 11 faits, aucun ancrage chiffré pour la ligne 13. Pas de profil en long."
+- id: archiveorg_mmoires92frangoog
+  title: "Mémoires de la Société des ingénieurs civils de France, 1904, p. 903-907 (ligne Montmartre-Montparnasse et prolongements)"
+  url: https://archive.org/details/mmoires92frangoog
+  format: JPEG (pages BookReader) + texte OCR djvu
+  license: inconnue (numérisation Google)
+  republishable: non
+  date: '2026-12-12'
+  sha256: a6b14cecf12e5e9dca19e38b64b9d7e96dcba15d3b1c58d428232d45967bbc57
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_mmoires92frangoog/
+  note: "Source déjà en cache (autre lot). Ajouts de ce lot : page_n920.jpg (p. 905) 600619ac36d606c979e73943d15d2c7d46e0a9613a760e60551f8f9397834da1,
+    page_n921.jpg (p. 906, sha256 ci-dessus), page_n922.jpg (p. 907) 3cee41e62505ceaca359bb28387a5d572f119f63c66e695958d03674180c2fe5. 4 faits (projet)."
+- id: vie_publique_cgedd_loti_m13
+  title: "CGEDD, avis sur le bilan LOTI du prolongement de la ligne 13 à Asnières-Gennevilliers (rapport 184000454)"
+  url: https://www.vie-publique.fr/files/rapport/pdf/184000454.pdf
+  format: PDF texte (42 p.)
+  license: inconnue (rapport public ; licence non indiquée sur le fichier)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 7300331ad1fef06bce1376789e32a8f9d7b3516a43aff6ecf7bf54b661f1ff87
+  access: ok
+  access_state: ok
+  file: data/raw/vie_publique_cgedd_loti_m13/184000454.pdf
+  note: "1 fait : approfondissement de la station Les Agnettes (non chiffré). Pas de profil en long."
+- id: commons_an_ratp_dp_m13_1998
+  title: "RATP, dossier de presse « Le prolongement de la ligne 13 Saint-Denis-Basilique - Saint-Denis-Université » (1998), Archives nationales 20144800/10, via Wikimedia Commons"
+  url: https://commons.wikimedia.org/wiki/File:Prolongement_du_m%C3%A9tro_ligne_13_Saint-Denis-Basilique_%C3%A0_Saint-Denis-Universit%C3%A9.pdf
+  format: PDF numérisé (2 p., sans couche texte)
+  license: CC0 1.0 (indiquée sur la page Commons)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 7a9caf4ffc6aa73cbeae8b78a0eaf53ff78e4209d0632569701d250daa780e83
+  access: ok
+  access_state: ok
+  file: data/raw/commons_an_ratp_dp_m13_1998/Prolongement_ligne_13_SDB_SDU_1998.pdf
+  note: "Page de fichier Commons en cache : data/raw/commons_v4m13/file_prolongement_sdb_sdu.html. 1 fait (longueur 1,3 km), aucune profondeur."
+- id: commons_v4m13
+  title: "Wikimedia Commons : catégories Paris Métro Line 13, Maps of Line 13, Former Line 14, et pages de fichiers consultées"
+  url: https://commons.wikimedia.org/wiki/Category:Paris_M%C3%A9tro_Line_13
+  format: HTML
+  license: CC BY-SA 4.0 (pages) ; licence propre à chaque fichier
+  republishable: oui (pages) ; fichiers selon leur licence
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/commons_v4m13/
+  note: "Repérage seulement. Aucun profil en long de la ligne 13 sur Commons. Le prospectus CMP 1936 de la ligne 14
+    (File:Ligne_14_-_Porte_de_Vanves_-_Bienvenue_-_1936.jpg) n'a pas pu être téléchargé : upload.wikimedia.org en 429
+    à deux reprises (état « bloque »)."
+- id: thuthuboutick_histmet
+  title: "« Géographie des stations de la ligne 13 » (site d'amateur thuthuboutick.fr/histmet)"
+  url: http://www.thuthuboutick.fr/histmet/metro13.htm
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: f54dfc7c011c4d65176d1648d2ce51da8358c7417f4aafcc5423b2e2a4121f93
+  access: ok
+  access_state: ok
+  file: data/raw/thuthuboutick_histmet/metro13.htm
+  note: "1 fait (La Fourche, retour de Saint-Denis en dessous). Aucune valeur chiffrée."
+- id: wikipedia_de
+  title: "Wikipédia en allemand : 25 pages de stations de la ligne 13 ajoutées au cache, et « Métrolinie 13 (Paris) »"
+  url: https://de.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/
+  note: "Une empreinte par page (.sha256). Seule valeur : Porte de Clichy, quais de la ligne 14 à 26 m sous le niveau de
+    la ligne 13 (sha256 e9e3efc7192584437e2e5cfd8644d8286388c6aa3ae5f6ff111764cf478b6926). Page de ligne sans profondeur."
+- id: wikipedia_fr_viaduc_clichy
+  title: "Wikipédia FR « Viaduc métro de Clichy » et « Pont de Clichy » (ajoutées au cache)"
+  url: https://fr.wikipedia.org/wiki/Viaduc_m%C3%A9tro_de_Clichy
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: 2a0124aafd8664906239406f9a804001e7d4dbdc8b3b483222182520d60a1c31
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Viaduc métro de Clichy.html
+  note: "2 faits (longueur 616 m dont 411,70 m sur la Seine ; fondations jusqu'à 42 m). Aussi en cache : wikipedia/en/Paris Métro Line 14 (1937–1976).html (sans valeur)."
+- id: structurae
+  title: "Structurae : tunnel sous-fluvial des Invalides, ligne 13, stations Miromesnil, Saint-Denis-Université, Basilique, Les Agnettes, Les Courtilles, deux notices bibliographiques"
+  url: https://structurae.net/fr/ouvrages/tunnel-sous-fluvial-des-invalides
+  format: HTML
+  license: inconnue (tous droits réservés)
+  republishable: non
+  date: '2026-12-12'
+  sha256: c74eec81d22646c773d4be302d946fdd1b1a103225af51c235b33f2c994b3e11
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/
+  note: "Aucune profondeur. Références seulement : Travaux n° 461-462 (août 1973) p. 68 (Miromesnil) ; Bulletin AFPC 1975
+    p. 223-232 (tunnel des Invalides) ; Travaux n° 544 (juin 1980) p. 116-122 (viaduc de Clichy) ; AIPC Vancouver 1984 p. 5-23 ;
+    FIP Stockholm 1982 p. 113. Textes intégraux non disponibles (abonnement)."
+- id: archiveorg_annales-du-batiment-et-des-travaux-publics_1950-10
+  title: "Annales de l'ITBTP, octobre 1950, documentation technique (notice 351-38)"
+  url: https://archive.org/details/annales-du-batiment-et-des-travaux-publics_1950-10
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 6f13dec6a602ff0580e9f32ed86d8f1137ddc9d79e368f4f481a58e2dfbbd68b
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_annales-du-batiment-et-des-travaux-publics_1950-10/
+  note: "Référence seule : Bardout, « Le prolongement de la ligne n° 13 ... au Carrefour Pleyel », Génie civil, 1er juillet 1950, t. 127, n° 13, p. 241-245, 13 fig. (coupes types). Ce numéro du Génie civil n'est pas sur archive.org."
+- id: archiveorg_IA41547523_0076
+  title: "Caula, Contribution à l'étude des atmosphères confinées (thèse, 1939)"
+  url: https://archive.org/details/IA41547523_0076
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 724cabf626bcc5e395961006ddb677d3e105af406ef1c230adce55e864d524d7
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_IA41547523_0076/
+  note: "Lu sans résultat (aucune profondeur de station)."
+- id: paris_mairie17_l14_2018
+  title: "Réunion publique mairie du 17e, 26 mars 2018, prolongement de la ligne 14 (diaporama)"
+  url: "https://www.api-site.paris.fr/mairies/public/assets/2018%2F2%2Fr%C3%A9union%20publique%20paris%2017-26-03-18%20version%20def.pdf"
+  format: PDF (28 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 94868790e78af4b113a7fb76839d56bed974feaf5d9c42e12d8daa341a54e31f
+  access: ok
+  access_state: ok
+  file: data/raw/paris_mairie17_l14_2018/
+  note: "Lu sans résultat (aucun niveau de la ligne 13 à Porte de Clichy)."
+- id: paris_presse_l14_2020
+  title: "Ville de Paris, communiqué sur le prolongement de la ligne 14 à Mairie de Saint-Ouen (2020)"
+  url: https://cdn.paris.fr/presse/2020/03/23/03ce7c8b04a06325c5b9b6247c6bb1fa.pdf
+  format: PDF (2 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 73998000b7df09fefdacdd226dca795af5058abbd47b7c9d2b16c755d446dd0a
+  access: ok
+  access_state: ok
+  file: data/raw/paris_presse_l14_2020/
+  note: "Lu sans résultat."
+- id: cpdp_arcexpress_setec
+  title: "Débat public Arc Express 2010 : notes techniques de stations arc nord-ouest (SETEC-Ingérop-Xelis), dont correspondances ligne 13"
+  url: https://cpdp.debatpublic.fr/cpdp-arcexpress/docs/etudes/etudes-insertion-traces-setec-ingerop-xelis/4-arc-nord-ouest/
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: "robots.txt de cpdp.debatpublic.fr injoignable (délai dépassé) : hôte considéré fermé. Pas de copie Wayback."
+- id: ratp_patrimoine_m13
+  title: "RATP, « Une ligne, une histoire : ligne 13 » et page La Fourche"
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-metro-ligne-13
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: "HTTP 403 pour l'agent du projet (robots.txt pourtant lisible) : non contourné."
+- id: commons_cmp_prospectus_l14_1936
+  title: "Prospectus CMP 1936, ouverture de la ligne 14 Porte de Vanves - Bienvenüe (Commons)"
+  url: https://upload.wikimedia.org/wikipedia/commons/4/42/Ligne_14_-_Porte_de_Vanves_-_Bienvenue_-_1936.jpg
+  format: JPEG
+  license: domaine public (indiqué sur la page Commons)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: null
+  access: blocked
+  access_state: blocked
+  file: null
+  note: "HTTP 429 (Too Many Requests) à deux séries de trois essais. Contenu inconnu (probablement sans profondeur)."

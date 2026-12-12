@@ -1,0 +1,1238 @@
+# Table des entités nommées. Champs : id, nom, type, alias[], osm[], idfm[], station, ligne
+# Un nouveau nom est d'abord comparé aux alias ; un libellé groupé est éclaté en entités séparées.
+#
+# Fusion du 2026-12-12 (greffier des entités) : propositions des lots clh_8e95, clh_3e0e, clh_276c,
+# clh_concertation2007, clh_38cb, clh_b00e (data/interim/document-reader/<lot>_entites.yaml).
+# Le source_id clh_concertation2007 est un alias de clh_aut dans le registre des sources ; il est gardé tel quel
+# dans les faits et dans source_lots.
+# Champs ajoutés :
+#   source_lots    lots dont les faits (data/interim/facts/<lot>.jsonl) citent l'entité ou qui en proposent un alias
+#   niveau         S1…S5 ou surface, quand les faits le disent ; liste pour un accès ou un ouvrage sur plusieurs niveaux
+#   niveau_note    fait à l'appui, réserve
+#   alias_ambigus  libellés qui ne désignent l'entité que dans un contexte précis : à ne pas rapprocher sans lire la raison
+#   osm            rapprochement sûr (nom ou ref identiques) ; osm_candidats : rapprochement probable, à confirmer
+#   numerotations  numéros de sortie avec leur source, sans arbitrage quand elles divergent
+#   partie_de      entité englobante ; voir_aussi : objet peut-être identique, non fusionné
+#   anciens_ids    identifiants proposés par les lecteurs et fusionnés ici (ils subsistent dans les notes des faits)
+#   note           décision de fusion et sa raison
+entities:
+- id: clh_pole
+  display_name: Pôle Châtelet-Les Halles
+  type: hub
+  alias:
+  - Châtelet - Les Halles
+  - Châtelet-Les Halles
+  - pôle transport
+  - pôle d'échanges
+  - pôle RER
+  - pôle de transport
+  - pôle d'échanges de Châtelet-Les Halles
+  - pôle RER Châtelet-les-Halles
+  - pôle d'échanges RER
+  - pôle de Châtelet
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_gare_rer
+  display_name: Gare RER de Châtelet-Les Halles
+  type: rail_station
+  alias:
+  - gare RER
+  - gare de Châtelet - Les Halles
+  - station RER
+  - gare RER de Châtelet – Les Halles
+  - gare des Halles de Paris
+  - station de RER
+  osm: []
+  idfm: []
+  idfm_note: ref:FR:STIF 473993 (nœud OSM 3190768000, quai voie 1A)
+  station: chatelet_les_halles
+  floor_level: [S4, S5]
+  floor_level_note: salle d'échanges au S4, quais au S5
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_voie_1A
+  display_name: Voie 1A
+  type: track
+  alias:
+  - voie 1A
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER A;RER B
+  floor_level: S5
+  source_batches: [clh_38cb]
+- id: clh_voie_1B
+  display_name: Voie 1B
+  type: track
+  alias:
+  - voie 1B
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER A;RER B
+  floor_level: S5
+  source_batches: [clh_38cb]
+- id: clh_voie_3
+  display_name: Voie 3
+  type: track
+  alias:
+  - voie 3
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER D
+  floor_level: S5
+  source_batches: [clh_38cb]
+- id: clh_voie_Z
+  display_name: Voie Z
+  type: track
+  alias:
+  - voie Z
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER D
+  floor_level: S5
+  source_batches: [clh_38cb]
+- id: clh_voie_4
+  display_name: Voie 4
+  type: track
+  alias:
+  - voie 4
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER D
+  floor_level: S5
+  source_batches: [clh_38cb]
+- id: clh_voie_2B
+  display_name: Voie 2B
+  type: track
+  alias:
+  - voie 2B
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER A;RER B
+  floor_level: S5
+  source_batches: [clh_38cb]
+- id: clh_voie_2A
+  display_name: Voie 2A
+  type: track
+  alias:
+  - voie 2A
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER A;RER B
+  floor_level: S5
+  source_batches: [clh_38cb]
+- id: clh_quai_1
+  display_name: Quai 1
+  type: platform
+  alias:
+  - quai 1
+  osm: [relation/13878510]
+  osm_note: name=Quai 1, ref=1, level=-5
+  idfm: []
+  station: chatelet_les_halles
+  line: RER A;RER B
+  floor_level: S5
+  source_batches: [clh_8e95, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_quai_3
+  display_name: Quai 3
+  type: platform
+  alias:
+  - quai 3
+  osm: [relation/13878509]
+  osm_note: name=Quai 3, ref=3, level=-5
+  idfm: []
+  station: chatelet_les_halles
+  line: RER D
+  floor_level: S5
+  source_batches: [clh_8e95, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_quai_4
+  display_name: Quai 4
+  type: platform
+  alias:
+  - quai 4
+  osm: [relation/13878508]
+  osm_note: name=Quai 4, ref=4, level=-5
+  idfm: []
+  station: chatelet_les_halles
+  line: RER D
+  floor_level: S5
+  source_batches: [clh_8e95, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_quai_2
+  display_name: Quai 2
+  type: platform
+  alias:
+  - quai 2
+  osm: [relation/13878507]
+  osm_note: name=Quai 2, ref=2, level=-5
+  idfm: []
+  station: chatelet_les_halles
+  line: RER A;RER B
+  floor_level: S5
+  source_batches: [clh_8e95, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_niveau_quais_rer
+  display_name: Niveau des quais RER
+  type: floor_level
+  alias:
+  - niveau quais
+  - niveau -5
+  - S5
+  - quais RER
+  - niveau des voies
+  - les quais
+  - -5 quais RER
+  - '-5'
+  - salle des quais
+  - niveau quai
+  - niveau -5 « voies »
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S5
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_salle_echanges
+  display_name: Salle d'échanges RER
+  type: hall
+  alias:
+  - salle d'échanges
+  - salle d'échange
+  - salle des échanges
+  - niveau -4
+  - S4
+  - hall RER
+  - Salle d'échanges RER
+  - -4 salle d'échanges
+  - Niveau salle d'échanges RER
+  - plateforme d'échange
+  - salle RER
+  - gare d'échange
+  - cœur de transport
+  alias_ambiguous:
+  - caption: pôle d'échanges RER (niveau -4 du Forum)
+    reason: 'clh_276c p. 1 : désigne la salle ; ailleurs « pôle d''échanges RER » = clh_pole'
+  osm: [relation/13878511]
+  osm_note: name=Salle d'échange RER, indoor=area, level=-4 ; rectangle englobant orienté 69,6 × 162,5 m
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S4
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_niveau_s3
+  display_name: Niveau -3 du Forum
+  type: floor_level
+  alias:
+  - S3
+  - niveau -3
+  - Forum niveau -3
+  - Niveau Forum -3
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S3
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_niveau_s2
+  display_name: Niveau -2 du Forum
+  type: floor_level
+  alias:
+  - S2
+  - niveau -2
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S2
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_niveau_s1
+  display_name: Niveau -1 du Forum
+  type: floor_level
+  alias:
+  - S1
+  - niveau -1
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S1
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_surface
+  display_name: Surface (voirie, jardin)
+  type: floor_level
+  alias:
+  - rez-de-chaussée
+  - niveau 0
+  - surface
+  - niveau rue
+  - R0
+  - niveau voirie
+  - sol de Paris
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: surface
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_forum
+  display_name: Forum des Halles
+  type: space
+  alias:
+  - Forum
+  - centre commercial
+  - ancien forum
+  - nouveau forum
+  - complexe des Halles
+  - complexe souterrain du Forum des Halles
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [S1, S2, S3]
+  floor_level_note: niveaux commerciaux -1 à -3 (clh_276c_p2_37)
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_canopee
+  display_name: Canopée
+  type: space
+  alias:
+  - la Canopée
+  alias_ambiguous:
+  - caption: place canopée
+    reason: annotation manuscrite du croquis clh_8e95 p. 3, lecture incertaine
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_38cb, clh_b00e]
+- id: clh_jardin
+  display_name: Jardin des Halles (Nelson-Mandela)
+  type: space
+  alias:
+  - jardin
+  - jardin Nelson-Mandela
+  - Jardin des Halles
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_276c, clh_38cb, clh_b00e]
+- id: clh_sortie_1_porte_saint_honore
+  display_name: Sortie 1 Porte Saint-Honoré
+  type: access
+  alias:
+  - Porte Saint-Honoré
+  - sortie 1
+  - place Marguerite-de-Navarre
+  - accès Marguerite de Navarre
+  - accès Saint Honoré
+  - Saint Honoré
+  - Porte Saint Honoré
+  - place Marguerite de Navarre
+  - accès Place Marguerite de Navarre
+  - nouvel accès Place Marguerite de Navarre
+  - Création accès Marguerite de Navarre
+  - MARGUERITE DE NAVARRE
+  - Nouvel accès Marguerite de Navarre
+  - Sortie Place Marguerite de Navarre
+  - accès Navarre
+  - accès M de Navarre
+  - sortie RER Place Marguerite de Navarre
+  - sortie place Marguerite-de-Navarre
+  - Porte Marguerite de Navarre
+  - Sortie 1 Porte Marguerite de Navarre
+  alias_ambiguous:
+  - caption: accès Ligne 4
+    reason: 'clh_8e95 p. 8 : trémie d''escalier existante en 2011 au même emplacement (accès de la station Châtelet ligne 4) ; état existant seulement'
+  osm: [node/5321652781, node/9554596034, node/9554596035]
+  osm_note: railway=subway_entrance, ref=1, name=Porte Marguerite de Navarre ; 5321652781 = bouche des escaliers (entrance=main, wheelchair=no), les deux autres = ascenseurs (wheelchair=yes)
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S3, S4]
+  floor_level_note: volée directe surface-S3, palier, seconde volée S3-S4 (clh_3e0e_p32_1, p32_2) ; S1 et S2 franchis sans arrêt
+  numerotations:
+  - number: 1
+    caption: Porte Saint-Honoré
+    source: CONSIGNE.md §3 ; signalétique figurée clh_8e95_p15_4 (2011)
+  - number: 1
+    caption: Porte Marguerite de Navarre
+    source: OSM ref=1 (node/5321652781, node/9554596034, node/9554596035) ; reports/audit_osm.md §3.5
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+  note: Même numéro 1 dans les deux sources, deux noms de porte (Saint-Honoré en 2011, Marguerite de Navarre dans OSM). L'entité couvre l'accès et la place en surface ; l'édicule, les ascenseurs, le seuil du S4 et l'ancienne rampe ont leur propre entité.
+- id: clh_sortie_5_porte_berger
+  display_name: Sortie 5 Porte Berger
+  type: access
+  alias:
+  - Porte Berger
+  - sortie 5
+  - Berger
+  - accès Berger
+  - Prolongement accès Berger
+  - Création de l'accès Berger
+  - Accès Berger existant
+  - Accès Berger projeté
+  - circulations verticales Berger
+  - sortie 2
+  - Sortie 2 Porte Berger
+  osm: [node/3753296381, node/9554596030]
+  osm_note: railway=subway_entrance, name=Porte Berger, ref=2 (rapprochement par le nom ; le numéro diffère, voir numerotations)
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S1, S2, S3, S4]
+  floor_level_note: porte du Forum surface-S3 (existant 2009) ; prolongement S3-S4 projeté (clh_3e0e_p5_2, clh_276c_p2_25)
+  numerotations:
+  - number: 5
+    caption: Porte Berger
+    source: CONSIGNE.md §3 ; signalétique figurée clh_8e95_p18_1 (2011)
+  - number: 2
+    caption: Porte Berger
+    source: OSM ref=2 (node/3753296381, node/9554596030) ; reports/audit_osm.md §3.5
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+  note: 'Numérotation non tranchée : 5 dans la consigne et la signalétique figurée de 2011, 2 dans OSM (où le 5 est la Porte Saint-Eustache). L''entité couvre la porte du Forum (surface-S3) et l''« accès Berger » de la gare (S3-S4) ; rien ne prouve qu''ils partagent la même trémie (clh_3e0e).'
+- id: clh_porte_lescot
+  display_name: Porte Lescot
+  type: access
+  alias:
+  - Porte Lescot
+  - accès Lescot
+  - tube Lescot
+  - Lescot
+  - Rue Pierre Lescot
+  - Rénovation de l'accès Lescot
+  - « tube » Lescot
+  - accès Porte Lescot
+  osm: [node/1713195678, node/9554596027, node/9554596028]
+  osm_note: railway=subway_entrance, ref=3, name=Porte Lescot
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S1, S2, S3, S4]
+  floor_level_note: porte du Forum surface-S3 et accès de la gare S3-S4 (clh_3e0e_p10_6, p10_12) ; réaménagement projeté du -1 au -4 (clh_concertation2007_p3_11)
+  numerotations:
+  - number: 3
+    caption: Porte Lescot
+    source: OSM ref=3
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_porte_rambuteau
+  display_name: Porte Rambuteau
+  type: access
+  alias:
+  - Porte Rambuteau
+  - accès Rambuteau
+  - Rambuteau
+  - Prolongement accès Rambuteau
+  - Création de l'accès Rambuteau
+  - circulations verticales Rambuteau
+  osm: [node/1272604556, node/9547125104, node/11549274675]
+  osm_note: railway=subway_entrance, ref=4, name=Porte Rambuteau
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S1, S2, S3, S4]
+  floor_level_note: porte du Forum surface-S3 (existant 2009) ; prolongement S3-S4 projeté (clh_3e0e_p5_3, clh_276c_p2_29)
+  numerotations:
+  - number: 4
+    caption: Porte Rambuteau
+    source: OSM ref=4
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+  note: Couvre la porte du Forum et l'« accès Rambuteau » de la gare (S3-S4). Ne pas confondre avec clh_acces_rambuteau_m4 (accès de la station Les Halles, ligne 4).
+- id: clh_porte_du_pont_neuf
+  display_name: Porte du Pont-Neuf
+  type: access
+  alias:
+  - Porte du Pont Neuf
+  - Porte Pont-Neuf
+  - Porte Pont Neuf
+  osm: [node/5954227359]
+  osm_note: railway=subway_entrance, ref=6, name=Porte du Pont Neuf
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S1, S2, S3]
+  numerotations:
+  - number: 6
+    caption: Porte du Pont Neuf
+    source: OSM ref=6
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007]
+- id: clh_porte_du_jour
+  display_name: Porte du Jour
+  type: access
+  alias:
+  - Porte du Jour
+  osm: [node/5913737144]
+  osm_note: railway=subway_entrance, ref=7, name=Porte du Jour
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S1, S2, S3]
+  numerotations:
+  - number: 7
+    caption: Porte du Jour
+    source: OSM ref=7
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007]
+- id: clh_porte_du_louvre
+  display_name: Porte du Louvre
+  type: access
+  alias:
+  - Porte du Louvre
+  osm: [node/5914444314, node/9545578222]
+  osm_note: railway=subway_entrance, ref=8, name=Porte du Louvre
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S1, S2, S3]
+  numerotations:
+  - number: 8
+    caption: Porte du Louvre
+    source: OSM ref=8
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007]
+- id: clh_place_carree
+  display_name: Place Carrée
+  type: space
+  alias:
+  - place Carrée
+  - Place Carrée (niveau -3)
+  - Accès Place Carrée
+  - Accès « Place Carrée »
+  - Reconfiguration de l'accès Place Carrée
+  - Sortie Place Carrée
+  osm: [way/508183386]
+  osm_note: indoor=area, name=Place Carrée, level=-3 (la place, pas l'accès)
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [S3, S4]
+  floor_level_note: la place est au S3 (clh_3e0e_p10_17) ; l'accès de la gare en descend au S4 (clh_3e0e_p10_13)
+  old_ids: [clh_acces_place_carree]
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+  note: 'Fusion : l''« accès Place Carrée » (clh_3e0e) est traité en alias, comme le font quatre autres lots et comme le socle le fait pour Berger, Rambuteau et Lescot (porte et accès sous un même identifiant). L''entité couvre donc l''espace du S3 et la liaison S3-S4 vers la salle d''échanges ; à scinder si la maquette a besoin des deux objets.'
+- id: clh_voirie_souterraine
+  display_name: Voirie souterraine des Halles
+  type: space
+  alias:
+  - voirie souterraine
+  - VSH
+  - tunnels routiers
+  - voirie Forum
+  - voiries souterraines
+  - voiries souterraines des Halles
+  - voies souterraines des Halles
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S2
+  floor_level_note: clh_38cb_p101_2
+  source_batches: [clh_8e95, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_metro_m1
+  display_name: Station Châtelet ligne 1
+  type: station_metro
+  alias:
+  - ligne 1
+  - métro 1
+  - M1
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: M1
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_metro_m4
+  display_name: Station Châtelet ligne 4
+  type: station_metro
+  alias:
+  - ligne 4
+  - métro 4
+  - M4
+  - Châtelet 4
+  - ligne 4 Châtelet
+  - Châtelet (ligne 4)
+  - station Ligne 4 Châtelet
+  - ligne 4 du Métro
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: M4
+  old_ids: [clh_metro_m4_chatelet]
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+  note: 'Nom du socle : « Station Châtelet et Les Halles ligne 4 ». Les six lots emploient cet identifiant pour la station Châtelet (la station Les Halles a le sien, clh_metro_m4_les_halles) : clh_metro_m4_chatelet devient un alias. Les libellés génériques « ligne 4 », « métro 4 », « M4 » restent ici par défaut ; quand le document vise Les Halles, utiliser clh_metro_m4_les_halles.'
+- id: clh_metro_m7
+  display_name: Station Châtelet ligne 7
+  type: station_metro
+  alias:
+  - ligne 7
+  - métro 7
+  - M7
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: M7
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_metro_m11
+  display_name: Station Châtelet ligne 11
+  type: station_metro
+  alias:
+  - ligne 11
+  - métro 11
+  - M11
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: M11
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_metro_m14
+  display_name: Station Châtelet ligne 14
+  type: station_metro
+  alias:
+  - ligne 14
+  - métro 14
+  - M14
+  - station Châtelet de la ligne 14
+  - ligne 14 Châtelet
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: M14
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_metro_m4_les_halles
+  display_name: Station Les Halles ligne 4
+  type: station_metro
+  alias:
+  - Les Halles (ligne 4)
+  - station Les Halles
+  - Les Halles 4
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: M4
+  floor_level: S2
+  floor_level_note: 'cartouche M 4 dans la bande -2 de coupes schématiques (clh_3e0e_p10_19, confiance 0,6) : quais ou salle des billets non précisé'
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+- id: clh_couloir_m4_m7
+  display_name: Couloir de correspondance Les Halles – Châtelet
+  type: corridor
+  alias:
+  - grand couloir
+  - trottoir roulant Rivoli
+  - couloir de correspondance entre la gare RER et la station de métro Châtelet
+  alias_ambiguous:
+  - caption: tapis roulants de Châtelet
+    reason: alias du socle ; « trottoir roulant Châtelet » désigne l'ouvrage sud dans clh_3e0e p. 9 (clh_couloir_tapis_m1_m7)
+  - caption: tapis roulants
+    reason: clh_concertation2007 p. 1 emploie le même libellé pour les deux ouvrages, nord et sud
+  - caption: tapis roulant
+    reason: idem
+  - caption: Trottoir roulant
+    reason: libellé générique (clh_276c p. 2) ; ici l'ouvrage nord d'après le plan
+  - caption: trottoirs roulants
+    reason: libellé générique (clh_38cb) ; ici l'ouvrage nord (« extrémité Nord des trottoirs roulants » près de la salle, p. 74)
+  - caption: couloir de correspondance
+    reason: alias du socle ; désigne aussi clh_couloir_ferronnerie et clh_tunnel_correspondance_m14 dans clh_38cb
+  osm: []
+  osm_candidates: [way/567389721, way/567389722]
+  osm_note: highway=footway conveying=yes, 108 m (level=-4) puis 59 m (level=-3.5;-4), de la rue de la Ferronnerie vers la rue de Rivoli ; rapprochement probable, à confirmer par le socle
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S4
+  floor_level_note: couloir de plain-pied au niveau -4 (clh_concertation2007_p3_15)
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+  note: 'Tranché : cette entité est l''ouvrage NORD des deux « tapis roulants » de la concertation 2007, de l''extrémité sud-est de la salle d''échanges (rue de la Ferronnerie) au pôle Rivoli (Châtelet lignes 4, 14, 1) ; « trottoir roulant Rivoli » dans clh_3e0e p. 9. Raisons : le nom du socle relie Les Halles à Châtelet ; cinq lots y rattachent le couloir à trottoirs roulants qui part de la salle ; clh_38cb situe « l''extrémité Nord des trottoirs roulants » contre la salle (p. 74). L''ouvrage sud est clh_couloir_tapis_m1_m7. Les 800 m « Les Halles ligne 4 - Châtelet ligne 7 » (clh_concertation2007_p1_5) portent sur la chaîne entière, pas sur ce seul ouvrage.'
+- id: clh_rer_a
+  display_name: RER A à Châtelet-Les Halles
+  type: line
+  alias:
+  - RER A
+  - ligne A
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER A
+  floor_level: S5
+  source_batches: [clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_rer_b
+  display_name: RER B à Châtelet-Les Halles
+  type: line
+  alias:
+  - RER B
+  - ligne B
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER B
+  floor_level: S5
+  source_batches: [clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_rer_d
+  display_name: RER D à Châtelet-Les Halles
+  type: line
+  alias:
+  - RER D
+  - ligne D
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: RER D
+  floor_level: S5
+  source_batches: [clh_concertation2007, clh_38cb]
+- id: clh_pole_halles
+  display_name: Pôle Halles (gare RER, salle d'échanges, Les Halles ligne 4)
+  type: under_hub
+  alias:
+  - Pôle Halles
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  part_of: clh_pole
+  source_batches: [clh_3e0e]
+- id: clh_pole_rivoli
+  display_name: Pôle Rivoli (Châtelet lignes 4, 14 et 1)
+  type: under_hub
+  alias:
+  - Pôle Rivoli
+  - RIVOLI
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  part_of: clh_pole
+  source_batches: [clh_3e0e]
+- id: clh_pole_chatelet
+  display_name: Pôle Châtelet (Châtelet lignes 11 et 7)
+  type: under_hub
+  alias:
+  - Pôle Châtelet
+  alias_ambiguous:
+  - caption: CHATELET
+    reason: point du plan de situation des architectes (clh_3e0e p. 17) ; ailleurs « Châtelet » = la station
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  part_of: clh_pole
+  source_batches: [clh_3e0e]
+- id: clh_niveau_3bis
+  display_name: Niveau -3 bis (sous l'hôtel de la place Marguerite de Navarre)
+  type: floor_level
+  alias:
+  - -3bis
+  - niveau -3 bis
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_concertation2007, clh_38cb]
+  note: 'Plancher intermédiaire entre -2 et -3 sur la coupe « état actuel » de clh_concertation2007 p. 3 ; plan parcellaire cité par clh_38cb p. 30. Hors de l''échelle S1…S5 : pas de champ niveau.'
+- id: clh_galerie_laterale
+  display_name: Galerie latérale de circulation de la salle d'échanges (niveau -4)
+  type: corridor
+  alias:
+  - galerie latérale
+  - la galerie latérale
+  - galerie latérale de circulation
+  - nouvelle galerie de circulation
+  - galerie de circulation
+  alias_ambiguous:
+  - caption: mail de circulation
+    reason: 'clh_38cb p. 24 et 115 : « mail » placé au niveau -4 ; ailleurs « mail » = clh_mail_marguerite_de_navarre (niveau -3)'
+  - caption: Extension de la salle d'échanges
+    reason: 'clh_3e0e p. 30 : étiquette de la bande de la galerie ; désigne aussi l''extension de surface de la salle'
+  - caption: La galerie
+    reason: libellé générique (clh_3e0e p. 25)
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S4
+  part_of: clh_salle_echanges
+  old_ids: [clh_galerie_circulation]
+  source_batches: [clh_8e95, clh_3e0e, clh_276c, clh_38cb, clh_b00e]
+  note: 'Fusion de clh_galerie_laterale (clh_8e95, clh_3e0e) et clh_galerie_circulation (clh_276c, clh_38cb, clh_b00e) : même galerie projetée le long du grand côté sud-ouest de la salle, hors contrôle, de l''accès Place Carrée à l''accès Marguerite de Navarre, prise sur le niveau C du parking Berger.'
+- id: clh_seuil_saint_honore
+  display_name: Seuil Saint-Honoré / zone de correspondance vers Châtelet (extrémité sud-est de la salle d'échanges, niveau -4)
+  type: space
+  alias:
+  - seuil Saint Honoré
+  - le seuil Saint Honoré
+  - connexion stratégique
+  - Zone de correspondance avec Châtelet
+  - Zone de correspondance vers Châtelet
+  - seuil Marguerite de Navarre
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S4
+  part_of: clh_salle_echanges
+  old_ids: [clh_zone_correspondance_chatelet]
+  source_batches: [clh_8e95, clh_3e0e, clh_38cb, clh_b00e]
+  note: 'Fusion de clh_seuil_saint_honore (clh_8e95, 2011) et clh_zone_correspondance_chatelet (clh_3e0e, 2009) : les deux rapports décrivent la même zone hors contrôle (aplat jaune) à l''extrémité sud-est de la salle, d''où partent le couloir à trottoirs roulants vers Châtelet 1, 7, 11, le couloir vers Châtelet 4 et 14, l''accès Marguerite de Navarre et la galerie latérale ; 20 m de large à l''existant, 63 m au projet. Aucune planche ne superpose les deux noms : fusion par position et par dessertes. « Seuil Marguerite de Navarre » (clh_38cb, clh_b00e) est rattaché ici par interprétation des lecteurs.'
+- id: clh_lunules
+  display_name: Lunules de la salle d'échanges (trémies circulaires vers les quais)
+  type: space
+  alias:
+  - les lunules
+  - lunules
+  - le cœur
+  - volumes centraux de la salle d'échanges
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S4
+  part_of: clh_salle_echanges
+  source_batches: [clh_8e95, clh_38cb]
+- id: clh_locaux_techniques_s4
+  display_name: Locaux techniques au niveau -4 (nord, est et sud-est de la salle d'échanges)
+  type: space
+  alias:
+  - Locaux techniques
+  - locaux techniques dont le PC de sécurité
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S4
+  source_batches: [clh_concertation2007, clh_b00e]
+- id: clh_parcs_stationnement_s4
+  display_name: Parcs de stationnement au niveau -4 (ouest et sud-ouest de la salle d'échanges)
+  type: space
+  alias:
+  - Parcs de stationnement
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S4
+  source_batches: [clh_concertation2007]
+  note: 'Poste de légende du plan clh_concertation2007 p. 4. Recouvre au moins le niveau C du parking Berger (clh_3e0e_p12_5, p35_8 : parking Berger de plain-pied le long du grand côté sud-ouest) ; identité complète non établie, non fusionné.'
+- id: clh_edicule_saint_honore
+  display_name: Édicule de l'accès Saint-Honoré (voûte de la place Marguerite-de-Navarre)
+  type: kiosk
+  alias:
+  - nouvel édicule Saint Honoré
+  - la voûte
+  - voûte en carreaux de verre
+  - voûte translucide
+  - La voûte métropolitaine
+  - émergence-manifeste
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: surface
+  part_of: clh_sortie_1_porte_saint_honore
+  source_batches: [clh_8e95, clh_3e0e, clh_b00e]
+  note: '« émergence-manifeste » (clh_b00e, 2010) rattachée par interprétation : la forme n''était pas arrêtée à l''enquête. Hauteur +9 m en 2009 (clh_3e0e), 7,4 à 7,6 m en 2011 (clh_8e95).'
+- id: clh_ascenseurs_saint_honore
+  display_name: Ascenseurs de l'accès Marguerite de Navarre
+  type: elevator
+  alias:
+  - ascenseurs Marguerite de Navarre
+  alias_ambiguous:
+  - caption: ascenseurs
+    reason: libellé générique du plan clh_8e95 p. 8
+  - caption: ascenseurs S3
+    reason: renvoi « vers ascenseurs S3 » du plan clh_8e95 p. 9
+  - caption: 2 ascenseurs
+    reason: libellé générique (clh_3e0e p. 32)
+  - caption: deux ascenseurs de grande capacité
+    reason: libellé générique (clh_38cb p. 63)
+  osm: [node/6466296811, node/9545122411]
+  osm_note: highway=elevator, level=-4;-3;0, à 2 m des entrées node/9554596034 et node/9554596035 (Porte Marguerite de Navarre, wheelchair=yes)
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S3, S4]
+  floor_level_note: 'niveaux 0, -3 et -4 d''après clh_38cb_p63_10 ; clh_8e95 (p8_6, p9_4) ne les décrit que de la surface au S3 : désaccord consigné dans data/interim/facts/desaccords.md'
+  part_of: clh_sortie_1_porte_saint_honore
+  source_batches: [clh_8e95, clh_3e0e, clh_38cb]
+- id: clh_rampe_parkings_navarre
+  display_name: Trémie et rampe de parking de la place Marguerite de Navarre (état avant travaux)
+  type: access
+  alias:
+  - rampe d'accès aux parcs de stationnement Novotel et Berger
+  - puits Marguerite de Navarre
+  - puits M. de Navarre
+  - trémie de parking existante
+  - cylindre d'accès
+  - rampe du parking Novotel
+  - rampe de circulation entre les différents niveaux de parking
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_concertation2007, clh_38cb, clh_b00e]
+  note: Appelée rampe, trémie, puits ou cylindre selon les documents ; identité des quatre termes probable (clh_38cb), à confirmer sur plan. Emprise réutilisée par clh_sortie_1_porte_saint_honore.
+- id: clh_puits_pompiers_saint_honore
+  display_name: Puits pompiers de la place Marguerite-de-Navarre
+  type: access_technique
+  alias:
+  - puits pompiers
+  - Accès dédié pompiers
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: surface
+  see_also: [clh_escalier_pompier_ferronnerie]
+  source_batches: [clh_8e95, clh_3e0e]
+  note: 'Peut être le même ouvrage que clh_escalier_pompier_ferronnerie (clh_38cb) : même fonction, même secteur (sud-est de la voûte ; l''ascenseur de la Ferronnerie est au sud-est de la place). Aucun document ne le dit : non fusionné.'
+- id: clh_sortie_passage_lingeres
+  display_name: Sortie Passage des Lingères
+  type: access
+  alias:
+  - sortie « Passage des Lingères »
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_38cb]
+  note: Sortie existante dans le périmètre de la place Marguerite de Navarre, condamnée par le projet (clh_38cb p. 86). Absente des entrées OSM du pilote.
+- id: clh_porte_saint_eustache
+  display_name: Porte Saint-Eustache
+  type: access
+  alias:
+  - Porte Saint Eustache
+  - Porte St Eustache
+  - Porte Saint-Eustache
+  osm: [node/663713699, node/9554596026]
+  osm_note: railway=subway_entrance, ref=5, name=Porte Saint-Eustache
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S1, S2, S3]
+  numerotations:
+  - number: 5
+    caption: Porte Saint-Eustache
+    source: OSM ref=5 ; la consigne donne le 5 à la Porte Berger (voir clh_sortie_5_porte_berger)
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007]
+- id: clh_ascenseur_ferronnerie
+  display_name: Ascenseur de la rue de la Ferronnerie
+  type: elevator
+  alias:
+  - ascenseur Ferronnerie
+  - Ascenseur Rue de la Ferronnerie
+  - ascenseur de la Ferronnerie
+  - accès rue de la Ferronnerie
+  - sortie « rue de la Ferronnerie »
+  alias_ambiguous:
+  - caption: accès ascenseur
+    reason: libellé générique du plan clh_concertation2007 p. 1
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S4]
+  floor_level_note: de la voirie à la salle d'échanges (clh_276c_p1_4) ; débouche dans le couloir de la Ferronnerie (clh_38cb_p62_2)
+  see_also: [clh_escalier_pompier_ferronnerie]
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+  note: Seul ascenseur voirie-gare avant travaux (1998) ; déséquipé et remplacé par un escalier pompiers au projet (clh_38cb p. 73). Pas d'entrée OSM à ce nom dans le pilote.
+- id: clh_acces_rambuteau_m4
+  display_name: Accès rue Rambuteau de la station Les Halles (ligne 4)
+  type: access
+  alias:
+  - Rue Rambuteau
+  alias_ambiguous:
+  - caption: accès Rambuteau
+    reason: désigne d'ordinaire clh_porte_rambuteau ; ne vaut ici qu'avec le pictogramme M 4 (clh_concertation2007 p. 2)
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  line: M4
+  source_batches: [clh_3e0e, clh_concertation2007, clh_38cb]
+  note: 'Distinct de clh_porte_rambuteau (porte du Forum). Rapprochement OSM non sûr (candidats : 9 Rue Montorgueil, 1 Rue de Turbigo) : champ osm laissé vide.'
+- id: clh_tour_securite_1
+  display_name: Tour de sécurité n° 1
+  type: access_technique
+  alias:
+  - TS1
+  - Tour de Sécurité n° 1
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [S3, S4]
+  floor_level_note: s'arrête au S3 à l'existant, prolongée au S4 au projet (clh_38cb_p72_6) ; niveaux supérieurs non donnés
+  source_batches: [clh_38cb]
+- id: clh_tour_securite_2
+  display_name: Tour de sécurité n° 2
+  type: access_technique
+  alias:
+  - TS2
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_38cb]
+- id: clh_tour_securite_3
+  display_name: Tour de sécurité n° 3
+  type: access_technique
+  alias:
+  - TS3
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_38cb]
+- id: clh_tour_securite_4
+  display_name: Tour de sécurité n° 4
+  type: access_technique
+  alias:
+  - TS4
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_38cb]
+- id: clh_tour_securite_5
+  display_name: Tour de sécurité n° 5
+  type: access_technique
+  alias:
+  - TS5
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_38cb]
+- id: clh_tour_securite_6
+  display_name: Tour de sécurité n° 6
+  type: access_technique
+  alias:
+  - TS6
+  - Tour de Sécurité n° 6
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [S3, S4]
+  floor_level_note: s'arrête au S3 à l'existant, prolongée au S4 au projet (clh_38cb_p72_7) ; niveaux supérieurs non donnés
+  source_batches: [clh_38cb]
+- id: clh_issue_secours_parking_berger
+  display_name: Issue de secours de l'ancien accès au parking Berger
+  type: access_technique
+  alias:
+  - ancien accès au parking reconverti en issue de secours
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [S3, S4]
+  floor_level_note: du niveau C du parking Berger (S4) à l'ancien Forum, vers le mail (S3) (clh_38cb_p72_8, p72_9)
+  source_batches: [clh_38cb]
+- id: clh_escalier_pompier_ferronnerie
+  display_name: Escalier pompiers de la Ferronnerie
+  type: access_technique
+  alias:
+  - EP Ferronnerie
+  - escalier dédié à l'accès des pompiers
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [surface, S4]
+  floor_level_note: de la voirie au niveau -4 (clh_38cb_p74_5)
+  see_also: [clh_puits_pompiers_saint_honore, clh_ascenseur_ferronnerie]
+  source_batches: [clh_38cb]
+  note: Escalier en colimaçon projeté dans la gaine de l'ascenseur de la Ferronnerie. Voir clh_puits_pompiers_saint_honore (même objet possible, non fusionné).
+- id: clh_escalier_pompier_4
+  display_name: Escalier pompiers EP 4
+  type: access_technique
+  alias:
+  - EP4
+  - EP 4
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_38cb]
+  note: Depuis la grande boucle de la voirie souterraine ; associé à l'accès Lescot (clh_38cb p. 73-74).
+- id: clh_escalier_pompier_7
+  display_name: Escalier pompiers EP 7
+  type: access_technique
+  alias:
+  - EP7
+  - EP 7
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_38cb]
+  note: Depuis le barreau nord-sud de la voirie souterraine ; associé à l'accès Place Carrée (clh_38cb p. 73-74).
+- id: clh_couloir_tapis_m1_m7
+  display_name: Couloir à tapis roulants entre Châtelet ligne 1 et Châtelet lignes 7 et 11 (ouvrage sud)
+  type: corridor
+  alias:
+  - trottoir roulant Châtelet
+  - tapis roulants (sud)
+  alias_ambiguous:
+  - caption: tapis roulants de Châtelet
+    reason: voir clh_couloir_m4_m7
+  - caption: tapis roulants
+    reason: 'clh_concertation2007 p. 1 : second libellé « tapis roulants », ouvrage sud'
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_3e0e, clh_concertation2007]
+  note: 'Ouvrage SUD des deux « tapis roulants » de la concertation 2007 ; « trottoir roulant Châtelet » dans clh_3e0e p. 9 (du pôle Rivoli au pôle Châtelet). Non fusionné avec clh_couloir_m4_m7 : le plan de 2007 dessine deux bandes disjointes mesurées séparément (80 + 20 m au nord, 90 à 120 m au sud) et clh_3e0e place le pôle Rivoli entre les deux. Aucun way conveying=yes de l''extrait OSM du pilote ne lui correspond.'
+- id: clh_couloir_ferronnerie
+  display_name: Couloir de la Ferronnerie
+  type: corridor
+  alias:
+  - couloir de la Ferronnerie
+  - couloir de correspondance vers les lignes 4 et 14
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S4
+  floor_level_note: relie la salle d'échanges (S4) à la station Châtelet des lignes 4 et 14 ; niveau -4 d'après clh_38cb p. 78
+  source_batches: [clh_38cb]
+  note: Distinct du couloir à trottoirs roulants (clh_couloir_m4_m7), cité à côté de lui dans clh_38cb p. 74.
+- id: clh_tunnel_correspondance_m14
+  display_name: Nouveau tunnel de correspondance entre la salle d'échanges et le couloir de la Ferronnerie
+  type: corridor
+  alias:
+  - tunnel de correspondance
+  - nouveau couloir de correspondance avec la ligne 14
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S4
+  source_batches: [clh_38cb]
+- id: clh_mail_marguerite_de_navarre
+  display_name: Mail Marguerite de Navarre (niveau -3)
+  type: corridor
+  alias:
+  - Mail Marguerite de Navarre
+  - mail commercial
+  - le nouveau mail
+  - mail de liaison avec le Forum
+  - nouveau mail de circulation
+  - mail de liaison Marguerite de Navarre
+  alias_ambiguous:
+  - caption: galerie de liaison
+    reason: clh_b00e p. 19 ; à ne pas confondre avec clh_galerie_laterale (niveau -4)
+  - caption: mail de circulation
+    reason: voir clh_galerie_laterale
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S3
+  source_batches: [clh_3e0e, clh_276c, clh_38cb, clh_b00e]
+  note: Circulation projetée au niveau -3 entre le palier de l'accès Marguerite de Navarre et l'ancien Forum, dans des volumes du parking Berger. clh_38cb emploie aussi « mail » pour la galerie du niveau -4 (p. 24, 115).
+- id: clh_place_basse
+  display_name: Place basse de l'ancien Forum (à ciel ouvert, niveau -3)
+  type: space
+  alias:
+  - place basse
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S3
+  part_of: clh_forum
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007, clh_38cb]
+  note: 'État d''avant la Canopée. « Patio » (plan du mail, clh_276c p. 2) désigne probablement le même espace : non repris en alias faute de preuve.'
+- id: clh_parking_berger
+  display_name: Parking Berger (parc sud du Forum)
+  type: space
+  alias:
+  - Parking Berger
+  - Parking Berger niveau -3
+  - parking Berger (niveau C)
+  - Parking Berger niveau C
+  - parc sud (Berger)
+  - Forum Sud
+  - niveau C du parking Berger
+  - Niveaux A+B du parking Berger
+  - stationnement Berger
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [S3, S4]
+  floor_level_note: trois niveaux A, B, C ; le niveau C est de plain-pied avec le S4 (clh_276c_p2_60, clh_38cb_p115_4) ; un niveau au S3 (clh_3e0e_p33_4) ; correspondance de A et B avec les niveaux du Forum non donnée
+  source_batches: [clh_3e0e, clh_276c, clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_parking_rambuteau
+  display_name: Parking Rambuteau (parc nord du Forum)
+  type: space
+  alias:
+  - parking Rambuteau
+  - Forum Nord
+  - parc nord (Rambuteau)
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: [S3, S4]
+  floor_level_note: 'déduction du lecteur : deux niveaux de parking entre le -5 et le -2 (clh_38cb_p100_8)'
+  source_batches: [clh_3e0e, clh_38cb, clh_b00e]
+- id: clh_parking_saint_eustache
+  display_name: Parking Saint-Eustache
+  type: space
+  alias:
+  - parking St Eustache
+  - parc Saint-Eustache
+  - parking Saint-Eustache
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_3e0e, clh_38cb, clh_b00e]
+- id: clh_parking_novotel
+  display_name: Parking Novotel
+  type: space
+  alias:
+  - parking Novotel
+  - stationnement du Novotel
+  - parking privatif du Novotel
+  - places concernées pour l'hôtel Novotel
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_concertation2007, clh_38cb, clh_b00e]
+- id: clh_vsh_grande_boucle
+  display_name: Grande boucle de la voirie souterraine
+  type: space
+  alias:
+  - grande boucle
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  part_of: clh_voirie_souterraine
+  source_batches: [clh_38cb]
+- id: clh_vsh_barreau_nord_sud
+  display_name: Barreau nord-sud de la voirie souterraine
+  type: space
+  alias:
+  - barreau Nord-Sud
+  - barreau de transit Nord-Sud
+  - ex-barreau N-S
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  floor_level: S2
+  part_of: clh_voirie_souterraine
+  source_batches: [clh_38cb]
+- id: clh_sortie_rue_de_rivoli
+  display_name: Sortie rue de Rivoli (station Châtelet)
+  type: access
+  alias:
+  - « rue de Rivoli »
+  osm: [node/677731262, node/677731265]
+  osm_note: railway=subway_entrance, ref=11, name=Rue de Rivoli
+  idfm: []
+  station: chatelet_les_halles
+  numerotations:
+  - number: 11
+    caption: Rue de Rivoli
+    source: OSM ref=11
+  source_batches: [clh_38cb]
+- id: clh_sortie_place_du_chatelet
+  display_name: Sortie place du Châtelet (station Châtelet)
+  type: access
+  alias:
+  - « place du Châtelet »
+  osm: []
+  idfm: []
+  station: chatelet_les_halles
+  source_batches: [clh_38cb]
+  note: 'Aucune entrée de ce nom dans l''extrait OSM du pilote (emprise limitée au sud à 48,858) : osm vide.'
+- id: clh_sortie_place_sainte_opportune
+  display_name: Sortie place Sainte-Opportune (station Châtelet)
+  type: access
+  alias:
+  - « place Saint Opportune »
+  osm: [node/602612813]
+  osm_note: railway=subway_entrance, ref=10, name=Place Sainte-Opportune
+  idfm: []
+  station: chatelet_les_halles
+  numerotations:
+  - number: 10
+    caption: Place Sainte-Opportune
+    source: OSM ref=10
+  source_batches: [clh_38cb]
+- id: clh_sortie_rue_des_lavandieres
+  display_name: Sortie rue des Lavandières (station Châtelet)
+  type: access
+  alias:
+  - « rue des Lavandières »
+  osm: [node/676872599]
+  osm_note: railway=subway_entrance, ref=13, name=Rue des Lavandières
+  idfm: []
+  station: chatelet_les_halles
+  numerotations:
+  - number: 13
+    caption: Rue des Lavandières
+    source: OSM ref=13
+  source_batches: [clh_38cb]
+- id: clh_sortie_rue_saint_denis
+  display_name: Sortie rue Saint-Denis (station Châtelet)
+  type: access
+  alias:
+  - « rue Saint-Denis »
+  osm: [node/677034819]
+  osm_note: railway=subway_entrance, ref=14, name=Rue Saint-Denis
+  idfm: []
+  station: chatelet_les_halles
+  numerotations:
+  - number: 14
+    caption: Rue Saint-Denis
+    source: OSM ref=14
+  source_batches: [clh_38cb]

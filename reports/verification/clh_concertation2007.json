@@ -1,0 +1,164 @@
+[
+ {
+  "id": "clh_concertation2007_p1_4",
+  "verdict": "agreement",
+  "rationale": "Texte p.1 : « 493 000 voyageurs / jour empruntant les RER A, B et D » ; existant ; sigma 24 650 (5 % par jugement) au-dessus de la résolution.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p1_5",
+  "verdict": "agreement",
+  "rationale": "Texte p.1 : « 800 m entre les quais des stations Les Halles (ligne 4) et Châtelet (ligne 7) » ; existant ; sigma 50 = résolution. Réserve : c'est l'étendue du pôle entre deux quais, pas la longueur du couloir clh_couloir_m4_m7 rattaché.",
+  "proposed_correction": "Retirer clh_couloir_m4_m7 de entites ou préciser en note que 800 m n'est pas une longueur de couloir."
+ },
+ {
+  "id": "clh_concertation2007_p1_6",
+  "verdict": "agreement",
+  "rationale": "Texte p.1 : « La gare RER souterraine, noyau du dispositif, a été mise en service en 1977 » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p1_9",
+  "verdict": "agreement",
+  "rationale": "Légende du plan d'ensemble (couche texte) : « Le pôle d'échanges s'étend de la Seine au Forum » ; preuve « legende » juste.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p1_12",
+  "verdict": "agreement",
+  "rationale": "Image (plan d'ensemble, 500 dpi) : libellé « accès Lescot » et flèche pointant le côté est du dessin de la salle d'échanges. Conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p1_13",
+  "verdict": "agreement",
+  "rationale": "Image (plan d'ensemble) : libellé « accès ascenseur », flèche pointant l'extrémité nord de la bande bleu-gris « tapis roulants », à hauteur de « rue de la Ferronnerie », au sud de la salle. Conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p1_15",
+  "verdict": "agreement",
+  "rationale": "Mesure rejouée sur l'image native (150 dpi). Échelle 0-50-100-200 présente sur le même dessin (coin bas gauche, avec flèche du nord) : 200 = 145 px natifs, soit 1,38 m/px. Unité non imprimée ; le mètre est confirmé par deux contrôles (Fontaine des Innocents - Tour Saint-Jacques : 306 unités pour environ 300 m réels ; axes M1 - M11 : 98 unités pour environ 100 m). Relecture de l'emprise, du contact avec la station Les Halles M4 à l'extrémité sud-est du corps principal : environ 141 px, soit 194 m, contre 185 m ± 32,75. Dans le sigma ; sigma = 5 + 15 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p1_17",
+  "verdict": "agreement",
+  "rationale": "Mesure rejouée : bande bleu-gris nord de (1473, 2063) à (1494, 2122) px natifs, soit 64 px = 88 m (93 m avec la pointe nord), contre 80 m ± 14,5. Dans le sigma ; sigma = 2,5 + 15 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p1_18",
+  "verdict": "disagreement",
+  "rationale": "Mesure non reproduite. Profil perpendiculaire sur l'image native : la bande fait 10 px en travers à l'horizontale, soit 9,4 px perpendiculairement = 13 m contours compris ; l'aplat seul, entre les deux traits de contour, fait environ 6 px = 8 m. La valeur dépend donc du choix contour ou aplat (8 à 13 m), écart supérieur au sigma de 2,2 m. La résolution déclarée (1 m) est inférieure au pixel natif (1,38 m).",
+  "proposed_correction": "Retirer le fait (largeur d'un symbole de 6 à 9 pixels, sans valeur pour la maquette) ; à défaut valeur 10 m, résolution 1,4 m, sigma d'au moins 4 m."
+ },
+ {
+  "id": "clh_concertation2007_p1_19",
+  "verdict": "agreement",
+  "rationale": "Mesure rejouée : second tronçon bleu-gris de (1500, 2151) à (1508, 2169) px natifs, 16 à 20 px selon le seuil de couleur, soit 22 à 28 m, contre 20 m ± 5,5. En limite de sigma ; nature de l'objet incertaine (dit en note), confiance 0,3.",
+  "proposed_correction": "Élargir le sigma à 8 m."
+ },
+ {
+  "id": "clh_concertation2007_p1_21",
+  "verdict": "agreement",
+  "rationale": "Mesure rejouée : couloir sud entre l'axe de la ligne 1 (y = 2182) et l'axe de la ligne 11 (y = 2252), 71 px natifs, soit 98 m, contre 90 m ± 16. Dans le sigma. La flèche « tapis roulants » désigne bien aussi ce couloir.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p1_22",
+  "verdict": "agreement",
+  "rationale": "Mesure rejouée : de l'axe de la ligne 1 à l'extrémité sud dessinée (y = 2278 à 2283), 96 à 102 px natifs, soit 133 à 141 m, contre 120 m ± 20,5. En limite de sigma ; extrémité sud peu nette (dit en note).",
+  "proposed_correction": "Valeur 135 m ou sigma porté à 25 m."
+ },
+ {
+  "id": "clh_concertation2007_p1_25",
+  "verdict": "agreement",
+  "rationale": "Image (plan d'ensemble) : station M 11 dessinée est-ouest juste au sud du carré « Tour St-Jacques » ; station M 7 le long du « quai de la Mégisserie », à l'est de « place du Châtelet » ; ce sont les ouvrages les plus au sud. Conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p2_2",
+  "verdict": "disagreement",
+  "rationale": "Valeur et citation exactes (« 92 000 correspondants sur les quais des RER A et B »), mais les champs de = clh_quai_1 et vers = clh_quai_2 décrivent une liaison du quai 1 au quai 2 que le document ne dit pas. Il s'agit de correspondances sur un même quai, sans passer par la salle (p.4 : « Des correspondances quai à quai pour les échanges majeurs entre RER A et B ») ; aucun passage direct n'existe entre deux quais au niveau -5.",
+  "proposed_correction": "Mettre de et vers à null (ou type « espace ») et garder les deux quais dans entites ; ne pas créer d'arc piéton quai 1 - quai 2."
+ },
+ {
+  "id": "clh_concertation2007_p2_18",
+  "verdict": "agreement",
+  "rationale": "Image (vue aérienne, 330 dpi) : légende « Accès existant aux espaces souterrains (Niveaux -1 -2 -3) depuis la voirie », pastille violette « Porte Saint Eustache ». Citation exacte, 12 mots ; preuve « legende » juste.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p2_19",
+  "verdict": "agreement",
+  "rationale": "Même légende, pastille violette « Porte du Jour ». Conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p2_21",
+  "verdict": "agreement",
+  "rationale": "Même légende, pastille violette « Porte Pont-Neuf ». Conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p2_25",
+  "verdict": "agreement",
+  "rationale": "Image (vue aérienne) : légende « Accès existant station Les Halles - Métro ligne 4 », pastille verte « Rue Rambuteau » au nord du Forum ; l'axonométrie porte « accès Rambuteau » avec M 4. Conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p2_42",
+  "verdict": "agreement",
+  "rationale": "Image (axonométrie, 300 dpi) : légende « voiries souterraines » (rose) ; aplats roses sur les faces de coupe près de la Porte Lescot, à l'est de la Place Carrée et sous l'extrémité ouest. Conforme, confiance 0,55.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p3_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.3 : « La reconfiguration des parkings existants serait réalisée dans le cadre du projet » ; citation exacte à la ligature près (« reconfi guration » dans la couche texte) ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p3_4",
+  "verdict": "agreement",
+  "rationale": "Texte p.3 : « La création d'ascenseurs pour l'accès des personnes à mobilité réduite » ; nombre non précisé ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p3_6",
+  "verdict": "agreement",
+  "rationale": "Image et texte p.3 : sous « Au niveau -3, » le panneau porte « Accès à la station Châtelet » suivi de M 4 ; la couche texte met les intertitres dans le désordre et le lecteur a suivi l'ordre visuel, à raison. Projeté ; sigma 0,8.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p3_13",
+  "verdict": "agreement",
+  "rationale": "Image (vue aérienne p.3) : légende « Projet prolongement accès existant jusqu'au pôle transport (Niveau -4) », carrés jaunes « Porte Berger » et « Porte Rambuteau ». Citation exacte ; projeté ; sigma 0,9.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p3_18",
+  "verdict": "agreement",
+  "rationale": "Image (coupe « état projeté », 400 dpi) : tracé rose en zigzag depuis « Place Marguerite de Navarre » jusqu'à la rangée -3, d'où partent une flèche rose vers M 4 et une flèche bleue « vers Forum », puis une dernière boucle jusqu'au -4. Conforme ; nature des volées non indiquée.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p4_1",
+  "verdict": "agreement",
+  "rationale": "Légende du plan p.4 (couche texte et image) : « La salle d'échanges RER - niveau -4 » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p4_4",
+  "verdict": "agreement",
+  "rationale": "Texte p.4 : « Une saturation ponctuelle au niveau des interfaces RER / Métro » ; qualitatif ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_concertation2007_p4_14",
+  "verdict": "agreement",
+  "rationale": "Image (plan du niveau -4, 360 dpi) : flèche rose « Projet nouvel accès Marguerite de Navarre » venant du sud-ouest à travers l'aplat bleu « Parcs de stationnement », raccordée au goulot sud juste avant la fourche vers M 1 7 11 et M 4 14. Flèche du nord, pas d'échelle. Conforme.",
+  "proposed_correction": null
+ }
+]

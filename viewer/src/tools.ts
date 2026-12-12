@@ -1,0 +1,297 @@
+// Tools placed on the map: station or hub search, predefined views, help and shortcuts,
+// first-use tip, reading map (colour, line style, vertical exaggeration).
+import {gradientCss, DEPTH_MAX, ELEVATED_COLOR, UNKNOWN_COLOR} from './depth';
+
+export interface Place {
+  id: string;
+  display_name: string;
+  detail: string;
+  type: 'station' | 'hub';
+  /** search text: name without accents, in lower case, with the lines */
+  key: string;
+}
+
+export type NameView = 'departure' | 'above' | 'oblique' | 'north' | 'east' | 'south' | 'west' | 'below';
+
+export interface CallbacksTools {
+  choosePlace(l: Place): void;
+  view(v: NameView): void;
+  color(): 'line' | 'depth';
+  toggleColor(): void;
+  exag(): number;
+  changeExag(delta: number): void;
+  openProfile(): boolean;
+  toggleProfile(): void;
+}
+
+export const noAccents = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const fr = (v: number, of = 1) => v.toLocaleString('fr-FR', {minimumFractionDigits: of, maximumFractionDigits: of});
+
+function el<K extends keyof HTMLElementTagNameMap>(display_name: K, attrs: Record<string, string> = {}, text?: string): HTMLElementTagNameMap[K] {
+  const e = document.createElement(display_name);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+const VIEWS: {v: NameView; text: string; title: string; key: string}[] = [
+  {v: 'departure', text: '⌂', title: 'Back to the starting view', key: '0'},
+  {v: 'above', text: 'Dessus', title: 'Top view, north up', key: '1'},
+  {v: 'oblique', text: 'Oblique', title: 'Vue oblique', key: '2'},
+  {v: 'north', text: 'N', title: 'Side view, from the north (looking south)', key: 'N'},
+  {v: 'east', text: 'E', title: 'Side view, from the east (looking west)', key: 'E'},
+  {v: 'south', text: 'S', title: 'Side view, from the south (looking north)', key: 'S'},
+  {v: 'west', text: 'O', title: 'Side view, from the west (looking east)', key: 'O'},
+  {v: 'below', text: 'Dessous', title: 'Under the network, looking up', key: '4'}
+];
+
+export function createTools(frame: HTMLElement, places: Place[], r: CallbacksTools): {majReading(): void} {
+  // ---------------- search (accessible drop-down list, accent-insensitive)
+  const bar = el('div', {class: 'outils-carte'});
+  const box = el('div', {class: 'recherche', role: 'search'});
+  const field = el('input', {type: 'search', placeholder: 'Station or hub…  ( / )', 'aria-label': 'Search for a station or a hub', role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'recherche-liste', 'aria-autocomplete': 'list', autocomplete: 'off', spellcheck: 'false'});
+  const list = el('ul', {id: 'recherche-liste', role: 'listbox', 'aria-label': 'Results'});
+  list.hidden = true;
+  box.append(field, list);
+  let results: Place[] = [];
+  let active = -1;
+  const closeList = () => {
+    list.hidden = true;
+    field.setAttribute('aria-expanded', 'false');
+    field.removeAttribute('aria-activedescendant');
+  };
+  const show = () => {
+    list.replaceChildren();
+    if (!results.length) {
+      const li = el('li', {class: 'vide'}, 'No station or hub with this name');
+      list.append(li);
+    }
+    results.forEach((l, i) => {
+      const li = el('li', {role: 'option', id: `res-${i}`, 'aria-selected': String(i === active)});
+      li.append(el('span', {class: 'nom'}, l.display_name), el('span', {class: 'detail'}, l.detail));
+      li.addEventListener('pointerdown', e => {
+        e.preventDefault();
+        choose(i);
+      });
+      list.append(li);
+    });
+    list.hidden = false;
+    field.setAttribute('aria-expanded', 'true');
+    if (active >= 0) {
+      field.setAttribute('aria-activedescendant', `res-${active}`);
+      list.children[active]?.scrollIntoView({block: 'nearest'});
+    }
+  };
+  const search = () => {
+    const q = noAccents(field.value.trim());
+    if (!q) {
+      results = [];
+      closeList();
+      return;
+    }
+    const words = q.split(/\s+/);
+    results = places
+      .filter(l => words.every(m => l.key.includes(m)))
+      .sort((a, b) => Number(!noAccents(a.display_name).startsWith(q)) - Number(!noAccents(b.display_name).startsWith(q)) || (a.type === 'hub' ? -1 : 0) - (b.type === 'hub' ? -1 : 0) || a.display_name.localeCompare(b.display_name, 'fr'))
+      .slice(0, 12);
+    active = results.length ? 0 : -1;
+    show();
+  };
+  const choose = (i: number) => {
+    const l = results[i];
+    if (!l) return;
+    field.value = l.display_name;
+    closeList();
+    field.blur();
+    r.choosePlace(l);
+  };
+  field.addEventListener('input', search);
+  field.addEventListener('focus', () => field.value && search());
+  field.addEventListener('blur', () => setTimeout(closeList, 120));
+  field.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      if (!results.length) return;
+      active = (active + (e.key === 'ArrowDown' ? 1 : -1) + results.length) % results.length;
+      show();
+    } else if (e.key === 'Enter') choose(active < 0 ? 0 : active);
+    else if (e.key === 'Escape') {
+      if (!list.hidden) closeList();
+      else field.blur();
+    } else return;
+    e.preventDefault();
+    e.stopPropagation();
+  });
+
+  // ---------------- predefined views
+  const views = el('div', {class: 'vues', role: 'group', 'aria-label': 'Predefined views'});
+  for (const v of VIEWS) {
+    const b = el('button', {type: 'button', title: `${v.title} (${v.key})`, 'aria-label': v.title, class: v.text.length === 1 ? 'short' : ''}, v.text);
+    b.addEventListener('click', () => r.view(v.v));
+    if (v.v === 'north') views.append(el('span', {class: 'sep', 'aria-hidden': 'true'}, 'side'));
+    views.append(b);
+  }
+
+  // ---------------- aide
+  const buttonHelp = el('button', {type: 'button', class: 'bouton-aide', title: 'Help: gestures and shortcuts (?)', 'aria-label': 'Help: gestures and shortcuts', 'aria-expanded': 'false', 'aria-controls': 'help'}, '?');
+  const help = el('div', {id: 'help', class: 'aide', role: 'dialog', 'aria-label': 'Gestes et raccourcis'});
+  help.hidden = true;
+  const linesHelp: [string, string][] = [
+    ['Glisser', 'pan'],
+    ['Right-click + drag (or Ctrl + drag)', 'rotate and tilt'],
+    ['Wheel', 'zoomer'],
+    ['Double-click on an object', 'centre the view on it (then rotate around it)'],
+    ['Click on a station', 'open the station or the hub'],
+    ['/', 'search for a station or a hub'],
+    ['0 · 1 · 2 · 4', 'starting view · top · oblique · below'],
+    ['N · E · S · O', 'side view from the north, the east, the south, the west'],
+    ['Shift + arrows', 'rotate and tilt'],
+    ['C', 'colour by line or by depth'],
+    ['P', 'long profile of the hovered or chosen line'],
+    ['[ · ]', 'decrease or increase the vertical exaggeration'],
+    ['Esc', 'close'],
+  ];
+  const dl = el('dl');
+  for (const [k, v] of linesHelp) dl.append(el('dt', {}, k), el('dd', {}, v));
+  help.append(el('h2', {}, 'Gestes et raccourcis'), dl);
+  const toggleHelp = (open = help.hidden) => {
+    help.hidden = !open;
+    buttonHelp.setAttribute('aria-expanded', String(open));
+  };
+  buttonHelp.addEventListener('click', () => toggleHelp());
+
+  bar.append(box, views, buttonHelp);
+  frame.append(bar, help);
+
+  // ---------------- first-use tip: disappears at the first gesture or after 15 s
+  const KEY = 'underparis.astuce.vue';
+  let view = false;
+  try {
+    view = localStorage.getItem(KEY) === '1';
+  } catch {
+    /* stockage indisponible */
+  }
+  if (!view) {
+    const tip = el('div', {class: 'astuce', role: 'note'});
+    tip.append(
+      el('span', {}, 'Drag: pan'), el('span', {}, 'Right-click + drag: rotate, tilt'), el('span', {}, 'Double-click on an object: centre'), el('span', {}, '? : aide')
+    );
+    frame.append(tip);
+    const remove = () => {
+      tip.classList.add('partie');
+      setTimeout(() => tip.remove(), 400);
+      try {
+        localStorage.setItem(KEY, '1');
+      } catch {
+        /* rien */
+      }
+      frame.removeEventListener('pointerdown', remove, true);
+    };
+    frame.addEventListener('pointerdown', remove, true);
+    setTimeout(remove, 15000);
+  }
+
+  // ---------------- reading map: colour, line style, exaggeration
+  const reading = el('section', {class: 'lecture', 'aria-label': 'Map reading'});
+  const head = el('div', {class: 'lecture-tete'});
+  const bLine = el('button', {type: 'button', 'aria-pressed': 'false'}, 'By line');
+  const bDepth = el('button', {type: 'button', 'aria-pressed': 'false'}, 'Par profondeur');
+  bLine.addEventListener('click', () => r.color() !== 'line' && r.toggleColor());
+  bDepth.addEventListener('click', () => r.color() !== 'depth' && r.toggleColor());
+  const choiceColor = el('div', {class: 'segmente', role: 'group', 'aria-label': 'Path colour (C)', title: 'Path colour (C)'});
+  choiceColor.append(bLine, bDepth);
+  // collapsible legend (remembered): the map stays readable on a small screen
+  const collapse = el('button', {type: 'button', class: 'lecture-replier', 'aria-expanded': 'true', title: 'Collapse the legend'}, 'collapse');
+  head.append(el('span', {class: 'titre-lecture'}, 'Color'), choiceColor, collapse);
+  const rampe = el('div', {class: 'rampe'});
+  const barRampe = el('div', {class: 'rampe-barre'});
+  barRampe.style.background = gradientCss();
+  const ticks = el('div', {class: 'rampe-graduations'});
+  for (let p = 0; p <= DEPTH_MAX; p += p < 20 ? 5 : 10) {
+    const t = el('span', {}, p === 0 ? 'ground' : `${p}`);
+    t.style.left = `${(p / DEPTH_MAX) * 100}%`;
+    ticks.append(t);
+  }
+  const plus = el('span', {}, `${DEPTH_MAX} m et +`);
+  plus.style.left = '100%';
+  plus.className = 'fin';
+  ticks.append(plus);
+  const other = el('div', {class: 'rampe-autres note'});
+  const badge = (c: number[], t: string) => {
+    const s = el('span');
+    const i = el('i');
+    i.style.background = `rgb(${c.join(',')})`;
+    s.append(i, t);
+    return s;
+  };
+  other.append(badge(ELEVATED_COLOR, 'above ground'), badge(UNKNOWN_COLOR, 'sol inconnu'));
+  rampe.append(el('div', {class: 'note'}, 'Depth below ground (m), central value'), barRampe, ticks, other);
+  const strokes = el('div', {class: 'lecture-traits note'});
+  strokes.innerHTML =
+    '<span><svg viewBox="0 0 26 6" aria-hidden="true"><line x1="1" x2="25" y1="3" y2="3"/></svg>published or dimensioned</span>' +
+    '<span><svg viewBox="0 0 26 6" aria-hidden="true"><line x1="1" x2="25" y1="3" y2="3" stroke-dasharray="6 3"/></svg>converted, interpolated</span>' +
+    '<span><svg viewBox="0 0 26 6" aria-hidden="true"><line x1="1" x2="25" y1="3" y2="3" stroke-dasharray="1.5 2.5"/></svg>valeur type</span>';
+  const exag = el('div', {class: 'lecture-exag'});
+  const minus = el('button', {type: 'button', 'aria-label': 'Decrease the vertical exaggeration', title: 'Decrease the vertical exaggeration ( [ )'}, '−');
+  const valExag = el('output', {'aria-live': 'polite'});
+  const plusB = el('button', {type: 'button', 'aria-label': 'Increase the vertical exaggeration', title: 'Increase the vertical exaggeration ( ] )'}, '+');
+  minus.addEventListener('click', () => r.changeExag(-1));
+  plusB.addEventListener('click', () => r.changeExag(1));
+  const bProfile = el('button', {type: 'button', class: 'bouton-profil', 'aria-pressed': 'false', title: 'Long profile of a line (P)'}, 'Long profile');
+  bProfile.addEventListener('click', () => r.toggleProfile());
+  exag.append(el('span', {class: 'titre-lecture'}, 'Hauteurs'), minus, valExag, plusB, bProfile);
+  reading.append(head, rampe, strokes, exag);
+  frame.append(reading);
+  const KEY_LEGEND = 'underparis.legende.replie';
+  const applyFallback = (folded: boolean) => {
+    reading.classList.toggle('replie', folded);
+    collapse.textContent = folded ? 'legend' : 'collapse';
+    collapse.title = folded ? 'Expand the legend' : 'Collapse the legend';
+    collapse.setAttribute('aria-expanded', String(!folded));
+  };
+  try {
+    applyFallback(localStorage.getItem(KEY_LEGEND) === '1');
+  } catch {
+    /* stockage indisponible */
+  }
+  collapse.addEventListener('click', () => {
+    const folded = !reading.classList.contains('replie');
+    applyFallback(folded);
+    try {
+      localStorage.setItem(KEY_LEGEND, folded ? '1' : '0');
+    } catch {
+      /* rien */
+    }
+  });
+
+  // ---------------- keyboard shortcuts (outside input fields)
+  document.addEventListener('keydown', e => {
+    const target = e.target as HTMLElement;
+    if (target.closest('input, select, textarea, [contenteditable]') || e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key;
+    if (k === '/') {
+      field.focus();
+      field.select();
+    } else if (k === '?') toggleHelp();
+    else if (k === 'Escape' && !help.hidden) toggleHelp(false);
+    else if (k === 'c' || k === 'C') r.toggleColor();
+    else if (k === 'p' || k === 'P') r.toggleProfile();
+    else if (k === '[') r.changeExag(-1);
+    else if (k === ']') r.changeExag(1);
+    else if (!e.shiftKey && /^[0124]$/.test(k)) r.view(({'0': 'departure', '1': 'above', '2': 'oblique', '4': 'below'} as const)[k as '0']);
+    else if (/^[nesoNESO]$/.test(k) && !e.shiftKey) r.view(({n: 'north', e: 'east', s: 'south', o: 'west'} as const)[k.toLowerCase() as 'n']);
+    else return;
+    e.preventDefault();
+  });
+
+  return {
+    majReading() {
+      const depth = r.color() === 'depth';
+      bLine.setAttribute('aria-pressed', String(!depth));
+      bDepth.setAttribute('aria-pressed', String(depth));
+      rampe.hidden = !depth;
+      valExag.textContent = `×${fr(r.exag(), r.exag() % 1 ? 1 : 0)}`;
+      valExag.title = r.exag() === 1 ? 'true scale' : `heights multiplied by ${fr(r.exag(), 1)} relative to ground distances`;
+      bProfile.setAttribute('aria-pressed', String(r.openProfile()));
+    }
+  };
+}

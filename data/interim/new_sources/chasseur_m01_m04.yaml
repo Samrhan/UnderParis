@@ -1,0 +1,540 @@
+# Sources déclarées par le chasseur de profondeurs, lot m01_m04 (métro 1, 2, 3, 3 bis, 4). Consultation : 2026-12-12.
+# Sources déjà déclarées ailleurs et réutilisées sans retéléchargement : archiveorg_soyer_profil_geol_m1 (Soyer 1934, faits sur
+# Château de Vincennes) et igedd_ae_m4_2011 (aucune profondeur), toutes deux dans documentaliste_poles.yaml.
+# wikipedia_fr, wikipedia_en, wikipedia_de sont aussi déclarées par les lots m05_m09 et m10_m14 (mêmes identifiants, même répertoire).
+# acces : ok / inaccessible (robots.txt, refus du serveur ou compte exigé). Aucun contournement.
+sources:
+- id: wikipedia_fr
+  title: 'Wikipédia (fr) : pages des stations et des lignes 1, 2, 3, 3 bis et 4 (pages /wiki/ seulement)'
+  url: https://fr.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/
+  note: 505 pages en cache ; une empreinte .sha256 par page à côté de chaque fichier. Déjà en cache avant ce lot (aucun retéléchargement). Ancrages Cité,
+    Barbara, Bagneux, ligne 3 bis ; pentes et mentions « à fleur de sol ».
+- id: wikipedia_en
+  title: 'Wikipédia (en) : pages des stations et des lignes 1, 2, 3, 3 bis et 4 (pages /wiki/ seulement)'
+  url: https://en.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/
+  note: 454 pages en cache ; une empreinte .sha256 par page à côté de chaque fichier. Déjà en cache. Aucune valeur propre au lot (fourchette 19-25 m de
+    la ligne 3 bis traduite du français ; RER A à Étoile).
+- id: wikipedia_de
+  title: 'Wikipédia (de) : pages des stations et des lignes 1, 2, 3, 3 bis et 4 (pages /wiki/ seulement)'
+  url: https://de.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/
+  note: 265 pages en cache ; une empreinte .sha256 par page à côté de chaque fichier. Pages des stations du lot et des lignes téléchargées par ce lot (une
+    requête toutes les 2 s). Ancrages Cité (19,83 m), Saint-Michel (15,4 m), Porte des Lilas.
+- id: wikipedia_it
+  title: 'Wikipédia (it) : pages des stations et des lignes 1, 2, 3, 3 bis et 4 (pages /wiki/ seulement)'
+  url: https://it.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/it/
+  note: 100 pages en cache ; une empreinte .sha256 par page à côté de chaque fichier. Pages des stations du lot téléchargées par ce lot. Un ancrage (Cité,
+    20 m).
+- id: wikipedia_es
+  title: 'Wikipédia (es) : pages des stations et des lignes 1, 2, 3, 3 bis et 4 (pages /wiki/ seulement)'
+  url: https://es.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/es/
+  note: 100 pages en cache ; une empreinte .sha256 par page à côté de chaque fichier. Pages des stations du lot téléchargées par ce lot. Un ancrage (Cité,
+    plus de 20 m).
+- id: wikipedia_nl
+  title: 'Wikipédia (nl) : pages des stations et des lignes 1, 2, 3, 3 bis et 4 (pages /wiki/ seulement)'
+  url: https://nl.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/nl/
+  note: 100 pages en cache ; une empreinte .sha256 par page à côté de chaque fichier. Pages des stations du lot téléchargées par ce lot. Un ancrage (Barbara,
+    25 m) ; RER A à Étoile.
+- id: wikipedia_ru
+  title: 'Wikipédia (ru) : pages des stations et des lignes 1, 2, 3, 3 bis et 4 (pages /wiki/ seulement)'
+  url: https://ru.wikipedia.org/wiki/
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/ru/
+  note: '98 pages en cache ; une empreinte .sha256 par page à côté de chaque fichier. Pages des stations du lot téléchargées par ce lot. Champs de profondeur
+    des infoboîtes vides : aucune valeur.'
+- id: archiveorg_lechemindefermt01biengoog
+  title: J. Hervieu (préface F. Bienvenüe), Le chemin de fer métropolitain municipal de Paris, t. I (ligne 1, circulaire Nord), Béranger, 1903
+  url: https://archive.org/details/lechemindefermt01biengoog
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: 'domaine public (statut archive.org : NOT_IN_COPYRIGHT)'
+  republishable: oui (ouvrage du domaine public ; numérisation Google/archive.org)
+  date: '2026-12-12'
+  sha256: 8028c8f5c40508d8302985482d3ef8ed0b6250e6b189c863b853b026cab250e1
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_lechemindefermt01biengoog/lechemindefermt01biengoog.pdf
+  files:
+  - display_name: lechemindefermt01biengoog.pdf
+    sha256: 8028c8f5c40508d8302985482d3ef8ed0b6250e6b189c863b853b026cab250e1
+  - display_name: lechemindefermt01biengoog_djvu.txt
+    sha256: c09b30005bf05873abf6382b015f298087d1e3bf8221a96b46070d7f3c6baed0
+  - display_name: metadata.json
+    sha256: 5d3ebfecbf8d9db84f12d959c651b8cf167074bd3511482f7f4de59281346fe2
+  usage: ancrages et faits
+  note: 'PDF sans couche texte : page PDF = page imprimée + 19. Valeurs relues sur les images de pages (p. 90, 91, 124, 134, 166, 183, 207). Planches de
+    profils en long (pl. IV, XIV) non numérisées lisiblement.'
+- id: archiveorg_lechemindefermt00biengoog
+  title: J. Hervieu, Le chemin de fer métropolitain municipal de Paris, t. II (circulaire Sud, ligne 3), Béranger, 1908
+  url: https://archive.org/details/lechemindefermt00biengoog
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: 'domaine public (statut archive.org : NOT_IN_COPYRIGHT)'
+  republishable: oui (ouvrage du domaine public ; numérisation Google/archive.org)
+  date: '2026-12-12'
+  sha256: ea6be8416f3333dad96f726ddad7dc8da17e99e8f9adf9c3fd7927062b5ebc37
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_lechemindefermt00biengoog/lechemindefermt00biengoog.pdf
+  files:
+  - display_name: lechemindefermt00biengoog.pdf
+    sha256: ea6be8416f3333dad96f726ddad7dc8da17e99e8f9adf9c3fd7927062b5ebc37
+  - display_name: lechemindefermt00biengoog_djvu.txt
+    sha256: 7cbfe3394ecfedac16cdde19bb5febc2cc679b69dfd8bf05f704d04d33b75f9c
+  - display_name: lechemindefermt00biengoog_djvu.xml
+    sha256: a0637dd18b3fd46bdc49948a1ab1926e6d33f93fd8b8c2b7ac62a3cc5a63d404
+  - display_name: lechemindefermt00biengoog_hocr_searchtext.txt.gz
+    sha256: 06b4a770dd680ad315df369144cc499d9d6bb6778cfd342d279110d62b32784d
+  - display_name: lechemindefermt00biengoog_page_numbers.json
+    sha256: 4bcce5974ab2d103d9dcbad0c0589bc80967ff15c59c23e6c6930fd95dd5c7aa
+  - display_name: metadata.json
+    sha256: 0039b2a1c839d690130cf7f98672d3fca387c9e93b3d72a261f5b5d260c8a077
+  usage: ancrages et faits
+  note: 'Pagination irrégulière (p. 346 = page 399 du PDF, p. 354 = page 409). Valeurs relues sur image : p. 346, 354 ; l''OCR lit mal certains chiffres
+    (16,52 lu 46,32).'
+- id: archiveorg_lemtropolitaind00bietgoog
+  title: L. Biette, Le métropolitain de Paris, 1906
+  url: https://archive.org/details/lemtropolitaind00bietgoog
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: 'domaine public (statut archive.org : NOT_IN_COPYRIGHT)'
+  republishable: oui (ouvrage du domaine public ; numérisation Google/archive.org)
+  date: '2026-12-12'
+  sha256: 58d9e9650d0924d16e5305180ebfb02fc687e77a241f3bfbe3223e8c1b2777fb
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_lemtropolitaind00bietgoog/lemtropolitaind00bietgoog.pdf
+  files:
+  - display_name: lemtropolitaind00bietgoog.pdf
+    sha256: 58d9e9650d0924d16e5305180ebfb02fc687e77a241f3bfbe3223e8c1b2777fb
+  - display_name: lemtropolitaind00bietgoog_djvu.txt
+    sha256: 2ac576474f51655925fdec3a3e88e5c6afb83c15ee4dc2b263fc2fd35632289a
+  - display_name: metadata.json
+    sha256: 85392449108071da0eebc6207ca2779351c9451a65cf4db2cab1c1171083b746
+  usage: ancrages et faits
+  note: 'Page PDF = page imprimée + 10. Valeurs relues sur image : p. 42, 43, 53.'
+- id: archiveorg_mmoires92frangoog
+  title: 'Mémoires et compte rendu des travaux de la Société des ingénieurs civils de France, 1905 (vol. 1) : travaux du Métropolitain, traversée sous la
+    Seine'
+  url: https://archive.org/details/mmoires92frangoog
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: 'domaine public (statut archive.org : NOT_IN_COPYRIGHT)'
+  republishable: oui (ouvrage du domaine public ; numérisation Google/archive.org)
+  date: '2026-12-12'
+  sha256: 913171977debb479f908647ef6e759344c7c3e4e6dd1f09dedbb37a384e3c37d
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_mmoires92frangoog/mmoires92frangoog_djvu.txt
+  files:
+  - display_name: metadata.json
+    sha256: 48d86903be13ec1b826f09f4c970d145843b3be1862d411e9bed1781a821bd1d
+  - display_name: mmoires92frangoog_djvu.txt
+    sha256: 913171977debb479f908647ef6e759344c7c3e4e6dd1f09dedbb37a384e3c37d
+  - display_name: mmoires92frangoog_hocr_pageindex.json.gz
+    sha256: 377f2c7e723b90a1b4de587b82ede0fb91a3a43414a7221e179e0afb0300e61d
+  - display_name: page_n419.jpg
+    sha256: f2f4c118a304058379bb7edd8bc78d216897539d055ced47689cfc92bc0ae2bc
+  - display_name: page_n430.jpg
+    sha256: 40e86e2a1c00fab670c2f36b16e689292acbd00fe6712853b23fa7df2fcdbd5f
+  - display_name: page_n431.jpg
+    sha256: 72d16985bd9db0d69b3702403e26f4f063ed62397fbd37ec39535c4579167ac5
+  - display_name: page_n436.jpg
+    sha256: 5918e715426f1092e2e721978a51d4e765092d22360574060ed2df2adecc3332
+  - display_name: page_n437.jpg
+    sha256: 3a1bb9eb9dd2b180af8c3373de68b0701b17fab923f1b17d123425018cf6a70d
+  - display_name: page_n926.jpg
+    sha256: 89ba067dab5d140b4430712012b21d267e311e2c27f6d2a691a4163fe96b8ed3
+  - display_name: page_n927.jpg
+    sha256: 07b6f8c9d64534f1f505c87c67fa38e49b5fd2397acf37ee5b2b33aab220e0fc
+  usage: ancrages et faits
+  note: 'Texte OCR complet ; pages relues sur image : p. 408 (n419), 419 (n430), 420 (n431), 426 (n437), 911 (n926), 912 (n927). Le feuillet n436 est une
+    planche.'
+- id: archiveorg_comptesrendusde22sessgoog
+  title: F. Bienvenüe, « Le chemin de fer métropolitain municipal de Paris », Association française pour l'avancement des sciences, comptes rendus de la
+    session de Paris, séance du 4 août 1900 (p. 309 et suivantes)
+  url: https://archive.org/details/comptesrendusde22sessgoog
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: 'domaine public (statut archive.org : NOT_IN_COPYRIGHT)'
+  republishable: oui (ouvrage du domaine public ; numérisation Google/archive.org)
+  date: '2026-12-12'
+  sha256: 57705cdbc51859b16d0378ac75e973acfc460de2662bae9a451b13c9ad3cb24a
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_comptesrendusde22sessgoog/comptesrendusde22sessgoog_djvu.txt
+  files:
+  - display_name: comptesrendusde22sessgoog_djvu.txt
+    sha256: 57705cdbc51859b16d0378ac75e973acfc460de2662bae9a451b13c9ad3cb24a
+  - display_name: comptesrendusde22sessgoog_hocr_pageindex.json.gz
+    sha256: a46e179085fad45725f0ae02eb746e4a6bd2efd590146cd15b47ae99675a294f
+  - display_name: metadata.json
+    sha256: 061bcb8aa574c9dcf0d4f2c6d253f879ae3cf962ee5caa9737e6fb88398b63ec
+  - display_name: page_n328.jpg
+    sha256: d4b65e5a785838b27a82d90cb9c486453cfdecf558b9f83d109c67d3acd4eac5
+  - display_name: page_n329.jpg
+    sha256: 82975efe4f16b19294ac675086f45d6033bd07dd7fd8d3a0d03c3d049a022425
+  - display_name: page_n332.jpg
+    sha256: 9853fd8c1c8ec22c1a877bff7d01d162b83e7da87e40fd14d7c698c799c5b72f
+  - display_name: page_n333.jpg
+    sha256: fc4db8f721590d6fa0ced1a48f7e02a99c106d1e7c7fdc9f881cc390410b184e
+  usage: ancrages et faits
+  note: 'Texte OCR complet ; pages relues sur image : p. 314 (n328), 315 (n329), 318 (n332), 319 (n333). Les cotes de nappe et de fond de fouille des pages
+    suivantes ne sont lues qu''en OCR.'
+- id: archiveorg_geniecivil4819unse
+  title: 'Le Génie civil, t. XLVIII (novembre 1905 - avril 1906) : A. Dumas, « Traversée de la Seine par la ligne métropolitaine n° 4 » (p. 65-72)'
+  url: https://archive.org/details/geniecivil4819unse
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: inconnue (aucun statut dans les métadonnées archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 4b4bb861bf88781be28db7829f0b67d22295cad4ab11a7cd860b6cb136666921
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4819unse/geniecivil4819unse_djvu.txt
+  files:
+  - display_name: geniecivil4819unse_djvu.txt
+    sha256: 4b4bb861bf88781be28db7829f0b67d22295cad4ab11a7cd860b6cb136666921
+  - display_name: geniecivil4819unse_hocr_pageindex.json.gz
+    sha256: e75c7ee2d595df0a0b25b0d4ef29976ae5bd378946a8b037178ff175a80d13ce
+  - display_name: metadata.json
+    sha256: 8b5429fa6f3b6de636c380613c7db9c8df65c908d445f2af74d7dba0ef3ff2e1
+  - display_name: page_n89.jpg
+    sha256: e646ac004fe3c6ce9002ef8e0a6973c7ee15953b221c59edc5a84abbd156f25c
+  - display_name: page_n90.jpg
+    sha256: 7629a10b5cc48990ce3b10bee1fdf65d83be7a0410e640dd6b88d3f6c62b14b5
+  - display_name: page_n91.jpg
+    sha256: b355f44977cf8bb76e6d0d9f47d0a5e69f48b995989284af09e02834a9fb74e7
+  - display_name: page_n92.jpg
+    sha256: 3d2cbe8b08e0f98c3bd575c37482700b158f6079c2ba44956bc2a840739e1ae7
+  - display_name: page_n93.jpg
+    sha256: ad00fb1aa809d6a2381b7daace83437934d7d94e34b3a753bae32504b41083d5
+  usage: ancrages et faits
+  note: 'Texte OCR médiocre ; pages relues sur image : p. 68 (n89), 69 (n90), 70 (n91), 71 (n92), 72 (n93). Aucun statut de droits dans les métadonnées
+    : licence inconnue donc non republiable par règle (publication de 1905-1906, vraisemblablement dans le domaine public).'
+- id: drieat_m4_dossier_presse
+  title: RATP, dossier de presse « Prolongement de la ligne 4 à Bagneux », 13 janvier 2022 (12 p.)
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/dossier_presse.pdf
+  format: PDF (couche texte)
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 91d1718ed7a1ef8fd8e1f44dfa45077bc3a1654d80aba4f6b70dea03a1a7eb90
+  access: ok
+  access_state: ok
+  file: data/raw/docs/drieat_m4_dossier_presse/dossier_presse.pdf
+  usage: ancrages et faits
+  note: Profondeur de quai de Barbara (20 m) et de Bagneux - Lucie Aubrac (8 m), p. 5 ; tunnel entre 15 et 25 m, p. 4.
+- id: aftes_pl4_2022
+  title: AFTES, présentation du prolongement de la ligne 4 (2022, 41 diapositives)
+  url: https://www.aftes.fr/wp-content/uploads/2022/10/presentation-pl4-aftes-2022.pdf
+  format: PDF (couche texte)
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 45d50278797fbc406393defded86bc50ffd0f1f6252e5ce22a565c0febbdefbd
+  access: ok
+  access_state: ok
+  file: data/raw/docs/aftes_pl4_2022/presentation-pl4-aftes-2022.pdf
+  usage: ancrages et faits
+  note: Quais de la station « Verdun Sud » (Barbara) à 25 m, diapositive 25 ; 30 m de dénivelé M4/M15 à Bagneux, diapositive 12.
+- id: archiveorg_mmoires69frangoog
+  title: Mémoires de la Société des ingénieurs civils de France, 1899 (vol. 2)
+  url: https://archive.org/details/mmoires69frangoog
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: 'domaine public (statut archive.org : NOT_IN_COPYRIGHT)'
+  republishable: oui (ouvrage du domaine public ; numérisation Google/archive.org)
+  date: '2026-12-12'
+  sha256: dcd494a2136c663372f68f6adf21402979702a6247a692e8a9583162f4ec4991
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_mmoires69frangoog/mmoires69frangoog_djvu.txt
+  files:
+  - display_name: metadata.json
+    sha256: 7e64c1ad637be638c51114cdc18227cad8cb8ca991c7e40c4a3e1722552c78b3
+  - display_name: mmoires69frangoog_djvu.txt
+    sha256: dcd494a2136c663372f68f6adf21402979702a6247a692e8a9583162f4ec4991
+  usage: consultée, aucune valeur retenue
+  note: 'Consulté (texte OCR) : aucune cote de station du lot.'
+- id: archiveorg_le-chemin-de-fer-metropolitain-de-paris-1931
+  title: Le chemin de fer métropolitain de Paris (brochure, 1931)
+  url: https://archive.org/details/le-chemin-de-fer-metropolitain-de-paris-1931
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: bf4da4ed6607e99084ba2425034e8bb37b89de5c07495a1de886ad41968612b7
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_le-chemin-de-fer-metropolitain-de-paris-1931/LeCheminDeFerMetropolitainDeParis-1931orig_djvu.txt
+  files:
+  - display_name: LeCheminDeFerMetropolitainDeParis-1931orig_djvu.txt
+    sha256: bf4da4ed6607e99084ba2425034e8bb37b89de5c07495a1de886ad41968612b7
+  - display_name: metadata.json
+    sha256: 8ef9d1b811696e03e3447f5cc838cd81c478f99a9de2bf118e7c4d9128ffd7eb
+  usage: consultée, aucune valeur retenue
+  note: 'Consulté : aucune profondeur.'
+- id: archiveorg_biostor-269569
+  title: S. Meunier, « Intérêt géologique des travaux du métropolitain de Paris », 1906
+  url: https://archive.org/details/biostor-269569
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: CC BY-NC 3.0
+  republishable: oui (attribution, usage non commercial)
+  date: '2026-12-12'
+  sha256: 424cdfe40a8f4bc4d1d26f8ecc8172d4463985c3f9ef896e1739a59182e85d02
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_biostor-269569/biostor-269569_djvu.txt
+  files:
+  - display_name: biostor-269569_djvu.txt
+    sha256: 424cdfe40a8f4bc4d1d26f8ecc8172d4463985c3f9ef896e1739a59182e85d02
+  - display_name: metadata.json
+    sha256: e37d979ac2c41690e0bb489e0b730d82fb9e9b18dc0d9f49521c6a7e17b12dbc
+  usage: consultée, aucune valeur retenue
+  note: 'Consulté : aucune cote utile.'
+- id: archiveorg_la-revue-electrique-vol-14
+  title: La Revue électrique, vol. 14
+  url: https://archive.org/details/la-revue-electrique-vol-14
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 2f278d11061d955fb9a708ff79f4d98a05759c7f549f33b058eecb19713ade63
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_la-revue-electrique-vol-14/La Revue Électrique vol 14_djvu.txt
+  files:
+  - display_name: La Revue Électrique vol 14_djvu.txt
+    sha256: 2f278d11061d955fb9a708ff79f4d98a05759c7f549f33b058eecb19713ade63
+  - display_name: metadata.json
+    sha256: b6a67ba9073532fc00a35a16fb99af52b47c19b653fb936e5210937e9f834ed5
+  usage: consultée, aucune valeur retenue
+  note: 'Consulté : rien d''utile.'
+- id: archiveorg_laroussemensueli02auguoft
+  title: Larousse mensuel illustré, t. 2 (1907)
+  url: https://archive.org/details/laroussemensueli02auguoft
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 9644e1e9be639b04fb97dd0432afba703fa9da56a64f19d81c38dab5a0791eec
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_laroussemensueli02auguoft/laroussemensueli02auguoft_djvu.txt
+  files:
+  - display_name: laroussemensueli02auguoft_djvu.txt
+    sha256: 9644e1e9be639b04fb97dd0432afba703fa9da56a64f19d81c38dab5a0791eec
+  - display_name: metadata.json
+    sha256: ee466fe1fc4332c39fdf00704296f03a1ee85aa70da8eafad91288125bb0949d
+  usage: consultée, aucune valeur retenue
+  note: 'Consulté : rien d''utile.'
+- id: archiveorg_encyclopedie-municipale-de-la-ville-de-paris
+  title: Encyclopédie municipale de la Ville de Paris (1902)
+  url: https://archive.org/details/encyclopedie-municipale-de-la-ville-de-paris
+  format: texte OCR (djvu.txt), PDF image, images de pages (JPEG)
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 6f50da9f66d81e1225d241769339465144a5536c37b4b8ea5fdf89fb28731f0b
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_encyclopedie-municipale-de-la-ville-de-paris/Encyclopédie_municipale_de_la_ville_[...]Aïtoff_David_bpt6k37013m_djvu.txt
+  files:
+  - display_name: Encyclopédie_municipale_de_la_ville_[...]Aïtoff_David_bpt6k37013m_djvu.txt
+    sha256: 6f50da9f66d81e1225d241769339465144a5536c37b4b8ea5fdf89fb28731f0b
+  - display_name: metadata.json
+    sha256: 8891b4f3fd07a14d6f27e7f44825eb3bb603a46ee482a90949f77ebe49944f6f
+  usage: consultée, aucune valeur retenue
+  note: 'Consulté : rien d''utile.'
+- id: archiveorg_recherche
+  title: 'archive.org : résultats de recherche (catalogue et plein texte) ayant servi à trouver les ouvrages'
+  url: https://archive.org/advancedsearch.php
+  format: JSON
+  license: sans objet (résultats de recherche)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_recherche/
+  files:
+  - display_name: fts_3c7835993e.json
+    sha256: 24a80c0b00dda7d5aa50ee1939fecadf8bdc09022cb23bc966c435bd8208ad0e
+  - display_name: fts_6b565176da.json
+    sha256: d5b8d3661746f50cce768790733a7af271f75d19b739f27130a0dfb1ed72db2f
+  - display_name: fts_7b9e6675ac.json
+    sha256: de530dab96b35d85f3694c5c26d1fada4b19db3ea7b24c83dc33b9a168726937
+  - display_name: fts_be9128c6ce.json
+    sha256: 475f879c0d0ef9c78923acb3f4674a5d082b68f2214356b40052998b500cc3ff
+  - display_name: fts_e600705158.json
+    sha256: ffc57a23eac29568664823d2f5cd725455cb7a7169caf6db16d3a9c1ae9af708
+  - display_name: recherche_05b2de1fd7.json
+    sha256: 233e6d2c19cabb6ac27983b51f1c32fbdd4a35a3441a4aeff75f8ec0453a0d6f
+  - display_name: recherche_20b18267c7.json
+    sha256: 64bd6952e61a5876a50b056021eee85a8c82dc864daa02cd515242b8e015ec08
+  - display_name: recherche_60696d622e.json
+    sha256: 71a3c2f62b5e3f665b31fd30657279c48651d748f6e8de687ef0ef6f4fde2c1a
+  - display_name: recherche_eb19c6e64e.json
+    sha256: ac9354e0dfb6eef3119d5a9b9a5fb7b4601fb07d99f35fde0a5a6e44ef7115bd
+  - display_name: recherche_ee39842cc1.json
+    sha256: d75619b412a92a39a809aa6cdc53c7de1abea63290d4325d085b4debfc19e1f5
+  - display_name: recherche_m05m09_21bf2f8969.json
+    sha256: df801c57618d80d318d3dfeaccb10a1e1be43bc4fd547981d7efe9b62a221b91
+  - display_name: recherche_m05m09_37876e2c72.json
+    sha256: 37a469316735700e71817a5d011cf0c76c88fa0be647ab1dc9dd322fdfc28d41
+  - display_name: recherche_m05m09_5a674bce33.json
+    sha256: 13c0e0dff520a03de96dd6fbfd9bb98ac91f9d52d2ed1568d35b17324dbc805a
+  - display_name: recherche_m05m09_a6d5cf4590.json
+    sha256: b64a5aa8bd5e64853e8aba0aca8812e199bfaa07ff169eaedd2efc281ecbd2e5
+  - display_name: recherche_m05m09_aea5a50003.json
+    sha256: 80bbc5de403819cccd47fa7d442adc70f46bdbce8ee2648a9195a214a3c4a549
+  - display_name: recherche_m05m09_bfadee5d20.json
+    sha256: 4b14b83a8a39477f14ecefddc159f137755d7e0b4406f5201024a29843b3b604
+  - display_name: recherche_m05m09_f95f7a904b.json
+    sha256: 98f2387bde70042ca36c0cb8e5e58db9845e0365f5811b15981bad8dc35e28aa
+  - display_name: recherche_metropolitain_paris.json
+    sha256: be03910512bbe610941ee70dd9e55e9df06ae96f06ea736b3f12472182cab55f
+  usage: repérage seulement
+  note: Requêtes sans aucune donnée du projet ni de l'utilisateur ; robots.txt d'archive.org respecté (seuls /control/ et /report/ sont interdits).
+- id: structurae
+  title: 'Structurae : fiches « Cité Metro Station », « Traversée sous-fluviale de Météor », « Tunnel sous-fluvial des Invalides »'
+  url: https://structurae.net/en/structures/cite-metro-station
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 65626903bfb1220066e05fd00669f97ac450fbea8559cd48c65222807fbfa59d
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/
+  files:
+  - display_name: cite-metro-station.html
+    sha256: 65626903bfb1220066e05fd00669f97ac450fbea8559cd48c65222807fbfa59d
+  - display_name: traversee-sous-fluviale-de-meteor.html
+    sha256: 7b867a9ae242a0a4ec04932c39843cf10f13f19ac7ab9aa60f3b80129d9be4eb
+  - display_name: tunnel-sous-fluvial-des-invalides.html
+    sha256: c74eec81d22646c773d4be302d946fdd1b1a103225af51c235b33f2c994b3e11
+  usage: consultée, aucune valeur retenue
+  note: La fiche de la station Cité ne donne aucune profondeur.
+- id: ratp_fr
+  title: Site ratp.fr (pages de stations, communiqués)
+  url: https://www.ratp.fr/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 403 pour le client du projet. Non contourné.
+- id: info_gouv_fr
+  title: info.gouv.fr (communiqués sur le prolongement de la ligne 4)
+  url: https://www.info.gouv.fr/
+  format: HTML
+  license: Licence Ouverte (probable)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 403. Non contourné.
+- id: iledefrance_mobilites_fr
+  title: Site iledefrance-mobilites.fr (pages projets)
+  url: https://www.iledefrance-mobilites.fr/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt renvoie 403 : hôte tenu pour fermé.'
+- id: gallica_bnf
+  title: 'Gallica (BnF) : Le Génie civil, profils en long du Métropolitain, Hervieu'
+  url: https://gallica.bnf.fr/
+  format: images, PDF
+  license: domaine public / conditions BnF
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt renvoie 403 : hôte tenu pour fermé. Les planches de profils en long (Hervieu pl. IV, XIV, XXXVII ; Le Génie civil t. 48 pl. V) y seraient
+    lisibles.'
+- id: cnum_cnam
+  title: 'CNUM (Cnam) : Hervieu, Le chemin de fer métropolitain municipal de Paris (avec planches)'
+  url: https://cnum.cnam.fr/
+  format: images, PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt : « Disallow: /PDF/ » et pages de visionneuse dans un fichier aux groupes mal formés ; lu de façon prudente comme une interdiction (choix
+    consigné).'
+- id: madeleine_bastille_meteor
+  title: J. Tricoire, Un siècle de métro en 14 lignes / « Du Madeleine-Bastille à Météor » (ouvrages imprimés)
+  url: https://archive.org/
+  format: livre (prêt numérique)
+  license: droits réservés
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'Prêt numérique soumis à un compte : non consulté.'

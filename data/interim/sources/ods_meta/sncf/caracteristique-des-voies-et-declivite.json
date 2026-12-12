@@ -1,0 +1,159 @@
+{
+ "portal": "sncf",
+ "dataset": "caracteristique-des-voies-et-declivite",
+ "title": "Caractéristique des voies et déclivité",
+ "license": "Open Database License (ODbL)",
+ "modified": "2020-05-26T16:15:10+00:00",
+ "data_processed": "2026-11-24T13:22:16+00:00",
+ "num_records": 7889,
+ "publisher": "SNCF Réseau",
+ "themes": [
+  "Description du réseau"
+ ],
+ "keywords": [
+  "SNCF RESEAU",
+  "Voies",
+  "Infrastructure",
+  "Déclivité",
+  "Géolocalisation"
+ ],
+ "territory": [
+  "World"
+ ],
+ "geometries": [
+  "world"
+ ],
+ "fields": [
+  {
+   "display_name": "code_ligne",
+   "caption": "﻿CODE_LIGNE",
+   "type": "text",
+   "description": "Identifiant SNCF Réseau d'une ligne ferroviaire du réseau ferré national (RFN)\n"
+  },
+  {
+   "display_name": "lib_ligne",
+   "caption": "LIB_LIGNE",
+   "type": "text",
+   "description": "Libellé de la ligne"
+  },
+  {
+   "display_name": "nom_voie",
+   "caption": "NOM_VOIE",
+   "type": "text",
+   "description": "Code alphanumérique identifiant une voie au sein d'une gare ou d'un tronçon ferroviaire du réseau ferré national (RFN).\n"
+  },
+  {
+   "display_name": "code_voie",
+   "caption": "CODE_VOIE",
+   "type": "text",
+   "description": "Code ferro-localisation de la voie sur le tronçon de ligne. Concaténation (Ligne + Nom_voie)\n"
+  },
+  {
+   "display_name": "type",
+   "caption": "TYPE",
+   "type": "text",
+   "description": "Type de déclivité"
+  },
+  {
+   "display_name": "valeur",
+   "caption": "VALEUR",
+   "type": "double",
+   "description": "Valeur de la pente en degré"
+  },
+  {
+   "display_name": "rg_troncon",
+   "caption": "RG_TRONCON",
+   "type": "int",
+   "description": "Numéro d'ordre identifiant un segment de ligne ferroviaire au sein du réseau ferré national (RFN)\n"
+  },
+  {
+   "display_name": "pkd",
+   "caption": "PKD",
+   "type": "text",
+   "description": "Point kilométrique début"
+  },
+  {
+   "display_name": "pkf",
+   "caption": "PKF",
+   "type": "text",
+   "description": "Point kilométrique fin"
+  },
+  {
+   "display_name": "idgaia",
+   "caption": "IDGAIA",
+   "type": "text",
+   "description": "Identifiant technique de l'objet\n"
+  },
+  {
+   "display_name": "x_d_l93",
+   "caption": "X_D_L93",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection Lambert 93 du point de début d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "y_d_l93",
+   "caption": "Y_D_L93",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection Lambert 93 du point de début d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "x_f_l93",
+   "caption": "X_F_L93",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection Lambert 93 du point de fin d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "y_f_l93",
+   "caption": "Y_F_L93",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection Lambert 93 du point de fin d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "x_d_wgs84",
+   "caption": "X_D_WGS84",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection WGS84 du point de début d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "y_d_wgs84",
+   "caption": "Y_D_WGS84",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection WGS84 du point de début d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "x_f_wgs84",
+   "caption": "X_F_WGS84",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection WGS84 du point de fin de la voie ferroviaire\n"
+  },
+  {
+   "display_name": "y_f_wgs84",
+   "caption": "Y_F_WGS84",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection WGS84 du point de fin d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "c_geo_d",
+   "caption": "C_GEO_D",
+   "type": "geo_point_2d",
+   "description": "Code de localisation géographique au début du tronçon.\n"
+  },
+  {
+   "display_name": "c_geo_f",
+   "caption": "C_GEO_F",
+   "type": "geo_point_2d",
+   "description": " Code de localisation géographique à la fin du tronçon.\n"
+  },
+  {
+   "display_name": "ligne_libelle",
+   "caption": "Ligne : Libelle",
+   "type": "text",
+   "description": null
+  }
+ ],
+ "attached_parts": [],
+ "description": "🔹 Que représente ce jeu de données ? Ce jeu de données recense les portions de voies du réseau ferré pour lesquelles une mesure de déclivité a été réalisée. La déclivité est exprimée dans le sens des points kilométriques (PK) croissants, en millimètres par mètre (mm/m). Elle peut correspondre à une rampe, lorsque la valeur est positive, à un palier, lorsque la valeur est nulle, ou à une pente, lorsque la valeur est négative. 📦 Information sur le format Format : Shapefile (fichiers .shp, .dbf, .shx, .prj). Géométrie : Lignes (LineString ou MultiLineString). Système de coordonnées : Lambert 93 et WGS84 (EPSG : 3857). 🎯 Utilisations préconisées et non conseillées ✅ Préconisé : Cartographier et analyser les rampes, paliers et pentes des portions de voie mesurées. Réaliser des études préliminaires sur le profil longitudinal et les contraintes du réseau. ❌ Non conseillé : Considérer les portions absentes comme ayant une déclivité nulle ou comme dépourvues de contrainte. Dimensionner une circulation, une charge remorquée ou des travaux à partir de ces seules données. 🏭 Information sur la production Producteur : SNCF Réseau. Référentiel : Référentiel Géographique SNCF Réseau - RGI. Contact : LD_RESEAU_GUICHET_DATA@reseau.sncf.fr . Fréquence de mise à jour : Annuelle. Dernière date d’extraction : 16/01/2026. ⚠️ Précision et qualité des données Actualisation : La publication Annuelle peut ne pas refléter la réalité du terrain. Des suppressions, créations ou modifications survenues depu",
+ "url_page": "https://ressources.data.sncf.com/explore/dataset/caracteristique-des-voies-et-declivite/information/",
+ "url_export_forbidden_by_robots": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/caracteristique-des-voies-et-declivite/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

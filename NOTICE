@@ -1,0 +1,16 @@
+UnderParis (Sous Paris): approximate 3D map of the Paris underground
+Copyright 2026 The UnderParis project authors
+
+The code in this repository (Python pipeline, web application, tests) is distributed under the Apache License,
+Version 2.0 (LICENSE file).
+
+The texts written by the project (reports, log, decisions) and the scripts stored under data/ are also under the
+Apache License 2.0.
+
+The DATA in this repository (data files in data/, captures, files produced for the map) is not under the Apache
+License: it derives from open databases that each keep their own license, including the OpenStreetMap ODbL license,
+with share-alike. See DATA_LICENSES.md.
+
+This product contains data © OpenStreetMap contributors (ODbL 1.0), from IGN (RGE ALTI, BD TOPO,
+Géoportail de l'urbanisme: Licence Ouverte Etalab 2.0), from Apur (ODbL 1.0), from Wikidata (CC0 1.0) and sentences
+from Wikipedia (CC BY-SA 4.0).

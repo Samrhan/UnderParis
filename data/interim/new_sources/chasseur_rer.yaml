@@ -1,0 +1,886 @@
+# Sources du chasseur de profondeurs, lot rer (RER A à E). Ne modifie pas SOURCES.yaml.
+# Champs : id, titre, url, format, licence, republiable, date, sha256, acces, etat_acces, fichier, note.
+# Sources déjà déclarées par le documentaliste et réutilisées ici sans nouveau téléchargement (voir
+# documentaliste_poles.yaml) : igedd_ae_eole_defense_2015, mrae_gdn_2019, pref_idf_gdn_rapport_ep,
+# jonroma_rgcf_1938_sceaux, hal_craup_3334_rer_a (relu, rien de plus), pref_idf_eole_dp_tunnelier.
+- id: wikipedia_de:Bahnhof Auber
+  title: 'Wikipédia DE : Bahnhof Auber'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Auber
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 1e27abc5dec2634a730386a24b4b193fe1972029c5c23cc9a6c6df2109864677
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Auber.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Avenue Foch
+  title: 'Wikipédia DE : Bahnhof Avenue Foch'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Avenue_Foch
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a7f74287f053d271f9dfd88dbc1951e6426241f47dc81d2a4a89396c9a60e8d4
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Avenue Foch.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Bibliothèque François Mitterrand
+  title: 'Wikipédia DE : Bahnhof Bibliothèque François Mitterrand'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Bibliothèque_François_Mitterrand
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 36a2a9e2ab4c26a42945cd005a1cf0ca6b447176d4cf49c8bed5b32e948fd077
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Bibliothèque François Mitterrand.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Champ de Mars - Tour Eiffel
+  title: 'Wikipédia DE : Bahnhof Champ de Mars - Tour Eiffel'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Champ_de_Mars_-_Tour_Eiffel
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f93c1079d6ced0c839831d3ae13913494c18daae38df0aeb1a92184eef23d4d7
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Champ de Mars - Tour Eiffel.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Châtelet - Les Halles
+  title: 'Wikipédia DE : Bahnhof Châtelet - Les Halles'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Châtelet_-_Les_Halles
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 1de1606812a8e17b303cc972c2183894d2d3ea68424c58207cd56cacc05e3fe8
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Châtelet - Les Halles.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Denfert-Rochereau
+  title: 'Wikipédia DE : Bahnhof Denfert-Rochereau'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Denfert-Rochereau
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 3017dea3a90360b4fc431c6af7ce8d615adcd4e0cf8c847cab0231cf11363354
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Denfert-Rochereau.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Haussmann - Saint-Lazare
+  title: 'Wikipédia DE : Bahnhof Haussmann - Saint-Lazare'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Haussmann_-_Saint-Lazare
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 6597fb5bacf0c47f117e498d619ac51895368ae951977c1de0d8ebdca52b26fb
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Haussmann - Saint-Lazare.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Luxembourg (Paris)
+  title: 'Wikipédia DE : Bahnhof Luxembourg (Paris)'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Luxembourg_(Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 698d5cf2f335dd2d567dd2fe61e53fbce0cf76c1d995b37d7528763f8bbb4407
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Luxembourg (Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Magenta (Frankreich)
+  title: 'Wikipédia DE : Bahnhof Magenta (Frankreich)'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Magenta_(Frankreich)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: b02d9ea15de5879cf606618e4f726ce5e574edacc00758bd529377ff2f316ac2
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Magenta (Frankreich).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Citée dans les ancrages ou les faits.
+- id: wikipedia_de:Bahnhof Nation
+  title: 'Wikipédia DE : Bahnhof Nation'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Nation
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 71bbaa5dcf6eb9a8a2f49ccf9f9f3138ca27c7d163b620e982c6d8864edb1ca4
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Nation.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Neuilly - Porte Maillot
+  title: 'Wikipédia DE : Bahnhof Neuilly - Porte Maillot'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Neuilly_-_Porte_Maillot
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 79605b029dcc06c6cfb115992f1fbd75549a2b923de44a56c25c0190c4182243
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Neuilly - Porte Maillot.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Paris-Gare-de-Lyon
+  title: 'Wikipédia DE : Bahnhof Paris-Gare-de-Lyon'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Paris-Gare-de-Lyon
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 10a72438f10baf73fa40d13fee8a23a44d039dea732de48cd66270f419b38dd2
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Paris-Gare-de-Lyon.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Port-Royal
+  title: 'Wikipédia DE : Bahnhof Port-Royal'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Port-Royal
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 26d6e8eb74c926e5765a1487f9be1afef29eda493c67d8a8cdf5fb5cac2a6a5d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Port-Royal.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Péreire - Levallois
+  title: 'Wikipédia DE : Bahnhof Péreire - Levallois'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Péreire_-_Levallois
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 3bf26a22a92d41756244e3311abb75e867ef2a321ee2b9b355757cf8a8b97582
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Péreire - Levallois.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Saint-Michel - Notre-Dame
+  title: 'Wikipédia DE : Bahnhof Saint-Michel - Notre-Dame'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Saint-Michel_-_Notre-Dame
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 644fe36b1884a21e89a0864d519edd6838851a0b2e1482acce7b95e2d616d47f
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Saint-Michel - Notre-Dame.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Gare des Invalides
+  title: 'Wikipédia DE : Gare des Invalides'
+  url: https://de.wikipedia.org/wiki/Gare_des_Invalides
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 3e5e8ff6530c3fc4ca5993bc74331551be83d52ffcd9a37cf60a96e4792e5f42
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Gare des Invalides.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:RER A
+  title: 'Wikipédia DE : RER A'
+  url: https://de.wikipedia.org/wiki/RER_A
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: c2e3da08bf64cb15f3d0a7b2c8040bdc368e47ec3cc1c19d238813562c5a250d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/RER A.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:RER B
+  title: 'Wikipédia DE : RER B'
+  url: https://de.wikipedia.org/wiki/RER_B
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: ef5fc75fbd54bd07e9efd5e318f13be211b6ab077b8c33ffba8385ce6b548c1a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/RER B.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:RER C
+  title: 'Wikipédia DE : RER C'
+  url: https://de.wikipedia.org/wiki/RER_C
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: b0b147621b8568eb734e4f102bd027b03125e13ffb9ffc6dc27286e151e74ecb
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/RER C.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:RER D
+  title: 'Wikipédia DE : RER D'
+  url: https://de.wikipedia.org/wiki/RER_D
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 6d105a470e92414eb30f62c1160cea15459f0fadc68ef6276a4218519069d24a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/RER D.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:RER E
+  title: 'Wikipédia DE : RER E'
+  url: https://de.wikipedia.org/wiki/RER_E
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: d9db7dac6e137d23a5444737273eaff1698ca5f27506d9f1ac2af762cda676f9
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/RER E.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_de:Réseau express régional d’Île-de-France
+  title: 'Wikipédia DE : Réseau express régional d’Île-de-France'
+  url: https://de.wikipedia.org/wiki/Réseau_express_régional_d’Île-de-France
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f9202b2103e782faa199bb2dfc1c6295daa728727a8832321583086d8420fbb1
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Réseau express régional d’Île-de-France.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_en:Charles de Gaulle–Étoile station
+  title: 'Wikipédia EN : Charles de Gaulle–Étoile station'
+  url: https://en.wikipedia.org/wiki/Charles_de_Gaulle–Étoile_station
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 5e925c82d5023b10ffc23b386c8f164c5f049279a15a096373583ba088548094
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/Charles de Gaulle–Étoile station.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare d'Antony
+  title: 'Wikipédia FR : Gare d''Antony'
+  url: https://fr.wikipedia.org/wiki/Gare_d'Antony
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 935fcda197263587fad42cf1dd5935137f1e1e8e0bdbafbf7ef95752004ca262
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare d'Antony.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare d'Haussmann - Saint-Lazare
+  title: 'Wikipédia FR : Gare d''Haussmann - Saint-Lazare'
+  url: https://fr.wikipedia.org/wiki/Gare_d'Haussmann_-_Saint-Lazare
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a4654a3240125b568cb6fe79d10dd7948189535a0d2fe4d816db66172e7eec6d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare d'Haussmann - Saint-Lazare.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Boulainvilliers
+  title: 'Wikipédia FR : Gare de Boulainvilliers'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Boulainvilliers
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: c211697373e5cd06bbef966d5fb59d2bf0360372f6c267d02d849e8860ab0dde
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Boulainvilliers.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Charles-de-Gaulle - Étoile
+  title: 'Wikipédia FR : Gare de Charles-de-Gaulle - Étoile'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Charles-de-Gaulle_-_Étoile
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 8f3cdd199fb674bd23e3a975530f5ce99edd30adba19fc6036535de36adc9390
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Charles-de-Gaulle - Étoile.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Magenta
+  title: 'Wikipédia FR : Gare de Magenta'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Magenta
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 58d1490c04004ee29a0860511805ad64090e42351f3e43e1ca2efb58f622a822
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Magenta.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Nanterre-Préfecture
+  title: 'Wikipédia FR : Gare de Nanterre-Préfecture'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Nanterre-Préfecture
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 40f68778724d617c54b3524f65841e76c6b217b74532142cfa92f2c8afc6a366
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Nanterre-Préfecture.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Nation
+  title: 'Wikipédia FR : Gare de Nation'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Nation
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f6062f8801c1cfb6716f3caefb78d901435c10419a09a1440104422670d0022c
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Nation.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Neuilly - Porte Maillot
+  title: 'Wikipédia FR : Gare de Neuilly - Porte Maillot'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Neuilly_-_Porte_Maillot
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 2bcb206b7e5beba12ee6f7140207b4c3eb6da93f2f1aeb07243e97483d02f5be
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Neuilly - Porte Maillot.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Paris-Austerlitz
+  title: 'Wikipédia FR : Gare de Paris-Austerlitz'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Paris-Austerlitz
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: d35ddab79c7ae7a67ca10cafdf3676464d27bb786ff2b79f8de0179019adb710
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Paris-Austerlitz.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Paris-Nord
+  title: 'Wikipédia FR : Gare de Paris-Nord'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Paris-Nord
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 5afcfd659e2a9a5c4467a95a021b6ee14f3070b270c356372ab0d0e680025f1d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Paris-Nord.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Saint-Ouen
+  title: 'Wikipédia FR : Gare de Saint-Ouen'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Saint-Ouen
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: b246edb52f7d00711674ead4c84447cfa9844a7f5f9ec4ff38306589e3f7545b
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Saint-Ouen.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de Viroflay-Rive-Gauche
+  title: 'Wikipédia FR : Gare de Viroflay-Rive-Gauche'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Viroflay-Rive-Gauche
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: e2fe1e76c73115f1aabe6b7e74878ad6278cc6e3ae14d109c7d4baba46f12d3d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Viroflay-Rive-Gauche.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de l'avenue Foch
+  title: 'Wikipédia FR : Gare de l''avenue Foch'
+  url: https://fr.wikipedia.org/wiki/Gare_de_l'avenue_Foch
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 0df8bf393170f4488de60f70d15f134b2c7a5b4bac76f1d878d302816dea6221
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de l'avenue Foch.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de l'avenue Henri-Martin
+  title: 'Wikipédia FR : Gare de l''avenue Henri-Martin'
+  url: https://fr.wikipedia.org/wiki/Gare_de_l'avenue_Henri-Martin
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 785a00100452cda4bcac98aaa89ee3f3c46dee441270b7e5df1a19d62ac04782
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de l'avenue Henri-Martin.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de l'avenue du Président-Kennedy
+  title: 'Wikipédia FR : Gare de l''avenue du Président-Kennedy'
+  url: https://fr.wikipedia.org/wiki/Gare_de_l'avenue_du_Président-Kennedy
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: c6ccde7e6fd196931c6506c44af7e7100f9c22944d7c00c98002fc08fc298b4f
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de l'avenue du Président-Kennedy.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de la Bibliothèque François-Mitterrand
+  title: 'Wikipédia FR : Gare de la Bibliothèque François-Mitterrand'
+  url: https://fr.wikipedia.org/wiki/Gare_de_la_Bibliothèque_François-Mitterrand
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 302bc8aa16fcd3a6f1d542a387aed22ae0794cbda2dd7a5d9fbf30c98fd24d52
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de la Bibliothèque François-Mitterrand.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de la Défense
+  title: 'Wikipédia FR : Gare de la Défense'
+  url: https://fr.wikipedia.org/wiki/Gare_de_la_Défense
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 686a5694e9d2e7baf90b4d62c4641d986aafdcc7f61b586e0af0a2a194c0bea4
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de la Défense.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare de la Porte de Clichy
+  title: 'Wikipédia FR : Gare de la Porte de Clichy'
+  url: https://fr.wikipedia.org/wiki/Gare_de_la_Porte_de_Clichy
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: e68acd4be23981eec24374d2ae452d03d7b09e059973db23d52c1c8de79ca2e1
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de la Porte de Clichy.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare des Invalides
+  title: 'Wikipédia FR : Gare des Invalides'
+  url: https://fr.wikipedia.org/wiki/Gare_des_Invalides
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 32eee2ec1361a2559c8e1649a1b76f63631150e4ebf179eada57ab9c34e81e00
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare des Invalides.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare du Champ de Mars - Tour Eiffel
+  title: 'Wikipédia FR : Gare du Champ de Mars - Tour Eiffel'
+  url: https://fr.wikipedia.org/wiki/Gare_du_Champ_de_Mars_-_Tour_Eiffel
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 0b6629977eff68bffbdc48a04ad8f7651d5a600f903cefed4c9f4e0fa064cd9f
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare du Champ de Mars - Tour Eiffel.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare du Luxembourg
+  title: 'Wikipédia FR : Gare du Luxembourg'
+  url: https://fr.wikipedia.org/wiki/Gare_du_Luxembourg
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 3bb8d714057678fcbffddc980347506d72c072af2864e87c83f63366a2479765
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare du Luxembourg.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare du Musée d'Orsay
+  title: 'Wikipédia FR : Gare du Musée d''Orsay'
+  url: https://fr.wikipedia.org/wiki/Gare_du_Musée_d'Orsay
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 3857af695db8e941048bcfef0091edd4a813e2745bcd9202fd2aaa6206bc4df2
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare du Musée d'Orsay.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare du Pont de l'Alma
+  title: 'Wikipédia FR : Gare du Pont de l''Alma'
+  url: https://fr.wikipedia.org/wiki/Gare_du_Pont_de_l'Alma
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: bd0d5d7b4ca6609b8fff7485914829c1d33cb8b9518a2a488659a967b6937841
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare du Pont de l'Alma.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Gare du Pont du Garigliano - Hôpital européen Georges-Pompidou
+  title: 'Wikipédia FR : Gare du Pont du Garigliano - Hôpital européen Georges-Pompidou'
+  url: https://fr.wikipedia.org/wiki/Gare_du_Pont_du_Garigliano_-_Hôpital_européen_Georges-Pompidou
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 54a66c1184c04d32b7e22686ef4e6007f2fb4b09c715efa20f995a4763635953
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare du Pont du Garigliano - Hôpital européen Georges-Pompidou.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Ligne A du RER d'Île-de-France
+  title: 'Wikipédia FR : Ligne A du RER d''Île-de-France'
+  url: https://fr.wikipedia.org/wiki/Ligne_A_du_RER_d'Île-de-France
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 7c4b716baaebb090d9fd6dd77817fe842c177a74e08a6d7986b3408482b89382
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne A du RER d'Île-de-France.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Ligne E du RER d'Île-de-France
+  title: 'Wikipédia FR : Ligne E du RER d''Île-de-France'
+  url: https://fr.wikipedia.org/wiki/Ligne_E_du_RER_d'Île-de-France
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 367c88fc76f205053a3e621213a1e5d57c06e4aa9f484bc61d4546d8bb9721a9
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne E du RER d'Île-de-France.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Ligne d'Ermont - Eaubonne à Champ-de-Mars
+  title: 'Wikipédia FR : Ligne d''Ermont - Eaubonne à Champ-de-Mars'
+  url: https://fr.wikipedia.org/wiki/Ligne_d'Ermont_-_Eaubonne_à_Champ-de-Mars
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: e49f7323045294f954b429fc19e911e83f2fe617207b50193d331f26e6056e79
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne d'Ermont - Eaubonne à Champ-de-Mars.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Ligne de Paris-Bastille à Marles-en-Brie
+  title: 'Wikipédia FR : Ligne de Paris-Bastille à Marles-en-Brie'
+  url: https://fr.wikipedia.org/wiki/Ligne_de_Paris-Bastille_à_Marles-en-Brie
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a9c84d9b9dcc02883f2156bbbc221fb38478da9644ee2c73638daac8994e31bd
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne de Paris-Bastille à Marles-en-Brie.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_fr:Ligne de Petite Ceinture
+  title: 'Wikipédia FR : Ligne de Petite Ceinture'
+  url: https://fr.wikipedia.org/wiki/Ligne_de_Petite_Ceinture
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a6f4cee424215adb052f03c34ec0454781736e25dd9bfbb40614400d13441008
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne de Petite Ceinture.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_fr:Ligne de Pont-Cardinet à Auteuil – Boulogne
+  title: 'Wikipédia FR : Ligne de Pont-Cardinet à Auteuil – Boulogne'
+  url: https://fr.wikipedia.org/wiki/Ligne_de_Pont-Cardinet_à_Auteuil_–_Boulogne
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 7f1f89cd0f372e19cd31edde3856a858da7f34146d8067a3358b07fa2e05d176
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne de Pont-Cardinet à Auteuil – Boulogne.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Ligne de Quai-d'Orsay à Paris-Austerlitz
+  title: 'Wikipédia FR : Ligne de Quai-d''Orsay à Paris-Austerlitz'
+  url: https://fr.wikipedia.org/wiki/Ligne_de_Quai-d'Orsay_à_Paris-Austerlitz
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 16d5a10c1a13e43887eebd75a996ad6cc853d4ab1d38422337649e1da5771491
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne de Quai-d'Orsay à Paris-Austerlitz.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_fr:Ligne de Sceaux
+  title: 'Wikipédia FR : Ligne de Sceaux'
+  url: https://fr.wikipedia.org/wiki/Ligne_de_Sceaux
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 0a3127bf188b54599bd3114de73b2f4090f78f4b212a192e9aba4effca4d595a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne de Sceaux.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_fr:Ligne des Invalides à Versailles-Rive-Gauche
+  title: 'Wikipédia FR : Ligne des Invalides à Versailles-Rive-Gauche'
+  url: https://fr.wikipedia.org/wiki/Ligne_des_Invalides_à_Versailles-Rive-Gauche
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: d08a1f2bad40960f7643c0a55f10cbee4668fd8420c3a5186bd1615ab10e99f6
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne des Invalides à Versailles-Rive-Gauche.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Lue, aucune valeur retenue.
+- id: wikipedia_fr:Prolongement de la ligne E du RER d'Île-de-France à l'ouest
+  title: 'Wikipédia FR : Prolongement de la ligne E du RER d''Île-de-France à l''ouest'
+  url: https://fr.wikipedia.org/wiki/Prolongement_de_la_ligne_E_du_RER_d'Île-de-France_à_l'ouest
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: d893ea266fd90ffdbe3e0c45d55566c0059fa2a30852991d642c8b2506a7cd5e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Prolongement de la ligne E du RER d'Île-de-France à l'ouest.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Réseau express régional d'Île-de-France
+  title: 'Wikipédia FR : Réseau express régional d''Île-de-France'
+  url: https://fr.wikipedia.org/wiki/Réseau_express_régional_d'Île-de-France
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 7660f8e120223350148c034ad303d8dda1d8b3d99e5399a3ca66eec34f09634e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Réseau express régional d'Île-de-France.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, chemin /wiki/, 2,5 s entre requêtes). Citée dans les ancrages ou les faits.
+- id: wikipedia_fr:Tunnel Châtelet-Gare du Nord
+  title: 'Wikipédia FR : Tunnel Châtelet-Gare du Nord'
+  url: https://fr.wikipedia.org/wiki/Tunnel_Châtelet-Gare_du_Nord
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 205e7a7e379c53382721e8e7734039fe49bdede0846b4376f2764ab4e7c39246
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Tunnel Châtelet-Gare du Nord.html
+  note: Déjà en cache (adaptateur wikipedia.py). Citée dans les ancrages ou les faits.
+- id: tunnels_ferroviaires_fiches
+  title: 'Inventaire des tunnels ferroviaires de France : fiches 75101.1, 75105.1, 75105.2, 75107.1, 75110.1 à 75110.3, 75113.1, 75113.3, 75113.4, 75116.1, 92062.1
+    à 92062.3'
+  url: https://www.tunnels-ferroviaires.org/fiches/tu75/<numéro>.pdf
+  format: PDF
+  license: CC BY-NC-ND 4.0 (mention du site)
+  republishable: non
+  date: '2026-12-12'
+  sha256: voir les fichiers .sha256 du dossier
+  access: ok
+  access_state: ok
+  file: data/raw/docs/tunnels_ferroviaires_fiches/
+  note: 'Fiches d''amateurs : longueur, nature, « altitude moyenne » arrondie par ouvrage (objet non dit). 6 fiches citées (RER C et réseau RER souterrain) ; les
+    fiches 75110.x, 75113.1, 75113.3 et 92062.x (ouvrages de surface ou hors RER) sont lues sans valeur retenue. Empreintes dans les .sha256 voisins.'
+- id: tunnels_ferroviaires_75117_4
+  title: 'Inventaire des tunnels ferroviaires de France : fiche 75117.4, galerie de Clichy'
+  url: https://www.tunnels-ferroviaires.org/fiches/tu75/75117.4.pdf
+  format: PDF
+  license: CC BY-NC-ND 4.0 (mention du site)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 7a632850d0b96afc1d0bf9560753c13f4a6f1f2435bc594184ccf7e31a69a842
+  access: ok
+  access_state: ok
+  file: data/raw/docs/tunnels_ferroviaires_75117_4/75117.4.pdf
+  note: 'RER C entre Batignolles et Saint-Ouen : 2 301 m, altitude moyenne 30 m.'
+- id: tunnels_ferroviaires_index
+  title: 'Inventaire des tunnels ferroviaires de France : accueil et listes des départements 75 et 92'
+  url: https://www.tunnels-ferroviaires.org/index.php?page=Inventaire&type=Departement&dpt=75
+  format: HTML
+  license: CC BY-NC-ND 4.0 (mention du site)
+  republishable: non
+  date: '2026-12-12'
+  sha256: voir les fichiers .sha256 du dossier
+  access: ok
+  access_state: ok
+  file: data/raw/docs/tunnels_ferroviaires_index/
+  note: Listes des ouvrages ; sert à repérer les fiches. Les départements 93 et 94 ne sont pas explorés.
+- id: icop_travaux_956_cso
+  title: 'Revue Travaux n° 956 (12/2019), extrait : congélation pour le passage de la ligne 14 sous la gare RER C de Saint-Ouen'
+  url: https://www.icop.it/wp-content/uploads/2021/08/956-travaux_souterrains-congelation-CSO.pdf
+  format: PDF
+  license: Inconnue (article de revue, tous droits réservés probables)
+  republishable: non
+  date: '2026-12-12'
+  sha256: cf4864a727a8f4e43b03219d3f48fe941770dbd7fbb3505bdfc6cfe8b496b351
+  access: ok
+  access_state: ok
+  file: data/raw/docs/icop_travaux_956_cso/956-travaux_souterrains-congelation-CSO.pdf
+  note: 'Gare RER C de Saint-Ouen : tranchée couverte de 12 m de profondeur et 18 m de large, fondations à 27 m (p. 2). 1 ancrage, 2 faits.'
+- id: icop_integral269
+  title: 'Tunnels et espace souterrain (AFTES) n° 269 (2019), extrait : ligne 14 lot T03, congélation de sol (ouvrage cadre sous le RER C à Saint-Ouen)'
+  url: https://www.icop.it/wp-content/uploads/2021/08/integral269-36obnv-lb.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 21f14e4b2927a4b5efb8cb870133f8d3728afec4e51e210484c4bdc55b196fc8
+  access: ok
+  access_state: ok
+  file: data/raw/docs/icop_integral269/integral269-36obnv-lb.pdf
+  note: Ouvrage cadre de 26 m sous le RER C ; aucune profondeur du RER C. Lu, rien retenu.
+- id: icop_travaux_2015_pcy
+  title: 'Revue Travaux n° 916 (07-08/2015), extrait : fondations spéciales de la station Porte de Clichy de la ligne 14'
+  url: https://www.icop.it/wp-content/uploads/2020/05/Article-revue-Travaux-Juin-2015-PCY.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 8838a59dffea43753ee6df4e53649fea785ebd5d4f667cbd65438ebf78838fab
+  access: ok
+  access_state: ok
+  file: data/raw/docs/icop_travaux_2015_pcy/Article-revue-Travaux-Juin-2015-PCY.pdf
+  note: 'Concerne la station de métro Porte de Clichy (ligne 14), pas la gare RER C : rien retenu pour ce lot. Donne la nappe à 8 m de profondeur (24 m NGF) : à signaler
+    au lot M10-M14.'
+- id: afgc_porte_maillot_2020
+  title: 'AFGC Île-de-France : visite de la gare Eole Porte Maillot, 27/01/2020'
+  url: https://www.afgc.asso.fr/app/uploads/2014/01/2020_01_27_porte_maillot_v2.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 1350b975f585f055f734a52947a51757d9d2ece0743641ef996e7b91c08f22b9
+  access: ok
+  access_state: ok
+  file: data/raw/docs/afgc_porte_maillot_2020/2020_01_27_porte_maillot_v2.pdf
+  note: « L'ouvrage a une profondeur de 30 m » (p. 1). 1 ancrage.
+- id: iesf_eole_2020
+  title: 'IESF, 16/10/2020 : M. Pré, réalisation du projet Eole dans le secteur CNIT - La Défense (diaporama)'
+  url: https://www.iesf.fr/offres/doc_inline_src/752/201016_IESF_EOLE_Michel_PRE.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: 589376b70bbbdbe79ada6afb67df7e0f60b7517098a5615187d5366b6fef1749
+  access: ok
+  access_state: ok
+  file: data/raw/docs/iesf_eole_2020/201016_IESF_EOLE_Michel_PRE.pdf
+  note: '39 diapositives, coupes de la gare sous le CNIT (p. 6, 15, 21) : texte pauvre, images non lues. Aucune valeur retenue ; mériterait un lecteur de documents.'
+- id: cpdp_eole_configuration_tunnel
+  title: 'CPDP débat public Eole 2010 : configuration du tunnel, fonctionnalités des gares, dossier du maître d''ouvrage'
+  url: https://cpdp.debatpublic.fr/cpdp-rer-e/DOCS/ETUDES_COMPLEMENTAIRES/CONFIGURATION_TUNNEL.PDF
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'L''hôte ne répond pas (robots.txt : délai dépassé, comme pour le documentaliste). Autres pièces repérées : .../ETUDES_COMPLEMENTAIRES/FONCTIONNALITES_DES_GARES___ETU.PDF,
+    .../DOSSIER_MO/EOLE_PARTIE2.PDF. Ce sont les meilleures pistes pour le profil en long d''Eole.'
+- id: web_parisladefense_eole
+  title: 'Paris La Défense : page du projet de gare Eole'
+  url: https://parisladefense.com/en/project/eole-cnit-defense
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: HTTP 404 (page déplacée) ; non recherchée ailleurs. La valeur annoncée par le moteur de recherche (32 m sous le CNIT) n'a pas pu être vérifiée et n'est pas
+    retenue de cette source.
+- id: pantin_parcours_eole
+  title: 'Ville de Pantin : brochure « Parcours d''architecture Eole »'
+  url: https://pantin.fr/fileadmin/Brochures_Parcours_d_architecture/eole.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'Hôte fermé : robots.txt répond 403 (statut en cache). Non contourné.'
+- id: ratp_fr_pages_rer_a
+  title: 'RATP : pages sur la rénovation d''Auber et d''Étoile'
+  url: https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/le-renouveau-du-rer-a-charles-de-gaulle-etoile
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'ratp.fr répond 403 aux automates (diagnostic du documentaliste) : non tenté de nouveau.'
+- id: audiala_auber
+  title: 'audiala.com : page touristique sur Auber (30 m sous la rue, voûte de 225 x 40 x 20 m selon le moteur de recherche)'
+  url: https://audiala.com/fr/france/paris/auber
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: non-telecharge
+  access_state: non-telecharge
+  file: null
+  note: 'Source faible et sans référence : non téléchargée, valeur non retenue.'
+- id: aftes_gare_souterraine_paris_nord_1977
+  title: 'AFTES 1977 : « Le projet de la gare souterraine de Paris-Nord » ; AFTES 1996 et 1999 sur Eole ; Travaux 1971 et 1973 sur Auber'
+  url: https://structurae.net/structures/gare-du-nord-rer
+  format: référence bibliographique
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: Références relevées sur Structurae ; aucune copie en ligne trouvée.

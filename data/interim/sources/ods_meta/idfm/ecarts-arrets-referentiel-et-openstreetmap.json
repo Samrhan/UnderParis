@@ -1,0 +1,175 @@
+{
+ "portal": "idfm",
+ "dataset": "ecarts-arrets-referentiel-et-openstreetmap",
+ "title": "Écarts arrêts Transporteurs (référentiel arrêts) et arrêts OpenStreetMap",
+ "license": "Licence ODbL Version Française",
+ "modified": "2026-12-10T09:17:38+00:00",
+ "data_processed": "2026-12-10T09:17:38+00:00",
+ "num_records": 43957,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Arrêts"
+ ],
+ "keywords": [
+  "Référentiel arrêts",
+  "Arrêts",
+  "openstreetmap"
+ ],
+ "territory": [
+  "Île-de-France"
+ ],
+ "geometries": [
+  "fr_40_11"
+ ],
+ "fields": [
+  {
+   "display_name": "name",
+   "caption": "Nom de l'arrêt",
+   "type": "text",
+   "description": "Nom de l'arrêt transporteur"
+  },
+  {
+   "display_name": "osm_geopoint",
+   "caption": "Coordonnées OSM",
+   "type": "text",
+   "description": "Coordonnées OpenStreetMap"
+  },
+  {
+   "display_name": "artgeopoint",
+   "caption": "ArTGeopoint",
+   "type": "geo_point_2d",
+   "description": "Coordonnées du référentiel Arrêt"
+  },
+  {
+   "display_name": "ref_fr_stif",
+   "caption": "ID ArR",
+   "type": "text",
+   "description": "Identifiant de l'arrêt de référence"
+  },
+  {
+   "display_name": "id_arr",
+   "caption": "id_arr",
+   "type": "text",
+   "description": "Identifiant arrêt de référence (1 ID/ligne)"
+  },
+  {
+   "display_name": "artid",
+   "caption": "ArTId",
+   "type": "text",
+   "description": "Identifiant de l'arrêt transporteur"
+  },
+  {
+   "display_name": "route_ref",
+   "caption": "Code de ligne (OSM)",
+   "type": "text",
+   "description": "Identifiant dans OSM"
+  },
+  {
+   "display_name": "distance_km",
+   "caption": "Distance (km)",
+   "type": "double",
+   "description": "Distance entre l'arrêt dans le GTFS et l'arrêt dans OpenStreetMap en km"
+  },
+  {
+   "display_name": "distance_m",
+   "caption": "Distance (m)",
+   "type": "int",
+   "description": "Distance entre l'arrêt dans le GTFS et l'arrêt dans OpenStreetMap en m"
+  },
+  {
+   "display_name": "osm_geo_shape",
+   "caption": "Geo Shape",
+   "type": "text",
+   "description": "Point Shape"
+  },
+  {
+   "display_name": "wheelchair",
+   "caption": "wheelchair",
+   "type": "text",
+   "description": "Accessibilité de l'arrêt "
+  },
+  {
+   "display_name": "source_wheelchair",
+   "caption": "source:wheelchair",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "artname",
+   "caption": "ArTName",
+   "type": "text",
+   "description": "Nom de l'arrêt transporteur "
+  },
+  {
+   "display_name": "stif_zone",
+   "caption": "Zone de transport",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "bench",
+   "caption": "bench",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "bin",
+   "caption": "bin",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "lit",
+   "caption": "lit",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "shelter",
+   "caption": "shelter",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "tactile_paving",
+   "caption": "tactile_paving",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "fournisseurid",
+   "caption": "FournisseurId",
+   "type": "text",
+   "description": "Identifiant du fournisseur dans le Référentiel Arrêts"
+  },
+  {
+   "display_name": "fournisseurname",
+   "caption": "FournisseurName",
+   "type": "text",
+   "description": "Nom du fournisseur dans le Référentiel Arrêts"
+  },
+  {
+   "display_name": "arttown",
+   "caption": "ArTTown",
+   "type": "text",
+   "description": "Libellé de la commune"
+  },
+  {
+   "display_name": "artpostalregion",
+   "caption": "ArTPostalRegion",
+   "type": "text",
+   "description": "Code INSEE de la commune"
+  },
+  {
+   "display_name": "publiccode",
+   "caption": "ArTPublicCode",
+   "type": "text",
+   "description": "Numéro de la voie"
+  }
+ ],
+ "attached_parts": [],
+ "description": "Ce jeu de données permet de comparer la localisation des Arrêts de bus fournis par les opérateurs à Île-de-France Mobilités (correspond aux arrêts diffusés actuellement dans le GTFS) et les Arrêts de bus présents dans OpenStreetMap. Objectif L’objectif de ce comparatif est d’améliorer la qualité des données fournies par les opérateurs en utilisant le potentiel des données crowdsourcées d’OpenStreetMap. Les données OpenStreetMap (OSM) La communauté OpenStreetMap cartographie le monde entier rue après rue et participe à la création de la plus grande base de données géographiques sous licence libre. Ce comparatif est possible grâce au travail de cette communauté qui, depuis avril 2018, enrichit les données d’OSM avec les identifiants du Référentiel Arrêts Île-de-France Mobilités . L'audit Jungle Bus Cette production prend la suite des études et analyses réalisées par Jungle Bus qui avaient pour but d’évaluer dans quelle mesure ces deux jeux de données pouvaient s’enrichir mutuellement. En un an de travail, le volume de l’échantillon comparable a été multiplié par plus de 4. Plus d’informations : https://junglebus.io/les-donnees-de-transport-en-ile-de-france-dans-openstreetmap-un-potentiel-largement-inexploite/ Attention : actuellement, environ 70% des Arrêts du Référentiel Île-de-France Mobilités trouvent une équivalence dans OpenStreetMap (seuls ces Arrêts sont présentés dans ce jeu de données)",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/ecarts-arrets-referentiel-et-openstreetmap/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/ecarts-arrets-referentiel-et-openstreetmap/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

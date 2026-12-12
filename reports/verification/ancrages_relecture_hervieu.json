@@ -1,0 +1,52 @@
+[
+  {
+    "id": "rel_h_001",
+    "verdict": "agreement",
+    "rationale": "Tome 2, vue 349, fig. 135 (« Accès à la station Opéra. Plan d'ensemble »). Sur l'image (calque couleur JPX d'environ 150 dpi, rendu à 900-1200 dpi), on lit « Rail (29.7?) » : le dernier chiffre n'est pas sûr sur l'image seule. Deux recoupements le fixent. (1) Le texte, p. 346 (djvu, l. 17819-17825), au carrefour Auber-Scribe : « le rail du chemin de fer était prévu à la cote 29,73 m., et le sol est à la cote 35,54 m ». (2) Les deux quais de la figure portent « Quai (30.58) » ; avec la règle du texte (p. 362, vue 419 : quai à 0,85 m au-dessus des rails « comme dans les autres stations »), on obtient 30,58 − 0,85 = 29,73. Sur « prévu » : la phrase introduit le conflit avec le collecteur de Clichy, et la solution retenue (voûte du collecteur coupée, plancher métallique portant directement la voie, pl. XLIX) sert justement à garder ce niveau. Le niveau a donc été exécuté. La fig. 135, plan de la station telle qu'établie, porte la même cote dans la station. La cote vaut pour la station Opéra M3 telle que construite, et pas seulement pour un projet. Profondeur sous le sol IGN (35,79) : 6,06 m, dans la plage 5-12 m. Le sol de l'époque (35,54) est à 0,25 m de l'IGN.",
+    "value_reread": 29.73,
+    "source_consulted": "lechemindefermt00biengoog.pdf vue 349 ; djvu l. 17819-17825 ; vue 419 (règle 0,85 m)"
+  },
+  {
+    "id": "rel_h_002",
+    "verdict": "agreement",
+    "rationale": "Fig. 135, vue 349 : « Quai (30.58) » lu deux fois, une fois sur chaque quai. Les deux lectures sont concordantes, mais les chiffres font environ 5 px dans la source. Recoupement : rail 29,73 (texte p. 346) + 0,85 m (texte p. 362) = 30,58. Attribution : Opéra, M3. Profondeur du quai sous le sol IGN : 5,21 m.",
+    "value_reread": 30.58,
+    "source_consulted": "lechemindefermt00biengoog.pdf vue 349 ; djvu l. 17824 ; vue 419"
+  },
+  {
+    "id": "rel_h_003",
+    "verdict": "agreement",
+    "rationale": "Tome 2, vue 363, fig. 145 (« Station Rue du Sentier. Accès principal »). Sur l'axe de la station, on lit « Rail (29.63) » ; le « 6 » est incertain sur l'image seule (JPX d'environ 150 dpi). Recoupement par les deux « Quai (30.48) », nettement lisibles et identiques, et par la règle de 0,85 m du texte (p. 362) : 30,48 − 0,85 = 29,63. L'OCR ne donne aucune phrase avec cette cote. Attribution : station « Rue du Sentier » de la ligne 3 (aujourd'hui Sentier, M3). Profondeur sous le sol IGN (36,64) : 7,01 m.",
+    "value_reread": 29.63,
+    "source_consulted": "lechemindefermt00biengoog.pdf vue 363 ; vue 419 (règle 0,85 m)"
+  },
+  {
+    "id": "rel_h_004",
+    "verdict": "agreement",
+    "rationale": "Tome 1, vue 108, fig. 24 (JBIG2 à 600 dpi, agrandi au plus proche voisin). La rangée « Cotes du Rail » porte une valeur à chacune des deux bornes du palier de la « Station du Châtelet » (x ≈ 2701 et 2926 px à 600 dpi) ; la rangée Déclivités donne 0 sur 70,25 m. La lecture est 28.65. Le 3e chiffre a la forme du « 6 » de la valeur voisine 22.69, cote que le texte confirme (p. 90 : « cote du rail 22,69 »). Il n'a pas la forme d'un 5 ni d'un 1. Mesure à l'échelle, faite de façon indépendante. Échelle des hauteurs : graduations de 2046 à 2761,5 px, soit 79,5 px/m. Plan de comparaison 10,00 : dernier trait du cartouche, à y = 3707. Contrôle de la méthode : le rail du point bas sous le collecteur est à y = 2697,5, ce qui donne 22,70, contre 22,69 dans le texte. Rail de la station : y = 2235,5, ce qui donne 28,51 ; l'écart au point bas donne 28,50. La mesure est donc plus basse de 0,10 à 0,15 m que la cote écrite. Sur la fig. 25, la même méthode donne un écart de même ampleur (voir rel_h_006) : c'est la précision du dessin. La mesure exclut l'ancienne lecture 28,15, mais pas 28,65. Le sigma de 0,15 couvre l'écart. Attribution : Châtelet M1, station de 1900 sous la rue de Rivoli. Profondeur sous le sol IGN (35,96) : 7,31 m.",
+    "value_reread": 28.65,
+    "source_consulted": "lechemindefermt01biengoog.pdf vue 108 ; djvu l. 6209-6213"
+  },
+  {
+    "id": "rel_h_005",
+    "verdict": "agreement",
+    "rationale": "Tome 2, vue 419, fig. 174 (« Stations Place Gambetta. Coupe transversale »). « Rail (75.27) » est lu de façon identique sous chacun des deux rails, soit deux occurrences indépendantes. La coupe est commune aux deux demi-stations : le dessin porte « 4.20 (Station d'arrivée) » et « 4.08 (Station de départ) », et le texte page 362 le confirme. La même cote vaut donc, selon la source, pour les deux demi-stations. Selon le texte (djvu l. 18469-18472), l'arrivée est sous la rue Belgrand et le départ sous l'avenue Gambetta. Wikipédia en cache : « Gambetta (métro de Paris) » dit que « la demi-station située au nord-est de la place est mise en impasse et devient le terminus de la ligne 3 bis », l'autre étant supprimée ; « Ligne 3 bis » dit que « le quai départ … est devenu en 1971 le terminus de la ligne 3 bis » et que la demi-station nord a été « réutilisée … deux voies en impasse encadrant un quai central ». Le rattachement à M3bis est donc juste. La cote ne vaut pas pour les quais M3 de 1969, qui sont neufs. Changement de niveau en 1969-1971 : aucune des deux pages n'en mentionne ; le quai central entre deux voies existait déjà en 1905. Un changement n'est pas exclu, mais rien ne l'indique. Le sigma de 0,5 m couvre cette incertitude et une éventuelle différence de niveau entre les deux demi-stations, que la coupe type ne montre pas. Profondeur sous le sol IGN (87,18) : 11,91 m, dans la plage.",
+    "value_reread": 75.27,
+    "source_consulted": "lechemindefermt00biengoog.pdf vue 419 ; djvu l. 17236-17262, 18469-18472 ; data/raw/wikipedia/fr/Gambetta (métro de Paris).html ; data/raw/wikipedia/fr/Ligne 3 bis du métro de Paris.html"
+  },
+  {
+    "id": "rel_h_006",
+    "verdict": "agreement",
+    "rationale": "Tome 1, vue 111, fig. 25 (JBIG2 à 600 dpi, agrandi au plus proche voisin). Le palier de la « Station de la Pl. de la Concorde » est borné par deux valeurs de la rangée « Cotes du rail » (x ≈ 1535 et 1774 px), avec une déclivité de 0 sur 75 m. La valeur de droite se lit « 27.3? » : le dernier chiffre est un 8 (boucle supérieure ronde et centrée) plutôt qu'un 5 (pas de barre plate en haut), sans certitude absolue. La valeur de gauche est trop empâtée pour être lue. Mesure à l'échelle, faite de façon indépendante. Échelle des hauteurs : graduations de 2312,5 à 3111 px, soit 79,85 px/m. Plan 10,00 au dernier trait du cartouche (y = 3637). Rail de la station, trait fin étiqueté « rail », à y = 2252,5 : on obtient 27,34. Le point bas sous le collecteur (y = 2693,5) donne 21,82 contre 21,73 dans le texte (p. 90) ; par différence au point bas, on obtient 27,25. Toutes les lectures possibles (27,33 à 27,38) et la mesure (27,25 à 27,34) tiennent dans ±0,13 m de 27,38. J'accepte la valeur. Je propose de porter le sigma à 0,15, comme pour Châtelet : la précision du dessin mesurée sur les fig. 24 et 25 est d'environ 0,1-0,15 m et le dernier chiffre n'est pas certain. Attribution : Concorde M1. Profondeur sous le sol IGN (33,24) : 5,86 m.",
+    "value_reread": 27.38,
+    "source_consulted": "lechemindefermt01biengoog.pdf vue 111 ; djvu l. 6209-6213",
+    "correction": {"sigma": 0.15}
+  },
+  {
+    "id": "rel_h_007",
+    "verdict": "agreement",
+    "rationale": "Fig. 145, vue 363 : « Quai (30.48) » est lu de façon identique et nettement sur les deux quais, dans le rendu tourné à 900 dpi ; c'est la cote la plus lisible de la figure. Recoupement : rail 29,63 + 0,85 = 30,48. Attribution : Sentier M3. Profondeur du quai sous le sol IGN : 6,16 m.",
+    "value_reread": 30.48,
+    "source_consulted": "lechemindefermt00biengoog.pdf vue 363 ; vue 419 (règle 0,85 m)"
+  }
+]

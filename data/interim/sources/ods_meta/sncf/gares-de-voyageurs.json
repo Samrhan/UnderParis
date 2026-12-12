@@ -1,0 +1,76 @@
+{
+ "portal": "sncf",
+ "dataset": "gares-de-voyageurs",
+ "title": "Gares de voyageurs",
+ "license": "Open Data Commons Open Database License (ODbL)",
+ "modified": "2026-12-11T13:43:05+00:00",
+ "data_processed": "2026-12-11T13:43:05+00:00",
+ "num_records": 2792,
+ "publisher": "Gares & Connexions",
+ "themes": [
+  "Gares"
+ ],
+ "keywords": [
+  "Gare de voyageurs",
+  "Gares de voyageurs",
+  "Gares",
+  "gare",
+  "Géolocalisation",
+  "Code UIC"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "nom",
+   "caption": "Nom_Gare",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "libellecourt",
+   "caption": "Trigramme",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "segment_drg",
+   "caption": "Segment(s) DRG",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "position_geographique",
+   "caption": "Position géographique",
+   "type": "geo_point_2d",
+   "description": null
+  },
+  {
+   "display_name": "codeinsee",
+   "caption": "Code commune",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "codes_uic",
+   "caption": "Code_UIC",
+   "type": "text",
+   "description": "Code(s) UIC"
+  },
+  {
+   "display_name": "id",
+   "caption": "Id_Gare",
+   "type": "text",
+   "description": null
+  }
+ ],
+ "attached_parts": [],
+ "description": "Une gare est un ensemble de biens fonciers, pour lequel SNCF G&C est affectataire en droit réel de la propriété de l'Etat ou d'un propriétaire tiers, ayant servi, servant ou qui servira à l'interface entre la ville et le train. Ce jeu de données représente l'ensemble des gares répondant à la définition ci-dessus. Les données affichées sont les suivantes : Id_Gare : Identifiant unique de la gare Nom_Gare : Nom de la gare Trigramme : Codification de la gare, chaque gare possède un trigramme unique Segment(s) DRG : segment(s) de la gare associé au document de référence des gares Position géographique : coordonnées géographiques de la gare Code Commune : Le code INSEE de chaque commune est constitué de 5 chiffres, les 2 premiers sont le numéro du département (codé sur 2 chiffres) et les 3 autres chiffres sont un code donné à la commune (codée sur 3 chiffres). Code_UIC : liste du ou des codes UIC rattachés à la gare",
+ "url_page": "https://ressources.data.sncf.com/explore/dataset/gares-de-voyageurs/information/",
+ "url_export_forbidden_by_robots": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/gares-de-voyageurs/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

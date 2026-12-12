@@ -1,0 +1,45 @@
+{
+ "portal": "sncf",
+ "dataset": "accessibilite_gares",
+ "title": "Accessibilité des gares",
+ "license": "Open Data Commons Open Database License (ODbL)",
+ "modified": "2026-05-21T13:09:18+00:00",
+ "data_processed": "2026-03-27T14:56:48+00:00",
+ "num_records": 1,
+ "publisher": "Gares & Connexions",
+ "themes": [
+  "Gares",
+  "Equipements et services en gares"
+ ],
+ "keywords": [
+  "Accessibilité",
+  "NeTEx"
+ ],
+ "territory": null,
+ "geometries": [],
+ "fields": [
+  {
+   "display_name": "donnees",
+   "caption": "Données",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "format",
+   "caption": "Format",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "download",
+   "caption": "Download",
+   "type": "text",
+   "description": null
+  }
+ ],
+ "attached_parts": [],
+ "description": "Ce jeu de données au format règlementaire NeTEx Accessibilité contient les informations d'accessibilité globale de la gare ainsi que des informations sur les ascenseurs, escaliers mécaniques et trottoirs roulants dans les gares. Le fichier au format NeTEx (qui est la norme technique européenne pour l'échange de données de transport) est disponible au lien suivant : fichier d'accessibilité La mise à jour de ce fichier est hebdomadaire.",
+ "url_page": "https://ressources.data.sncf.com/explore/dataset/accessibilite_gares/information/",
+ "url_export_forbidden_by_robots": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/accessibilite_gares/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

@@ -1,0 +1,3509 @@
+{
+ "generated_by": "pipeline.export.poles_interieurs",
+ "hubs": [
+  {
+   "id": "gare_de_lyon",
+   "display_name": "Gare de Lyon",
+   "station_id": "gare_de_lyon",
+   "station_ids": [
+    "gare_de_lyon"
+   ],
+   "lines": [
+    "M1",
+    "M14",
+    "RER A",
+    "RER D"
+   ],
+   "center": [
+    2.374103,
+    48.844086
+   ],
+   "footprint_south_west_north_east": [
+    48.842,
+    2.3717,
+    48.8473,
+    2.3764
+   ],
+   "objects_osm": 2769,
+   "objects_models": 230,
+   "types": {
+    "corridor": 117,
+    "escalator": 52,
+    "stair": 44,
+    "hall": 10,
+    "elevator": 7
+   },
+   "quality": "complete",
+   "group_audit": "modélisable comme le pilote",
+   "scale_floor_levels": "commune (une seule station ; points fixes triés)",
+   "source_id": "osm_poles_gare_de_lyon",
+   "prefix_ids": "poles:gare_de_lyon:",
+   "split_floor_levels": [
+    {
+     "station": "gare_de_lyon",
+     "level_osm": -3.0,
+     "decision": "dissociated",
+     "detail": "level -3 (gare_de_lyon) : RER D (26.5 m, sigma 2.9) et RER A (15.9 m, sigma 9.1) ; les quais osm:way:406470899 sont calés par le modèle sur la RER A, qu'OSM place à un autre level (voies ou quais) : écartés des points fixes de ce level (attribution de ligne du modèle douteuse)"
+    }
+   ],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "RER A",
+      "RER D"
+     ],
+     "lines_b": [
+      "M14"
+     ],
+     "length_plan_m": 33.3,
+     "distance_m": 14.3,
+     "height_difference_m": 7.8,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station gare_de_lyon desservie par RER A et M14 (modèle canonique)",
+     "ids": [
+      "poles:gare_de_lyon:supp:couloir:RERA-RERD_M14",
+      "poles:gare_de_lyon:supp:escalier:RERA-RERD_M14"
+     ],
+     "long": false,
+     "free_junction": false
+    },
+    {
+     "lines_a": [
+      "M14",
+      "RER A",
+      "RER D"
+     ],
+     "lines_b": [
+      "M1"
+     ],
+     "length_plan_m": 20.6,
+     "distance_m": 20.6,
+     "height_difference_m": 5.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station gare_de_lyon desservie par M14 et M1 (modèle canonique)",
+     "ids": [
+      "poles:gare_de_lyon:supp:couloir:M14-RERA-RERD_M1",
+      "poles:gare_de_lyon:supp:escalier:M14-RERA-RERD_M1"
+     ],
+     "long": false,
+     "free_junction": true
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "RER A",
+     "RER D"
+    ],
+    [
+     "M1"
+    ],
+    [
+     "M14"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M1",
+     "M14",
+     "RER A",
+     "RER D"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 13,
+     "objects": 17,
+     "names": [],
+     "levels": [
+      "-1",
+      "-1;0",
+      "-2",
+      "-2;-1",
+      "-6;-5;-4;-3;-2;-1;0",
+      "0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=elevator",
+      "highway=footway",
+      "highway=steps",
+      "indoor=corridor",
+      "indoor=yes"
+     ],
+     "center": [
+      654226,
+      6860726
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 8,
+     "objects": 9,
+     "names": [
+      "Parking dépose-minute"
+     ],
+     "levels": [
+      "-1",
+      "-1;0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "amenity=parking",
+      "highway=elevator",
+      "highway=footway",
+      "highway=steps",
+      "indoor=area",
+      "indoor=room",
+      "indoor=yes"
+     ],
+     "center": [
+      654233,
+      6860699
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      654021,
+      6860579
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "gare_du_nord",
+   "display_name": "Gare du Nord - Magenta - La Chapelle",
+   "station_id": "gare_du_nord",
+   "station_ids": [
+    "gare_du_nord",
+    "paris_gare_du_nord",
+    "magenta",
+    "la_chapelle"
+   ],
+   "lines": [
+    "M2",
+    "M4",
+    "M5",
+    "RER B",
+    "RER D",
+    "RER E"
+   ],
+   "center": [
+    2.357873,
+    48.881324
+   ],
+   "footprint_south_west_north_east": [
+    48.8784,
+    2.3537,
+    48.8858,
+    2.3625
+   ],
+   "objects_osm": 5157,
+   "objects_models": 647,
+   "types": {
+    "corridor": 394,
+    "stair": 106,
+    "escalator": 87,
+    "hall": 31,
+    "elevator": 29
+   },
+   "quality": "complete",
+   "group_audit": "modélisable comme le pilote",
+   "scale_floor_levels": "commune au pôle",
+   "source_id": "osm_poles_gare_du_nord",
+   "prefix_ids": "poles:gare_du_nord:",
+   "split_floor_levels": [],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "M4",
+      "M5",
+      "RER D",
+      "RER E"
+     ],
+     "lines_b": [
+      "RER B"
+     ],
+     "length_plan_m": 55.6,
+     "distance_m": 1.6,
+     "height_difference_m": 16.0,
+     "source_id": "apur_station_transport",
+     "evidence": "référentiel Apur : station « Gare du Nord » (gare_du_nord, M4) annoncée en correspondance avec RER B",
+     "ids": [
+      "poles:gare_du_nord:supp:couloir:M4-M5-RERD-RERE_RERB",
+      "poles:gare_du_nord:supp:escalier:M4-M5-RERD-RERE_RERB"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M2"
+     ],
+     "lines_b": [
+      "M4",
+      "M5",
+      "RER B",
+      "RER D",
+      "RER E"
+     ],
+     "length_plan_m": 37.5,
+     "distance_m": 37.5,
+     "height_difference_m": 3.6,
+     "source_id": "wikipedia_fr",
+     "evidence": "Wikipédia (fr), article « La Chapelle (métro de Paris) » : correspondance écrite (mot-clé « couloir de correspondance » relu dans le cache)",
+     "ids": [
+      "poles:gare_du_nord:supp:couloir:M2_M4-M5-RERB-RERD-RERE",
+      "poles:gare_du_nord:supp:escalier:M2_M4-M5-RERB-RERD-RERE"
+     ],
+     "long": false,
+     "free_junction": true
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "M4",
+     "M5",
+     "RER D",
+     "RER E"
+    ],
+    [
+     "M2"
+    ],
+    [
+     "RER B"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M2",
+     "M4",
+     "M5",
+     "RER B",
+     "RER D",
+     "RER E"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1;0",
+      "1"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      652779,
+      6864596
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      652684,
+      6864605
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      652658,
+      6864610
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 43,
+     "objects": 55,
+     "names": [],
+     "levels": [
+      "-1",
+      "-1;-2",
+      "-1;0",
+      "-2",
+      "-2;-1",
+      "0",
+      "0;-1;-2"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=elevator",
+      "highway=footway",
+      "highway=steps",
+      "indoor=corridor",
+      "indoor=door",
+      "indoor=room",
+      "indoor=yes",
+      "layer=-1"
+     ],
+     "center": [
+      652629,
+      6864711
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 66,
+     "objects": 114,
+     "names": [
+      "Gare de l'Est - Château-Landon",
+      "Souterrain sortie Château-Landon"
+     ],
+     "levels": [
+      "-1",
+      "-1;0",
+      "0",
+      "0;-1"
+     ],
+     "transport": [
+      "railway=subway_entrance",
+      "railway=train_station_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "highway=steps",
+      "indoor=corridor",
+      "indoor=yes",
+      "layer=-1",
+      "layer=-2",
+      "tunnel=yes"
+     ],
+     "center": [
+      653150,
+      6864565
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-2;0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes"
+     ],
+     "center": [
+      652632,
+      6864717
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-2;-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes",
+      "tunnel=yes"
+     ],
+     "center": [
+      652703,
+      6864639
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-2;-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes",
+      "tunnel=yes"
+     ],
+     "center": [
+      652703,
+      6864637
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-2;-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes",
+      "tunnel=yes"
+     ],
+     "center": [
+      652703,
+      6864635
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [
+      "Gare du Nord USFRT"
+     ],
+     "levels": [
+      "-2"
+     ],
+     "transport": [
+      "network=RATP",
+      "public_transport=platform",
+      "railway=platform",
+      "train=yes"
+     ],
+     "other_tags": [
+      "layer=-2",
+      "tunnel=yes"
+     ],
+     "center": [
+      652650,
+      6864548
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "saint_lazare_auber_opera",
+   "display_name": "Saint-Lazare - Haussmann - Auber - Opéra",
+   "station_id": "saint_lazare",
+   "station_ids": [
+    "saint_lazare",
+    "haussmann_saint_lazare",
+    "auber",
+    "opera",
+    "havre_caumartin",
+    "saint_augustin"
+   ],
+   "lines": [
+    "M3",
+    "M7",
+    "M8",
+    "M9",
+    "M12",
+    "M13",
+    "M14",
+    "RER A",
+    "RER E"
+   ],
+   "center": [
+    2.327801,
+    48.873489
+   ],
+   "footprint_south_west_north_east": [
+    48.8685,
+    2.3194,
+    48.8771,
+    2.3346
+   ],
+   "objects_osm": 5091,
+   "objects_models": 762,
+   "types": {
+    "corridor": 405,
+    "stair": 123,
+    "hall": 112,
+    "escalator": 103,
+    "elevator": 19
+   },
+   "quality": "complete",
+   "group_audit": "modélisable comme le pilote",
+   "scale_floor_levels": "par station",
+   "source_id": "osm_poles_saint_lazare_auber_opera",
+   "prefix_ids": "poles:saint_lazare_auber_opera:",
+   "split_floor_levels": [
+    {
+     "station": "saint_lazare",
+     "level_osm": -4.0,
+     "decision": "dissociated",
+     "detail": "level -4 (saint_lazare) : M13 (22.7 m, sigma 4.8) et M14 (6.8 m, sigma 7.2) ; les quais osm:way:680572853, osm:way:680572855 sont calés par le modèle sur la M14, qu'OSM place à un autre level (voies ou quais) : écartés des points fixes de ce level (attribution de ligne du modèle douteuse)"
+    }
+   ],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "M3"
+     ],
+     "lines_b": [
+      "M3",
+      "M7",
+      "M8"
+     ],
+     "length_plan_m": 75.0,
+     "distance_m": 2.1,
+     "height_difference_m": 21.6,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "deux quais de la M3 dans la même station opera : passage entre quais supposé",
+     "ids": [
+      "poles:saint_lazare_auber_opera:supp:couloir:M3_M3-M7-M8",
+      "poles:saint_lazare_auber_opera:supp:escalier:M3_M3-M7-M8"
+     ],
+     "long": false,
+     "free_junction": false
+    },
+    {
+     "lines_a": [
+      "RER A"
+     ],
+     "lines_b": [
+      "RER A"
+     ],
+     "length_plan_m": 15.0,
+     "distance_m": 15.0,
+     "height_difference_m": 0.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "deux quais de la RER A dans la même station auber : passage entre quais supposé",
+     "ids": [
+      "poles:saint_lazare_auber_opera:supp:couloir:RERA_RERA"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M9"
+     ],
+     "lines_b": [
+      "M12",
+      "M13",
+      "M14",
+      "M3",
+      "RER E"
+     ],
+     "length_plan_m": 126.3,
+     "distance_m": 126.3,
+     "height_difference_m": 14.3,
+     "source_id": "wikipedia_fr",
+     "evidence": "Wikipédia (fr), article « Havre - Caumartin (métro de Paris) » : correspondance écrite (mot-clé « Auber » relu dans le cache)",
+     "ids": [
+      "poles:saint_lazare_auber_opera:supp:couloir:M9_M12-M13-M14-M3-RERE",
+      "poles:saint_lazare_auber_opera:supp:escalier:M9_M12-M13-M14-M3-RERE"
+     ],
+     "long": false,
+     "free_junction": false
+    },
+    {
+     "lines_a": [
+      "M3",
+      "M7",
+      "M8"
+     ],
+     "lines_b": [
+      "RER A"
+     ],
+     "length_plan_m": 134.8,
+     "distance_m": 134.8,
+     "height_difference_m": 0.6,
+     "source_id": "apur_station_transport",
+     "evidence": "référentiel Apur : station « Auber » (auber, RER A) annoncée en correspondance avec M3",
+     "ids": [
+      "poles:saint_lazare_auber_opera:supp:couloir:M3-M7-M8_RERA",
+      "poles:saint_lazare_auber_opera:supp:escalier:M3-M7-M8_RERA"
+     ],
+     "long": false,
+     "free_junction": false
+    },
+    {
+     "lines_a": [
+      "M12",
+      "M13",
+      "M14",
+      "M3",
+      "M9",
+      "RER E"
+     ],
+     "lines_b": [
+      "M3",
+      "M7",
+      "M8",
+      "RER A"
+     ],
+     "length_plan_m": 201.4,
+     "distance_m": 201.4,
+     "height_difference_m": 15.0,
+     "source_id": "wikipedia_fr",
+     "evidence": "Wikipédia (fr), article « Opéra (métro de Paris) » : correspondance écrite (mot-clé « Auber » relu dans le cache)",
+     "ids": [
+      "poles:saint_lazare_auber_opera:supp:couloir:M12-M13-M14-M3-M9-RERE_M3-M7-M8-RERA",
+      "poles:saint_lazare_auber_opera:supp:escalier:M12-M13-M14-M3-M9-RERE_M3-M7-M8-RERA"
+     ],
+     "long": false,
+     "free_junction": false
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "M12",
+     "M13",
+     "M14",
+     "M3",
+     "RER E"
+    ],
+    [
+     "RER A"
+    ],
+    [
+     "M3",
+     "M7",
+     "M8"
+    ],
+    [
+     "M3"
+    ],
+    [
+     "RER A"
+    ],
+    [
+     "M9"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M12",
+     "M13",
+     "M14",
+     "M3",
+     "M7",
+     "M8",
+     "M9",
+     "RER A",
+     "RER E"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Haussmann-Charras (Grands Magasins)"
+     ],
+     "levels": [
+      "-1;0"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=steps",
+      "indoor=no"
+     ],
+     "center": [
+      650820,
+      6863931
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Rue Saint-Lazare"
+     ],
+     "levels": [
+      "-1"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      650749,
+      6864191
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 9,
+     "objects": 15,
+     "names": [
+      "Rue des Mathurins"
+     ],
+     "levels": [
+      "-1",
+      "0"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=elevator",
+      "highway=footway",
+      "layer=-1",
+      "tunnel=building_passage",
+      "tunnel=yes"
+     ],
+     "center": [
+      650829,
+      6863835
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-5",
+      "-6"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-6",
+      "tunnel=yes"
+     ],
+     "center": [
+      650722,
+      6864178
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 8,
+     "objects": 14,
+     "names": [
+      "Boulevard Haussmann",
+      "Grands Magasins (Galeries Lafayette)",
+      "Rue Halévy",
+      "Rue La Fayette",
+      "Rue de la Chaussée d'Antin"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      651090,
+      6863874
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 8,
+     "objects": 12,
+     "names": [
+      "Place de la Madeleine",
+      "Rue Tronchet",
+      "Rue de Sèze"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=elevator",
+      "highway=footway",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      650515,
+      6863630
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Passage Caumartin"
+     ],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      650781,
+      6863610
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Passage Caumartin"
+     ],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      650719,
+      6863628
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 6,
+     "objects": 9,
+     "names": [
+      "Rue Duphot",
+      "Église"
+     ],
+     "levels": [
+      "-1"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "highway=steps",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      650515,
+      6863482
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 14,
+     "objects": 20,
+     "names": [
+      "Passage du Havre"
+     ],
+     "levels": [
+      "-1",
+      "-1;0",
+      "0",
+      "0;-1"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "highway=steps",
+      "indoor=corridor",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      650651,
+      6864130
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-2;-3"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes",
+      "layer=-2",
+      "tunnel=yes"
+     ],
+     "center": [
+      651006,
+      6863582
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 3,
+     "objects": 4,
+     "names": [],
+     "levels": [
+      "-0.5",
+      "-0.5;-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=area",
+      "indoor=yes"
+     ],
+     "center": [
+      650421,
+      6864139
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Place du Havre"
+     ],
+     "levels": [
+      "-1",
+      "-1;0"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      650589,
+      6864140
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Place du Havre"
+     ],
+     "levels": [
+      "-1",
+      "-1;0"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      650597,
+      6864135
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Rue Bruno Coquatrix"
+     ],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=pedestrian",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      650742,
+      6863703
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      650434,
+      6863651
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "indoor=corridor"
+     ],
+     "center": [
+      650524,
+      6864256
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [
+      "Madeleine"
+     ],
+     "levels": [
+      "-5"
+     ],
+     "transport": [
+      "network=Métro de Paris;RATP",
+      "public_transport=platform",
+      "railway=platform",
+      "subway=yes"
+     ],
+     "other_tags": [
+      "layer=-5"
+     ],
+     "center": [
+      650599,
+      6863580
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [
+      "Madeleine"
+     ],
+     "levels": [
+      "-5"
+     ],
+     "transport": [
+      "network=Métro de Paris;RATP",
+      "public_transport=platform",
+      "railway=platform",
+      "subway=yes"
+     ],
+     "other_tags": [
+      "layer=-5",
+      "tunnel=yes"
+     ],
+     "center": [
+      650605,
+      6863592
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [
+      "Madeleine"
+     ],
+     "levels": [
+      "-2"
+     ],
+     "transport": [
+      "network=Métro de Paris;RATP",
+      "public_transport=platform",
+      "railway=platform",
+      "subway=yes"
+     ],
+     "other_tags": [
+      "layer=-2",
+      "tunnel=yes"
+     ],
+     "center": [
+      650509,
+      6863577
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [
+      "Madeleine"
+     ],
+     "levels": [
+      "-2"
+     ],
+     "transport": [
+      "network=Métro de Paris;RATP",
+      "public_transport=platform",
+      "railway=platform",
+      "subway=yes"
+     ],
+     "other_tags": [
+      "layer=-2",
+      "tunnel=yes"
+     ],
+     "center": [
+      650500,
+      6863577
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [
+      "Madeleine"
+     ],
+     "levels": [
+      "-2"
+     ],
+     "transport": [
+      "network=Métro de Paris;RATP",
+      "public_transport=platform",
+      "railway=platform",
+      "subway=yes"
+     ],
+     "other_tags": [
+      "layer=-2",
+      "tunnel=yes"
+     ],
+     "center": [
+      650573,
+      6863489
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [
+      "Madeleine"
+     ],
+     "levels": [
+      "-2"
+     ],
+     "transport": [
+      "network=Métro de Paris;RATP",
+      "public_transport=platform",
+      "railway=platform",
+      "subway=yes"
+     ],
+     "other_tags": [
+      "layer=-2",
+      "tunnel=yes"
+     ],
+     "center": [
+      650570,
+      6863500
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "indoor=corridor",
+      "layer=-1"
+     ],
+     "center": [
+      650463,
+      6864129
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-2"
+     ],
+     "transport": [],
+     "other_tags": [
+      "indoor=corridor"
+     ],
+     "center": [
+      650465,
+      6864120
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "montparnasse_bienvenue",
+   "display_name": "Montparnasse-Bienvenüe",
+   "station_id": "montparnasse_bienvenue",
+   "station_ids": [
+    "montparnasse_bienvenue"
+   ],
+   "lines": [
+    "M4",
+    "M6",
+    "M12",
+    "M13"
+   ],
+   "center": [
+    2.322461,
+    48.843042
+   ],
+   "footprint_south_west_north_east": [
+    48.8405,
+    2.3178,
+    48.8453,
+    2.3275
+   ],
+   "objects_osm": 2763,
+   "objects_models": 195,
+   "types": {
+    "corridor": 79,
+    "stair": 53,
+    "hall": 38,
+    "escalator": 17,
+    "elevator": 8
+   },
+   "quality": "complete",
+   "group_audit": "modélisable comme le pilote",
+   "scale_floor_levels": "commune au pôle",
+   "source_id": "osm_poles_montparnasse_bienvenue",
+   "prefix_ids": "poles:montparnasse_bienvenue:",
+   "split_floor_levels": [],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "M4"
+     ],
+     "lines_b": [
+      "M12",
+      "M13",
+      "M6"
+     ],
+     "length_plan_m": 23.7,
+     "distance_m": 23.7,
+     "height_difference_m": 2.9,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station montparnasse_bienvenue desservie par M12 et M4 (modèle canonique)",
+     "ids": [
+      "poles:montparnasse_bienvenue:supp:couloir:M4_M12-M13-M6",
+      "poles:montparnasse_bienvenue:supp:escalier:M4_M12-M13-M6"
+     ],
+     "long": false,
+     "free_junction": false
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "M12",
+     "M13",
+     "M6"
+    ],
+    [
+     "M4"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M12",
+     "M13",
+     "M4",
+     "M6"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 11,
+     "objects": 13,
+     "names": [
+      "Parking Océane"
+     ],
+     "levels": [
+      "-1",
+      "-1;0;1;2",
+      "-1;2"
+     ],
+     "transport": [],
+     "other_tags": [
+      "amenity=parking",
+      "highway=elevator",
+      "highway=footway",
+      "indoor=area",
+      "indoor=door",
+      "indoor=room",
+      "layer=-1",
+      "parking=underground"
+     ],
+     "center": [
+      650151,
+      6860282
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 6,
+     "objects": 9,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=corridor"
+     ],
+     "center": [
+      650016,
+      6860350
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1;0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes"
+     ],
+     "center": [
+      649932,
+      6860715
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 3,
+     "objects": 4,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=corridor"
+     ],
+     "center": [
+      650035,
+      6860373
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 14,
+     "objects": 23,
+     "names": [
+      "Boulevard Montparnasse",
+      "Boulevard du Montparnasse",
+      "Rue d'Odessa",
+      "Rue du Départ (Centre Commercial)"
+     ],
+     "levels": [
+      "-1"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "highway=steps",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      650421,
+      6860590
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "0;-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes"
+     ],
+     "center": [
+      650368,
+      6860569
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Rue de Rennes"
+     ],
+     "levels": [
+      "-1;0"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes"
+     ],
+     "center": [
+      650338,
+      6860674
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1;0",
+      "0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      650184,
+      6860410
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-2"
+     ],
+     "transport": [
+      "public_transport=platform",
+      "railway=platform",
+      "subway=yes"
+     ],
+     "other_tags": [],
+     "center": [
+      649961,
+      6860722
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-2"
+     ],
+     "transport": [
+      "public_transport=platform",
+      "railway=platform",
+      "subway=yes"
+     ],
+     "other_tags": [],
+     "center": [
+      649964,
+      6860712
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "gare_de_l_est",
+   "display_name": "Gare de l'Est",
+   "station_id": "gare_de_l_est",
+   "station_ids": [
+    "gare_de_l_est"
+   ],
+   "lines": [
+    "M4",
+    "M5",
+    "M7"
+   ],
+   "center": [
+    2.358294,
+    48.876409
+   ],
+   "footprint_south_west_north_east": [
+    48.8749,
+    2.3557,
+    48.8779,
+    2.3607
+   ],
+   "objects_osm": 1636,
+   "objects_models": 188,
+   "types": {
+    "corridor": 95,
+    "stair": 41,
+    "hall": 38,
+    "escalator": 10,
+    "elevator": 4
+   },
+   "quality": "complete",
+   "group_audit": "modélisable comme le pilote",
+   "scale_floor_levels": "commune au pôle",
+   "source_id": "osm_poles_gare_de_l_est",
+   "prefix_ids": "poles:gare_de_l_est:",
+   "split_floor_levels": [],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "M4",
+      "M5",
+      "M7"
+     ],
+     "lines_b": [
+      "M4"
+     ],
+     "length_plan_m": 10.9,
+     "distance_m": 10.9,
+     "height_difference_m": 0.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "deux quais de la M4 dans la même station gare_de_l_est : passage entre quais supposé",
+     "ids": [
+      "poles:gare_de_l_est:supp:couloir:M4-M5-M7_M4"
+     ],
+     "long": false,
+     "free_junction": false
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "M4",
+     "M5",
+     "M7"
+    ],
+    [
+     "M4"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M4",
+     "M5",
+     "M7"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Boulevard de Magenta"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      652889,
+      6864195
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 18,
+     "objects": 21,
+     "names": [],
+     "levels": [
+      "-1",
+      "-1;0",
+      "-2",
+      "-2;0",
+      "-3;-2;-1",
+      "-3;-2;-1;0",
+      "0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=elevator",
+      "highway=footway",
+      "highway=steps",
+      "indoor=area",
+      "indoor=corridor",
+      "indoor=yes"
+     ],
+     "center": [
+      653018,
+      6864324
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 43,
+     "objects": 46,
+     "names": [
+      "Place du 11 novembre 1918"
+     ],
+     "levels": [
+      "-1",
+      "-1;0",
+      "-2",
+      "-2;-1",
+      "-3;-2",
+      "-4;-3;-2;-1;0",
+      "0"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "amenity=parking",
+      "highway=elevator",
+      "highway=footway",
+      "highway=steps",
+      "indoor=area",
+      "indoor=corridor",
+      "indoor=room",
+      "indoor=yes"
+     ],
+     "center": [
+      653030,
+      6864223
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 3,
+     "objects": 5,
+     "names": [],
+     "levels": [
+      "-1;0",
+      "0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "highway=steps",
+      "indoor=yes"
+     ],
+     "center": [
+      653024,
+      6864320
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-4;-3"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes"
+     ],
+     "center": [
+      653017,
+      6864229
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-4;-3"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps",
+      "indoor=yes"
+     ],
+     "center": [
+      653063,
+      6864205
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 5,
+     "objects": 9,
+     "names": [
+      "Rue d'Alsace"
+     ],
+     "levels": [
+      "-2;0",
+      "0"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "highway=steps",
+      "indoor=yes"
+     ],
+     "center": [
+      652934,
+      6864270
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 6,
+     "objects": 10,
+     "names": [],
+     "levels": [
+      "-3",
+      "-4;-3"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "highway=steps",
+      "indoor=yes",
+      "layer=-3",
+      "layer=-4",
+      "tunnel=yes"
+     ],
+     "center": [
+      652884,
+      6864213
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 3,
+     "objects": 4,
+     "names": [],
+     "levels": [
+      "-2.5"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=corridor",
+      "indoor=yes",
+      "layer=-3",
+      "tunnel=yes"
+     ],
+     "center": [
+      652914,
+      6864269
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "la_defense",
+   "display_name": "La Défense",
+   "station_id": "la_defense_grande_arche",
+   "station_ids": [
+    "la_defense_grande_arche"
+   ],
+   "lines": [
+    "M1",
+    "RER A",
+    "RER E"
+   ],
+   "center": [
+    2.238784,
+    48.892048
+   ],
+   "footprint_south_west_north_east": [
+    48.8903,
+    2.2362,
+    48.8941,
+    2.2415
+   ],
+   "objects_osm": 2002,
+   "objects_models": 575,
+   "types": {
+    "corridor": 316,
+    "escalator": 102,
+    "stair": 74,
+    "hall": 48,
+    "elevator": 35
+   },
+   "quality": "complete",
+   "group_audit": "modélisable comme le pilote",
+   "scale_floor_levels": "commune (une seule station ; points fixes triés)",
+   "source_id": "osm_poles_la_defense",
+   "prefix_ids": "poles:la_defense:",
+   "split_floor_levels": [],
+   "assumed_links": [],
+   "lines_by_component_before": [
+    [
+     "M1",
+     "RER A",
+     "RER E"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M1",
+     "RER A",
+     "RER E"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 22,
+     "objects": 23,
+     "names": [],
+     "levels": [
+      "-1",
+      "-1;0",
+      "0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=pedestrian",
+      "highway=steps",
+      "indoor=area",
+      "indoor=corridor"
+     ],
+     "center": [
+      644221,
+      6866094
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1;0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      644128,
+      6865900
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1;0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      644126,
+      6865900
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1",
+      "-1;0",
+      "0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      644214,
+      6866208
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1",
+      "-1;0",
+      "0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      644202,
+      6866203
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1",
+      "-1;0",
+      "0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      644183,
+      6866190
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1",
+      "-1;0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      644291,
+      6866017
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 19,
+     "objects": 21,
+     "names": [
+      "Place Carpeaux"
+     ],
+     "levels": [
+      "-1",
+      "-1.5;-1",
+      "-2",
+      "-2;-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=elevator",
+      "highway=pedestrian",
+      "highway=steps"
+     ],
+     "center": [
+      644336,
+      6866263
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1.5;-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=steps"
+     ],
+     "center": [
+      644380,
+      6866234
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 9,
+     "objects": 10,
+     "names": [
+      "Centre - Grande Arche"
+     ],
+     "levels": [
+      "-1",
+      "-1;0",
+      "-2;-1;0"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=elevator",
+      "highway=steps",
+      "indoor=area"
+     ],
+     "center": [
+      644338,
+      6865952
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "indoor=area"
+     ],
+     "center": [
+      644137,
+      6866102
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-2"
+     ],
+     "transport": [],
+     "other_tags": [
+      "indoor=corridor"
+     ],
+     "center": [
+      644298,
+      6866025
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-2"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=pedestrian"
+     ],
+     "center": [
+      644388,
+      6866248
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "nation",
+   "display_name": "Nation",
+   "station_id": "nation",
+   "station_ids": [
+    "nation"
+   ],
+   "lines": [
+    "M1",
+    "M2",
+    "M6",
+    "M9",
+    "RER A"
+   ],
+   "center": [
+    2.395896,
+    48.848143
+   ],
+   "footprint_south_west_north_east": [
+    48.8463,
+    2.3934,
+    48.8504,
+    2.3982
+   ],
+   "objects_osm": 415,
+   "objects_models": 23,
+   "types": {
+    "corridor": 18,
+    "stair": 4,
+    "elevator": 1
+   },
+   "quality": "accès et liaisons seulement",
+   "group_audit": "modélisable en partie (accès et liaisons seulement)",
+   "scale_floor_levels": "commune au pôle",
+   "source_id": "osm_poles_nation",
+   "prefix_ids": "poles:nation:",
+   "split_floor_levels": [],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "M1"
+     ],
+     "lines_b": [
+      "M1"
+     ],
+     "length_plan_m": 10.9,
+     "distance_m": 10.9,
+     "height_difference_m": 0.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "deux quais de la M1 dans la même station nation : passage entre quais supposé",
+     "ids": [
+      "poles:nation:supp:couloir:M1_M1"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M1"
+     ],
+     "lines_b": [
+      "M2"
+     ],
+     "length_plan_m": 11.9,
+     "distance_m": 11.9,
+     "height_difference_m": 0.1,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station nation desservie par M1 et M2 (modèle canonique)",
+     "ids": [
+      "poles:nation:supp:couloir:M1_M2"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M1",
+      "M2"
+     ],
+     "lines_b": [
+      "M2"
+     ],
+     "length_plan_m": 12.6,
+     "distance_m": 12.6,
+     "height_difference_m": 1.1,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station nation desservie par M1 et M2 (modèle canonique)",
+     "ids": [
+      "poles:nation:supp:couloir:M1-M2_M2",
+      "poles:nation:supp:escalier:M1-M2_M2"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M1",
+      "M2"
+     ],
+     "lines_b": [
+      "RER A"
+     ],
+     "length_plan_m": 57.7,
+     "distance_m": 16.8,
+     "height_difference_m": 15.2,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station nation desservie par RER A et M1 (modèle canonique)",
+     "ids": [
+      "poles:nation:supp:couloir:M1-M2_RERA",
+      "poles:nation:supp:escalier:M1-M2_RERA"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "RER A"
+     ],
+     "lines_b": [
+      "M1",
+      "M2",
+      "RER A"
+     ],
+     "length_plan_m": 17.2,
+     "distance_m": 17.2,
+     "height_difference_m": 0.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station nation desservie par RER A et M1 (modèle canonique)",
+     "ids": [
+      "poles:nation:supp:couloir:RERA_M1-M2-RERA"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M1",
+      "M2",
+      "RER A"
+     ],
+     "lines_b": [
+      "M6"
+     ],
+     "length_plan_m": 41.9,
+     "distance_m": 41.9,
+     "height_difference_m": 0.4,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station nation desservie par M1 et M6 (modèle canonique)",
+     "ids": [
+      "poles:nation:supp:couloir:M1-M2-RERA_M6"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M9"
+     ],
+     "lines_b": [
+      "M1",
+      "M2",
+      "M6",
+      "RER A"
+     ],
+     "length_plan_m": 81.2,
+     "distance_m": 81.2,
+     "height_difference_m": 13.6,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station nation desservie par M1 et M9 (modèle canonique)",
+     "ids": [
+      "poles:nation:supp:couloir:M9_M1-M2-M6-RERA",
+      "poles:nation:supp:escalier:M9_M1-M2-M6-RERA"
+     ],
+     "long": false,
+     "free_junction": false
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "RER A"
+    ],
+    [
+     "RER A"
+    ],
+    [
+     "M6"
+    ],
+    [
+     "M1"
+    ],
+    [
+     "M1"
+    ],
+    [
+     "M2"
+    ],
+    [
+     "M2"
+    ],
+    [
+     "M9"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M1",
+     "M2",
+     "M6",
+     "M9",
+     "RER A"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 5,
+     "objects": 8,
+     "names": [
+      "Avenue de Taillebourg"
+     ],
+     "levels": [
+      "-1"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "highway=steps",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      655723,
+      6861113
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Avenue Dorian"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      655625,
+      6861033
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Boulevard Voltaire"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      655606,
+      6861130
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 4,
+     "objects": 6,
+     "names": [
+      "Boulevard Voltaire"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      655600,
+      6861129
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Boulevard Diderot"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      655618,
+      6861056
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Avenue de Taillebourg"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      655740,
+      6861158
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Avenue du Trône"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      655737,
+      6861027
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 5,
+     "objects": 7,
+     "names": [
+      "Avenue du Bel-Air (RER)"
+     ],
+     "levels": [
+      "-1",
+      "0;-1"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=elevator",
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      655700,
+      6861028
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "republique",
+   "display_name": "République",
+   "station_id": "republique",
+   "station_ids": [
+    "republique"
+   ],
+   "lines": [
+    "M3",
+    "M5",
+    "M8",
+    "M9",
+    "M11"
+   ],
+   "center": [
+    2.363797,
+    48.86769
+   ],
+   "footprint_south_west_north_east": [
+    48.8658,
+    2.3607,
+    48.8694,
+    2.3672
+   ],
+   "objects_osm": 948,
+   "objects_models": 106,
+   "types": {
+    "corridor": 47,
+    "hall": 37,
+    "stair": 21,
+    "escalator": 1
+   },
+   "quality": "complete",
+   "group_audit": "modélisable comme le pilote",
+   "scale_floor_levels": "commune au pôle",
+   "source_id": "osm_poles_republique",
+   "prefix_ids": "poles:republique:",
+   "split_floor_levels": [],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "M11",
+      "M3",
+      "M5",
+      "M9"
+     ],
+     "lines_b": [
+      "M3"
+     ],
+     "length_plan_m": 25.4,
+     "distance_m": 5.1,
+     "height_difference_m": 7.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station republique desservie par M11 et M3 (modèle canonique)",
+     "ids": [
+      "poles:republique:supp:couloir:M11-M3-M5-M9_M3",
+      "poles:republique:supp:escalier:M11-M3-M5-M9_M3"
+     ],
+     "long": false,
+     "free_junction": false
+    },
+    {
+     "lines_a": [
+      "M8"
+     ],
+     "lines_b": [
+      "M11",
+      "M3",
+      "M5",
+      "M9"
+     ],
+     "length_plan_m": 9.6,
+     "distance_m": 9.6,
+     "height_difference_m": 0.1,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station republique desservie par M11 et M8 (modèle canonique)",
+     "ids": [
+      "poles:republique:supp:couloir:M8_M11-M3-M5-M9"
+     ],
+     "long": false,
+     "free_junction": false
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "M11",
+     "M3",
+     "M5",
+     "M9"
+    ],
+    [
+     "M3"
+    ],
+    [
+     "M8"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M11",
+     "M3",
+     "M5",
+     "M8",
+     "M9"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      653220,
+      6863297
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      653213,
+      6863285
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      653200,
+      6863283
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      653361,
+      6863263
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      653327,
+      6863225
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 3,
+     "objects": 4,
+     "names": [
+      "Place de la République"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "indoor=yes",
+      "layer=-2",
+      "tunnel=yes"
+     ],
+     "center": [
+      653356,
+      6863227
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=yes",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      653311,
+      6863238
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "indoor=yes",
+      "layer=-2",
+      "tunnel=yes"
+     ],
+     "center": [
+      653390,
+      6863267
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "indoor=corridor",
+      "layer=-1"
+     ],
+     "center": [
+      653409,
+      6863170
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-1"
+     ],
+     "transport": [],
+     "other_tags": [
+      "indoor=corridor",
+      "layer=-1"
+     ],
+     "center": [
+      653420,
+      6863231
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-2"
+     ],
+     "transport": [],
+     "other_tags": [
+      "indoor=corridor",
+      "layer=-2"
+     ],
+     "center": [
+      653324,
+      6863221
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "charles_de_gaulle_etoile",
+   "display_name": "Charles de Gaulle - Étoile",
+   "station_id": "charles_de_gaulle_etoile",
+   "station_ids": [
+    "charles_de_gaulle_etoile"
+   ],
+   "lines": [
+    "M1",
+    "M2",
+    "M6",
+    "RER A"
+   ],
+   "center": [
+    2.295244,
+    48.874483
+   ],
+   "footprint_south_west_north_east": [
+    48.8729,
+    2.2928,
+    48.8762,
+    2.2979
+   ],
+   "objects_osm": 451,
+   "objects_models": 18,
+   "types": {
+    "corridor": 15,
+    "stair": 3
+   },
+   "quality": "accès et liaisons seulement",
+   "group_audit": "modélisable en partie (accès et liaisons seulement)",
+   "scale_floor_levels": "commune au pôle",
+   "source_id": "osm_poles_charles_de_gaulle_etoile",
+   "prefix_ids": "poles:charles_de_gaulle_etoile:",
+   "split_floor_levels": [],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "M1"
+     ],
+     "lines_b": [
+      "M1"
+     ],
+     "length_plan_m": 9.2,
+     "distance_m": 9.2,
+     "height_difference_m": 0.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "deux quais de la M1 dans la même station charles_de_gaulle_etoile : passage entre quais supposé",
+     "ids": [
+      "poles:charles_de_gaulle_etoile:supp:couloir:M1_M1"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M2"
+     ],
+     "lines_b": [
+      "M2"
+     ],
+     "length_plan_m": 10.0,
+     "distance_m": 10.0,
+     "height_difference_m": 0.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "deux quais de la M2 dans la même station charles_de_gaulle_etoile : passage entre quais supposé",
+     "ids": [
+      "poles:charles_de_gaulle_etoile:supp:couloir:M2_M2"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M6"
+     ],
+     "lines_b": [
+      "M1"
+     ],
+     "length_plan_m": 10.5,
+     "distance_m": 10.5,
+     "height_difference_m": 1.8,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station charles_de_gaulle_etoile desservie par M1 et M6 (modèle canonique)",
+     "ids": [
+      "poles:charles_de_gaulle_etoile:supp:couloir:M6_M1",
+      "poles:charles_de_gaulle_etoile:supp:escalier:M6_M1"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M1",
+      "M6"
+     ],
+     "lines_b": [
+      "M6"
+     ],
+     "length_plan_m": 14.7,
+     "distance_m": 14.7,
+     "height_difference_m": 0.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station charles_de_gaulle_etoile desservie par M1 et M6 (modèle canonique)",
+     "ids": [
+      "poles:charles_de_gaulle_etoile:supp:couloir:M1-M6_M6"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "RER A"
+     ],
+     "lines_b": [
+      "RER A"
+     ],
+     "length_plan_m": 15.0,
+     "distance_m": 15.0,
+     "height_difference_m": 0.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "deux quais de la RER A dans la même station charles_de_gaulle_etoile : passage entre quais supposé",
+     "ids": [
+      "poles:charles_de_gaulle_etoile:supp:couloir:RERA_RERA"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M1",
+      "M6"
+     ],
+     "lines_b": [
+      "RER A"
+     ],
+     "length_plan_m": 72.4,
+     "distance_m": 25.9,
+     "height_difference_m": 18.2,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station charles_de_gaulle_etoile desservie par RER A et M1 (modèle canonique)",
+     "ids": [
+      "poles:charles_de_gaulle_etoile:supp:couloir:M1-M6_RERA",
+      "poles:charles_de_gaulle_etoile:supp:escalier:M1-M6_RERA"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M1",
+      "M6",
+      "RER A"
+     ],
+     "lines_b": [
+      "M2"
+     ],
+     "length_plan_m": 43.6,
+     "distance_m": 43.6,
+     "height_difference_m": 5.8,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station charles_de_gaulle_etoile desservie par M2 et M1 (modèle canonique)",
+     "ids": [
+      "poles:charles_de_gaulle_etoile:supp:couloir:M1-M6-RERA_M2",
+      "poles:charles_de_gaulle_etoile:supp:escalier:M1-M6-RERA_M2"
+     ],
+     "long": false,
+     "free_junction": true
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "M2"
+    ],
+    [
+     "M2"
+    ],
+    [
+     "RER A"
+    ],
+    [
+     "RER A"
+    ],
+    [
+     "M1"
+    ],
+    [
+     "M1"
+    ],
+    [
+     "M6"
+    ],
+    [
+     "M6"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M1",
+     "M2",
+     "M6",
+     "RER A"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Avenue de Friedland"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      648441,
+      6863997
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      648423,
+      6863981
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 9,
+     "objects": 16,
+     "names": [
+      "Passage du Souvenir",
+      "Rue de Presbourg"
+     ],
+     "levels": [],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      648267,
+      6864009
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "saint_michel_notre_dame",
+   "display_name": "Saint-Michel - Notre-Dame",
+   "station_id": "saint_michel",
+   "station_ids": [
+    "saint_michel",
+    "saint_michel_notre_dame",
+    "cluny_la_sorbonne",
+    "odeon"
+   ],
+   "lines": [
+    "M4",
+    "M10",
+    "RER B",
+    "RER C"
+   ],
+   "center": [
+    2.342921,
+    48.852558
+   ],
+   "footprint_south_west_north_east": [
+    48.8497,
+    2.3372,
+    48.8548,
+    2.3478
+   ],
+   "objects_osm": 2114,
+   "objects_models": 181,
+   "types": {
+    "corridor": 83,
+    "stair": 50,
+    "hall": 25,
+    "escalator": 21,
+    "elevator": 2
+   },
+   "quality": "accès et liaisons seulement",
+   "group_audit": "modélisable en partie (accès et liaisons seulement)",
+   "scale_floor_levels": "par station",
+   "source_id": "osm_poles_saint_michel_notre_dame",
+   "prefix_ids": "poles:saint_michel_notre_dame:",
+   "split_floor_levels": [],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "RER B",
+      "RER C"
+     ],
+     "lines_b": [
+      "M4"
+     ],
+     "length_plan_m": 56.1,
+     "distance_m": 2.5,
+     "height_difference_m": 16.2,
+     "source_id": "apur_station_transport",
+     "evidence": "référentiel Apur : station « Saint-Michel Notre-Dame » (saint_michel_notre_dame, RER B) annoncée en correspondance avec M4",
+     "ids": [
+      "poles:saint_michel_notre_dame:supp:couloir:RERB-RERC_M4",
+      "poles:saint_michel_notre_dame:supp:escalier:RERB-RERC_M4"
+     ],
+     "long": false,
+     "free_junction": true
+    },
+    {
+     "lines_a": [
+      "M4",
+      "RER B",
+      "RER C"
+     ],
+     "lines_b": [
+      "M10"
+     ],
+     "length_plan_m": 30.7,
+     "distance_m": 30.7,
+     "height_difference_m": 4.3,
+     "source_id": "wikipedia_fr",
+     "evidence": "Wikipédia (fr), article « Cluny - La Sorbonne (métro de Paris) » : correspondance écrite (mot-clé « Saint-Michel » relu dans le cache)",
+     "ids": [
+      "poles:saint_michel_notre_dame:supp:couloir:M4-RERB-RERC_M10",
+      "poles:saint_michel_notre_dame:supp:escalier:M4-RERB-RERC_M10"
+     ],
+     "long": false,
+     "free_junction": false
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "RER B",
+     "RER C"
+    ],
+    [
+     "M10"
+    ],
+    [
+     "M4"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M10",
+     "M4",
+     "RER B",
+     "RER C"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [
+      "Promenade René Capitant"
+     ],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      652075,
+      6861657
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      652141,
+      6861709
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 25,
+     "objects": 36,
+     "names": [
+      "Place Saint-André-des-Arts"
+     ],
+     "levels": [
+      "-1",
+      "-1;0",
+      "-2",
+      "-2.5",
+      "-2.5;-2",
+      "-2;-1",
+      "-3;-2.5"
+     ],
+     "transport": [
+      "railway=subway_entrance"
+     ],
+     "other_tags": [
+      "highway=steps",
+      "indoor=area",
+      "indoor=corridor",
+      "tunnel=yes"
+     ],
+     "center": [
+      651790,
+      6861649
+     ],
+     "decision": "gardée (sans quai mais tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "bibliotheque_francois_mitterrand",
+   "display_name": "Bibliothèque François-Mitterrand",
+   "station_id": "bibliotheque_francois_mitterrand",
+   "station_ids": [
+    "bibliotheque_francois_mitterrand"
+   ],
+   "lines": [
+    "M14",
+    "RER C"
+   ],
+   "center": [
+    2.377247,
+    48.829398
+   ],
+   "footprint_south_west_north_east": [
+    48.8275,
+    2.3746,
+    48.8313,
+    2.3799
+   ],
+   "objects_osm": 1991,
+   "objects_models": 373,
+   "types": {
+    "corridor": 281,
+    "stair": 47,
+    "escalator": 25,
+    "hall": 13,
+    "elevator": 7
+   },
+   "quality": "complete",
+   "group_audit": "modélisable comme le pilote",
+   "scale_floor_levels": "commune au pôle",
+   "source_id": "osm_poles_bibliotheque_francois_mitterrand",
+   "prefix_ids": "poles:bibliotheque_francois_mitterrand:",
+   "split_floor_levels": [],
+   "assumed_links": [
+    {
+     "lines_a": [
+      "RER C"
+     ],
+     "lines_b": [
+      "M14"
+     ],
+     "length_plan_m": 3.4,
+     "distance_m": 3.4,
+     "height_difference_m": 0.0,
+     "source_id": "regle:correspondance_supposee",
+     "evidence": "même station bibliotheque_francois_mitterrand desservie par RER C et M14 (modèle canonique)",
+     "ids": [
+      "poles:bibliotheque_francois_mitterrand:supp:couloir:RERC_M14"
+     ],
+     "long": false,
+     "free_junction": false
+    }
+   ],
+   "lines_by_component_before": [
+    [
+     "RER C"
+    ],
+    [
+     "M14"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M14",
+     "RER C"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 1,
+     "objects": 1,
+     "names": [],
+     "levels": [
+      "-0.5"
+     ],
+     "transport": [],
+     "other_tags": [
+      "indoor=corridor",
+      "layer=-2"
+     ],
+     "center": [
+      654343,
+      6859024
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    }
+   ]
+  },
+  {
+   "id": "invalides",
+   "display_name": "Invalides",
+   "station_id": "invalides",
+   "station_ids": [
+    "invalides"
+   ],
+   "lines": [
+    "M8",
+    "M13",
+    "RER C"
+   ],
+   "center": [
+    2.31421,
+    48.861026
+   ],
+   "footprint_south_west_north_east": [
+    48.8586,
+    2.3115,
+    48.8642,
+    2.3168
+   ],
+   "objects_osm": 498,
+   "objects_models": 106,
+   "types": {
+    "corridor": 49,
+    "stair": 19,
+    "escalator": 16,
+    "hall": 14,
+    "elevator": 8
+   },
+   "quality": "complete",
+   "group_audit": "modélisable comme le pilote",
+   "scale_floor_levels": "commune (une seule station ; points fixes triés)",
+   "source_id": "osm_poles_invalides",
+   "prefix_ids": "poles:invalides:",
+   "split_floor_levels": [
+    {
+     "station": "invalides",
+     "level_osm": -2.0,
+     "decision": "median",
+     "detail": "level -2 (invalides) : M13 (21.8 m, sigma 4.2) et M8 (12.3 m, sigma 6.0) ; écart 9.6 m inférieur à la somme des sigmas (10.3 m) : groupes non séparés, un seul niveau à la médiane"
+    }
+   ],
+   "assumed_links": [],
+   "lines_by_component_before": [
+    [
+     "M13",
+     "M8",
+     "RER C"
+    ]
+   ],
+   "lines_by_component_after": [
+    [
+     "M13",
+     "M8",
+     "RER C"
+    ]
+   ],
+   "isolated_components": [
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      649713,
+      6862657
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      649685,
+      6862641
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    },
+    {
+     "nodes": 2,
+     "objects": 3,
+     "names": [],
+     "levels": [],
+     "transport": [],
+     "other_tags": [
+      "highway=footway",
+      "layer=-1",
+      "tunnel=yes"
+     ],
+     "center": [
+      649733,
+      6862647
+     ],
+     "decision": "écartée (sans quai, aucun tag de transport)"
+    }
+   ]
+  }
+ ]
+}

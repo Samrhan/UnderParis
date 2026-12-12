@@ -1,0 +1,155 @@
+{
+  "overview": {
+    "defaults": [
+      {
+        "or": "Panneau gauche, section COUCHES",
+        "what": "Légende des couleurs manquante pour les couches (Métro, RER, Espaces voyageurs, Carrières, Égouts) : seules des cases cochées jaunes et des compteurs sont affichés, sans pastille de couleur permettant d'identifier à quoi correspondent la grille brun-ocre, les polygones beiges et le tracé bleu de la Seine sur la carte.",
+        "severity": "genant"
+      },
+      {
+        "or": "Panneau gauche, section LIGNES (pastilles M1, C, M9, M3bis, M13)",
+        "what": "Contraste insuffisant entre le texte blanc et les fonds clairs, particulièrement illisible sur les pastilles jaunes M1 et C ainsi que vert-jaune M9.",
+        "severity": "genant"
+      },
+      {
+        "or": "Bas gauche de la zone 3D (bandeau d'état)",
+        "what": "Un tracé lumineux et un rond blanc de station passent en transparence juste derrière les premières lettres de « Vue d'ensemble », nuisant à la lisibilité du texte.",
+        "severity": "mineur"
+      },
+      {
+        "or": "Centre de la carte 3D (intramuros)",
+        "what": "Bien que l'option « Noms des stations » soit cochée, seuls trois noms apparaissent sur tout le réseau (Châtelet-Les Halles, République, Nation) tandis que des centaines de stations restent des points blancs non légendés.",
+        "severity": "genant"
+      },
+      {
+        "or": "Centre de la carte 3D",
+        "what": "Surcharge visuelle due à la densité de la grille brun-ocre (égouts/carrières) qui masque ou atténue fortement les lignes de métro sombres ou fines (violet, brun, vert foncé) et rend la perception des profondeurs relatives très difficile malgré l'exagération verticale ×4,0.",
+        "severity": "genant"
+      },
+      {
+        "or": "Bord supérieur gauche et coin inférieur droit de la carte 3D",
+        "what": "Découpe nette et abrupte du bloc de relief et de la Seine sur fond noir, tandis que plusieurs lignes de métro/RER se prolongent ou s'interrompent brutalement hors du maillage dense central.",
+        "severity": "mineur"
+      },
+      {
+        "or": "Tout en bas du panneau gauche",
+        "what": "Le texte d'aide (« Survoler un objet... ») affleure le bord inférieur de l'écran sans marge basse ni barre de défilement visible.",
+        "severity": "mineur"
+      }
+    ],
+    "points_strong": [
+      "Structure générale du panneau gauche claire et bien hiérarchisée (onglets, couches avec compteurs totalisant bien 37 886 objets, curseurs d'affichage).",
+      "Légende « INCERTITUDE DES ALTITUDES » en bas à gauche très lisible et immédiatement compréhensible (trait plein, tirets, pointillés, tracé pâle).",
+      "Silhouette globale du réseau parisien, boucles de la Seine et grands axes RER/métro bien reconnaissables dans la vue d'ensemble.",
+      "Échelle graphique « 1 km » en bas à droite et boutons de zoom/orientation en haut à droite nets et bien dégagés."
+    ]
+  },
+  "station": {
+    "defaults": [
+      {
+        "or": "Haut droite du pôle 3D (au-dessus du volume principal cyan)",
+        "what": "Artéfact géométrique majeur : un volume/tunnel gris-bleu en pointe triangulaire monte brusquement à la verticale très au-dessus du reste de la station, manifestement au mauvais niveau.",
+        "severity": "bloquant"
+      },
+      {
+        "or": "Haut gauche (tunnel violet) et centre gauche (tunnel rose le long de la Seine)",
+        "what": "Les extrémités des tunnels se recourbent brutalement vers le haut comme des rampes s'élevant au-dessus du réseau d'égouts environnant, signe d'objets ou de sommets placés à une altitude incohérente.",
+        "severity": "bloquant"
+      },
+      {
+        "or": "Centre et centre bas-gauche de la scène 3D",
+        "what": "Chevauchement confus des volumes : le gros tunnel jaune (M1) traverse visuellement l'enchevêtrement de couloirs cyan et d'éléments orange (escaliers/liaisons verticales), et plusieurs blocs orange dépassent ou transpercent les dalles cyan sans hiérarchie de profondeur claire.",
+        "severity": "genant"
+      },
+      {
+        "or": "Droite de la scène 3D (sous le tunnel magenta)",
+        "what": "Un grand volume parallélépipédique brun-gris semi-transparent apparaît isolé et recoupe la grille d'égouts et le tunnel magenta sans étiquette ni légende permettant d'identifier ce qu'il représente.",
+        "severity": "genant"
+      },
+      {
+        "or": "Bas du panneau gauche (section AFFICHAGE)",
+        "what": "Le curseur « Opacité du relief » est coupé au ras du bord inférieur et les contrôles situés plus bas (noms des stations, fond OSM, coupe, incertitude des altitudes) sont tronqués/inaccessibles sans barre de défilement visible.",
+        "severity": "genant"
+      },
+      {
+        "or": "Ensemble de la scène 3D et panneau gauche",
+        "what": "Absence totale d'étiquettes dans la vue 3D (aucun nom de ligne, de quai, de salle ni de la Seine) et absence de légende des couleurs pour les espaces voyageurs cyan, les éléments orange, la grille grise et les volumes bruns.",
+        "severity": "genant"
+      },
+      {
+        "or": "Moitié inférieure de la scène 3D",
+        "what": "Les tunnels sombres (vert foncé, bleu foncé, brun, violet) et le réseau gris d'égouts manquent de contraste sur le fond gris très foncé, et les 8 niveaux empilés sans vue éclatée forment une masse cyan difficile à démêler.",
+        "severity": "mineur"
+      },
+      {
+        "or": "Panneau gauche, section LIGNES",
+        "what": "Même défaut de contraste illisible sur les pastilles M1, C et M9 (texte blanc sur jaune/vert-jaune).",
+        "severity": "mineur"
+      }
+    ],
+    "points_strong": [
+      "Volumes 3D des espaces voyageurs (cyan) et des liaisons verticales (orange) nettement modélisés et visuellement distincts des tunnels cylindriques/rectangulaires.",
+      "Contrôles dédiés au pôle (« Pôle affiché », « Niveau affiché », « Vue éclatée », « Voisinage ») pertinents et accompagnés d'une note explicative claire sur le calcul du rang.",
+      "Bandeau d'état en bas à gauche (« Station · Châtelet-Les Halles · 947 objets rendus · exagération ×2,0 ») et échelle « 50 m » en bas à droite bien lisibles."
+    ]
+  },
+  "tracks": {
+    "defaults": [
+      {
+        "or": "Bas droite de la vue 3D (bandeau d'état)",
+        "what": "Les deux traits jaune vif de l'itinéraire sélectionné passent par-dessus le bandeau d'état et masquent partiellement le mot « exagération ».",
+        "severity": "genant"
+      },
+      {
+        "or": "Vue 3D à droite (parcours surligné en jaune vif)",
+        "what": "Le surlignage jaune des itinéraires et l'anneau d'aiguillage semblent rendus au premier plan par-dessus les volumes cyan et le tunnel jaune M1, écrasant la perception de profondeur réelle dans le sous-sol.",
+        "severity": "genant"
+      },
+      {
+        "or": "Panneau central « Plan de voies » par rapport à la vue 3D à droite",
+        "what": "Le panneau central occupe plus d'un tiers de la largeur et rogne fortement la partie gauche de la scène 3D (la Seine, la ligne rose et l'ouest du pôle sont coupés) sans poignée visible pour le redimensionner ou le replier.",
+        "severity": "genant"
+      },
+      {
+        "or": "Panneau central, schéma 2D (zone des quais RER en haut à gauche)",
+        "what": "Les étiquettes de voies sont très serrées (1A, 1B, 3, 2B, 4, 2A) et un caractère près de la voie 3/4 (apparemment « Z ») chevauche directement un marqueur circulaire blanc, le rendant peu lisible.",
+        "severity": "genant"
+      },
+      {
+        "or": "Panneau central, bas (liste « Aiguillage RER B;RER D — 4 itinéraires »)",
+        "what": "Les itinéraires 2, 3 et 4 affichent un intitulé strictement identique (« Gare de Lyon · RER D → Châtelet-Les Halles · voie 4 · RER D »), ne différant que par le nombre d'arcs (17, 18, 15) et 3 m, sans code couleur ni moyen visuel de savoir quel tracé correspond à quelle ligne de la liste ; le titre expose aussi un séparateur brut « RER B;RER D ».",
+        "severity": "genant"
+      },
+      {
+        "or": "Panneau central, schéma 2D (moitié inférieure et bords)",
+        "what": "Les voies de métro en bas du schéma sont très pâles, non étiquetées (aucun nom de ligne ni de quai) et entourées de grandes zones noires vides en bas à gauche et à droite, tandis que la zone RER en haut est comprimée.",
+        "severity": "genant"
+      },
+      {
+        "or": "Panneau central, schéma 2D",
+        "what": "Absence de légende expliquant les symboles (ronds pleins vs ronds creux, courbes lumineuses verte et bleue, traits pointillés vs tirets) et absence d'indicateur d'orientation (nord) alors que l'orientation du schéma 2D diffère nettement de celle de la vue 3D.",
+        "severity": "genant"
+      },
+      {
+        "or": "Vue 3D à droite (haut droite du pôle et haut gauche)",
+        "what": "Les mêmes défauts géométriques 3D persistent : pic vertical gris-bleu au-dessus de la station et remontée anormale du tunnel violet en haut à gauche.",
+        "severity": "bloquant"
+      },
+      {
+        "or": "Bas du panneau gauche et barre de pastilles en haut du panneau central",
+        "what": "Le panneau gauche reste tronqué au niveau du curseur « Opacité du relief » sans barre de défilement visible, et la pastille jaune M1 (dans les deux panneaux) reste peu lisible (texte blanc sur jaune).",
+        "severity": "mineur"
+      }
+    ],
+    "points_strong": [
+      "Synchronisation immédiate et visuellement frappante entre l'aiguillage sélectionné dans le schéma 2D (rond cerclé de jaune) et son emplacement dans la vue 3D.",
+      "En-tête du panneau « Plan de voies — Châtelet-Les Halles » synthétique et utile (121 arcs, 12 aiguillages, facteur d'écartement transversal ×1.7, instruction d'interaction et bouton « Effacer » bien visible).",
+      "Liste des itinéraires détaillée avec origine, destination, voie, longueur en mètres et nombre d'arcs, parfaitement lisible sur fond sombre."
+    ]
+  },
+  "priorities": [
+    "Corriger les anomalies d'altitude et de rendu 3D (pic vertical gris-bleu au-dessus du pôle, extrémités de tunnels violet et rose recourbées vers le haut) et respecter le tri de profondeur/z-index pour que les itinéraires surlignés en jaune ne passent ni devant les volumes supérieurs ni par-dessus le bandeau d'état.",
+    "Ajouter des légendes explicites (couleurs des couches 3D, symboles et types de traits du plan de voies, étiquettes de lignes/quais en 3D et sur le métro en 2D) et corriger les problèmes d'ergonomie de l'interface (défilement du panneau gauche tronqué en bas, contraste des pastilles M1/C/M9).",
+    "Améliorer la lisibilité du mode « Voies » : rendre le panneau central redimensionnable ou repliable pour ne pas rogner la 3D, espacer les étiquettes de voies RER qui se chevauchent, ajouter un repère d'orientation commun 2D/3D et distinguer visuellement les itinéraires d'un même aiguillage."
+  ]
+}

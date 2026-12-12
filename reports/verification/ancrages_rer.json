@@ -1,0 +1,132 @@
+[
+ {
+  "id": "chasseur_rer_a01",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de Magenta, section Technique, réf. [7] revue Travaux n° 744) : « La gare a été construite à 30 m de profondeur ». Valeur, unité et citation exactes. Objet « inconnu » correct (la source dit « la gare »). Modèle : rail 27,6 m NGF, soit 29,3 m sous le sol IGN 56,9 : cohérent."
+ },
+ {
+  "id": "chasseur_rer_a02",
+  "verdict": "disagreement",
+  "rationale": "doublon de chasseur_rer_a01 : citation exacte (Wikipédia DE), mais page dérivée de la page FR (même idée « sous le bâti existant ») ; l'attribution aux quais (« Bahnsteige ») n'est pas portée par une source indépendante. Ne pas compter deux fois les 30 m de Magenta."
+ },
+ {
+  "id": "chasseur_rer_a03",
+  "verdict": "disagreement",
+  "rationale": "doublon de chasseur_rer_a01 : phrase exacte (article Gare de Paris-Nord) mais non sourcée, même encyclopédie, même valeur ; pas une source indépendante. Son seul apport, le repère « sol naturel », peut passer en note de a01."
+ },
+ {
+  "id": "chasseur_rer_a04",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Haussmann - Saint-Lazare, Situation ferroviaire) : « Son altitude est de 2 m. » (infobox « Altitude 2 m »). La phrase suit le PK sourcé par la réf. [4] (R. Douté, Les 400 profils de lignes voyageurs) : altitude de profil en long, donc niveau des voies. 31 m sous le sol IGN 33,0 : pas une altitude de surface. Modèle -2,4 m : écart 4,4 m à corriger par l'ajustement."
+ },
+ {
+  "id": "chasseur_rer_a05",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de la Défense) : « située à 32 mètres [3] ou 36 mètres de profondeur (suivant les documents) [4] ». Citation exacte au renvoi de note [3] près. 32 m porté par la réf. [3] (page SNCF de la gare). Deux valeurs de sources distinctes : garder les deux (médiane, sigma élargi). Modèle 44,4 m NGF = 6 m sous le sol 50,7 : très faux."
+ },
+ {
+  "id": "chasseur_rer_a06",
+  "verdict": "agreement",
+  "rationale": "Même phrase ; 36 m porté par la réf. [4] (étude d'impact actualisée EOLE La Défense, 6/7/2015, p. 17), document de projet. Valeur et citation correctes. Attention : l'avis Ae sur ce dossier écrit « plus de 36 m sous le parvis » (p. 10) et « corps de gare à 36 m par rapport au parvis » (p. 11) ; repère probable : parvis."
+ },
+ {
+  "id": "chasseur_rer_a07",
+  "verdict": "disagreement",
+  "rationale": "doublon de chasseur_rer_a05 : citation exacte (article Prolongement du RER E à l'ouest ; « m 2 » en exposant dans le HTML), mais même valeur 32 m et même origine probable (communication EOLE « cathédrale... 32 m sous terre »), sans référence propre ; le chasseur le note lui-même « pas indépendant »."
+ },
+ {
+  "id": "chasseur_rer_a08",
+  "verdict": "disagreement",
+  "rationale": "borne : « les quais étant situés plus de 36 mètres sous le parvis » (avis Ae 27/05/2015, page PDF 10, citation exacte). « Plus de » donne une borne inférieure, pas un ancrage. La valeur ponctuelle du même avis est p. 11 (« corps de gare ... à une profondeur de 36 m par rapport au niveau du parvis », déjà fait documentaliste igedd_ae_eole_defense_2015_p11_1)."
+ },
+ {
+  "id": "chasseur_rer_a09",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de Neuilly - Porte Maillot, réf. [10], presse/site RER E 2022-2024) : « Les quais de la ligne E sont situés 30 mètres sous terre, sous la place de la Porte Maillot ». Objet quai exact, repère place. Source indépendante de l'AFGC 2020 et du dossier de presse préfecture 2018 (35 m, « gare située à 35 mètres de profondeur », p. 10) : les deux valeurs restent distinctes. Modèle 12,0 m NGF = 27,8 m sous le sol 39,8 : cohérent."
+ },
+ {
+  "id": "chasseur_rer_a10",
+  "verdict": "agreement",
+  "rationale": "Relu (compte rendu de visite AFGC 27/01/2020, p. 1) : « L'ouvrage a une profondeur de 30 m. » Citation exacte. Objet « inconnu » correct (l'ouvrage = boîte de gare, fond non précisé). État projeté acceptable (gare en chantier, mise en service annoncée 2022) ; sigma 5,5 conforme. Source indépendante de a09 (objet différent : ouvrage, pas quais)."
+ },
+ {
+  "id": "chasseur_rer_a11",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de Saint-Ouen, infobox seule) : « Altitude 22 m ». Valeur infobox non sourcée, mais 9,2 m sous le sol IGN 31,2 dans une tranchée couverte de 12 m de profondeur (source indépendante a12) : ce n'est pas la surface ; la valeur est au niveau voies/quais (fond de tranchée vers 19 m NGF). Preuve « legende » correcte. Modèle 26,1 : 4 m plus haut."
+ },
+ {
+  "id": "chasseur_rer_a12",
+  "verdict": "agreement",
+  "rationale": "Relu (revue Travaux n° 956, déc. 2019, p. 2) : « La station RER C a été construite en 1985 avec une tranchée couverte de 12 m de profondeur et 18 m de largeur ». Il s'agit bien de la gare RER C de Saint-Ouen (croisement de la L14 à Clichy - Saint-Ouen). Objet « inconnu » correct (profondeur de la tranchée, donc voisine du fond/radier, non dit). republiable non : correct."
+ },
+ {
+  "id": "chasseur_rer_a13",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de Boulainvilliers) : « Son altitude est de 40 m. » ; source de la section : R. Douté, Les 400 profils de lignes, vol. 2 p. 207 (profil en long = niveau des voies). 10,9 m sous le sol IGN 50,9 : pas la surface. Modèle 39,2 : cohérent."
+ },
+ {
+  "id": "chasseur_rer_a14",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de l'avenue Foch) : « Son altitude est de 40 m. » ; section sourcée par Douté vol. 2 p. 207 (profil de ligne). 7,7 m sous le sol 47,7 : pas la surface. Modèle 40,2 : cohérent."
+ },
+ {
+  "id": "chasseur_rer_a15",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de l'avenue Henri-Martin) : « Son altitude est de 46 m. » ; section sourcée par Douté vol. 2 p. 207. 5,8 m sous le sol 51,8 : pas la surface. Modèle 42,3 : 3,7 m plus bas."
+ },
+ {
+  "id": "chasseur_rer_a16",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de Neuilly - Porte Maillot) : « En surface, ... PK 6,356 [1] ... Son altitude est de 34 m. La ligne ... construite en tranchée » ; réf. [1] Douté vol. 2 p. 207. Porte sur la gare RER C (pas RER E) : station_id/ligne corrects. 5,6 m sous le sol 39,6. Modèle 33,6 : cohérent."
+ },
+ {
+  "id": "chasseur_rer_a17",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare des Invalides) : « Établie à 28,0 m d'altitude [1] » ; réf. [1] P. Bouchez, Ligne des Moulineaux, p. 94 (livre ferroviaire ; valeur au décimètre avec PK : table de profil). 6,3 m sous le sol 34,3 : pas la surface. L'infobox arrondit à 28. Modèle 28,7 : cohérent."
+ },
+ {
+  "id": "chasseur_rer_a18",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare du Pont de l'Alma) : « Établie à 28,5 m d'altitude [1] » ; réf. Bouchez p. 94. 5,7 m sous le sol 34,2 : pas la surface. Modèle 29,2 : cohérent."
+ },
+ {
+  "id": "chasseur_rer_a19",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare du Champ de Mars - Tour Eiffel) : « Établie à 30,8 m d'altitude [1] » ; réf. Bouchez p. 94 ; l'infobox arrondit à 31. 6,1 m sous le sol 36,9. Modèle 32,3 : 1,5 m plus haut."
+ },
+ {
+  "id": "chasseur_rer_a20",
+  "verdict": "indecidable",
+  "rationale": "Lecture exacte (« Son altitude est de 27 mètres. », Wikipédia FR Gare du Musée d'Orsay) mais aucune référence pour cette phrase. 6,7 m sous le sol 33,7 : ce n'est pas la surface de la rue, mais la gare longe la Seine (bas-port vers 28-30 m) et rien ne dit voies, quais ou berge. Compatible avec le modèle (28,2). À n'utiliser qu'avec un sigma large ou après recoupement."
+ },
+ {
+  "id": "chasseur_rer_a21",
+  "verdict": "indecidable",
+  "rationale": "Lecture exacte (« Établie en souterrain à environ 35 mètres d'altitude [1] ») mais la réf. [1] est « Source Géoportail » : outil d'altitude du terrain, pas des voies. 35 m peut être le terrain d'origine (faisceau d'Austerlitz) sous la dalle (sol IGN 44,8). Contredit l'inventaire des tunnels (28 m). Objet indécidable."
+ },
+ {
+  "id": "chasseur_rer_a22",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de Paris-Austerlitz, infobox) : « Altitude Grandes lignes : 33 m Banlieue : 28 m ». Non sourcé, mais la source distingue deux groupes de voies : 33 m = voies de surface (sol IGN 34,3), 28 m = gare souterraine RER C, 6 m sous le sol. Le contexte désigne le niveau des voies. Désaccord avec l'inventaire des tunnels (18 m) à traiter par médiane/sigma élargi. Modèle 24,8."
+ },
+ {
+  "id": "chasseur_rer_a23",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare de l'avenue du Président-Kennedy) : « Cette gare, semi-souterraine, ... Son altitude est de 37 m. » ; section sourcée par Douté vol. 2 p. 207 (profil de ligne = voies). 3 m AU-DESSUS du sol IGN 34,0 : la gare n'est pas en tunnel. Gare semi-enterrée adossée au coteau de Passy, voies au niveau du quai/avenue ou un peu au-dessus, sur la rampe qui monte au viaduc Rouelle. Le modèle (33,4, heuristique, classé souterrain) est faux : à reclasser (couvert/transition) et à remonter vers 37."
+ },
+ {
+  "id": "chasseur_rer_a24",
+  "verdict": "agreement",
+  "rationale": "Relu (Wikipédia FR Gare du Pont du Garigliano) : « sous l'esplanade Henri-de-France ... Établie à 36,9 m d'altitude [2] » ; réf. [2] Bouchez p. 94, même table que Invalides/Alma/Champ de Mars, dont les valeurs sont 6 m sous le sol, donc des voies. 1,3 m au-dessus du sol IGN 35,6 : gare de plain-pied couverte par la dalle de l'esplanade (MNT = terrain sous la dalle). Ce n'est ni un tunnel ni un viaduc. La règle « < 2 m du sol = surface » ne s'applique pas ici : ce n'est pas une tranchée couverte sous la rue. Modèle 35,2 classé souterrain : à reclasser (couvert)."
+ },
+ {
+  "id": "chasseur_rer_a25",
+  "verdict": "indecidable",
+  "rationale": "Lecture exacte (« Son altitude est de 111 m. », Wikipédia FR Viroflay-Rive-Gauche), sans référence pour cette valeur. 8 m sous le sol 119,3 : gare en déblai, donc pas la surface de la rue. Mais le modèle a déjà le MNT IGN au droit des voies dans la tranchée (113,6, méthode cite) : écart 2,6 m que rien n'explique. Mesure IGN préférable."
+ },
+ {
+  "id": "chasseur_rer_a26",
+  "verdict": "indecidable",
+  "rationale": "Lecture exacte (« Établie à 52 m d'altitude, la gare d'Antony ... PK 8,8 », Wikipédia FR), sans référence pour cette valeur. 4,7 m sous le sol 56,7 : compatible avec les voies en tranchée, mais rien ne dit voies, quais ou bâtiment, et aucun recoupement. Modèle 54,7 (mi-cite, mi-heuristique)."
+ }
+]

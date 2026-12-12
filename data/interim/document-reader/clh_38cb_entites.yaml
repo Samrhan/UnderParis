@@ -1,0 +1,537 @@
+# Entités proposées par le lecteur de documents, lot clh_38cb (rapport d'enquête publique, 19 juillet 2010).
+# Aucune ne figure dans ENTITES.yaml (comparaison faite avec les noms et les alias) ; ENTITES.yaml n'est pas modifié.
+# Dans clh_38cb.jsonl elles n'apparaissent jamais dans `entites`, `de` ou `vers` : la note du fait porte
+# « entite_proposee=<id> » et le fait reste rattaché aux entités existantes les plus proches.
+# 17 identifiants reprennent ceux d'autres lots (justification « déjà proposée par ») ; 20 sont nouveaux.
+source_id: clh_38cb
+proposed_entities:
+- id: clh_parking_berger
+  display_name: Parking Berger (parc sud du Forum)
+  type: space
+  alias:
+  - parking Berger
+  - parc sud (Berger)
+  - Forum Sud
+  - niveau C du parking Berger
+  - Niveaux A+B du parking Berger
+  - stationnement Berger
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_276c, clh_concertation2007, clh_3e0e. Trois niveaux A, B, C (748 places) ; le niveau C est de plain-pied avec le niveau -4
+    et repris par l'extension de la salle d'échanges.
+  facts:
+  - clh_38cb_p19_1
+  - clh_38cb_p21_1
+  - clh_38cb_p21_8
+  - clh_38cb_p22_10
+  - clh_38cb_p22_11
+  - clh_38cb_p23_1
+  - clh_38cb_p23_2
+  - clh_38cb_p23_3
+  - clh_38cb_p23_4
+  - clh_38cb_p23_5
+  - clh_38cb_p23_6
+  - clh_38cb_p23_7
+  - clh_38cb_p23_8
+  - clh_38cb_p24_2
+  - clh_38cb_p50_2
+  - clh_38cb_p68_1
+  - clh_38cb_p71_1
+  - clh_38cb_p72_8
+  - clh_38cb_p78_5
+  - clh_38cb_p80_2
+  - clh_38cb_p106_3
+  - clh_38cb_p106_5
+  - clh_38cb_p107_1
+  - clh_38cb_p115_3
+  - clh_38cb_p115_4
+  - clh_38cb_p115_5
+- id: clh_lunules
+  display_name: Lunules de la salle d'échanges
+  type: space
+  alias:
+  - lunules
+  - volumes centraux de la salle d'échanges
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_8e95.
+  facts:
+  - clh_38cb_p19_2
+  - clh_38cb_p48_13
+- id: clh_rer_a
+  display_name: RER A à Châtelet-Les Halles
+  type: line
+  alias:
+  - ligne A
+  - RER A
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_concertation2007, clh_3e0e.
+  facts:
+  - clh_38cb_p20_3
+  - clh_38cb_p67_2
+  - clh_38cb_p79_1
+  - clh_38cb_p100_1
+  - clh_38cb_p100_2
+- id: clh_rer_b
+  display_name: RER B à Châtelet-Les Halles
+  type: line
+  alias:
+  - ligne B
+  - RER B
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_concertation2007, clh_3e0e.
+  facts:
+  - clh_38cb_p20_3
+  - clh_38cb_p67_2
+  - clh_38cb_p79_2
+  - clh_38cb_p100_1
+  - clh_38cb_p100_3
+- id: clh_rer_d
+  display_name: RER D à Châtelet-Les Halles
+  type: line
+  alias:
+  - ligne D
+  - RER D
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_concertation2007.
+  facts:
+  - clh_38cb_p20_3
+  - clh_38cb_p90_3
+  - clh_38cb_p100_1
+  - clh_38cb_p100_4
+  - clh_38cb_p100_5
+- id: clh_galerie_circulation
+  display_name: Galerie latérale de circulation (niveau -4)
+  type: corridor
+  alias:
+  - galerie de circulation
+  - galerie latérale
+  - galerie latérale de circulation
+  - mail de circulation (p. 115)
+  station: chatelet_les_halles
+  justification: 'déjà proposée par clh_276c, clh_3e0e ; même objet que clh_galerie_laterale (clh_8e95) : à fusionner.'
+  facts:
+  - clh_38cb_p21_2
+  - clh_38cb_p24_2
+  - clh_38cb_p57_2
+  - clh_38cb_p115_1
+  - clh_38cb_p115_2
+- id: clh_seuil_saint_honore
+  display_name: Seuil Marguerite de Navarre (niveau -4)
+  type: space
+  alias:
+  - seuil Marguerite de Navarre
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_8e95, clh_3e0e.
+  facts:
+  - clh_38cb_p21_6
+- id: clh_mail_marguerite_de_navarre
+  display_name: Mail Marguerite de Navarre (niveau -3)
+  type: corridor
+  alias:
+  - mail Marguerite de Navarre
+  - mail de liaison avec le Forum
+  - nouveau mail de circulation
+  - mail commercial
+  station: chatelet_les_halles
+  justification: 'déjà proposée par clh_276c, clh_3e0e. Attention : p. 24 et 115, « mail » désigne aussi la galerie du niveau -4.'
+  facts:
+  - clh_38cb_p21_8
+  - clh_38cb_p24_2
+  - clh_38cb_p72_9
+  - clh_38cb_p113_2
+  - clh_38cb_p115_1
+- id: clh_rampe_parkings_navarre
+  display_name: Trémie et rampe de parking de la place Marguerite de Navarre
+  type: access
+  alias:
+  - puits Marguerite de Navarre
+  - puits M. de Navarre
+  - trémie de parking existante
+  - cylindre d'accès
+  - rampe du parking Novotel
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_concertation2007, clh_3e0e. Ce document l'appelle puits, trémie, cylindre ou rampe ; identité des quatre termes probable, à
+    confirmer sur plan.
+  facts:
+  - clh_38cb_p21_9
+  - clh_38cb_p22_8
+  - clh_38cb_p22_9
+  - clh_38cb_p22_10
+  - clh_38cb_p23_7
+  - clh_38cb_p86_2
+  - clh_38cb_p91_1
+  - clh_38cb_p92_1
+  - clh_38cb_p95_1
+- id: clh_parking_novotel
+  display_name: Parking Novotel
+  type: space
+  alias:
+  - parking Novotel
+  - stationnement du Novotel
+  - parking privatif du Novotel
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_concertation2007, clh_3e0e. 60 places, desservi par le cylindre de la place Marguerite de Navarre.
+  facts:
+  - clh_38cb_p21_9
+  - clh_38cb_p22_9
+  - clh_38cb_p86_2
+  - clh_38cb_p95_1
+- id: clh_parking_rambuteau
+  display_name: Parking Rambuteau (parc nord du Forum)
+  type: space
+  alias:
+  - parking Rambuteau
+  - Forum Nord
+  - parc nord (Rambuteau)
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_3e0e, clh_b00e. 932 places ; deux niveaux de parking entre les niveaux -5 et -2.
+  facts:
+  - clh_38cb_p23_8
+  - clh_38cb_p68_1
+  - clh_38cb_p100_8
+  - clh_38cb_p106_2
+  - clh_38cb_p106_5
+- id: clh_parking_saint_eustache
+  display_name: Parking Saint-Eustache
+  type: space
+  alias:
+  - parc Saint-Eustache
+  - parking Saint-Eustache
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_3e0e, clh_b00e. 250 places, sous le Forum.
+  facts:
+  - clh_38cb_p23_8
+  - clh_38cb_p106_4
+  - clh_38cb_p106_5
+- id: clh_niveau_3bis
+  display_name: Niveau -3 bis
+  type: floor_level
+  alias:
+  - niveau -3 bis
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_concertation2007. Ici seulement cité comme plan parcellaire.
+  facts:
+  - clh_38cb_p30_1
+- id: clh_acces_rambuteau_m4
+  display_name: Accès rue Rambuteau de la station Les Halles (ligne 4)
+  type: access
+  alias:
+  - accès Rambuteau (sens incertain)
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_concertation2007. Rattachement incertain du flux de 10 000 entrants/sortants.
+  facts:
+  - clh_38cb_p48_5
+- id: clh_place_basse
+  display_name: Place basse du Forum
+  type: space
+  alias:
+  - Place Basse
+  - place basse
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_276c, clh_concertation2007. Sa dalle précontrainte couvre la salle d'échanges.
+  facts:
+  - clh_38cb_p51_1
+  - clh_38cb_p52_1
+- id: clh_ascenseur_ferronnerie
+  display_name: Ascenseur de la rue de la Ferronnerie
+  type: elevator
+  alias:
+  - ascenseur Ferronnerie
+  - ascenseur de la Ferronnerie
+  - accès rue de la Ferronnerie
+  - sortie « rue de la Ferronnerie »
+  station: chatelet_les_halles
+  justification: déjà proposée par clh_276c. Seul ascenseur voirie - gare avant travaux (1998) ; supprimé et remplacé par un escalier pompiers.
+  facts:
+  - clh_38cb_p62_1
+  - clh_38cb_p62_2
+  - clh_38cb_p73_1
+  - clh_38cb_p74_5
+  - clh_38cb_p74_6
+  - clh_38cb_p104_1
+- id: clh_couloir_ferronnerie
+  display_name: Couloir de la Ferronnerie
+  type: corridor
+  alias:
+  - couloir de la Ferronnerie
+  - couloir de correspondance vers les lignes 4 et 14
+  station: chatelet_les_halles
+  justification: Nouvelle. Couloir de correspondance entre la salle d'échanges et la station Châtelet des lignes 4 et 14, desservi par l'ascenseur de la rue de la
+    Ferronnerie ; distinct du couloir à trottoirs roulants (clh_couloir_m4_m7), cité à côté de lui p. 74.
+  facts:
+  - clh_38cb_p62_2
+  - clh_38cb_p62_3
+  - clh_38cb_p74_1
+  - clh_38cb_p78_1
+  - clh_38cb_p78_2
+  - clh_38cb_p86_3
+  - clh_38cb_p90_1
+  - clh_38cb_p96_2
+  - clh_38cb_p104_1
+- id: clh_ascenseurs_saint_honore
+  display_name: Ascenseurs de l'accès Marguerite de Navarre
+  type: elevator
+  alias:
+  - ascenseurs Marguerite de Navarre
+  - deux ascenseurs de grande capacité
+  station: chatelet_les_halles
+  justification: 'déjà proposée par clh_8e95. Ici : deux appareils de 1 000 kg, arrêts aux niveaux 0, -3 et -4 (clh_8e95 les arrêtait au S3 : désaccord à arbitrer).'
+  facts:
+  - clh_38cb_p62_12
+  - clh_38cb_p63_10
+  - clh_38cb_p63_11
+  - clh_38cb_p74_6
+- id: clh_tour_securite_1
+  display_name: Tour de sécurité n° 1
+  type: access_technique
+  alias:
+  - TS1
+  - Tour de Sécurité n° 1
+  station: chatelet_les_halles
+  justification: Nouvelle. Triple escalier hélicoïdal de secours du Forum, prolongé du niveau -3 au niveau -4.
+  facts:
+  - clh_38cb_p72_2
+  - clh_38cb_p72_6
+  - clh_38cb_p72_10
+- id: clh_tour_securite_6
+  display_name: Tour de sécurité n° 6
+  type: access_technique
+  alias:
+  - TS6
+  - Tour de Sécurité n° 6
+  station: chatelet_les_halles
+  justification: Nouvelle. Idem, prolongée du niveau -3 au niveau -4.
+  facts:
+  - clh_38cb_p72_2
+  - clh_38cb_p72_7
+  - clh_38cb_p72_10
+- id: clh_issue_secours_parking_berger
+  display_name: Issue de secours de l'ancien accès au parking Berger
+  type: access_technique
+  alias:
+  - ancien accès au parking reconverti en issue de secours
+  station: chatelet_les_halles
+  justification: Nouvelle. Circulation verticale existante entre le niveau C du parking Berger et l'ancien Forum, reconvertie en issue de secours de la gare vers
+    le mail.
+  facts:
+  - clh_38cb_p72_2
+  - clh_38cb_p72_8
+  - clh_38cb_p72_9
+- id: clh_tour_securite_2
+  display_name: Tour de sécurité n° 2
+  type: access_technique
+  alias:
+  - TS2
+  station: chatelet_les_halles
+  justification: Nouvelle, issue du libellé groupé « TS2 à TS5 » (Forum et Canopée) ; aucune position.
+  facts:
+  - clh_38cb_p72_5
+- id: clh_tour_securite_3
+  display_name: Tour de sécurité n° 3
+  type: access_technique
+  alias:
+  - TS3
+  station: chatelet_les_halles
+  justification: Nouvelle, même libellé groupé.
+  facts:
+  - clh_38cb_p72_5
+- id: clh_tour_securite_4
+  display_name: Tour de sécurité n° 4
+  type: access_technique
+  alias:
+  - TS4
+  station: chatelet_les_halles
+  justification: Nouvelle, même libellé groupé.
+  facts:
+  - clh_38cb_p72_5
+- id: clh_tour_securite_5
+  display_name: Tour de sécurité n° 5
+  type: access_technique
+  alias:
+  - TS5
+  station: chatelet_les_halles
+  justification: Nouvelle, même libellé groupé.
+  facts:
+  - clh_38cb_p72_5
+- id: clh_escalier_pompier_ferronnerie
+  display_name: Escalier pompiers de la Ferronnerie
+  type: access_technique
+  alias:
+  - EP Ferronnerie
+  - escalier dédié à l'accès des pompiers
+  station: chatelet_les_halles
+  justification: Nouvelle. Escalier en colimaçon de la voirie au niveau -4 dans la gaine de l'ascenseur Ferronnerie ; peut-être le même objet que clh_puits_pompiers_saint_honore
+    (clh_8e95).
+  facts:
+  - clh_38cb_p73_1
+  - clh_38cb_p74_1
+  - clh_38cb_p74_4
+  - clh_38cb_p74_5
+  - clh_38cb_p86_3
+- id: clh_escalier_pompier_4
+  display_name: Escalier pompiers EP 4
+  type: access_technique
+  alias:
+  - EP4
+  - EP 4
+  station: chatelet_les_halles
+  justification: Nouvelle. Accès pompiers existant, depuis la grande boucle de la voirie souterraine, associé à l'accès Lescot.
+  facts:
+  - clh_38cb_p73_2
+  - clh_38cb_p73_3
+  - clh_38cb_p74_2
+- id: clh_escalier_pompier_7
+  display_name: Escalier pompiers EP 7
+  type: access_technique
+  alias:
+  - EP7
+  - EP 7
+  station: chatelet_les_halles
+  justification: Nouvelle. Accès pompiers existant, depuis le barreau nord-sud, associé à l'accès Place Carrée.
+  facts:
+  - clh_38cb_p73_2
+  - clh_38cb_p73_4
+  - clh_38cb_p74_3
+- id: clh_vsh_grande_boucle
+  display_name: Grande boucle de la voirie souterraine
+  type: space
+  alias:
+  - grande boucle
+  station: chatelet_les_halles
+  justification: Nouvelle. Partie de clh_voirie_souterraine ; origine de l'EP 4.
+  facts:
+  - clh_38cb_p73_3
+- id: clh_vsh_barreau_nord_sud
+  display_name: Barreau nord-sud de la voirie souterraine
+  type: space
+  alias:
+  - barreau Nord-Sud
+  - barreau de transit Nord-Sud
+  - ex-barreau N-S
+  station: chatelet_les_halles
+  justification: Nouvelle. Partie de clh_voirie_souterraine au niveau -2, à l'aplomb des quais RER ; fermé à la circulation (plus de 3 000 m2 libérés).
+  facts:
+  - clh_38cb_p73_4
+  - clh_38cb_p100_7
+  - clh_38cb_p101_1
+  - clh_38cb_p102_2
+- id: clh_tunnel_correspondance_m14
+  display_name: Nouveau tunnel de correspondance salle d'échanges - couloir de la Ferronnerie
+  type: corridor
+  alias:
+  - tunnel de correspondance
+  - nouveau couloir de correspondance avec la ligne 14
+  station: chatelet_les_halles
+  justification: Nouvelle. Ouvrage projeté au niveau -4, creusé en terrain sous nappe ; le poste de police y aura son entrée.
+  facts:
+  - clh_38cb_p78_1
+  - clh_38cb_p78_3
+  - clh_38cb_p80_1
+- id: clh_sortie_passage_lingeres
+  display_name: Sortie Passage des Lingères
+  type: access
+  alias:
+  - sortie « Passage des Lingères »
+  station: chatelet_les_halles
+  justification: Nouvelle. Sortie existante dans le périmètre de la place Marguerite de Navarre, condamnée par le projet.
+  facts:
+  - clh_38cb_p86_1
+- id: clh_sortie_rue_de_rivoli
+  display_name: Sortie rue de Rivoli (station Châtelet)
+  type: access
+  alias:
+  - « rue de Rivoli »
+  station: chatelet_les_halles
+  justification: Nouvelle, issue d'une liste de sorties de la station Châtelet (p. 104, ligne 14).
+  facts:
+  - clh_38cb_p104_2
+- id: clh_sortie_place_du_chatelet
+  display_name: Sortie place du Châtelet (station Châtelet)
+  type: access
+  alias:
+  - « place du Châtelet »
+  station: chatelet_les_halles
+  justification: Nouvelle, même liste.
+  facts:
+  - clh_38cb_p104_2
+- id: clh_sortie_place_sainte_opportune
+  display_name: Sortie place Sainte-Opportune (station Châtelet)
+  type: access
+  alias:
+  - « place Saint Opportune »
+  station: chatelet_les_halles
+  justification: Nouvelle, même liste.
+  facts:
+  - clh_38cb_p104_2
+- id: clh_sortie_rue_des_lavandieres
+  display_name: Sortie rue des Lavandières (station Châtelet)
+  type: access
+  alias:
+  - « rue des Lavandières »
+  station: chatelet_les_halles
+  justification: Nouvelle, même liste.
+  facts:
+  - clh_38cb_p104_2
+- id: clh_sortie_rue_saint_denis
+  display_name: Sortie rue Saint-Denis (station Châtelet)
+  type: access
+  alias:
+  - « rue Saint-Denis »
+  station: chatelet_les_halles
+  justification: Nouvelle, même liste.
+  facts:
+  - clh_38cb_p104_2
+proposed_alias_for_entities_existing:
+- id: clh_sortie_1_porte_saint_honore
+  alias:
+  - accès Marguerite de Navarre
+  - accès place Marguerite de Navarre
+  - accès Navarre
+  - accès M de Navarre
+  - sortie RER Place Marguerite de Navarre
+- id: clh_sortie_5_porte_berger
+  alias:
+  - accès Berger
+  - circulations verticales Berger
+- id: clh_porte_rambuteau
+  alias:
+  - accès Rambuteau
+  - circulations verticales Rambuteau
+- id: clh_porte_lescot
+  alias:
+  - accès Lescot
+  - « tube » Lescot
+- id: clh_place_carree
+  alias:
+  - accès Place Carrée
+- id: clh_salle_echanges
+  alias:
+  - salle d'échange
+  - salle RER
+  - gare d'échange
+  - cœur de transport
+- id: clh_niveau_quais_rer
+  alias:
+  - salle des quais
+  - niveau quai
+  - niveau -5 « voies »
+- id: clh_voirie_souterraine
+  alias:
+  - voiries souterraines des Halles
+  - voies souterraines des Halles
+- id: clh_couloir_m4_m7
+  alias:
+  - trottoirs roulants
+  - couloir de correspondance entre la gare RER et la station de métro Châtelet
+- id: clh_forum
+  alias:
+  - complexe des Halles
+  - ancien Forum
+  - Ancien Forum
+- id: clh_metro_m4
+  alias:
+  - station Ligne 4 Châtelet
+  - ligne 4 du Métro
+- id: clh_metro_m14
+  alias:
+  - station Châtelet de la ligne 14
+  - ligne 14 Châtelet

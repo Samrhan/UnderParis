@@ -1,0 +1,111 @@
+{
+ "portal": "idfm",
+ "dataset": "arrets-lignes",
+ "title": "Arrêts et lignes associées",
+ "license": "Licence ODbL Version Française",
+ "modified": "2026-12-11T16:07:50+00:00",
+ "data_processed": "2026-12-11T16:07:50+00:00",
+ "num_records": 75022,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Arrêts",
+  "Lignes"
+ ],
+ "keywords": [
+  "Arrêts",
+  "Lignes",
+  "Collectivité"
+ ],
+ "territory": null,
+ "geometries": [
+  "geo",
+  "analyze"
+ ],
+ "fields": [
+  {
+   "display_name": "id",
+   "caption": "route_id",
+   "type": "text",
+   "description": "Identifiant de la ligne (aligné avec le GTFS)"
+  },
+  {
+   "display_name": "route_long_name",
+   "caption": "route_long_name",
+   "type": "text",
+   "description": "Nom de la ligne (aligné avec le GTFS)"
+  },
+  {
+   "display_name": "stop_id",
+   "caption": "stop_id",
+   "type": "text",
+   "description": "Identifiant de l'arrêt (aligné avec le GTFS)"
+  },
+  {
+   "display_name": "stop_name",
+   "caption": "stop_name",
+   "type": "text",
+   "description": "Nom de l'arrêt (aligné avec le GTFS)"
+  },
+  {
+   "display_name": "stop_lon",
+   "caption": "stop_lon",
+   "type": "text",
+   "description": "Coordonnées longitude de l'arrêt (aligné avec le GTFS)"
+  },
+  {
+   "display_name": "stop_lat",
+   "caption": "stop_lat",
+   "type": "text",
+   "description": "Coordonnées latitude de l'arrêt (aligné avec le GTFS)"
+  },
+  {
+   "display_name": "operatorname",
+   "caption": "OperatorName",
+   "type": "text",
+   "description": "Nom du transporteur"
+  },
+  {
+   "display_name": "shortname",
+   "caption": "shortName",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "bookingrules",
+   "caption": "bookingRules",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "mode",
+   "caption": "mode",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "pointgeo",
+   "caption": "Pointgeo",
+   "type": "geo_point_2d",
+   "description": "Point géographique de l'arrêt  "
+  },
+  {
+   "display_name": "nom_commune",
+   "caption": "Nom_commune",
+   "type": "text",
+   "description": "Nom de la commune"
+  },
+  {
+   "display_name": "code_insee",
+   "caption": "Code_insee",
+   "type": "text",
+   "description": "Code INSEE de la commune"
+  }
+ ],
+ "attached_parts": [
+  "IDFM_Documentation_GTFS.pdf"
+ ],
+ "description": "Ce jeu de données liste toutes les lignes du réseau francilien et les arrêts desservis pour chacune de ces lignes comme dans le GTFS. les arrêts des lignes RER et Transilien SNCF sont des zone d'arrêts, elles sont identifiées dans le GTFS ainsi : (ID IDFM:monomodalStopPlace:XXXXXX). les arrêts des autres lignes sont des arrêts de référence, ils sont identifiés dans le GTFS ainsi : (ID IDFM:XXXXXX) Documentation Une documentation relative aux données GTFS d’Île-de-France Mobilités est disponible. Consulter la documentation sur les données Ile-de-France Mobilités",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/arrets-lignes/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

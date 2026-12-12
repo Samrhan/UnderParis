@@ -1,0 +1,30 @@
+[
+  {
+    "id": "v4_m13_001",
+    "verdict": "invérifiable",
+    "rationale": "Lecture exacte (Soyer 1955, Bull. Muséum 2e s. t. XXVII, p. 179, djvu l. 17-19, sha256 conforme) : « Quoique peu profonde — le radier des plus bas ouvrages n'étant nulle part à plus de 15 m de la surface — elle a rencontré… » (coupure de ligne entre « nulle part » et « à plus » ; OCR « clle » pour « elle »). La phrase vaut pour tout le souterrain du prolongement Porte de Saint-Ouen - Carrefour Pleyel (3 001,86 m), donc pour Garibaldi. Note du chasseur : « 1941-1952 » inexact, la source dit travaux « de 1941 à 1948 » (mise en service 1952). Borne supérieure exacte, à porter comme contrainte d'inégalité : radier ≥ sol − 15, soit rail ≥ sol − 14,3 (min_z), pas un ancrage. Le pipeline ne sait pas la porter : ancrages.py ignore le champ « borne » et traiterait la ligne comme un radier à 15,0 m ± 1 (rail à 19,36 NGF, 14,3 m sous le sol, alors que la source dit seulement « au plus ») ; altitudes.py n'a de bornes publiées que pour les escaliers (bornes_escaliers → max_z), aucune entrée min_z pour une borne écrite. Le modèle actuel (25,21 NGF, 8,4 m sous le sol) respecte déjà la borne : elle ne contraint rien aujourd'hui.",
+    "value_reread": 15.0,
+    "source_consulted": "data/raw/archiveorg_biostor-271366/biostor-271366_djvu.txt l. 1-19"
+  },
+  {
+    "id": "v4_m13_002",
+    "verdict": "invérifiable",
+    "rationale": "Lecture exacte (Soyer 1955, Bull. Muséum 2e s. t. XXVII, p. 179, djvu l. 17-19, sha256 conforme) : « Quoique peu profonde — le radier des plus bas ouvrages n'étant nulle part à plus de 15 m de la surface — elle a rencontré… » (coupure de ligne entre « nulle part » et « à plus » ; OCR « clle » pour « elle »). La phrase vaut pour tout le souterrain du prolongement Porte de Saint-Ouen - Carrefour Pleyel (3 001,86 m), donc pour Mairie de Saint-Ouen. Note du chasseur : « 1941-1952 » inexact, la source dit travaux « de 1941 à 1948 » (mise en service 1952). Borne supérieure exacte, à porter comme contrainte d'inégalité : radier ≥ sol − 15, soit rail ≥ sol − 14,3 (min_z), pas un ancrage. Le pipeline ne sait pas la porter : ancrages.py ignore le champ « borne » et traiterait la ligne comme un radier à 15,0 m ± 1 (rail à 21,67 NGF, 14,3 m sous le sol, alors que la source dit seulement « au plus ») ; altitudes.py n'a de bornes publiées que pour les escaliers (bornes_escaliers → max_z), aucune entrée min_z pour une borne écrite. Le modèle actuel (27,11 NGF, 8,9 m sous le sol) respecte déjà la borne : elle ne contraint rien aujourd'hui.",
+    "value_reread": 15.0,
+    "source_consulted": "data/raw/archiveorg_biostor-271366/biostor-271366_djvu.txt l. 1-19"
+  },
+  {
+    "id": "v4_m13_003",
+    "verdict": "invérifiable",
+    "rationale": "Lecture exacte (Soyer 1955, Bull. Muséum 2e s. t. XXVII, p. 179, djvu l. 17-19, sha256 conforme) : « Quoique peu profonde — le radier des plus bas ouvrages n'étant nulle part à plus de 15 m de la surface — elle a rencontré… » (coupure de ligne entre « nulle part » et « à plus » ; OCR « clle » pour « elle »). La phrase vaut pour tout le souterrain du prolongement Porte de Saint-Ouen - Carrefour Pleyel (3 001,86 m), donc pour Carrefour Pleyel. Note du chasseur : « 1941-1952 » inexact, la source dit travaux « de 1941 à 1948 » (mise en service 1952). Borne supérieure exacte, à porter comme contrainte d'inégalité : radier ≥ sol − 15, soit rail ≥ sol − 14,3 (min_z), pas un ancrage. Le pipeline ne sait pas la porter : ancrages.py ignore le champ « borne » et traiterait la ligne comme un radier à 15,0 m ± 1 (rail à 20,55 NGF, 14,3 m sous le sol, alors que la source dit seulement « au plus ») ; altitudes.py n'a de bornes publiées que pour les escaliers (bornes_escaliers → max_z), aucune entrée min_z pour une borne écrite. Le modèle actuel (25,75 NGF, 9,1 m sous le sol) respecte déjà la borne : elle ne contraint rien aujourd'hui. La surface de 1941-1948 inclut ici 5 m de remblais (même notice) ; le sol IGN actuel peut en différer.",
+    "value_reread": 15.0,
+    "source_consulted": "data/raw/archiveorg_biostor-271366/biostor-271366_djvu.txt l. 1-19"
+  },
+  {
+    "id": "v4_m13_004",
+    "verdict": "disagreement",
+    "rationale": "Citation exacte (Wikipédia FR « Saint-Denis - Université (métro de Paris) », section Quais : « Les deux quais encadrant les deux voies sont établis à fleur de sol sous une dalle sur laquelle est construite un vaste hall d'accueil. Il n'y a donc pas de niveau intermédiaire entre la surface et les quais » [9] = Farray, RGCF n° 10, 1997, « Une station de métro aérienne »). Mais aucun nombre n'est écrit : 0 m est une déduction qualitative, étiquetée à tort preuve « texte » (la règle de la section 12 en fait un désaccord) ; ce n'est pas un ancrage. Le fond est juste en revanche : la station est au niveau du sol, couverte par une dalle. Le modèle la classe « souterrain » (11 nœuds, quais et voies de canonical/features en souterrain, niveau_converti : level OSM −1 × 4,2 m) avec un rail à 29,56 NGF, 5,9 m sous le sol 35,45 : c'est faux. Correction à faire dans le modèle, pas par un ancrage : classer la station « couvert » (classe déjà existante, comme Pont du Garigliano au lot rer) et lui appliquer la règle voie au sol (rail ≈ MNT − 0,85 m environ, quai au niveau du sol), ou écarter pour cette station la conversion level −1 → −4,2 m. La montée depuis le tunnel (23,7 NGF à 900 m au sud) reste compatible (≈ 1,2 %).",
+    "value_reread": null,
+    "source_consulted": "data/raw/wikipedia/fr/Saint-Denis - Université (métro de Paris).html ; z_rail.parquet ; data/canonical/features.parquet"
+  }
+]

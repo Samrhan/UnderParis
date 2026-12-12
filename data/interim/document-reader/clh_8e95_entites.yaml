@@ -1,0 +1,111 @@
+# Entités et alias proposés par le lecteur du lot clh_8e95 (présentation des architectes, 18/01/2011).
+# Aucune de ces entités n'est citée dans le champ `entites` des faits : elles y figurent en note sous la forme
+# « entite_proposee=<id> », les faits restant rattachés à une entité existante de ENTITES.yaml.
+proposed_entities:
+- id: clh_edicule_saint_honore
+  display_name: Édicule Saint-Honoré (voûte de la place Marguerite-de-Navarre)
+  type: kiosk
+  alias:
+  - nouvel édicule Saint Honoré
+  - la voûte
+  - voûte en carreaux de verre
+  - voûte translucide
+  current_attachment: clh_sortie_1_porte_saint_honore
+  justification: >-
+    Volume émergent distinct de l'accès lui-même, porteur de cotes propres (28 m × 14,8 m, hauteur 7,4 à 7,6 m,
+    pages 8 et 9) et de distances aux façades. Utile comme objet 3D de surface. À défaut, en faire un alias de la
+    sortie 1.
+  facts: [clh_8e95_p7_1, clh_8e95_p8_5, clh_8e95_p8_14, clh_8e95_p8_18, clh_8e95_p8_19, clh_8e95_p9_6]
+- id: clh_seuil_saint_honore
+  display_name: Seuil Saint-Honoré (salle d'échanges, niveau S4)
+  type: space
+  alias:
+  - seuil Saint Honoré
+  - le seuil Saint Honoré
+  - connexion stratégique
+  current_attachment: clh_salle_echanges ; clh_sortie_1_porte_saint_honore
+  justification: >-
+    Espace nommé par le texte de la page 5, avec une largeur propre (20 m existant, 63 m projeté). Il est au niveau
+    de la salle d'échanges et distribue la sortie 1 et les couloirs vers les lignes 1, 7, 11, 4 et 14 : ce n'est ni
+    la salle entière ni l'accès de surface.
+  facts: [clh_8e95_p5_4, clh_8e95_p5_5]
+- id: clh_galerie_laterale
+  display_name: Galerie latérale de la salle d'échanges
+  type: space
+  alias:
+  - galerie latérale
+  - la galerie latérale
+  current_attachment: clh_salle_echanges
+  justification: >-
+    Sous-espace nommé pages 14, 15 et 18, créé par l'extension sud de la salle (55 à 68 m) ; il longe la salle côté
+    Berger et paraît hors contrôle sur le plan de la page 5.
+  facts: [clh_8e95_p15_2, clh_8e95_p18_2, clh_8e95_p18_3]
+- id: clh_lunules
+  display_name: Lunules de la salle d'échanges (trémies circulaires vers les quais)
+  type: space
+  alias:
+  - les lunules
+  - lunules
+  - le cœur
+  current_attachment: clh_salle_echanges
+  justification: >-
+    Terme propre au projet (pages 14 à 16) pour les trémies circulaires habillées qui relient la salle aux quais ;
+    16 lues sur les plans des pages 5 et 15, en deux rangées de 8. Groupe d'objets répétés utile au graphe piéton.
+  facts: [clh_8e95_p5_16, clh_8e95_p15_2, clh_8e95_p15_3, clh_8e95_p16_1]
+- id: clh_ascenseurs_saint_honore
+  display_name: Ascenseurs de l'accès Saint-Honoré (surface – S3)
+  type: elevator
+  alias:
+  - ascenseurs
+  - ascenseurs S3
+  current_attachment: clh_sortie_1_porte_saint_honore
+  justification: >-
+    Bloc « ascenseurs » en surface (page 8, à 9 m de la façade de l'hôtel Novotel) et renvoi « vers ascenseurs S3 »
+    (page 9). Liaison verticale distincte de la volée d'escaliers mécaniques. Nombre de cabines non indiqué.
+  facts: [clh_8e95_p8_6, clh_8e95_p8_7, clh_8e95_p9_4]
+- id: clh_puits_pompiers_saint_honore
+  display_name: Puits pompiers de la place Marguerite-de-Navarre
+  type: access_technique
+  alias:
+  - puits pompiers
+  current_attachment: clh_surface
+  justification: >-
+    Ouvrage technique repéré sur le plan projeté de la page 8, sans cote. Priorité basse : à créer seulement si la
+    maquette représente les accès de secours.
+  facts: [clh_8e95_p8_13]
+
+proposed_alias:
+- entity: clh_sortie_1_porte_saint_honore
+  alias: [accès Saint Honoré, Saint Honoré, Porte Saint Honoré, place Marguerite de Navarre, accès Ligne 4]
+  justification: >-
+    Graphies sans trait d'union du document (pages 3, 5, 10, 15). « accès Ligne 4 » est le libellé de la trémie
+    existante en 2011 au même emplacement (page 8) : alias valable pour l'état existant seulement.
+- entity: clh_sortie_5_porte_berger
+  alias: [Berger, accès Berger]
+  justification: Libellés des pages 5 et 18 ; le numéro 5 est confirmé par la signalétique figurée page 18.
+- entity: clh_porte_lescot
+  alias: [Lescot]
+  justification: Libellé des plans, pages 4 et 5.
+- entity: clh_porte_rambuteau
+  alias: [Rambuteau]
+  justification: Libellé du plan, page 5.
+- entity: clh_voirie_souterraine
+  alias: [voirie Forum]
+  justification: Libellé des trémies routières de la place Marguerite-de-Navarre, page 8.
+- entity: clh_niveau_quais_rer
+  alias: [les quais]
+  justification: Pages 14 et 17.
+- entity: clh_canopee
+  alias: [place canopée]
+  justification: Annotation manuscrite du croquis de la page 3, lecture incertaine.
+
+captions_split_groups:
+- caption: Lignes 1 7 11
+  entities: [clh_metro_m1, clh_metro_m7, clh_metro_m11]
+  pages: [4, 5]
+- caption: Lignes 4 14
+  entities: [clh_metro_m4, clh_metro_m14]
+  pages: [4, 5]
+- caption: M 1 7 11 14
+  entities: [clh_metro_m1, clh_metro_m7, clh_metro_m11, clh_metro_m14]
+  pages: [15]

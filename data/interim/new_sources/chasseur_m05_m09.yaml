@@ -1,0 +1,339 @@
+# Sources déclarées par le chasseur de profondeurs, lot « m05_m09 » (lignes 5, 6, 7, 7 bis, 8, 9). Consultation : 2026-12-12.
+# acces : ok / inaccessible (robots.txt ou refus, non contourné) / a-verifier (repéré, non téléchargé).
+# Les téléchargements passent par pipeline/adapters/download.py (robots.txt lu avant chaque hôte, SHA-256 à côté de chaque fichier).
+sources:
+- id: wikipedia_de
+  title: 'Wikipédia en allemand : stations et lignes 5, 6, 7, 7bis, 8, 9 du métro de Paris'
+  url: https://de.wikipedia.org/wiki/
+  format: HTML (pages /wiki/ uniquement, D-005)
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: un fichier .sha256 par page ; pages citées ci-dessous
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/
+  cited_pages:
+  - url: https://de.wikipedia.org/wiki/Bercy_(Métro_Paris)
+    file: data/raw/wikipedia/de/Bercy (Métro Paris).html
+    sha256: 360d0d9d5455dd8a1acc721a8b4e263afbca48a9a95268d15dd34f82dbba34e4
+  - url: https://de.wikipedia.org/wiki/Botzaris_(Métro_Paris)
+    file: data/raw/wikipedia/de/Botzaris (Métro Paris).html
+    sha256: 83aeae9ec7fc49fae6be67307ee29f2926b3b5499422dac4609568a019cc3083
+  - url: https://de.wikipedia.org/wiki/Buttes_Chaumont_(Métro_Paris)
+    file: data/raw/wikipedia/de/Buttes Chaumont (Métro Paris).html
+    sha256: 2bbc646ea98ce0dcb75e5088fbee60eb377397f5f8e9436f79d94aa6a343167a
+  - url: https://de.wikipedia.org/wiki/Métrolinie_6_(Paris)
+    file: data/raw/wikipedia/de/Métrolinie 6 (Paris).html
+    sha256: 930469ba0689ea470e1aecc9c0c06561bf3423a59809c80fdea652454da0ec05
+  - url: https://de.wikipedia.org/wiki/Place_des_Fêtes_(Métro_Paris)
+    file: data/raw/wikipedia/de/Place des Fêtes (Métro Paris).html
+    sha256: 00cb5efdf6400de284c484f7c292819744c951b674cb92c625e1b7f1392f64ac
+  - url: https://de.wikipedia.org/wiki/Quai_de_la_Rapée_(Métro_Paris)
+    file: data/raw/wikipedia/de/Quai de la Rapée (Métro Paris).html
+    sha256: 13b3be0dd94a584a920948803312474465f9a8b03ae8c10074ae0dab47c28e0b
+  note: '157 pages du lot demandées par ce chasseur le 2026-12-12 (1 requête / 4 s), dont une partie déjà en cache par un autre lot ; aucune erreur. Liste
+    : stations du lot ayant un lien dewiki dans Wikidata + « Métrolinie N (Paris) ».'
+- id: wikipedia_fr
+  title: 'Wikipédia en français : stations et lignes du lot (cache existant) et 7 pages d''ouvrages ajoutées'
+  url: https://fr.wikipedia.org/wiki/
+  format: HTML (pages /wiki/ uniquement, D-005)
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: un fichier .sha256 par page ; pages citées ci-dessous
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/
+  cited_pages:
+  - url: https://fr.wikipedia.org/wiki/Buttes_Chaumont_(métro_de_Paris)
+    file: data/raw/wikipedia/fr/Buttes Chaumont (métro de Paris).html
+    sha256: 24588640eeebe55466573cb51138cdddadc1c54e0949395ea9e4498dface9915
+  - url: https://fr.wikipedia.org/wiki/Créteil_-_L'Échat_(métro_de_Paris)
+    file: data/raw/wikipedia/fr/Créteil - L'Échat (métro de Paris).html
+    sha256: 92dd94e35b196f1086a44792368901f7c1309dda4ce21c91a2d5799c342a8e27
+  - url: https://fr.wikipedia.org/wiki/Danube_(métro_de_Paris)
+    file: data/raw/wikipedia/fr/Danube (métro de Paris).html
+    sha256: 6a79a5ceaf3cd278fc98845bdb36c4dc88a11d85299f6ed6b97b936bc7e5f9f5
+  - url: https://fr.wikipedia.org/wiki/Ligne_5_du_métro_de_Paris
+    file: data/raw/wikipedia/fr/Ligne 5 du métro de Paris.html
+    sha256: 9b6744f5f61d8a9e7e16267e5e2e49f82691ab1627c7f823305472bde39f6843
+  - url: https://fr.wikipedia.org/wiki/Ligne_6_du_métro_de_Paris
+    file: data/raw/wikipedia/fr/Ligne 6 du métro de Paris.html
+    sha256: c33db37c8aac8417e18b21a20b68a2f0cf7dd65e562b6cb59b832b1a67354d6a
+  - url: https://fr.wikipedia.org/wiki/Ligne_7_bis_du_métro_de_Paris
+    file: data/raw/wikipedia/fr/Ligne 7 bis du métro de Paris.html
+    sha256: f84ea2030f2ac6df85b870525a5f2833e68cb6cc21618c7e3c5da082c4f3672a
+  - url: https://fr.wikipedia.org/wiki/Ligne_7_du_métro_de_Paris
+    file: data/raw/wikipedia/fr/Ligne 7 du métro de Paris.html
+    sha256: 86598de6976149785b3d59520a01f390504fdc1b44c34304bc990cef321b80bd
+  - url: https://fr.wikipedia.org/wiki/Ligne_8_du_métro_de_Paris
+    file: data/raw/wikipedia/fr/Ligne 8 du métro de Paris.html
+    sha256: d743bdd609c1533ca5bf4a5448587ae19f94f5e12df192339b1aa6cc2e522d33
+  - url: https://fr.wikipedia.org/wiki/Maison_Blanche_(métro_de_Paris)
+    file: data/raw/wikipedia/fr/Maison Blanche (métro de Paris).html
+    sha256: e3be919fc591e889433e2711e1507a5cbda2d977f33446596dc7723b4365b7cd
+  - url: https://fr.wikipedia.org/wiki/Place_des_Fêtes_(métro_de_Paris)
+    file: data/raw/wikipedia/fr/Place des Fêtes (métro de Paris).html
+    sha256: 66a0ec5ffe0eaffcf92bb41aa22f59ff861235e035e373f2a3a0493e2d6f58a2
+  - url: https://fr.wikipedia.org/wiki/Pont_de_Sèvres_(métro_de_Paris)
+    file: data/raw/wikipedia/fr/Pont de Sèvres (métro de Paris).html
+    sha256: fe7f80c1f3d428c0eff653dd7cc4a84b939a3ff00d7f06c7538b3d0d7b6ea0e0
+  - url: https://fr.wikipedia.org/wiki/Sully_-_Morland_(métro_de_Paris)
+    file: data/raw/wikipedia/fr/Sully - Morland (métro de Paris).html
+    sha256: 98054a139d9913797f86958e15574dbef8a9947ca9bf9b9e7341def864cff265
+  - url: https://fr.wikipedia.org/wiki/Villejuif_-_Louis_Aragon_(métro_de_Paris)
+    file: data/raw/wikipedia/fr/Villejuif - Louis Aragon (métro de Paris).html
+    sha256: 40b9b08ec1a75ea6e461c6e999ca7af49cb49cbecd05188fdf9f336ebea0a4b6
+  note: 'Pages des stations et des lignes : cache de l''adaptateur wikipedia.py, non retéléchargé. Pages ajoutées par ce chasseur (aucune valeur de profondeur
+    trouvée) : voir pages_ajoutees. « Voie des Fêtes » : 404 (pas d''article à ce titre).'
+  added_pages:
+  - url: https://fr.wikipedia.org/wiki/Viaduc_d'Austerlitz
+    file: data/raw/wikipedia/fr/Viaduc d'Austerlitz.html
+    sha256: 1c7c5f4c647dd738c73bcf48d9f86a939db02c206bf2191224bd4300281b833a
+  - url: https://fr.wikipedia.org/wiki/Viaduc_du_quai_de_la_Rapée
+    file: data/raw/wikipedia/fr/Viaduc du quai de la Rapée.html
+    sha256: b223b3e66a6c1c1f15f161c8bd5b20c9a5eabb3bc8ae645ac74852c38140aeca
+  - url: https://fr.wikipedia.org/wiki/Pont_de_Bir-Hakeim
+    file: data/raw/wikipedia/fr/Pont de Bir-Hakeim.html
+    sha256: ed804d0c587a531b3f4ef029a13248d5c1629304fc1bfb1f6d934a388c584e68
+  - url: https://fr.wikipedia.org/wiki/Pont_de_Bercy
+    file: data/raw/wikipedia/fr/Pont de Bercy.html
+    sha256: 6826e9a32f283c4b82481c76347eb3003a92364909a7d4c5c24161253f5cc4ba
+  - url: https://fr.wikipedia.org/wiki/Haxo_(métro_de_Paris)
+    file: data/raw/wikipedia/fr/Haxo (métro de Paris).html
+    sha256: b69981f2b57bbfc8542ec3ed8147dfc3e09d950573f8ff879dddb05bc5a753f6
+  - url: https://fr.wikipedia.org/wiki/Viaduc_de_Passy
+    file: data/raw/wikipedia/fr/Viaduc de Passy.html
+    sha256: 4c490d3f727d435bf60ffbd3ba7e9332e5dcbed6fe356bb57513d32b9344321b
+  - url: https://fr.wikipedia.org/wiki/Carrières_d'Amérique
+    file: data/raw/wikipedia/fr/Carrières d'Amérique.html
+    sha256: 3bd2870673672b63e7b9d2fb5c59338b742b65b320235572f6bec1f85aa417e0
+- id: wikipedia_en
+  title: 'Wikipedia en anglais : stations et lignes du lot (cache existant)'
+  url: https://en.wikipedia.org/wiki/
+  format: HTML (pages /wiki/ uniquement, D-005)
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-12'
+  sha256: un fichier .sha256 par page ; pages citées ci-dessous
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/
+  cited_pages:
+  - url: https://en.wikipedia.org/wiki/Créteil–L'Échat_station
+    file: data/raw/wikipedia/en/Créteil–L'Échat station.html
+    sha256: 7c2f1784b90e4686be1887844b0403d99917f27ec426606bf8aff4e5bbc64218
+  - url: https://en.wikipedia.org/wiki/Fort_d'Aubervilliers_station
+    file: data/raw/wikipedia/en/Fort d'Aubervilliers station.html
+    sha256: 8dc4f805a4df5c0b85a9962263e7a1eabde395c86a5026b6255956b4273975a1
+  - url: https://en.wikipedia.org/wiki/Place_des_Fêtes_station
+    file: data/raw/wikipedia/en/Place des Fêtes station.html
+    sha256: a5c69c181476d68ca505f49520747b66da8271b2c76d74e99fa40dfb7b0141d2
+  - url: https://en.wikipedia.org/wiki/Pont_de_Sèvres_station
+    file: data/raw/wikipedia/en/Pont de Sèvres station.html
+    sha256: 026069b8de49d1531de6a3a1741c34c6da64ba499e114b90e7878ce5e666192a
+  - url: https://en.wikipedia.org/wiki/Villejuif–Louis_Aragon_station
+    file: data/raw/wikipedia/en/Villejuif–Louis Aragon station.html
+    sha256: c156dcabd4bd0fdca2d1c2a61253684a60588b137a4003ff3d4a8f307970cf02
+  note: Cache de l'adaptateur wikipedia.py, non retéléchargé.
+- id: archiveorg_biostor-270427
+  title: R. Soyer (1941), Ligne n° 5 bis du Chemin de fer métropolitain interurbain, de la gare du Nord à l'Église de Pantin (notice géologique), Bulletin
+    du Muséum, 2e s., t. XIII, n° 4
+  url: https://archive.org/details/biostor-270427
+  format: PDF image + texte OCR (djvu.txt) + metadata.json
+  license: CC BY-NC 3.0 (métadonnées archive.org / BioStor)
+  republishable: oui (attribution, usage non commercial)
+  date: '2026-12-12'
+  sha256: 13c5626beb86008a66b73c68004954fcee2c70ac1ff1d2f0fe096b0b4f7bd1c8
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_biostor-270427/biostor-270427.pdf
+  files:
+  - file: data/raw/archiveorg_biostor-270427/biostor-270427.pdf
+    sha256: 13c5626beb86008a66b73c68004954fcee2c70ac1ff1d2f0fe096b0b4f7bd1c8
+  - file: data/raw/archiveorg_biostor-270427/biostor-270427_djvu.txt
+    sha256: 20a87bcf84a67e409d2a1af2947f6afe6eeac9ba7fbd4e23acba4d0de194033c
+  - file: data/raw/archiveorg_biostor-270427/metadata.json
+    sha256: 7eaffa222f119d56b4870ac6043d0262766c54eff34738090c21aff1e1a071a1
+  note: Nouveau. Donne la cote du rail aux deux extrémités du tronçon de 1941 (+38.25 et +41.34) et la pente générale. 7 pages.
+- id: archiveorg_biostor-232145
+  title: R. Soyer (1946), Prolongement de la ligne n° 7 du Chemin de fer métropolitain à Ivry-sur-Seine (notice géologique), Bulletin du Muséum, 2e s.,
+    t. XVIII, n° 5
+  url: https://archive.org/details/biostor-232145
+  format: PDF image + texte OCR (djvu.txt) + metadata.json
+  license: CC BY-NC 3.0 (métadonnées archive.org / BioStor)
+  republishable: oui (attribution, usage non commercial)
+  date: '2026-12-12'
+  sha256: d530cdb5a39998a1ee60d4fa1a4413e7e9183943c86edf594e3a0a3545b25641
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_biostor-232145/biostor-232145.pdf
+  files:
+  - file: data/raw/archiveorg_biostor-232145/biostor-232145.pdf
+    sha256: d530cdb5a39998a1ee60d4fa1a4413e7e9183943c86edf594e3a0a3545b25641
+  - file: data/raw/archiveorg_biostor-232145/biostor-232145_djvu.txt
+    sha256: 765f821c7a2052c529c7e9cf2d11c6fd52ae9704ebcc570d3eb3bf4dcdb94851
+  - file: data/raw/archiveorg_biostor-232145/metadata.json
+    sha256: deb4f4d443cb2b19e42260ea42ddb9ad69a37d1ab51c8d3da7330ee8377d6a04
+  note: 'Nouveau. Lu en entier : cotes des couches et des carrières (galerie entre 42.60 et 45.40 sous la rue de Paris), aucune cote de rail ni de station.
+    Aucun ancrage.'
+- id: archiveorg_biostor-270471
+  title: R. Soyer (1941), Étude géologique des nouveaux prolongements des lignes n° 8 et 10 du Chemin de fer métropolitain, Bulletin du Muséum, 2e s., t.
+    XIII, n° 6
+  url: https://archive.org/details/biostor-270471
+  format: PDF image + texte OCR (djvu.txt) + metadata.json
+  license: CC BY-NC 3.0 (métadonnées archive.org / BioStor)
+  republishable: oui (attribution, usage non commercial)
+  date: '2026-12-12'
+  sha256: 3601f166549a0ed990806ce889599fa581d6e7a6af4d7f70c9ade7a34051410f
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_biostor-270471/biostor-270471.pdf
+  files:
+  - file: data/raw/archiveorg_biostor-270471/biostor-270471.pdf
+    sha256: 3601f166549a0ed990806ce889599fa581d6e7a6af4d7f70c9ade7a34051410f
+  - file: data/raw/archiveorg_biostor-270471/biostor-270471_djvu.txt
+    sha256: 72ea86dac86e172bf788c9ffcb51faab617a7f1e363c6b6ad85adbc300c063e3
+  - file: data/raw/archiveorg_biostor-270471/metadata.json
+    sha256: c54d3c030d9df90941a3cc07eddba8694dca2cb69904ef939a5c8f8e4c3fcac0
+  note: 'Nouveau. Lu en entier : ligne 8 Porte de Charenton - Pont de Charenton (nappe entre 27,70 et 29 m d''altitude) et ligne 10 vers Austerlitz (cotes
+    du sol de 3 sondages, nappe entre +25.76 et +26.60) ; aucune cote de rail. Aucun ancrage ; utile au lot de la ligne 10.'
+- id: archiveorg_lechemindefermt00biengoog
+  title: J. Hervieu (1903-1908), Le chemin de fer métropolitain municipal de Paris, exemplaire réunissant le tome 2 (ligne circulaire n° 2 rive gauche,
+    ligne n° 3) et le tome 1
+  url: https://archive.org/details/lechemindefermt00biengoog
+  format: PDF image + texte OCR (djvu.txt) + metadata.json
+  license: Non vérifiée (numérisation Google, ouvrage de 1908 probablement dans le domaine public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: ea6be8416f3333dad96f726ddad7dc8da17e99e8f9adf9c3fd7927062b5ebc37
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_lechemindefermt00biengoog/lechemindefermt00biengoog.pdf
+  files:
+  - file: data/raw/archiveorg_lechemindefermt00biengoog/lechemindefermt00biengoog.pdf
+    sha256: ea6be8416f3333dad96f726ddad7dc8da17e99e8f9adf9c3fd7927062b5ebc37
+  - file: data/raw/archiveorg_lechemindefermt00biengoog/lechemindefermt00biengoog_djvu.txt
+    sha256: 7cbfe3394ecfedac16cdde19bb5febc2cc679b69dfd8bf05f704d04d33b75f9c
+  - file: data/raw/archiveorg_lechemindefermt00biengoog/metadata.json
+    sha256: 0039b2a1c839d690130cf7f98672d3fca387c9e93b3d72a261f5b5d260c8a077
+  note: 'Nouveau (autre exemplaire que lechemindefermt01biengoog, qui ne contient que le tome 1). Le tome 2 décrit la Circulaire Sud : ligne 6 de Passy
+    à Place d''Italie et ligne 5 de Place d''Italie au quai de la Rapée. Lu par mots-clés seulement (931 Ko de texte OCR) ; les cotes par station sont sur
+    les planches de l''atlas (profil en long, pl. 2), absentes de la numérisation du texte. PDF de 514 vues, sans couche texte.'
+- id: archiveorg_lemtropolitaind00bietgoog
+  title: L. Biette (1906), Le Métropolitain de Paris
+  url: https://archive.org/details/lemtropolitaind00bietgoog
+  format: PDF image + texte OCR
+  license: 'Non vérifiée (archive.org : NOT_IN_COPYRIGHT)'
+  republishable: non
+  date: '2026-12-12'
+  sha256: 58d9e9650d0924d16e5305180ebfb02fc687e77a241f3bfbe3223e8c1b2777fb
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_lemtropolitaind00bietgoog/lemtropolitaind00bietgoog.pdf
+  note: 'Déjà téléchargé le 2026-12-12 par un autre lot de chasseur (même identifiant) : réutilisé, non retéléchargé. Chaque valeur citée a été relue sur
+    l''image de la page (l''OCR confond 11 et II, 14 m. 95 est illisible).'
+- id: archiveorg_recherche
+  title: 'archive.org : recherches avancées (auteur Soyer, collection BioStor, titres « métropolitain »)'
+  url: https://archive.org/advancedsearch.php
+  format: JSON
+  license: sans objet (résultats de recherche)
+  republishable: non
+  date: '2026-12-12'
+  sha256: voir fichiers .sha256
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_recherche/
+  files:
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_21bf2f8969.json
+    sha256: df801c57618d80d318d3dfeaccb10a1e1be43bc4fd547981d7efe9b62a221b91
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_21bf2f8969.json.meta.json
+    sha256: d98d9ca7edb15d3cc1d898788463d286f6af22e1e3eae6287be5e5447f452466
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_37876e2c72.json
+    sha256: 37a469316735700e71817a5d011cf0c76c88fa0be647ab1dc9dd322fdfc28d41
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_37876e2c72.json.meta.json
+    sha256: 42dfd5e30a5c050a8e5793f6b5412b49766deac4eed238ef7c53d17de5424cfe
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_5a674bce33.json
+    sha256: 13c0e0dff520a03de96dd6fbfd9bb98ac91f9d52d2ed1568d35b17324dbc805a
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_5a674bce33.json.meta.json
+    sha256: 8d695c428f29b6ee6b6501f62cb1088fee4e7079b219b4583e54a8fc61e719dc
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_a6d5cf4590.json
+    sha256: b64a5aa8bd5e64853e8aba0aca8812e199bfaa07ff169eaedd2efc281ecbd2e5
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_a6d5cf4590.json.meta.json
+    sha256: bff6cf32c66070ee96ba23fc6151882187099ac1531ae02ea2ce04fdb881e599
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_aea5a50003.json
+    sha256: 80bbc5de403819cccd47fa7d442adc70f46bdbce8ee2648a9195a214a3c4a549
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_aea5a50003.json.meta.json
+    sha256: a90653d6c47db2b0b67009fc3373a09b1d06ad26587bf303b67ce1f2035520e9
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_bfadee5d20.json
+    sha256: 4b14b83a8a39477f14ecefddc159f137755d7e0b4406f5201024a29843b3b604
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_bfadee5d20.json.meta.json
+    sha256: 8591db67dd2a528ff7efb9823e810679820309c32f4d66885f33bdaca7932fe7
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_f95f7a904b.json
+    sha256: 98f2387bde70042ca36c0cb8e5e58db9845e0365f5811b15981bad8dc35e28aa
+  - file: data/raw/archiveorg_recherche/recherche_m05m09_f95f7a904b.json.meta.json
+    sha256: 49aae37031ee639ac6b496ed9791506146464d30354ff270011dc464f5597018
+  note: 14 requêtes de ce lot (préfixe recherche_m05m09_).
+- id: wikidata_entites
+  title: Wikidata, Special:EntityData (déjà au registre)
+  url: https://www.wikidata.org/wiki/Special:EntityData/Q1789135.json
+  format: JSON
+  license: CC0
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 813ce9b9d78b2e060ed98dafb0171d04e39fa3e135fc8dd1d22d9571b09e1519
+  access: ok
+  access_state: ok
+  file: data/raw/wikidata_entites/Q1789135.json
+  note: Source existante, rappelée parce qu'un ancrage la cite (P4511 de Place des Fêtes = 24, sans référence).
+- id: gallica_bnf
+  title: 'Gallica (BnF) : Hervieu t. 2 et atlas, Le Génie civil, Revue générale des chemins de fer (traversées sous la Seine des lignes 7 et 8, profils
+    en long)'
+  url: https://gallica.bnf.fr/
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'Déjà noté inaccessible (robots.txt en 403, hôte considéré fermé) : non retenté.'
+- id: ratp_fr
+  title: 'ratp.fr : pages patrimoine des lignes 5 à 9 et pages « état des ascenseurs » (Buttes Chaumont)'
+  url: https://www.ratp.fr/
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'Déjà noté inaccessible par le documentaliste : non retenté. Les pages sont sorties dans les résultats de recherche, non ouvertes.'
+- id: sgp_dossiers_enquete
+  title: 'Société des grands projets : fiches des gares de la ligne 15 en correspondance (Villejuif - Louis Aragon, Créteil - L''Échat, Pont de Sèvres,
+    Fort d''Aubervilliers)'
+  url: https://www.societedugrandparis.fr/
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'Déjà noté inaccessible par le documentaliste : non retenté ; les valeurs de la ligne 15 viennent de Wikipédia.'
+- id: structurae
+  title: 'Structurae : fiches des stations et ouvrages du lot (tunnel sous-fluvial des Invalides, station Buttes Chaumont)'
+  url: https://structurae.net/structures/tunnel-sous-fluvial-des-invalides
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: a-verifier
+  access_state: a-verifier
+  file: null
+  diagnostic: Repéré dans les résultats de recherche, non téléchargé faute de temps (borne de 25 minutes).

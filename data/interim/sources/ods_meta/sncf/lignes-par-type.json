@@ -1,0 +1,147 @@
+{
+ "portal": "sncf",
+ "dataset": "lignes-par-type",
+ "title": "Lignes par type",
+ "license": "Open Database License (ODbL)",
+ "modified": "2020-05-26T16:33:28+00:00",
+ "data_processed": "2026-11-17T13:12:24+00:00",
+ "num_records": 3010,
+ "publisher": "SNCF Réseau",
+ "themes": [
+  "Description du réseau"
+ ],
+ "keywords": [
+  "SNCF RESEAU",
+  "Lignes",
+  "Infrastructure",
+  "Type de ligne",
+  "Géolocalisation"
+ ],
+ "territory": [
+  "World"
+ ],
+ "geometries": [
+  "world"
+ ],
+ "fields": [
+  {
+   "display_name": "type_ligne",
+   "caption": "TYPE_LIGNE",
+   "type": "text",
+   "description": "Code classifiant le type de lignes ferroviaire : Ligne, RAC (raccordement), Vmère (voie mère d'embranchement), Vport (voie de desserte de port).\n"
+  },
+  {
+   "display_name": "idgaia",
+   "caption": "IDGAIA",
+   "type": "text",
+   "description": "Identifiant technique de l'objet\n"
+  },
+  {
+   "display_name": "code_ligne",
+   "caption": "CODE_LIGNE",
+   "type": "text",
+   "description": "Identifiant SNCF Réseau d'une ligne ferroviaire du réseau ferré national (RFN)\n"
+  },
+  {
+   "display_name": "lib_ligne",
+   "caption": "LIB_LIGNE",
+   "type": "text",
+   "description": "Report de CODE_LIGNE\n"
+  },
+  {
+   "display_name": "rg_troncon",
+   "caption": "RG_TRONCON",
+   "type": "int",
+   "description": "Numéro d'ordre identifiant un segment de ligne ferroviaire au sein du réseau ferré national (RFN)\n"
+  },
+  {
+   "display_name": "pkd",
+   "caption": "PKD",
+   "type": "text",
+   "description": "Point kilométrique début tronçon de ligne"
+  },
+  {
+   "display_name": "pkf",
+   "caption": "PKF",
+   "type": "text",
+   "description": "Point kilométrique de fin de tronçon de ligne"
+  },
+  {
+   "display_name": "x_d_l93",
+   "caption": "X_D_L93",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection Lambert 93 du point de début d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "y_d_l93",
+   "caption": "Y_D_L93",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection Lambert 93 du point de début d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "x_f_l93",
+   "caption": "X_F_L93",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection Lambert 93 du point de fin d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "y_f_l93",
+   "caption": "Y_F_L93",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection Lambert 93 du point de fin d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "x_d_wgs84",
+   "caption": "X_D_WGS84",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection WGS84 du point de début d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "y_d_wgs84",
+   "caption": "Y_D_WGS84",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection WGS84 du point de début d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "x_f_wgs84",
+   "caption": "X_F_WGS84",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection WGS84 du point de fin de la voie ferroviaire\n"
+  },
+  {
+   "display_name": "y_f_wgs84",
+   "caption": "Y_F_WGS84",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection WGS84 du point de fin d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "c_geo_d",
+   "caption": "C_GEO_D",
+   "type": "text",
+   "description": "Code de localisation géographique au début du tronçon.\n"
+  },
+  {
+   "display_name": "c_geo_f",
+   "caption": "C_GEO_F",
+   "type": "geo_point_2d",
+   "description": " Code de localisation géographique à la fin du tronçon.\n"
+  },
+  {
+   "display_name": "geo_point_2d",
+   "caption": "Geo Point",
+   "type": "geo_point_2d",
+   "description": "Donnée non significative, centroïde générée automatiquement à partir des données forme (Geo Shape)\n"
+  },
+  {
+   "display_name": "geo_shape",
+   "caption": "Geo Shape",
+   "type": "geo_shape",
+   "description": "Forme géolocalisée de la portion de voie ferrée \n"
+  }
+ ],
+ "attached_parts": [],
+ "description": "🔹 Que représente ce jeu de données ? Ce jeu de données recense les lignes du Réseau Ferré National, quel que soit leur statut d’exploitation, en les classant selon leur type. Les types de lignes répertoriés sont : ligne, raccordement, voie mère d’embranchement et voie de desserte de port. Les coordonnées géographiques sont obtenues par conversion des coordonnées ferroviaires. Pour certaines lignes qui ne sont plus exploitées, cette conversion n’est pas possible car les coordonnées géographiques n’ont pas été collectées. 📦 Information sur le format Format : Shapefile (fichiers .shp, .dbf, .shx, .prj). Géométrie : Lignes (LineString ou MultiLineString). Système de coordonnées : Lambert 93 et WGS84 (EPSG : 3857). 🎯 Utilisations préconisées et non conseillées ✅ Préconisé : Cartographier et analyser les lignes selon leur type : ligne, raccordement, voie mère d’embranchement ou desserte de port. Produire des indicateurs et analyses générales sur la structure du RFN. ❌ Non conseillé : Déduire le statut d’exploitation, la circulabilité ou les caractéristiques techniques à partir du seul type de ligne. Utiliser ces données comme référentiel opérationnel pour organiser une circulation ou une intervention. 🏭 Information sur la production Producteur : SNCF Réseau. Référentiel : Référentiel Géographique SNCF Réseau - RGI. Contact : LD_RESEAU_GUICHET_DATA@reseau.sncf.fr . Fréquence de mise à jour : Annuelle. Dernière date d’extraction : 19/02/2026. ⚠️ Précision et qualité des données Actua",
+ "url_page": "https://ressources.data.sncf.com/explore/dataset/lignes-par-type/information/",
+ "url_export_forbidden_by_robots": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/lignes-par-type/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

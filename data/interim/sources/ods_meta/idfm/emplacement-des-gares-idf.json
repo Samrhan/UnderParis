@@ -1,0 +1,206 @@
+{
+ "portal": "idfm",
+ "dataset": "emplacement-des-gares-idf",
+ "title": "Gares et stations du réseau ferré d'Île-de-France (par ligne)",
+ "license": "Licence Ouverte v2.0 (Etalab)",
+ "modified": "2026-10-21T15:34:22+00:00",
+ "data_processed": "2026-10-21T15:34:22+00:00",
+ "num_records": 1287,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Arrêts"
+ ],
+ "keywords": [
+  "Réseau ferré",
+  "Lignes",
+  "Plateforme numérique",
+  "Collectivité"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "geo_point_2d",
+   "caption": "Geo Point",
+   "type": "geo_point_2d",
+   "description": null
+  },
+  {
+   "display_name": "geo_shape",
+   "caption": "Geo Shape",
+   "type": "geo_shape",
+   "description": null
+  },
+  {
+   "display_name": "id_gares",
+   "caption": "gares_id",
+   "type": "int",
+   "description": "Code identifiant unique IDFM"
+  },
+  {
+   "display_name": "id_gare_g",
+   "caption": "id_gare_g",
+   "type": "int",
+   "description": null
+  },
+  {
+   "display_name": "nom_gares",
+   "caption": "nom_long",
+   "type": "text",
+   "description": "Nom complet de la gare ou station"
+  },
+  {
+   "display_name": "nom_so_gar",
+   "caption": "nom_so_gar",
+   "type": "text",
+   "description": "Sous-nom de la gare"
+  },
+  {
+   "display_name": "nom_su_gar",
+   "caption": "nom_su_gar",
+   "type": "text",
+   "description": "Sur-nom de la gare"
+  },
+  {
+   "display_name": "id_ref_zdc",
+   "caption": "id_ref_ZdC",
+   "type": "int",
+   "description": null
+  },
+  {
+   "display_name": "nom_zdc",
+   "caption": "nom_ZdC",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "id_ref_zda",
+   "caption": "id_ref_ZdA",
+   "type": "int",
+   "description": null
+  },
+  {
+   "display_name": "nom_zda",
+   "caption": "nom_ZdA",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "idrefliga",
+   "caption": "idrefliga",
+   "type": "text",
+   "description": "Identifiant unique de la ligne administrative issu du référentiel CodifLigne"
+  },
+  {
+   "display_name": "idrefligc",
+   "caption": "idrefligc",
+   "type": "text",
+   "description": "Identifiant unique de la ligne commerciale issu du référentiel CodifLigne"
+  },
+  {
+   "display_name": "res_com",
+   "caption": "res_com",
+   "type": "text",
+   "description": "Nom commercial du réseau desservant la gare/station"
+  },
+  {
+   "display_name": "indice_lig",
+   "caption": "indice_lig",
+   "type": "text",
+   "description": "Indice de la ligne desservant la gare/station"
+  },
+  {
+   "display_name": "mode",
+   "caption": "mode",
+   "type": "text",
+   "description": "Type de mode desservant la gare (il n'y a qu'un seul mode possible puisqu'il y a un point pour chaque ligne).\nValeurs: Metro / Navette / RER / Train / Tramway"
+  },
+  {
+   "display_name": "tertrain",
+   "caption": "tertrain",
+   "type": "text",
+   "description": "Indique si l'objet décrit est le terminus d'une ligne ferrée (TRAIN).\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "terrer",
+   "caption": "terrer",
+   "type": "text",
+   "description": "Indique si l'objet décrit est le terminus d'une ligne ferrée (RER).\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "termetro",
+   "caption": "termetro",
+   "type": "text",
+   "description": "Indique si l'objet décrit est le terminus d'une ligne de metro.\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "tertram",
+   "caption": "tertram",
+   "type": "text",
+   "description": "Indique si l'objet décrit est le terminus d'une ligne de tramway.\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "terval",
+   "caption": "terval",
+   "type": "text",
+   "description": "Indique si l'objet décrit est le terminus d'une ligne dite navette (val ou funiculaire).\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "exploitant",
+   "caption": "exploitant",
+   "type": "text",
+   "description": "Nom de l'exploitant de la gare"
+  },
+  {
+   "display_name": "idf",
+   "caption": "idf",
+   "type": "int",
+   "description": "Indique si l'objet décrit est en Île-de-France.\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "principal",
+   "caption": "principal",
+   "type": "int",
+   "description": "Principales gares (pour étiquetage notamment).\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "date_mise",
+   "caption": "date_mise_",
+   "type": "datetime",
+   "description": null
+  },
+  {
+   "display_name": "x",
+   "caption": "x",
+   "type": "double",
+   "description": "Coordonnée en longitude de l'objet représentant la gare (exprimée en Lambert 1)"
+  },
+  {
+   "display_name": "y",
+   "caption": "y",
+   "type": "double",
+   "description": "Coordonnée en latitude de l'objet représentant la gare (exprimée en Lambert 1)"
+  },
+  {
+   "display_name": "picto",
+   "caption": "picto ligne",
+   "type": "file",
+   "description": "Picto de ligne"
+  },
+  {
+   "display_name": "nom_iv",
+   "caption": "nom_iv",
+   "type": "text",
+   "description": "Nom Information Voyageurs gare/station (tel qu'affiché sur le réseau)."
+  }
+ ],
+ "attached_parts": [],
+ "description": "Couche géographique décrivant, par ligne, les gares de Train et de RER, les stations de métro, de tramways, de val et de funiculaire ouvertes aux voyageurs en Île-de-France. Généalogie de la donnée Donnée communiquée par les transporteurs et recalée sur la photo aérienne lorsque la gare n'est pas souterraine. Qualité de la donnée Il y a un objet (ponctuel) par station/gare, pour chacune des lignes qui la dessert (quel que soit le mode : fer, métro, tramway, val). Une station/gare est donc décrite plusieurs fois, aux emplacements du point d’arrêt de chaque ligne. Par conséquent, il peut y avoir superposition de points (deux lignes peuvent avoir le même point d’arrêt). Dernières modifications Octobre 2026 : Ajout du Métro 18 de Massy - Palaiseau à Christ de Saclay Décembre 2025 : Ajout de la ligne câble C1 Mars 2025 : Ajout de la ligne T14 Janvier 2025 : Ajout de la station Villejuif Gustave Roussy Décembre 2024 : Ajout de la ligne V Juin 2024 : Ajout du prolongement du métro 11 et 14 Avril 2024 : Ajout du prolongement du RER E Avril 2024 : Ajout du prolongement du T3b Porte d'Asnières > Porte Dauphine Décembre 2023 : Ajout de la nouvelle ligne TRAM 12 de Massy Palaiseau à Evry Courcouronnes Août 2023 : Amélioration de la position des stations du TRAM 10 Juin 2023 : Ajout de la nouvelle ligne TRAM 10 de à Jardin Parisien Juillet 2022 : Ajout de la nouvelle ligne TRAM 13 de Saint-Germain-en-Laye à Saint-Cyr Juin 2022 : Ajout du prolongement du METRO 12 à Mairie d'Aubervilliers J",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/emplacement-des-gares-idf/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/emplacement-des-gares-idf/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

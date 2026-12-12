@@ -1,0 +1,248 @@
+[
+ {
+  "id": "clh_8e95_p5_1",
+  "verdict": "agreement",
+  "rationale": "Texte : « 160m de longueur restituée », citation exacte, porte bien sur la salle d'échanges. sigma 16,5 = 0,5 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p5_2",
+  "verdict": "agreement",
+  "rationale": "Texte : « une largeur étendue de 55 à 68 mètres » ; 68 = largeur après extension. sigma 7,3 = 0,5 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p5_3",
+  "verdict": "agreement",
+  "rationale": "Même phrase ; 55 = largeur avant extension, donc existant. sigma 3,25 ≥ résolution.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p5_4",
+  "verdict": "agreement",
+  "rationale": "Texte : « la connexion stratégique élargie 20 à 63 mètres », sous l'intertitre « Le seuil Saint Honoré ». sigma 6,8 = 0,5 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p5_5",
+  "verdict": "agreement",
+  "rationale": "Même phrase ; 20 = largeur avant travaux, existant. sigma 1,5 ≥ résolution.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p6_1",
+  "verdict": "agreement",
+  "rationale": "Texte : « Une hauteur totale d'une quarantaine de mètres comparable à celle de Beaubourg ». Résolution 5 m cohérente avec « quarantaine » ; sigma 9,0 = 5 + 10 %.",
+  "proposed_correction": "Réserve : les bornes de cette hauteur ne sont pas écrites ; ne pas en déduire de profondeur de quai."
+ },
+ {
+  "id": "clh_8e95_p6_2",
+  "verdict": "agreement",
+  "rationale": "Texte : « la création d'un hall en double hauteur de 7 mètres de hauteur sous plafond » (12 mots). sigma 1,2 = 0,5 + 10 %.",
+  "proposed_correction": "Réserve : le hall n'est pas localisé par le texte (« dans la gare ») ; le rattachement à la salle d'échanges entière reste une hypothèse (confiance 0,6 adaptée)."
+ },
+ {
+  "id": "clh_8e95_p8_7",
+  "verdict": "agreement",
+  "rationale": "« 9m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : façade de l'hôtel Novotel et dessus du bloc « ascenseurs ». Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_8",
+  "verdict": "agreement",
+  "rationale": "« 14m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : façade de l'hôtel Novotel et pointe de la voûte. Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_9",
+  "verdict": "agreement",
+  "rationale": "« 7m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : pointe de la voûte et angle de l'ouvrage de trémie « voirie Forum ». Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_10",
+  "verdict": "agreement",
+  "rationale": "« 8.3m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : pied est de la voûte (côté bouche) et angle de l'îlot au nord-est. Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_11",
+  "verdict": "agreement",
+  "rationale": "« 15.7m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : même pied est de la voûte et îlot au sud-est. Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_12",
+  "verdict": "agreement",
+  "rationale": "« 2.7m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : pied ouest de la voûte et bord de la trémie « voirie Forum ». Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_14",
+  "verdict": "agreement",
+  "rationale": "« 28m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : emprise de la voûte sur l'élévation de profil (chaîne 19.9 + 28 + 19.7 = 67.6). Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_15",
+  "verdict": "agreement",
+  "rationale": "« 19.9m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : dégagement à gauche de la voûte, élévation de profil. Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_16",
+  "verdict": "agreement",
+  "rationale": "« 19.7m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : dégagement à droite de la voûte, élévation de profil. Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_17",
+  "verdict": "agreement",
+  "rationale": "« 67.6m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : cote totale de façade à façade, élévation de profil ; somme de la chaîne vérifiée. Étiquette cote_sur_plan juste. Existant justifié (bâti riverain inchangé) ; sigma 1,4 ≥ résolution et ≥ écart avec les 68 m de la p. 9.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_18",
+  "verdict": "agreement",
+  "rationale": "« 14.8m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : largeur de la voûte, élévation de face (chaîne 26.6 + 14.8 + 27 = 68.4). Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_19",
+  "verdict": "agreement",
+  "rationale": "« 7.4m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : hauteur du sol au sommet de la voûte, élévation de face. Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme. Écart de 0,2 m avec les 7.6 m de la p. 9 couvert par le sigma.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_20",
+  "verdict": "agreement",
+  "rationale": "« 26.6m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : dégagement à gauche de la voûte (côté fosse de la trémie), élévation de face. Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_21",
+  "verdict": "agreement",
+  "rationale": "« 27m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : dégagement à droite de la voûte, élévation de face. Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_22",
+  "verdict": "agreement",
+  "rationale": "« 68.4m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : cote totale de façade à façade, élévation de face ; somme vérifiée. Étiquette cote_sur_plan juste. Existant justifié ; sigma 3,6 = écart avec les 72 m de la p. 9 (règle des deux sources en désaccord appliquée).",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p8_24",
+  "verdict": "agreement",
+  "rationale": "« 17.5m » relu ; trait rouge vertical du sol jusqu'au niveau de la corniche du bâti d'arrière-plan, élévation de profil. sigma 0,4 ≥ résolution.",
+  "proposed_correction": "Réserve : le repère haut de la cote n'est pas nommé ; fait sans entité, sans usage pour le souterrain."
+ },
+ {
+  "id": "clh_8e95_p8_25",
+  "verdict": "agreement",
+  "rationale": "« 19.2m » relu ; trait rouge vertical à gauche de l'élévation de face. sigma 0,43 ≥ résolution.",
+  "proposed_correction": "Même réserve que p8_24."
+ },
+ {
+  "id": "clh_8e95_p9_6",
+  "verdict": "agreement",
+  "rationale": "« 7.6m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : hauteur du sol au sommet de la voûte, coupe longitudinale. Étiquette cote_sur_plan juste. sigma = résolution + 10 % (projeté), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p9_7",
+  "verdict": "agreement",
+  "rationale": "« 68m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : façade à façade, coupe longitudinale. Étiquette cote_sur_plan juste. sigma ≥ résolution (existant), conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p9_8",
+  "verdict": "agreement",
+  "rationale": "« 72m » relu sur l'image à 400-500 dpi ; cote avec ligne de rappel rouge, attachée à : façade à façade, coupe transversale. Étiquette cote_sur_plan juste. sigma 3,6 = écart avec les 68.4 m de la p. 8, conforme.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p9_9",
+  "verdict": "agreement",
+  "rationale": "« 23m » relu ; trait rouge vertical contre le bâti de gauche, coupe longitudinale. sigma 0,96 ≥ résolution.",
+  "proposed_correction": "Repère haut non nommé ; fait sans entité."
+ },
+ {
+  "id": "clh_8e95_p9_10",
+  "verdict": "agreement",
+  "rationale": "« 22m » relu ; trait rouge vertical contre le bâti de gauche, coupe transversale. sigma 0,94 ≥ résolution.",
+  "proposed_correction": "Repère haut non nommé ; fait sans entité."
+ },
+ {
+  "id": "clh_8e95_p3_2",
+  "verdict": "agreement",
+  "rationale": "Plan de situation relu : les ouvrages souterrains en trait noir épais courent sans interruption de l'est du Forum vers RIVOLI et CHATELET en passant par le cercle SAINT-HONORE. Observation qualitative, non chiffrée ; citation = titre de planche, admise pour une observation_image.",
+  "proposed_correction": "Réserve : ni la salle d'échanges ni le « couloir M4-M7 » ne sont libellés sur la planche ; le rattachement à ces deux entités est une interprétation (confiance 0,5 adaptée)."
+ },
+ {
+  "id": "clh_8e95_p4_4",
+  "verdict": "agreement",
+  "rationale": "Libellé « Place Carrée » présent à l'angle sud-ouest ; volées d'escaliers dessinées à cet angle. Planche titrée « la situation actuelle » : existant justifié.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p4_5",
+  "verdict": "agreement",
+  "rationale": "Libellé « Lignes 1 7 11 » à l'extrémité est, couloir gris-bleu partant vers l'est. Libellé groupé correctement éclaté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p4_6",
+  "verdict": "agreement",
+  "rationale": "Même libellé « Lignes 1 7 11 », même constat ; éclatement ligne 7 conforme à la règle.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p5_7",
+  "verdict": "agreement",
+  "rationale": "Libellé « Lescot » au nord, seuil jaune en avancée sur la face nord de la salle.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p5_8",
+  "verdict": "agreement",
+  "rationale": "Libellé « Berger » au sud ; la galerie gris-bleu se prolonge en diagonale vers le sud-est jusqu'à un groupe d'escaliers. Libellé absent du plan de l'existant (p. 4).",
+  "proposed_correction": "Réserve : l'étiquette n'est accolée à aucune ouverture précise ; ne pas en tirer de position."
+ },
+ {
+  "id": "clh_8e95_p5_10",
+  "verdict": "agreement",
+  "rationale": "Libellé « Place Carrée » au sud-ouest ; la zone gris-bleu rejoint des escaliers à cet angle.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p9_4",
+  "verdict": "agreement",
+  "rationale": "Libellé « vers ascenseurs S3 » relu sous la zone « S3 » du plan ; une flèche marque le passage entre cette zone et la volée.",
+  "proposed_correction": "Réserve : l'extrémité « surface » ne vient pas de cette page mais du bloc « ascenseurs » de la p. 8 ; la flèche pointe vers la volée et non vers les ascenseurs. À noter comme déduction dans le champ « vers »."
+ },
+ {
+  "id": "clh_8e95_p11_1",
+  "verdict": "agreement",
+  "rationale": "Perspective relue : quatre escaliers mécaniques accolés sous la bouche de la voûte, édicule vitré et trémie à côté. Citation « la descente vers la gare » exacte et pertinente.",
+  "proposed_correction": "Réserve : le niveau d'arrivée (S3) vient de la p. 9, pas de cette image."
+ },
+ {
+  "id": "clh_8e95_p15_3",
+  "verdict": "agreement",
+  "rationale": "Vignette relue à 700 dpi : deux rangées de 8 trémies arrondies et une rangée de 7 rectangulaires, aile partant de l'angle sud-est. Comptage confirmé.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_8e95_p15_7",
+  "verdict": "agreement",
+  "rationale": "« 7 min » relu à 1000 dpi sur le panneau suspendu, à côté d'un pictogramme piéton, sur la ligne des pastilles M 1 7 11 14. sigma 1,2 = 0,5 + 10 %.",
+  "proposed_correction": "Réserve forte : texte d'une signalétique fictive dans une image d'ambiance, caractères d'environ 8 pixels. L'étiquette « legende » est le moins mauvais choix du schéma mais ce n'est pas une légende d'auteur. Ne pas convertir en contrainte de longueur de couloir ; vaut pour les quatre faits p15_5 à p15_8."
+ },
+ {
+  "id": "clh_8e95_p17_3",
+  "verdict": "agreement",
+  "rationale": "Vignette relue à 800 dpi : quatre quais parallèles, deux larges dehors, deux étroits au centre ; 11, 12, 12 et 11 ouvertures comptées. L'attribution des numéros de quai est signalée comme venant du socle.",
+  "proposed_correction": null
+ }
+]

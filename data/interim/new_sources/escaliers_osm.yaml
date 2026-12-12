@@ -1,0 +1,18 @@
+# Source nouvelle du lot escaliers_osm (profondeur des quais par les escaliers OSM). Ne modifie pas SOURCES.yaml.
+- id: osm_reseau_escaliers_ascenseurs
+  title: 'OSM : highway=steps et highway=elevator à 150 m des stations, quais et entrées du réseau'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T10:14:40.307165+00:00'
+  sha256: 0c4d40c76304ad1aed561aedd3f8e82534d549b3f31b18262c8b840913dd930f
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T10:12:38Z'
+  file: data/raw/osm/reseau_escaliers_ascenseurs.json
+  query: data/raw/osm/reseau_escaliers_ascenseurs.overpassql
+  note: >-
+    Une seule requête (pipeline.adapters.overpass.query, cache, délai, verrou), ancrée par identifiants
+    sur les objets OSM des stations (rail_stations), quais (reseau_quais) et entrées (reseau_entrees),
+    around:150. 6 757 éléments, 3,3 Mo. Lecture seule.

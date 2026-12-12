@@ -1,0 +1,85 @@
+{
+ "portal": "sncf",
+ "dataset": "formes-des-lignes-du-rfn",
+ "title": "Fichier de formes des lignes du Réseau Ferré National",
+ "license": "Open Database License (ODbL)",
+ "modified": "2022-03-24T10:14:03+00:00",
+ "data_processed": "2026-11-17T09:39:28+00:00",
+ "num_records": 1638,
+ "publisher": "SNCF Réseau",
+ "themes": [
+  "Description du réseau"
+ ],
+ "keywords": [
+  "SNCF RESEAU",
+  "Infrastructure",
+  "Lignes"
+ ],
+ "territory": [
+  "World"
+ ],
+ "geometries": [
+  "world"
+ ],
+ "fields": [
+  {
+   "display_name": "geo_point_2d",
+   "caption": "Geo Point",
+   "type": "geo_point_2d",
+   "description": "Donnée non significative, centroïde générée automatiquement à partir des données forme (Geo Shape)\n"
+  },
+  {
+   "display_name": "geo_shape",
+   "caption": "Geo Shape",
+   "type": "geo_shape",
+   "description": "Forme géolocalisée de la portion de voie ferrée \n"
+  },
+  {
+   "display_name": "code_ligne",
+   "caption": "CODE_LIGNE",
+   "type": "text",
+   "description": "Identifiant SNCF Réseau d'une ligne ferroviaire du réseau ferré national (RFN)\n"
+  },
+  {
+   "display_name": "libelle",
+   "caption": "LIBELLE",
+   "type": "text",
+   "description": "Statut d'exploitation de la ligne en toutes lettres"
+  },
+  {
+   "display_name": "mnemo",
+   "caption": "MNEMO",
+   "type": "text",
+   "description": "Code abrégé correspondant au statut d'exploitation"
+  },
+  {
+   "display_name": "mnemo_type",
+   "caption": "mnemo_type",
+   "type": "text",
+   "description": "Type de l'infrastructure linéaire ferroviaire : Ligne, RAC (Raccordement), Vmère (Voie mère d’embranchement) et Vport (Voie de desserte de port)."
+  },
+  {
+   "display_name": "pk_debut_r",
+   "caption": "PK_DEBUT_R",
+   "type": "text",
+   "description": "Repère kilométrique marquant le début d'un tronçon ou d'une voie ferroviaire, mesurée depuis un point de référence de la ligne.\n"
+  },
+  {
+   "display_name": "pk_fin_r",
+   "caption": "PK_FIN_R",
+   "type": "text",
+   "description": "Repère kilométrique marquant la fin d'un tronçon ou d'une voie ferroviaire, mesurée depuis un point de référence de la ligne.\n"
+  },
+  {
+   "display_name": "rg_troncon",
+   "caption": "RG_TRONCON",
+   "type": "int",
+   "description": "Numéro d'ordre identifiant un segment de ligne ferroviaire au sein du réseau ferré national (RFN)\n"
+  }
+ ],
+ "attached_parts": [],
+ "description": "🔹 Que représente ce jeu de données ? Ce jeu de données représente l’ensemble des lignes du Réseau ferré national, sous forme de tracés géographiques utilisables dans un système d’information géographique (SIG). Chaque ligne est découpée en tronçons physiquement continus, délimités par un point d’origine et un point de fin. Lorsqu’une ligne présente une discontinuité, elle est répartie en plusieurs tronçons, identifiés selon un rang croissant. Le champ MNEMO indique le statut de chaque ligne, notamment : en projet, exploitée, neutralisée, transférée en voie de service, fermée, retranchée ou déclassée. 📦 Information sur le format Format : Shapefile (fichiers .shp, .dbf, .shx, .prj). Géométrie : Lignes (LineString ou MultiLineString). Système de coordonnées : Lambert-93 et WGS84 (EPSG : 3857). 🎯 Utilisations préconisées et non conseillées ✅ Préconisé : Représenter le tracé général du RFN dans un système d’information géographique. Produire des cartes et des analyses territoriales à moyenne échelle. ❌ Non conseillé : Utiliser le tracé pour des mesures ou implantations nécessitant une précision métrique ou cadastrale. S’en servir comme plan d’exécution pour des travaux, la sécurité ou la navigation sur le terrain. 🏭 Information sur la production Producteur : SNCF Réseau. Référentiel : Référentiel Géographique SNCF Réseau - RGI. Contact : LD_RESEAU_GUICHET_DATA@reseau.sncf.fr . Fréquence de mise à jour : Annuelle. Dernière date d’extraction : 19/02/2026. ⚠️ Précision et qualité des",
+ "url_page": "https://ressources.data.sncf.com/explore/dataset/formes-des-lignes-du-rfn/information/",
+ "url_export_forbidden_by_robots": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/formes-des-lignes-du-rfn/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

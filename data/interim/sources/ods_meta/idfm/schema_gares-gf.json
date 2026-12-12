@@ -1,0 +1,114 @@
+{
+ "portal": "idfm",
+ "dataset": "schema_gares-gf",
+ "title": "Gares et stations du réseau ferré schématique d'Île-de-France (grand format)",
+ "license": "Licence Ouverte v2.0 (Etalab)",
+ "modified": "2024-01-17T08:39:22+00:00",
+ "data_processed": "2024-01-17T08:39:22+00:00",
+ "num_records": 1216,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Arrêts"
+ ],
+ "keywords": [
+  "Réseau ferré",
+  "Schématique"
+ ],
+ "territory": [
+  "World"
+ ],
+ "geometries": [
+  "world"
+ ],
+ "fields": [
+  {
+   "display_name": "geo_point_2d",
+   "caption": "Geo Point",
+   "type": "geo_point_2d",
+   "description": "Latitude et longitude de la gare"
+  },
+  {
+   "display_name": "geo_shape",
+   "caption": "Geo Shape",
+   "type": "geo_shape",
+   "description": "Point Shape de la gare"
+  },
+  {
+   "display_name": "id_ref_zdl",
+   "caption": "id_ref_ZdA",
+   "type": "int",
+   "description": "Identifiant de la zone d'arrêt issu du référentiel des arrêts"
+  },
+  {
+   "display_name": "gares_id",
+   "caption": "GARES_ID",
+   "type": "int",
+   "description": "Code identifiant unique STIF"
+  },
+  {
+   "display_name": "nom_gare",
+   "caption": "NOM_GARE",
+   "type": "text",
+   "description": "Nom abrégé de la gare/station.\nCasse en majuscules pour les gares de Train et RER, et en minuscules pour les stations de métro, de tramway, de navette (=val, funiculaire)."
+  },
+  {
+   "display_name": "nom_iv",
+   "caption": "NOM_IV",
+   "type": "text",
+   "description": "Nom Information Voyageurs gare/station (tel qu'affiché sur le réseau)."
+  },
+  {
+   "display_name": "mode",
+   "caption": "MODE_",
+   "type": "text",
+   "description": "Type de mode desservant la gare (il n'y a qu'un seul mode possible puisqu'il y a un point pour chaque ligne).\nValeurs: Metro / Navette / RER / Train / Tramway"
+  },
+  {
+   "display_name": "terminus",
+   "caption": "TERMINUS",
+   "type": "text",
+   "description": "Indique si l'objet décrit est le terminus d'une ligne ferrée (TRAIN ou RER).\nValeurs: Nom commercial de la ligne si terminus / vide si non."
+  },
+  {
+   "display_name": "idrefliga",
+   "caption": "IDREFLIGA",
+   "type": "text",
+   "description": "Identifiant unique de la ligne administrative issu du référentiel CodifLigne"
+  },
+  {
+   "display_name": "res_com",
+   "caption": "RES_COM",
+   "type": "text",
+   "description": "Nom commercial du réseau desservant la gare/station"
+  },
+  {
+   "display_name": "ligne_code",
+   "caption": "LIGNE_CODE",
+   "type": "text",
+   "description": "Concaténation de l'indice de ligne et du code unique"
+  },
+  {
+   "display_name": "indice_lig",
+   "caption": "INDICE_LIG",
+   "type": "text",
+   "description": "Indice de la ligne desservant la gare/station"
+  },
+  {
+   "display_name": "x",
+   "caption": "X",
+   "type": "double",
+   "description": "Coordonnée X de l'objet (en RGF93, mais non superposable à de la donnée géographique)."
+  },
+  {
+   "display_name": "y",
+   "caption": "Y",
+   "type": "double",
+   "description": "Coordonnée Y de l'objet (en RGF93, mais non superposable à de la donnée géographique)."
+  }
+ ],
+ "attached_parts": [],
+ "description": "Couche schématique décrivant, par ligne, les gares de Train et de RER, les stations de métro, de tramways, de val et de funiculaire ouvertes aux voyageurs en Île-de-France. Généalogie Donnée créée pour Ile-de-France Mobilités à partir des données géographiques. Qualité L'emplacement des gares et station en schématique n'a pas de valeur géographique. En revanche, le positionnement relatif des objets entre eux est respecté autant que possible afin de permettre aux utilisateurs un repérage par rapport aux éléments connus. Autres couches schématiques disponibles Tracés schématiques du réseau de transport ferré d'Ile-de-France (grand format) Gares et stations du réseau ferré schématique d'Île-de-France (grand format) Tracés schématiques du réseau de transport ferré d'Ile-de-France (petit format) Gares et stations du réseau ferré schématique d'Île-de-France (petit format) Historique des modifications 2023 Juin 2023 : Ajout de la nouvelle ligne TRAM 10 de La Croix de Berny à Jardin Parisien 2022 Juillet 2022 : Ajout de la nouvelle ligne TRAM 13 de Saint-Germain-en-Laye à Saint-Cyr Juin 2022 : Ajout du prolongement du METRO 12 à Mairie d'Aubervilliers Janvier 2022 : Ajout du prolongement du METRO 4 à Bagneux - Lucie Aubrac 2021 Avril 2021 : Ajout de la nouvelle ligne TRAM 9 de Porte de Choisy à Orly Ville + nouvelle dénomination des modes (TRAM 1, METRO 14, RER A, TRAIN H...) 2020 Janvier 2020 : Ajout du prolongement de TRAM 1 vers Quatre Routes et de TRAM 4 vers Arboretum (ouverture",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/schema_gares-gf/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/schema_gares-gf/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

@@ -1,0 +1,151 @@
+{
+ "portal": "idfm",
+ "dataset": "arrets-transporteur",
+ "title": "Référentiel des arrêts : Arrêts transporteur",
+ "license": "Licence Ouverte v2.0 (Etalab)",
+ "modified": "2026-12-11T00:48:31+00:00",
+ "data_processed": "2026-12-11T00:48:31+00:00",
+ "num_records": 49992,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Arrêts"
+ ],
+ "keywords": [
+  "Référentiel",
+  "Arrêts",
+  "Transporteurs"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "artid",
+   "caption": "ArTId",
+   "type": "text",
+   "description": "Identifiant Référentiel de l’objet (numérique simple)\n"
+  },
+  {
+   "display_name": "artversion",
+   "caption": "ArTVersion",
+   "type": "text",
+   "description": "Numéro de version"
+  },
+  {
+   "display_name": "artcreated",
+   "caption": "ArTCreated",
+   "type": "datetime",
+   "description": "Date de création de l’objet"
+  },
+  {
+   "display_name": "artchanged",
+   "caption": "ArTChanged",
+   "type": "datetime",
+   "description": "Date de dernière modification de l’objet"
+  },
+  {
+   "display_name": "fournisseurid",
+   "caption": "FournisseurId",
+   "type": "text",
+   "description": "Id du fournisseur dans le Référentiel Arrêts"
+  },
+  {
+   "display_name": "fournisseurname",
+   "caption": "FournisseurName",
+   "type": "text",
+   "description": "Nom du fournisseur dans le Référentiel Arrêts"
+  },
+  {
+   "display_name": "artname",
+   "caption": "ArTName",
+   "type": "text",
+   "description": "Nom de l’Arrêt"
+  },
+  {
+   "display_name": "artxepsg2154",
+   "caption": "ArTXEpsg2154",
+   "type": "int",
+   "description": "Coordonnées X en Lambert 93"
+  },
+  {
+   "display_name": "artyepsg2154",
+   "caption": "ArTYEpsg2154",
+   "type": "int",
+   "description": "Coordonnées Y\n en Lambert 93"
+  },
+  {
+   "display_name": "arrid",
+   "caption": "ArRId",
+   "type": "text",
+   "description": "Identifiant ICAR de l’arrêt parente"
+  },
+  {
+   "display_name": "arttype",
+   "caption": "ArTType",
+   "type": "text",
+   "description": "Type d’arrêt"
+  },
+  {
+   "display_name": "artfarezone",
+   "caption": "ArTFareZone",
+   "type": "text",
+   "description": "Zone tarifaire"
+  },
+  {
+   "display_name": "artaccessibility",
+   "caption": "ArTAccessibility",
+   "type": "text",
+   "description": "Accessibilité UFR"
+  },
+  {
+   "display_name": "artaudiblesignals",
+   "caption": "ArTAudibleSignals",
+   "type": "text",
+   "description": "Présence d’informations sonores"
+  },
+  {
+   "display_name": "artvisualsigns",
+   "caption": "ArTVisualSigns",
+   "type": "text",
+   "description": "Présence d’informations dynamiques"
+  },
+  {
+   "display_name": "arttown",
+   "caption": "ArTTown",
+   "type": "text",
+   "description": "Libellé de la commune"
+  },
+  {
+   "display_name": "artpostalregion",
+   "caption": "ArTPostalRegion",
+   "type": "text",
+   "description": "Code INSEE de la commune"
+  },
+  {
+   "display_name": "privatecode",
+   "caption": "ArTPrivateCode",
+   "type": "text",
+   "description": "Nom du quai (que pour SNCF)"
+  },
+  {
+   "display_name": "publiccode",
+   "caption": "ArTPublicCode",
+   "type": "text",
+   "description": "Numéro de la voie"
+  },
+  {
+   "display_name": "artgeopoint",
+   "caption": "ArTGeopoint",
+   "type": "geo_point_2d",
+   "description": null
+  }
+ ],
+ "attached_parts": [],
+ "description": "Ce jeu de données propose les arrêts des transporteurs du référentiel des arrêts d'Île-de-France. Un Arrêt Transporteur est un objet « terrain » et peut prendre de multiples formes selon les usages ou les échelles (un zébra sur la voirie, une gare routière, un abribus ...etc.) Documentation Une documentation relative aux référentiels de transport d’Île-de-France Mobilités est disponible. Consulter la documentation sur les référentiels Autres jeux de données du référentiel des arrêts Arrêts Arrêts Transporteurs Accès Zone d'arrêts Zones de correspondance Pôles d'échange Relations Relations accès Fichiers SIG",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-transporteur/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/arrets-transporteur/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

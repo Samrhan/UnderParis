@@ -1,0 +1,69 @@
+{
+ "portal": "idfm",
+ "dataset": "accessibilite-en-gare",
+ "title": "Accessibilité en gare",
+ "license": "Licence Ouverte v2.0 (Etalab)",
+ "modified": "2026-07-06T09:23:36+00:00",
+ "data_processed": "2026-07-06T09:23:36+00:00",
+ "num_records": 459,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Accessibilité",
+  "Arrêts"
+ ],
+ "keywords": [
+  "Accessibilité",
+  "Chercheur ou journaliste",
+  "Collectivité",
+  "Plateforme numérique"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "stop_point_id",
+   "caption": "stop_point_id",
+   "type": "text",
+   "description": ""
+  },
+  {
+   "display_name": "accessibility_level_id",
+   "caption": "accessibility_level_id",
+   "type": "int",
+   "description": "Niveau d'accessibilité"
+  },
+  {
+   "display_name": "accessibility_level_name",
+   "caption": "accessibility_level_name",
+   "type": "text",
+   "description": "Légende du niveau d'accessibilité"
+  },
+  {
+   "display_name": "commentaire",
+   "caption": "commentaire",
+   "type": "text",
+   "description": "Permet d'indiquer si le niveau d'accessibilité n'est pas le même pour les différentes lignes de la gare"
+  },
+  {
+   "display_name": "stop_name",
+   "caption": "stop_name",
+   "type": "text",
+   "description": ""
+  },
+  {
+   "display_name": "stop_point_geopoint",
+   "caption": "stop_point_geopoint",
+   "type": "geo_point_2d",
+   "description": null
+  }
+ ],
+ "attached_parts": [],
+ "description": "Le Jeu de données sur les accessibilité contient toutes les gares d'Ile de France. Il décrit le niveau d'accessibilité des gares/zone d'arrêts. Ce Jeu de données sera mis à jour au fil de l'eau en fonction des nouvelles déclarations d'accessibilité. Informations : Pour le niveau 3 d'accessibilité, en gare, la SNCF accepte les personnes n'ayant pas réservé d'assistance et ils garantissent une obligation de moyens. En passant par la réservation la SNCF doit fournir une obligation de résultat. Pour réserver une assistance SNCF rendez-vous sur : Assist'enGare Légende niveau d'accessibilité :",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/accessibilite-en-gare/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/accessibilite-en-gare/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

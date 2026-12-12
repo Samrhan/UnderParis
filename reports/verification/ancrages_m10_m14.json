@@ -1,0 +1,327 @@
+[
+ {
+  "id": "cp_m10m14_001",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 100 m à 23,36 (début et fin) ; précédé de 23,97 -4 ‰ x 138 m (23,42, écart 0,06 d'impression), suivi de -10 ‰ x 56,50 => 22,79. Terrain 35,98 / 35,90 confirmé. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_002",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 88,53 m à 23,24 ; 21,13 + 32,5 ‰ x 65 m = 23,24 exact ; suivi de +4 ‰ x 60 => 23,48. Terrain 36,67 / 36,13 confirmé. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_003",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 91 m à 25,85 ; 23,48 + 8,034 ‰ x 241,47 = 25,42 puis +7,9 ‰ x 55 = 25,85 ; suivi de -20,7 ‰ x 92,50 => 23,94. Terrain relu 35,93 / 34,58 (la note écrit 35,43 : sans effet sur l'ancrage). Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_004",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 87 m à 22,50 ; 23,94 - 4 ‰ x 361,21 = 22,50 exact ; Terrain 33,82 / 33,81 confirmé. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_005",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 99,76 m à 20,26 ; 17,01 + 25 ‰ x 130 = 20,26 exact ; Terrain 35,50 / 35,68 confirmé. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_006",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 75 m à 30,04 ; 20,53 + 40 ‰ x 237,20 = 30,02 (écart 0,02) ; suivi de +4 ‰ x 60 => 30,28. Terrain 43,31 (lecture 43,31/43,51 incertaine, sans effet). Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_007",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 105,50 m à 42,50 ; 30,28 + 40 ‰ x 305,50 = 42,50 exact ; Terrain 51,46 / 53,89 confirmé. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_008",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 75 m à 65,91 ; 42,66 + 40 ‰ x 581,22 = 65,91 exact ; Terrain 91,62 confirmé. Le texte p. 5 dit 24 m environ (cp_m10m14_013) ; profil 25,7 m, modèle 24,0 m. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_009",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 75 m ; fin du palier 76,06, début lu « 76,00 » (coquille ou trait) ; 66,05 + 40 ‰ x 249,91 = 76,05 ; suivi de +4 ‰ x 60 => 76,30. Terrain 96,95 / 97,71 confirmé. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_010",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 102 m à 82,54 ; 76,30 + 40 ‰ x 156 = 82,54 exact ; Terrain 106,10 / 109,64 confirmé. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_011",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 101,22 m à 95,23 ; 82,78 + 40 ‰ x 311,25 = 95,23 exact ; suivi de +4 ‰ x 60 => 95,47. Terrain 118,54 / 120,14 / 122,24 confirmé. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_012",
+  "verdict": "agreement",
+  "rationale": "RGCF 1935 fig. 2 (p. 6) relue à 300 dpi : palier 142,92 m à 97,49 ; 95,47 + 4,2 ‰ x 480 = 97,49 exact ; suivi de +4 ‰ x 575,08 => 99,79 (fin du projet). Terrain 115,12 / 113,05 confirmé. Système altimétrique non nommé, sigma 0,5 et note conformes."
+ },
+ {
+  "id": "cp_m10m14_013",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (RGCF 1935 p. 5) : « La distance verticale entre le plan du rail et la surface du sol est de 24 m environ à la station Pyrénées » ; rail ; ne double pas cp_008 (texte et profil sont deux informations distinctes, profil = 25,7 m)."
+ },
+ {
+  "id": "cp_m10m14_014",
+  "verdict": "agreement",
+  "rationale": "Citation exacte à l'OCR près (« 27 maux stations ») ; même phrase, rail, Place des Fêtes M11."
+ },
+ {
+  "id": "cp_m10m14_015",
+  "verdict": "agreement",
+  "rationale": "Même phrase, seconde station nommée (« et « Télégraphe » ») : fait distinct, pas un doublon. Rail, Télégraphe M11. La citation retenue ne contient pas le mot Télégraphe : compléter la citation."
+ },
+ {
+  "id": "cp_m10m14_016",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (fr.wikipedia, réf. [1]) ; voies = rail ; altitude 96 m dans un système non nommé, sigma 1,0 >= 0,5 ; la note devrait dire le système non nommé. Cohérent avec 95,23 (profil)."
+ },
+ {
+  "id": "cp_m10m14_017",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (en.wikipedia « Paris Métro Line 11 ») ; « great depth - 20 m » pour Jourdain et Télégraphe, objet non dit => inconnu. Diverge de 27 m (RGCF) : gardé, sigma 3."
+ },
+ {
+  "id": "cp_m10m14_018",
+  "verdict": "agreement",
+  "rationale": "Même phrase, seconde station : fait distinct. Inconnu, sigma 3."
+ },
+ {
+  "id": "cp_m10m14_019",
+  "verdict": "disagreement",
+  "rationale": "Pas de citation (Wikidata P4511 brut, sans référence ni ligne) ; de plus doublon de m05_m09_a003."
+ },
+ {
+  "id": "cp_m10m14_020",
+  "verdict": "disagreement",
+  "rationale": "doublon de m05_m09_a004 (même phrase fr.wikipedia, ligne non dite ; voir l'indécision sur a004)."
+ },
+ {
+  "id": "cp_m10m14_021",
+  "verdict": "disagreement",
+  "rationale": "doublon de m05_m09_a002 ; et valeur = hauteur d'élévation des escaliers mécaniques (RGCF 1935 p. 18), pas une profondeur."
+ },
+ {
+  "id": "cp_m10m14_022",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (réf. [6]) ; quais ; 20 m environ, résolution 5 m."
+ },
+ {
+  "id": "cp_m10m14_023",
+  "verdict": "agreement",
+  "rationale": "Citation exacte ; « Ils » = les deux quais (phrase précédente) ; résolution 5 m."
+ },
+ {
+  "id": "cp_m10m14_024",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (réf. [6]) ; quais ; 26 m."
+ },
+ {
+  "id": "cp_m10m14_025",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_024 (page EN traduite de la page FR, même chiffre)."
+ },
+ {
+  "id": "cp_m10m14_026",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (FFGB, « Place Carnot ») ; quai ; valeur projetée signalée, sigma 3,5 >= 0,5 + 10 %. Source distincte de Wikipédia (25 contre 26) : gardée."
+ },
+ {
+  "id": "cp_m10m14_027",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (FFGB, La Dhuys) ; quais ; projetée signalée."
+ },
+ {
+  "id": "cp_m10m14_028",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_027 (infobox EN référencée par la page FFGB)."
+ },
+ {
+  "id": "cp_m10m14_029",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (fr.wikipedia Abbesses) ; quais à 36 m."
+ },
+ {
+  "id": "cp_m10m14_030",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_029 (même page, deuxième occurrence)."
+ },
+ {
+  "id": "cp_m10m14_031",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_029 (fr.wikipedia « Ligne 12 », même chiffre ; l'objet y est le rail, écart quai-rail ~1 m dans le sigma)."
+ },
+ {
+  "id": "cp_m10m14_032",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_029 (page EN, même chiffre)."
+ },
+ {
+  "id": "cp_m10m14_033",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_029 (page EN de la ligne 12, même chiffre)."
+ },
+ {
+  "id": "cp_m10m14_034",
+  "verdict": "disagreement",
+  "rationale": "Pas de citation (Wikidata P4511 brut) ; de plus doublon de cp_m10m14_029."
+ },
+ {
+  "id": "cp_m10m14_035",
+  "verdict": "agreement",
+  "rationale": "Citation exacte ; quais ; repère = rue Lamarck à l'entrée, pas le sol à l'aplomb. Contrôle : MNT à l'entrée OSM « Rue Lamarck » (14 m du point station) 85,17 m contre sol modèle 86,37 m : écart 1,2 m, à peine au-delà du sigma 1,0 ; utilisable, mais mieux en altitude (entrée - 25 m = ~60,2 m) qu'en profondeur sous le sol modèle."
+ },
+ {
+  "id": "cp_m10m14_036",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_035 (même page, deuxième occurrence)."
+ },
+ {
+  "id": "cp_m10m14_037",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_035 (page EN traduite)."
+ },
+ {
+  "id": "cp_m10m14_038",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_035 (fr.wikipedia « Ligne 12 », même chiffre ; repère « sol » là, « entrée » sur la page de la station)."
+ },
+ {
+  "id": "cp_m10m14_039",
+  "verdict": "agreement",
+  "rationale": "Citation exacte ; objet non dit => inconnu."
+ },
+ {
+  "id": "cp_m10m14_040",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_039 (infobox EN sans référence, même chiffre)."
+ },
+ {
+  "id": "cp_m10m14_041",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (20 Minutes, 9 mai 2022) ; quai ; visite avant l'ouverture (31 mai 2022) mais station construite et texte au présent ; la note le dit."
+ },
+ {
+  "id": "cp_m10m14_042",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_041 (infobox EN référencée par l'article de 20 Minutes)."
+ },
+ {
+  "id": "cp_m10m14_043",
+  "verdict": "agreement",
+  "rationale": "Champ « Depth 26 m (85 ft) » présent (infobox EN, sans référence, la valeur 34 m vise la ligne 15) ; inconnu, sigma 3. Seule valeur pour la station."
+ },
+ {
+  "id": "cp_m10m14_044",
+  "verdict": "agreement",
+  "rationale": "Citation exacte ; voies => rail ; 27 m."
+ },
+ {
+  "id": "cp_m10m14_045",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_044 (même page, même chiffre)."
+ },
+ {
+  "id": "cp_m10m14_046",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_044 (page EN, même chiffre)."
+ },
+ {
+  "id": "cp_m10m14_047",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (Sortir à Paris, après l'ouverture du 24 juin 2024) ; quais ; 28 m, source distincte : gardée avec 27."
+ },
+ {
+  "id": "cp_m10m14_048",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (réf. [8]) dans le paragraphe « Structure » de la station de la ligne 14 (120,5 x 20,65 m) ; M14 juste."
+ },
+ {
+  "id": "cp_m10m14_049",
+  "verdict": "agreement",
+  "rationale": "Citation exacte ; quais ; 18,3 m."
+ },
+ {
+  "id": "cp_m10m14_050",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_049 (infobox EN sans référence, même chiffre)."
+ },
+ {
+  "id": "cp_m10m14_051",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (réf. [12]) ; station de la ligne 14 (sept niveaux) ; M14 juste."
+ },
+ {
+  "id": "cp_m10m14_052",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_051 (page EN traduite)."
+ },
+ {
+  "id": "cp_m10m14_053",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (réf. [19]) ; quais ; 20 m."
+ },
+ {
+  "id": "cp_m10m14_054",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_053 (page EN traduite)."
+ },
+ {
+  "id": "cp_m10m14_055",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (notice Mérimée ACR0000727, stations de la ligne 14) ; « les quais, enterrés à 26 mètres de profondeur sous la chaussée » ; Madeleine M14."
+ },
+ {
+  "id": "cp_m10m14_056",
+  "verdict": "agreement",
+  "rationale": "Citation exacte ; « La station de la ligne 14 [...] à environ 21 mètres » ; objet non dit => inconnu ; M14 juste."
+ },
+ {
+  "id": "cp_m10m14_057",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_056 (page EN traduite ; elle ajoute « platforms » sans source)."
+ },
+ {
+  "id": "cp_m10m14_058",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (Sortir à Paris, visite du 20 juin 2024, marche à blanc, quatre jours avant l'ouverture : la station est construite) ; quais ; 26 m. Diverge de 22 m (cp_059) : gardés tous deux."
+ },
+ {
+  "id": "cp_m10m14_059",
+  "verdict": "agreement",
+  "rationale": "Champ « Depth 22 m (72 ft) » présent (infobox EN) ; référence morte (404) : texte vérifié, origine non vérifiable ; inconnu, sigma 3."
+ },
+ {
+  "id": "cp_m10m14_060",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (fr.wikipedia) ; quais de la ligne 14 à 36,7 m (ligne 15 à 48,8 m dans la phrase suivante) ; M14 juste ; ne pas utiliser 42,75 (moyenne 14/15 de Wikidata)."
+ },
+ {
+  "id": "cp_m10m14_061",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_060 (même chiffre de la Société du Grand Paris, cité entre guillemets par la presse) ; de plus article écrit avant l'inauguration (« n'a pas encore été inaugurée », futur « occupera ») alors que l'ancrage est marqué « existant »."
+ },
+ {
+  "id": "cp_m10m14_062",
+  "verdict": "disagreement",
+  "rationale": "Pas de citation (Wikidata P4511 brut, qualificatif ligne 14) ; de plus doublon de cp_m10m14_060."
+ },
+ {
+  "id": "cp_m10m14_063",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (enquête publique M14 Sud, t. 2, p. 133, réponse de la SGP, 2015) ; « M.I.N. Porte de Thiais » = Chevilly-Larue ; quais ; projetée signalée, résolution 5, sigma 7."
+ },
+ {
+  "id": "cp_m10m14_064",
+  "verdict": "agreement",
+  "rationale": "Citation exacte ; quais ; 26 m."
+ },
+ {
+  "id": "cp_m10m14_065",
+  "verdict": "disagreement",
+  "rationale": "doublon de cp_m10m14_064 (infobox EN sans référence, même chiffre)."
+ }
+]

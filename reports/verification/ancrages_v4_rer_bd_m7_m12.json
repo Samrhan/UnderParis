@@ -1,0 +1,88 @@
+[
+ {
+  "id": "v4_x_001",
+  "verdict": "agreement",
+  "rationale": "Valeur juste. Point de tunnel, pas un ancrage de station. Van Bonn, vue 3, fig. 2 (rendu à 450 dpi), lu avant la valeur du chasseur : « (21.28) » sous la ligne basse, au pied du pignon de la chambre où naissent les tubes, côté « Boulevard St Germain ». Le texte confirme la valeur (vue 37, djvu l. 1756-1757 : « au niveau de la cote de départ (21m28) »). Objet : dessous extérieur du tube, pas un radier. Le pipeline ajouterait + 0,7 m (règle du radier) au lieu de + 1,25 : je corrige l'objet en « dessous_tube », ce qui l'exclut des ancrages de station sans perdre la valeur. Position la plus précise que la source permette : origine des deux tubes, sous le boulevard Saint-Germain, côté Seine, au bout de l'ouvrage de raccordement de 25 m de développement qui suit la station « Université / Chambre des Députés » (station de 75 m, djvu l. 951-960). C'est donc environ 25 m au-delà du pignon nord de la station Assemblée nationale. Ce n'est pas le rail de la station. Le document donne pour la station le fond de fouille (22,10), l'extrados (29,40) et la chaussée (33,10). Il ne donne pas son rail, ni la pente du raccordement de 25 m. On peut seulement en déduire rail de la station > 22,10. Le modèle actuel (17,8, heuristique) est donc au moins 4 m trop bas.",
+  "value_reread": 21.28,
+  "correction": {
+   "measured_object": "below_tube"
+  },
+  "source_consulted": "travauxpublicsch00vanb.pdf p. 3 (fig. 2), djvu l. 951-967 et 1756-1757"
+ },
+ {
+  "id": "v4_x_002",
+  "verdict": "agreement",
+  "rationale": "Valeur juste. Point de tunnel, pas un ancrage de station. Van Bonn, vue 3, fig. 2 : « (11.07) » au point bas, au pied de la flèche « 16,00 environ » qui part de l'étiage (27,20). Recoupement : 27,20 − 16 = 11,20. Correction de position : la barre « 150 m » de la figure mesure la largeur de la Seine entre les murs de quai, pas une distance à la rive. Le point bas est sous le lit, à environ 80-90 m du mur du quai d'Orsay et environ 60 m de la rive droite : il est un peu au-delà du milieu du fleuve. La pente de 0,04 depuis l'origine le met à environ 255 m de la cote 21,28. Ensuite viennent 75 m de contre-pente à 0,0015 (+0,11 m), puis la rampe de 0,033 (texte de la vue 3). Pour points_tunnel, la forme « seine:assemblee_nationale:concorde », qui prend le milieu des nœuds sous l'eau, convient. Je corrige l'objet en « dessous_tube », comme pour x_001.",
+  "value_reread": 11.07,
+  "correction": {
+   "measured_object": "below_tube"
+  },
+  "source_consulted": "travauxpublicsch00vanb.pdf p. 3 (fig. 2 et texte)"
+ },
+ {
+  "id": "v4_x_003",
+  "verdict": "agreement",
+  "rationale": "Valeur juste. Point de tunnel, pas un ancrage de station. Van Bonn, vue 3, fig. 2 : « (19.32) » sous la ligne basse, au pignon de l'ouvrage de raccordement du côté « Place de la Concorde ». Le sol de la place est porté « (32 28) ». Texte de la vue 3 : le tube « remonte à la rampe de 0m033 par mètre jusqu'à l'ouvrage de raccordement de la gare (place de la Concorde) ». Le point est donc l'arrivée des tubes sous la place, avant le raccordement. Les quais sont plus hauts, et leur cote n'est pas donnée. Je corrige l'objet en « dessous_tube ». Avec la station `concorde` M12 dans le lot, le pipeline en aurait fait un ancrage de quai à 20,0 m (+ 0,7), à tort. Le modèle actuel à Concorde M12 (17,7, heuristique) est sous le rail du tube à cet endroit (≈ 20,6) : il est trop bas d'au moins 3 m.",
+  "value_reread": 19.32,
+  "correction": {
+   "measured_object": "below_tube"
+  },
+  "source_consulted": "travauxpublicsch00vanb.pdf p. 3 (fig. 2 et texte)"
+ },
+ {
+  "id": "v4_x_004",
+  "verdict": "disagreement",
+  "rationale": "Étiquette fausse et rattachement à une station faux ; la valeur, elle, est juste. Point de tunnel, pas un ancrage de station. 22,50 est une valeur DÉDUITE (21,28 + 1,22), mais `preuve` vaut « cote_sur_plan ». Le pipeline (ancrages.py, l. 176-177) en ferait une « cote_document », et il ne lit pas `preuve` dans `correction`. Le champ `methode: deduction` n'est lu nulle part. L'étiquette ne peut donc pas être portée correctement : désaccord. Avec station_id `assemblee_nationale`, ce serait aussi un faux ancrage de la station : le point est à l'origine des tubes, environ 25 m au-delà du pignon. Le document ne donne pas le rail de la station (voir x_001 : seulement rail > 22,10). Valeur recalculée : 21,28 + 1,25 = 22,53, contre 22,50 pour le chasseur. Le sigma de 0,5 est honnête. Règle de conversion, contrôlée par mesure : La Revue électrique, 28 juillet 1911, p. 79, fig. 3 (vue087.jpg). Diamètre extérieur coté 5.240. Le cercle extérieur ajusté (506 points) a un rayon de 831,7 px, soit 317 px/m ; l'écartement coté 1.440, mesuré à 457 px, donne la même échelle. La cote verticale « 1.400 » part de l'axe du tube (y = 3855) et descend jusqu'au plan de roulement (y ≈ 4290 ± 10). Mesure : 1,37 ± 0,05 m. « 1.400 » est confirmé ; « 1.600 » est exclu, car il placerait le rail dans les traverses. Rail = dessous extérieur + 2,62 − 1,37 = dessous + 1,25 ± 0,05 (le chasseur dit + 1,22 : écart négligeable). La règle est légitime : c'est le même ouvrage, avec les deux tubes à voie unique de 5 m intérieur de la traversée Berlier (Van Bonn vue 3 : diamètre intérieur 5 m ; vue 30 : bouclier de 5,34 m, 0,10 m de plus que le diamètre extérieur, soit 5,24 m). C'est aussi la même section courante en fonte. Van Bonn, vue 3 : la ligne basse du profil est bien le dessous du tube (« le dessous du tube, au point bas, étant à 16 mètres environ en contrebas du niveau de l'étiage » ; flèche 16,00 de 27,20 à 11,07). Sur la figure, l'épaisseur de la bande vaut environ 5,5 m à l'échelle des hauteurs, ce qui est cohérent avec 5,24. Reste un doute de 0,12 m : la cote pourrait viser l'intérieur de l'anneau plutôt que l'extérieur.",
+  "value_reread": 22.53,
+  "source_consulted": "travauxpublicsch00vanb.pdf p. 3 ; la-revue-electrique-vol-16/vue087.jpg fig. 3 (mesure au pixel)"
+ },
+ {
+  "id": "v4_x_005",
+  "verdict": "disagreement",
+  "rationale": "Étiquette fausse ; la valeur, elle, est juste. Point de tunnel, pas un ancrage de station : point bas sous la Seine, environ 80-90 m du mur du quai d'Orsay (voir x_002). 12,29 est DÉDUIT (11,07 + 1,22), mais porte `preuve` « cote_sur_plan ». Le pipeline ne sait pas porter « déduction » par `correction`. Valeur recalculée : 12,32. Le sigma de 0,5 est honnête. Usage recommandé : un point de tunnel dans points_tunnel.py (REPERES, repère « seine:assemblee_nationale:concorde »), avec la méthode étiquetée comme déduction. Règle de conversion, contrôlée par mesure : La Revue électrique, 28 juillet 1911, p. 79, fig. 3 (vue087.jpg). Diamètre extérieur coté 5.240. Le cercle extérieur ajusté (506 points) a un rayon de 831,7 px, soit 317 px/m ; l'écartement coté 1.440, mesuré à 457 px, donne la même échelle. La cote verticale « 1.400 » part de l'axe du tube (y = 3855) et descend jusqu'au plan de roulement (y ≈ 4290 ± 10). Mesure : 1,37 ± 0,05 m. « 1.400 » est confirmé ; « 1.600 » est exclu, car il placerait le rail dans les traverses. Rail = dessous extérieur + 2,62 − 1,37 = dessous + 1,25 ± 0,05 (le chasseur dit + 1,22 : écart négligeable). La règle est légitime : c'est le même ouvrage, avec les deux tubes à voie unique de 5 m intérieur de la traversée Berlier (Van Bonn vue 3 : diamètre intérieur 5 m ; vue 30 : bouclier de 5,34 m, 0,10 m de plus que le diamètre extérieur, soit 5,24 m). C'est aussi la même section courante en fonte. Van Bonn, vue 3 : la ligne basse du profil est bien le dessous du tube (« le dessous du tube, au point bas, étant à 16 mètres environ en contrebas du niveau de l'étiage » ; flèche 16,00 de 27,20 à 11,07). Sur la figure, l'épaisseur de la bande vaut environ 5,5 m à l'échelle des hauteurs, ce qui est cohérent avec 5,24. Reste un doute de 0,12 m : la cote pourrait viser l'intérieur de l'anneau plutôt que l'extérieur.",
+  "value_reread": 12.32,
+  "source_consulted": "travauxpublicsch00vanb.pdf p. 3 ; vue087.jpg fig. 3"
+ },
+ {
+  "id": "v4_x_006",
+  "verdict": "disagreement",
+  "rationale": "Étiquette fausse et rattachement à une station faux ; la valeur, elle, est juste. Point de tunnel, pas un ancrage de station. 20,54 est DÉDUIT (19,32 + 1,22), mais `preuve` vaut « cote_sur_plan ». Avec station_id `concorde`, le pipeline en ferait le rail de la station Concorde M12, alors que le point est à l'entrée du raccordement : les quais sont plus haut, sur une rampe de 0,033, et leur hauteur n'est pas donnée. Valeur recalculée : 20,57. Le sigma de 0,5 est honnête. Règle de conversion, contrôlée par mesure : La Revue électrique, 28 juillet 1911, p. 79, fig. 3 (vue087.jpg). Diamètre extérieur coté 5.240. Le cercle extérieur ajusté (506 points) a un rayon de 831,7 px, soit 317 px/m ; l'écartement coté 1.440, mesuré à 457 px, donne la même échelle. La cote verticale « 1.400 » part de l'axe du tube (y = 3855) et descend jusqu'au plan de roulement (y ≈ 4290 ± 10). Mesure : 1,37 ± 0,05 m. « 1.400 » est confirmé ; « 1.600 » est exclu, car il placerait le rail dans les traverses. Rail = dessous extérieur + 2,62 − 1,37 = dessous + 1,25 ± 0,05 (le chasseur dit + 1,22 : écart négligeable). La règle est légitime : c'est le même ouvrage, avec les deux tubes à voie unique de 5 m intérieur de la traversée Berlier (Van Bonn vue 3 : diamètre intérieur 5 m ; vue 30 : bouclier de 5,34 m, 0,10 m de plus que le diamètre extérieur, soit 5,24 m). C'est aussi la même section courante en fonte. Van Bonn, vue 3 : la ligne basse du profil est bien le dessous du tube (« le dessous du tube, au point bas, étant à 16 mètres environ en contrebas du niveau de l'étiage » ; flèche 16,00 de 27,20 à 11,07). Sur la figure, l'épaisseur de la bande vaut environ 5,5 m à l'échelle des hauteurs, ce qui est cohérent avec 5,24. Reste un doute de 0,12 m : la cote pourrait viser l'intérieur de l'anneau plutôt que l'extérieur.",
+  "value_reread": 20.57,
+  "source_consulted": "travauxpublicsch00vanb.pdf p. 3 ; vue087.jpg fig. 3"
+ },
+ {
+  "id": "v4_x_007",
+  "verdict": "agreement",
+  "rationale": "La citation est exacte, mot pour mot (djvu l. 11284-11286, p. 82) : « à la place Pigalle où les quais qui seront desservis par un escalier mécanique sont à 13 m au-dessous du sol ». L'objet est le quai. État : existant. La station a ouvert le 8 avril 1911 et l'article date du 28 juillet 1911 : « sont » est au présent, et seul l'escalier est au futur. Ligne 12 : c'est la station du Nord-Sud. Vraisemblance : quai à 49,5 et rail ≈ 48,6 pour un sol IGN de 62,5. C'est 7,7 m sous le rail de la ligne 2 (56,3), ce qui est cohérent avec les levels OSM (−4 contre −2) et avec le texte (« s'écartant du sol à partir de la place Pigalle »). Le modèle actuel (42,4, interpolé) remontera d'environ 6 m. Le sigma de 1,0 pour un nombre rond est honnête.",
+  "value_reread": 13,
+  "source_consulted": "La Revue Électrique vol 16_djvu.txt l. 11274-11293"
+ },
+ {
+  "id": "v4_x_008",
+  "verdict": "disagreement",
+  "rationale": "La citation est exacte (« la gare très profonde de la place des Abbesses (elle sera située à 25 m au-dessous du sol … ») mais elle ne peut pas servir d'ancrage du rail actuel. (1) C'est un projet de 1911, au futur ; la station a ouvert en 1913. (2) L'objet n'est pas dit : c'est « la gare ». (3) La valeur est contredite par l'ouvrage réalisé : quais à 36 m, d'après Wikipédia FR (avec référence à l'annexe de la Commission du Métropolitain de février 1913), EN et DE. Le texte de 1911 dit aussi Lamarck à 12 m, contre 25 m pour l'ouvrage réel. Le projet a donc été approfondi d'environ 11-13 m sous la butte, ce qui est cohérent avec la mention des carrières de gypse et de la voûte surbaissée. Si on la retenait, la médiane avec 36 m passerait à environ 30,5 m et le sigma s'élargirait à environ 5,5 m : l'ancrage solide serait dégradé. Rail qu'elle impliquerait : ≈ 57,0, contre 46,1 pour l'ancrage existant.",
+  "value_reread": 25,
+  "source_consulted": "La Revue Électrique vol 16_djvu.txt l. 11287-11290 ; wikipedia fr/en/de Abbesses"
+ },
+ {
+  "id": "v4_x_009",
+  "verdict": "disagreement",
+  "rationale": "La citation est exacte (« la station de la rue Lamarck située sur l'autre versant de la butte à 12 m au-dessous du sol (il y aura un ascenseur à cette station) »). Mais c'est un projet de 1911, au futur ; l'objet n'est pas dit et le sol de référence non plus. La station réalisée a ses quais à 25 m sous l'entrée de la rue Lamarck (Wikipédia FR, avec référence). Les 12 m ne décrivent pas l'ouvrage actuel. Comme pour Abbesses, la ligne a été approfondie après 1911. Si on la retenait, la médiane s'écarterait de plusieurs mètres. Rail qu'elle impliquerait : ≈ 73,5, contre 60,5 pour l'ancrage existant.",
+  "value_reread": 12,
+  "source_consulted": "La Revue Électrique vol 16_djvu.txt l. 11290-11293 ; wikipedia fr Lamarck - Caulaincourt"
+ },
+ {
+  "id": "v4_x_010",
+  "verdict": "disagreement",
+  "rationale": "La citation est exacte (de/Métrolinie 12 (Paris).html : « Die Station Abbesses liegt 30 Meter unter der Erde, dahinter steigt die Strecke auf einer Rampe mit 40 ‰ Steigung an »). La phrase n'a pas de référence, et la même page dit plus loin « Mit rund 36 Metern … ist die Bahnsteighalle der Station Abbesses der tiefstgelegene Haltepunkt ». Toutes les autres sources disent 36 m (FR avec référence, EN, page DE de la station). Une page qui se contredit et n'a pas de source ne peut pas servir d'ancrage. Si on la retenait, la médiane avec 36 passerait à 33 et le sigma s'élargirait à 3 m.",
+  "value_reread": 30,
+  "source_consulted": "data/raw/wikipedia/de/Métrolinie 12 (Paris).html ; de/Abbesses (Métro Paris).html"
+ },
+ {
+  "id": "v4_x_011",
+  "verdict": "invérifiable",
+  "rationale": "La citation est exacte (de/Lamarck – Caulaincourt : « gehört sie mit 24 m unter dem Straßenniveau gleichzeitig zu den tiefstgelegenen der Métro »). Elle n'a pas de référence. Ce n'est pas une source indépendante : c'est le même fait que les 25 m « sous le niveau de l'entrée » de Wikipédia FR (avec référence), déjà ancré (cp_m10m14_035), dans une variante non sourcée. L'objet n'est pas dit. La rue « Straßenniveau » n'est pas précisée, alors qu'ici le relief varie de 86 à 92 m en 50 m. La retenir compterait deux fois le même fait et déplacerait la médiane de 0,5 m sans rien apporter.",
+  "value_reread": 24,
+  "source_consulted": "data/raw/wikipedia/de/Lamarck – Caulaincourt (Métro Paris).html ; fr/Lamarck - Caulaincourt (métro de Paris).html"
+ }
+]

@@ -1,0 +1,200 @@
+{
+ "portal": "idfm",
+ "dataset": "referentiel-des-lignes",
+ "title": "Référentiel des lignes de transport en commun d’île-de-France - lignes actives et prochainement actives",
+ "license": "Licence ODbL Version Française",
+ "modified": "2026-12-11T11:19:08+00:00",
+ "data_processed": "2026-12-11T11:19:08+00:00",
+ "num_records": 2134,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Lignes"
+ ],
+ "keywords": [
+  "Référentiel",
+  "Lignes"
+ ],
+ "territory": [
+  "Île-de-France"
+ ],
+ "geometries": [
+  "fr_40_11"
+ ],
+ "fields": [
+  {
+   "display_name": "id_line",
+   "caption": "ID_Line",
+   "type": "text",
+   "description": "Identifiant de référence de ligne commerciale"
+  },
+  {
+   "display_name": "name_line",
+   "caption": "Name_Line",
+   "type": "text",
+   "description": "Nom commercial de la ligne"
+  },
+  {
+   "display_name": "shortname_line",
+   "caption": "ShortName_Line",
+   "type": "text",
+   "description": "Nom commercial abrégé de la ligne"
+  },
+  {
+   "display_name": "transportmode",
+   "caption": "TransportMode",
+   "type": "text",
+   "description": "Mode de la ligne"
+  },
+  {
+   "display_name": "transportsubmode",
+   "caption": "TransportSubmode",
+   "type": "text",
+   "description": "Sous-mode de la ligne"
+  },
+  {
+   "display_name": "type",
+   "caption": "Type",
+   "type": "text",
+   "description": "Type"
+  },
+  {
+   "display_name": "operatorref",
+   "caption": "OperatorRef",
+   "type": "text",
+   "description": "Code du transporteur principal"
+  },
+  {
+   "display_name": "operatorname",
+   "caption": "OperatorName",
+   "type": "text",
+   "description": "Libellé du transporteur principal (opérateur)"
+  },
+  {
+   "display_name": "additionaloperators",
+   "caption": "AdditionalOperatorsRef",
+   "type": "text",
+   "description": "Opérateurs secondaires"
+  },
+  {
+   "display_name": "networkname",
+   "caption": "NetworkName",
+   "type": "text",
+   "description": "Libellé du réseau commercial"
+  },
+  {
+   "display_name": "colourweb_hexa",
+   "caption": "ColourWeb_hexa",
+   "type": "text",
+   "description": "Couleur de la ligne au format hexadécimal"
+  },
+  {
+   "display_name": "textcolourweb_hexa",
+   "caption": "TextColourWeb_hexa",
+   "type": "text",
+   "description": "Couleur du texte au format hexadécimal"
+  },
+  {
+   "display_name": "colourprint_cmjn",
+   "caption": "ColourPrint_CMJN",
+   "type": "text",
+   "description": "Couleur de la ligne au format CMJN"
+  },
+  {
+   "display_name": "textcolourprint_hexa",
+   "caption": "TextColourPrint_hexa",
+   "type": "text",
+   "description": "Couleur du texte au format hexadécimal"
+  },
+  {
+   "display_name": "accessibility",
+   "caption": "Accessibility",
+   "type": "text",
+   "description": "Accessibilité générale de la ligne."
+  },
+  {
+   "display_name": "audiblesigns_available",
+   "caption": "Audiblesigns_Available",
+   "type": "text",
+   "description": "Présence de dispositifs d'informations dynamiques à bord"
+  },
+  {
+   "display_name": "visualsigns_available",
+   "caption": "Visualsigns_Available",
+   "type": "text",
+   "description": "Présence de dispositifs d'informations sonores à bord"
+  },
+  {
+   "display_name": "id_groupoflines",
+   "caption": "ID_GroupOfLines",
+   "type": "text",
+   "description": "Code administratif de la ligne"
+  },
+  {
+   "display_name": "shortname_groupoflines",
+   "caption": "ShortName_GroupOfLines",
+   "type": "text",
+   "description": "Nom court de la ligne administrative"
+  },
+  {
+   "display_name": "notice_title",
+   "caption": "Notice_Title",
+   "type": "text",
+   "description": "Titre de la notice"
+  },
+  {
+   "display_name": "notice_text",
+   "caption": "Notice_Text",
+   "type": "text",
+   "description": "Text de la notice"
+  },
+  {
+   "display_name": "picto",
+   "caption": "Picto",
+   "type": "file",
+   "description": "Lien vers le picto de la ligne"
+  },
+  {
+   "display_name": "valid_fromdate",
+   "caption": "Valid_fromDate",
+   "type": "date",
+   "description": "Date de début d'activité"
+  },
+  {
+   "display_name": "valid_todate",
+   "caption": "Valid_toDate",
+   "type": "date",
+   "description": "Date de fin d'activité"
+  },
+  {
+   "display_name": "status",
+   "caption": "Status",
+   "type": "text",
+   "description": "Statut de la ligne"
+  },
+  {
+   "display_name": "privatecode",
+   "caption": "PrivateCode",
+   "type": "text",
+   "description": "Code privé de la ligne"
+  },
+  {
+   "display_name": "air_conditioning",
+   "caption": "Air_Conditioning",
+   "type": "text",
+   "description": "Dispositif de climatisation"
+  },
+  {
+   "display_name": "id_bus_contrat",
+   "caption": "ID_Bus_Contrat",
+   "type": "int",
+   "description": "Identifiant du contrat de bus. Ce champ n’est rempli que pour les contrats de type délégation 2ᵉ génération (FR1:TypeOfResponsibilityRole:15:LOC). Il reste vide dans les autres cas."
+  }
+ ],
+ "attached_parts": [
+  "2023-IDFM-Référentiels.pdf"
+ ],
+ "description": "Liste des lignes commerciales de transport en commun (train, RER, métro, tramway, bus et car), actives et prochainement active circulant en Île-de-France. Documentation Une documentation relative aux référentiels de transport d'Île-de-France Mobilités est disponible. Consulter la documentation sur les référentiels Données d'accessibilité Sur le réseau routier, une ligne de bus est déclarée accessible par un transporteur à Île-de-France Mobilités lorsqu’elle respecte les critères suivants: Au moins 70% des points d’arrêt de son parcours sont accessibles, Le matériel roulant de la ligne est correctement équipé (rampe d’accès, …), Le personnel de la ligne a été formé à la prise en charge de personnes en situation de handicap, L’ensemble des documents d’information voyageurs ont été mis à jour avec les informations d’accessibilité. L'information fournie est à la ligne ; les points d’arrêt d’une ligne accessible ne sont pas forcément tous accessibles.",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/referentiel-des-lignes/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/referentiel-des-lignes/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

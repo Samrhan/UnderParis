@@ -1,0 +1,57 @@
+[
+ {
+  "id": "m05_m09_a001",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (de.wikipedia, appel [1]) ; « Bahnsteige » = quais ; 31 m sous la surface. Station/ligne justes (Buttes Chaumont M7bis)."
+ },
+ {
+  "id": "m05_m09_a002",
+  "verdict": "disagreement",
+  "rationale": "Citation exacte mais la valeur n'est pas une profondeur : 22,45 m est la hauteur d'élévation des escaliers mécaniques MH de Place des Fêtes dans le tableau RGCF 1935 p. 18 (« Place des Fêtes 2 22,45 »). Page EN sans référence, ligne non dite. Ne pas utiliser comme ancrage."
+ },
+ {
+  "id": "m05_m09_a003",
+  "verdict": "disagreement",
+  "rationale": "Pas de citation : déclaration Wikidata brute (P4511 = 24, sans référence ni qualificatif de ligne). Pas de citation = pas d'ancrage. Le seul texte portant 24 m est de.wikipedia (« Die in 24 m Tiefe befindliche Station der Linie 11 »), qui vise la ligne 11 et n'est pas dans le lot."
+ },
+ {
+  "id": "m05_m09_a004",
+  "verdict": "indecidable",
+  "rationale": "Citation exacte (fr.wikipedia, réf. [13]) mais elle décrit les escaliers mécaniques édicule-salle de distribution ; la station dessert 7bis et 11 et le texte ne dit ni la ligne ni l'objet. M7bis n'est pas justifié ; M11 serait une inférence (27 m = rail M11 dans RGCF 1935 p. 5, déjà ancré par cp_m10m14_014). Ancrage indécidable, non utilisé."
+ },
+ {
+  "id": "m05_m09_a005",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (« La station de la ligne 7 est établie sous l'avenue d'Italie [...] à environ 14 mètres de profondeur ») ; objet non dit => inconnu correct ; Maison Blanche M7 juste."
+ },
+ {
+  "id": "m05_m09_a006",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'image de la p. 57 (vue 67) : « Le rail de la ligne n° 7 devait se trouver, au point de croisement, à 11 mètres environ au-dessous du sol » (OCR « II »). Rail, valeur de projet 1903-1906 signalée (etat projete), position au croisement sous la place de l'Opéra signalée, sigma 2 >= 0,5 + 10 %."
+ },
+ {
+  "id": "m05_m09_a007",
+  "verdict": "disagreement",
+  "rationale": "borne : « celui de la ligne n° 8 à plus de 16 mètres » est une borne inférieure, pas un ancrage (à garder en contrainte 16 < p < 20 m si utile)."
+ },
+ {
+  "id": "m05_m09_a008",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (de.wikipedia) ; rail (« Oberkante der Schienen ») à 35,71 m. Correctif de la note : la phrase porte les appels [Anm. 2][6] (Tricoire, p. 196) ; l'Anm. 2 dit « mètres au-dessus du niveau de la mer », système ancien non nommé : sigma 0,5 acceptable."
+ },
+ {
+  "id": "m05_m09_a009",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (Bienvenüe t. 2 p. 141, OCR) : « Le dessous des poutres est arrêté à la cote 40,30 m ». L'objet réel est la sous-face des poutres du pont-station, pas un radier ni le rail ; « radier » accepté comme « dessous de l'ouvrage porteur de la voie » parce que la note le dit ; le rail est au-dessus (tablier entre poutres de 6,45 m) : ne jamais l'utiliser comme cote de rail. Altitude dans un nivellement de 1906 non nommé, sigma 0,6 >= 0,5."
+ },
+ {
+  "id": "m05_m09_a010",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (Soyer 1941, p. 353, OCR) ; rail à +38,25 à l'origine rue de Saint-Quentin. Pente 0,6 ‰ vérifiée : (41,34-38,25)/5345 m = 0,58 ‰. Texte de 1941, station ouverte en 1942 : valeur de construction achevée (« construite en 1935-1941 », « le rail est »), pas de projet ; la note devrait mentionner l'ouverture postérieure. Sigma 1,5 couvre position et repère."
+ },
+ {
+  "id": "m05_m09_a011",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (même phrase) ; « terminus actuel dans Pantin » = vraisemblablement la station Église de Pantin elle-même (la note parle d'arrière-gare : sans effet, 0,6 ‰ sur quelques centaines de mètres < 0,3 m). Même remarque sur l'ouverture en 1942. Sigma 2."
+ }
+]

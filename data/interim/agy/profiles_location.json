@@ -1,0 +1,666 @@
+{
+ "archiveorg_lechemindefermt01biengoog:286": {
+  "title": null,
+  "line": null,
+  "scales": "1/15 000e pour les longueurs ; 1/600e pour les hauteurs",
+  "strokes_legend": null,
+  "rows": [
+   {
+    "y_plan_comparison": 365,
+    "value_plan_comparison": "10m00",
+    "stations": [
+     {
+      "display_name": "PORTE DE VINCEN[NES]",
+      "x_axis": 232,
+      "y_ground": 108,
+      "y_stroke_top": 122,
+      "y_stroke_bottom": 160,
+      "written_elevations": [
+       {
+        "caption": "Rail",
+        "value": null
+       },
+       {
+        "caption": "K",
+        "value": "0.091,80"
+       }
+      ],
+      "next_distance": null
+     },
+     {
+      "display_name": "[PLAC]E DE LA BASTILLE",
+      "x_axis": 326,
+      "y_ground": 217,
+      "y_stroke_top": null,
+      "y_stroke_bottom": 225,
+      "written_elevations": [
+       {
+        "caption": "K",
+        "value": "3.526,82"
+       }
+      ],
+      "next_distance": "767m52"
+     },
+     {
+      "display_name": "ST PAUL",
+      "x_axis": 624,
+      "y_ground": 216,
+      "y_stroke_top": 226,
+      "y_stroke_bottom": 263,
+      "written_elevations": [
+       {
+        "caption": "K",
+        "value": null
+       }
+      ],
+      "next_distance": "590m11"
+     }
+    ],
+    "other_datums": [
+     {
+      "display_name": "Ch. de fer de Ceinture / Origine du 1er Lot 0k091m80",
+      "x": 180,
+      "y": 180
+     },
+     {
+      "display_name": "Canal [S]t Martin",
+      "x": 326,
+      "y": 285
+     },
+     {
+      "display_name": "3e LOT (1137m16)",
+      "x": 378,
+      "y": 137
+     },
+     {
+      "display_name": "K.4",
+      "x": 462,
+      "y": 334
+     },
+     {
+      "display_name": "Limite 3e LOT / 4e LOT",
+      "x": 608,
+      "y": 144
+     },
+     {
+      "display_name": "4e LOT",
+      "x": 715,
+      "y": 133
+     }
+    ]
+   },
+   {
+    "y_plan_comparison": 661,
+    "value_plan_comparison": "10m00",
+    "stations": [
+     {
+      "display_name": "HOTEL DE VILLE",
+      "x_axis": 260,
+      "y_ground": 517,
+      "y_stroke_top": 525,
+      "y_stroke_bottom": 562,
+      "written_elevations": [
+       {
+        "caption": "K",
+        "value": null
+       }
+      ],
+      "next_distance": null
+     },
+     {
+      "display_name": "RUE MARBEUF",
+      "x_axis": 448,
+      "y_ground": 508,
+      "y_stroke_top": 522,
+      "y_stroke_bottom": 561,
+      "written_elevations": [
+       {
+        "caption": "K",
+        "value": null
+       }
+      ],
+      "next_distance": "645m87"
+     },
+     {
+      "display_name": "AVENUE DE L'ALMA",
+      "x_axis": 668,
+      "y_ground": 435,
+      "y_stroke_top": 453,
+      "y_stroke_bottom": 491,
+      "written_elevations": [
+       {
+        "caption": "K",
+        "value": null
+       }
+      ],
+      "next_distance": "498m21"
+     }
+    ],
+    "other_datums": [
+     {
+      "display_name": "4e LOT (1161m82)",
+      "x": 242,
+      "y": 380
+     },
+     {
+      "display_name": "K.5",
+      "x": 268,
+      "y": 626
+     },
+     {
+      "display_name": "Distance à gauche de Rue Marbeuf (548m08)",
+      "x": 342,
+      "y": 617
+     },
+     {
+      "display_name": "7e LOT (1178m05)",
+      "x": 432,
+      "y": 380
+     },
+     {
+      "display_name": "K.9",
+      "x": 570,
+      "y": 626
+     },
+     {
+      "display_name": "Alignement droit 787,79",
+      "x": 550,
+      "y": 656
+     }
+    ]
+   },
+   {
+    "y_plan_comparison": null,
+    "value_plan_comparison": null,
+    "stations": [
+     {
+      "display_name": "PLACE DE L'ÉTOI[LE] STATION DOUBL[E]",
+      "x_axis": 254,
+      "y_ground": 687,
+      "y_stroke_top": 705,
+      "y_stroke_bottom": 745,
+      "written_elevations": [
+       {
+        "caption": "Rail",
+        "value": "42,60"
+       }
+      ],
+      "next_distance": null
+     },
+     {
+      "display_name": "[A]VENUE KLÉBER",
+      "x_axis": 339,
+      "y_ground": 742,
+      "y_stroke_top": 757,
+      "y_stroke_bottom": 795,
+      "written_elevations": [],
+      "next_distance": null
+     },
+     {
+      "display_name": "RUE BOISSIÈRE",
+      "x_axis": 533,
+      "y_ground": 733,
+      "y_stroke_top": 743,
+      "y_stroke_bottom": 782,
+      "written_elevations": [],
+      "next_distance": null
+     },
+     {
+      "display_name": "PLACE DU TROCADÉRO",
+      "x_axis": 712,
+      "y_ground": 727,
+      "y_stroke_top": 740,
+      "y_stroke_bottom": 781,
+      "written_elevations": [
+       {
+        "caption": "K",
+        "value": null
+       }
+      ],
+      "next_distance": null
+     }
+    ],
+    "other_datums": [
+     {
+      "display_name": "Galerie de l'Avre",
+      "x": 218,
+      "y": 695
+     },
+     {
+      "display_name": "11e LOT (1564m70)",
+      "x": 454,
+      "y": 681
+     }
+    ]
+   }
+  ],
+  "remarks": "Planche numérisée pliée présentant une coupure verticale vers x=301 qui juxtapose deux fragments non contigus dans chaque rangée (tronquant certains noms de stations comme PORTE DE VINCEN..., ...E DE LA BASTILLE, PLACE DE L'ÉTOI... et ...VENUE KLÉBER). La 3e rangée est tronquée en bas avant le tableau du plan de comparaison. À Bastille (x=326), la station est à ciel ouvert au-dessus du Canal St Martin (pas de voûte supérieure sur l'axe). Plusieurs cotes kilométriques (K:...) et les cotes en haut à gauche près de Porte de Vincennes sont trop floues pour être lues sans certitude."
+ },
+ "archiveorg_lechemindefermt01biengoog:306": {
+  "title": "Pl. XIV. - Fig. 1. Profil en long de Ligne circulaire N",
+  "line": "Ligne circulaire N",
+  "scales": "Longueurs 1/15.000, Hauteurs 1/750",
+  "strokes_legend": null,
+  "rows": [
+   {
+    "y_plan_comparison": 319,
+    "value_plan_comparison": null,
+    "stations": [
+     {
+      "display_name": "PLACE BLANCHE",
+      "x_axis": 398,
+      "y_ground": 106,
+      "y_stroke_top": 116,
+      "y_stroke_bottom": 151,
+      "written_elevations": [],
+      "next_distance": "401,21"
+     },
+     {
+      "display_name": "PLACE PIGALLE",
+      "x_axis": 557,
+      "y_ground": 92,
+      "y_stroke_top": 104,
+      "y_stroke_bottom": 138,
+      "written_elevations": [],
+      "next_distance": "480,05"
+     },
+     {
+      "display_name": "PL. D'ANVERS",
+      "x_axis": 738,
+      "y_ground": 75,
+      "y_stroke_top": 84,
+      "y_stroke_bottom": 121,
+      "written_elevations": [],
+      "next_distance": null
+     }
+    ],
+    "other_datums": [
+     {
+      "display_name": "ULd. DE CLICHY",
+      "x": 390,
+      "y": 59
+     },
+     {
+      "display_name": "PL. PIGALE",
+      "x": 512,
+      "y": 59
+     },
+     {
+      "display_name": "BOULd. ROCHECHOUARD",
+      "x": 652,
+      "y": 59
+     },
+     {
+      "display_name": "3e Lot 1498,48",
+      "x": 580,
+      "y": 233
+     },
+     {
+      "display_name": "Distance precedente 422,96",
+      "x": 310,
+      "y": 265
+     }
+    ]
+   },
+   {
+    "y_plan_comparison": 646,
+    "value_plan_comparison": null,
+    "stations": [
+     {
+      "display_name": "RUE DE BELLEVILLE",
+      "x_axis": 365,
+      "y_ground": 482,
+      "y_stroke_top": 495,
+      "y_stroke_bottom": 530,
+      "written_elevations": [],
+      "next_distance": "456,70"
+     },
+     {
+      "display_name": "RUE DES COURONNES",
+      "x_axis": 544,
+      "y_ground": 492,
+      "y_stroke_top": 501,
+      "y_stroke_bottom": 535,
+      "written_elevations": [],
+      "next_distance": "466,16"
+     }
+    ],
+    "other_datums": [
+     {
+      "display_name": "BOULEVARD DE BELLEVILLE",
+      "x": 537,
+      "y": 406
+     },
+     {
+      "display_name": "7e Lot 1751,66",
+      "x": 365,
+      "y": 578
+     }
+    ]
+   },
+   {
+    "y_plan_comparison": null,
+    "value_plan_comparison": null,
+    "stations": [
+     {
+      "display_name": "PLACE DE LA NATION",
+      "x_axis": 605,
+      "y_ground": 794,
+      "y_stroke_top": 801,
+      "y_stroke_bottom": 840,
+      "written_elevations": [],
+      "next_distance": null
+     }
+    ],
+    "other_datums": [
+     {
+      "display_name": "Bd. DE CHARONNE",
+      "x": 420,
+      "y": 721
+     },
+     {
+      "display_name": "AV. DU TRONE",
+      "x": 535,
+      "y": 727
+     },
+     {
+      "display_name": "PL. DE LA NATION",
+      "x": 638,
+      "y": 721
+     },
+     {
+      "display_name": "Branche passant par le boulevard de Charonne",
+      "x": 548,
+      "y": 745
+     }
+    ]
+   }
+  ],
+  "remarks": "Planche numérisée pliée en trois fragments horizontaux ; la fin du titre (« Ligne circulaire N ») et le début de certains libellés sont coupés par le pli. Les cotes verticales écrites dans les lignes « Ordonnées du terrain » et « Ordonnées du Rail » sont trop petites/floues pour être lues sans deviner. Dans les rangées 1 et 2, la ligne « Plan de comparaison » (y=319 et y=646) ne porte pas de valeur lisible et le tableau se poursuit en dessous par « Alignements droits et courbes », « Paliers pentes et rampes » et « Kilomètres et Hectomètres » (trait le plus bas du tableau à y≈365 pour la rangée 1 et y≈693 pour la rangée 2). La rangée 3 ne comporte pas de tableau en dessous du profil."
+ },
+ "archiveorg_lechemindefermt01biengoog:316": {
+  "title": "Pl. XIX",
+  "line": null,
+  "scales": null,
+  "strokes_legend": null,
+  "rows": [
+   {
+    "y_plan_comparison": 421,
+    "value_plan_comparison": null,
+    "stations": [],
+    "other_datums": [
+     {
+      "display_name": "R. Louis Blanc (B, Tranchée ouverte)",
+      "x": 443,
+      "y": 208
+     },
+     {
+      "display_name": "Rue de Meaux (Ecoulement direct, Puisard n° 2)",
+      "x": 458,
+      "y": 232
+     },
+     {
+      "display_name": "D (6.422,86)",
+      "x": 471,
+      "y": 233
+     },
+     {
+      "display_name": "Rue des Couronnes (E, Puisard n° 3)",
+      "x": 582,
+      "y": 248
+     },
+     {
+      "display_name": "7.865,51",
+      "x": 622,
+      "y": 245
+     },
+     {
+      "display_name": "Avenue de la République (F, Puisard n° 4)",
+      "x": 668,
+      "y": 261
+     },
+     {
+      "display_name": "9.421,61",
+      "x": 766,
+      "y": 224
+     }
+    ]
+   }
+  ],
+  "remarks": "Planche numérisée pliée occupant uniquement la moitié supérieure de l'image. La partie gauche (x ≈ 116 à 350) est un rabat montrant un fragment de coupe transversale (« ...ux voies. (...sversale . ») qui masque le début du profil en long, son titre complet, ses échelles, sa légende et la valeur du plan de comparaison. La partie droite (x ≈ 350 à 768) montre un fragment de profil en long lié à l'évacuation des eaux (« ...des eaux du viaduc » en bas) avec des puisards (n° 2, n° 3, n° 4), des repères lettrés (B, D, E, F) et des cotes de distances au bas du tableau (notamment 1k 239,50 ; 825,06 ; 1k 526,16 ; 1k 466,00), mais aucune station marquée par un cercle à moitié noir. Le trait horizontal le plus bas du tableau (y ≈ 421) est une ligne de cotation de distances."
+ },
+ "archiveorg_lechemindefermt01biengoog:108": {
+  "title": "Fig. 24. — Passage sous le collecteur de Sébastopol. Profil en long.",
+  "line": "La première fraction métropolitaine (Côté Porte de Vincennes - Côté Porte Maillot)",
+  "scales": "Échelles graphiques sans rapport numérique écrit : Échelle des hauteurs graduée de 0 à 10 m ; Échelle des longueurs graduée de 0 à 300 m (0, 25, 50, 100, 200, 300 m).",
+  "strokes_legend": {
+   "stroke_end_top": "Sol (Cotes du Sol)",
+   "stroke_thick_top": "Voûte de l'ouvrage (bande hachurée supérieure)",
+   "stroke_intermediate_dotted": "Rail (Cotes du Rail)",
+   "stroke_thick_bottom": "Radier de l'ouvrage (bande hachurée inférieure)",
+   "stroke_horizontal_water_table": "Niveau de la nappe souterraine"
+  },
+  "rows": [
+   {
+    "y_plan_comparison": 630,
+    "value_plan_comparison": "10m00",
+    "stations": [
+     {
+      "display_name": "Station du Châtelet",
+      "x_axis": 717,
+      "y_ground": 273,
+      "y_stroke_top": 306,
+      "y_stroke_bottom": 392,
+      "written_elevations": [
+       {
+        "caption": "Cotes du Rail (extrémité gauche de la station)",
+        "value": "28.15"
+       },
+       {
+        "caption": "Cotes du Rail (extrémité droite de la station)",
+        "value": "28.15"
+       },
+       {
+        "caption": "Cotes du Sol (près de la station)",
+        "value": null
+       }
+      ],
+      "next_distance": null
+     }
+    ],
+    "other_datums": [
+     {
+      "display_name": "Rue de Rivoli",
+      "x": 510,
+      "y": 240
+     },
+     {
+      "display_name": "Collecteur Sébastopol",
+      "x": 556,
+      "y": 335
+     },
+     {
+      "display_name": "Niveau de la nappe souterraine",
+      "x": 540,
+      "y": 405
+     },
+     {
+      "display_name": "(Côté Porte de Vincennes)",
+      "x": 310,
+      "y": 335
+     },
+     {
+      "display_name": "(Côté Porte Maillot)",
+      "x": 812,
+      "y": 351
+     }
+    ]
+   }
+  ],
+  "remarks": "L'image est une page entière (p. 89) contenant une seule figure de profil en long, non pliée, avec une seule rangée et une seule station (Station du Châtelet, cercle à moitié noir à x=717, y=231 ; le trait pointillé du Rail y passe à y=379). Plusieurs cotes numériques imprimées très finement dans le tableau (Cotes du Rail, Cotes du Sol, Déclivités) ainsi que les cotes près du collecteur Sébastopol et de la nappe souterraine sont partiellement illisibles en raison de la résolution."
+ },
+ "archiveorg_lechemindefermt01biengoog:111": {
+  "title": "Fig. 25. — Passage sous le collecteur d'Asnières. Profil en long.",
+  "line": "Côté Porte de Vincennes - Côté Porte Maillot (première fraction métropolitaine)",
+  "scales": "Échelle des hauteurs : 0 à 10 m (graduée de 1 en 1 m) ; Échelle des longueurs : 0 à 300 m (graduations 0, 50, 100, 200, 300 m)",
+  "strokes_legend": "Trait fin supérieur : sol ; deux traits épais : ouvrage (dessus de la voûte / toit hachuré de la station en haut, dessous du radier en bas) ; trait fin intermédiaire : rail ; ligne horizontale : Niveau de la nappe souterraine",
+  "rows": [
+   {
+    "y_plan_comparison": 618,
+    "value_plan_comparison": "10,00",
+    "stations": [
+     {
+      "display_name": "Station de la Plce de la Concorde.",
+      "x_axis": 424,
+      "y_ground": 299,
+      "y_stroke_top": 306,
+      "y_stroke_bottom": 395,
+      "written_elevations": [
+       {
+        "caption": "Cotes du rail (extrémité gauche de la station, x=394)",
+        "value": "27.38"
+       },
+       {
+        "caption": "Cotes du rail (extrémité droite de la station, x=455)",
+        "value": "27.38"
+       },
+       {
+        "caption": "Cotes du sol (extrémité gauche de la station, x=394)",
+        "value": "32.68"
+       },
+       {
+        "caption": "Cotes du sol (extrémité droite de la station, x=455)",
+        "value": "32.91"
+       }
+      ],
+      "next_distance": null
+     }
+    ],
+    "other_datums": [
+     {
+      "display_name": "Place de la Concorde",
+      "x": 580,
+      "y": 276
+     },
+     {
+      "display_name": "Collecteur d'Asnières (cotes écrites : (28.74) et R. (27.374))",
+      "x": 571,
+      "y": 350
+     },
+     {
+      "display_name": "Niveau de la nappe souterraine",
+      "x": 600,
+      "y": 405
+     },
+     {
+      "display_name": "Côté Porte de Vincennes",
+      "x": 350,
+      "y": 355
+     },
+     {
+      "display_name": "Côté Porte Maillot",
+      "x": 745,
+      "y": 365
+     }
+    ]
+   }
+  ],
+  "remarks": "Page 92 de « LE CHEMIN DE FER MÉTROPOLITAIN MUNICIPAL DE PARIS ». Une seule rangée (profil partiel). Dans la station, le trait fin du rail est à y≈381. Déclivités lues dans le tableau de gauche à droite : 0 sur 75 m (station), pente 40 sur 142,80 m, palier 0 sur 58,10 m (sous le collecteur, cotes du rail 21.67 aux deux extrémités), rampe 40 sur 117,70 m (cote du rail 26.38 et cote du sol 33.00 à l'extrémité droite). Deux cotes intermédiaires du sol (vers x=535 et x=599) et les deux cotes entre parenthèses sur la ligne de nappe souterraine sont partiellement empâtées/illisibles."
+ },
+ "archiveorg_lechemindefermt00biengoog:396": {
+  "title": "Fig. 160. Station « Avenue de Villiers » et ouvrage spécial en tête. Profil en long.",
+  "line": "Ligne du Boulevard de Courcelles à Ménilmontant (Lignes n° 2 Nord et n° 3)",
+  "scales": null,
+  "strokes_legend": "Trait fin en haut : surface du sol. Deux ensembles de traits épais/hachurés superposés puis divergents : dessus de la voûte et dessous du radier (avec trait de rail) pour la Ligne N° 2 Nord (montant vers la droite) et la Ligne N° 3 (descendant vers la droite).",
+  "rows": [
+   {
+    "y_plan_comparison": 698,
+    "value_plan_comparison": null,
+    "stations": [
+     {
+      "display_name": "AV. DE VILLIERS",
+      "x_axis": 500,
+      "y_ground": 467,
+      "y_stroke_top": 494,
+      "y_stroke_bottom": 546,
+      "written_elevations": [],
+      "next_distance": null
+     },
+     {
+      "display_name": "PL. DE L'EUROPE",
+      "x_axis": 748,
+      "y_ground": 503,
+      "y_stroke_top": 520,
+      "y_stroke_bottom": 562,
+      "written_elevations": [],
+      "next_distance": null
+     }
+    ],
+    "other_datums": [
+     {
+      "display_name": "Ouvrage dit \"de Villiers\"",
+      "x": 440,
+      "y": 470
+     },
+     {
+      "display_name": "Pointe de la boucle du Parc Monceau",
+      "x": 348,
+      "y": 618
+     }
+    ]
+   }
+  ],
+  "remarks": "Page 343 d'un ouvrage imprimé présentant la Fig. 160 (une seule rangée). Aucune échelle n'est indiquée sur la figure. Les valeurs numériques du tableau inférieur (plan de comparaison, distance entre stations, ordonnées du rail, distances entre profils, paliers/pentes/rampes, alignements droits et courbes) sont trop petites et floues pour être lues de manière fiable sans deviner. À la station double « AV. DE VILLIERS », les lignes n° 2 Nord et n° 3 sont juxtaposées : y_trait_haut (494) correspond au dessus de la voûte de la station et y_trait_bas (546) au dessous du radier inférieur."
+ },
+ "archiveorg_lechemindefermt00biengoog:410": {
+  "title": null,
+  "line": null,
+  "scales": null,
+  "strokes_legend": null,
+  "rows": [
+   {
+    "y_plan_comparison": 663,
+    "value_plan_comparison": "10m",
+    "stations": [],
+    "other_datums": [
+     {
+      "display_name": "Côté du Boulevard de Courcelles",
+      "x": 147,
+      "y": 517
+     },
+     {
+      "display_name": "Avenue",
+      "x": 265,
+      "y": 312
+     },
+     {
+      "display_name": "la",
+      "x": 393,
+      "y": 308
+     },
+     {
+      "display_name": "République",
+      "x": 598,
+      "y": 298
+     },
+     {
+      "display_name": "Niveau",
+      "x": 247,
+      "y": 495
+     },
+     {
+      "display_name": "Côté de Ménilmontant",
+      "x": 862,
+      "y": 495
+     },
+     {
+      "display_name": "Plan de comparaison 10m",
+      "x": 211,
+      "y": 655
+     }
+    ]
+   }
+  ],
+  "remarks": "Planche numérisée pliée verticalement autour de x=335 (une partie centrale manque, coupant le nom « Avenue [de] la République » et la légende en bas à gauche « HERVIEU. — Métro » ; en bas à droite : « En face la page 354. »). Une seule rangée est présente, sans aucune station marquée par un cercle à moitié noir. Le trait du plan de comparaison (« Plan de comparaison 10m ») se situe vers y=660 à gauche du pli et y=665 à droite du pli. On distingue un trait fin supérieur (sol), deux traits épais hachurés (voûte et radier de l'ouvrage) et un niveau horizontal d'eau indiqué « Niveau » vers y=503-507. Les cotes chiffrées près de l'ouvrage et les indications de types/longueurs dans la ligne au-dessus du plan de comparaison sont trop petites ou floues pour être lues avec certitude."
+ }
+}

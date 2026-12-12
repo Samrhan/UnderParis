@@ -1,0 +1,1923 @@
+# Sources nouvelles déclarées par le documentaliste, lot « poles ». Consultation : 2026-12-12.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (lien mort) / bloque (3 échecs) / a-verifier (repéré, non téléchargé).
+# pages_utiles : repérage automatique de mots-clés par page (coupe, NGF, niv, prof, dim, esc, quai, rail, profil), pas une lecture.
+sources:
+- id: archiveorg_soyer_profil_geol_m1
+  title: 'Soyer : profil en long géologique de la ligne 1 prolongée (Porte de Vincennes - Fort de Vincennes)'
+  url: https://archive.org/download/biostor-222836/biostor-222836.pdf
+  format: PDF
+  license: Non vérifiée (archive.org, BioStor)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 8b84d232eb272bce26b086da41a72c22e17f10a4036f0ce1f72b1b8d0f5c23fc
+  access: ok
+  access_state: ok
+  file: data/raw/docs/archiveorg_soyer_profil_geol_m1/biostor-222836.pdf
+  perimeter: Métro ligne 1, Porte de Vincennes - Château de Vincennes
+  expected_contribution: profils en long
+  interest: 'R. Soyer, Bulletin du Muséum : profil en long géologique du prolongement de la ligne 1 (7 p.) ; coupes p.4, 6-7 avec cotes des couches
+    et du souterrain.'
+  pages: 7
+  text_extractable: 15974 caractères, 21 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.4,6-7 ; profil p.1 ; dim p.1-7 ; rail p.6'
+- id: clh_arret_projet_2009
+  title: Arrêt du projet, annexe au projet de délibération 2009 DU 113
+  url: https://cdn.paris.fr/paris/2020/02/26/1e311aceaa73f8d197c2b41adf48beb6.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2009'
+  sha256: 25061158730aa1a5641b25946dfac04c2a5b7226d186378afd9cc10072eb6544
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_arret_projet_2009/1e311aceaa73f8d197c2b41adf48beb6.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'Arrêt du projet (41 p., avril 2009) : description officielle par composante ; niveaux et escaliers p.23-41 une page sur deux (planches),
+    profondeurs p.8, 11, 37, quais p.11, 17, 21.'
+  pages: 41
+  text_extractable: 74569 caractères, 22 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : niv p.23,25,27,29,31,33,35,38,40-41 ; prof p.8,11,37 ; dim p.9,11,17,40 ; esc
+    p.9,11,15,17,19,21,25,29,33,35,38,40 ; quai p.11,17,21'
+- id: clh_cp_20080710_p2
+  title: 'Comité 10/07/2008, 2e partie : accès aux espaces souterrains et espaces de transport, calendrier'
+  url: https://cdn.paris.fr/paris/2020/02/26/f237a7d1dae87236cda7b734a6b1f2dd.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2008-07-10'
+  sha256: cbcea6fca834c10a9a0f978bff7ec21f629d7a728fb6a58d7a2325978d83922a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_cp_20080710_p2/f237a7d1dae87236cda7b734a6b1f2dd.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'Comité du 10/07/2008, 2e partie : accès aux espaces souterrains et espaces de transport, 15 diapos illustrées ; escaliers p.5-6.'
+  pages: 15
+  text_extractable: 3848 caractères, 91 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : esc p.5-6'
+- id: clh_diag_20051129_acces
+  title: 'Diagnostic 29/11/2005 : les accès aux espaces souterrains'
+  url: https://api-site-cdn.paris.fr/images/15470.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2005-11-29'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_diag_20051129_voirie
+  title: 'Diagnostic 29/11/2005 : la voirie souterraine'
+  url: https://api-site-cdn.paris.fr/images/15467.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2005-11-29'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_ep2009_rapport_integral
+  title: Rapport intégral de la commission d'enquête, enquêtes conjointes du projet des Halles (janvier 2010)
+  url: https://cdn.paris.fr/paris/2020/02/26/01ae960e6fa97888cd253b2a33ace0ea.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2010-01-08'
+  sha256: f4311e9938902943b233df5eca61366fd81965326e57707d845bc6113f289366
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_ep2009_rapport_integral/01ae960e6fa97888cd253b2a33ace0ea.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Rapport de la commission d''enquête (337 p., texte) des enquêtes conjointes du projet des Halles, 2009 : description du projet, voirie
+    souterraine, Canopée ; « coupe » p.191, 194, 333, 335 ; niveaux p.23-25, 174-175, 191-193 ; profondeurs p.94, 139, 142, 166, 192.'
+  pages: 337
+  text_extractable: 933502 caractères, 10 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.191,194,333,335 ; niv p.23-25,38,57,85,139,147,174-175,191-193,214,228,251,270,283,286,289,291,323
+    ; prof p.94,139,142,166,192,241,266,271-272,288,323 ; dim p.10,13,20,25-27,42,51-53,60,85,94-95,104,107,126,155-156,164-166,178-180,182,184,188-189,194,197-198,205-207,209,229-236,240-245,253-254,256,259,262,268,284,291,296,320,333-337
+    ; esc p.4,10,13,16,20-25,27,35,43,49,51,63,65,81,89-90,100-101,115,120-121,128-129,135-140,142-143,146-147,150,168,174-176,185,191,193,211,213,216,219-220,225-228,230-231,241-243,255,260,263,265,268-269,274,279,284-288,291,311-312,320-321,324,333,336
+    ; quai p.108-109,124,139,194,201,227 ; rail p.189,250,269'
+- id: clh_ep2010_exposition
+  title: Exposition de l'enquête publique 2010 sur le pôle RER Châtelet-Les Halles
+  url: https://cdn.paris.fr/paris/2020/02/26/22a1447a0d972c8f10632d04cfa00f50.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2010'
+  sha256: 17bb19150f5824f2305b3a854112ff711cfb028666a1e1df139568779ee3ea84
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_ep2010_exposition/22a1447a0d972c8f10632d04cfa00f50.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: '6 panneaux de l''exposition des enquêtes publiques 2009-2010 : coupe p.1, plan de la salle d''échanges (niveau -4) p.2, parcours surface
+    / -3 / -4 de l''accès Marguerite de Navarre p.3 (4 escaliers mécaniques, 2 escaliers, 2 ascenseurs), portes Berger et Rambuteau p.4. 4 ascenseurs
+    existants vers les quais conservés.'
+  pages: 6
+  text_extractable: 14939 caractères, 37 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.1 ; niv p.2-4,6 ; dim p.5 ; esc p.1-4 ; quai p.1-2,4,6'
+- id: clh_etude_2004_flux
+  title: 'Étude 2004 : présentation générale, flux et contraintes techniques urbaines'
+  url: https://cdn.paris.fr/paris/2020/02/26/eb570affe1c58431c64db6c60ff0e7c7.ai
+  format: PDF (extension .ai)
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2004'
+  sha256: 952b041d274a87cfa169932efee823c9c986e95eb53a54b482ee74f39e630b65
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_etude_2004_flux/eb570affe1c58431c64db6c60ff0e7c7.ai
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'Diagnostic 2004 « flux et contraintes techniques urbaines » (41 p., 159 images) : plans de flux par niveau, niveaux p.10-11, 21, 27,
+    31, quais p.14-15, 20.'
+  pages: 41
+  text_extractable: 71254 caractères, 159 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : niv p.10-11,21,27,31 ; prof p.4,7 ; esc p.9,11,21,23,25,27-28,30,33,41 ; quai
+    p.14-15,20'
+- id: clh_forum_20060406
+  title: Le nouveau forum - l'ancien forum, 6/04/2006
+  url: https://api-site-cdn.paris.fr/images/20909.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-04-06'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_gtt_20061121_cr
+  title: Compte rendu de la réunion du 21/11/2006
+  url: https://api-site-cdn.paris.fr/images/25850.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-11-21'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_gtt_20061219_cr
+  title: Compte rendu de la réunion du 19/12/2006
+  url: https://api-site-cdn.paris.fr/images/27532.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-12-19'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_gtt_20071004_cr
+  title: 'Compte rendu de la présentation de la Canopée aux associations, 22/10/2007 (identifiant trompeur : le lien avait été pris pour le compte
+    rendu du GTT du 4/10/2007)'
+  url: https://cdn.paris.fr/paris/2020/02/26/c928976449ea1165df9e99323c92473c.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-10-22'
+  sha256: 7db9fc9f839f7ac773a18f93dff1055502ac6d1abb73cfef0124061fe80d5e8d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_gtt_20071004_cr/c928976449ea1165df9e99323c92473c.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Le fichier servi est le compte rendu de la présentation de la Canopée du 22/10/2007 (32 p.), pas celui du GTT du 4/10 : hauteurs et
+    niveaux de la Canopée et des accès p.8-10, 13, 18-22.'
+  pages: 32
+  text_extractable: 118855 caractères, 1 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.8,10,13,20 ; niv p.8-10,18,22 ; prof p.5,9,16 ; dim p.3,6,8-14,17-24,27,29-30,32
+    ; esc p.9-10,13,18,21,25 ; rail p.9'
+- id: clh_gtt_20071004_p1
+  title: 'GTT 4/10/2007, diapos 1-2 : introduction'
+  url: https://cdn.paris.fr/paris/2020/02/26/eac3443489ab8cc525933d32f14b9444.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-10-04'
+  sha256: 21d830f4028803a5f91fa736615e4ab0478fb2c36f273563526239d216717801
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_gtt_20071004_p1/eac3443489ab8cc525933d32f14b9444.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'GTT du 4/10/2007 : 2 diapos d''introduction, sans contenu technique.'
+  pages: 2
+  text_extractable: 326 caractères, 5 images
+- id: clh_gtt_20071004_p2
+  title: 'GTT 4/10/2007, diapos 3-48 : rappel synthétique'
+  url: https://cdn.paris.fr/paris/2020/02/26/ea2cb48b962770e1ffb9efe772fd3b8e.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-10-04'
+  sha256: d6570271214dd21d80bcd84494c05c7435b81939081903bf36cd1c2485b556bd
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_gtt_20071004_p2/ea2cb48b962770e1ffb9efe772fd3b8e.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'GTT du 4/10/2007 (voirie et accès), rappel synthétique, 46 diapos : plans des accès, quais et escaliers cités p.2-3, 8-20, dimensions
+    p.8-15.'
+  pages: 46
+  text_extractable: 8669 caractères, 306 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : niv p.16 ; dim p.8-10,13,15 ; esc p.2-3,8-13,17-20,35,39-40,43 ; quai p.2-3,15-16'
+- id: clh_gtt_20071004_p3
+  title: 'GTT 4/10/2007, diapos 49-62 : nouveaux développements (1)'
+  url: https://cdn.paris.fr/paris/2020/02/26/87fb8eec72ea68e94eccd4a519391a7c.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-10-04'
+  sha256: 57576b76bf9edc9ea97a7736646406366ffde723f1fdb7dcca2eeefa46e1f351
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_gtt_20071004_p3/87fb8eec72ea68e94eccd4a519391a7c.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: coupes
+  interest: 'GTT du 4/10/2007, nouveaux développements (1) : une coupe p.14.'
+  pages: 14
+  text_extractable: 2510 caractères, 98 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.14 ; esc p.4-5'
+- id: clh_gtt_20071004_p4
+  title: 'GTT 4/10/2007, diapos 63-95 : nouveaux développements (2)'
+  url: https://cdn.paris.fr/paris/2020/02/26/365a620f4556e18175d4db724aa5fe53.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-10-04'
+  sha256: 6249628ff990f6dab2a6e1545c7063893f2f01bf5c1f0b351e207c538ff056de
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_gtt_20071004_p4/365a620f4556e18175d4db724aa5fe53.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'GTT du 4/10/2007, nouveaux développements (2) : 33 diapos très illustrées (plans de voirie souterraine et d''accès).'
+  pages: 33
+  text_extractable: 2148 caractères, 3402 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : esc p.1,24,28-30'
+- id: clh_gtt_20071004_p5
+  title: 'GTT 4/10/2007, diapos 96-124 : nouveaux développements (3)'
+  url: https://cdn.paris.fr/paris/2020/02/26/917c28beae5aaf5741726ff36539eb8d.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-10-04'
+  sha256: ba6857a313045266034a8ee229f9723e8daa2a6b0e418287636b98c71f4e6534
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_gtt_20071004_p5/917c28beae5aaf5741726ff36539eb8d.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'GTT du 4/10/2007, nouveaux développements (3) : 29 diapos, escaliers p.19 et 22.'
+  pages: 29
+  text_extractable: 1778 caractères, 110 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : esc p.19,22'
+- id: clh_gtt_20090907_cr
+  title: 'Compte rendu du GTT du 7/09/2009 : projet de réaménagement du pôle transport'
+  url: https://cdn.paris.fr/paris/2020/02/26/98363cda920d503c80e62d51d0106dd2.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2009-09-07'
+  sha256: 3edb2f67b85f7ebd27555ab87630b9626f2d2748f3de01d51db185a2d0717e9b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_gtt_20090907_cr/98363cda920d503c80e62d51d0106dd2.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Compte rendu littéral (30 p.) du GTT transport du 7/09/2009 où P. Berger décrit le projet : salle d''échanges de 45 m portée à 63
+    m, 3,5 m sous dalle et 3,1 m sous poutres, vestibule Marguerite de Navarre de 8 m x 13,5 m, pôle de 500 m. p.9-13, 16-18, 24. 11 faits extraits.
+    Complète le diaporama clh_3e0e déjà connu.'
+  pages: 30
+  text_extractable: 101994 caractères, 1 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.11,13-14,16 ; niv p.7,14-15 ; prof p.4,6-7,13,19 ; dim p.9-13,16,18,21,24,30
+    ; esc p.9,11,13-23,25,28 ; quai p.8-9,14,19,25 ; rail p.11-13,18,21-22,30'
+- id: clh_lv_20071108_p1
+  title: 'Liaisons verticales 8/11/2007, diapos 1-4 : introduction, accès Marguerite de Navarre (plan)'
+  url: https://cdn.paris.fr/paris/2020/02/26/1f50d64edfc17ec1e1a63a840c45b223.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-11-08'
+  sha256: 6ed7884c65ca7bc142f778fd5ee6ef283e41c986c09c04886444c6776ceb8630
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_lv_20071108_p1/1f50d64edfc17ec1e1a63a840c45b223.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'SEURA, GTT du 8/11/2007 sur les liaisons verticales. 4 diapos : introduction et plan de l''accès Marguerite de Navarre.'
+  pages: 4
+  text_extractable: 1203 caractères, 12 images
+- id: clh_lv_20071108_p2
+  title: 'Liaisons verticales 8/11/2007, diapos 5-22 : accès Marguerite de Navarre (suite)'
+  url: https://cdn.paris.fr/paris/2020/02/26/6a1b33de89d5a45e902ef3fe72e16d2b.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-11-08'
+  sha256: 08540dd710218bbabf061b465954d2fa3fe7c9faa9aeedd371c66adf6364e250
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_lv_20071108_p2/6a1b33de89d5a45e902ef3fe72e16d2b.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: coupes
+  interest: 'SEURA, liaisons verticales : accès Marguerite de Navarre, 18 diapos de plans par niveau et de variantes d''escaliers (images, à lire
+    au 200 dpi).'
+  pages: 18
+  text_extractable: 3827 caractères, 1881 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : niv p.10 ; esc p.3,5-7,9,12-13'
+- id: clh_lv_20071108_p3
+  title: 'Liaisons verticales 8/11/2007, diapos 23-35 : accès Rambuteau et Berger'
+  url: https://cdn.paris.fr/paris/2020/02/26/0d4f6031e2b4e48bd0188b43170f8549.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-11-08'
+  sha256: 4e60e2580c1028604cdd16bfa11747727dfe7ea3b5b17ac5389ca66dc896b79d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_lv_20071108_p3/0d4f6031e2b4e48bd0188b43170f8549.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: coupes
+  interest: 'SEURA, liaisons verticales : portes Rambuteau et Berger. Coupes existant et projet p.3-5 et 10-11 (« Porte Rambuteau - coupe - projet
+    »), plans par niveau p.6 et 12.'
+  pages: 13
+  text_extractable: 1859 caractères, 107 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.3-5,10-11 ; niv p.6,12 ; esc p.2,9'
+- id: clh_lv_20071108_p4
+  title: 'Liaisons verticales 8/11/2007, diapos 36-43 : accès Lescot (1)'
+  url: https://cdn.paris.fr/paris/2020/02/26/31646fa5a22a37f23f1b4051edf9dd16.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-11-08'
+  sha256: b0bfd41bad2a5bb7ab95696e89bcfb9d4b3eaa9b94ffda7a0e3e6993a6fdda01
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_lv_20071108_p4/31646fa5a22a37f23f1b4051edf9dd16.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: coupes
+  interest: 'SEURA, liaisons verticales : porte Lescot (1). Coupes p.5-6, plan p.7.'
+  pages: 8
+  text_extractable: 1300 caractères, 77 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.5-6 ; niv p.7 ; esc p.2-3'
+- id: clh_lv_20071108_p5
+  title: 'Liaisons verticales 8/11/2007, diapos 44-60 : accès Lescot (2)'
+  url: https://cdn.paris.fr/paris/2020/02/26/9b7c1f7fa5e1f3a7d5e38334cf021058.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-11-08'
+  sha256: d6da5646081e991d53296c37cbb772b219948bb38736a13d65d4b87da2b38175
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_lv_20071108_p5/9b7c1f7fa5e1f3a7d5e38334cf021058.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: coupes
+  interest: 'SEURA, liaisons verticales : porte Lescot (2). Coupes architecturales à l''échelle, existant et projet, p.2-3, 10-11, 14-15 : le «
+    tube », les volées d''escaliers mécaniques, la salle d''échanges et la salle des quais y sont légendées (vérifié sur la p.10). Pas de cote
+    lisible à 70 dpi ; mesure d''image possible après calage sur la trame de 16 m ou sur 17,5 m / 22,5 m.'
+  pages: 17
+  text_extractable: 2413 caractères, 189 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.2-3,10-11,14-15 ; niv p.5-7,11,15-16 ; esc p.1,9,11,13,15'
+- id: clh_lv_20071108_p6
+  title: 'Liaisons verticales 8/11/2007, diapos 61-77 : accès Lescot (3)'
+  url: https://cdn.paris.fr/paris/2020/02/26/a53ed2f75f2400dd78183e86c32d2b00.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-11-08'
+  sha256: 56fe35f8aeb96cc96c1b9111128b83da77ff47f2ebe7289797e16b3e9512d4d8
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_lv_20071108_p6/a53ed2f75f2400dd78183e86c32d2b00.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'SEURA, liaisons verticales : porte Lescot (3). Plans par niveau p.11-12, variantes.'
+  pages: 17
+  text_extractable: 2259 caractères, 31 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : niv p.11-12 ; esc p.3-4,12'
+- id: clh_parisfr_484e
+  title: cdn.paris.fr 484efdaf (à identifier)
+  url: https://cdn.paris.fr/paris/2020/02/26/484efdaf9e1aad58a5a526596aed14a3.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 451bf9407d751c450fbb97fe8b6129711cca0e66b2d4f255e4ad30a0c1144bf6
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_parisfr_484e/484efdaf9e1aad58a5a526596aed14a3.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Compte rendu (26 p., texte) du GTT « circulations verticales » de novembre 2007 : commente les diaporamas clh_lv_20071108_* ; niveaux,
+    escaliers, quais cités p.6-13 et 16-22.'
+  pages: 26
+  text_extractable: 91880 caractères, 1 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.11 ; niv p.6-13,16-17,20 ; prof p.3,8,15,24 ; dim p.3,5,8,15,17-19,26
+    ; esc p.6-13,15-22,25 ; quai p.8,10,16-17 ; rail p.8'
+- id: clh_patrimoine_2004_intro
+  title: 'Diagnostic patrimonial (2004) : sommaire, chronologie, substratum, schéma urbain d''ensemble'
+  url: https://cdn.paris.fr/paris/2020/02/26/029c81809cdfccf948e8625579ecfc4d.ai
+  format: PDF (extension .ai)
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: 2004-07
+  sha256: 1fcfb9472f5ddd0efb9fcdab11eec539359b980e08dc94c043c85974b7c14b8d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_patrimoine_2004_intro/029c81809cdfccf948e8625579ecfc4d.ai
+  perimeter: Châtelet-Les Halles
+  expected_contribution: coupes
+  interest: 'Diagnostic patrimonial 2004, introduction et « substratum » (24 p.) : chronologie de la construction, coupe p.13, profondeur et niveaux
+    p.12.'
+  pages: 24
+  text_extractable: 50846 caractères, 23 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.13 ; niv p.12 ; prof p.12 ; dim p.12-13 ; esc p.13 ; quai p.13 ; rail
+    p.20'
+- id: clh_patrimoine_2004_souterrain
+  title: 'Diagnostic patrimonial (2004) : le patrimoine bâti, les constructions souterraines'
+  url: https://cdn.paris.fr/paris/2020/02/26/415e3120601bceb901359b17c7db7476.ai
+  format: PDF (extension .ai)
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: 2004-07
+  sha256: 85524427bab3f5454b3a97c9f7bec90662e346608ae2f80655976a657a5961cb
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_patrimoine_2004_souterrain/415e3120601bceb901359b17c7db7476.ai
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Diagnostic patrimonial 2004, constructions souterraines (21 p.). p.1 : quais à 22,50 m, salle d''échanges à -17,50 m, 200 000 m³,
+    salle 250 x 70 m sous 2,90 m, quais 300 x 80 m sous 5 m, station M4 au niveau -2, trame 16 x 11,31 m. p.13 : niveaux de référence du nouveau
+    Forum 21,40 et 27,20 NGF. p.3, 8, 18-19 : coupes d''époque reproduites. 17 faits extraits.'
+  pages: 21
+  text_extractable: 44700 caractères, 24 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.3,8,18-19 ; niv p.1 ; prof p.1,13-14 ; dim p.1-2,12-14,18 ; esc p.7,10
+    ; quai p.1,3 ; rail p.8,11,15,18-19'
+- id: clh_polerer_coupe_acces
+  title: 'Site du projet pôle RER (RATP), cartothèque : Coupe des accès (26/03/2013)'
+  url: https://web.archive.org/web/20170222050048im_/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/sites/default/files/coupe-accecs-260313-01-01.jpg
+  format: JPEG
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: blocked
+  access_state: blocked
+  file: null
+  diagnostic: Connexion refusée par web.archive.org après une série de requêtes, trois essais ; à retenter plus tard.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_polerer_coupe_schematique_generale
+  title: 'Site du projet pôle RER (RATP), cartothèque : Coupe schématique générale simplifiée (26/03/2013)'
+  url: https://web.archive.org/web/20170222050048im_/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/sites/default/files/theme1-coupe-scheumatique-geuneurale_simplifieue-260313-01-01.jpg
+  format: JPEG
+  license: Non précisée (RATP, site de projet archivé)
+  republishable: non
+  date: '2026-12-12'
+  sha256: d820b3d2c8acab8b9c338cc3354f7239d1658a9cb70d4f420161d586e79be0fb
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_polerer_coupe_schematique_generale/theme1-coupe-scheumatique-geuneurale_simplifieue-260313-01-01.jpg
+  perimeter: Châtelet-Les Halles
+  expected_contribution: coupes
+  interest: 'Coupe schématique générale (1819 x 487 px) : cinq niveaux légendés (-1 à -3 Forum, -4 pôle d''échanges RER, -5 quais RER), quatre
+    portes, colonnes d''ascenseurs et volées d''escaliers mécaniques par niveau. Pas à l''échelle. 7 faits (2 légende, 5 observation).'
+- id: clh_polerer_coupe_schematique_mdn
+  title: 'Site du projet pôle RER (RATP), cartothèque : Coupe schématique Marguerite de Navarre simplifiée (26/03/2013)'
+  url: https://web.archive.org/web/20170222050048im_/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/sites/default/files/coupe_schematique_mdn_simplifieue-260313-01.jpg
+  format: JPEG
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: blocked
+  access_state: blocked
+  file: null
+  diagnostic: Connexion refusée par web.archive.org après une série de requêtes, trois essais ; à retenter plus tard.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_polerer_plan_salle_echanges_existant
+  title: 'Site du projet pôle RER (RATP), cartothèque : Plan de la salle d''échanges, existant (26/03/2013)'
+  url: https://web.archive.org/web/20170222050048im_/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/sites/default/files/plan-salle-dechanges-existant-260313-01-01.jpg
+  format: JPEG
+  license: Non précisée (RATP, site de projet archivé)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 1ba52a05f97b83601faa6e287d169b3785f2dd1b8dd3d2b18a19153fc23a8d8d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_polerer_plan_salle_echanges_existant/plan-salle-dechanges-existant-260313-01-01.jpg
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'Plan de la salle d''échanges, état existant (3325 x 3325 px) : le plus détaillé de la cartothèque du site de projet. À lire par un
+    lecteur dédié.'
+- id: clh_polerer_plan_salle_echanges_theme2
+  title: 'Site du projet pôle RER (RATP), cartothèque : Plan de la salle d''échanges simplifié, thème 2 (26/03/2013)'
+  url: https://web.archive.org/web/20170222050048im_/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/sites/default/files/plan-salle-echanges-simplifiee-theme2-260313-01-01-01.jpg
+  format: JPEG
+  license: Non précisée (RATP, site de projet archivé)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 95be0ff86f4d1d9b3928b192770cc4e011c4a7b28b727a858d08f23330bcaf36
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_polerer_plan_salle_echanges_theme2/plan-salle-echanges-simplifiee-theme2-260313-01-01-01.jpg
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: Plan simplifié de la salle d'échanges, thème 2 (945 px).
+- id: clh_polerer_plan_salle_echanges_theme5
+  title: 'Site du projet pôle RER (RATP), cartothèque : Plan de la salle d''échanges simplifié, thème 5 (26/03/2013)'
+  url: https://web.archive.org/web/20170222050048im_/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/sites/default/files/plan-salle-echanges-simplifiee-theme5-260313-01-01-01-01.jpg
+  format: JPEG
+  license: Non précisée (RATP, site de projet archivé)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 82b96a0b607755e454128da4af32a11780b4bbdd0ee70bb110f0399c1a98896f
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_polerer_plan_salle_echanges_theme5/plan-salle-echanges-simplifiee-theme5-260313-01-01-01-01.jpg
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: Plan simplifié de la salle d'échanges, thème 5 (945 px).
+- id: clh_polerer_plan_transport_simplifie
+  title: 'Site du projet pôle RER (RATP), cartothèque : Plan transport simplifié (26/03/2013)'
+  url: https://web.archive.org/web/20170222050048im_/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/sites/default/files/plan-transport-simplifieu-260313-01-01.jpg
+  format: JPEG
+  license: Non précisée (RATP, site de projet archivé)
+  republishable: non
+  date: '2026-12-12'
+  sha256: f363ed69f57cfe7b0ac1e6fadb176dd409e8c07c3a2be4408dddf07853d7017f
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_polerer_plan_transport_simplifie/plan-transport-simplifieu-260313-01-01.jpg
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: Plan transport simplifié du pôle (945 px).
+- id: clh_ratp_20061121
+  title: Diaporama RATP sur le pôle de transport, 21/11/2006
+  url: https://api-site-cdn.paris.fr/images/25849.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-11-21'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_ratp_20061219
+  title: Diaporama RATP du 19/12/2006
+  url: https://api-site-cdn.paris.fr/images/27529.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-12-19'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_reunion_20110118_cr
+  title: Compte rendu de la réunion publique du 18/01/2011 (pôle transport, charte chantier)
+  url: https://cdn.paris.fr/paris/2020/02/26/95225039ac0af8adb51c04c1c8ed8096.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2011-01-18'
+  sha256: 7508b10068f1242510256226ad83f91e730f9a43fe7bd952dbdaaed3b0315228
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_reunion_20110118_cr/95225039ac0af8adb51c04c1c8ed8096.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Compte rendu (25 p.) de la réunion publique du 18/01/2011 : commente la présentation clh_8e95 déjà extraite ; dimensions p.3-7, coupe
+    commentée p.5, quais p.4, 6-7.'
+  pages: 25
+  text_extractable: 103056 caractères, 2 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.5 ; niv p.4-5,7,12 ; dim p.3-7 ; esc p.4-7,9,11-12,22-23 ; quai p.4,6-7
+    ; rail p.6,12'
+- id: clh_seura_20061219_p1
+  title: 'SEURA 19/12/2006, diapos 1-14 : introduction, accès Lescot'
+  url: https://api-site-cdn.paris.fr/images/26050.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-12-19'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_seura_20061219_p2
+  title: 'SEURA 19/12/2006, diapos 15-30 : accès Berger'
+  url: https://api-site-cdn.paris.fr/images/26051.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-12-19'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_seura_20061219_p3
+  title: 'SEURA 19/12/2006, diapos 31-38 : accès Rambuteau'
+  url: https://api-site-cdn.paris.fr/images/26052.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-12-19'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_seura_20061219_p4
+  title: 'SEURA 19/12/2006, diapos 39-43 : accès Marguerite de Navarre'
+  url: https://api-site-cdn.paris.fr/images/26053.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-12-19'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_seura_20061219_p5
+  title: 'SEURA 19/12/2006, diapos 44-48 : accès Marguerite de Navarre, système (1)'
+  url: https://api-site-cdn.paris.fr/images/26054.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-12-19'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_seura_20061219_p6
+  title: 'SEURA 19/12/2006, diapos 49-56 : accès Marguerite de Navarre, système W'
+  url: https://api-site-cdn.paris.fr/images/26055.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-12-19'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_stif_20061121
+  title: 'Diaporama STIF : objectifs pour le pôle d''échanges, 21/11/2006'
+  url: https://api-site-cdn.paris.fr/images/25834.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-11-21'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_voirie_20060607
+  title: Voirie souterraine, 7/06/2006
+  url: https://api-site-cdn.paris.fr/images/20882.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-06-07'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_voirie_20060607_modif
+  title: Modification de la voirie souterraine, 7/06/2006
+  url: https://api-site-cdn.paris.fr/images/20883.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-06-07'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_voirie_20070607
+  title: La voirie souterraine, 7/06/2007
+  url: https://api-site-cdn.paris.fr/images/32743.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2007-06-07'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: clh_voirie_20100622
+  title: 'Réunion publique 22/06/2010 : chantier 2011 et réaménagement de la voirie souterraine'
+  url: https://cdn.paris.fr/paris/2020/02/26/d0c10e21e88bdfd13574b4cd2f48239b.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2010-06-22'
+  sha256: a8b0516ee42409e263265f929b708af096d9020ee0012c009f6056bf909ff65c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/clh_voirie_20100622/d0c10e21e88bdfd13574b4cd2f48239b.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: 'Réunion publique du 22/06/2010 : chantier 2011 et réaménagement de la voirie souterraine (35 diapos, plans) ; dimensions p.29, 31-32.'
+  pages: 35
+  text_extractable: 7895 caractères, 182 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : dim p.29,31-32'
+- id: clh_voiries_20060406
+  title: Les voiries souterraines, 6/04/2006
+  url: https://api-site-cdn.paris.fr/images/20908.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF / RATP)
+  republishable: non
+  date: '2026-12-12'
+  date_document: '2006-04-06'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  diagnostic: Hôte api-site-cdn.paris.fr injoignable (lien mort de la page d'archive paris.fr) ; aucun autre emplacement cherché.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: commons_clh_track_map
+  title: Plan des voies du RER à Châtelet - Les Halles (Commons, Matsukaze)
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a5/Gare_de_Chatelet_Les_Halles_track_map.svg
+  format: SVG
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: blocked
+  access_state: blocked
+  file: null
+  diagnostic: HTTP 429 de upload.wikimedia.org à trois reprises avec l'agent générique du projet ; pas d'autre agent essayé.
+  perimeter: à préciser
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: commons_complexe_souterrain_chatelet
+  title: Plan du complexe souterrain Métro/RER de Châtelet (Commons, 2007)
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f2/Complexe_souterrain_Ch%C3%A2telet.svg
+  format: SVG
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: blocked
+  access_state: blocked
+  file: null
+  diagnostic: HTTP 429 de upload.wikimedia.org à trois reprises avec l'agent générique du projet ; pas d'autre agent essayé.
+  perimeter: à préciser
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: enpc_2017_journee_pedagogique
+  title: ENPC 11/12/2017 journée pédagogique
+  url: https://educnet-rec.enpc.fr/pluginfile.php/50400/mod_resource/content/1/ENPC%202017-12-11%20Journ%C3%A9e%20p%C3%A9dagogique.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'robots.txt inaccessible (erreur ConnectTimeout) : hôte considéré fermé'
+  perimeter: à préciser
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: hal_craup_3334_rer_a
+  title: Labrunye et Lescure (2020), tronçon central du RER A (Cahiers de la recherche architecturale)
+  url: https://halshs.archives-ouvertes.fr/halshs-02557524v1/file/craup-3334.pdf
+  format: PDF
+  license: Non vérifiée (HAL, article de revue)
+  republishable: non
+  date: '2026-12-12'
+  sha256: b6195982892de5cf8ae1f30fbf2b427545cfb7bd83856c2e3e4edb7a8603bd91
+  access: ok
+  access_state: ok
+  file: data/raw/docs/hal_craup_3334_rer_a/craup-3334.pdf
+  perimeter: Nation (RER A) ; tronçon central du RER A
+  expected_contribution: coupes
+  interest: 'Labrunye et Lescure, « La station Nation du RER A. Un patrimoine souterrain » (27 p.) : 26 m de dénivelé rue - quais (p.11), quais
+    de 11 m et 7 m, voûte de 5 600 m² (p.17), quais de 225 m (p.5), coupes reproduites p.6 et 16. 4 faits.'
+  pages: 27
+  text_extractable: 60356 caractères, 23 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.6,16 ; prof p.6,9 ; dim p.5,11,16-17,20 ; esc p.6,11 ; quai p.5,7-8,10-19,22
+    ; rail p.6-7,10-12,15,17,19,22,26'
+- id: hds_m14_mso_depliant_2015
+  title: 'RATP : dépliant ligne 14 Mairie de Saint-Ouen 2015'
+  url: https://www.hauts-de-seine.fr/fileadmin/user_upload/Mon_departement/02_Les_grands_projets/02.3_Transports/26312_RATP_depliant_L14_MSO_2015_HD.PDF
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 6b4fee2642e98f643b31806a663e4a3fc19d86f991d7ff1a7e15c716ae970005
+  access: ok
+  access_state: ok
+  file: data/raw/docs/hds_m14_mso_depliant_2015/26312_RATP_depliant_L14_MSO_2015_HD.PDF
+  perimeter: Métro ligne 14 nord
+  expected_contribution: texte
+  interest: 'Dépliant RATP 2015 (2 p.) : schéma général, sans cote.'
+  pages: 2
+  text_extractable: 5756 caractères, 4 images
+- id: igedd_ae_008037
+  title: Avis Ae 008037-01
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/008037-01_avis-delibere_ae_cle192552.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: acc3fd5346e9f0e027da6e87456bfaa7c3089d526ee072ee5ce83e29736d8ec1
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_008037/008037-01_avis-delibere_ae.pdf
+  perimeter: Métro ligne 14, Saint-Lazare - Mairie de Saint-Ouen
+  expected_contribution: texte
+  interest: 'Avis Ae du 23/11/2011 (16 p.) sur le prolongement nord de la ligne 14 : profondeur p.12, dimensions p.5-6, 13.'
+  pages: 16
+  text_extractable: 35292 caractères, 63 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : prof p.12 ; dim p.5-6,13 ; esc p.16 ; quai p.8'
+- id: igedd_ae_008881
+  title: Avis Ae 008881-01
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/008881-01_avis-delibere_ae_cle12f781.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 98bf0c907ca5f238e5c24bfc6ca5dda57e0ff0e1e14f1b841c6e7da7f80ec397
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_008881/008881-01_avis-delibere_ae.pdf
+  perimeter: Métro ligne 11, Châtelet - Rosny-Bois-Perrier
+  expected_contribution: texte
+  interest: 'Avis Ae du 15/05/2013 (13 p.) : nappes en NGF p.9, profondeurs p.3, 6, 9-10 ; aménagement des stations existantes dont Châtelet.'
+  pages: 13
+  text_extractable: 45796 caractères, 4 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : NGF p.9 ; prof p.3,6,9-10 ; dim p.3-4,9,12 ; esc p.4'
+- id: igedd_ae_009322
+  title: Avis Ae 009322-01
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/009322-01_avis-delibere_ae_cle1befbe.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: b0b7dd85922bf9ed5748070bb3e7107b574ea4005c82d2b732b4272a5c6b81fd
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_009322/009322-01_avis-delibere_ae.pdf
+  perimeter: Métro ligne 14, Saint-Lazare - Mairie de Saint-Ouen
+  expected_contribution: texte
+  interest: 'Avis Ae actualisé du 11/12/2013 (17 p.) : cotes NGF de crue p.15 (29,90 m NGF), profondeurs p.10, 15.'
+  pages: 17
+  text_extractable: 51707 caractères, 6 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : NGF p.15 ; prof p.10,15 ; dim p.14-15'
+- id: igedd_ae_clh_2011
+  title: 'Avis Ae n°2011-83 (8/02/2012) : radiers drainants de Châtelet-les-Halles (RATP, loi sur l''eau)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/008100-01_avis-delibere_ae_cle12f912.pdf
+  format: PDF
+  license: Non précisée (document public) ; avis de l'Autorité environnementale
+  republishable: non
+  date: '2026-12-12'
+  sha256: e3be93fb48d7b7b88db1572b62e119785eee60dab546a48156dec91c0de9a6de
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_clh_2011/008100-01_avis-delibere_ae.pdf
+  perimeter: Châtelet-Les Halles
+  expected_contribution: coupes cotées
+  interest: 'p.4 : surface à +35 NGF, salle des quais RER à +12,50 NGF, six niveaux 0 à -5, emprise 81 600 m², paroi moulée périphérique, radiers
+    drainants, 13 stations de relevage. p.3 et 7 : décaissement de 70 cm, 5 400 m² de radiers, accès Marguerite de Navarre au niveau -4. p.5-6
+    : deux pages de figures (images, non lues). 6 faits extraits.'
+  pages: 9
+  text_extractable: 16067 caractères, 19 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : NGF p.4 ; niv p.7 ; prof p.3,8 ; dim p.7 ; quai p.4 ; rail p.1-9'
+- id: igedd_ae_eole_defense_2015
+  title: Avis Ae 2015 Eole loi sur l'eau et gare de La Défense
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/150527_-_Eole_-_loi_sur_l_eau_et_gare_de_La_Defense_75-92_-_delibere_cle5f396c.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: c008208e1663cccb2ec0d0a41ac101fc70ba32d0bd4feb7843552de7181b860d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_eole_defense_2015/150527_eole_loi_sur_l_eau_gare_la_defense.pdf
+  perimeter: La Défense ; Eole ouest
+  expected_contribution: texte
+  interest: 'Avis Ae du 27/05/2015 (28 p.) : gare Eole sous le CNIT à 36 m sous le parvis (p.11), nappe rabattue à 20 m NGF juste sous le radier
+    (p.16), nappe 26 puis 13,5 m NGF à Porte Maillot (p.19), figures de coupe p.8, 10-11. 2 faits.'
+  pages: 28
+  text_extractable: 106605 caractères, 10 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : NGF p.16,19 ; coupe p.8,10-11 ; niv p.21 ; prof p.4,10-12,14-16,23-24,27 ; dim
+    p.10-11,14,16,18-19 ; quai p.7,10-11 ; rail p.4,8,10-11,16,18,20'
+- id: igedd_ae_m11_2016
+  title: Avis Ae 2016 prolongement ligne 11
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/160406_-_Prolongement_metro_ligne_11_75-93_-_delibere_cle06d4c5.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: d7d43ce1769a6bc7a2b0da24a7741fbf5bdd2b3e20c8bed2c2c6ddbad05db47a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_m11_2016/160406_prolongement_metro_ligne_11.pdf
+  perimeter: Métro ligne 11, prolongement à Rosny
+  expected_contribution: texte
+  interest: 'Avis Ae du 6/04/2016 (25 p., 78 images) : profondeurs p.10, 13-15, 18, figures.'
+  pages: 25
+  text_extractable: 75602 caractères, 78 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : prof p.10,13-15,18 ; dim p.3,5,13-14 ; esc p.5,16 ; quai p.5'
+- id: igedd_ae_m12_2014
+  title: 'Avis Ae 25/06/2014 : ligne 12 Aubervilliers'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/140625_Metro_ligne_12_Aubervilliers_93_-_avis_delibere_cle5af4d3.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: d1ae1522d2abc01a6147f9328de63ee346ce100eedb305a5243dfc7c87924bff
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_m12_2014/140625_metro_ligne_12_aubervilliers.pdf
+  perimeter: Métro ligne 12, Front Populaire - Mairie d'Aubervilliers
+  expected_contribution: texte
+  interest: 'Avis Ae du 25/06/2014 (16 p.) : parois moulées à 30 et 50 m, bouchon injecté (p.7), isopièzes 30-32 m NGF (p.15).'
+  pages: 16
+  text_extractable: 46301 caractères, 6 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : NGF p.15 ; prof p.7,11-13 ; dim p.7,11-12,14-15 ; rail p.7'
+- id: igedd_ae_m14_clichy_2014
+  title: Avis Ae 2014 station Clichy Saint-Ouen RER ligne 14
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/141008_StationClichy_Saint-Ouen_RER_-_ligne_14_-_delibere_cle29d592.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 9760f590660fb3b322e523c0b235cd75fb98c13ba3ee48f5afed1074eafe374c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_m14_clichy_2014/141008_station_clichy_saint_ouen.pdf
+  perimeter: Métro ligne 14, station Saint-Ouen (Clichy - Saint-Ouen RER)
+  expected_contribution: texte
+  interest: 'Avis Ae du 8/10/2014 (7 p.) : profondeur et quais p.5.'
+  pages: 7
+  text_extractable: 23022 caractères, 3 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : prof p.5 ; dim p.6 ; quai p.5'
+- id: igedd_ae_m14_mso_2014
+  title: Avis Ae 2014 station Mairie de Saint-Ouen ligne 14
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/140423_station_Mairie_de_St_Ouen_-_ligne_14_-_delibere_cle551d83.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 7acfd455ad77fc3ea7cce605faed3f442e659f77dec953358f11ecb1226ccdfe
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_m14_mso_2014/140423_station_mairie_de_st_ouen.pdf
+  perimeter: Métro ligne 14, station Mairie de Saint-Ouen
+  expected_contribution: texte
+  interest: 'Avis Ae du 23/04/2014 (6 p.) : quais p.5.'
+  pages: 6
+  text_extractable: 18814 caractères, 3 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : quai p.5'
+- id: igedd_ae_m14sud_2015
+  title: Avis Ae 2015 ligne 14 sud
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/150225_Ligne_14_sud_-_grand_Paris_75-94_-_delibere_cle7187a7.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: bafc25c189c261f5701627c40c88b9eb7e57c52529584f62082a1c8723a40047
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_m14sud_2015/150225_ligne_14_sud.pdf
+  perimeter: Métro ligne 14 sud, Olympiades - Orly
+  expected_contribution: texte
+  interest: 'Avis Ae du 25/02/2015 (38 p.) : profondeurs p.21, 25, dimensions p.16, 19-21, 25-26.'
+  pages: 38
+  text_extractable: 153889 caractères, 12 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : prof p.21,25 ; dim p.16,19-21,25-26,30,35 ; quai p.13 ; rail p.25,34'
+- id: igedd_ae_m4_2011
+  title: 'Avis Ae : prolongement ligne 4 Montrouge - Bagneux'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/007971-01_avis-delibere_ae_cle126e8a.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: af55bf580031799fee662db776900a1a0b7b3cc9956eb76d6f14e7d03f8a87a8
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_m4_2011/007971-01_avis-delibere_ae.pdf
+  perimeter: Métro ligne 4, Montrouge - Bagneux
+  expected_contribution: texte
+  interest: 'Avis Ae du 23/11/2011 (10 p.) : profondeur p.3-4.'
+  pages: 10
+  text_extractable: 19200 caractères, 38 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : prof p.3-4 ; dim p.3-4,6 ; quai p.6 ; rail p.3,8'
+- id: infogouv_m11_rapport_ce
+  title: Rapport de la commission d'enquête, prolongement ligne 11
+  url: https://info.gouv.fr/upload/media/organization/0001/01/sites_default_files_contenu_piece-jointe_2021_04_rapport_ce_ligne_11.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 1162e580ebc3c30e34722a46242ba613bdadb554336e6ddca861e9d412a1f6ae
+  access: ok
+  access_state: ok
+  file: data/raw/docs/infogouv_m11_rapport_ce/rapport_ce_ligne_11.pdf
+  perimeter: Métro ligne 11, prolongement à Rosny
+  expected_contribution: texte
+  interest: 'Rapport de la commission d''enquête (53 p.) : profondeurs p.3, 7-9, 13, 18, 24, 27.'
+  pages: 53
+  text_extractable: 136406 caractères, 12 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : niv p.24 ; prof p.3,7-9,13,18,24,27,47,49 ; dim p.5-6,12-13,20,22,39,41,43,46
+    ; quai p.24'
+- id: jonroma_rgcf_1935_m11
+  title: 'RGCF mai 1935, Fauconnier : l''équipement de la ligne 11 (Châtelet - Porte des Lilas)'
+  url: https://jonroma.net/media/signaling/articles/rgcf/Revue%20ge%CC%81ne%CC%81rale%20des%20chemins%20de%20fer.%20Chemin%20de%20fer%20me%CC%81tropolitain%20de%20Paris.%20L%27e%CC%81quipement%20de%20la%20ligne%20n%C2%B0%2011%20de%20la%20Place%20du%20Cha%CC%82telet%20a%CC%80%20la%20Porte%20des%20Lilas.%20FAUCONNIER.%201935-05.pdf
+  format: PDF
+  license: Inconnue (revue de 1935, numérisation tierce)
+  republishable: non
+  date: '2026-12-12'
+  sha256: ba1dcb7e3503f417267b1d65890f2be639962173ec912b7646d83f75bd504a87
+  access: ok
+  access_state: ok
+  file: data/raw/docs/jonroma_rgcf_1935_m11/rgcf_1935-05_ligne11.pdf
+  perimeter: Métro ligne 11 (Châtelet - Porte des Lilas), dont Châtelet
+  expected_contribution: profils en long
+  interest: 'Revue générale des chemins de fer, mai 1935 (28 p., scan océrisé) : description de la ligne 11 à l''ouverture. Profil en long, fig.
+    2 p.4-5 ; rail à 24 m sous le sol à Pyrénées ; coupe d''accès fig. 7 p.11-12 ; escaliers mécaniques de 13 à 22,45 m d''élévation p.13-18 ;
+    stations p.7, 11, 20-22. 2 faits. Hébergé par un site personnel ; numérisation BnF d''après les métadonnées.'
+  pages: 28
+  text_extractable: 61316 caractères, 34 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.12 ; profil p.4 ; prof p.5,7,9,11,13,18 ; dim p.4-5,7,9,11,13,16,18,27
+    ; esc p.11,13-18 ; quai p.7,11,20-22,25 ; rail p.5,7,13-14'
+- id: jonroma_rgcf_1938_sceaux
+  title: 'RGCF juin 1938, Devillers : rattachement de la ligne de Sceaux au métropolitain'
+  url: https://jonroma.net/media/signaling/articles/rgcf/Revue%20ge%CC%81ne%CC%81rale%20des%20chemins%20de%20fer.%20Le%20rattachemente%20de%20la%20ligne%20de%20Sceaux%20au%20chemin%20de%20fer%20me%CC%81tropolitain%20de%20Paris.%20DEVILLERS.%201938-06.pdf
+  format: PDF
+  license: Inconnue (revue de 1938, numérisation tierce)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 294855a4c63bdde0728f960a28a0142ce7d23c8398e5cdbeefddf039e9055865
+  access: ok
+  access_state: ok
+  file: data/raw/docs/jonroma_rgcf_1938_sceaux/rgcf_1938-06_ligne_de_sceaux.pdf
+  perimeter: RER B sud (ligne de Sceaux), Luxembourg - Denfert
+  expected_contribution: profils en long
+  interest: 'Revue générale des chemins de fer, juin 1938 (10 p.) : rattachement de la ligne de Sceaux au métropolitain ; « profil en long » p.5,
+    dimensions p.3, 5-6, 9.'
+  pages: 10
+  text_extractable: 19767 caractères, 16 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : profil p.5 ; dim p.3,5-6,9 ; quai p.5 ; rail p.8'
+- id: mrae_gdn_2019
+  title: 'Avis MRAe 4/09/2019 : transformation et extension de la gare du Nord'
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/190904_mrae_avis_sur_projet_transformation_et_extension_gare_du_nord_paris_10_.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 33ed285cb6d7aed4c979d6fadff988d9a85eb28ae6788a23c67f799448281b80
+  access: ok
+  access_state: ok
+  file: data/raw/docs/mrae_gdn_2019/190904_mrae_avis_gare_du_nord.pdf
+  perimeter: Gare du Nord
+  expected_contribution: texte
+  interest: 'Avis MRAe du 4/09/2019 (16 p.) sur la transformation de la gare du Nord : niveaux p.9, quais p.7, 11, 14.'
+  pages: 16
+  text_extractable: 53506 caractères, 96 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : niv p.9 ; prof p.1,11,16 ; esc p.10,14 ; quai p.7,11,14 ; rail p.6-7'
+- id: mrae_gdn_2021
+  title: 'Avis MRAe 15/07/2021 : projet modifié gare du Nord'
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/2021-07-15_avis_projet_modifie_gare_du_nord_final.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 5f15ded0d0f9c5de8c03ed433e4ab3c592d882c0aa8419e505a0458e08df196d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/mrae_gdn_2021/2021-07-15_avis_projet_modifie_gare_du_nord.pdf
+  perimeter: Gare du Nord
+  expected_contribution: texte
+  interest: 'Avis MRAe du 15/07/2021 (20 p.) sur le projet modifié : dimensions p.10, 17, quais p.6, 10, 12, 18-19.'
+  pages: 20
+  text_extractable: 68987 caractères, 160 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : prof p.5,10,12-13,19 ; dim p.10,17 ; esc p.6-7,10,12,18 ; quai p.2,6,10,12,18-19
+    ; rail p.7-8'
+- id: pantin_eole_brochure
+  title: 'Pantin, parcours d''architecture : Eole'
+  url: https://pantin.fr/fileadmin/Brochures_Parcours_d_architecture/eole.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'robots.txt inaccessible (403) : hôte considéré fermé'
+  perimeter: à préciser
+  expected_contribution: texte
+  interest: 'Non obtenu : contenu attendu d''après le titre seulement (diaporamas SEURA et RATP de 2005-2007 sur les accès, les liaisons verticales
+    et la voirie souterraine ; coupes et plans de la cartothèque ; plans Commons).'
+- id: pref_idf_eole_dp_tunnelier
+  title: 'Eole : dossier de presse tunnelier'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/content/download/52324/346245/file/EOLE_DOSSIER-DE-PRESSE_TUNNELIER.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 1b54e51473e2a2c1a41d6dbc13d6d6c3ac1860027888d0d28971d14caac8728c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pref_idf_eole_dp_tunnelier/EOLE_DOSSIER-DE-PRESSE_TUNNELIER.pdf
+  perimeter: 'Eole ouest : Haussmann-Saint-Lazare, Porte Maillot, La Défense'
+  expected_contribution: coupes
+  interest: 'Dossier de presse du tunnelier (24 p., 2018) : gare Porte Maillot à 35 m (p.10), gare CNIT à plus de 30 m (p.11), tunnel à 30-40 m,
+    diamètre 11,05 m, liste des 10 puits (p.13), figures de coupe p.4, 15-16. 4 faits.'
+  pages: 24
+  text_extractable: 44275 caractères, 21 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.4,15-16 ; prof p.4,10-11,13-15 ; dim p.4,10-16,20,22 ; esc p.5 ; quai
+    p.5,11-13'
+- id: pref_idf_gdn_rapport_ep
+  title: 'Gare du Nord 2024 : rapport de la commission d''enquête'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/ile-de-france/irecontenu/telechargement/67500/441496/file/1-Rapport Gare duNord.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 2777220bd810ce57b7a6aaa2d4bf5415c32dd3deb6b0cb3108890adb4568a0ba
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pref_idf_gdn_rapport_ep/1-Rapport_Gare_du_Nord.pdf
+  perimeter: Gare du Nord
+  expected_contribution: texte
+  interest: 'Rapport de la commission d''enquête « Gare du Nord 2024 » (241 p., 2020) : niveaux S01 à S03 (quais RER au S03), coupes citées p.5,
+    10, 23, 52, 85-92, 114, 163, 192-193 ; niveaux p.73, 81, 85, 100, 186.'
+  pages: 241
+  text_extractable: 561733 caractères, 22895 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.5,10,23,52,85,87,92,114,163,192-193,202,225,227,232 ; niv p.73,81,85,100,186
+    ; prof p.6,28-29,33,36,39,81,85,131,160,207 ; dim p.36,39,52,55-56,59-60,70,72,96,109,111,119,121,142,149-150,152,180,190,230,233 ; esc p.31,36,44,46,49-52,55,58,68,70-73,81,84,87,92,96,152,154,162,166,168-169,178-179,200,213,240
+    ; quai p.6,32,34,43-46,48-49,65,69,71-73,78,81-85,92-93,96,98,107,116,137-138,149-150,153-154,157,161-162,168,170,172,176,178-179,200,202,213,217,220,222-223,232
+    ; rail p.8,93-94,118,175,179,230'
+- id: pref_idf_m11_dp_2016
+  title: 'Prolongement ligne 11 : dossier de presse 12/12/2016'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/ile-de-france/irecontenu/telechargement/28577/196225/file/12-12-2016 - L11_DP_.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 2afbe659e9ed21bf280dd22fd564465ffb81ebfba62b1fe79cf73f3f4622110b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pref_idf_m11_dp_2016/12-12-2016_L11_DP.pdf
+  perimeter: Métro ligne 11, prolongement à Rosny
+  expected_contribution: coupes
+  interest: 'Dossier de presse du 12/12/2016 (12 p.) : coupe p.10, profondeur p.9.'
+  pages: 12
+  text_extractable: 28356 caractères, 14 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : coupe p.10 ; prof p.9 ; dim p.3,9-10 ; esc p.2,7-8,12 ; quai p.2,7 ; rail p.10'
+- id: pref_idf_m14sud_ep_t2
+  title: Ligne 14 sud, rapport d'enquête publique 2015, tome 2
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/ile-de-france/irecontenu/telechargement/14091/97994/file/151030 M14 - T2 L'enquête
+    et son déroulement vf.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 751649aecadd162d8ed95ee3e45d0b167d74b621c6a850520f612b40d6e6a328
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pref_idf_m14sud_ep_t2/151030_M14_T2.pdf
+  perimeter: Métro ligne 14 sud, Olympiades - Orly
+  expected_contribution: texte
+  interest: 'Rapport d''enquête publique 2015, tome 2 (178 p.) : synthèse du dossier et observations ; profondeurs p.17, 36-37, 41, 87, 91, 116-126,
+    quais p.18, 73, 79, 120-121.'
+  pages: 178
+  text_extractable: 510777 caractères, 17 images
+  useful_pages: 'mots-clés repérés automatiquement (non relus) : prof p.17,36-37,41,87,91,107,116,118-119,122,124,126,133,147,152,155-156,161,165,168,173-174
+    ; dim p.18,21,25-30,34-49,51,53-96,105-107,112,116,118-119,124,126,133,152,165,173 ; esc p.25,62,67,85-87,93-95,113,119,141 ; quai p.18,73,79,106,120-121,126,132-133,135-136,141-142
+    ; rail p.94,147,155'
+- id: web_archive_polerer_1977_100
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : 1977-100'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/1977-100
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 70725da70be91c362aa6db2a72a0ca3d38a9bf218d8f86392d7951f824adda6e
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_1977_100/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_accessibilite_55
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : accessibilite-55'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/accessibilite-55
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: bb0dd5326b61442868b81f3d62afe58f31525b5115c422d862e2512c5618aa58
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_accessibilite_55/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_accueil
+  title: 'Site du projet pôle RER Châtelet-Les Halles (RATP), archive 2017 : accueil'
+  url: https://web.archive.org/web/2017/http://www.xn--plerer-chteletleshalles-q6b55b.fr/
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 11ec9a9475d17e1e3d4bb4de9d811912dd217adc7caf0c5917aa3b7b7989e043
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_accueil/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_fonctionnement_108
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : fonctionnement-108'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/fonctionnement-108
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 9658685aa34ec0ec3512bded6f9b016fea3d4f696ee38d3dac6344a1aa8e893e
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_fonctionnement_108/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_la_documentation_bibliotheque
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : la-documentation/bibliotheque'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/la-documentation/bibliotheque
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 43c264d1581b6b7d10e15e2c30d8b595b24ba5a3977b93d0ccdc80c513c607f8
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_la_documentation_bibliotheque/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_la_documentation_carthotheque
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : la-documentation/carthotheque'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/la-documentation/carthotheque
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 6e43e830efd8856925a66991e05b8f2753c69984c04f9d2ed481373e64d52cce
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_la_documentation_carthotheque/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_laccessibilite_110
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : laccessibilite-110'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/laccessibilite-110
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: c78df48b9fb553700d0f325e23287b56a8ffeb0f13f5c08e9a71be78b1bda7f9
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_laccessibilite_110/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_le_lieu_33
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : le-lieu-33'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/le-lieu-33
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: be419a44c29d488ec717f2d22b76702061d4a632ea98bae471663ba19845b97c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_le_lieu_33/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: Niveau -4 à 17,5 m, niveau -5 à 22,5 m, 20 000 m² dont 8 000 ouverts, quais 25 000 m², 3 niveaux techniques dessous, plus de 700 m
+    de cheminement M4-M7. 11 faits.
+- id: web_archive_polerer_les_acces_109
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : les-acces-109'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/les-acces-109
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 3ec0ebc0090b29ea84e361636b25d0c6e267dc4b3f52453e0a577c7d9f62ad3d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_les_acces_109/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_les_ascenseurs_54
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : les-ascenseurs-54'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/les-ascenseurs-54
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 791cca5d6faa1970ac242af7ecb12b1016d2e69cd1d93199698a7b6656f28f57
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_les_ascenseurs_54/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Localisation en clair des ascenseurs ajoutés : 2 place Marguerite de Navarre (0, -3, -4), 1 incliné Place Carrée (-3 / -4), 1 quai
+    1 (-5 / -4). 4 faits. Substitut partiel des pages « état des ascenseurs » de ratp.fr, inaccessibles.'
+- id: web_archive_polerer_les_autres_portes_106
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : les-autres-portes-106'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/les-autres-portes-106
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 6a46da558a23f8cfcb36e7361f0635cfbe53c9cd39bdc936b148be20f2ad18bd
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_les_autres_portes_106/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Portes Lescot, Rambuteau, Berger : escaliers ajoutés entre -3 et -4, suppression du « tube », fréquentations. 6 faits.'
+- id: web_archive_polerer_les_espaces_42
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : les-espaces-42'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/les-espaces-42
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 6d954829dab1846974979eb2e5e1a951f442b336eb1d7a471cb94e92e52e188a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_les_espaces_42/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_les_principes_59
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : les-principes-59'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/les-principes-59
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: c0697cd768fa91191747bb613553fa85802521f1ea27f74a29fc20fbbbc37599
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_les_principes_59/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Page du site de projet RATP (archive) : texte général, pas de fait chiffré retenu.'
+- id: web_archive_polerer_nouvelle_porte_43
+  title: 'Site du projet pôle RER Châtelet-Les Halles (archive 2018) : nouvelle-porte-43'
+  url: https://web.archive.org/web/20180412135346/http://www.p%C3%B4lerer-ch%C3%A2teletleshalles.fr/nouvelle-porte-43
+  format: HTML
+  license: Non précisée (RATP, site de projet archivé par web.archive.org)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 2557130fb71a590b634a0eb65200d26ea44699707ff7f2dbd7786482d7bc181a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archive_polerer_nouvelle_porte_43/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Accès Marguerite de Navarre : dénivellation d''environ 18 m, escaliers mécaniques et fixes, 2 ascenseurs 0 / -3 / -4, voûte 27 x 15
+    x 8 m. 8 faits.'
+- id: web_archives_dd_19860654
+  title: 'Archives développement durable : 19860654'
+  url: https://www.archives.developpement-durable.gouv.fr/IMG/pdf/19860654.pdf
+  format: PDF
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-12'
+  sha256: c69e2423822816b3153483ded91fed77631fa6ad857de92d48a571272f269ee4
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_archives_dd_19860654/19860654.pdf
+  perimeter: hors sujet
+  expected_contribution: texte
+  interest: 'Inventaire d''archives (5 p.) sans contenu technique : écarté.'
+  pages: 5
+  text_extractable: 4864 caractères, 1 images
+- id: web_commons_cat_construction_forum
+  title: 'Commons : Construction of Forum des Halles'
+  url: https://commons.wikimedia.org/wiki/Category:Construction_of_Forum_des_Halles
+  format: HTML
+  license: CC BY-SA 4.0 (page)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a6f089c2eac27cf85a88fa01071b546915b784150766e6da43b98a351816be99
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_commons_cat_construction_forum/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: index
+  interest: '4 photos du chantier de 1976 (« trou des Halles ») : observation seulement.'
+- id: web_commons_cat_forum
+  title: 'Commons : Forum des Halles'
+  url: https://commons.wikimedia.org/wiki/Category:Forum_des_Halles
+  format: HTML
+  license: CC BY-SA 4.0 (page)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: e5806550be6c836a7801807dac30a0b54576120101d79ccf29f96a9c8c94f22f
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_commons_cat_forum/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: index
+  interest: 'Catégorie Commons du Forum : 23 fichiers, sous-catégories construction et restructuration (photos).'
+- id: web_commons_cat_gare_clh
+  title: 'Commons : catégorie Gare de Châtelet - Les Halles'
+  url: https://commons.wikimedia.org/wiki/Category:Gare_de_Ch%C3%A2telet_-_Les_Halles
+  format: HTML
+  license: CC BY-SA 4.0 (page)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 4211ba6a7b4bfabd650768954a526ded7509ed206cb82e445bd8870fef1376f8
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_commons_cat_gare_clh/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: index
+  interest: 'Catégorie Commons de la gare : 100 fichiers, surtout des photos ; deux plans (ci-dessus) ; sous-catégories entrées, quais, signalétique.'
+- id: web_commons_file_clh_track_map
+  title: 'Commons : Gare de Chatelet Les Halles track map.svg (page de description)'
+  url: https://commons.wikimedia.org/wiki/File:Gare_de_Chatelet_Les_Halles_track_map.svg
+  format: HTML
+  license: Domaine public (auteur Matsukaze)
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 33026f6ddc2256eb69df2a2f1bf2d2e87e7a29ef8ef63669f527dc244eaf443d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_commons_file_clh_track_map/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: Page de description de « Gare de Chatelet Les Halles track map.svg » (plan des voies du RER). Le SVG n'a pas pu être téléchargé (HTTP
+    429).
+- id: web_commons_file_complexe_chatelet
+  title: 'Commons : Complexe souterrain Châtelet.svg (page de description)'
+  url: https://commons.wikimedia.org/wiki/File:Complexe_souterrain_Ch%C3%A2telet.svg
+  format: HTML
+  license: GFDL 1.2+ / CC BY-SA 3.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: b170a371d38db196b536035726543d1e7a62e1c35774ae92469569d91b1f6d15
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_commons_file_complexe_chatelet/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: Page de description de « Complexe souterrain Châtelet.svg » (plan du complexe métro/RER, 2007, redessiné d'après la RATP). Le SVG lui-même
+    n'a pas pu être téléchargé (HTTP 429).
+- id: web_paris_fr_les_halles
+  title: 'paris.fr : Projet Les Halles (1er), archive documentaire du projet (349 liens vers cdn.paris.fr)'
+  url: https://www.paris.fr/pages/les-halles-1er-2437/
+  format: HTML
+  license: Non précisée (Ville de Paris)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 42a81dc3673489d62ee9427a719b9ecbb6c969adbebf722c9c1f956379f0e174
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_paris_fr_les_halles/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: index
+  interest: 'Page d''archive du projet des Halles : index de 349 documents (2004-2015) hébergés sur cdn.paris.fr et api-site-cdn.paris.fr. Sert
+    de table des matières ; les documents utiles sont déclarés un par un ci-dessous.'
+- id: web_sadur_clh
+  title: 'SaDur : Châtelet - Les Halles (ligne D)'
+  url: https://portail.sadur.org/connaitre-la-ligne-d/glossaire-ligne-d/145-chatelet-les-halles
+  format: HTML
+  license: Non précisée (association SaDur)
+  republishable: non
+  date: '2026-12-12'
+  sha256: 65e3a15c043094267d3613fe2d670d6db23c22bc076ddca74e34b90bb8c55d56
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_sadur_clh/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: Ordre exact des 7 voies et 4 quais d'est en ouest, voie Z réversible (3Z/4Z), aiguillages d'entrée et de sortie permettant au RER B
+    d'emprunter les voies 3 et 4, quais 3 et 4 plus étroits, postes de commande. Aucune profondeur. 21 faits extraits.
+- id: web_structurae_auber
+  title: 'Structurae : gare Auber'
+  url: https://structurae.net/fr/ouvrages/gare-auber
+  format: HTML
+  license: Structurae, tous droits réservés
+  republishable: non
+  date: '2026-12-12'
+  sha256: 107111da551695543da6acf1e7f58b624251675fef35e4d3a739bf38c9c29986
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_structurae_auber/page.html
+  perimeter: Auber (RER A)
+  expected_contribution: texte
+  interest: 'Fiche Structurae : pas de dimension, mais la bibliographie d''époque (Travaux n°441 de 1971 et n°459-460 de 1973), non trouvée en
+    ligne.'
+- id: web_structurae_hsl
+  title: 'Structurae : gare Haussmann - Saint-Lazare'
+  url: https://structurae.net/fr/ouvrages/gare-haussmann-saint-lazare
+  format: HTML
+  license: Structurae, tous droits réservés
+  republishable: non
+  date: '2026-12-12'
+  sha256: e68ced31e9b6c0174578c1d02a18dfe872f988adf85e2a7ba41f67979c4e7d59
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_structurae_hsl/page.html
+  perimeter: Saint-Lazare - Haussmann-Saint-Lazare
+  expected_contribution: texte
+  interest: 'Fiche Structurae : 255 m x 58 m x environ 15 m, « altitude 2 m », PK 2,082. 4 faits.'
+- id: web_structurae_magenta
+  title: 'Structurae : gare Magenta'
+  url: https://structurae.net/fr/ouvrages/gare-magenta
+  format: HTML
+  license: Structurae, tous droits réservés
+  republishable: non
+  date: '2026-12-12'
+  sha256: 2a6c8097d291851a545d3353b45f2916be5d07011c6a9412bc35f5df15665e0c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_structurae_magenta/page.html
+  perimeter: Gare du Nord - Magenta
+  expected_contribution: texte
+  interest: 'Fiche Structurae : gare à 30 m de profondeur, 228 m x 55 m x environ 15 m ; bibliographie (Travaux n°714 et 728, AFTES 1996). 4 faits.'
+- id: web_wikipedia_en_clh
+  title: 'Wikipedia EN : Châtelet–Les Halles station'
+  url: https://en.wikipedia.org/wiki/Ch%C3%A2telet%E2%80%93Les_Halles_station
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 1dcca433cce43fd92395ab187b1d8c2b51252d81aa24a63eaa126a76cd540863
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_wikipedia_en_clh/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: 'Peu de chiffres : quais séparés de 800 m au plus, secteurs et numéros de sorties (10 à 14 secteur Rivoli). 1 fait.'
+- id: web_wikipedia_fr_forum_des_halles
+  title: 'Wikipédia FR : Forum des Halles'
+  url: https://fr.wikipedia.org/wiki/Forum_des_Halles
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 51c64d4299083eb9fe357a61550457e70714d7cc769be045e41895dd63585c95
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_wikipedia_fr_forum_des_halles/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: Histoire du Forum ; « plus de 20 mètres sous terre », 4 niveaux, surfaces. 1 fait.
+- id: web_wikipedia_fr_gare_clh
+  title: 'Wikipédia FR : Gare de Châtelet - Les Halles'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Ch%C3%A2telet_-_Les_Halles
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 9ee01e9900da4bb997d66efabf7ea58ab2883aeb7b5047a327fdd30ad56db9b2
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_wikipedia_fr_gare_clh/page.html
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: '315 m x 63 m, 6 ha, PK 22,20 (A) et 2,42 (B/D), axe des voies à 5 degrés du nord-sud, tapis roulants de 153 m, accès et niveaux -3/-4.
+    18 faits extraits. Déjà déclarée par le topologue (wikipedia_fr:Gare de Châtelet - Les Halles) : même page, copie datée ici.'
+- id: ratp_etat_ascenseurs_clh
+  title: 'ratp.fr : état des ascenseurs, RER A, Châtelet - Les Halles'
+  url: https://www.ratp.fr/services/etat-equipement/rer/a/ITIV_IDFM_C01742_R_1312109356/ART_IDFM_45102
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: robots.txt autorise le chemin, mais le serveur répond HTTP 403 à l'agent du projet et à l'outil de lecture de pages (2 clients,
+    3 requêtes). Pas de contournement, pas de miroir.
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: Localisation en clair de chaque ascenseur (page désignée par la consigne). Même schéma d'URL pour les autres lignes et stations (ex.
+    métro 14 Gare de Lyon).
+- id: ratp_gare_clh
+  title: 'ratp.fr : fiche de la gare de Châtelet - Les Halles'
+  url: https://www.ratp.fr/gares/chatelet-les-halles
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: HTTP 403 (voir ratp_etat_ascenseurs_clh).
+  perimeter: Châtelet-Les Halles
+  expected_contribution: texte
+  interest: Fiche de gare, plans de quartier et de station.
+- id: cabouge_clh_20090525
+  title: Présentation Châtelet-Les Halles du 25/05/2009 (citée par Wikipédia comme document STIF)
+  url: http://cabougedanslestransports.com/media/pdf/presentation-Chatelet-les-Halles-25-05-09.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'robots.txt en HTTP 403 : hôte considéré fermé.'
+  perimeter: Châtelet-Les Halles
+  expected_contribution: plans
+  interest: Présentation STIF du schéma de principe (mai 2009).
+- id: cpdp_eole_dossier_mo
+  title: 'Débat public Eole 2010 : dossier du maître d''ouvrage, étude « fonctionnalités des gares », notes de stations Arc Express (niveaux de
+    La Défense)'
+  url: https://cpdp.debatpublic.fr/cpdp-rer-e/DOCS/ETUDES_COMPLEMENTAIRES/FONCTIONNALITES_DES_GARES___ETU.PDF
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'cpdp.debatpublic.fr ne répond pas (délai dépassé sur robots.txt, 2 essais) : hôte considéré fermé.'
+  perimeter: Eole ouest ; La Défense ; Haussmann-Saint-Lazare
+  expected_contribution: coupes
+  interest: 'D''après les moteurs de recherche : schémas des gares Eole, et pour La Défense un tableau de niveaux (quais RER A vers 38,0, quais
+    ligne 1 vers 45,0, salle d''échanges vers 51,5, référentiel non confirmé). Rien n''a été lu.'
+- id: idfm_medias_projets
+  title: 'Île-de-France Mobilités : dossiers d''enquête et de concertation (ligne 14 nord et sud, ligne 11, ligne 4, ligne 1 à Val de Fontenay
+    avec « Pièce E, chapitre 3 » et son profil en long)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/98cf0463-d778-4b06-942a-f36362a78fc2_M1-VDF_Piece_E_Chapitre-3-Description-projet.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'robots.txt en HTTP 403 : hôte considéré fermé (règle du projet).'
+  perimeter: Prolongements M1, M4, M11, M12, M14
+  expected_contribution: profils en long
+  interest: C'est là que sont les pièces techniques des dossiers d'enquête (profils en long, coupes de stations). Rien n'a été lu.
+- id: gallica_bnf
+  title: 'Gallica (BnF) : Hervieu, Biette, Le Génie civil, Revue générale des chemins de fer, revue Travaux'
+  url: https://gallica.bnf.fr/
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'robots.txt en HTTP 403 : hôte considéré fermé.'
+  perimeter: Réseau historique
+  expected_contribution: profils en long
+  interest: Profils en long et coupes de la construction du métro (1900-1935). Rien n'a été lu.
+- id: sgp_dossiers_enquete
+  title: 'Société des grands projets : dossiers d''enquête de la ligne 14 nord et sud'
+  url: https://www.societedesgrandsprojets.fr/
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'Connexion coupée par le serveur (erreur de protocole HTTP/2) sur robots.txt : hôte considéré fermé.'
+  perimeter: Métro ligne 14
+  expected_contribution: profils en long
+  interest: Pièces G (étude d'impact) avec profils en long.
+- id: sncf_gares_connexions_gdl_2023
+  title: 'SNCF Gares & Connexions : dossier de concertation Gare de Lyon (mai 2023), dossier de presse Gare du Nord (2015)'
+  url: https://garesetconnexions.sncf/sites/default/files/2023-05/sncf-gdl-dossierconcertation-230512-sp-web-pages.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'robots.txt en HTTP 403 : hôte considéré fermé.'
+  perimeter: Gare de Lyon ; Gare du Nord
+  expected_contribution: plans
+  interest: Description de la salle d'échanges RATP de la gare de Lyon d'après un moteur de recherche. Rien n'a été lu.
+- id: prefectures_departementales
+  title: 'Préfectures 92, 93, 94 : dossiers d''enquête (ligne 1, ligne 4, Eole)'
+  url: https://www.val-de-marne.gouv.fr/
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  diagnostic: 'Connexion refusée par le serveur (ENHANCE_YOUR_CALM) sur robots.txt pour val-de-marne.gouv.fr, seine-saint-denis.gouv.fr, hauts-de-seine.gouv.fr
+    : hôtes considérés fermés.'
+  perimeter: Prolongements
+  expected_contribution: profils en long
+  interest: Pièces de dossiers d'enquête publique.
+- id: pref_idf_gdn_annexe08_etude_impact
+  title: 'Gare du Nord 2024 : annexe 08, étude d''impact (et autres pièces de l''enquête)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/ile-de-france/irecontenu/telechargement/67485/441436/file/Annexe 08 - Etude Impact
+    loi ELAN (Mall&Market).pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: a-verifier
+  access_state: a-verifier
+  file: null
+  diagnostic: Non tenté.
+  perimeter: Gare du Nord
+  expected_contribution: coupes
+  interest: Non téléchargé faute de temps ; hôte accessible (robots.txt autorise). À confier à un lecteur avec pref_idf_gdn_rapport_ep.
+- id: pref_idf_m14sud_ep_t3
+  title: 'Ligne 14 sud : rapport d''enquête 2015, tome 3 (annexes)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/ile-de-france/irecontenu/telechargement/14092/97998/file/151030 M14 - T3 Annexes.pdf
+  format: PDF
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: a-verifier
+  access_state: a-verifier
+  file: null
+  diagnostic: Non tenté.
+  perimeter: Métro ligne 14 sud
+  expected_contribution: texte
+  interest: Non téléchargé ; hôte accessible.
+- id: cnum_cnam
+  title: Conservatoire numérique des arts et métiers (cnum.cnam.fr)
+  url: https://cnum.cnam.fr/
+  format: HTML
+  license: Inconnue
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: a-verifier
+  access_state: a-verifier
+  file: null
+  diagnostic: Recherche sans résultat utile.
+  perimeter: Réseau historique
+  expected_contribution: profils en long
+  interest: 'Hôte accessible. Les notices sorties par la recherche (4LE301 : Heuzé 1878, projet de chemin de fer transversal) ne concernent pas
+    le réseau construit ; pas de profil en long du métropolitain trouvé. Recherche à reprendre notice par notice.'

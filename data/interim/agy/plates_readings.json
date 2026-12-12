@@ -1,0 +1,3818 @@
+[
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 105,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:37:03",
+  "image_sha256": "cf5839e615471058775db7fc38568798fef9e15a345ff6d459b8d3a09999318e",
+  "title": "Fig. 23. — (Éch. 1/150). — Coupe suivant 6, 7, 8, 9, (fig. 1, pl. XI).",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "cote d'altitude entre parenthèses sur le plancher en béton armé (SALLES SUPÉRIEURES DES ACCUMULATEURS)",
+    "place": "Salles supérieures des accumulateurs",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "cotes d'altitude entre parenthèses sur le radier (SALLES INFÉRIEURES DES ACCUMULATEURS)",
+    "place": "Salles inférieures des accumulateurs",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "cote d'altitude entre parenthèses dans l'ouvrage inférieur gauche",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "cotes d'altitude entre parenthèses dans la partie inférieure droite de la coupe",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "dimensions verticales des voûtes et piédroits des salles supérieures et inférieures des accumulateurs",
+    "place": "Salles supérieures et inférieures des accumulateurs",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale (pivotée de 90° dans le sens antihoraire sur l'image) intitulée « Fig. 23. — (Éch. 1/150). — Coupe suivant 6, 7, 8, 9, (fig. 1, pl. XI). », représentant deux niveaux superposés de quatre travées voûtées (« SALLES SUPÉRIEURES DES ACCUMULATEURS » et « SALLES INFÉRIEURES DES ACCUMULATEURS » séparées par un plancher en « Béton armé »), sans mention de ligne de métro ni de lieu ; la résolution et l'empâtement du scan rendent tous les chiffres des cotes d'altitude et des dimensions verticales illisibles sans risque d'erreur."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 108,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:37:05",
+  "image_sha256": "f20356ac564b6f82d63f0ffe3aa7a3287fbf843a2066de7e84f349ffdd12c5a3",
+  "title": "Fig. 24. — Passage sous le collecteur de Sébastopol. Profil en long.",
+  "line": "Ligne 1 (Porte de Vincennes - Porte Maillot)",
+  "place": "Rue de Rivoli, Collecteur Sébastopol, Station du Châtelet",
+  "type": "long_profile",
+  "elevations": [
+   {
+    "value": "10m00",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Plan de niveau de comparaison : 10ᵐ00",
+    "place": "Rue de Rivoli / Collecteur Sébastopol / Station du Châtelet",
+    "legibility": "nette"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Collecteur Sébastopol (cote supérieure entre parenthèses)",
+    "place": "Collecteur Sébastopol",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "R. (radier du collecteur Sébastopol)",
+    "place": "Collecteur Sébastopol",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "Niveau de la nappe souterraine",
+    "place": "Rue de Rivoli / Collecteur Sébastopol",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Cotes du Rail (6 valeurs verticales le long du profil)",
+    "place": "Rue de Rivoli / Collecteur Sébastopol / Station du Châtelet",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "roadway",
+    "read_caption": "Cotes du Sol (9 valeurs verticales le long du profil)",
+    "place": "Rue de Rivoli",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Profil en long (Fig. 24, page 89, « La première fraction métropolitaine ») montrant le passage de la ligne 1 (entre Côté Porte de Vincennes et Côté Porte Maillot) sous le collecteur de Sébastopol, rue de Rivoli, jusqu'à la station du Châtelet. En dehors du plan de niveau de comparaison (10m00) et de l'échelle des hauteurs graduée de 0 à 10 m, la résolution du scan rend illisibles les petits chiffres des lignes « Cotes du Rail », « Cotes du Sol », « Déclivités », ainsi que les cotes d'altitude portées au droit du collecteur de Sébastopol et du niveau de la nappe souterraine."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 73,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:37:13",
+  "image_sha256": "2ed3030780a4a0cb145da412e72ea3d4e1d5468dba540a091b332ddf88afbe98",
+  "title": "Coupe transversale. Fig. 16. — (Ech. 1/4). Voie courante. Détail des rails et de l'éclissage.",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "150",
+    "unit": "mm",
+    "object": "rail",
+    "read_caption": "150",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "86,5",
+    "unit": "mm",
+    "object": "rail",
+    "read_caption": "86⁵",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "63,5",
+    "unit": "mm",
+    "object": "rail",
+    "read_caption": "63⁵",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "25",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "25",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "mm",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "mm",
+    "object": "rail",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale à l'échelle 1/4 intitulée « Fig. 16. — (Ech. 1/4). Voie courante. Détail des rails et de l'éclissage. » (p. 54, Le Chemin de fer métropolitain municipal de Paris), sans mention de ligne ni de lieu particulier. Ce dessin de détail ne comporte aucune cote d'altitude ou de niveau (NGF) ; les dimensions portées sur la figure sont en millimètres (sans unité écrite) : hauteur totale du rail (150 mm) décomposée en deux hauteurs partielles de part et d'autre de l'axe du boulon d'éclisse (86,5 mm et 63,5 mm), hauteur/diamètre du boulon d'éclisse (25 mm), ainsi que plusieurs petites cotes verticales (épaisseur de la plaque d'appui à gauche, hauteurs partielles de l'éclissage à droite et longueur du tire-fond en bas à gauche) qui sont trop floues pour être lues de façon fiable sur le dessin."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 72,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:37:24",
+  "image_sha256": "fe4ca3f433559446704bcfbedc7bbe20f282bd34149dde594e8f1cf9016798cf",
+  "title": "Fig. 14 et 15. — (Ech. 1/4). Voie courante. Détail des rails et de l'éclissage.",
+  "line": null,
+  "place": null,
+  "type": "other",
+  "elevations": [
+   {
+    "value": "70",
+    "unit": "mm",
+    "object": "rail",
+    "read_caption": "70",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "32",
+    "unit": "mm",
+    "object": "rail",
+    "read_caption": "32",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "44",
+    "unit": "mm",
+    "object": "rail",
+    "read_caption": "44",
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Dessin technique de détail mécanique à l'échelle 1/4 représentant la voie courante, le détail des rails et de l'éclissage (en « Élévation. » et « Coupe brisée en plan. »), sans indication de ligne de métro ni de lieu. Le dessin ne comporte aucune cote d'altitude ni de niveau (radier, voûte, chaussée, plan d'eau) ; les seules dimensions verticales lisibles figurent aux deux extrémités de l'élévation du rail (70, 32 et 44, unité non inscrite, implicitement en millimètres, donnant la position verticale des broches coniques en acier / connexions en cuivre rouge par rapport au haut et au bas du rail)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 123,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:37:35",
+  "image_sha256": "78f6c7ed55a8d078662e6777d9d2df06fe3bbfe3ef91556971176af56b6e3a4c",
+  "title": "Fig. 23. — Bouclier du premier lot. Coupe longitudinale.",
+  "line": null,
+  "place": "Premier lot",
+  "type": "section_longitudinale",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe longitudinale du bouclier du premier lot (Fig. 23, ligne non précisée sur la page ; le texte environnant concerne la construction de la station de la place de la Nation). Le dessin ne comporte aucune cote d'altitude ou de niveau (ni rail, ni radier, ni voûte, ni chaussée) : il indique uniquement des repères constructifs (« Plancher d'abattage », « Plancher des maçons », « 1er Cintre », « 2e Cintre », « Ligne des naissances »), des épaisseurs de tôles peu lisibles, des cotes horizontales (7.05, 2.50, 1.95, 2.60, 1.45, etc.) et deux cotes verticales à l'intérieur du bouclier (en partie haute et jusqu'à la ligne des naissances) dont les chiffres sont trop flous pour être lus sans deviner."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 125,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:37:56",
+  "image_sha256": "404fa7554a7ad651d06514743b2a8b383b5f377409e4d6a9dfac7c619b73b8de",
+  "title": "Fig. 30. — Bouclier de Vincennes. Coupe longitudinale du Chantier. ; Fig. 31. — Chantier de Reuilly. Coupe transversale.",
+  "line": null,
+  "place": "Vincennes (Fig. 30) ; Reuilly (Fig. 31)",
+  "type": "other",
+  "elevations": [],
+  "remarks": "Page 106 de l'ouvrage « Le Chemin de fer métropolitain municipal de Paris » présentant deux dessins techniques sans numéro de ligne indiqué : la Fig. 30 (coupe longitudinale du chantier du bouclier de Vincennes, front d'attaque limité à la voûte) et la Fig. 31 (coupe transversale du chantier de Reuilly montrant la 1re phase et la 2e phase après creusement de la cunette centrale inférieure). Aucune cote d'altitude ou de niveau ni aucune dimension verticale n'est portée sur ces figures ; seules quelques cotes horizontales apparaissent (longueur du bouclier et espacements entre cintres sur la Fig. 30, demi-largeur de la cunette sur la Fig. 31)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 127,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:38:03",
+  "image_sha256": "3faaa572a28110e2d3cb8b302aa37730238f833e7d07771914aaa927daf90219",
+  "title": "Fig. 32. — Bouclier de Vincennes. Coupe longitudinale du chantier.",
+  "line": null,
+  "place": "Chantier Vincennes",
+  "type": "section_longitudinale",
+  "elevations": [],
+  "remarks": "Coupe longitudinale schématique du chantier du bouclier de Vincennes (Fig. 32, ligne de métro non mentionnée sur la page) montrant le bouclier au front d'attaque, le « Plancher des maçons » avec un wagonnet et la galerie inférieure en cunette avec trois wagonnets ; le dessin ne comporte aucune cote d'altitude ni dimension chiffrée (le texte environnant mentionne seulement, hors dessin, une couche de remblais de 6 à 7 mètres d'épaisseur et une longueur de 247 mètres de souterrain à deux voies)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 111,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:38:11",
+  "image_sha256": "a8c470afcea0a7f5051cb8f924df7ddfa63b73fa9d2cbc67b2b688e4d24586ee",
+  "title": "Fig. 25. — Passage sous le collecteur d'Asnières. Profil en long.",
+  "line": "Ligne 1 (Porte de Vincennes – Porte Maillot)",
+  "place": "Place de la Concorde (station de la Place de la Concorde et collecteur d'Asnières)",
+  "type": "long_profile",
+  "elevations": [
+   {
+    "value": "10,00",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Plan de niveau de comparaison : 10,00",
+    "place": "Place de la Concorde",
+    "legibility": "nette"
+   },
+   {
+    "value": "27.36",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Cotes du rail : 27.36",
+    "place": "Station de la Place de la Concorde (côté Porte de Vincennes)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "27.36",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Cotes du rail : 27.36",
+    "place": "Sortie de la station de la Place de la Concorde (début de la pente)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "21.47",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Cotes du rail : 21.47",
+    "place": "Place de la Concorde, début du palier bas avant le collecteur d'Asnières",
+    "legibility": "nette"
+   },
+   {
+    "value": "21.47",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Cotes du rail : 21.47",
+    "place": "Place de la Concorde, fin du palier bas après le collecteur d'Asnières",
+    "legibility": "nette"
+   },
+   {
+    "value": "26.18",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Cotes du rail : 26.18",
+    "place": "Place de la Concorde (côté Porte Maillot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Cotes du sol (chiffres empâtés, commence par 31.)",
+    "place": "Station de la Place de la Concorde (côté Porte de Vincennes)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Cotes du sol (chiffres empâtés, commence par 32.)",
+    "place": "Sortie de la station de la Place de la Concorde",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Cotes du sol (chiffres empâtés, 32. ou 33.)",
+    "place": "Place de la Concorde, entre la station et le collecteur d'Asnières",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Cotes du sol (chiffres empâtés, commence par 32.)",
+    "place": "Place de la Concorde, au droit du collecteur d'Asnières",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Cotes du sol (chiffres empâtés, commence par 32.)",
+    "place": "Place de la Concorde (côté Porte Maillot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "27.374",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "R (27.374)",
+    "place": "Collecteur d'Asnières, Place de la Concorde",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(28.??) au-dessus du radier du collecteur d'Asnières",
+    "place": "Collecteur d'Asnières, Place de la Concorde",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "Niveau de la nappe souterraine (25.??, traversé par le trait)",
+    "place": "Place de la Concorde (côté Porte de Vincennes)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "Niveau de la nappe souterraine (25.??, partiellement masqué par le texte)",
+    "place": "Place de la Concorde (côté Porte Maillot)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Profil en long intitulé « Fig. 25. — Passage sous le collecteur d'Asnières. Profil en long. » montrant le passage de la ligne 1 (côté Porte de Vincennes à gauche, côté Porte Maillot à droite) à la station et sous la Place de la Concorde. Le dessin comporte également une échelle des hauteurs graduée de 0 à 10 m, une échelle des longueurs de 0 à 300 m et une ligne de déclivités (paliers 0 et rampes/pentes de 40 mm/m). Plusieurs cotes du sol, la cote supérieure du collecteur et les deux cotes entre parenthèses de la nappe souterraine sont trop empâtées ou superposées aux traits pour être lues avec certitude."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 124,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:38:27",
+  "image_sha256": "c11cac943e5b9779213b1faa85960c57a4f92d2ff2c6d1801d1830e0a5d53d4a",
+  "title": "Fig. 29. — Bouclier du premier lot. Coupe transversale.",
+  "line": "Première fraction métropolitaine (premier lot)",
+  "place": "Entre l'extrémité Ouest de la station de la place de la Nation et l'entrée de la station de la rue de Reuilly",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "3.300",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "3.300 (dimension verticale au-dessus de la Ligne des naissances, à gauche de l'axe)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "2.680",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2.680 (dimension verticale au-dessus de la Ligne des naissances, à droite de l'axe)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale du bouclier demi-elliptique dit « Bouclier Reuilly » (Fig. 29. — Bouclier du premier lot. Coupe transversale., p. 105, « La première fraction métropolitaine »), employé entre l'extrémité Ouest de la station de la place de la Nation et l'entrée de la station de la rue de Reuilly. Aucune cote d'altitude ou de nivellement (rail, radier, chaussée, plan d'eau) ne figure sur ce dessin ; seule la ligne de référence « Ligne des naissances » est indiquée, avec des dimensions verticales internes du bouclier. Une troisième cote verticale, située juste au-dessus de la ligne des naissances à droite de l'axe (sous 2.680), est trop empâtée pour être lue sans deviner (laissée à null). Le dessin comporte par ailleurs des indications d'épaisseur de tôles (« 2 tôles de 19 m/m », « 1 tôle de 15 m/m ») et des cotes horizontales non incluses ci-dessus (une cote peu lisible près de l'axe au niveau de la ligne des naissances et une cote empâtée à l'extrémité droite)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 143,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:39:00",
+  "image_sha256": "b4fb58d4b6e6eea711fd906eefe2c43b64b5433e4cd7759019374e6b87d924a6",
+  "title": "Fig. 39. — Bouclier du 4e lot. (Coupe transversale). / Fig. 40. — Bouclier du 4e lot. (Coupe longitudinale).",
+  "line": null,
+  "place": "4e lot",
+  "type": "other",
+  "elevations": [
+   {
+    "value": "20,89",
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Le fond de la fouille descendait à la cote 20,89",
+    "place": "4e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "5,36",
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "5,36 m. au-dessous du niveau de la nappe des eaux souterraines",
+    "place": "4e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "3,770",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,770 (hauteur totale du bouclier, Fig. 39 et Fig. 40)",
+    "place": "4e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "2,620",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "2,620 (hauteur du bouclier au-dessus de la Ligne des naissances, Fig. 39 et Fig. 40)",
+    "place": "4e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "1,150",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "1,150 (hauteur du bouclier au-dessous de la Ligne des naissances, Fig. 39 et Fig. 40)",
+    "place": "4e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "1,330",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "1,330 (hauteur verticale intérieure au-dessus de la Ligne des naissances, Fig. 39 et Fig. 40)",
+    "place": "4e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "780",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "780 (hauteur sous la Ligne des naissances, côté gauche, Fig. 40)",
+    "place": "4e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "370",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "370 (hauteur inférieure sous la cote 780, côté gauche, Fig. 40)",
+    "place": "4e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "520",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "520 (hauteur intérieure sous la Ligne des naissances, Fig. 40)",
+    "place": "4e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "630",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "630 (hauteur de la partie inférieure au centre, Fig. 40)",
+    "place": "4e lot",
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Page 124 de « Le Chemin de fer métropolitain municipal de Paris » présentant deux dessins techniques du bouclier du 4e lot (ligne et localisation précise non mentionnées sur la page) : une coupe transversale (Fig. 39) et une coupe longitudinale (Fig. 40). Les cotes de niveau (20,89 et 5,36 m) proviennent du texte entourant la Fig. 40. Les dimensions verticales sans virgule (780, 370, 520, 630) sont exprimées en millimètres (780 + 370 = 1,150 m ; 520 + 630 = 1,150 m ; 2,620 + 1,150 = 3,770 m). Sur la Fig. 39, la cote correspondant à 520 (sous 1,330) et une petite cote au-dessous sont peu lisibles, ainsi qu'une petite cote verticale près des cornières en haut du panneau central de la Fig. 40. Les dimensions horizontales et périphériques des panneaux du bouclier ne sont pas reprises."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 139,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:39:04",
+  "image_sha256": "d01d6224665eca363a55a1db6ddd68fb3d51ec011d3055428793ede86e3b2013",
+  "title": "Fig. 37. — Bouclier du 3e lot. (Coupe longitudinale). / Fig. 38. — Bouclier du 3e lot. (Coupe transversale).",
+  "line": null,
+  "place": "Bastille (3e lot)",
+  "type": "other",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "cote verticale supérieure centrale partiellement recouverte par « Place de la Dynamo » (fig. 37)",
+    "place": "Bastille (3e lot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "975",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "975 (hauteur entre la traverse supérieure et la Ligne des naissances, fig. 37)",
+    "place": "Bastille (3e lot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "2.300",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2.300 (ou 3.300, hauteur intérieure centrale entre traverses supérieure et inférieure, fig. 37)",
+    "place": "Bastille (3e lot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "589",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "589 (ou 590, hauteur de la partie inférieure centrale au-dessus des plats de glissement, fig. 37)",
+    "place": "Bastille (3e lot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "1.280",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "1.280 (hauteur de la partie supérieure centrale du bouclier, fig. 38)",
+    "place": "Bastille (3e lot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "2.300",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2.300 (ou 3.300, hauteur de la partie médiane centrale du bouclier, fig. 38)",
+    "place": "Bastille (3e lot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "580",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "580 (ou 590, hauteur de la partie inférieure centrale du bouclier, fig. 38)",
+    "place": "Bastille (3e lot)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Deux dessins techniques du bouclier de creusement du 3e lot (secteur Bastille, numéro de ligne non indiqué sur la page) : « Fig. 37. — Bouclier du 3e lot. (Coupe longitudinale). » et « Fig. 38. — Bouclier du 3e lot. (Coupe transversale). » (les légendes « longitudinale » et « transversale » paraissent inversées par rapport aux vues). Il ne s'agit pas d'un profil en long ni d'une coupe de tunnel comportant des cotes d'altitude ou de niveau (aucune cote de rail, radier, voûte, chaussée ou plan d'eau), mais de coupes mécaniques du bouclier dont les cotes verticales en petits caractères sont partiellement floues ; le texte et la fig. 38 précisent par ailleurs une longueur totale de 6,75 m (avant-bec 2,25 m, partie centrale 1,50 m, arrière-bec 3 m) et la fig. 37 mentionne la « Ligne des naissances »."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 135,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:39:09",
+  "image_sha256": "3366b26127fdd48300fa4028a29ef76676384ff8c88491e9a8a4d4126bfe75c1",
+  "title": "Fig. 35. — Renforcement du souterrain. Coupe transversale.",
+  "line": null,
+  "place": "Passages du souterrain sous les égouts de la rue Crozatier (boulevard Diderot) et de l'avenue Ledru-Rollin (rue de Lyon)",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "4m50",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "4m50 (hauteur entre le niveau du rail et l'intrados de la clé de voûte)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "0.70",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "0.70 (hauteur entre le niveau du rail et le dessus du radier)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0m04",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Chape ... de 0m04 d'épaisseur (confirmé par le texte : chape en ciment pur de 0,04 m.)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "25,60",
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "niveau de l'eau : 25,60 m. (dans le texte au-dessus du dessin)",
+    "place": "rue Crozatier (boulevard Diderot)",
+    "legibility": "nette"
+   },
+   {
+    "value": "1,65",
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "L'ouvrage plongeait dans la nappe de 1,65 m. (dans le texte au-dessus du dessin)",
+    "place": "rue Crozatier (boulevard Diderot)",
+    "legibility": "nette"
+   },
+   {
+    "value": "25,90",
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "niveau de l'eau : 25,90 m. (dans le texte au-dessus du dessin)",
+    "place": "avenue Ledru-Rollin (rue de Lyon)",
+    "legibility": "nette"
+   },
+   {
+    "value": "3,39",
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "L'ouvrage plongeait dans la nappe de 3,39 m. (dans le texte au-dessus du dessin)",
+    "place": "avenue Ledru-Rollin (rue de Lyon)",
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Coupe transversale intitulée « Fig. 35. — Renforcement du souterrain. Coupe transversale. » (page 116) représentant le renforcement d'un souterrain à deux voies aux passages sous les égouts de la rue Crozatier (boulevard Diderot) et de l'avenue Ledru-Rollin (rue de Lyon), sans mention explicite du numéro de ligne sur la page (le texte évoque aussi Reuilly, la gare de Lyon et Bastille). Le dessin comporte aussi des dimensions horizontales : largeur intérieure 7m10 aux naissances de la voûte et 0.25 en haut à droite du renforcement latéral. Les épaisseurs de maçonnerie cotées dans les hachures (à la clé de voûte, au radier et dans les piédroits) sont rendues illisibles par les hachures."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 161,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:39:25",
+  "image_sha256": "457a2ebd0a9051a3e3d62242f31529d98e63e1ebe8f6dde5be1a1af3a8cd83a4",
+  "title": "Fig. 51. — Coupe longitudinale du bouclier du 8e lot.",
+  "line": null,
+  "place": "Avenue de la Grande-Armée, depuis la bifurcation en tête de la station terminale jusqu'au raccordement avec l'embranchement de la porte Dauphine (8e lot)",
+  "type": "section_longitudinale",
+  "elevations": [],
+  "remarks": "Fig. 51 (« Coupe longitudinale du bouclier du 8e lot ») représente le bouclier (système Champigneul) employé sous l'avenue de la Grande-Armée jusqu'au raccordement avec l'embranchement de la porte Dauphine (le numéro de la ligne n'est pas mentionné sur la page). Le dessin ne comporte aucune cote d'altitude ou de niveau ni aucune dimension verticale (la « Ligne des naissances » est tracée sans cote chiffrée) ; seules y figurent des cotes horizontales de longueur en partie supérieure (en partie peu lisibles) et des épaisseurs de tôles en millimètres (ex. « Tôle de 15 m/m »)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 152,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:39:37",
+  "image_sha256": "29b965a880b529fa8fd7a6f61394993f5bfb683c98b56baef31bd8844e183ae0",
+  "title": "Fig. 45-46. — Bouclier du 6e lot (Demi-élévation de la poutre avant, Demi-élévation de la poutre arrière, Coupe longitudinale) : dessin technique du bouclier de creusement du 6e lot de la première fraction métropolitaine (ligne et lieu précis non indiqués sur la page).",
+  "line": null,
+  "place": "6e lot",
+  "type": "section_longitudinale",
+  "elevations": [
+   {
+    "value": "550",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Demi-élévation de la poutre arrière (à droite) : hauteur supérieure du bouclier au-dessus de la tranche de 2,070 m",
+    "place": "6e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "2.070",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Demi-élévation de la poutre arrière (à droite) : hauteur intermédiaire jusqu'à la ligne des naissances",
+    "place": "6e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "700",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Demi-élévation de la poutre arrière (à droite) : hauteur sous la ligne des naissances jusqu'à la base du bouclier",
+    "place": "6e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "3.320",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Demi-élévation de la poutre arrière (extrême droite) : hauteur totale du bouclier (chiffre central empâté pouvant évoquer 3.620, mais somme 0,550 + 2,070 + 0,700 = 3,320)",
+    "place": "6e lot",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "1.500",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Demi-élévation de la poutre avant : hauteur verticale de l'ouverture latérale gauche",
+    "place": "6e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "1.740",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Demi-élévation de la poutre avant : hauteur verticale de l'ouverture centrale gauche (3e chiffre peu net, possiblement 1.710)",
+    "place": "6e lot",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Demi-élévation de la poutre avant : hauteur verticale entre le sommet de l'ouverture centrale gauche et la calotte du bouclier (illisible)",
+    "place": "6e lot",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "715",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Demi-élévation de la poutre arrière : hauteur verticale en partie supérieure près de l'axe",
+    "place": "6e lot",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "2.135",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Demi-élévation de la poutre arrière : hauteur verticale de l'ouverture centrale droite (dernier chiffre peu net, possiblement 2.136)",
+    "place": "6e lot",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "400",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Demi-élévation (en bas près de l'axe) : hauteur de la poutre/semelle inférieure",
+    "place": "6e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "550",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Coupe longitudinale (en haut à gauche, zone hachurée) : hauteur supérieure du bouclier",
+    "place": "6e lot",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "2.070",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Coupe longitudinale (à gauche) : hauteur intermédiaire jusqu'à la Ligne des naissances",
+    "place": "6e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "700",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Coupe longitudinale (en bas à gauche) : hauteur sous la Ligne des naissances jusqu'à la base du bouclier",
+    "place": "6e lot",
+    "legibility": "nette"
+   },
+   {
+    "value": "3.320",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Coupe longitudinale (au centre) : hauteur totale du bouclier (chiffre central empâté pouvant évoquer 3.620)",
+    "place": "6e lot",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "400",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Coupe longitudinale (en bas au centre) : hauteur de la poutre/semelle inférieure",
+    "place": "6e lot",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "700",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Coupe longitudinale (en bas à droite) : hauteur sous la Ligne des naissances jusqu'à la base du bouclier",
+    "place": "6e lot",
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Page 133, titre courant « LA PREMIÈRE FRACTION MÉTROPOLITAINE ». Le dessin ne comporte aucune cote d'altitude (NGF/nivellement) mais uniquement des dimensions constructives du bouclier (épousant la forme de la voûte, avec mention « Ligne des naissances » et « 2 tôles de 14 m/m »). Le document combine deux demi-élévations (poutre avant et poutre arrière) en haut et une coupe longitudinale en bas. Les cotes à 3 chiffres sans point décimal sont en millimètres et celles avec point et 3 décimales sont en mètres ; la cote totale 3.320 (ou 3.620) présente un empâtement d'encre sur le deuxième chiffre sur les deux vues."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 183,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:40:02",
+  "image_sha256": "4b7feac955006890cfb7efc6d78c6839f57ac94cfeaefc1c3025a5aa307b3967",
+  "title": "Fig. 58. — (Ech. 1/400). — Coupe transversale au-dessus du tunnel des Batignolles.",
+  "line": "circulaire",
+  "place": "Au-dessus du tunnel des Batignolles (boulevards extérieurs)",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "55.65",
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Sol (55.65)",
+    "place": "Plateau central, au-dessus du tunnel des Batignolles",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Chemin de fer Métropolitain, au-dessus du tunnel des Batignolles",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (...)",
+    "place": "Chemin de fer Métropolitain, au-dessus du tunnel des Batignolles",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "45.11",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "Extrados (45.11)",
+    "place": "Tunnel des Batignolles (Chemin de fer de l'Ouest)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "44.01",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "Intrados (44.01)",
+    "place": "Tunnel des Batignolles (Chemin de fer de l'Ouest)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "37.96",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (37.96)",
+    "place": "Tunnel des Batignolles (Chemin de fer de l'Ouest)",
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Coupe transversale à l'échelle 1/400 (« Fig. 58. — (Ech. 1/400). — Coupe transversale au-dessus du tunnel des Batignolles. ») montrant le passage souterrain du Chemin de fer Métropolitain (ligne circulaire des boulevards extérieurs, numéro non indiqué sur la page) au-dessus du tunnel des Batignolles du Chemin de fer de l'Ouest. L'image du dessin est pivotée à 90° dans le sens antihoraire ; la cote de hauteur intérieure sous voûte et la cote d'altitude du rail du Métropolitain sont trop floues pour être lues de manière fiable (mises à null), et les derniers chiffres de Sol (55.65), Extrados (45.11) et Intrados (44.01) sont légèrement flous. Le dessin indique aussi les largeurs horizontales de voirie : Trottoir 3,50 m (douteux côté impair), Chaussée 9,00 m, Plateau central 17,00 m, Chaussée 9,00 m, Trottoir 3,50 m (côté des Nos pairs)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 217,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:40:10",
+  "image_sha256": "54b6b4cc60a017303cb6f35ccdf1385049abea8eb94901099b2ecba4bc0a9758",
+  "title": "Fig. 64. — Ouvrage spécial de l'avenue de Villiers modifié (Coupe suivant CD du plan).",
+  "line": "Ligne n° 3",
+  "place": "Avenue de Villiers (au delà du boulevard de Courcelles)",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (...)",
+    "place": "Avenue de Villiers — niveau supérieur sous la voûte",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (...)",
+    "place": "Avenue de Villiers — niveau inférieur (compartiment à une voie)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (...)",
+    "place": "Avenue de Villiers — niveau inférieur (compartiment à deux voies)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": "Avenue de Villiers — axe de la voûte supérieure (épaisseur et hauteur)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale intitulée « Fig. 64. — Ouvrage spécial de l'avenue de Villiers modifié (Coupe suivant CD du plan). » (page 198, orientée verticalement), concernant le prolongement de la ligne n° 3 au delà du boulevard de Courcelles et représentant un ouvrage à deux niveaux superposés (grande voûte supérieure sur tablier à voûtains au-dessus de deux tunnels rectangulaires inférieurs). La faible résolution et la binarisation du scan rendent illisibles les chiffres des trois cotes d'altitude « Rail (...) » ainsi que l'ensemble des cotes de dimensions verticales."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 216,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:40:18",
+  "image_sha256": "800fef1268b692ffacd78ffa67fe409bc7018a83db13b6c066098091c1881fe6",
+  "title": "Fig. 63. — Ouvrage spécial de l'avenue de Villiers modifié. (Coupe suivant AB du plan).",
+  "line": "Ligne circulaire",
+  "place": "Avenue de Villiers",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "5.00",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "5.00",
+    "place": "Avenue de Villiers (souterrain supérieur)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": "Avenue de Villiers (épaisseur à la clef de la voûte supérieure)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Avenue de Villiers (hauteur du tablier métallique entre les deux niveaux)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Avenue de Villiers (hauteur libre du souterrain inférieur, du rail au tablier)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (...)",
+    "place": "Avenue de Villiers (souterrain inférieur)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Avenue de Villiers (hauteur du piédroit droit, partie supérieure)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Avenue de Villiers (hauteur du piédroit droit, partie inférieure)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": "Avenue de Villiers (hauteur sous le piédroit gauche du souterrain supérieur)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale (suivant AB du plan) de l'ouvrage spécial modifié de l'avenue de Villiers sur la Ligne circulaire (p. 197), montrant deux souterrains à double voie superposés sous une grande voûte maçonnée. Le dessin est pivoté de 90° dans le sens antihoraire et la faible résolution du scan rend la quasi-totalité des cotes chiffrées (y compris la cote d'altitude entre parenthèses après 'Rail' dans le souterrain inférieur) illisibles ou très incertaines."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 218,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:40:26",
+  "image_sha256": "8e67445d0ef16b8618a94a65cb1b6db46f90195726e1d217c9eff0948f4e0b2d",
+  "title": "Fig. 65. — Ouvrage spécial de l'avenue de Villiers modifié. (Coupe suivant EF du plan).",
+  "line": "Ligne circulaire (ligne 2) et ligne n° 3",
+  "place": "Avenue de Villiers",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (...)",
+    "place": "Avenue de Villiers (tunnel supérieur voûté)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (...)",
+    "place": "Avenue de Villiers (tunnel inférieur rectangulaire)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": "Avenue de Villiers (épaisseur de la voûte à la clé et hauteur sous voûte)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Avenue de Villiers (hauteur du piédroit, épaisseur du plancher intermédiaire et hauteur libre du tunnel inférieur)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale (pivotée à 90° dans le sens antihoraire, page 199, en-tête « LIGNE CIRCULAIRE ») de l'ouvrage spécial de l'avenue de Villiers modifié (coupe suivant EF du plan), montrant la superposition d'un tunnel supérieur voûté à deux voies et d'un tunnel inférieur rectangulaire à deux voies au croisement de la ligne circulaire et de la ligne n° 3. Toutes les valeurs numériques des cotes d'altitude (notamment les deux cotes de rail indiquées entre parenthèses après « Rail ») et des dimensions verticales sur le dessin sont trop petites et floues/empâtées dans cette numérisation pour être lues sans deviner."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 282,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:40:27",
+  "image_sha256": "5653f045c935eda8a099d78a1c0874761a855bb313c6c32326f6afea0a483f76",
+  "title": "Pl. II",
+  "line": "1, 2 (Nord), 6",
+  "place": "Est de Paris (Nation, Porte de Vincennes, Av. de St Mandé, Bel-Air, Pl. Daumesnil, St Mandé, Bois de Vincennes, Conflans, Les Carrières, Charenton)",
+  "type": "plan",
+  "elevations": [],
+  "remarks": "Plan partiel (extrémité droite d'une planche marquée Pl. II) figurant le tracé des lignes 1 (Porte de Vincennes, galerie de remisage, Place de la Nation), 2 (Nord) et 6 (Place de la Nation, Av. de St Mandé, Bel-Air, Pl. Daumesnil) ainsi que le Bois de Vincennes et Charenton ; aucune cote d'altitude, de niveau ou dimension verticale n'apparaît sur ce plan."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 236,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:40:37",
+  "image_sha256": "fa7b97e0ebcf60f2f21f288fba98a604f1270353ab3a78e826755b0b84ea3a13",
+  "title": "Fig. 67. — Souterrain courant Boulevard de la Villette (Coupe transversale).",
+  "line": "Ligne circulaire",
+  "place": "Boulevard de la Villette",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "2.20",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "2.20",
+    "place": "Boulevard de la Villette",
+    "legibility": "nette"
+   },
+   {
+    "value": "3.15",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3.15",
+    "place": "Boulevard de la Villette",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "(48.28)",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "(48.28)",
+    "place": "Boulevard de la Villette",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": "Boulevard de la Villette",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "1.50",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "1.50",
+    "place": "Boulevard de la Villette",
+    "legibility": "nette"
+   },
+   {
+    "value": "(42.61)",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(42.61)",
+    "place": "Boulevard de la Villette",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale du souterrain courant de la Ligne circulaire sous le boulevard de la Villette (Fig. 67, p. 217), montrant l'ouvrage, sa voûte de fondation sur remblais et la coupe géologique des masses de gypse et marnes. Détail des cotes verticales et d'altitude : 2.20 m = flèche de la voûte du souterrain courant ; 3.15 m = hauteur des piédroits entre la ligne des naissances et le radier (dernier chiffre légèrement flou) ; (48.28) = cote d'altitude au niveau du radier du souterrain (dernier chiffre peu net) ; valeur illisible (null) = épaisseur verticale de la maçonnerie entre le radier et l'intrados de la voûte inférieure ; 1.50 m = flèche de la voûte inférieure au-dessus des remblais ; (42.61) = cote d'altitude à la base des fondations dans les remblais (dernier chiffre peu net). Cotes horizontales présentes sur le dessin mais non incluses ci-dessus : 0.75, 3.55, 3.55, 0.75 (souterrain), 6.40 (ouverture de la voûte inférieure) et 1.10 (épaisseur du piédroit inférieur gauche)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 296,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:40:58",
+  "image_sha256": "d3ce29fe3abfbaec48cf3a82d3db8398ca4e657ffd5beb5cfa907e7024674226",
+  "title": "Pl. IX — SOUS-STATION ÉLECTRIQUE DE L'ÉTOILE (fragments tronqués : « RIS _ US », « Fig. 2 », « Plan de »)",
+  "line": null,
+  "place": "Étoile (Sous-station électrique de l'Étoile) ; Quai de la Rapée",
+  "type": "other",
+  "elevations": [],
+  "remarks": "Planche IX (feuillet plié et tronqué) montrant à droite le schéma électrique de la « SOUS-STATION ÉLECTRIQUE DE L'ÉTOILE » (« B, Commutatrices », « D, Transformateurs. ») et à gauche un fragment de plan (« Fig. 2 », « Plan de », « Quai de la Rapée », mention « 49 » et échelle tronquée « helle de 0,00 »), sans aucune ligne de métro indiquée ni aucune cote d'altitude, de niveau ou dimension verticale lisible."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 290,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:41:03",
+  "image_sha256": "40e728fcbba1bd6fe3f7cdbef2d03aaba6e0f9cbf18cc9a4c31405d6374e22d1",
+  "title": "Pl. VI. — [titre tronqué : « ...N DE P... »] ; « ...125). — Coupe suivant EF (fig. 6). » : coupe technique partielle (planche repliée) montrant un quai, un escalier d'accès au quai et une passerelle sous chaussée.",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Passerelle (hauteur verticale sur ligne de cote pointillée, chiffre illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "La planche (Pl. VI.) a été numérisée partiellement repliée/tronquée : le titre principal (« ...N DE P... »), les légendes d'échelle (« ...25). — Coupe », « ...125). — Coupe suivant EF (fig. 6). ») et une grande partie du dessin sont coupés. Aucune cote d'altitude (rail, radier, voûte, chaussée, plan d'eau) n'est visible ; seule une cote verticale de hauteur libre dans la « Passerelle » (le long de l'axe C-D) apparaît, mais son inscription (commençant probablement par « 2 ») est trop floue/empâtée pour être lue avec certitude."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 288,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:41:06",
+  "image_sha256": "be5e3135f2ac68c0ec27fa7756c21072c34bd7f38730c87ce9b9f91f784e4f35",
+  "title": "Pl. V. — Fig. 5. (Ech. 1/100). [Cou]pe de souterrain courant à une voie. (avec fragment replié : [MÉT]ROPOLI[TAIN], [sout]errain à 2 voie[s], Fig. 8., Fig. 12. (Ech. 1/100))",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "2,15",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "2,15 (hauteur de l'intrados de la voûte au-dessus de la ligne des naissances, Fig. 5)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "épaisseur de la voûte à la clef (Fig. 5, illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "deux cotes verticales le long de l'axe sous la ligne des naissances jusqu'au niveau du rail / radier (Fig. 5, illisibles)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "cote verticale sur le côté gauche sous les naissances (Fig. 5, illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "épaisseur du radier et hauteur du ballast sous le rail à l'axe (Fig. 5, illisibles)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "épaisseur de la voûte à la clef et hauteurs verticales à l'axe (fragment replié « errain à 2 voie », illisibles)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "épaisseur du radier et fondation à l'axe (fragment replié « errain à 2 voie », illisibles)",
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Planche technique (Pl. V.) numérisée partiellement repliée montrant principalement la coupe transversale d'un souterrain courant à une voie (Fig. 5, échelle 1/100) juxtaposée à un fragment de coupe de souterrain à deux voies, sans mention de ligne ni de lieu particulier. Le dessin ne comporte pas de cotes d'altitude ou de niveau (profil-type), et la majorité des petites cotes verticales sont illisibles en raison de la faible résolution du scan ; seuls des rayons (R = 2,15 ; R = 8,75 ; R = 9,35), l'angle (9° 38' 45\") et quelques cotes horizontales restent partiellement visibles."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 286,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:41:10",
+  "image_sha256": "a33c07027b3a936d48f084c19c69aa61b72cdfe072fd6988bd185db2725e8af8",
+  "title": "Profil en long (titre principal absent ; légende d'échelle lisible : « [Éch]elles de 1/15 000e pour les longueurs. 1/600e pour les hauteurs. »)",
+  "line": null,
+  "place": "Porte de Vincennes, Place de la Bastille, Canal St Martin, St Paul, Hôtel de Ville, Rue Marbeuf, Avenue de l'Alma, Place de l'Étoile (Station double), Avenue Kléber, Rue Boissière, Place du Trocadéro",
+  "type": "long_profile",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail : (...)",
+    "place": "Porte de Vincennes",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Porte de Vincennes",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "... poutres (...)",
+    "place": "Porte de Vincennes",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "n de comparaison ...",
+    "place": "Porte de Vincennes – St Paul",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "10m00",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "de comparaison 10m00",
+    "place": "Hôtel de Ville – Avenue de l'Alma",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Galerie de l'Avre",
+    "place": "Place de l'Étoile (Station double)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail ...",
+    "place": "Place de l'Étoile (Station double)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Planche repliée et tronquée montrant trois bandes superposées d'un profil en long du métro de Paris (sans numéro de ligne imprimé) couvrant des tronçons entre Porte de Vincennes, Place de la Bastille (Canal St Martin), St Paul, Hôtel de Ville, Rue Marbeuf, Avenue de l'Alma, Place de l'Étoile (station double), Avenue Kléber, Rue Boissière et Place du Trocadéro, aux échelles 1/15 000e pour les longueurs et 1/600e pour les hauteurs. La numérisation monochrome à fort contraste rend illisibles les chiffres précis des cotes d'altitude en haut à gauche au-dessus de Porte de Vincennes (trois mentions dont « Rail » et « ... poutres »), sous « Galerie de l'Avre » et sous la station Place de l'Étoile (mention « Rail » suivie d'une valeur incertaine pouvant ressembler à 47,40 ou 42,40), ainsi que la cote du plan de comparaison de la première bande ; un « 20 » vertical apparaît en bas à droite de la troisième bande sans légende explicite. Les tableaux sous les bandes 1 et 2 contiennent surtout des distances horizontales, points kilométriques, pentes/rampes et alignements/courbes."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 304,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:41:36",
+  "image_sha256": "443b06b89d393e8d3f317f58e18c317b51182d5460af5368dc25f2a176e14718",
+  "title": "Pl. XIII. — [...]POLIT[...] / [...]EMIÈRE [...] / de la place Victor-Hugo (Coupe transver[...], 1ère Phase, 2e Phase, 3e Phase, 4e Phase)",
+  "line": null,
+  "place": "place Victor-Hugo",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "2.90",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2.90",
+    "place": "place Victor-Hugo",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Planche XIII (pliée et tronquée lors de la numérisation) représentant une coupe transversale partielle et les phases de construction de la voûte et des culées (1ère, 2e, 3e et 4e phases) de l'ouvrage de la place Victor-Hugo, sans numéro de ligne lisible. Aucune cote d'altitude ou de niveau n'apparaît ; seule une dimension verticale (2.90, hauteur entre l'axe horizontal de naissance de la voûte et le bas du piédroit dans la coupe transversale partielle de gauche) est lisible, les autres petites cotes visibles (épaisseur horizontale du piédroit et cotes dans les schémas des 2e et 4e phases) étant horizontales ou illisibles."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 302,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:41:41",
+  "image_sha256": "2a4dddbcdb2ebd0085f3dcffefb367edf2e78c07f4e014963695420d2e215aef",
+  "title": "Pl. XII. — [...]OPOL[...] / [...]MIÈRE — Fig. 1. — [...]u 5e lot. — Reprise des piédroits. Sect[...]essus du collec[...] [...]sversale.",
+  "line": "1",
+  "place": "Collecteur Rivoli (5e lot)",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "2.00",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2.00",
+    "place": "Collecteur Rivoli (5e lot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Collecteur Rivoli (5e lot)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Collecteur Rivoli (5e lot)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Planche XII (Fig. 1) scannée pliée montrant une coupe transversale de la reprise des piédroits sous une voûte construite en terrain compact au-dessus du collecteur Rivoli et du stross (5e lot, ligne 1 d'après le fragment '[...]MIÈRE' et le collecteur Rivoli). Aucune cote d'altitude ou de niveau (rail, chaussée, plan d'eau, radier) n'est visible sur la partie dépliée. Trois cotes verticales de hauteur sont présentes (deux côte à côte dans la partie centrale pliée, dont '2.00' et une valeur voisine illisible vers '2.1x', ainsi qu'une hauteur verticale illisible dans le collecteur Rivoli) ; quelques cotes horizontales/épaisseurs sont aussi visibles ('0.25', '0.80', '1.20', '3.30', '0.75') mais souvent floues ou coupées par les plis."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 306,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:41:45",
+  "image_sha256": "6bed1dd02af889da430af2595963cfb6d8fa794a886935cbbe95142fec40fbd6",
+  "title": "Pl. XIV. Fig. 1. Profil en long de [la] Ligne circulaire N[ord]",
+  "line": "Ligne circulaire Nord (ligne 2 Nord)",
+  "place": "Boulevard de Clichy (Place Blanche), Place Pigalle, Boulevard Rochechouard (Place d'Anvers) ; Boulevard de Belleville (Rue de Belleville, Rue des Couronnes) ; Boulevard de Charonne, Avenue du Trône, Place de la Nation",
+  "type": "long_profile",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Ordonnées du terrain",
+    "place": "3e Lot (Boulevard de Clichy, Place Blanche, Place Pigalle, Boulevard Rochechouard, Place d'Anvers)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Ordonnées du Rail",
+    "place": "3e Lot (Boulevard de Clichy, Place Blanche, Place Pigalle, Boulevard Rochechouard, Place d'Anvers)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Ordonnées du terrain",
+    "place": "7e Lot (Boulevard de Belleville, Rue de Belleville, Rue des Couronnes)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Ordonnées du Rail",
+    "place": "7e Lot (Boulevard de Belleville, Rue de Belleville, Rue des Couronnes)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Planche XIV (Fig. 1), profil en long de la Ligne circulaire Nord (échelle des longueurs 1/15 000, des hauteurs 1/750) présentant trois tronçons partiels (pliés/tronqués) : le 3e Lot (Boulevard de Clichy, Place Blanche, Place Pigalle, Boulevard Rochechouard, Place d'Anvers), le 7e Lot (Boulevard de Belleville, Rue de Belleville, Rue des Couronnes) et la branche passant par le boulevard de Charonne jusqu'à la Place de la Nation. Toutes les cotes verticales inscrites dans les lignes « Ordonnées du terrain » et « Ordonnées du Rail » sont trop petites et empâtées pour être lues sans deviner ; la cote du « Plan de comparaison » est absente ou tronquée, et le tableau des cotes du tronçon inférieur (Boulevard de Charonne / Place de la Nation) est coupé en bas de page."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 300,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:41:49",
+  "image_sha256": "71e3c8b4aac0d8f832ca0563af017d7c82954cd2d49108760f30d96b1bbf1b3d",
+  "title": "PL. XI. — [...]US-STAT[...] — Fig. 2 (Ech. 1/150). [C]oupe suivant 1-2 (fig. 1).",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "roadway",
+    "read_caption": "cote d'altitude entre parenthèses sur la ligne de sol/chaussée au centre (illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "roadway",
+    "read_caption": "cote d'altitude entre parenthèses sur la ligne de sol/chaussée à droite (illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "épaisseur verticale de la voûte à la clé (illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "hauteur verticale de la salle supérieure « [A]CCUMULATEURS » jusqu'à l'intrados de la voûte (illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "cote d'altitude entre parenthèses au niveau supérieur du plancher en « [c]iment armé » (illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "épaisseur verticale du plancher en « [c]iment armé » (illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "hauteur verticale de la salle inférieure « ACCUMULATEURS » sous le plancher en ciment armé (illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "cote d'altitude entre parenthèses au niveau du sol/radier de la salle inférieure « ACCUMULATEURS » (illisible)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "dimensions verticales de la fondation/du radier en bas à droite (illisibles)",
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Planche tronquée (PL. XI., titre partiel « ...US-STAT... », légende « Fig. 2 (Ech. 1/150). [C]oupe suivant 1-2 (fig. 1). ») montrant la coupe transversale partielle d'une sous-station souterraine voûtée à deux niveaux d'accumulateurs séparés par un plancher en ciment armé, sans mention lisible de la ligne de métro ni du lieu ; toutes les cotes d'altitude entre parenthèses et les dimensions verticales portées sur le dessin sont trop petites et floues dans cette numérisation pour être transcrites sans deviner."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 310,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:42:16",
+  "image_sha256": "0cb7d487f80923228cb84ff8ea07aa4a58084b9466584563e716d427a0a481d3",
+  "title": "Pl. XVI — Fig 7. (Echelle 1/20) Poutre de rive, Section des membrures ; Fig. 10. (Echelle 1/20) Poutre de rive, Section des diagonales (planche repliée laissant aussi voir « OLITAIN », « Viaducs de », « Coupe longit », « Fig 5. Co »)",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "950 x 12",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "Âmes 950 x 12 (Fig 7, hauteur et épaisseur des âmes verticales de la membrure, unité mm implicite)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "450x12",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "450x12 (Fig. 10, diagonale B2, plat vertical, début du libellé coupé, unité mm implicite)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "450x12",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "450x12 (Fig. 10, diagonale B3, plat vertical, début du libellé coupé, unité mm implicite)",
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Planche technique (Pl. XVI) numérisée partiellement repliée sur la gauche, représentant des coupes de détail métallique d'une poutre de rive de viaduc (membrures Fig. 7 et diagonales B2/B3 Fig. 10), sans aucune cote d'altitude ou de niveau (rail, radier, chaussée, plan d'eau, etc.). Le nom de la ligne et du viaduc sont coupés par le pli ; une annotation verticale illisible apparaît sur le fragment de coupe longitudinale à gauche."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 314,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:42:29",
+  "image_sha256": "99d0f4ff459ff1243aae3d7e654c49e7eebe9d032ce03c544f203bedb1d0fac7",
+  "title": "Pl. XVIII. [...]POLITA[...] n°s 2 et 3, — Fig. [...]ransversale sur ab (Fig. 10) — [...]d de Ménilmontant.",
+  "line": "n°s 2 et 3",
+  "place": "[...]d de Ménilmontant. (et « Malesherbes » sur la partie gauche repliée)",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "2,00",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "2,00",
+    "place": "[...]d de Ménilmontant.",
+    "legibility": "nette"
+   },
+   {
+    "value": "2,62",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2,62",
+    "place": "[...]d de Ménilmontant.",
+    "legibility": "nette"
+   },
+   {
+    "value": "4,62",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "4,62",
+    "place": "[...]d de Ménilmontant.",
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Planche XVIII partiellement repliée lors de la numérisation, juxtaposant à gauche un fragment de plan (mentions « R = 200 m. », « Malesherbes ») et à droite la moitié droite d'une coupe transversale d'ouvrage voûté légendée « Fig. [...]ransversale sur ab (Fig. 10) » pour les lignes n°s 2 et 3 au droit du « [...]d de Ménilmontant. ». Aucune cote d'altitude n'est visible ; seules trois dimensions verticales apparaissent à droite de la coupe : 2,00 m (hauteur supérieure au-dessus de la ligne horizontale de naissance jusqu'au sommet de l'extrados du piédroit), 2,62 m (hauteur inférieure de cette ligne jusqu'au dessous du radier) et 4,62 m (hauteur verticale totale du piédroit, égale à 2,00 + 2,62). D'autres cotes non verticales sont présentes sur la coupe (largeur horizontale « 2,65 », cote coupée « ...28 », rayon du radier « R = 9,14 »)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 312,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:42:44",
+  "image_sha256": "d17450967b2ac80fba35f4505cdc8bce3fa92610f80e844560a274adaa2912e5",
+  "title": "Pl. XVII - Fig 23. Coupe transversale d'une marquise.",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "4.250",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "4.250 (hauteur totale de la marquise, côté droit)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "2.157",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2,157 (hauteur libre verticale à gauche sous la marquise jusqu'au niveau inférieur)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "1.200",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "1.200 (hauteur verticale du bandeau/bord de toiture à gauche de la marquise)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "700",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "700 (dimension verticale partielle du bandeau gauche de la marquise)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "cotes verticales partielles le long du poteau droit de la marquise (empâtées/illisibles)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "3.875",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,875 (hauteur verticale de la partie inférieure du mur en maçonnerie sur le fragment de coupe à gauche)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "1.880",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "1,880 (hauteur verticale médiane du mur sur le fragment de coupe à gauche ; pourrait être 1,580)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "cote verticale supérieure du mur à gauche (partiellement recouverte par l'encre, possiblement 0,975)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "3.64",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3.64 (dimension verticale sur le fragment tronqué et pivoté en bas à gauche)",
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Dessin technique de la planche Pl. XVII montrant principalement la « Fig 23. (Ech 1/100 ?). Coupe transversale d'une marquise. », entourée de fragments tronqués d'autres coupes (mentions partielles « TAIN DE ... / roite. », « ...ch 1/125) / ...le suivant gh. (Fig 4) » et fragment inversé en bas à gauche), sans indication lisible de ligne de métro ni de lieu. Aucune cote d'altitude ou de niveau (rail, radier, voûte, chaussée, plan d'eau) ne figure sur cette page ; seules des dimensions verticales de construction sont présentes, dont plusieurs petites cotes le long du poteau droit et du bandeau gauche de la marquise sont empâtées et illisibles."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 308,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:42:50",
+  "image_sha256": "12ba668f1aea720c649b5a64ad64a6f4d0da1bfafab5f88a378bc55fcedf8757",
+  "title": "Pl. XV — LE CHEM[...] / [...]RIS. — Fig. 1. (Ech 1/100) Tranchée [couverte] (Sous chaussée. Coupe transversale) ; [Ech 1/100] Coupe transversale ; Fig. 2 à 5. (Ech 1/20) Tranchée couver[te]",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "5,700",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "5,700 (hauteur totale du piédroit gauche et du radier sous le tablier)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "1,500",
+    "unit": "m",
+    "object": "roadway",
+    "read_caption": "1,500 (hauteur de la partie supérieure sous chaussée / tablier métallique à gauche)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "4,500",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "4,500 (hauteur du piédroit gauche dans la maçonnerie, au-dessus du radier)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "1,200",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "1,200 (hauteur de la partie inférieure du piédroit / radier à gauche)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "3,250",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,250 (hauteur verticale le long du parement intérieur du piédroit gauche)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "700",
+    "unit": "mm",
+    "object": "vault",
+    "read_caption": "700 (hauteur de poutre / voussette du tablier métallique)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "3,656",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Hauteur libre minimum 3,656",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "4,300",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "minimum 4,300 (hauteur libre verticale sous tablier)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "3,300",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,300 (hauteur verticale intérieure au droit de la voie)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "2,120",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2,120 (hauteur verticale au niveau du gabarit)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "1,100",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "1,100 (hauteur verticale au-dessus du niveau du rail)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "900",
+    "unit": "mm",
+    "object": "rail",
+    "read_caption": "900 (hauteur verticale au-dessus du rail)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "300",
+    "unit": "mm",
+    "object": "rail",
+    "read_caption": "300 (petite cote verticale au-dessus du rail)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "500",
+    "unit": "mm",
+    "object": "invert",
+    "read_caption": "500 (épaisseur verticale du radier sous la voie)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "54.75)",
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "54.75) (cote d'altitude au niveau du terrain / sommet du mur de soutènement, coupe de droite)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "Hauteur variable",
+    "unit": null,
+    "object": "other",
+    "read_caption": "Hauteur variable (hauteur totale du mur de soutènement à droite)",
+    "place": null,
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Planche technique (Pl. XV) pliée/tronquée au milieu, réunissant à gauche la « Fig. 1. (Ech 1/100) Tranchée [couverte] (Sous chaussée. Coupe transversale) », à droite une « [Ech 1/100] Coupe transversale » d'un mur de soutènement (fruit 1/10) de tranchée ouverte, et en bas à gauche un fragment de « Fig. 2 à 5. (Ech 1/20) Tranchée couver[te] » (Fig. 3, détail de poutre métallique) ; aucune ligne de métro ni aucun lieu n'est lisible sur ce fragment. Plusieurs cotes de Fig. 1 sont partiellement masquées par les hachures ou empâtées (4,500 ou 4,550 ; 3,656 ou 3,655 ; 4,300 dont le 3 est empâté)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 25,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:43:06",
+  "image_sha256": "c26614c9cd7e26c0625556404a422ee6ee5d83062ad527336d8bf503dc9be58c",
+  "title": "Fig. 1 et 2. — Ligne circulaire par les anciens boulevards extérieurs (rive gauche).",
+  "line": "Ligne 2 (2 Nord et 2 Sud), avec lignes 1, 5 et 6",
+  "place": "Paris (anciens boulevards extérieurs, rive gauche : Porte Maillot, Porte Dauphine, Place de l'Étoile, Gare de l'Est, Gare du Nord, Place de la Bastille, Pont d'Austerlitz, Gare de Lyon, Place de la Nation, Porte de Vincennes, Place d'Italie)",
+  "type": "plan",
+  "elevations": [],
+  "remarks": "Deux plans schématiques du réseau métropolitain de Paris intitulés « Fig. 1 et 2. — Ligne circulaire par les anciens boulevards extérieurs (rive gauche). » (légendes internes : « Tracés fixés par la loi du 30 mars 1898. » pour la fig. 1 et « Ligne N° 2 Sud » pour la fig. 2), illustrant les lignes 1, 2 (2 Nord et 2 Sud), 5 et 6 sans aucune cote d'altitude, de niveau ni dimension verticale."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 29,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:43:28",
+  "image_sha256": "e9336b7451eb881d1742c716985b684076075eb375b374886a2c1c9fbee45a08",
+  "title": "Fig. 3. — Plan d'ensemble de la ligne.",
+  "line": "Ligne en construction de Place de l'Étoile à Place de la Bastille (mentions visibles : Ligne N° 1, Ligne N° 2, Ligne N° 4, Ligne N° 5, Ligne N° 6, Ligne N° 8)",
+  "place": "Paris (Place de l'Étoile, Trocadéro, Quai de Passy, Quai de Grenelle, Cambronne, Gare Montparnasse, Boulevard Raspail, Place Denfert-Rochereau, Place d'Italie, Gare d'Orléans, Mazas, Place de la Bastille)",
+  "type": "plan",
+  "elevations": [],
+  "remarks": "Plan d'ensemble intitulé « Fig. 3. — Plan d'ensemble de la ligne. » montrant le tracé d'une ligne de métro en construction à Paris entre la Place de l'Étoile et la Place de la Bastille (découpé en 11 lots, sections Ouest et Est) avec la légende des lignes en exploitation, en construction, projetées et des stations ; aucune cote d'altitude, de niveau ou dimension verticale ne figure sur ce plan."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 76,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:43:33",
+  "image_sha256": "66142b018026f9efaf86e86969c028fdf4786907d47d2d50240c64942a3f6c8c",
+  "title": "Fig. 10.",
+  "line": "Ligne circulaire Sud",
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "0,30",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "Épaisseur de la voûte à la clef (sans libellé imprimé sur le dessin)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "0,75",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "Hauteur / rayon de la voûte en plein cintre, de la ligne de naissance à l'intrados (sans libellé imprimé)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "1,15",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Hauteur verticale intérieure sous la ligne de naissance de la voûte jusqu'au niveau supérieur du radier (sans libellé imprimé)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "0,30",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "Épaisseur du radier dans l'axe (sans libellé imprimé sur le dessin)",
+    "place": null,
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Coupe transversale cotée (légendée « Fig. 10. ») d'une galerie voûtée à câbles équipée de consoles latérales, publiée page 53 sous le titre courant « LIGNE CIRCULAIRE SUD » (le texte voisin sur la sous-station La Motte-Picquet, 135 boulevard de Grenelle près de la ligne n° 8, renvoie à la fig. 11). Aucune cote d'altitude ou de niveau n'apparaît ; seules des dimensions constructives sont indiquées. Dimensions horizontales également lisibles sur le dessin : 0,30 m (épaisseur du piédroit gauche), 0,75 m et 0,75 m (demi-largeurs aux naissances), 0,30 m (épaisseur du piédroit droit) et 1,50 m (largeur intérieure à la base)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 78,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:43:36",
+  "image_sha256": "73b3855415322ddca07f8af9f2beed19968fc8dc8da9296318416fee2ae41b56",
+  "title": "Fig. 12.",
+  "line": "Ligne circulaire Sud (ligne n° 2 Sud)",
+  "place": "Boulevard de Grenelle (chaussée Nord), entre la sous-station et la station « La Motte-Picquet »",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": "Boulevard de Grenelle (chaussée Nord), vers la station La Motte-Picquet",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": "Boulevard de Grenelle (chaussée Nord), vers la station La Motte-Picquet",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Boulevard de Grenelle (chaussée Nord), vers la station La Motte-Picquet",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": "Boulevard de Grenelle (chaussée Nord), vers la station La Motte-Picquet",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale (Fig. 12, p. 55) de la galerie spéciale de canalisations de la ligne circulaire Sud (ligne n° 2 Sud) suivant la chaussée Nord du boulevard de Grenelle jusqu'à la station « La Motte-Picquet ». Le dessin ne comporte aucune cote d'altitude ou de niveau, seulement des dimensions de la section (épaisseur de la voûte à la clef, hauteur intérieure de la voûte au-dessus des naissances, hauteur intérieure entre les naissances et le fond de galerie, épaisseur du radier, ainsi que des cotes horizontales), mais tous les chiffres imprimés sont trop petits et empâtés sur ce scan pour être lus de manière fiable."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt01biengoog",
+  "view": 316,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:43:40",
+  "image_sha256": "422055406d7e0e52537b28914bb6654acec3a57d524e1262473d5a0a94bd4321",
+  "title": "Pl. XIX — Profil en long d'un tronçon du métro montrant l'écoulement des eaux et les puisards (fragment de légende lisible : « ... des eaux du viaduc »), accolé à gauche à un fragment replié d'une coupe transversale (« ...ux voies. (...sversale . »).",
+  "line": "Ligne 2 (non imprimée sur le fragment visible, identifiable par les rues : Louis-Blanc, Meaux, Couronnes, Avenue de la République)",
+  "place": "Entre R. Louis Blanc (PK 6.199,85) et au-delà de l'Avenue de la République (PK 9.421,51), passant par Rue de Meaux et Rue des Couronnes",
+  "type": "long_profile",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "cote d'altitude illisible (collée au texte « Tranchée ouverte »)",
+    "place": "R. Louis Blanc (Tranchée ouverte, PK 6.199,85)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "49,77",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "49,77 (au droit de Puisard 2 / Ecoulement direct)",
+    "place": "Rue de Meaux (Puisard 2)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "46,35",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "46,35 (au droit de Puisard n° 3 ; chiffre des dixièmes empâté, pourrait être 1 ou 5)",
+    "place": "Rue des Couronnes (Puisard n° 3, K. 7.652,25)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "44,38",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "44,38 (au droit de Puisard n° 4)",
+    "place": "Avenue de la République (Puisard n° 4, K. 8.447,31)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "La planche (Pl. XIX) a été numérisée partiellement repliée : la partie gauche montre un fragment tronqué d'une coupe transversale (avec des cotes horizontales ou partielles telles que 2,40 et 1,56, et des cotes verticales coupées ou illisibles), tandis que la partie droite montre un extrait de profil en long (repères B, D, E, F) portant des points kilométriques (6.199,85 ; 6.422,86 ; K. 7.652,25 ; 7.855,51 ; K. 8.447,31 ; 9.421,51) et des longueurs horizontales en bas (128,90 ; 1k 229,50 ; 795,06 ou 895,06 ; 1k 526,16 ; 1k 456,00). L'intitulé de la ligne de cotes d'altitude (probablement le radier ou le fond des puisards) est masqué par le pli à gauche."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 97,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:44:09",
+  "image_sha256": "c8c6d5574eaf217103effe34827e8589b3e31357a2fe4b2d05e11f192077cbce",
+  "title": "Fig. 14. — Type de pénétration des escaliers d'accès aux quais dans les stations souterraines. — Pénétration par le mur pignon de la station. Plan.",
+  "line": null,
+  "place": null,
+  "type": "plan",
+  "elevations": [
+   {
+    "value": "39,47",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "(39,47)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "39,45",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (39,45)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "38,60",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (38,60)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "39,45",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (39,45)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "40,91",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(40,91)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "42,51",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(42,51)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "45,23",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(45,23)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0,16",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Les marches des escaliers ont 0,16 m. de hauteur",
+    "place": null,
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Plan type (page 74, « Le Chemin de fer métropolitain municipal de Paris ») montrant la pénétration par le mur pignon des escaliers d'accès aux quais dans les stations souterraines, sans ligne de métro ni lieu spécifique indiqué. Les cotes entre parenthèses sont des cotes de niveau : (39,47) côté mur du quai gauche, (39,45) sur chacun des deux quais, (38,60) au rail, (40,91) sur le palier intermédiaire de l'escalier de droite, (42,51) dans le couloir central et (45,23) (superposée aux traits des marches, lecture douteuse) en haut de l'escalier d'accès au couloir. La hauteur des marches (0,16 m) figure dans le texte explicatif sous la figure ; les autres cotes du dessin sont des dimensions horizontales."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 103,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:44:11",
+  "image_sha256": "c0fb2b3baf8e96b874c9ddcf06697257c3870c7746b164478244220ab2a8df56",
+  "title": "Fig. 17. (Ech. 1/250.) — Accès à la station « Place Saint-Jacques ». — Plan.",
+  "line": null,
+  "place": "Station Place Saint-Jacques",
+  "type": "plan",
+  "elevations": [
+   {
+    "value": "52.31",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (52.31)",
+    "place": "Station Place Saint-Jacques (quai côté gauche du dessin)",
+    "legibility": "nette"
+   },
+   {
+    "value": "52.31",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (52.31)",
+    "place": "Station Place Saint-Jacques (quai côté droit du dessin)",
+    "legibility": "nette"
+   },
+   {
+    "value": "54.39",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(54.39)",
+    "place": "Station Place Saint-Jacques (palier intermédiaire de l'escalier gauche)",
+    "legibility": "nette"
+   },
+   {
+    "value": "54.39",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(54.39)",
+    "place": "Station Place Saint-Jacques (palier intermédiaire de l'escalier droit)",
+    "legibility": "nette"
+   },
+   {
+    "value": "56.47",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(56.47)",
+    "place": "Station Place Saint-Jacques (palier supérieur de l'escalier gauche)",
+    "legibility": "nette"
+   },
+   {
+    "value": "56.47",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(56.47)",
+    "place": "Station Place Saint-Jacques (palier supérieur de l'escalier droit)",
+    "legibility": "nette"
+   },
+   {
+    "value": "56,47",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(56,47)",
+    "place": "Station Place Saint-Jacques (édicule)",
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Plan à l'échelle 1/250 de l'accès (édicule, escaliers et quais) à la station « Place Saint-Jacques », orienté entre « Côté Place de l'Étoile » et « Côté Pont d'Austerlitz » (numéro de ligne non mentionné sur la page). Les autres chiffres figurant sur le dessin sont des dimensions horizontales (longueurs et largeurs) et non des cotes d'altitude ou dimensions verticales."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 98,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:44:30",
+  "image_sha256": "f47f9d16a8337c9e6a6430b13543c41e8da8650c9923c305c3c330e438f89c80",
+  "title": "Fig. 45. — Type de pénétration des escaliers d'accès aux quais dans les stations souterraines. Pénétration par les culées de la station. Plan.",
+  "line": "Ligne circulaire Sud",
+  "place": null,
+  "type": "plan",
+  "elevations": [
+   {
+    "value": "47.54",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (47.54)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "48.39",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (48.39)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "48.39",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (48.39)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "48.39",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "(48.39)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "48.39",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "(48.39)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "50.57",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(50.57)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "50.57",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(50.57)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "52.71",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(52.71)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "52.71",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(52.71)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Plan type (p. 75, Ligne circulaire Sud, sans station nommée) intitulé « Fig. 45. — Type de pénétration des escaliers d'accès aux quais dans les stations souterraines — Pénétration par les culées de la station. Plan. » montrant la salle des billets, les couloirs, les escaliers et les quais. Les deux cotes (48.39) sans libellé correspondent aux paliers bas des escaliers au niveau des quais ; les deux cotes (50.57) correspondent aux paliers intermédiaires des escaliers (dernier chiffre peu net, traversé par des traits) ; les deux cotes (52.71) correspondent à la salle de distribution (billets/Change) et au palier haut de l'escalier opposé (cette dernière traversée par un trait) ; une dernière cote d'altitude au sommet de l'escalier d'accès extérieur (en bas à gauche, débutant par 55.) est illisible en raison de traits superposés. Les autres chiffres figurant sur le dessin sont des dimensions horizontales en plan."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 115,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:44:31",
+  "image_sha256": "13837dc0fde9c4df6d7964b857d3cbadb54b46c3698755f8bbd8a893b615d71b",
+  "title": "Fig. 23.",
+  "line": null,
+  "place": "rue Alboni",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "0.07",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.07",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.10",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.10",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.10",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.10",
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "La figure « Fig. 23. » (page 90 de « Le Chemin de fer métropolitain municipal de Paris », ligne non précisée sur la page, texte environnant consacré à la station de la rue Alboni) est une coupe transversale de détail d'un ouvrage en béton armé (annoté deux fois « 5 Aciers de 7 m/m p. m. » et deux fois « Cote variable » horizontalement) ne comportant aucune cote d'altitude ni de niveau. Plusieurs petites dimensions verticales du dessin sont floues ou illisibles (notamment la cote verticale en haut à droite de la paroi et la cote dans la partie supérieure de la zone hachurée) ; des cotes horizontales ou transversales figurent aussi (« 0.30 » à la base, « 0.65 » dans la zone hachurée). À titre contextuel, le texte de la page (hors dessin) mentionne des fondations descendant jusqu'à 19,90 m au-dessous du sol de la voie publique (rue Alboni) et des voûtes de décharge de 1 mètre de flèche."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 157,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:44:48",
+  "image_sha256": "3fc7ad3081abf6c98957185cbadf53037a1f1259c558876007abb14f7ae620a3",
+  "title": "Fig. 44 et Fig. 45 : schémas des dispositions de la boucle de la place d'Italie (lignes n° 2 Sud, n° 5 et n° 6)",
+  "line": "Ligne n° 2 Sud, Ligne n° 5, Ligne n° 6",
+  "place": "Place d'Italie (côtés Place de l'Étoile, Pont d'Austerlitz, Place de la Nation)",
+  "type": "plan",
+  "elevations": [],
+  "remarks": "Page 132 contenant deux schémas en plan (Fig. 44 et Fig. 45) représentant les dispositions de la boucle et des raccordements de la place d'Italie pour les lignes n° 2 Sud (prolongée par la ligne n° 5) et n° 6 ; aucune cote d'altitude, de niveau ni dimension verticale n'est portée sur les dessins."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 116,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:44:49",
+  "image_sha256": "b907a6a5e028c76896cb5b77efb0d9938ccf395a2dde07f25101c49ef62b649a",
+  "title": "Fig. 24. — Coupe transversale d'un mur de soutènement en béton armé (Ligne Circulaire Sud, p. 91) soutenant les terres d'un square en bordure des escaliers d'une station.",
+  "line": "Ligne Circulaire Sud",
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.65",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.65",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Aucune cote d'altitude ou de niveau (rail, radier, voûte, chaussée, plan d'eau) ne figure sur Fig. 24. Le dessin comporte deux mentions « Cote variable » (au sommet et sur la console intermédiaire), des indications de ferraillage (dont « 5 aciers de 7 m/m p.m. ») et plusieurs petites cotes de dimensions verticales (tête du mur à gauche et à droite, bloc hachuré à droite au-dessus et au droit de la console, épaisseur de la semelle inférieure) presque toutes illisibles en raison de la petite taille et du bavure d'encre, à l'exception de « 0.65 » (lecture douteuse) sur la partie supérieure du bloc hachuré. Le nom précis de la station et du square n'apparaît pas sur cette page (le texte indique seulement des escaliers en contre-bas du sol du square sur des hauteurs variables atteignant jusqu'à 3 mètres)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 152,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:44:53",
+  "image_sha256": "849b753c0eef121d7dbe6b7d71d69b11be421962cae530e34696b7ab9d9402ee",
+  "title": "Fig. 39 à 41 (Ech. 1/40). — Passerelle du boulevard Saint-Jacques. Détails du tablier. Dessin technique de détail en béton armé (coupe longitudinale suivant ab, plan vu du dessous et coupe transversale suivant cd) du tablier de la passerelle du boulevard Saint-Jacques sur la Ligne circulaire Sud.",
+  "line": "Ligne circulaire Sud",
+  "place": "Passerelle du boulevard Saint-Jacques",
+  "type": "other",
+  "elevations": [
+   {
+    "value": "0.35",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.35",
+    "place": "Passerelle du boulevard Saint-Jacques (extrémité gauche du tablier, Fig. 39)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.42",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.42",
+    "place": "Passerelle du boulevard Saint-Jacques (extrémité droite du tablier, côté axe du chemin de fer, Fig. 39)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Passerelle du boulevard Saint-Jacques (retombée de poutre à droite du repère a, Fig. 41)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Page 127 regroupant trois figures à l'échelle 1/40 : Fig. 39 (Coupe longitudinale suivant ab), Fig. 40 (Plan, vu du dessous) et Fig. 41 (Coupe suivant cd, transversale). Aucune cote d'altitude ou de niveau (rail, radier, voûte, chaussée, plan d'eau) ne figure sur le dessin ; la majorité des cotes présentes sont des dimensions horizontales et des caractéristiques d'armatures (longueurs, diamètres en mm et espacements des barres)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 158,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:44:55",
+  "image_sha256": "bfe4237fd02deca68ed9374939ae796d959d303d703635bb01b6684c53e3e983",
+  "title": "Fig. 46 (Ech. 1/2500). — Boucle de la place d'Italie. — Plan général.",
+  "line": null,
+  "place": "Place d'Italie (XIIIe arrondissement), Paris",
+  "type": "plan",
+  "elevations": [],
+  "remarks": "Plan général à l'échelle 1/2500 de la boucle de la place d'Italie (stations « Place d'Italie » et raccordement vers les « Ateliers et Dépôts dits d'Italie »), indiquant les directions « Côté Place de l'Étoile », « Côté Place de la Nation » et « Côté Pont d'Austerlitz » sans numéro de ligne inscrit. S'agissant d'un plan horizontal, aucune cote d'altitude, de niveau ni dimension verticale n'y figure (les seules cotes numériques présentes sont des rayons de courbure en plan tels que R. 40m, R. 65m, R. 75m, R. 90m, R. 150m, R. 200m et R. 300m)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 180,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:45:21",
+  "image_sha256": "c099b8496af6ec670114128341129ebb62192e145600c0a3c0c788bd75a7375f",
+  "title": "Fig. 57. — Section de la membrure des arcs",
+  "line": "Ligne circulaire Sud",
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "490",
+    "unit": null,
+    "object": "other",
+    "read_caption": "Semelle de 490 (membrure supérieure)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "100x100x12",
+    "unit": null,
+    "object": "other",
+    "read_caption": "100x100x12 (cornière, membrure supérieure)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "280x12",
+    "unit": null,
+    "object": "other",
+    "read_caption": "280x12 (tôle, membrure supérieure)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "450x12",
+    "unit": null,
+    "object": "other",
+    "read_caption": "450x12 (âme verticale, membrure supérieure)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "450x12",
+    "unit": null,
+    "object": "other",
+    "read_caption": "450x12 (âme verticale, membrure inférieure)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "280x12",
+    "unit": null,
+    "object": "other",
+    "read_caption": "280x12 (tôle, membrure inférieure)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "100x100x12",
+    "unit": null,
+    "object": "other",
+    "read_caption": "100x100x12 (cornière, membrure inférieure)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "410",
+    "unit": null,
+    "object": "other",
+    "read_caption": "Semelle de 410 (membrure inférieure)",
+    "place": null,
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "La figure 57 (p. 151, Ligne circulaire Sud, lieu exact non précisé sur la page qui mentionne seulement « le viaduc ») représente la coupe transversale de la membrure des arcs métalliques. Le dessin ne comporte aucune cote d'altitude ou de niveau (rail, radier, voûte, chaussée, plan d'eau), mais uniquement les dimensions des profilés métalliques (âmes, cornières et semelles), sans unité inscrite sur le dessin (usuellement en millimètres). Le chiffre « 4 » de la cote « 450x12 » sur la membrure supérieure est légèrement empâté."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 268,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:45:30",
+  "image_sha256": "20392441002bdff68e824af3203be161a565e641ea85af0b0467b4864f323f63",
+  "title": "Fig. 92. — Coupe longitudinale d'un quai de station ; Fig. 93. — Coupe transversale d'une bordure de quai (ligne du boulevard de Courcelles à Ménilmontant, sans lieu particulier précisé).",
+  "line": "Ligne du boulevard de Courcelles à Ménilmontant (ligne n° 3)",
+  "place": null,
+  "type": "section_longitudinale",
+  "elevations": [
+   {
+    "value": "0.06",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "0.06",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.015",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "0.015",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.15",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "0.15",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.05",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "0.05",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.18",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "0.18",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.07",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "0.07",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "0.11",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "0.11",
+    "place": null,
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "La page 239 comporte deux figures sans cotes d'altitude : Fig. 92 (coupe longitudinale d'un quai de station avec mention « Voûtelette en briques à plat hourdées au ciment ») et Fig. 93 (coupe transversale d'une bordure de quai). Sur la Fig. 92, les cotes verticales sont très petites : 0.06 à l'extrémité gauche, 0.015 pour la couche supérieure au centre, une cote illisible juste dessous au-dessus de la clé de la voûtelette centrale, 0.15 pour la flèche de la voûtelette centrale, 0.05 sous la naissance gauche de cette voûtelette et une cote illisible dans le massif adjacent (les cotes horizontales 0.30, 1m.82 et la cote de travée gauche ne sont pas listées). Sur la Fig. 93, les hauteurs verticales de la bordure de quai sont 0.18 (hauteur totale à gauche, légèrement empâtée) et 0.07 + 0.11 à droite (largeurs horizontales 0.45 et 0.35, rayons R=0.01)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 300,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:45:50",
+  "image_sha256": "b0c3c0d2f520e2656abbe87ce9a0cc91bfbed1bbb30da43dad950893b324fdb1",
+  "title": "Fig. 101 à 103. Schéma des caractéristiques d'une automotrice. (Fig. 101. — Élévation ; Fig. 102. — Plan ; Fig. 103. — Vue en bout.)",
+  "line": "Ligne du Boulevard de Courcelles à Ménilmontant",
+  "place": null,
+  "type": "other",
+  "elevations": [
+   {
+    "value": "3,350",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Hauteur totale : 3,350 (Fig. 103, Vue en bout ; également indiquée 3,350 sur la Fig. 101, Élévation, du rail au sommet de la toiture)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "2,300",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2,300 (Fig. 103, Vue en bout : hauteur de la caisse, du bas de caisse au sommet de la toiture)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "1,050",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "1,050 (Fig. 101 et Fig. 103 : hauteur du plan de roulement/rail au bas de caisse)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "2,163",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2,163 (Fig. 101 et Fig. 103 : hauteur des parois de la caisse jusqu'à la naissance de la toiture)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0,137",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0,137 (Fig. 101 et Fig. 103 : hauteur de la courbure/flèche de la toiture)",
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Dessin technique de matériel roulant (page 269, Ligne du Boulevard de Courcelles à Ménilmontant) intitulé « Fig. 101 à 103. Schéma des caractéristiques d'une automotrice », présentant une élévation (Fig. 101), un plan (Fig. 102) et une vue en bout (Fig. 103), sans lieu précis indiqué. Le dessin est pivoté à 90° sur la page et ne comporte aucune cote d'altitude ni de niveau d'infrastructure (rail, radier, voûte, chaussée) ; seules les dimensions verticales de l'automotrice ont été transcrites."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 322,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:45:53",
+  "image_sha256": "f95c8ad08ae0377cef52dab37e62e48952d925a7837651e5092b7aca843dc617",
+  "title": "Fig. 120. — Contacteur Westinghouse, type « Turret ». Coupe diamétrale.",
+  "line": "Ligne du boulevard de Courcelles à Ménilmontant",
+  "place": null,
+  "type": "other",
+  "elevations": [
+   {
+    "value": "0,635",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0,635",
+    "place": null,
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Coupe diamétrale d'un contacteur Westinghouse de type « Turret » (Fig. 120, matériel électrique de traction, sans lieu géographique associé, chapitre « Ligne du boulevard de Courcelles à Ménilmontant », p. 287), mesurant 0,635 (hauteur totale, unité non inscrite mais en mètres par convention) et présentant également une cote horizontale de diamètre lue « diam.e 1,00 » ; la page comporte aussi une photographie sans cote (« Fig. 121. — Contacteur Westinghouse (Turret). Vue extérieure, l'enveloppe protectrice supérieure enlevée. »)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 302,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:46:09",
+  "image_sha256": "87c233ab331e1a235e154bd57bcfe554f50d881aed91261d2698da8182ecab61",
+  "title": "Fig. 105 à 107. Schéma des caractéristiques d'une voiture d'attelage (Fig. 105. — Élévation ; Fig. 106. — Plan ; Fig. 107. — Vue en bout)",
+  "line": "Ligne du boulevard de Courcelles à Ménilmontant",
+  "place": null,
+  "type": "other",
+  "elevations": [
+   {
+    "value": "3,400",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Du dessus du rail au-dessus du lanterneau (Fig. 107 et Fig. 105)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "2,336",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Hauteur de la caisse au-dessus du châssis jusqu'au-dessus du lanterneau (sans libellé textuel, Fig. 105 et Fig. 107)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "1,064",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Hauteur du dessus du rail au dessous de la caisse (sans libellé textuel, Fig. 105 et Fig. 107)",
+    "place": null,
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Page 271 (en-tête : « LIGNE DU BOULEVARD DE COURCELLES A MÉNILMONTANT ») présentant un schéma en élévation, plan et vue en bout d'une voiture d'attelage (matériel roulant, sans lieu ni cote d'altitude ou de nivellement) ; le dessin est imprimé pivoté de 90° dans le sens antihoraire et les autres cotes lisibles sont des longueurs ou largeurs (longueur hors tampons 13,070, longueur de la caisse 12,870, longueur du châssis 12,850, largeur de la caisse 2,400, en dehors des corniches 2,480)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 267,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:46:11",
+  "image_sha256": "7f2d6efe16b1c09567cf135935b28604f34671fb219d1c3d06740c7397bdb44d",
+  "title": "Fig. 88 à 91. — Station avec plancher métallique sous chaussée (Fig. 88 : Coupe transversale, Éch. 1/100 ; Fig. 89 : Section de la poutre suivant ab, Éch. 1:100 ; Fig. 90 : Plan du tablier métallique, Éch. 1/1000 ; Fig. 91 : Coupe horizontale au-dessous du tablier, Éch. 1/1000)",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "4m80",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Hauteur libre = 4m80 (du rail au-dessous du tablier métallique, Fig. 88)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "970",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "970 (hauteur du tablier métallique à l'extrémité gauche, Fig. 88)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "1,380",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "1,380 (hauteur de la partie supérieure du piédroit gauche jusqu'au redan, Fig. 88)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "3,600",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,600 (hauteur de la partie inférieure du piédroit gauche du redan à la base, Fig. 88)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "850",
+    "unit": "mm",
+    "object": "platform",
+    "read_caption": "850 (hauteur du quai par rapport au rail, côté gauche, Fig. 88)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "100",
+    "unit": "mm",
+    "object": "platform",
+    "read_caption": "100 (hauteur de bordure/saillie près du quai gauche, Fig. 88)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "500",
+    "unit": "mm",
+    "object": "invert",
+    "read_caption": "500 (épaisseur verticale du radier au centre, Fig. 88)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "3,400",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,400 (hauteur du gabarit de voiture au-dessus du rail, Fig. 88)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "3,890",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,890 (hauteur verticale entre le dessus du radier et le haut du gabarit au centre, Fig. 88)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "3,656",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,656 (hauteur libre entre le quai droit et la sous-face de la poutre courbe R = 20m570, Fig. 88)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "roadway",
+    "read_caption": "Cotes d'épaisseur de la chaussée au-dessus du tablier métallique (extrémité gauche, Fig. 88) : illisibles",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Cote verticale côté gauche sous la poutre courbe R = 20m570 (Fig. 88) : illisible (commence par 4,...)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Pente totale de ... (sur le quai droit, Fig. 88) : valeur chiffrée illisible dans les hachures",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "960",
+    "unit": "mm",
+    "object": "other",
+    "read_caption": "960 (hauteur de la section de poutre métallique suivant ab, Fig. 89)",
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Dessin technique type d'une station avec plancher métallique sous chaussée (Fig. 88 à 91), sans indication de ligne de métro ni de lieu précis, pivoté à 90° dans le sens antihoraire sur l'image. Aucune cote d'altitude (niveau NGF) n'est portée ; seules figurent des dimensions constructives (cotes verticales transcrites ci-dessus, en mètres avec virgule ou en millimètres sans virgule selon la convention du dessin ; les Fig. 90 et 91 sont des vues en plan ne comportant que des cotes horizontales, dont la longueur de quai de 75m00 et la largeur intérieure de 13,500 m)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 349,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:46:22",
+  "image_sha256": "8804aab4019af2474db29e62c200bb773f55bea7526f2280eabf9ecafeee81d0",
+  "title": "Fig. 135. — Accès à la station « Opéra ». — Plan d'ensemble.",
+  "line": "Ligne n° 3 du Boulevard de Courcelles à Ménilmontant",
+  "place": "Station Opéra, Rue Auber, Place de l'Opéra, Boulevard des Capucines",
+  "type": "plan",
+  "elevations": [
+   {
+    "value": "29.50",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (29.50)",
+    "place": "Station Opéra (Rue Auber, quai côté Opéra)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "28.70",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (28.70)",
+    "place": "Station Opéra (Rue Auber)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "29.50",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (29.50)",
+    "place": "Station Opéra (Rue Auber, quai opposé à l'Opéra)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Plan d'ensemble de l'accès à la station Opéra de la ligne n° 3 (orientation pivotée de 90° dans le sens antihoraire). De nombreuses autres cotes de niveau entre parenthèses (paliers, couloirs, escaliers, abords de la place de l'Opéra, rue Auber et boulevard des Capucines, ainsi que le long des parois de la station) figurent sur le plan mais sont trop petites ou floues sur cette numérisation pour être lues de manière fiable sans deviner."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 350,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:46:36",
+  "image_sha256": "72c21bfe7252f8b72a3e477133651c635a875546189709c9707f7ca259df2df6",
+  "title": "Fig. 136. — Accès à la station « Rue Saint-Denis » (aujourd'hui dénommée « Boulevard de Sébastopol-Rue Réaumur »). Plan.",
+  "line": "Ligne n° 3 (du Boulevard de Courcelles à Ménilmontant), avec croisement de la ligne n° 4 (de la Porte de Clignancourt à la Porte d'Orléans)",
+  "place": "Station « Rue Saint-Denis » (aujourd'hui « Boulevard de Sébastopol-Rue Réaumur »), entre la rue Saint-Denis, la rue de Palestro et le boulevard Sébastopol",
+  "type": "plan",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (...)",
+    "place": "Station Rue Saint-Denis, extrémité côté Boulevard de Courcelles (quai nord)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (...)",
+    "place": "Station Rue Saint-Denis, extrémité côté Boulevard de Courcelles",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (...)",
+    "place": "Station Rue Saint-Denis, extrémité côté Boulevard de Courcelles (quai sud)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (...)",
+    "place": "Station Rue Saint-Denis, extrémité côté Ménilmontant (quai nord)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (...)",
+    "place": "Station Rue Saint-Denis, extrémité côté Ménilmontant",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (...)",
+    "place": "Station Rue Saint-Denis, extrémité côté Ménilmontant (quai sud)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Accès, escaliers et couloirs côté rue de Palestro et boulevard Sébastopol",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Plan horizontal (orienté à 90° dans le sens antihoraire) représentant les accès à la station « Rue Saint-Denis » (aujourd'hui « Boulevard de Sébastopol-Rue Réaumur ») sur la ligne n° 3 du métro de Paris, à l'intersection de la rue Saint-Denis, de la rue de Palestro et du boulevard Sébastopol où passe la ligne n° 4. La résolution et le flou de la numérisation rendent toutes les valeurs numériques des cotes de niveau (quais, rails, paliers et couloirs) illisibles sans certitude."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 356,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:46:51",
+  "image_sha256": "1b99bbfc298f8fa3be2775b3cfc741d33dea3f34178d463124d3f5479537035e",
+  "title": "Fig. 138. — Accès à la station « Père-Lachaise ». — Plan.",
+  "line": "Ligne n° 2 Nord et Ligne n° 3 (du Boulevard de Courcelles à Ménilmontant)",
+  "place": "Station Père-Lachaise (Avenue de la République, Boulevard de Ménilmontant, Avenue Gambetta, Rue du Chemin Vert)",
+  "type": "plan",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (...)",
+    "place": "Station Père-Lachaise, ligne n° 3, direction de Courcelles",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (...)",
+    "place": "Station Père-Lachaise, ligne n° 3, direction de Ménilmontant",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (...)",
+    "place": "Station Père-Lachaise, ligne n° 2 Nord, direction Place de l'Étoile",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (...)",
+    "place": "Station Père-Lachaise, ligne n° 2 Nord, direction Place de la Nation",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Plan des accès et couloirs de correspondance de la station « Père-Lachaise » entre la ligne n° 2 Nord (boulevard de Ménilmontant) et la ligne n° 3 (avenue de la République / avenue Gambetta), avec la salle de distribution des billets commune. L'image est orientée à 90° dans le sens antihoraire et sa résolution est trop faible pour lire de façon fiable les chiffres des cotes d'altitude entre parenthèses (quais des deux lignes, paliers d'escaliers, couloir conduisant à la ligne n° 3, abords de la salle de distribution des billets) ainsi que la valeur de la pente indiquée dans le couloir."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 364,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:46:51",
+  "image_sha256": "c8bdee7de22d4272a89dac24199c2e59179bbb83b23138c365d49f445b1efe9d",
+  "title": "Fig. 147. — Accès à la station « La Bourse ». Coupe longitudinale.",
+  "line": "Ligne du boulevard de Courcelles à Ménilmontant",
+  "place": "Station « La Bourse »",
+  "type": "section_longitudinale",
+  "elevations": [
+   {
+    "value": "36.30",
+    "unit": "m",
+    "object": "terrain",
+    "read_caption": "Sol (36.30)",
+    "place": "Station « La Bourse »",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.30",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.30",
+    "place": "Station « La Bourse » (hauteur du socle sous la grille)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe longitudinale de l'accès à la station « La Bourse » sur la ligne du boulevard de Courcelles à Ménilmontant (Fig. 147, p. 323), montrant le début de l'escalier, le candélabre et une « Grille identique à celle existant autour du Palais de la Bourse ». Une cote horizontale sous la ligne de sol (lue « 5,60 » ou « 5,40 », douteuse) n'a pas été incluse parmi les cotes d'altitude ou verticales. Le texte imprimé autour du dessin (qui mentionne notamment une hauteur de 3,22 m) décrit l'accès en immeuble des figures 144 et 145 et non la figure 147."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 363,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:47:06",
+  "image_sha256": "efc7546e60c16d0642ec6f61ff302ce424b68dd3ce5511da2885df64e89585cf",
+  "title": "Fig. 145. Station « Rue du Sentier ». Accès principal. Plan de détail.",
+  "line": "Ligne n° 3 du Boulevard de Courcelles à Ménilmontant",
+  "place": "Station Rue du Sentier (rue Réaumur, rue du Sentier, rue de Cléry, immeuble n° 92)",
+  "type": "plan",
+  "elevations": [
+   {
+    "value": "29.52",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (29.52)",
+    "place": "Station Rue du Sentier",
+    "legibility": "nette"
+   },
+   {
+    "value": "30.48",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (30.48)",
+    "place": "Station Rue du Sentier (quai côté rue Réaumur)",
+    "legibility": "nette"
+   },
+   {
+    "value": "30.48",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "Quai (30.48)",
+    "place": "Station Rue du Sentier (quai côté opposé)",
+    "legibility": "nette"
+   },
+   {
+    "value": "32.72",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(32.72)",
+    "place": "Station Rue du Sentier, palier intermédiaire de l'escalier (côté rue Réaumur)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "32.72",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(32.72)",
+    "place": "Station Rue du Sentier, palier intermédiaire de l'escalier (côté opposé)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Station Rue du Sentier, passerelle / couloir transversal (coupe A-B)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Accès principal dans l'immeuble n° 92 (vestibule et paliers)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "roadway",
+    "read_caption": null,
+    "place": "Entrée sur voirie au pied de l'escalier d'accès (immeuble n° 92)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Plan de détail (Fig. 145) de l'accès principal de la station « Rue du Sentier » sur la ligne n° 3 du métro de Paris (du Boulevard de Courcelles à Ménilmontant), au croisement des rues Réaumur, du Sentier et de Cléry (immeuble n° 92). L'image est orientée à 90° dans le sens antihoraire. S'agissant d'un plan, les cotes hors parenthèses correspondent à des dimensions horizontales. Plusieurs cotes de niveau entre parenthèses (passerelle A-B, escaliers, vestibule n° 92, entrée sur rue) ainsi que les annotations de hauteur de marches sont présentes mais illisibles à cette résolution."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 396,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:47:18",
+  "image_sha256": "367419e570bba8ca777693e34342322ee04547ebbc707ea22f67e20c8674a18b",
+  "title": "Fig. 160. Station « Avenue de Villiers » et ouvrage spécial en tête. Profil en long.",
+  "line": "Lignes n° 2 Nord et n° 3",
+  "place": "Boulevard de Courcelles, de la boucle du Parc Monceau à la station « Place de l'Europe » en passant par la station « Avenue de Villiers » et l'ouvrage spécial dit « de Villiers »",
+  "type": "long_profile",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Ordonnées du rail",
+    "place": "Profil en long entre la boucle du Parc Monceau, la station « Av. de Villiers » et la station « Pl. de l'Europe »",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Plan de comparaison",
+    "place": "Profil en long (Fig. 160)",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Extrait du profil en long des lignes n° 2 Nord et n° 3 dans la partie où elles sont juxtaposées sous le boulevard de Courcelles, incluant l'ouvrage spécial dit « de Villiers », la station double « Avenue de Villiers » et la station « Place de l'Europe » (Fig. 160, p. 343). Toutes les cotes chiffrées portées sur le dessin (ligne « Ordonnées du rail », cote du « Plan de comparaison » entre parenthèses, ainsi que les distances et pentes) sont illisibles à cette résolution. Les cotes « 1,80 m » et « 0,35 m » figurant dans le texte en haut de page se rapportent à la section précédente et à la figure 159, absente de cette page."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 398,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:47:28",
+  "image_sha256": "287a2d3a8453528a83ea53823de6658e729c1c20c6abe673de3bd3be379df51f",
+  "title": "Fig. 162. — Ouvrage dit « de Villiers ». Plan schématique du tablier métallique. / Fig. 163. — Station double « Avenue de Villiers ». Coupe transversale.",
+  "line": "Ligne n° 2 (Circulaire Nord) et Ligne n° 3",
+  "place": "Station double Avenue de Villiers / Ouvrage dit de Villiers (Paris)",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": null,
+    "place": "Station double Avenue de Villiers, Ligne n° 2 (Circulaire Nord)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": null,
+    "place": "Station double Avenue de Villiers, Ligne n° 2 (Circulaire Nord)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": null,
+    "place": "Station double Avenue de Villiers, Ligne n° 3",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": null,
+    "place": "Station double Avenue de Villiers, Ligne n° 3",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Station double Avenue de Villiers, passage de communication entre les lignes n° 2 et n° 3",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Planche pivotée à 90° regroupant deux dessins techniques du métro de Paris à Villiers (lignes n° 2 Nord et n° 3) : Fig. 162 (plan schématique du tablier métallique de l'ouvrage dit « de Villiers », avec amorce du prolongement vers la porte de Champerret, cotes horizontales/rayons illisibles) et Fig. 163 (coupe transversale de la station double « Avenue de Villiers » montrant les deux voûtes accolées à niveaux différents reliées par un escalier de communication). La résolution de la numérisation rend toutes les valeurs numériques des cotes de niveau et dimensions verticales illisibles."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 412,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:47:57",
+  "image_sha256": "e0d20e5a36595fca6a0ef64b08978cb0f1a3e91b601788d719e9226db2a65318",
+  "title": "Fig. 169. (Éch. 1/100). — Type A. Coupe transversale. ; Fig. 170. (Éch. 1/100). — Type B. Coupe transversale.",
+  "line": null,
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "2.07",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "Montée 2.07 (Fig. 169, Type A)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "2.63",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "2.63 (Fig. 169, Type A — hauteur entre la naissance de la voûte et le niveau du rail)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "2.07",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "Montée 2.07 (Fig. 170, Type B)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "2.63",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "2.63 (Fig. 170, Type B — hauteur entre la naissance de la voûte et le niveau du rail)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "La page présente deux coupes transversales de souterrain à deux voies avec galerie latérale à droite à l'échelle 1/100 (« Fig. 169. (Éch. 1/100). — Type A. Coupe transversale. » et « Fig. 170. (Éch. 1/100). — Type B. Coupe transversale. »), sans indication de ligne ni de lieu. Aucune cote d'altitude absolue (nivellement) ne figure sur ces dessins ; seules des cotes dimensionnelles apparaissent, dont la plupart des hauteurs verticales périphériques (côtés gauche et droit), les épaisseurs à la clef de voûte, les épaisseurs de radier et la hauteur de la galerie latérale droite sont trop floues pour être lues de façon fiable."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 395,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:48:01",
+  "image_sha256": "4da9a99742b6bb3309bf3b1e8c7ce86e4931734334636c4025d3e1dd0558fce2",
+  "title": "Fig. 159. — Approfondissement du radier pour fosses de visite. Coupe sur MN du plan (fig. 158).",
+  "line": null,
+  "place": "Boucle du parc Monceau / boulevard de Courcelles (coupe sur MN du plan fig. 158)",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "0.80",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "0.80 (épaisseur de la voûte à la clef)",
+    "place": "Coupe sur MN",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "2,07",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "2,07 (hauteur entre la clef d'intrados de la voûte et la ligne horizontale supérieure)",
+    "place": "Coupe sur MN",
+    "legibility": "nette"
+   },
+   {
+    "value": "2,43",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "2,43 (hauteur entre la ligne horizontale supérieure et le niveau du rail)",
+    "place": "Coupe sur MN",
+    "legibility": "nette"
+   },
+   {
+    "value": "1.80",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "1.80 (profondeur de la fosse de visite entre le niveau du rail et le dessus du radier)",
+    "place": "Coupe sur MN",
+    "legibility": "nette"
+   },
+   {
+    "value": "3.842",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "3.842 (hauteur entre l'horizontale des naissances et le dessus du radier de la fosse)",
+    "place": "Coupe sur MN",
+    "legibility": "nette"
+   },
+   {
+    "value": "4.587",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "4.587 (hauteur entre l'horizontale des naissances et le dessous du radier de la fosse)",
+    "place": "Coupe sur MN",
+    "legibility": "nette"
+   },
+   {
+    "value": "2.48",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "2.48 (hauteur verticale de la partie inférieure du piédroit droit, face extérieure)",
+    "place": "Coupe sur MN",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.25",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.25 (hauteur verticale d'un ressaut sur la face extérieure du piédroit droit)",
+    "place": "Coupe sur MN",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.50",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "0.50 (épaisseur du radier sous la fosse de visite, partiellement masquée par les hachures)",
+    "place": "Coupe sur MN",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Coupe sur MN",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale (« Fig. 159. — Approfondissement du radier pour fosses de visite. Coupe sur MN du plan (fig. 158). ») du souterrain de la boucle du parc Monceau / boulevard de Courcelles (numéro de ligne non précisé sur la page, le texte mentionnant seulement le voisinage de la ligne circulaire Nord). Aucune cote d'altitude ou de niveau n'est indiquée ; seules des dimensions verticales (plus une petite cote verticale illisible sur les hachures du muret gauche juste sous le rail) et horizontales (non transcrites : 8,95 ; 0,75 ; 0,55 ; 0,50 ; 0,50 ; 0,345 ; 4,128 ; 3,105 ; 0,25) figurent sur le dessin."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 410,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:48:04",
+  "image_sha256": "1496a9c7a0864e30474d5f08222080ffe1f201ebe0fe275985ef173558d3aa26",
+  "title": "Avenue [de] la République (HERVIEU. — Métro[...], En face la page 354.)",
+  "line": null,
+  "place": "Avenue [de] la République (entre le côté du Boulevard de Courcelles et le côté de Ménilmontant)",
+  "type": "long_profile",
+  "elevations": [
+   {
+    "value": "10",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "Plan de comparaison 10m",
+    "place": "Avenue [de] la République",
+    "legibility": "nette"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "Niveau",
+    "place": "Avenue [de] la République, côté du Boulevard de Courcelles",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "water_plan",
+    "read_caption": "(33.??)",
+    "place": "Avenue [de] la République",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": "Avenue [de] la République, point bas à gauche de la pliure",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": null,
+    "place": "Avenue [de] la République, sortie de la nappe d'eau",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "rail",
+    "read_caption": null,
+    "place": "Avenue [de] la République, côté de Ménilmontant",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Profil en long du souterrain du métropolitain sous l'Avenue [de] la République, orienté du côté du Boulevard de Courcelles (à gauche) vers le côté de Ménilmontant (à droite), tiré d'une planche dépliante légendée « HERVIEU. — Métro[...] » et « En face la page 354. », sans numéro de ligne indiqué. La planche comporte une coupure/pliure verticale (tronquant notamment « de » dans « Avenue [de] la République ») et la faible résolution du scan rend illisibles les petites cotes d'altitude portées sur le plan d'eau (dont une entre parenthèses commençant par 33) ainsi que celles le long du rail et du radier ; des longueurs horizontales de types d'ouvrages figurent aussi au-dessus du plan de comparaison mais ne sont pas des cotes verticales."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 414,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:48:07",
+  "image_sha256": "f262acee70bb4c504c7a91fdaa3bafe2dcf5ebfb9d30a4af393efa73a55a3b19",
+  "title": "Fig. 171. (Éch 1/100). Types A et B modifiés (avec radier relevé de 0,30 m).",
+  "line": "Ligne du boulevard de Courcelles à Ménilmontant",
+  "place": null,
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "3,23",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,23 (hauteur intérieure verticale entre l'intrados du radier à l'axe et la ligne des naissances)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "3,90",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "3,90 (hauteur verticale totale du piédroit droit entre sa base et la ligne des naissances)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "0,96",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "0,96 (épaisseur totale verticale du radier à l'axe)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "0,42",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "0,42 (épaisseur de la couche supérieure du radier à l'axe)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0,04",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "0,04 (épaisseur de la chape intermédiaire du radier à l'axe)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0,50",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "0,50 (épaisseur de la couche inférieure du radier à l'axe)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0,30",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "radier relevé de 0,30 m (légende)",
+    "place": null,
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Coupe transversale à l'échelle 1/100 de la partie inférieure (piédroits et radier relevé de 0,30 m) des types A et B modifiés de la ligne du boulevard de Courcelles à Ménilmontant (p. 357, sans lieu précis indiqué). Aucune cote d'altitude ou de niveau n'apparaît sur le dessin ; outre les dimensions verticales ci-dessus, la figure indique des cotes horizontales (7,10 ; 1,46 ; 0,80 ; 0,62 ; 0,04 ; 1,66 ; 0,42 ; 0,50 ; 0,04) et les rayons du radier (R: 25,00 ; R: 17,50 ; R: 24,50)."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 455,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:48:41",
+  "image_sha256": "92efa9b354854ab4c7763b4aaec06707f09da03afa7c6365678bf19ef3ca352c",
+  "title": "Fig. 182. (Échelle 1/200). — Mise sur cintres de la voûte du canal Saint-Martin. Coupe transversale sur l'axe d'une ferme.",
+  "line": null,
+  "place": "Canal Saint-Martin",
+  "type": "section_transversale",
+  "elevations": [],
+  "remarks": "Coupe transversale à l'échelle 1/200 intitulée « Fig. 182. (Échelle 1/200). — Mise sur cintres de la voûte du canal Saint-Martin. Coupe transversale sur l'axe d'une ferme. », montrant l'étaiement par cintres en charpente de la voûte du canal Saint-Martin (ligne de métro non précisée sur cette page ; le texte en haut de page mentionne la rue des Trois-Bornes pour l'usine électrique). Aucune cote d'altitude, de niveau ou dimension verticale n'est portée sur le dessin : seules figurent deux cotes horizontales d'ouverture/portée de la voûte et du cintre (« 19m00 » et « 19m,50 »), orientées verticalement sur la page car la figure est pivotée de 90°."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 419,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:48:51",
+  "image_sha256": "c120cc5223d0c2b0a69bfca07180dbe8eed0f76aaf062aadecb64b51bd5c3de5",
+  "title": "Fig. 174. — Stations « Place Gambetta ». Coupe transversale.",
+  "line": null,
+  "place": "Stations « Place Gambetta »",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "75.27",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (75.27) [voie de gauche]",
+    "place": "Stations « Place Gambetta »",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "75.27",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (75.27) [voie de droite]",
+    "place": "Stations « Place Gambetta »",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.85",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "0.85 (hauteur de la face supérieure du quai central au-dessus des rails)",
+    "place": "Stations « Place Gambetta »",
+    "legibility": "nette"
+   },
+   {
+    "value": "5.432",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "5.432 (hauteur totale du parement vertical extérieur du piédroit, à gauche)",
+    "place": "Stations « Place Gambetta »",
+    "legibility": "nette"
+   },
+   {
+    "value": "1.332",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "1.332 (hauteur verticale à droite, au-dessus de la ligne des naissances jusqu'au sommet du parement vertical extérieur)",
+    "place": "Stations « Place Gambetta »",
+    "legibility": "nette"
+   },
+   {
+    "value": "4.10",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "4.10 (hauteur verticale à droite, de la base du radier à la ligne des naissances)",
+    "place": "Stations « Place Gambetta »",
+    "legibility": "nette"
+   },
+   {
+    "value": "3.00",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "3.00 (hauteur sous clef / flèche de l'intrados de la voûte au-dessus de la ligne des naissances)",
+    "place": "Stations « Place Gambetta »",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "2.00",
+    "unit": "m",
+    "object": "platform",
+    "read_caption": "2.00 (hauteur verticale le long de la murette gauche du quai central jusqu'au radier)",
+    "place": "Stations « Place Gambetta »",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": "Stations « Place Gambetta »",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "platform",
+    "read_caption": null,
+    "place": "Stations « Place Gambetta »",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": "Stations « Place Gambetta »",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale intitulée « Fig. 174. — Stations « Place Gambetta ». Coupe transversale. » (page 362 de « Le Chemin de fer métropolitain municipal de Paris »), montrant la voûte, les piédroits, le radier, les deux voies et le quai central sur murettes aux stations Place Gambetta (numéro de ligne non indiqué sur la page). Les trois entrées à valeur null correspondent respectivement à l'épaisseur de la voûte à la clef, à la cote verticale centrale entre les murettes (et celle entre le niveau du rail et le radier à gauche), ainsi qu'à l'épaisseur du radier dans l'axe, toutes illisibles à cette résolution. Le dessin comporte également des dimensions horizontales, des rayons (R = 6,00 m) et un angle (63° 5' 44\") non repris dans la liste des cotes verticales et d'altitude."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 415,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:48:52",
+  "image_sha256": "3bfdcbbfdda549b0a3ebb1461fc840bd8fcd5da9df376d18375991231160f72d",
+  "title": "Fig. 172. — Raccordement de service entre les lignes n° 2 Nord et n° 3 (STATION « BOULD DE MENILMONTANT » et Galerie de raccordt des lignes nos 2 Nord et 3)",
+  "line": "Lignes n° 2 Nord et n° 3",
+  "place": "Station Boulevard de Ménilmontant (traversée du boulevard de Ménilmontant)",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "(59.00)",
+    "unit": "m",
+    "object": "roadway",
+    "read_caption": "(59.00)",
+    "place": "Station Boulevard de Ménilmontant",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Station Boulevard de Ménilmontant (épaisseur entre la chaussée et le dessus du tablier)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "(57.75)",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(57.75)",
+    "place": "Station Boulevard de Ménilmontant (dessus du tablier métallique)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Station Boulevard de Ménilmontant (cote intermédiaire dans le tablier, illisible)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "(56.90)",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(56.90)",
+    "place": "Station Boulevard de Ménilmontant (dessous du tablier / plafond de la station)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "other",
+    "read_caption": null,
+    "place": "Station Boulevard de Ménilmontant (hauteur verticale inscrite le long de l'axe au-dessus du rail, illisible)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "(51.90)",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "Rail (51.90)",
+    "place": "Station Boulevard de Ménilmontant",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": "Station Boulevard de Ménilmontant (cote de niveau à l'angle supérieur gauche du radier, illisible)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "(45.44)",
+    "unit": "m",
+    "object": "rail",
+    "read_caption": "(45.44)",
+    "place": "Galerie de raccordement des lignes nos 2 Nord et 3",
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": "Galerie de raccordement des lignes nos 2 Nord et 3 (rayon de la voûte et hauteurs verticales internes, illisibles)",
+    "legibility": "douteuse"
+   },
+   {
+    "value": "(44.21)",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "(44.21)",
+    "place": "Base de la fondation du piédroit entre la galerie de raccordement et la station Boulevard de Ménilmontant",
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale (Fig. 172, p. 358) montrant la station « Boulevard de Ménilmontant » (ligne n° 3) à tablier métallique et, en contrebas à gauche, la galerie à voie simple de raccordement de service entre les lignes n° 2 Nord et n° 3. La faible résolution de la numérisation rend plusieurs chiffres fins incertains (notamment le dernier chiffre de (51.90) qui pourrait être 8, et celui de (44.21)) et rend illisibles plusieurs cotes verticales inscrites dans les hachures ou sur les axes."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 424,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:49:00",
+  "image_sha256": "0d0c0a8a95f42f8a798006383ff88be82690df8b95c2154e4548b9294d922648",
+  "title": "Fig. 176. (Échelle 1/75). Collecteur de Clichy prolongé. Coupe transversale.",
+  "line": "Ligne n° 3 (Boulevard de Courcelles à Ménilmontant) ; le texte mentionne aussi la ligne n° 7 (Palais Royal - Place du Danube)",
+  "place": "Collecteur de Clichy prolongé (rues Mogador, Scribe, Daunou, avenue de l'Opéra jusqu'à la rue des Petits-Champs ; section semblable à celle de la place de la Trinité)",
+  "type": "section_transversale",
+  "elevations": [
+   {
+    "value": "2.50",
+    "unit": "m",
+    "object": "vault",
+    "read_caption": "2.50 (hauteur verticale sous voûte, des naissances à la clé)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "0.50",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.50 (hauteur verticale dans l'axe entre la ligne des naissances et le niveau supérieur de la cunette)",
+    "place": null,
+    "legibility": "nette"
+   },
+   {
+    "value": "0.45",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.45 (hauteur verticale à droite de l'axe entre la banquette et la ligne sous les naissances)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.05",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.05 (petite différence verticale à droite de l'axe au niveau des naissances)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "0.95",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.95 (hauteur verticale à gauche au-dessus de la banquette jusqu'à la main courante ; lecture hésitante avec 0.85)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": "1.674",
+    "unit": "m",
+    "object": "invert",
+    "read_caption": "1.674 (hauteur verticale dans l'axe de la cunette entre le radier et la courbe en pointillé)",
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "vault",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   },
+   {
+    "value": null,
+    "unit": "m",
+    "object": "invert",
+    "read_caption": null,
+    "place": null,
+    "legibility": "douteuse"
+   }
+  ],
+  "remarks": "Coupe transversale du collecteur de Clichy prolongé (échelle 1/75, page 365, chapitre de la ligne n° 3 Boulevard de Courcelles à Ménilmontant). Le dessin ne comporte aucune cote d'altitude (NGF ou autre), seulement des dimensions géométriques (notamment R = 2.50, R = 3.01, largeur intérieure 5.00, largeur de cunette 3.00, banquettes de 0.95). Les épaisseurs verticales de maçonnerie à la clé de voûte et sous le radier dans les hachures sont illisibles (mises à null), de même qu'une petite cote dans l'axe juste au-dessus de l'arc en pointillé dans la cunette. Le texte accompagnant la figure précise que la profondeur de la cunette varie de 2 mètres à l'aval à 1,50 m à l'amont."
+ },
+ {
+  "source_id": "archiveorg_lechemindefermt00biengoog",
+  "view": 457,
+  "model": "gemini-4-neon-medium",
+  "date": "2026-12-12T11:49:23",
+  "image_sha256": "06669ec9c49f5e4e079ea7da845249667ce784046b301f5ab323f0a80f786df1",
+  "title": "Fig. 184 à 187. — Bâche en béton armé du canal Saint-Martin.",
+  "line": null,
+  "place": "canal Saint-Martin",
+  "type": "other",
+  "elevations": [
+   {
+    "value": "0.50",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.50 (épaisseur verticale totale de la bâche, Fig. 184 — Coupe longitudinale schématique)",
+    "place": "canal Saint-Martin",
+    "legibility": "nette"
+   },
+   {
+    "value": "0.30",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.30 (distance verticale entre les nappes de fers ronds diam. 12 m/m et diam. 30 m/m, Fig. 184 — Coupe longitudinale schématique)",
+    "place": "canal Saint-Martin",
+    "legibility": "nette"
+   },
+   {
+    "value": "0.50",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.50 (épaisseur verticale totale de la bâche en béton de gravillon, Fig. 186 — Coupe longitudinale de l'ossature)",
+    "place": "canal Saint-Martin",
+    "legibility": "nette"
+   },
+   {
+    "value": "0.30",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.30 (distance verticale entre les armatures supérieure et inférieure, Fig. 186 — Coupe longitudinale de l'ossature)",
+    "place": "canal Saint-Martin",
+    "legibility": "nette"
+   },
+   {
+    "value": "0.50",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.50 (épaisseur verticale du fond de la bâche en béton, Fig. 187 — Coupe transversale près d'un mur de quai)",
+    "place": "canal Saint-Martin (près d'un mur de quai)",
+    "legibility": "nette"
+   },
+   {
+    "value": "0.50",
+    "unit": "m",
+    "object": "other",
+    "read_caption": "0.50 (épaisseur de la paroi inclinée contre l'ancienne maçonnerie des quais, Fig. 187 — Coupe transversale près d'un mur de quai)",
+    "place": "canal Saint-Martin (près d'un mur de quai)",
+    "legibility": "nette"
+   }
+  ],
+  "remarks": "Planche orientée à 90° dans le sens antihoraire regroupant quatre dessins de détail de la bâche en béton armé du canal Saint-Martin (ligne non indiquée) : Fig. 184 « Coupe longitudinale schématique (partie). », Fig. 185 « Plan de l'ossature (partie). », Fig. 186 « Coupe longitudinale de l'ossature (partie). » et Fig. 187 « Coupe transversale près d'un mur de quai). ». Aucune cote d'altitude ou de niveau (rail, radier, voûte, chaussée, plan d'eau) ne figure sur la page ; les autres valeurs lisibles sont des espacements horizontaux ou le long de la paroi (0.10, 0.20, 0.40 m) et des diamètres de fers ronds et agrafes (6, 10, 12 et 30 m/m)."
+ }
+]

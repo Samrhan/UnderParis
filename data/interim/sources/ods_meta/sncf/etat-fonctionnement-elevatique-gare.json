@@ -1,0 +1,64 @@
+{
+ "portal": "sncf",
+ "dataset": "etat-fonctionnement-elevatique-gare",
+ "title": "Etat de fonctionnement des équipements d'élévatique en gare",
+ "license": "Open Data Commons Open Database License (ODbL)",
+ "modified": "2026-12-11T22:30:13+00:00",
+ "data_processed": "2026-12-11T22:30:13+00:00",
+ "num_records": 2580,
+ "publisher": "Gares & Connexions",
+ "themes": [
+  "Gares",
+  "Services voyageurs",
+  "Services gare"
+ ],
+ "keywords": [
+  "ascenseurs",
+  "escaliers mécaniques",
+  "accessibilité",
+  "trottoirs roulants"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "gareid",
+   "caption": "Id_Gare",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "id",
+   "caption": "Id_equipement",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "libelle",
+   "caption": "Nom de l'équipement",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "localisationdescriptive",
+   "caption": "Localisation",
+   "type": "text",
+   "description": null
+  },
+  {
+   "display_name": "etat_de_fonctionnement",
+   "caption": "Etat de fonctionnement",
+   "type": "text",
+   "description": null
+  }
+ ],
+ "attached_parts": [],
+ "description": "Ce jeu de données expose les équipements d'élévatique des gares de voyageurs. Id_Gare : il s’agit de la clé permettant d’identifier la gare dans le référentiel des gares voyageurs (https://ressources.data.sncf.com/explore/dataset/referentiel-gares-voyageurs) Id_equipement : Il s'agit de la clé permettant d'identifier un équipement d'élévatique Nom de l'équipement : Nom fonctionnel de l'équipement d'élévatique Localisation : Information textuelle sur l’emplacement de l’équipement Etat de fonctionnement de l’équipement : OK : fonctionnel, KO : non fonctionnel , Inconnu : état inconnu A noter que cet état de fonctionnement : est calculé à partir de paramètres techniques remontés par l’équipement et des mises à jour de nos services de maintenance est mis à jour toutes les heures n'est pas contractuel pour le calcul de la disponibilité Pour rappel, la suppression de la position géographique dans ce jeu de données est effective depuis le 07/10/2026. Cette dernière se trouve maintenant uniquement dans le fichier NeTEx disponible via le jeu de données Accessibilité des gares .",
+ "url_page": "https://ressources.data.sncf.com/explore/dataset/etat-fonctionnement-elevatique-gare/information/",
+ "url_export_forbidden_by_robots": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/etat-fonctionnement-elevatique-gare/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

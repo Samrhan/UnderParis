@@ -1,0 +1,356 @@
+[
+ {
+  "id": "clh_38cb_p16_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.16 : « la présence de 3 forages géothermiques dans le périmètre de l'étude » ; existant, décompte exact, sigma = résolution.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p18_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.18 : « de 520 000 personnes dans la salle d'échanges » (transit quotidien) ; résolution 5 000 cohérente avec un chiffre rond.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p20_5",
+  "verdict": "agreement",
+  "rationale": "Texte p.20 : « Un centre commercial de 60 000 m2 » ; existant ; sigma 5 000 = résolution.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p21_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.21 : « d'accroitre la surface de 4000 m2 soit 50 % de la surface existante » ; projeté ; sigma 900 = 500 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p21_3",
+  "verdict": "agreement",
+  "rationale": "Texte p.21 : « passeront de 5 500 à 6 700 m² (+22%) » ; 5 500 = valeur avant, donc existant ; sigma 50 = résolution.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p21_4",
+  "verdict": "agreement",
+  "rationale": "Même phrase ; 6 700 = valeur après, projeté ; sigma 720 = 50 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p21_5",
+  "verdict": "agreement",
+  "rationale": "Texte p.21 : « les surfaces d'espace public passeront de 7 200 à 11 600 m² » (ensemble du niveau -4) ; 7 200 existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p21_6",
+  "verdict": "agreement",
+  "rationale": "Même phrase ; 11 600 projeté, seuil Marguerite de Navarre compris ; sigma 1 210 = 50 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p21_9",
+  "verdict": "agreement",
+  "rationale": "Texte p.21 : la place est « actuellement constitué essentiellement d'accès routiers souterrains (à la voirie et au stationnement du Novotel) » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p21_10",
+  "verdict": "agreement",
+  "rationale": "Texte p.21 : « son accès simple et direct par 4 escaliers mécaniques », depuis la surface ; projeté ; sigma 0,9 = 0,5 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p22_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.22 : « le double contrôle de billets existant aujourd'hui sera supprimé » (accès Place Carrée) ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p22_9",
+  "verdict": "agreement",
+  "rationale": "Texte p.22 : la trémie « permet aujourd'hui à la fois d'accéder au parking Novotel depuis la rue des Halles » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p23_5",
+  "verdict": "disagreement",
+  "rationale": "Citation hors sujet : « TOTAL 748 455 293 » est la ligne des totaux de places, elle ne dit rien du nombre de niveaux. Le chiffre 3 est une déduction des libellés du tableau (« Niveaux A+B », « Niveau C »). La confirmation invoquée p.106 (« sur 3 niveaux différents ») porte sur les trois parkings Rambuteau, Berger et Saint-Eustache, pas sur le seul parking Berger.",
+  "proposed_correction": "Citer « Niveaux A+B du parking Berger » et « Niveau C du parking Berger » (deux libellés du tableau), dire en note que 3 est un décompte déduit (au moins A, B, C), retirer le renvoi à la p.106, confiance 0,6 ; ou retirer le fait."
+ },
+ {
+  "id": "clh_38cb_p23_6",
+  "verdict": "agreement",
+  "rationale": "Texte p.23 : les travaux « nécessitent la démolition d'une partie du plancher même du parking Berger » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p23_7",
+  "verdict": "agreement",
+  "rationale": "Texte p.23 : « démolition de la rampe de circulation entre les différents niveaux de parking » ; projeté ; citation de 12 mots.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p24_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.24 : « implanté sur les 5 niveaux 0, -1,-2,-3,-4 du complexe des Halles » ; sigma 1,0 = 0,5 + 10 % (sans sens métrique, signalé par le lecteur).",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p26_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.26 : « (accès Navarre, Rambuteau ou Berger) est estimé à 24 secondes » ; hypothèse du bilan socio-économique, projeté ; sigma 2,9 = 0,5 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p48_10",
+  "verdict": "agreement",
+  "rationale": "Texte p.48 : « 82 000 voyageurs en correspondance avec la ligne 4 du Métro », dans la liste des flux actuels ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p48_11",
+  "verdict": "agreement",
+  "rationale": "Texte p.48 : « Alignement de la ligne de contrôle de l'accès « Lescot » sur le grand axe de la salle d'échange » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p51_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.51 : « aménager un regard vitré vers la place basse qui est au-dessus » (propos rapporté, depuis la salle d'échanges). Citation exacte à la césure de ligne près (« au- dessus »).",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p52_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.52 : « La structure de la dalle de la Place Basse, qui comprend des éléments précontraints, devrait être percée » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p56_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.56 : « grâce à une largeur de passage libre de 1,05 m » (passages élargis motorisés) ; projeté ; résolution 0,005 ; sigma 0,11 = 0,005 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p63_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.63 : « depuis trois points d'accès distincts contre un seul actuellement » ; projeté ; sigma 0,8 = 0,5 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p63_5",
+  "verdict": "agreement",
+  "rationale": "Texte p.63 : « ascenseurs de 800 kg pouvant accueillir 13 personnes chacun » (4 ascenseurs salle-quais actuels) ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p63_6",
+  "verdict": "agreement",
+  "rationale": "Même phrase ; 13 personnes ; existant ; sigma = résolution.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p63_9",
+  "verdict": "agreement",
+  "rationale": "Texte p.63 : « 1 ascenseur de 1 000 kg reliant les niveaux -3 et -4 » (Place Carrée) ; projeté ; sigma 600 = 500 + 10 % (résolution prudente).",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p63_10",
+  "verdict": "agreement",
+  "rationale": "Texte p.63 : « 2 ascenseurs de grande capacité (1000 kg) reliant les niveaux 0, -3 et -4 de la salle d'échanges » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p63_11",
+  "verdict": "agreement",
+  "rationale": "Même phrase ; 1 000 kg ; projeté ; sigma 600.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p66_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.66 : « Les accès Berger et Rambuteau. Ces deux entrées ne donnent aujourd'hui accès qu'au niveau -3 » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p69_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.69 : « (plafonds plus hauts, meilleur » ; citation exacte mais tronquée, fait qualitatif sans valeur, confiance 0,5. Réserve hors critères : un fait de type « dimension » sans valeur n'est pas une dimension.",
+  "proposed_correction": "Reclasser en type « espace » (aucune cote)."
+ },
+ {
+  "id": "clh_38cb_p72_4",
+  "verdict": "agreement",
+  "rationale": "Texte p.72 : « passera de 3 425 personnes à la minute à 5 533 personnes à la minute » ; projeté ; sigma 553,8 = 0,5 + 10 %. L'incohérence du +42 % est bien notée.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p74_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.74 : « (couloir de la Ferronnerie, extrémité Nord des trottoirs roulants, zone d'échanges entre le RER et le métro) » = carrefour des flux ; existant. Le rattachement à clh_couloir_m4_m7 reste à confirmer (doute dit par le lecteur).",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p74_5",
+  "verdict": "agreement",
+  "rationale": "Texte p.74 : escalier en colimaçon permettant de se rendre « directement depuis la voirie de surface au niveau -4 » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p76_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.76 : « La cote de la surface est supérieure au niveau des plus hautes eaux connues (crue de 1910) » ; qualitatif, sans valeur ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p77_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.77 : « tous les accès superficiels sont à une cote supérieure à la cote des plus hautes eaux connues (33.5 m NGF IGN 69) ». Valeur, unité et citation exactes ; résolution 0,05. La grandeur dit bien « borne inférieure ». Réserve d'usage : ce n'est pas un ancrage, seulement une inégalité (z du sol aux accès > 33,5 m NGF).",
+  "proposed_correction": "À la conversion : contrainte d'inégalité uniquement, jamais une altitude d'objet."
+ },
+ {
+  "id": "clh_38cb_p77_3",
+  "verdict": "agreement",
+  "rationale": "Texte p.77 : « un rabattement compris entre 5 et 9 mètres » ; médiane 7 et sigma 2 = demi-étendue, dit en note ; existant. Réserve d'usage : rabattement de nappe, pas une profondeur d'ouvrage.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p78_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.78 : « création d'un tunnel de correspondance reliant la salle d'échanges au couloir de correspondance vers les lignes 4 et 14 (dit couloir de la Ferronnerie) », au niveau -4 ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p78_3",
+  "verdict": "agreement",
+  "rationale": "Texte p.78 : « Les écoulements en provenance de la nappe seront pompés et évacués durant la durée des travaux », avec injections depuis la surface. Le texte établit des venues d'eau de nappe ; « sous le niveau de la nappe » est une lecture raisonnable mais déduite (confiance 0,8, sans valeur).",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p78_5",
+  "verdict": "agreement",
+  "rationale": "Texte p.78 : « le décaissement de quelques centimètres du radier du parking Berger » pour l'extension de la salle ; projeté ; sans valeur.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p78_7",
+  "verdict": "agreement",
+  "rationale": "Texte p.78 : « au niveau - 5 : reprise partielle et remise à niveau des radiers drainants existants » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p78_8",
+  "verdict": "agreement",
+  "rationale": "Texte p.78 : ajustements de cote des radiers « (de l'ordre de la dizaine de centimètres) » ; 10 cm, résolution 5, sigma 6 = 5 + 10 % ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p79_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.79 : « quai 2 (RER A direction Saint Germain en Laye – Poissy et RER B direction Aéroport CDG – Mitry Claye) » ; existant. Rattachement à la voie 2B issu du socle, dit en note.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p84_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.84 : le nouvel accès drainera autant que la Place Carrée, « soit environ 20 % de la fréquentation totale de la salle d'échanges RER » ; projeté ; sigma 7 = 5 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p86_3",
+  "verdict": "agreement",
+  "rationale": "Texte p.86 : la sortie rue de la Ferronnerie « va être convertie en escalier pompiers et aboutira dans un morceau de couloir désaffecté » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p90_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.90 : la gare RER « est isolée de la station métro Châtelet par deux dispositifs de frein de fumée » ; décompte exact, existant. Réserve : le champ moyen = « couloir » et l'idée de « deux liaisons couloir » sont des déductions (« sans doute » en note), pas dans le texte.",
+  "proposed_correction": "Mettre moyen à null ou « frein de fumée »."
+ },
+ {
+  "id": "clh_38cb_p90_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.90 : création « de deux nouveaux escaliers vers les quais 3 et 4 desservis par le RER D », travaux de décembre 2009 à février 2010, donc existant à la date du rapport.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p96_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.96 : accès direct du niveau -4 à la place « via 2 ascenseurs de grande capacité et deux escaliers mécaniques en parallèle » ; projeté ; sigma 0,7.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p97_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.97 : correspondances possibles « via les autres escaliers existants à l'autre bout des quais » (ligne 4 Châtelet) ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p100_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.100 : « à l'extérieur la ligne A, au milieu la ligne B et au centre la ligne D » ; existant. Voies 1A/2A rattachées d'après le socle, dit en note.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p100_7",
+  "verdict": "agreement",
+  "rationale": "Texte p.100 : zone au niveau -2 « dans les emprises libérées du barreau de transit Nord-Sud supprimé, à l'aplomb des quais de déchargement » (quai d'extrémité de la voie Z) ; recoupé p.101.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p100_8",
+  "verdict": "agreement",
+  "rationale": "Texte p.100 : « Entre les niveaux -5 et -2, il existe deux niveaux de parking (Rambuteau) » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p101_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.101 : espaces réservés au niveau -2 ; « ces espaces sont situés juste à l'aplomb des quais du RER ».",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p102_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.102 : la fermeture du barreau Nord-Sud « libère une emprise de voirie de plus de 3000 m² » ; borne inférieure dite en note ; sigma 800 = 500 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p107_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.107 : « une extension de l'ordre de 2 700 m² sur le parking Berger » (étude de faisabilité) ; projeté ; sigma 320 = 50 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p115_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.115 : « un mail de circulation reliant les débouchés des circulations verticales Marguerite de Navarre, Berger et Place Carrée » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p115_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.115 : « Ce mail de circulation est en zone dite «hors contrôle» » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p115_3",
+  "verdict": "agreement",
+  "rationale": "Texte p.115 : « Reconversion de 2 500 m² du parking en surfaces commerciales » ; projeté ; sigma 300 = 50 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p115_4",
+  "verdict": "agreement",
+  "rationale": "Texte p.115 : dalle du parking « avec jusqu'à 60 cm de différence de niveau avec la salle d'échanges à l'extrémité Nord » ; maximum ; existant ; sigma 5 = résolution.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_38cb_p115_5",
+  "verdict": "agreement",
+  "rationale": "Texte p.115 : « (à niveau au Sud, mais avec jusqu'à 60 cm de différence ». La valeur 0 cm traduit « à niveau » ; aucun chiffre n'est imprimé, donc la résolution de 5 cm est un choix du lecteur, pas une lecture.",
+  "proposed_correction": "Dire en note que 0 est la traduction de « à niveau » et non un chiffre lu."
+ }
+]

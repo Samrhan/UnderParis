@@ -1,0 +1,222 @@
+# Sources nouvelles, documentaliste, vague 3 (profils en long et coupes cotées)
+sources:
+- date: '2026-12-12'
+  access: ok
+  layer: metro
+  format: texte OCR et images de pages (archive.org)
+  id: archiveorg_geniecivil4219unse
+  title: Le Génie civil, t. XLII (novembre 1902 - avril 1903)
+  url: https://archive.org/details/geniecivil4219unse
+  license: 'domaine public probable (revue de 1902-1903) ; aucune licence déclarée sur archive.org : traité comme inconnue'
+  republishable: non
+  file: data/raw/archiveorg_geniecivil4219unse/
+  sha256: d891606183bb90fc5d3bb116933e719a3d821c1772ae48b456df9fcef24a07c9
+  note: Planches XXIII (profil en long de la Circulaire Sud, lignes 6 et 5) et XXV (profil en long de la ligne 3) avec tableaux « cotes du rail » ; coupes de l'Opéra. Images pleine résolution des feuillets
+    432, 433, 456, 457, 460 (+434, 458 blancs, 461-462 photos) ; sha256 = vue432.jpg. Vue = leafNum archive.org.
+  files:
+  - display_name: geniecivil4219unse_djvu.txt
+    sha256: 0d4c72c3b272878505d53e938ebc0bc1b8286c1b1fb651f9e17cd7dc18326b50
+  - display_name: geniecivil4219unse_page_numbers.json
+    sha256: 260b2a4907c337354c8e06d3d56461a72494c1c4886e4164c6cec0b0d0c2a3b6
+  - display_name: metadata.json
+    sha256: 609f0144c44406e22fa8e920ceb26e61174c2626614e74e38852d6f717a015ee
+  - display_name: vue432.jpg
+    sha256: d891606183bb90fc5d3bb116933e719a3d821c1772ae48b456df9fcef24a07c9
+  - display_name: vue433.jpg
+    sha256: fb5add74e1afc4d12200f28d4536f5838ecba86be1f7b63cbf97659c41be1807
+  - display_name: vue434.jpg
+    sha256: ff7bd33d887b0de543d5e22dc9559a651a43e0d872e3e463d9c944bb276ef462
+  - display_name: vue456.jpg
+    sha256: ff8d9b5f19ce407d141e6ec5b9e25a5f03c1c5e954c3025a63e9a04276eb5563
+  - display_name: vue457.jpg
+    sha256: b4c778c17f3dbb5d71d0a1e31d728a2046b0c417192dd1314bb6f0865103ed87
+  - display_name: vue458.jpg
+    sha256: bda307f7ca28b8583a6f393b1fc10dbc5562ea57c82dc8305c8fe78177e96cd4
+  - display_name: vue460.jpg
+    sha256: 6d3e8aa1e209bb1d9cc29653c8d28abb3a7df26bbd1708263374b6417bca187f
+  - display_name: vue461.jpg
+    sha256: 4b1f64122a395a06d4cd94d3a0426808a3031d2cf9db9430d9b3a1982b894a8e
+  - display_name: vue462.jpg
+    sha256: 7afe2851846329af4489f2f82e262a461022b073c60523e17e96d013837232f0
+  expected_contribution: profils en long cotés
+  useful_pages: vues 432-433 (M6, M5), 456-457 (M3), 460 (Opéra M3/M7/M8)
+  origin_batch: documentaliste vague3
+- date: '2026-12-12'
+  access: ok
+  layer: metro
+  format: PDF image avec couche texte, OCR
+  id: archiveorg_travauxpublicsch00vanb
+  title: 'Van Bonn, « Travaux publics : chemin de fer électrique souterrain Nord-Sud de Paris. Exécution du souterrain de la Concorde » (L''Ingénieur-constructeur, 1910, tiré à part, 42 p.)'
+  url: https://archive.org/details/travauxpublicsch00vanb
+  license: inconnue
+  republishable: non
+  file: data/raw/archiveorg_travauxpublicsch00vanb/travauxpublicsch00vanb.pdf
+  sha256: 8892e27144a2372bb80816dbefc7ec5a6d26f84f12f85be393979dc9fd3ab6cb
+  note: 'Nord-Sud ligne A (M12) : profil en long coté Chambre des Députés - Concorde (vue 3) ; cotes en clair de la station Université p. 20-23.'
+  files:
+  - display_name: metadata.json
+    sha256: d1850b37c15a16d68610063c2a62dfdb4971414b697a6ea1e541ad809fc9f757
+  - display_name: travauxpublicsch00vanb.pdf
+    sha256: 8892e27144a2372bb80816dbefc7ec5a6d26f84f12f85be393979dc9fd3ab6cb
+  - display_name: travauxpublicsch00vanb_djvu.txt
+    sha256: 956cc0d05537122eb3bb16228d0e14bbd277b0d375c1fb6466c9e87b3d88b6bf
+  - display_name: travauxpublicsch00vanb_page_numbers.json
+    sha256: 1341fec2006e61f8c057983606d87d44b321cfc1516b0ec1e0eea4002c5a4f50
+  expected_contribution: profil en long coté, cotes en clair
+  useful_pages: vues 2, 3, 20, 21, 23, 37
+  origin_batch: documentaliste vague3
+- date: '2026-12-12'
+  access: ok
+  layer: metro
+  format: PDF
+  id: archiveorg_biostor-271366
+  title: R. Soyer, « Ligne n° XIII du chemin de fer métropolitain prolongée de la Porte de Saint-Ouen au Carrefour Pleyel à Saint-Denis (notice géologique) », Bull. Muséum, 2e s., t. XXVII, 1955
+  url: https://archive.org/details/biostor-271366
+  license: CC BY-NC 3.0
+  republishable: non
+  file: data/raw/archiveorg_biostor-271366/biostor-271366.pdf
+  sha256: f39f80814bbc8615421b79c474f29dea15c87426893a8cd787b48212af03dc2d
+  note: 'M13 nord : borne de profondeur du radier (15 m) ; pas de profil.'
+  files:
+  - display_name: biostor-271366.pdf
+    sha256: f39f80814bbc8615421b79c474f29dea15c87426893a8cd787b48212af03dc2d
+  - display_name: biostor-271366_djvu.txt
+    sha256: f15febe452e321c9cfadb08e576710439c1229766452911231af66f42e57cea2
+  - display_name: biostor-271366_page_numbers.json
+    sha256: f20b6d3ab2d85d7332383707412447234ca934c122174d140322d1aca5f9ce1c
+  - display_name: metadata.json
+    sha256: 0d88e2bbb95b45e1a618fe1e96505e863634d305bdc0d3ddac0f3259a4f8621b
+  expected_contribution: texte descriptif
+  useful_pages: vues 1, 4
+  origin_batch: documentaliste vague3
+- date: '2026-12-12'
+  access: ok
+  layer: metro
+  format: PDF
+  id: archiveorg_biostor-270058
+  title: Bull. Muséum 2e s. t. V n° 5, 1933 (fascicule BioStor contenant Abrard et Soyer, « Note sur le Montien d'Issy-les-Moulineaux » et Soyer, « Prolongement de la ligne n° 9 de la Porte de Saint-Cloud
+    au Pont de Sèvres, notice géologique »)
+  url: https://archive.org/details/biostor-270058
+  license: CC BY-NC 3.0
+  republishable: non
+  file: data/raw/archiveorg_biostor-270058/biostor-270058.pdf
+  sha256: eefd6f14a36ea8c14bf1902f3981ce7cdbf79c5b611fdc4359f7a0424bd69385
+  note: Coupe cotée d'une fouille de la ligne 12 à Issy ; notice géologique du prolongement de la ligne 9 (cotes de la craie, pas de rail).
+  files:
+  - display_name: biostor-270058.pdf
+    sha256: eefd6f14a36ea8c14bf1902f3981ce7cdbf79c5b611fdc4359f7a0424bd69385
+  - display_name: biostor-270058_djvu.txt
+    sha256: a440262efe8ec5aba8a69d7ff2cfd382bc7957b17fc58f99beea3a461f58d1ea
+  - display_name: biostor-270058_page_numbers.json
+    sha256: 9af19793a32d5988a7e245f3981e31aa32e5f69f5da89e5c4bc399480d6533c4
+  - display_name: metadata.json
+    sha256: f8ae6e5667000ee2546c74e44ea3249b160d1b11c7442b8ea9cfb12e188206b7
+  expected_contribution: texte descriptif
+  useful_pages: p. 421, 423-428
+  origin_batch: documentaliste vague3
+- date: '2026-12-12'
+  access: ok
+  layer: metro
+  format: texte OCR (djvu.txt)
+  id: archiveorg_sim_la-revue-de-paris_may-june-1906_75_9-12
+  title: 'La Revue de Paris, mai-juin 1906 (t. 75) : article « Le Métropolitain »'
+  url: https://archive.org/details/archiveorg_sim_la-revue-de-paris_may-june-1906_75_9-12
+  license: inconnue
+  republishable: non
+  file: data/raw/archiveorg_sim_la-revue-de-paris_may-june-1906_75_9-12/archiveorg_sim_la-revue-de-paris_may-june-1906_75_9-12_djvu.txt
+  sha256: null
+  note: Profondeurs projetées du rail des lignes 7 (≈11 m) et 8 (>16 m) à l'Opéra.
+  files:
+  - display_name: metadata.json
+    sha256: 139ef68bc76aafec2d6cae1b1d29b81295700e5cd8ec224b27bde0922897b172
+  - display_name: sim_la-revue-de-paris_may-june-1906_75_9-12_djvu.txt
+    sha256: 39c154d84d3fd91f04d8e8d2f1f1873d236c9ef4495c660eba65658621ddd3fe
+  expected_contribution: texte descriptif
+  origin_batch: documentaliste vague3
+- date: '2026-12-12'
+  access: ok
+  layer: metro
+  format: djvu.txt, JSON, JPEG basse définition
+  id: archiveorg_v3_criblage
+  title: 'archive.org : textes OCR, métadonnées et vignettes des volumes criblés en vague 3 (retenus ou écartés)'
+  url: https://archive.org/
+  license: sans objet (criblage)
+  republishable: non
+  file: data/raw/archiveorg_v3_criblage/
+  sha256: null
+  note: Volumes du Génie civil t. 41, 42, 45, 47, 53, 86, vol. 43 ; Revue électrique vol. 16 ; La locomotive et les chemins de fer (1912) ; Annales des ponts (deux volumes) ; Bull. Muséum t. 8 ; BioStor
+    270058, 270168, 271366 ; Van Bonn. Recherches dans data/raw/archiveorg_recherche/v3_*.
+  origin_batch: documentaliste vague3
+- date: '2026-12-12'
+  access: ok
+  layer: metro
+  format: HTML
+  id: commons_v3_categories
+  title: 'Wikimedia Commons : pages de catégories consultées (métro de Paris, construction, cartes)'
+  url: https://commons.wikimedia.org/wiki/Category:Paris_Metro
+  license: sans objet
+  republishable: non
+  file: data/raw/commons_v3_categories/
+  sha256: null
+  note: 'Aucun profil en long ni coupe cotée trouvés par les catégories ; l''API et la recherche de Commons (/w/api.php, Special:Search, Special:MediaSearch) sont interdites par robots.txt : non utilisées.'
+  origin_batch: documentaliste vague3
+- date: '2026-12-12'
+  access: inaccessible
+  layer: metro
+  format: sans objet
+  id: hathitrust
+  title: HathiTrust (babel et catalog)
+  url: https://babel.hathitrust.org/
+  license: inconnue
+  republishable: non
+  file: null
+  sha256: null
+  note: 'robots.txt en 403 : hôte considéré fermé (RFC 9309).'
+- date: '2026-12-12'
+  access: inaccessible
+  layer: metro
+  format: sans objet
+  id: erara
+  title: e-rara
+  url: https://www.e-rara.ch/
+  license: inconnue
+  republishable: non
+  file: null
+  sha256: null
+  note: Interdit par robots.txt.
+- date: '2026-12-12'
+  access: inaccessible
+  layer: metro
+  format: sans objet
+  id: scholar_archive
+  title: Internet Archive Scholar
+  url: https://scholar.archive.org/
+  license: inconnue
+  republishable: non
+  file: null
+  sha256: null
+  note: Recherche interdite par robots.txt.
+- date: '2026-12-12'
+  access: inaccessible
+  layer: metro
+  format: sans objet
+  id: persee
+  title: Persée
+  url: https://www.persee.fr/
+  license: inconnue
+  republishable: non
+  file: null
+  sha256: null
+  note: Pages de documents interdites par robots.txt.
+- date: '2026-12-12'
+  access: inaccessible
+  layer: metro
+  format: sans objet
+  id: enpc_patrimoine
+  title: Bibliothèque patrimoniale de l'École des ponts
+  url: https://patrimoine.enpc.fr/
+  license: inconnue
+  republishable: non
+  file: null
+  sha256: null
+  note: 'robots.txt injoignable (délai dépassé) : hôte considéré fermé.'

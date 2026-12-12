@@ -1,0 +1,646 @@
+{
+ "type": "FeatureCollection",
+ "name": "poles_emprises",
+ "crs_note": "WGS84 (EPSG:4326)",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3764,
+       48.842
+      ],
+      [
+       2.3764,
+       48.8473
+      ],
+      [
+       2.3717,
+       48.8473
+      ],
+      [
+       2.3717,
+       48.842
+      ],
+      [
+       2.3764,
+       48.842
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "gare_de_lyon",
+    "station_ids": [
+     "gare_de_lyon"
+    ],
+    "lines": [
+     "M1",
+     "M14",
+     "RER A",
+     "RER D"
+    ],
+    "bbox_south_west_north_east": [
+     48.842,
+     2.3717,
+     48.8473,
+     2.3764
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_gare_de_lyon.json",
+    "state": "cache",
+    "group": "modélisable comme le pilote"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3625,
+       48.8784
+      ],
+      [
+       2.3625,
+       48.8858
+      ],
+      [
+       2.3537,
+       48.8858
+      ],
+      [
+       2.3537,
+       48.8784
+      ],
+      [
+       2.3625,
+       48.8784
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "gare_du_nord",
+    "station_ids": [
+     "gare_du_nord",
+     "paris_gare_du_nord",
+     "magenta",
+     "la_chapelle"
+    ],
+    "lines": [
+     "M2",
+     "M4",
+     "M5",
+     "RER B",
+     "RER D",
+     "RER E"
+    ],
+    "bbox_south_west_north_east": [
+     48.8784,
+     2.3537,
+     48.8858,
+     2.3625
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_gare_du_nord.json",
+    "state": "downloaded",
+    "group": "modélisable comme le pilote"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3346,
+       48.8685
+      ],
+      [
+       2.3346,
+       48.8771
+      ],
+      [
+       2.3194,
+       48.8771
+      ],
+      [
+       2.3194,
+       48.8685
+      ],
+      [
+       2.3346,
+       48.8685
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "saint_lazare_auber_opera",
+    "station_ids": [
+     "saint_lazare",
+     "haussmann_saint_lazare",
+     "auber",
+     "opera",
+     "havre_caumartin",
+     "saint_augustin"
+    ],
+    "lines": [
+     "M3",
+     "M7",
+     "M8",
+     "M9",
+     "M12",
+     "M13",
+     "M14",
+     "RER A",
+     "RER E"
+    ],
+    "bbox_south_west_north_east": [
+     48.8685,
+     2.3194,
+     48.8771,
+     2.3346
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_saint_lazare_auber_opera.json",
+    "state": "cache",
+    "group": "modélisable comme le pilote"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3275,
+       48.8405
+      ],
+      [
+       2.3275,
+       48.8453
+      ],
+      [
+       2.3178,
+       48.8453
+      ],
+      [
+       2.3178,
+       48.8405
+      ],
+      [
+       2.3275,
+       48.8405
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "montparnasse_bienvenue",
+    "station_ids": [
+     "montparnasse_bienvenue"
+    ],
+    "lines": [
+     "M4",
+     "M6",
+     "M12",
+     "M13"
+    ],
+    "bbox_south_west_north_east": [
+     48.8405,
+     2.3178,
+     48.8453,
+     2.3275
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_montparnasse_bienvenue.json",
+    "state": "cache",
+    "group": "modélisable comme le pilote"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3607,
+       48.8749
+      ],
+      [
+       2.3607,
+       48.8779
+      ],
+      [
+       2.3557,
+       48.8779
+      ],
+      [
+       2.3557,
+       48.8749
+      ],
+      [
+       2.3607,
+       48.8749
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "gare_de_l_est",
+    "station_ids": [
+     "gare_de_l_est"
+    ],
+    "lines": [
+     "M4",
+     "M5",
+     "M7"
+    ],
+    "bbox_south_west_north_east": [
+     48.8749,
+     2.3557,
+     48.8779,
+     2.3607
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_gare_de_l_est.json",
+    "state": "cache",
+    "group": "modélisable comme le pilote"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.2415,
+       48.8903
+      ],
+      [
+       2.2415,
+       48.8941
+      ],
+      [
+       2.2362,
+       48.8941
+      ],
+      [
+       2.2362,
+       48.8903
+      ],
+      [
+       2.2415,
+       48.8903
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "la_defense",
+    "station_ids": [
+     "la_defense_grande_arche"
+    ],
+    "lines": [
+     "M1",
+     "RER A",
+     "RER E"
+    ],
+    "bbox_south_west_north_east": [
+     48.8903,
+     2.2362,
+     48.8941,
+     2.2415
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_la_defense.json",
+    "state": "cache",
+    "group": "modélisable comme le pilote"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3982,
+       48.8463
+      ],
+      [
+       2.3982,
+       48.8504
+      ],
+      [
+       2.3934,
+       48.8504
+      ],
+      [
+       2.3934,
+       48.8463
+      ],
+      [
+       2.3982,
+       48.8463
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "nation",
+    "station_ids": [
+     "nation"
+    ],
+    "lines": [
+     "M1",
+     "M2",
+     "M6",
+     "M9",
+     "RER A"
+    ],
+    "bbox_south_west_north_east": [
+     48.8463,
+     2.3934,
+     48.8504,
+     2.3982
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_nation.json",
+    "state": "cache",
+    "group": "modélisable en partie (accès et liaisons seulement)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3672,
+       48.8658
+      ],
+      [
+       2.3672,
+       48.8694
+      ],
+      [
+       2.3607,
+       48.8694
+      ],
+      [
+       2.3607,
+       48.8658
+      ],
+      [
+       2.3672,
+       48.8658
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "republique",
+    "station_ids": [
+     "republique"
+    ],
+    "lines": [
+     "M3",
+     "M5",
+     "M8",
+     "M9",
+     "M11"
+    ],
+    "bbox_south_west_north_east": [
+     48.8658,
+     2.3607,
+     48.8694,
+     2.3672
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_republique.json",
+    "state": "cache",
+    "group": "modélisable comme le pilote"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.2979,
+       48.8729
+      ],
+      [
+       2.2979,
+       48.8762
+      ],
+      [
+       2.2928,
+       48.8762
+      ],
+      [
+       2.2928,
+       48.8729
+      ],
+      [
+       2.2979,
+       48.8729
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "charles_de_gaulle_etoile",
+    "station_ids": [
+     "charles_de_gaulle_etoile"
+    ],
+    "lines": [
+     "M1",
+     "M2",
+     "M6",
+     "RER A"
+    ],
+    "bbox_south_west_north_east": [
+     48.8729,
+     2.2928,
+     48.8762,
+     2.2979
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_charles_de_gaulle_etoile.json",
+    "state": "cache",
+    "group": "modélisable en partie (accès et liaisons seulement)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3478,
+       48.8497
+      ],
+      [
+       2.3478,
+       48.8548
+      ],
+      [
+       2.3372,
+       48.8548
+      ],
+      [
+       2.3372,
+       48.8497
+      ],
+      [
+       2.3478,
+       48.8497
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "saint_michel_notre_dame",
+    "station_ids": [
+     "saint_michel",
+     "saint_michel_notre_dame",
+     "cluny_la_sorbonne",
+     "odeon"
+    ],
+    "lines": [
+     "M4",
+     "M10",
+     "RER B",
+     "RER C"
+    ],
+    "bbox_south_west_north_east": [
+     48.8497,
+     2.3372,
+     48.8548,
+     2.3478
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_saint_michel_notre_dame.json",
+    "state": "cache",
+    "group": "modélisable en partie (accès et liaisons seulement)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3799,
+       48.8275
+      ],
+      [
+       2.3799,
+       48.8313
+      ],
+      [
+       2.3746,
+       48.8313
+      ],
+      [
+       2.3746,
+       48.8275
+      ],
+      [
+       2.3799,
+       48.8275
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "bibliotheque_francois_mitterrand",
+    "station_ids": [
+     "bibliotheque_francois_mitterrand"
+    ],
+    "lines": [
+     "M14",
+     "RER C"
+    ],
+    "bbox_south_west_north_east": [
+     48.8275,
+     2.3746,
+     48.8313,
+     2.3799
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_bibliotheque_francois_mitterrand.json",
+    "state": "cache",
+    "group": "modélisable comme le pilote"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.3168,
+       48.8586
+      ],
+      [
+       2.3168,
+       48.8642
+      ],
+      [
+       2.3115,
+       48.8642
+      ],
+      [
+       2.3115,
+       48.8586
+      ],
+      [
+       2.3168,
+       48.8586
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "hub": "invalides",
+    "station_ids": [
+     "invalides"
+    ],
+    "lines": [
+     "M8",
+     "M13",
+     "RER C"
+    ],
+    "bbox_south_west_north_east": [
+     48.8586,
+     2.3115,
+     48.8642,
+     2.3168
+    ],
+    "margin_m": 150.0,
+    "cache": "data/raw/osm/poles_invalides.json",
+    "state": "cache",
+    "group": "modélisable comme le pilote"
+   }
+  }
+ ]
+}

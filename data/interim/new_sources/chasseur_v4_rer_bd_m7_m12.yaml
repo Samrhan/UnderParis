@@ -1,0 +1,573 @@
+# Sources déclarées par le chasseur de profondeurs, lot v4_rer_bd_m7_m12 (vague 4). Consultation : 2026-12-12.
+# Sources déjà déclarées ailleurs et relues sans retéléchargement : archiveorg_travauxpublicsch00vanb (documentaliste_vague3.yaml),
+# archiveorg_biostor-270058 (idem), tunnels_ferroviaires 75101.1 (chasseur_rer.yaml), pages Wikipédia FR/EN en cache.
+# acces : ok / inaccessible (robots.txt, compte) / introuvable.
+sources:
+- id: wikipedia_de:Mairie d’Issy (Métro Paris)
+  title: 'Wikipédia DE : Mairie d’Issy (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Mairie_d’Issy_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 50f24ba71268b6847442943bc2c4aae21e7a92cb02cf3857f86d3cb83b041892
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Mairie d’Issy (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Corentin Celton (Métro Paris)
+  title: 'Wikipédia DE : Corentin Celton (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Corentin_Celton_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 2e4bcc7961846c57711ed6e677af6c35cddbe3babb61c1fc14bd8812db873948
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Corentin Celton (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Convention (Métro Paris)
+  title: 'Wikipédia DE : Convention (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Convention_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: c67e5f328a6be1b0dbbc6a6ae0ecaab82033811825105f3208b8d78f56310994
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Convention (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Vaugirard (Métro Paris)
+  title: 'Wikipédia DE : Vaugirard (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Vaugirard_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f1f773067883e143268e143946a6c2172f67a6ee5c666bc754491be7a427067e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Vaugirard (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Volontaires (Métro Paris)
+  title: 'Wikipédia DE : Volontaires (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Volontaires_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: ce7a6af01164a7f014eecda3be80f87a44d110cca68b22e42a30f9d5410dde86
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Volontaires (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Falguière (Métro Paris)
+  title: 'Wikipédia DE : Falguière (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Falguière_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a94e4c367e4810e3ee6245dc7f7c71cbdb8c60963be2f2ff82488b9156c6c375
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Falguière (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Sèvres – Babylone (Métro Paris)
+  title: 'Wikipédia DE : Sèvres – Babylone (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Sèvres_–_Babylone_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: dc60709cc4440ac0d4a2661a7b840404cdd84a8d6f63e7ca69b2fd31e0f09863
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Sèvres – Babylone (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Assemblée nationale (Métro Paris)
+  title: 'Wikipédia DE : Assemblée nationale (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Assemblée_nationale_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f72d8c551b99f02a7c7e33ef9377d504d20229d7f4b527d46c4436d3eb7ca93c
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Assemblée nationale (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Solférino (Métro Paris)
+  title: 'Wikipédia DE : Solférino (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Solférino_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a15b946d5f5de0bfe64c11da5dbb20daeff8531e0de36c50b67fafd2d69354eb
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Solférino (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Rennes (Métro Paris)
+  title: 'Wikipédia DE : Rennes (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Rennes_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 648a473bab30661656bd787f612f271bd2b50b7ee16cb786e40416806962cd84
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Rennes (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Trinité – d’Estienne d’Orves (Métro Paris)
+  title: 'Wikipédia DE : Trinité – d’Estienne d’Orves (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Trinité_–_d’Estienne_d’Orves_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 6bc4c7711e3c1e30a21e4640fb81e9d7ee8a1263a28cc71571048739df5c558c
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Trinité – d’Estienne d’Orves (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Notre-Dame-de-Lorette (Métro Paris)
+  title: 'Wikipédia DE : Notre-Dame-de-Lorette (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Notre-Dame-de-Lorette_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 2eef80f01070fe49a675d968d274a67fa490517f25cead0d8f0c02d03f227c0a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Notre-Dame-de-Lorette (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Saint-Georges (Métro Paris)
+  title: 'Wikipédia DE : Saint-Georges (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Saint-Georges_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: a22f0e0bef098309f544d555928043e8c33f3136818eab19029e6b215f8a4859
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Saint-Georges (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Abbesses (Métro Paris)
+  title: 'Wikipédia DE : Abbesses (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Abbesses_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 6b536247d286c9ea5e0c048948bd24c73f253d38bb2bbc12d1313474b49e3498
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Abbesses (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). 1 fait (36 m, doublon des pages FR/EN).
+- id: wikipedia_de:Lamarck – Caulaincourt (Métro Paris)
+  title: 'Wikipédia DE : Lamarck – Caulaincourt (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Lamarck_–_Caulaincourt_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 450ea3658716d8e3e94ef7521baa5a91fc1ab7f2bd722ffc0826c168bcbadf85
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Lamarck – Caulaincourt (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). 1 ancrage (24 m, v4_x_011).
+- id: wikipedia_de:Jules Joffrin (Métro Paris)
+  title: 'Wikipédia DE : Jules Joffrin (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Jules_Joffrin_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 93f343a08083a72ff50071dfe002a21208164399bfcbd39ad7dda7c3302ed5e2
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Jules Joffrin (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof Stade de France – Saint-Denis
+  title: 'Wikipédia DE : Bahnhof Stade de France – Saint-Denis'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Stade_de_France_–_Saint-Denis
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 86a1a4202119f6153ef117b0a26088d32b8997435d1b1786b880d33081e976c4
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Stade de France – Saint-Denis.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Front Populaire (Métro Paris)
+  title: 'Wikipédia DE : Front Populaire (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Front_Populaire_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 00b04a5966452304a25497e917ace73edaf96a5f276ee0cfd9170871a20dbbdc
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Front Populaire (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). 1 fait (20 m, doublon de la page FR).
+- id: wikipedia_de:Porte de Versailles (Métro Paris)
+  title: 'Wikipédia DE : Porte de Versailles (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Porte_de_Versailles_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 73c884fcfb96395bdc14dc6bffa94d8c4420dbe9e413636bfc681115fa9ac581
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Porte de Versailles (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Rue du Bac (Métro Paris)
+  title: 'Wikipédia DE : Rue du Bac (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Rue_du_Bac_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: de254019cdb9d9c008340ad80ad106eb74caa176a4e2265eaf26d8111b6e51ae
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Rue du Bac (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Bahnhof La Plaine-Stade de France
+  title: 'Wikipédia DE : Bahnhof La Plaine-Stade de France'
+  url: https://de.wikipedia.org/wiki/Bahnhof_La_Plaine-Stade_de_France
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 8b2b2501507fa6fdf32d2a368a72eb1c880c23af7ae38c32d884f767079e19c3
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof La Plaine-Stade de France.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Marx Dormoy (Métro Paris)
+  title: 'Wikipédia DE : Marx Dormoy (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Marx_Dormoy_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: d5e021263399b6c5c541e0e32a703506625e100536a3276ffb7a6015ddc7bd64
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Marx Dormoy (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Porte de la Chapelle (Métro Paris)
+  title: 'Wikipédia DE : Porte de la Chapelle (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Porte_de_la_Chapelle_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: cc1380972019cd58444634c0759936e20635c50f7fb2de994c07afa8e491e43a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Porte de la Chapelle (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Notre-Dame-des-Champs (Métro Paris)
+  title: 'Wikipédia DE : Notre-Dame-des-Champs (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Notre-Dame-des-Champs_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 334877a3baa95819e44a3e52e95a8e697ca9c9142e77c68f83cbd615edf6751d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Notre-Dame-des-Champs (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Aimé Césaire (Métro Paris)
+  title: 'Wikipédia DE : Aimé Césaire (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Aimé_Césaire_(Métro_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 3e3e8a6727ceebfdde7a4cf8925f543f641f276241f3bc81512b32f46040211a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Aimé Césaire (Métro Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- id: wikipedia_de:Métrolinie 12 (Paris)
+  title: 'Wikipédia DE : Métrolinie 12 (Paris)'
+  url: https://de.wikipedia.org/wiki/Métrolinie_12_(Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 5e52d9df219034a2de1d4e0adb8e473adff939ed4126a0f5c7ebe067363e4fd3
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Métrolinie 12 (Paris).html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). 1 ancrage (Abbesses 30 m, v4_x_010).
+- id: wikipedia_de:Bahnhof Paris-Nord
+  title: 'Wikipédia DE : Bahnhof Paris-Nord'
+  url: https://de.wikipedia.org/wiki/Bahnhof_Paris-Nord
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 14ec71b1f96c1dace0a5ccb71bf5cb46b5b3741fd484608dc887237ee1cd3aab
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bahnhof Paris-Nord.html
+  note: Téléchargée par ce lot (telechargement.py, robots.txt contrôlé, 2,5 s). Lue, aucune valeur retenue.
+- date: '2026-12-12'
+  id: archiveorg_la-revue-electrique-vol-16
+  title: La Revue électrique, t. XVI (1911), n° 182 du 28 juillet 1911, « Le Chemin de fer métropolitain Nord-Sud de Paris », p. 78-83
+  url: https://archive.org/details/la-revue-electrique-vol-16
+  format: texte OCR djvu + images de pages (BookReader, JPEG pleine résolution)
+  license: inconnue (pas de licence sur la notice archive.org ; texte de 1911)
+  republishable: non
+  sha256: 825947a86557e7d4b78288964114849764b9b862336a7cc2e437acd703a1f2ff
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_la-revue-electrique-vol-16/
+  files:
+  - display_name: metadata.json
+    sha256: c1c33b47f9fa25c1f30845573597e70dfd17c5ec5c38999a12e6d22f71d738d0
+  - display_name: La Revue Électrique vol 16_djvu.txt
+    sha256: 825947a86557e7d4b78288964114849764b9b862336a7cc2e437acd703a1f2ff
+  - display_name: La Revue Électrique vol 16_page_numbers.json
+    sha256: b66e13b84ce33e3ddfde4b8f0abdfeb138081f4ed664b385e27c5c15c13d018a
+  - display_name: vue085.jpg
+    sha256: b0040e2d7961606437cb1874ab5d5ec94eddf5ede6d2f588183369a830972513
+  - display_name: vue086.jpg
+    sha256: 85b883112a366bdd09a104105508a5beeadc80d3c1822fa4e60cb395492a1f1c
+  - display_name: vue087.jpg
+    sha256: 0c9bfbe341724293ff4b9c809ef8d5b08e0b13747b6d7257951b6e70e40ce124
+  - display_name: vue088.jpg
+    sha256: a40b432fda0814b25d5157c3541f86f47aed8830026b87cf6bb493cbd232a69a
+  - display_name: vue090.jpg
+    sha256: 35b22857afdf4110648f2ed8f8ff9f630d15c086619e03e071012db19b4d3db4
+  note: 'Trouvée par la recherche plein texte archive.org. vueNNN = image BookReader page=n(NNN-1) : vue086 = p. 78, vue087 = p. 79 (fig. 2 coupe
+    du souterrain, fig. 3 coupe cotée des tubes sous la Seine), vue090 = p. 82 (profondeurs de Pigalle, Abbesses, Lamarck). Attention : le leafNum
+    de page_numbers.json est décalé d''une unité (leaf 86 = p. 79). 5 ancrages et 15 faits.'
+- date: '2026-12-12'
+  id: archiveorg_l-annee-scientifique-et-industrielle-vol-51
+  title: 'L''Année scientifique et industrielle, 51e année (1907), Travaux publics : « Les raccordements de la ligne n° 7 »'
+  url: https://archive.org/details/l-annee-scientifique-et-industrielle-vol-51
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  sha256: 06224af37b0b84d56f2426f9b332a0e6a54533fbdfa92df121687811488f0f3e
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_l-annee-scientifique-et-industrielle-vol-51/
+  note: 'p. 551-557 : bifurcation 7 / 7 bis à Louis Blanc (superposition des voies, coupe non téléchargée), Buttes-Chaumont (hors lot). 1 fait.'
+- date: '2026-12-12'
+  id: igedd_rer_d_chatelet_gdl_2006
+  title: CGPC / IGEDD, bilan LOTI de l'interconnexion du RER D (tunnel Châtelet - Gare de Lyon), 2006, 52 p.
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/RER_D_ChateletGareLyon_cle776cb1-1.pdf
+  format: PDF texte
+  license: inconnue (document administratif public, licence non indiquée)
+  republishable: non
+  sha256: 84c2a836197ab019a5f59bdd521d4d4d0ba5a164cd55f9c8b0bc0a1d7fab8758
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_rer_d_chatelet_gdl_2006/rapport.pdf
+  note: 'p. 12 : niveaux de Gare de Lyon (RER A inférieur, voies SNCF directement supérieur) ; p. 18 : tunnel à 20 m ; p. 40 : section Bastille
+    - Gare de Lyon au-dessus de la ligne A. 6 faits, aucune cote.'
+- date: '2026-12-12'
+  id: structurae:gare-du-nord-rer
+  title: 'Structurae : Gare du Nord RER'
+  url: https://structurae.net/fr/ouvrages/gare-du-nord-rer
+  format: HTML
+  license: inconnue
+  republishable: non
+  sha256: 4e985d67135ae61c79b6a1d805695eb4f8b3af4e3105fa0d33807b654505e172
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/gare-du-nord-rer.html
+  note: 'Lue : aucune valeur. La page RER D reprend le texte de Wikipédia FR. Bibliographie seulement (AFTES 1977 et 1984-1986, Travaux) : articles
+    non en ligne.'
+- date: '2026-12-12'
+  id: structurae:gare-de-lyon-rer
+  title: 'Structurae : Gare de Lyon RER'
+  url: https://structurae.net/fr/ouvrages/gare-de-lyon-rer
+  format: HTML
+  license: inconnue
+  republishable: non
+  sha256: 56455a3c738307a7fc16f90f87881909b81671922a3708e1a17b07730fe97f82
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/gare-de-lyon-rer.html
+  note: 'Lue : aucune valeur. La page RER D reprend le texte de Wikipédia FR. Bibliographie seulement (AFTES 1977 et 1984-1986, Travaux) : articles
+    non en ligne.'
+- date: '2026-12-12'
+  id: structurae:saint-michel-notre-dame-station
+  title: 'Structurae : Saint-Michel Notre-Dame'
+  url: https://structurae.net/fr/ouvrages/saint-michel-notre-dame-station
+  format: HTML
+  license: inconnue
+  republishable: non
+  sha256: ba6984c828defcf8b0a6882277d3fd43b877873013d4acbd8f8a49f67bd04de6
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/saint-michel-notre-dame-station.html
+  note: 'Lue : aucune valeur. La page RER D reprend le texte de Wikipédia FR. Bibliographie seulement (AFTES 1977 et 1984-1986, Travaux) : articles
+    non en ligne.'
+- date: '2026-12-12'
+  id: structurae:rer-d
+  title: 'Structurae : RER D'
+  url: https://structurae.net/fr/ouvrages/rer-d
+  format: HTML
+  license: inconnue
+  republishable: non
+  sha256: a2ba29d89ec1cfcf8a575bf2175fae33f7d3c237a596af6f8b6e062c2e73711d
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/rer-d.html
+  note: 'Lue : aucune valeur. La page RER D reprend le texte de Wikipédia FR. Bibliographie seulement (AFTES 1977 et 1984-1986, Travaux) : articles
+    non en ligne.'
+- date: '2026-12-12'
+  id: archiveorg_geniecivil5319unse
+  title: Le Génie civil t. LIII (1908)
+  url: https://archive.org/details/geniecivil5319unse
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  sha256: a3a44058dee18ad4b62e891c9b31b44a02563641c1966560563b950b68a87037
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil5319unse/geniecivil5319unse_djvu.txt
+  note: 'Texte téléchargé et criblé (Nord-Sud, ligne 7, Concorde, Pont-Marie) : rien sur les lignes du lot.'
+- date: '2026-12-12'
+  id: archiveorg_geniecivil8619unse
+  title: Le Génie civil t. LXXXVI (1925)
+  url: https://archive.org/details/geniecivil8619unse
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  sha256: a614e5e5d16bb8c9679512a34bfb85d312faf6234cfa68ae62cf1bcb3fefb865
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil8619unse/geniecivil8619unse_djvu.txt
+  note: 'Texte téléchargé et criblé (Nord-Sud, ligne 7, Concorde, Pont-Marie) : rien sur les lignes du lot.'
+- date: '2026-12-12'
+  id: archiveorg_geniecivil9188unse
+  title: Le Génie civil t. IX (1886)
+  url: https://archive.org/details/geniecivil9188unse
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  sha256: a3a86d16db04ae32f90bde9eae3e0c5fb9d21f66892be1881ea3348d8a2909be
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil9188unse/geniecivil9188unse_djvu.txt
+  note: 'Texte téléchargé et criblé (Nord-Sud, ligne 7, Concorde, Pont-Marie) : rien sur les lignes du lot.'
+- date: '2026-12-12'
+  id: archiveorg_geniecivil4719unse
+  title: Le Génie civil t. XLVII (1905)
+  url: https://archive.org/details/geniecivil4719unse
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  sha256: e18fb4128f577c91a62c9d8f2db1b0a8ddfbf274a3ae9e2bfcb6b87762fbeeac
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4719unse/geniecivil4719unse_djvu.txt
+  note: 'Texte téléchargé et criblé (Nord-Sud, ligne 7, Concorde, Pont-Marie) : rien sur les lignes du lot.'
+- date: '2026-12-12'
+  id: archiveorg_recherche:v4c
+  title: Recherches plein texte archive.org de ce lot (fichiers fts_v4c_*.json)
+  url: https://archive.org/services/search/beta/page_production/
+  format: JSON
+  license: sans objet
+  republishable: non
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_recherche/
+  note: '9 requêtes (Nord-Sud / souterrain de la Concorde, ligne 7 Seine / Pont-Marie / Sully-Morland, ligne 7 cote du rail). Résultats utiles
+    : la-revue-electrique-vol-16, l-annee-scientifique-et-industrielle-vol-51.'
+- date: '2026-12-12'
+  format: null
+  license: null
+  republishable: non
+  sha256: null
+  access: inaccessible
+  file: null
+  id: garesetconnexions_gdn_dp_2015
+  title: SNCF Gares & Connexions, dossier de presse « Gare du Nord, les transformations », juin 2015
+  url: https://www.garesetconnexions.sncf/sites/default/files/field_files/2015-06/gc_dp_gdn-transformations_juin2015_exe_bd.pdf
+  access_state: inaccessible
+  note: 'robots.txt en 403 : hôte considéré fermé. Non téléchargé.'
+- date: '2026-12-12'
+  format: null
+  license: null
+  republishable: non
+  sha256: null
+  access: inaccessible
+  file: null
+  id: igedd_documentation_2004_0268
+  title: IGEDD, affaire 2004-0268 (bilan lié au RER D, résultat de recherche)
+  url: https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0004245/2004-0268-01.pdf
+  access_state: inaccessible
+  note: 'robots.txt sans réponse (délai dépassé) : hôte considéré fermé.'
+- date: '2026-12-12'
+  format: null
+  license: null
+  republishable: non
+  sha256: null
+  access: not_found
+  file: null
+  id: jonroma_rgcf_index
+  title: jonroma.net, répertoire des articles de la RGCF
+  url: https://jonroma.net/media/signaling/articles/rgcf/
+  access_state: not_found
+  note: Pas d'index (HTTP 404). Aucun article RGCF sur le Nord-Sud, la ligne 7 ou l'interconnexion trouvé par recherche web.
+- date: '2026-12-12'
+  format: null
+  license: null
+  republishable: non
+  sha256: null
+  access: inaccessible
+  file: null
+  id: archiveorg_pret_controle
+  title: 'Ouvrages sous droits vus en recherche plein texte : Le patrimoine de la RATP (1996), Paris Metro Handbook (1993), Du Madeleine-Bastille
+    à Météor (1991)'
+  url: https://archive.org/details/lepatrimoinedela0000unse_g7n7
+  access_state: inaccessible
+  note: 'Prêt numérique (compte requis) d''après le type de notice : non consultés. Les extraits de recherche mentionnent le bouclier du Nord-Sud
+    et l''ouvrage de la ligne 7 entre Sully-Morland et Jussieu.'
+- date: '2026-12-12'
+  format: null
+  license: null
+  republishable: non
+  sha256: null
+  access: inaccessible
+  file: null
+  id: gallica_bechmann_masson_1913
+  title: Bechmann et Masson, Annales des ponts et chaussées 1913 (traversée du Nord-Sud sous la Seine)
+  url: https://gallica.bnf.fr/
+  access_state: inaccessible
+  note: robots.txt en 403 (diagnostic du lot m10_m14), non retenté.
+- date: '2026-12-12'
+  format: null
+  license: null
+  republishable: non
+  sha256: null
+  access: not_found
+  file: null
+  id: wikipedia_fr_titres_absents
+  title: 'Wikipédia FR : « Tunnel Châtelet - Gare de Lyon », « Interconnexion du RER B et du RER D », « Gare de Paris-Nord souterraine » ; Wikipédia
+    DE « Gare de Paris-Nord »'
+  url: https://fr.wikipedia.org/wiki/
+  access_state: not_found
+  note: 'HTTP 404 : ces articles n''existent pas.'

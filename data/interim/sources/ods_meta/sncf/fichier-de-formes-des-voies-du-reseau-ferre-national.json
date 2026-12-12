@@ -1,0 +1,145 @@
+{
+ "portal": "sncf",
+ "dataset": "fichier-de-formes-des-voies-du-reseau-ferre-national",
+ "title": "Fichier de formes des voies du Réseau Ferré National",
+ "license": "Open Database License (ODbL)",
+ "modified": "2020-09-29T14:51:46+00:00",
+ "data_processed": "2026-11-16T15:46:26+00:00",
+ "num_records": 9956,
+ "publisher": "SNCF Réseau",
+ "themes": [
+  "Réseau"
+ ],
+ "keywords": [
+  "SNCF RESEAU",
+  "Infrastructure",
+  "Géolocalisation"
+ ],
+ "territory": [
+  "World"
+ ],
+ "geometries": [
+  "world"
+ ],
+ "fields": [
+  {
+   "display_name": "geo_point_2d",
+   "caption": "Geo Point",
+   "type": "geo_point_2d",
+   "description": "Donnée non significative, centroïde générée automatiquement à partir des données forme (Geo Shape)"
+  },
+  {
+   "display_name": "geo_shape",
+   "caption": "Geo Shape",
+   "type": "geo_shape",
+   "description": "Forme géolocalisée de la portion de voie ferrée "
+  },
+  {
+   "display_name": "code_ligne",
+   "caption": "CODE_LIGNE",
+   "type": "text",
+   "description": "Identifiant SNCF Réseau d'une ligne ferroviaire du réseau ferré national (RFN)."
+  },
+  {
+   "display_name": "idgaia",
+   "caption": "IDGAIA",
+   "type": "text",
+   "description": "Identifiant technique de l'objet\n"
+  },
+  {
+   "display_name": "rg_troncon",
+   "caption": "RG_TRONCON",
+   "type": "int",
+   "description": "Numéro d'ordre identifiant un segment de ligne ferroviaire au sein du réseau ferré national (RFN)"
+  },
+  {
+   "display_name": "ligne",
+   "caption": "LIGNE",
+   "type": "text",
+   "description": "Code du tronçon de ligne - concaténation du code ligne et du rang de tronçon de ligne"
+  },
+  {
+   "display_name": "nom_voie",
+   "caption": "NOM_VOIE",
+   "type": "text",
+   "description": "Code alphanumérique identifiant une voie au sein d'une gare ou d'un tronçon ferroviaire du réseau ferré national (RFN)."
+  },
+  {
+   "display_name": "code_voie",
+   "caption": "CODE_VOIE",
+   "type": "text",
+   "description": "Code ferro-localisation de la voie sur le tronçon de ligne. Concaténation (Ligne + Nom_voie)"
+  },
+  {
+   "display_name": "pk_debut_r",
+   "caption": "PK_DEBUT_R",
+   "type": "text",
+   "description": "Repère kilométrique marquant le début d'un tronçon ou d'une voie ferroviaire, mesurée depuis un point de référence de la ligne."
+  },
+  {
+   "display_name": "pk_fin_r",
+   "caption": "PK_FIN_R",
+   "type": "text",
+   "description": "Repère kilométrique marquant la fin d'un tronçon ou d'une voie ferroviaire, mesurée depuis un point de référence de la ligne."
+  },
+  {
+   "display_name": "type_voie",
+   "caption": "TYPE_VOIE",
+   "type": "text",
+   "description": "Code classifiant une voie ferroviaire : VPA (Voie Principale Autre), VPL (Voie Principale sur Ligne), VS (Voie Secondaire)."
+  },
+  {
+   "display_name": "x_d_l93",
+   "caption": "X_D_L93",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection Lambert 93 du point de début d'une voie ferroviaire."
+  },
+  {
+   "display_name": "y_d_l93",
+   "caption": "Y_D_L93",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection Lambert 93 du point de début d'une voie ferroviaire."
+  },
+  {
+   "display_name": "x_f_l93",
+   "caption": "X_F_L93",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection Lambert 93 du point de fin d'une voie ferroviaire."
+  },
+  {
+   "display_name": "y_f_l93",
+   "caption": "Y_F_L93",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection Lambert 93 du point de fin d'une voie ferroviaire."
+  },
+  {
+   "display_name": "x_d_wgs84",
+   "caption": "X_D_WGS84",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection WGS84 du point de début d'une voie ferroviaire."
+  },
+  {
+   "display_name": "y_d_wgs84",
+   "caption": "Y_D_WGS84",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection WGS84 du point de début d'une voie ferroviaire."
+  },
+  {
+   "display_name": "x_f_wgs84",
+   "caption": "X_F_WGS84",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection WGS84 du point de fin de la voie ferroviaire"
+  },
+  {
+   "display_name": "y_f_wgs84",
+   "caption": "Y_F_WGS84",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection WGS84 du point de fin d'une voie ferroviaire."
+  }
+ ],
+ "attached_parts": [],
+ "description": "🔹 Que représente ce jeu de données ? Ce jeu recense les voies ferroviaires du Réseau Ferré National (RFN) : Voies principales (VPL, VPA) rattachées à une ligne ferroviaire exploitée. Voies de service (VS) hors gares (exclut les voies de service situées en gare). 📦 Information sur le format Format : Shapefile (fichiers .shp , .dbf , .shx , .prj ). Géométrie : Lignes ( LineString ou MultiLineString ). Système de coordonnées : WGS84 ( EPSG:4326 ) et Lambert-93 ( EPSG:2154 ) . 🎯 Utilisations préconisées et non conseillées ✅ Préconisé : Cartographie détaillée du réseau ferroviaire. Analyse spatiale (ex. : croisement avec d’autres données géolocalisées). Développement d’applications ou d’outils de visualisation à titre informatif uniquement . Études techniques ou territoriales. ❌ Non conseillé : Navigation ou exploitation en temps réel. Sécurité ferroviaire ou gestion opérationnelle. Prise de décision critique sans validation complémentaire. 🏭 Information sur la production Producteur : SNCF Réseau. Référentiel :Référentiel Géographique SNCF Réseau - RGI. Contact : LD_RESEAU_GUICHET_DATA@reseau.sncf.fr . Fréquence de mise à jour : Annuelle . Dernière date d'extraction : 12/08/2026. ⚠️ Précision et qualité des données Actualisation : La publication annuelle peut ne pas refléter la réalité du terrain. Des suppressions, créations ou modifications survenues depuis la dernière publication peuvent ne pas apparaître. Précision géographique : Précision métrique (1 mètre à 10 mètres) (adapté",
+ "url_page": "https://ressources.data.sncf.com/explore/dataset/fichier-de-formes-des-voies-du-reseau-ferre-national/information/",
+ "url_export_forbidden_by_robots": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/fichier-de-formes-des-voies-du-reseau-ferre-national/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

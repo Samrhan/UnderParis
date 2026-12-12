@@ -1,0 +1,157 @@
+[
+  {
+    "id": "gc42_b_001",
+    "verdict": "agreement",
+    "rationale": "Vue 456, rangée « Ordonnées du projet (cotes du rail) », une seule cote rouge sur le palier 0/113 (le « 113 » relu, longueur du palier mesurée ≈ 112 m) qui contient l'axe K.0,208.50 de la station « Av. de Villiers » (axe à ≈ 37 m du début du palier, station de 75 m entièrement sur le palier). Relue 39.0? : le dernier chiffre est coupé par un trait vertical, 6 ou 8 indécidable sur l'image. Les deux chaînes écrites le fixent : 33.46 (relu) + 40 ‰ × 140 = 39,06 ; 36.74 (relu) + 5 ‰ × 464 = 39,06. L'écart possible (0,02 m) est très inférieur au sigma. Attribution : station commune avec la Circulaire Nord d'après le texte p. 378 et 380, aujourd'hui Villiers M3. Sol IGN 49,81, terrain de la planche ≈ 50,0 : profondeur 10,75 m, plus que la norme de 5 à 8 m. Le texte l'explique : dans le souterrain à quatre voies, les voies de la ligne 3 sont « à un niveau beaucoup plus bas » que celles de la Circulaire, en vue du prolongement (fig. 10 et 12). État « projete » : correct pour le document. Sigma porté à 1,1 m (10 % de la profondeur, section 7).",
+    "value_reread": 39.06,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x)",
+    "correction": {
+      "sigma": 1.1
+    }
+  },
+  {
+    "id": "gc42_b_002",
+    "verdict": "agreement",
+    "rationale": "Vue 456 : 36.74 relu deux fois (x≈3330 et ≈3395), sur le palier 0/162 qui contient l'axe K.0,841.50 (≈ 56 m du début du palier). La chaîne ferme : 39,06 − 5 ‰ × 464 = 36,74. Attribution : « Place de l'Europe », aujourd'hui Europe M3 (même place). Sol IGN 44,87 contre 43,34 sur la planche : écart 1,5 m, inférieur au seuil de 2 m ; la place est un pont sur les voies de Saint-Lazare, et le point IGN du modèle peut être pris sur le tablier. Profondeur IGN 8,1 m.",
+    "value_reread": 36.74,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x)"
+  },
+  {
+    "id": "gc42_b_003",
+    "verdict": "agreement",
+    "rationale": "Vue 457 : 25.58 relu trois fois nettement. Une quatrième occurrence est empâtée (25.68 ou 25.58), mais le palier 0/195 est horizontal. La chaîne ferme : 25,58 + 4,1 ‰ × 221 = 26,49, contre 26.48 lu à Caumartin. Rampe de 4 % depuis l'Europe, conforme au texte p. 379. Attribution : « Gare St-Lazare », aujourd'hui Saint-Lazare M3. Sol IGN 31,74, terrain de la planche ≈ 32,1 : profondeur 6,2 m, cohérente avec une station sous plancher métallique (texte p. 379).",
+    "value_reread": 25.58,
+    "source_consulted": "archiveorg_geniecivil4219unse vue457.jpg (pl. XXV, découpes propres agrandies 2,5x à 8x)"
+  },
+  {
+    "id": "gc42_b_004",
+    "verdict": "agreement",
+    "rationale": "Vue 457 : 26.48 relu trois fois, sur le palier 0/135 de l'axe K.1,636.50 (« Rue Caumartin »). La chaîne ferme des deux côtés : 25,58 + 4,1 ‰ × 221 = 26,49 ; 26,48 + 23,2 ‰ × 140 = 29,73, égal au rail de l'Opéra, cote d'exécution vérifiée (rel_h_001). L'axe tombe à ≈ 28 m du début du palier : l'extrémité ouest du quai touche la rampe de 4,1 ‰, effet inférieur à 0,05 m. Attribution : station Caumartin de 1904, aujourd'hui Havre-Caumartin M3 (même site, sous la rue de Caumartin ; le texte la cite parmi les stations à plancher métallique). Sol IGN 32,65, terrain de la planche ≈ 33,0 : profondeur 6,2 m.",
+    "value_reread": 26.48,
+    "source_consulted": "archiveorg_geniecivil4219unse vue457.jpg (pl. XXV, découpes propres agrandies 2,5x à 8x)"
+  },
+  {
+    "id": "gc42_b_005",
+    "verdict": "agreement",
+    "rationale": "Vue 457 : 28.14 relu deux fois. La chaîne est relue maillon par maillon : 29,73 − 20,3 ‰ × 66 = 28,39 (lu) ; − 8,4 ‰ × 56 = 27,92 (lu) ; palier 0/50 ; + 1,9 ‰ × 115 = 28,14. Palier 0/163 à l'axe K.2,399.50. Attribution : Quatre-Septembre M3. Sol IGN 34,52, terrain de la planche ≈ 35,3 (écart 0,8 m) : profondeur 6,4 m.",
+    "value_reread": 28.14,
+    "source_consulted": "archiveorg_geniecivil4219unse vue457.jpg (pl. XXV, découpes propres agrandies 2,5x à 8x)"
+  },
+  {
+    "id": "gc42_b_006",
+    "verdict": "agreement",
+    "rationale": "Vue 457 : 28.73 relu deux fois, sur le palier 0/172 de l'axe K.2,759.50. La chaîne ferme : 28,14 + 3 ‰ × 197 = 28,73 ; 28,73 + 4,5 ‰ × 218 = 29,71. Attribution : « Place de la Bourse », aujourd'hui Bourse M3. Sol IGN 35,58, terrain de la planche ≈ 35,7 : profondeur 6,9 m.",
+    "value_reread": 28.73,
+    "source_consulted": "archiveorg_geniecivil4219unse vue457.jpg (pl. XXV, découpes propres agrandies 2,5x à 8x)"
+  },
+  {
+    "id": "gc42_b_007",
+    "verdict": "disagreement",
+    "rationale": "Lecture juste, ce n'est pas une erreur de lecture : vue 457, 29.71 relu trois fois, palier 0/100 de l'axe K.3,149.50, et la chaîne ferme (28,73 + 4,5 ‰ × 218 = 29,71 ; 29,71 − 22,9 ‰ × 237 = 24,28). Mais c'est la cote du projet de 1903. Pour la même station, le dépôt a déjà la cote de l'ouvrage exécuté : « Rail (29.63) » sur le plan de la station telle qu'établie (rel_h_003, vérifié), recoupée par deux « Quai (30.48) » − 0,85 m (rel_h_007). Le projet a été modifié de 0,08 m à l'exécution. C'est la cote exécutée qui fait foi pour l'ouvrage actuel. La ligne gc42 est un doublon moins fiable du même objet : à écarter comme ancrage. À garder seulement comme témoin de l'écart projet-exécution, 0,08 m. Sol IGN 36,64 : profondeur 6,9 m.",
+    "value_reread": 29.71,
+    "source_consulted": "archiveorg_geniecivil4219unse vue457.jpg (pl. XXV, découpes propres agrandies 2,5x à 8x) ; reports/verification/ancrages_relecture_hervieu.json (rel_h_003, rel_h_007)"
+  },
+  {
+    "id": "gc42_b_008",
+    "verdict": "agreement",
+    "rationale": "Vue 457 : 24.28 relu cinq fois, sur le palier 0/281 de l'axe K.3,546.50 (« Rue St-Denis », symbole de station à x≈2744). La chaîne ferme : 29,71 − 22,9 ‰ × 237 = 24,28 ; 24,28 + 28,9 ‰ × 108 = 27,40. La dépression est voulue d'après le texte p. 379 et 381 : la ligne 3 passe sous la ligne 4 au boulevard de Sébastopol. Attribution : la station « Rue Saint-Denis » de la liste de 1903 est celle de la ligne 3 aujourd'hui nommée Réaumur-Sébastopol, entre Sentier et Arts et Métiers. Ce n'est pas la station de la ligne 4 : la ligne vaut pour les quais M3. Sol IGN 34,09, terrain de la planche ≈ 34,9 : profondeur 9,8 m, plus que la norme, ce qu'explique le passage sous la ligne 4.",
+    "value_reread": 24.28,
+    "source_consulted": "archiveorg_geniecivil4219unse vue457.jpg (pl. XXV, découpes propres agrandies 2,5x à 8x)"
+  },
+  {
+    "id": "gc42_b_009",
+    "verdict": "agreement",
+    "rationale": "Vue 456 : 27.40 relu deux fois près de l'axe K.3,900.50. Le palier 0/450 commence à la fin de la rampe de 28,9 ‰ sur 108 m, ≈ 56 m avant l'axe : la station est entièrement sur le palier. La chaîne ferme : 24,28 + 28,9 ‰ × 108 = 27,40 ; 27,40 − 23,9 ‰ × 162 = 23,53, contre 23.52 lu à République. Attribution : Arts et Métiers, quais de la ligne 3 et non de la ligne 11 (1935, cote 22,5 déjà au dépôt). Sol IGN 34,27, terrain de la planche ≈ 35 : profondeur 6,9 m.",
+    "value_reread": 27.4,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x)"
+  },
+  {
+    "id": "gc42_b_010",
+    "verdict": "agreement",
+    "rationale": "Vue 456 : 27.40 relu trois fois, axe K.4,231.50 (« Rue du Temple »), sur le même palier 0/450 qu'Arts et Métiers : 331 m entre les deux axes, les deux stations tiennent sur le palier. Attribution : Temple M3. Sol IGN 34,03, terrain de la planche 34.50 (relu) : profondeur 6,6 m.",
+    "value_reread": 27.4,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x)"
+  },
+  {
+    "id": "gc42_b_011",
+    "verdict": "agreement",
+    "rationale": "Vue 456 : 23.52 relu deux fois nettement ; une troisième occurrence se lit 28.52 sur l'image, mais la chaîne la tranche : 27,40 − 23,9 ‰ × 162 = 23,53. Palier 0/262 (mesuré 280 px, soit 262 m) qui contient l'axe K.4,553.50 (x≈1322, ≈ 63 m du début du palier). Attribution : quais de la ligne 3 à République, et non ceux des lignes 5, 8, 9 ou 11. Sol IGN 36,95, terrain de la planche 37.37 (relu) : profondeur 13,4 m. Cette profondeur est normale ici : c'est l'approche du passage sous le canal Saint-Martin (−40 ‰ juste après le palier). Sigma porté à 1,3 m (10 % de la profondeur, section 7).",
+    "value_reread": 23.52,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x)",
+    "correction": {
+      "sigma": 1.3
+    }
+  },
+  {
+    "id": "gc42_b_012",
+    "verdict": "agreement",
+    "rationale": "Vue 456 : 28.88 relu trois fois, sur le palier 0/160 de l'axe K.5,274.50 (≈ 53 m du début du palier). La chaîne par le canal ferme exactement, et le doute du lecteur est levé. Le lecteur a lu la pente descendante « 40/165 » ; il faut lire « 40/155 ». Sur la découpe agrandie 7 fois, le chiffre du milieu est un 5. La cellule mesure 165 px, soit 154 m à 107 px/100 m ; elle ne mesure pas 176 px, ce que 165 m donnerait. Les cellules sont calées sur le palier République (280 px pour 262 m). La rampe montante se lit 289 : la cellule mesure 308 px, soit 288 m. Chaîne : 23,52 − 40 ‰ × 155 = 17,32 ; palier 0/50 (mesuré 53 m) ; + 40 ‰ × 289 = 28,88. La chaîne aval ferme aussi : 28,88 + 40 ‰ × 257 = 39,16. Attribution : « Avenue Parmentier », aujourd'hui Parmentier M3. Sol IGN 42,40, terrain de la planche ≈ 43,3 (écart 0,9 m) : profondeur 13,5 m, cohérente avec la remontée après le canal à 4 %. Sigma porté à 1,4 m (10 % de la profondeur, section 7).",
+    "value_reread": 28.88,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x)",
+    "correction": {
+      "sigma": 1.4
+    }
+  },
+  {
+    "id": "gc42_b_013",
+    "verdict": "agreement",
+    "rationale": "Vue 456 : 39.16 relu quatre fois, sur le palier 0/160 (mesuré 172 px) de l'axe K.5,691.50 (≈ 68 m du début du palier). La chaîne ferme : 28,88 + 40 ‰ × 257 = 39,16 ; 39,16 + 40 ‰ × 231 = 48,40, relu. Attribution : Rue Saint-Maur M3. Sol IGN 48,26, terrain de la planche ≈ 48,7 : profondeur 9,1 m, en montée vers Ménilmontant.",
+    "value_reread": 39.16,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x)"
+  },
+  {
+    "id": "gc42_b_014",
+    "verdict": "agreement",
+    "rationale": "Vue 456 : 51.28 relu, sur le palier 0/135 (mesuré ≈ 126 m) de l'axe K.6,229.50 (x≈3153, ≈ 40 m du début du palier : le quai de 75 m tient juste). La chaîne ferme : 48,40 + palier 0/100 + 40 ‰ × 72 = 51,28. Attribution : la station « boulevard de Ménilmontant » de la ligne 3, aujourd'hui Père Lachaise M3. Ce n'est pas la station de la ligne 2, que la ligne 3 franchit par-dessus (texte p. 383). Sol IGN 57,64, terrain de la planche ≈ 57,3 : profondeur 6,4 m, cohérente avec le plancher métallique (texte p. 379).",
+    "value_reread": 51.28,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x)"
+  },
+  {
+    "id": "gc42_b_015",
+    "verdict": "invérifiable",
+    "rationale": "Lecture juste : vue 457, 74.92 relu deux fois, sur le palier 0/105 de l'axe K.6,965.50 (place Martin-Nadaud). La chaîne ferme vers Gambetta : 74,92 + 10 ‰ × 35 = 75,27, égal au témoin rel_h_005. Le nombre rouge voisin se lit 70.9? et n'est pas interprété. Ce n'est pas un ancrage utilisable : la station Martin-Nadaud n'existe plus et n'a pas d'identifiant dans le graphe. La règle du lot interdit de reporter la cote sur gambetta (M3, 1969), et le dépôt ne permet pas d'établir quelle partie de la station actuelle recouvre l'ancien site. Valeur utilisable au mieux comme point de tunnel « projete » de la ligne 3 de 1905, avec une entité à créer. Terrain de la planche ≈ 85,8 : profondeur ≈ 10,9 m.",
+    "value_reread": 74.92,
+    "source_consulted": "archiveorg_geniecivil4219unse vue457.jpg (pl. XXV, découpes propres agrandies 2,5x à 8x)"
+  },
+  {
+    "id": "gc42_b_016",
+    "verdict": "agreement",
+    "rationale": "Vue 460, fig. 8 (coupe ABCDEF de l'ouvrage commun) : « Rail (25,23) » relu, au niveau de la ligne Palais-Royal – place du Danube. Le texte p. 380 donne l'ordre depuis le sol : ligne 3 (Rail 29,73), ligne 7, ligne 8 (Rail 20,13). C'est donc le rail de la ligne 7, pas un radier, un quai ni une voûte. Le texte confirme : murs pignons de la ligne 7 sur voûte d'intrados 33,18, soit 7,95 m au-dessus de 25,23, la même ouverture que pour la ligne 8 (28,03 − 20,13 = 7,90). Comparaison avec le dépôt : m05_m09_a006 (Biette, vérifié) donne pour la ligne 7 « au point de croisement, à 11 mètres environ au-dessous du sol ». Avec le sol de la coupe (36,2), 36,2 − 11 = 25,2 : 25,23 le confirme, au même point et pour le même projet. C'est un doublon en substance, en plus précis (cote écrite contre profondeur arrondie). Le fait m01_m04_f044 (Mémoires ICF, texte) donne aussi 25,23. Attention : converti avec le sol IGN du point M7 du modèle (34,78), l'ancrage Biette donne 23,78, soit 1,45 m trop bas. La médiane des deux (≈ 24,5) serait faussée vers le bas ; la cote 25,23 devrait primer. Point de mesure : le croisement. D'après la fig. 5, la station de la ligne 7 du projet longe l'avenue de l'Opéra et commence au bord de l'ouvrage commun. Le niveau du croisement est figé par l'ouvrage, construit dès 1903-1904. Sigma : 0,5 m est trop serré pour un projet de 1903 ouvert en 1910 et pris au croisement plutôt qu'à l'axe. La section 7 demande + 10 % pour un état projeté, soit 1,1 m pour 11 m de profondeur : correction du sigma à 1,1. Sol IGN 34,78 au point M7 du modèle (écart de 1,44 m au sol de la coupe, inférieur à 2 m) : profondeur 9,5 m.",
+    "value_reread": 25.23,
+    "source_consulted": "archiveorg_geniecivil4219unse vue460.jpg (fig. 5, 7, 8) ; djvu (texte p. 380-382) ; m05_m09_a006 ; m01_m04_f044",
+    "correction": {
+      "sigma": 1.1
+    }
+  },
+  {
+    "id": "gc42_b_017",
+    "verdict": "agreement",
+    "rationale": "Vue 460, fig. 8 : « Rail (20,13) » relu, rail le plus bas, celui de la ligne 8 (ordre du texte). Le texte de la même page confirme : « Le rail de la ligne la plus basse doit se trouver à la cote 20,13 (fig. 8) c'est-à-dire à 16 mètres au-dessous du sol ». Sur la pl. XXV (vue 457), « Ligne N°8 R.(20.13) » apparaît au passage inférieur, ≈ 64 m à l'est de l'axe de la station Opéra M3. Lien avec la station : le texte p. 382 dit « la station inférieure, dont les quais se trouvent à 15 mètres au-dessous du sol ». 36,2 − 15 − 0,85 = 20,35, cohérent avec 20,13 à l'arrondi près ; le niveau vaut donc pour la station de la ligne 8. Le dépôt a m05_m09_a007, « plus de 16 m » (borne, jugée en désaccord), et m01_m04_f043 (texte, 20,13) : pas d'ancrage concurrent. Sigma : 0,5 m est trop serré pour un projet de 1903 ouvert en 1913. Avec + 10 % de 16 m (section 7), correction à 1,6. Sol IGN 35,66 au point M8 du modèle : profondeur 15,5 m.",
+    "value_reread": 20.13,
+    "source_consulted": "archiveorg_geniecivil4219unse vue460.jpg (fig. 5, 7, 8) ; djvu (texte p. 380-382) ; vue457 ; m05_m09_a007 ; m01_m04_f043",
+    "correction": {
+      "sigma": 1.6
+    }
+  },
+  {
+    "id": "gc42_b_018",
+    "verdict": "invérifiable",
+    "rationale": "Lecture juste : vue 456, « Ligne N°5 R.30.12 » en rouge, au droit du gabarit en coupe de la ligne 5 qui croise au-dessus de la ligne 3 (x≈1358). L'axe de la station République M3 est à x≈1322, donc le croisement est ≈ 35 m à l'est. « R. » se lit rail, comme « R.(20.13) » et « R.(64.65) ». Mais ce n'est pas un ancrage de station. (1) La valeur est prise au croisement, sur l'axe de la ligne 3, et non à l'axe de la station de la ligne 5 : dans le modèle, le point M5 République est à ≈ 110 m de ce croisement. (2) La ligne 5 était alors un projet (ouverte en 1907), et ni le document ni le dépôt ne donnent son profil entre le croisement et ses quais. Le dessin est schématique : section verticale sur une échelle des longueurs de 1/12 500. Profondeur au croisement ≈ 7 m sous le terrain de la planche (37,4) : vraisemblable. À garder au plus comme contrainte d'ordre vertical (M5 au-dessus de M3 à République).",
+    "value_reread": 30.12,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x)"
+  },
+  {
+    "id": "gc42_b_019",
+    "verdict": "invérifiable",
+    "rationale": "Lecture : vue 457, « Ligne N°4 r. 28.78 » (le dernier chiffre est plutôt un 8 qu'un 6), à côté de « Pass. sup. Ligne N°4 », ≈ 80 m à l'est de l'axe de la station « Rue St-Denis ». L'objet n'est pas sûr : l'initiale est un « r » minuscule, alors que les autres renvois portent « R. » ; ce peut être le rail ou le radier (le bas du gabarit dessiné est ≈ 0,5 m plus haut que la cote). Le texte p. 381 établit seulement que la ligne 3 passe sous la Transversale Nord-Sud, avec planchers métalliques. Ce n'est pas un ancrage de la station de la ligne 4 : le point est au croisement, et le point M4 Réaumur-Sébastopol du modèle est à ≈ 60 m de lui, hors du quai probable. La ligne 4 était en projet (ouverte en 1908-1910), et le dépôt ne permet pas d'établir que le profil exécuté reprend cette cote. Sol IGN 35,17 au point M4 : profondeur 6,4 m, vraisemblable. Usage possible : ordre vertical M4 au-dessus de M3.",
+    "value_reread": 28.78,
+    "source_consulted": "archiveorg_geniecivil4219unse vue457.jpg (pl. XXV, découpes propres agrandies 2,5x à 8x)"
+  },
+  {
+    "id": "gc42_b_020",
+    "verdict": "invérifiable",
+    "rationale": "Lecture juste : vue 456, « Ligne N°2 (Nord) R(45.07) » en noir, la couleur de l'existant. Le gabarit noir est en coupe sous la ligne 3, « Pass. inf. Ligne N°2 (Nord) », ≈ 37 m à l'est de l'axe K.6,229.50. C'est un rail de l'ouvrage existant de 1903 : état « existant » correct. Ce n'est pas un ancrage sûr de la station Père Lachaise M2. Le texte p. 383 dit les deux stations « voisines », reliées par des couloirs, et non superposées. Le point M2 du modèle est à ≈ 110 m du croisement, et la pente de la ligne 2 entre les deux n'est pas connue. Le recoupement par « quais à 13 mètres au-dessous du sol » (p. 382) donne 44,5 à 45,8 selon le sol pris : compatible, mais une profondeur arrondie ne suffit pas à prouver l'égalité. Concordant avec l'ancrage existant m01_m04_a022 (44,5 ± 3,4). Utilisable comme point de tunnel M2 au croisement, ou comme contrainte d'ordre vertical (M2 sous M3), pas comme rail de la station. Sigma 0,3 trop serré pour un usage en station.",
+    "value_reread": 45.07,
+    "source_consulted": "archiveorg_geniecivil4219unse vue456.jpg (pl. XXV, découpes propres agrandies 2,5x à 7x) ; djvu p. 382-383"
+  }
+]

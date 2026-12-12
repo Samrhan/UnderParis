@@ -1,0 +1,3199 @@
+# Table des gabarits (valeurs types) - Estimateur - UnderParis V0
+# Généré le 2026-12-12. Une entrée par valeur type. Ne pas éditer à la main sans mettre à jour reports/estimator.md.
+#
+# Champs : id, famille (metro|rer|pieton|carrieres|egouts|pente|eau), objet, grandeur, unite,
+#          valeur_type, min, max, sigma, applicabilite, statut (source|approximatif),
+#          source_url, citation (12 mots au plus, exacts), note.
+# Conventions :
+#  - Profondeurs positives vers le bas, en mètres sous la chaussée ; altitudes en m NGF ; pentes en pour mille.
+#  - min/max = plage de contrôle de réalisme (section 11 de CONSIGNE.md). Sauf quand la citation donne elle-même
+#    une plage, les bornes sont estimées par l'Estimateur (approximatives), y compris pour une valeur type sourcée.
+#    Pour les pentes, min = 0 et max = plafond de contrôle.
+#  - sigma = incertitude (1 écart-type) à utiliser quand la valeur type sert de valeur par défaut (méthode « heuristique »).
+#  - statut « source » : la valeur type vient de la page citée et la citation porte sur cette valeur.
+#    statut « approximatif » : valeur d'usage ou dérivée par calcul (le raisonnement est en note) ; jamais une mesure.
+#  - Citations de archive.org (Biette 1906, brochure CMP 1931) : transcrites du texte OCR ; quand la note le dit,
+#    les défauts de l'OCR ont été corrigés (o→0, i→1, ni→m). Notation d'époque : « 7 m. 10 » = 7,10 m.
+#  - Sources Wikipédia : licence CC BY-SA ; archive.org : domaine public (1906) ou statut à vérifier (1931).
+- id: metro_tunnel_cmp_2v_ouverture_naissances
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: largeur intérieure aux naissances
+  unit: m
+  value_type: 7.1
+  min: 7.1
+  max: 7.6
+  sigma: 0.1
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: voûte elliptique de 7 m. 10 d'ouverture
+  note: Source primaire de 1906 (L. Biette). Max 7,60 = élargissement supposé en courbe serrée (approximatif).
+- id: metro_tunnel_cmp_2v_largeur_niveau_rail
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: largeur intérieure au niveau du rail
+  unit: m
+  value_type: 6.6
+  min: 6.6
+  max: 7.1
+  sigma: 0.1
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: au niveau du rail est de 6 m. 60
+  note: ''
+- id: metro_tunnel_cmp_2v_hauteur_interieure_totale
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: hauteur intérieure totale (fond du radier à clé de voûte)
+  unit: m
+  value_type: 5.2
+  min: 5.2
+  max: 5.4
+  sigma: 0.1
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: est ainsi de 5 m. 20
+  note: 'Attention : 5,20 m est la hauteur totale intérieure, pas la hauteur au-dessus du rail (4,50 m).'
+- id: metro_tunnel_cmp_2v_hauteur_rail_cle
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: hauteur de l'intrados à la clé au-dessus du rail
+  unit: m
+  value_type: 4.5
+  min: 4.5
+  max: 4.7
+  sigma: 0.1
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: le niveau du rail se trouve à 4 m. 50 de l'intrados
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_tunnel_cmp_2v_rail_au_dessus_fond_radier
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: hauteur du rail au-dessus du fond du radier
+  unit: m
+  value_type: 0.7
+  min: 0.7
+  max: 0.7
+  sigma: 0.05
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: à 0 m. 70 du fond du radier
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_tunnel_cmp_2v_epaisseur_voute_cle
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: épaisseur de la voûte à la clé
+  unit: m
+  value_type: 0.55
+  min: 0.5
+  max: 0.75
+  sigma: 0.05
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: la voûte a 0 m. 55 d'épaisseur à la clef
+  note: 'Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m). Plage 0,50-0,75 : approximation pour terrains difficiles.'
+- id: metro_tunnel_cmp_2v_epaisseur_piedroits
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: épaisseur des piédroits
+  unit: m
+  value_type: 0.75
+  min: 0.75
+  max: 1.0
+  sigma: 0.05
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: les piédroits ont 0 m. 75
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_tunnel_cmp_2v_epaisseur_radier
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: épaisseur du radier au point bas
+  unit: m
+  value_type: 0.5
+  min: 0.4
+  max: 0.6
+  sigma: 0.05
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: 0 m. 50 d'épaisseur au point bas
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_tunnel_cmp_2v_hauteur_hors_tout
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: hauteur hors tout (dessous du radier à extrados de la voûte)
+  unit: m
+  value_type: 6.25
+  min: 6.0
+  max: 6.8
+  sigma: 0.2
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : 5,20 (hauteur intérieure) + 0,55 (voûte) + 0,50 (radier). Sert de garde verticale minimale entre deux tunnels superposés.'
+- id: metro_tunnel_cmp_2v_largeur_hors_tout
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: largeur hors tout (extrados des piédroits)
+  unit: m
+  value_type: 8.6
+  min: 8.4
+  max: 9.2
+  sigma: 0.2
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : 7,10 (ouverture) + 2 × 0,75 (piédroits).'
+- id: metro_tunnel_cmp_2v_extrados_au_dessus_rail
+  family: metro
+  object: tunnel voûté double voie CMP
+  quantity: hauteur de l'extrados de la voûte au-dessus du rail
+  unit: m
+  value_type: 5.05
+  min: 5.0
+  max: 5.5
+  sigma: 0.15
+  applicability: Tunnel voûté maçonné à double voie, réseau CMP et lignes anciennes (M1 à M13, 3bis, 7bis ; 1900-1940), alignement droit ; section élargie en courbe de rayon < 100 m
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : 4,50 (rail à intrados) + 0,55 (voûte).'
+- id: metro_tunnel_cmp_1v_ouverture
+  family: metro
+  object: tunnel voûté voie unique CMP
+  quantity: largeur intérieure (ouverture de la voûte en plein cintre)
+  unit: m
+  value_type: 4.3
+  min: 4.3
+  max: 4.8
+  sigma: 0.1
+  applicability: Tunnel voûté maçonné à voie unique (raccordements, boucles, voies séparées), réseau ancien
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: La voûte en plein cintre a 4 m. 30 d'ouverture
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_tunnel_cmp_1v_hauteur_interieure_totale
+  family: metro
+  object: tunnel voûté voie unique CMP
+  quantity: hauteur intérieure totale sur l'axe
+  unit: m
+  value_type: 4.695
+  min: 4.6
+  max: 4.9
+  sigma: 0.1
+  applicability: Tunnel voûté maçonné à voie unique (raccordements, boucles, voies séparées), réseau ancien
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: est ainsi de 4 m. 695
+  note: ''
+- id: metro_tunnel_cmp_1v_hauteur_rail_cle
+  family: metro
+  object: tunnel voûté voie unique CMP
+  quantity: hauteur de l'intrados à la clé au-dessus du rail
+  unit: m
+  value_type: 4.0
+  min: 4.0
+  max: 4.2
+  sigma: 0.1
+  applicability: Tunnel voûté maçonné à voie unique (raccordements, boucles, voies séparées), réseau ancien
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: le rail se trouvant à 4 mètres
+  note: ''
+- id: metro_tunnel_cmp_1v_epaisseur_voute_cle
+  family: metro
+  object: tunnel voûté voie unique CMP
+  quantity: épaisseur de la voûte à la clé
+  unit: m
+  value_type: 0.5
+  min: 0.45
+  max: 0.6
+  sigma: 0.05
+  applicability: Tunnel voûté maçonné à voie unique (raccordements, boucles, voies séparées), réseau ancien
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: La voûte a 0 m. 50 d'épaisseur à la clef
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_tunnel_cmp_1v_hauteur_hors_tout
+  family: metro
+  object: tunnel voûté voie unique CMP
+  quantity: hauteur hors tout
+  unit: m
+  value_type: 5.75
+  min: 5.5
+  max: 6.2
+  sigma: 0.2
+  applicability: Tunnel voûté maçonné à voie unique (raccordements, boucles, voies séparées), réseau ancien
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : 4,695 + 0,50 (voûte) + 0,55 (radier au point bas, valeur de la même source).'
+- id: metro_tunnel_tablier_metallique_hauteur_libre_min
+  family: metro
+  object: tunnel à tablier métallique (fleur de sol)
+  quantity: hauteur libre minimale au-dessus du rail
+  unit: m
+  value_type: 3.5
+  min: 3.5
+  max: 4.0
+  sigma: 0.1
+  applicability: Tunnel courant couvert d'un tablier métallique quand la couverture manque pour une voûte (rail à moins de ~6 m sous le sol)
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: réserver au moins 3 m. 50 de hauteur libre au-dessus du rail
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_tunnel_nord_sud_largeur
+  family: metro
+  object: tunnel voûté double voie Nord-Sud
+  quantity: largeur intérieure aux naissances
+  unit: m
+  value_type: 7.0
+  min: 6.7
+  max: 7.5
+  sigma: 0.3
+  applicability: 'Lignes de l''ancienne société Nord-Sud : M12, M13 au nord de Saint-Lazare (1910-1916)'
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Aucune cote publique trouvée pour le profil Nord-Sud en tunnel courant ; matériel compatible avec le gabarit CMP, on reprend donc l'ordre de grandeur CMP avec un sigma élargi.
+- id: metro_tunnel_nord_sud_hauteur_rail_cle
+  family: metro
+  object: tunnel voûté double voie Nord-Sud
+  quantity: hauteur de l'intrados à la clé au-dessus du rail
+  unit: m
+  value_type: 4.6
+  min: 4.4
+  max: 5.2
+  sigma: 0.3
+  applicability: 'Lignes de l''ancienne société Nord-Sud : M12, M13 au nord de Saint-Lazare'
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Approximation : profil CMP, majoré car le Nord-Sud utilisait une caténaire (voûtes de station plus hautes, d''après Wikipédia « Métro de Paris »).'
+- id: metro_tube_seine_l12_diametre_interieur
+  family: metro
+  object: tubes sous-fluviaux de la ligne 12
+  quantity: diamètre intérieur d'un tube à voie unique
+  unit: m
+  value_type: 5.0
+  min: 5.0
+  max: 5.0
+  sigma: 0.05
+  applicability: M12, traversée sous la Seine (Assemblée nationale - Concorde), deux tubes en fonte
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_12_du_métro_de_Paris
+  quote: deux tubes parallèles de cinq mètres de diamètre intérieur
+  note: ''
+- id: metro_tube_seine_l12_diametre_exterieur
+  family: metro
+  object: tubes sous-fluviaux de la ligne 12
+  quantity: diamètre extérieur d'un tube
+  unit: m
+  value_type: 5.24
+  min: 5.24
+  max: 5.24
+  sigma: 0.02
+  applicability: M12, traversée sous la Seine
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_12_du_métro_de_Paris
+  quote: le diamètre extérieur des tubes, soit 5,24 m
+  note: ''
+- id: metro_tube_seine_l12_entraxe
+  family: metro
+  object: tubes sous-fluviaux de la ligne 12
+  quantity: entraxe des deux tubes
+  unit: m
+  value_type: 12.0
+  min: 5.8
+  max: 18.6
+  sigma: 4.0
+  applicability: M12, traversée sous la Seine (tubes non parallèles)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_12_du_métro_de_Paris
+  quote: leur entraxe varie de 5,80 m à 18,60 m
+  note: Valeur type = milieu de la plage publiée.
+- id: metro_tunnel_tbm_l14_diametre_excavation
+  family: metro
+  object: tunnel circulaire au tunnelier, ligne 14 (1993-1995)
+  quantity: diamètre d'excavation (≈ extérieur)
+  unit: m
+  value_type: 8.6
+  min: 8.6
+  max: 8.9
+  sigma: 0.1
+  applicability: M14 tronçon historique Madeleine - Bibliothèque (tunnel à deux voies foré par le tunnelier Sandrine)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_14_du_métro_de_Paris
+  quote: capable de percer un tunnel de 8,6 m de diamètre
+  note: ''
+- id: metro_tunnel_tbm_l14_diametre_interieur
+  family: metro
+  object: tunnel circulaire au tunnelier, ligne 14 (1993-1995)
+  quantity: diamètre intérieur utile
+  unit: m
+  value_type: 7.5
+  min: 7.3
+  max: 7.8
+  sigma: 0.2
+  applicability: M14 tronçon historique
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Approximation : 8,6 m d''excavation moins deux voussoirs (~0,40 m) et le vide annulaire. Non sourcé.'
+- id: metro_tunnel_tbm_prolongements_diametre_excavation
+  family: metro
+  object: tunnel circulaire au tunnelier, prolongements récents
+  quantity: diamètre d'excavation
+  unit: m
+  value_type: 9.1
+  min: 8.6
+  max: 9.9
+  sigma: 0.4
+  applicability: 'Prolongements 2010-2024 creusés au tunnelier : M12 (Front Populaire - Aubervilliers), M14 nord et sud, M11 (Rosny), M4 (Bagneux, en partie)'
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Ordre de grandeur. Pour M11, la presse technique rapporte 9,12 à 9,15 m (tunnelbuilder.com, implenia.com) : lu en résultat de recherche, pas vérifié mot à mot. Le gabarit Grand Paris Express est
+    d''environ 9,8 m.'
+- id: metro_tunnel_tbm_prolongements_diametre_interieur
+  family: metro
+  object: tunnel circulaire au tunnelier, prolongements récents
+  quantity: diamètre intérieur utile
+  unit: m
+  value_type: 7.9
+  min: 7.5
+  max: 8.7
+  sigma: 0.4
+  applicability: Prolongements 2010-2024 creusés au tunnelier (M4, M11, M12, M14)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Approximation (excavation moins ~1,2 m). Le CETU cite 8,20 m d''intrados pour un tunnel de métro à deux voies (document inaccessible : HTTP 403).'
+- id: metro_tunnel_tbm_epaisseur_voussoirs
+  family: metro
+  object: tunnel circulaire au tunnelier
+  quantity: épaisseur du revêtement en voussoirs béton
+  unit: m
+  value_type: 0.4
+  min: 0.3
+  max: 0.5
+  sigma: 0.05
+  applicability: Tunnels forés modernes (M14 et prolongements, RER E)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Valeur d'usage, non sourcée.
+- id: metro_entraxe_voies
+  family: metro
+  object: voie double
+  quantity: entraxe des deux voies
+  unit: m
+  value_type: 2.9
+  min: 2.9
+  max: 3.4
+  sigma: 0.1
+  applicability: Réseau ancien, alignement droit (plus en courbe ou avec piédroit central)
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: m. 90 d'axe en axe
+  note: 'Le chiffre des unités est illisible dans l''OCR (« îî m. 90 ») ; lu 2 m. 90. Recoupement : 5,33 m entre nez de quais moins 2,40 m de gabarit ≈ 2,9 m.'
+- id: metro_gabarit_materiel_largeur
+  family: metro
+  object: matériel roulant
+  quantity: largeur du gabarit
+  unit: m
+  value_type: 2.4
+  min: 2.4
+  max: 2.45
+  sigma: 0.02
+  applicability: Toutes les lignes du métro de Paris
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Métro_de_Paris
+  quote: voie à écartement normal et un gabarit de 2,40 m
+  note: ''
+- id: metro_ecartement_voie
+  family: metro
+  object: track
+  quantity: écartement des rails
+  unit: m
+  value_type: 1.435
+  min: 1.435
+  max: 1.435
+  sigma: 0.001
+  applicability: Toutes les lignes
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Métro_de_Paris
+  quote: L'écartement des rails est standard, 1 435 mm
+  note: ''
+- id: metro_station_voutee_largeur
+  family: metro
+  object: station voûtée standard
+  quantity: largeur intérieure maximale (aux naissances)
+  unit: m
+  value_type: 14.14
+  min: 13.5
+  max: 15.0
+  sigma: 0.3
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: 14,14 m de largeur maximale, à la naissance de la voûte
+  note: Confirmé par Biette 1906 (grand axe commun de 14 m. 14).
+- id: metro_station_voutee_hauteur_interieure
+  family: metro
+  object: station voûtée standard
+  quantity: hauteur intérieure totale dans l'axe (radier à clé)
+  unit: m
+  value_type: 5.9
+  min: 5.9
+  max: 6.5
+  sigma: 0.2
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: une hauteur intérieure de 5,90 m dans l'axe
+  note: ''
+- id: metro_station_voutee_naissances_au_dessus_rail
+  family: metro
+  object: station voûtée standard
+  quantity: hauteur des naissances de la voûte au-dessus du rail
+  unit: m
+  value_type: 1.5
+  min: 1.5
+  max: 1.5
+  sigma: 0.05
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: située 1,50 m au-dessus du rail
+  note: ''
+- id: metro_station_voutee_montee_voute
+  family: metro
+  object: station voûtée standard
+  quantity: hauteur de la voûte au-dessus des naissances
+  unit: m
+  value_type: 3.7
+  min: 3.7
+  max: 3.7
+  sigma: 0.05
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: atteint 3,70 m de hauteur au-dessus des naissances
+  note: ''
+- id: metro_station_voutee_hauteur_rail_cle
+  family: metro
+  object: station voûtée standard
+  quantity: hauteur de l'intrados à la clé au-dessus du rail
+  unit: m
+  value_type: 5.2
+  min: 5.2
+  max: 5.8
+  sigma: 0.15
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé de deux valeurs sourcées : 1,50 (naissances) + 3,70 (montée). Ne pas confondre avec les 5,20 m de hauteur intérieure totale du tunnel courant.'
+- id: metro_station_voutee_epaisseur_voute
+  family: metro
+  object: station voûtée standard
+  quantity: épaisseur de la voûte
+  unit: m
+  value_type: 0.7
+  min: 0.7
+  max: 0.9
+  sigma: 0.05
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: son épaisseur est de 0,70 m
+  note: ''
+- id: metro_station_voutee_epaisseur_culees
+  family: metro
+  object: station voûtée standard
+  quantity: épaisseur des culées / piédroits
+  unit: m
+  value_type: 2.0
+  min: 1.5
+  max: 2.0
+  sigma: 0.25
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: atteint jusqu'à 2 m d'épaisseur
+  note: ''
+- id: metro_station_voutee_radier_sous_rail
+  family: metro
+  object: station voûtée standard
+  quantity: profondeur du radier sous le rail
+  unit: m
+  value_type: 0.7
+  min: 0.7
+  max: 0.7
+  sigma: 0.05
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: Le radier se situe à 0,70 m sous les rails
+  note: ''
+- id: metro_station_voutee_epaisseur_radier
+  family: metro
+  object: station voûtée standard
+  quantity: épaisseur minimale du radier
+  unit: m
+  value_type: 0.5
+  min: 0.5
+  max: 0.7
+  sigma: 0.05
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: son épaisseur minimale est de 0,50 m
+  note: ''
+- id: metro_station_voutee_largeur_hors_tout
+  family: metro
+  object: station voûtée standard
+  quantity: largeur hors tout
+  unit: m
+  value_type: 18.1
+  min: 17.0
+  max: 19.0
+  sigma: 0.6
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : 14,14 + 2 × 2,0 (culées).'
+- id: metro_station_voutee_hauteur_hors_tout
+  family: metro
+  object: station voûtée standard
+  quantity: hauteur hors tout
+  unit: m
+  value_type: 7.1
+  min: 7.0
+  max: 7.8
+  sigma: 0.3
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : 5,90 + 0,70 (voûte) + 0,50 (radier).'
+- id: metro_station_entre_nez_de_quais
+  family: metro
+  object: station à deux quais latéraux
+  quantity: distance entre nez de quais
+  unit: m
+  value_type: 5.33
+  min: 5.3
+  max: 5.4
+  sigma: 0.05
+  applicability: Station voûtée standard à deux voies et deux quais latéraux (réseau CMP, 1900-1940)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: 5,33 m entre nez de quais
+  note: ''
+- id: metro_quai_largeur
+  family: metro
+  object: quai latéral
+  quantity: largeur du quai
+  unit: m
+  value_type: 4.0
+  min: 2.5
+  max: 6.0
+  sigma: 0.5
+  applicability: Stations du réseau ancien ; plus étroit sous rues étroites, plus large sur M14 et stations récentes
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: Ils ont une largeur de 4 m
+  note: Biette 1906 donne 4 m. 10. Min/max = plage de contrôle approximative.
+- id: metro_quai_hauteur_au_dessus_rail
+  family: metro
+  object: platform
+  quantity: hauteur du quai au-dessus du rail
+  unit: m
+  value_type: 0.85
+  min: 0.85
+  max: 1.15
+  sigma: 0.1
+  applicability: Valeur d'origine (1906). Quais modernes ou rehaussés (M1, M13, M14) plutôt 1,0-1,1 m
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: à 0 m. 85 au-dessus du rail
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m). Le max 1,15 est une approximation pour les quais actuels à niveau de plancher.
+- id: metro_station_longueur_origine
+  family: metro
+  object: station
+  quantity: longueur de la station / des quais (standard 1900)
+  unit: m
+  value_type: 75
+  min: 75
+  max: 76
+  sigma: 1.0
+  applicability: Standard du réseau ancien ; reste la longueur de la majorité des stations
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Métro_de_Paris
+  quote: La longueur des stations, fixée à 75 mètres en 1900
+  note: 'Biette 1906 : quais latéraux de 76 m.'
+- id: metro_station_longueur_90
+  family: metro
+  object: station
+  quantity: longueur de la station (allongée)
+  unit: m
+  value_type: 90
+  min: 90
+  max: 90
+  sigma: 1.0
+  applicability: M1 et M4 (trains de six voitures)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Métro_de_Paris
+  quote: 90 mètres (effectif sur l'ensemble des lignes 1 et 4)
+  note: ''
+- id: metro_station_longueur_105
+  family: metro
+  object: station
+  quantity: longueur de la station (norme 1926)
+  unit: m
+  value_type: 105
+  min: 105
+  max: 105
+  sigma: 1.0
+  applicability: Stations de M7, M8, M9 ouvertes après 1926 (non généralisé)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_8_du_métro_de_Paris
+  quote: porter à 105 mètres la longueur des nouvelles stations
+  note: ''
+- id: metro_station_longueur_l14
+  family: metro
+  object: station ligne 14
+  quantity: longueur de la station
+  unit: m
+  value_type: 120
+  min: 120
+  max: 120
+  sigma: 1.0
+  applicability: Toutes les stations de M14
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_14_du_métro_de_Paris
+  quote: les stations de grande hauteur et de 120 mètres de longueur
+  note: ''
+- id: metro_station_tablier_largeur
+  family: metro
+  object: station à plancher métallique
+  quantity: largeur entre piédroits
+  unit: m
+  value_type: 13.5
+  min: 13.5
+  max: 24.0
+  sigma: 0.3
+  applicability: Station à couverture (tablier/plancher) métallique, construite à fleur de sol (ex. Concorde L1, Gare de Lyon L1)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: une largeur de 13,50 m entre les deux piédroits verticaux
+  note: 'Max = stations à plus de deux voies (Gare de Lyon L1 : tablier de 23,90 m selon Wikipédia).'
+- id: metro_station_tablier_piedroit_hauteur
+  family: metro
+  object: station à plancher métallique
+  quantity: hauteur des piédroits
+  unit: m
+  value_type: 3.5
+  min: 3.5
+  max: 3.5
+  sigma: 0.1
+  applicability: Station à couverture (tablier/plancher) métallique, construite à fleur de sol (ex. Concorde L1, Gare de Lyon L1)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: Chaque piédroit est haut de 3,50 m et épais d'1,50 m
+  note: 'Épaisseur des piédroits : 1,50 m à la base (même citation).'
+- id: metro_station_tablier_rail_sous_poutre
+  family: metro
+  object: station à plancher métallique
+  quantity: hauteur libre du rail au-dessous des poutres
+  unit: m
+  value_type: 4.7
+  min: 4.7
+  max: 4.7
+  sigma: 0.1
+  applicability: Station à couverture (tablier/plancher) métallique, construite à fleur de sol (ex. Concorde L1, Gare de Lyon L1)
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: Le rail est à 4 m. 70 sous poutre
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_station_tablier_hauteur_poutres
+  family: metro
+  object: station à plancher métallique
+  quantity: hauteur des poutres maîtresses
+  unit: m
+  value_type: 1.02
+  min: 1.02
+  max: 1.02
+  sigma: 0.05
+  applicability: Station à couverture (tablier/plancher) métallique, construite à fleur de sol (ex. Concorde L1, Gare de Lyon L1)
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: ont 1 m. 02 de hauteur
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_station_tablier_seuil_profondeur_rail
+  family: metro
+  object: station à plancher métallique
+  quantity: profondeur du rail en dessous de laquelle la voûte est remplacée par un plancher métallique
+  unit: m
+  value_type: 7.0
+  min: 6.5
+  max: 7.5
+  sigma: 0.5
+  applicability: Critère de choix entre station voûtée et station à plancher métallique
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: entre le rail et la surface est inférieur à sept mètres
+  note: ''
+- id: metro_station_l14_largeur_quai
+  family: metro
+  object: station ligne 14
+  quantity: largeur du quai
+  unit: m
+  value_type: 6.0
+  min: 4.5
+  max: 8.0
+  sigma: 1.0
+  applicability: Stations de M14
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé en chiffres. Wikipédia EN (« Paris Métro ») parle de quais de largeur double et de plafonds hauts.
+- id: metro_station_l14_largeur_volume
+  family: metro
+  object: station ligne 14
+  quantity: largeur intérieure du volume des quais
+  unit: m
+  value_type: 20.0
+  min: 16.0
+  max: 26.0
+  sigma: 3.0
+  applicability: Stations de M14
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Approximation : deux voies (~5,5 m) + deux quais (~6 m) + parois.'
+- id: metro_station_l14_hauteur_sous_plafond
+  family: metro
+  object: station ligne 14
+  quantity: hauteur sous plafond du volume des quais
+  unit: m
+  value_type: 9.0
+  min: 6.0
+  max: 14.0
+  sigma: 3.0
+  applicability: Stations de M14 (« grande hauteur »)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Approximation, très variable d'une station à l'autre (mezzanines).
+- id: metro_station_nord_sud_hauteur_interieure
+  family: metro
+  object: station voûtée Nord-Sud
+  quantity: hauteur intérieure totale dans l'axe
+  unit: m
+  value_type: 6.5
+  min: 5.9
+  max: 7.2
+  sigma: 0.4
+  applicability: Stations de l'ancien Nord-Sud (M12, M13 nord)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Voûte « plus haute » que le standard CMP d'après Wikipédia (caténaire d'origine) ; aucune cote trouvée, valeur approximative.
+- id: metro_station_caissons_l4_largeur
+  family: metro
+  object: stations en caissons de la ligne 4
+  quantity: largeur des caissons
+  unit: m
+  value_type: 16.5
+  min: 16.5
+  max: 16.5
+  sigma: 0.2
+  applicability: 'M4 : Cité et Saint-Michel'
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Cité_(métro_de_Paris)
+  quote: trois caissons en acier de 16,5 mètres de large
+  note: ''
+- id: metro_station_caissons_l4_hauteur_cle
+  family: metro
+  object: stations en caissons de la ligne 4
+  quantity: hauteur de la clé de voûte
+  unit: m
+  value_type: 12.5
+  min: 12.5
+  max: 12.5
+  sigma: 0.3
+  applicability: 'M4 : Cité et Saint-Michel'
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Cité_(métro_de_Paris)
+  quote: sa clé culminant à 12,5 mètres
+  note: ''
+- id: metro_station_caissons_l4_longueur_quais
+  family: metro
+  object: stations en caissons de la ligne 4
+  quantity: longueur des quais
+  unit: m
+  value_type: 118
+  min: 118
+  max: 118
+  sigma: 1.0
+  applicability: 'M4 : Cité et Saint-Michel'
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Cité_(métro_de_Paris)
+  quote: Les quais font 118 mètres de long
+  note: ''
+- id: metro_station_aerienne_longueur
+  family: metro
+  object: station aérienne en viaduc
+  quantity: length
+  unit: m
+  value_type: 75
+  min: 75
+  max: 76
+  sigma: 1.0
+  applicability: Stations aériennes de M2, M5, M6
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: Les stations aériennes en viaduc sont longues de 75 m
+  note: ''
+- id: metro_station_aerienne_largeur_quai
+  family: metro
+  object: station aérienne en viaduc
+  quantity: largeur du quai
+  unit: m
+  value_type: 4.1
+  min: 4.0
+  max: 4.2
+  sigma: 0.1
+  applicability: Stations aériennes de M2, M5, M6
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: possèdent des quais d'une largeur de 4,10 m
+  note: ''
+- id: metro_quai_longueur_m1
+  family: metro
+  object: quais de la ligne 1
+  quantity: longueur type des quais
+  unit: m
+  value_type: 90
+  min: 90
+  max: 105
+  sigma: 2.0
+  applicability: M1, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Métro_de_Paris
+  quote: 90 mètres (effectif sur l'ensemble des lignes 1 et 4)
+  note: Allongement à 90 m dans les années 1960.
+- id: metro_quai_longueur_m2
+  family: metro
+  object: quais de la ligne 2
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 80
+  sigma: 2.0
+  applicability: M2, toutes stations sauf exceptions
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé ligne par ligne : longueur conventionnelle du réseau ancien (75 m), trains de cinq voitures.'
+- id: metro_quai_longueur_m3
+  family: metro
+  object: quais de la ligne 3
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 90
+  sigma: 2.0
+  applicability: M3, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Saint-Lazare_(métro_de_Paris)
+  quote: lignes 3, 12 et 13 sont d'une longueur conventionnelle de 75 mètres
+  note: Citation relevée à Saint-Lazare ; « conventionnelle » = norme de la ligne. Wikipédia « Métro de Paris » évoque aussi 90 m sur M3 (désaccord, max élargi).
+- id: metro_quai_longueur_m3b
+  family: metro
+  object: quais de la ligne 3 bis
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 76
+  sigma: 2.0
+  applicability: M3 bis, toutes stations sauf exceptions
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé : longueur conventionnelle (stations de 1921) ; rames de trois voitures.'
+- id: metro_quai_longueur_m4
+  family: metro
+  object: quais de la ligne 4
+  quantity: longueur type des quais
+  unit: m
+  value_type: 90
+  min: 90
+  max: 118
+  sigma: 2.0
+  applicability: M4, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Métro_de_Paris
+  quote: 90 mètres (effectif sur l'ensemble des lignes 1 et 4)
+  note: 'Exceptions sourcées : Cité et Saint-Michel, quais de 118 m.'
+- id: metro_quai_longueur_m5
+  family: metro
+  object: quais de la ligne 5
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 80
+  sigma: 2.0
+  applicability: M5, toutes stations sauf exceptions
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé ligne par ligne : longueur conventionnelle (75 m), trains de cinq voitures.'
+- id: metro_quai_longueur_m6
+  family: metro
+  object: quais de la ligne 6
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 76
+  sigma: 2.0
+  applicability: M6, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: Les stations aériennes en viaduc sont longues de 75 m
+  note: Sourcé pour les stations aériennes ; supposé identique en souterrain.
+- id: metro_quai_longueur_m7
+  family: metro
+  object: quais de la ligne 7
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 105
+  sigma: 3.0
+  applicability: M7, toutes stations sauf exceptions
+  status: approximatif
+  source_url: https://fr.wikipedia.org/wiki/Ligne_7_du_métro_de_Paris
+  quote: null
+  note: 'Valeur type 75 m non sourcée (stations d''avant 1926, longueur conventionnelle). La page de la ligne indique que Sully - Morland (1930) est la première station de la ligne réalisée à 105 mètres
+    : d''où le max.'
+- id: metro_quai_longueur_m7b
+  family: metro
+  object: quais de la ligne 7 bis
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 76
+  sigma: 2.0
+  applicability: M7 bis, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Place_des_Fêtes_(métro_de_Paris)
+  quote: unique quai central d'une longueur conventionnelle de 75 mètres
+  note: Citation relevée à Place des Fêtes (M7 bis).
+- id: metro_quai_longueur_m8
+  family: metro
+  object: quais de la ligne 8
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 105
+  sigma: 3.0
+  applicability: M8, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_8_du_métro_de_Paris
+  quote: alors que les stations précédentes ne mesurent que 75 mètres de long
+  note: 105 m pour les stations ouvertes après 1926.
+- id: metro_quai_longueur_m9
+  family: metro
+  object: quais de la ligne 9
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 105
+  sigma: 3.0
+  applicability: M9, toutes stations sauf exceptions
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé pour 75 m ; 105 m pour les stations postérieures à la décision de 1926 (voir metro_station_longueur_105).
+- id: metro_quai_longueur_m10
+  family: metro
+  object: quais de la ligne 10
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 105
+  sigma: 3.0
+  applicability: M10, toutes stations sauf exceptions
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé : longueur conventionnelle ; quelques stations issues d''anciens tronçons M7/M8.'
+- id: metro_quai_longueur_m11
+  family: metro
+  object: quais de la ligne 11
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 80
+  sigma: 2.0
+  applicability: M11, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Place_des_Fêtes_(métro_de_Paris)
+  quote: Les quais de la ligne 11, longs de 75 mètres également
+  note: Citation relevée à Place des Fêtes ; trains de cinq voitures depuis le prolongement à Rosny.
+- id: metro_quai_longueur_m12
+  family: metro
+  object: quais de la ligne 12
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 76
+  sigma: 2.0
+  applicability: M12, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Saint-Lazare_(métro_de_Paris)
+  quote: lignes 3, 12 et 13 sont d'une longueur conventionnelle de 75 mètres
+  note: Citation relevée à Saint-Lazare.
+- id: metro_quai_longueur_m13
+  family: metro
+  object: quais de la ligne 13
+  quantity: longueur type des quais
+  unit: m
+  value_type: 75
+  min: 75
+  max: 76
+  sigma: 2.0
+  applicability: M13, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Saint-Lazare_(métro_de_Paris)
+  quote: lignes 3, 12 et 13 sont d'une longueur conventionnelle de 75 mètres
+  note: Citation relevée à Saint-Lazare.
+- id: metro_quai_longueur_m14
+  family: metro
+  object: quais de la ligne 14
+  quantity: longueur type des quais
+  unit: m
+  value_type: 120
+  min: 120
+  max: 120
+  sigma: 1.0
+  applicability: M14, toutes stations sauf exceptions
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Saint-Lazare_(métro_de_Paris)
+  quote: ceux de la ligne 14 mesurent 120 mètres de longueur
+  note: Longueur conventionnelle retenue pour toute la ligne ; quelques stations dérogent (terminus, stations récentes).
+- id: metro_profondeur_rail_min_tunnel_voute
+  family: metro
+  object: profondeur, tunnel voûté
+  quantity: profondeur minimale du rail sous la chaussée permettant un tunnel voûté
+  unit: m
+  value_type: 6.0
+  min: 5.5
+  max: 6.5
+  sigma: 0.5
+  applicability: Réseau ancien construit sous voirie
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: entre le rail et la surface du sol descend à 6 mètres
+  note: Cohérent avec 4,50 + 0,55 + ~1 m de couverture.
+- id: metro_profondeur_rail_min_station_voutee
+  family: metro
+  object: profondeur, station voûtée
+  quantity: profondeur minimale du rail sous la chaussée permettant une station voûtée
+  unit: m
+  value_type: 7.0
+  min: 6.5
+  max: 7.5
+  sigma: 0.5
+  applicability: Réseau ancien construit sous voirie
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: au moins 7 mètres entre le rail et la surface du sol
+  note: ''
+- id: metro_profondeur_rail_min_tablier_metallique
+  family: metro
+  object: profondeur, ouvrage à tablier métallique
+  quantity: profondeur minimale plausible du rail sous la chaussée
+  unit: m
+  value_type: 4.7
+  min: 4.2
+  max: 6.0
+  sigma: 0.5
+  applicability: Tunnels et stations à fleur de sol (plancher métallique)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : 3,50 m de hauteur libre + ~1,2 m de tablier et chaussée (tunnel) ; ~6,1 m en station (4,70 + 1,02 + chaussée). Borne basse de toute profondeur de rail souterrain.'
+- id: metro_profondeur_rail_type_tranchee_voirie
+  family: metro
+  object: profondeur, lignes sous voirie
+  quantity: profondeur type du rail sous la chaussée
+  unit: m
+  value_type: 7.5
+  min: 4.7
+  max: 12.0
+  sigma: 2.0
+  applicability: Lignes anciennes construites à faible profondeur sous les rues (M1 à M13 intra-muros, hors buttes et traversées sous-fluviales)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Heuristique dérivée des seuils sourcés (6 m tunnel voûté, 7 m station voûtée) ; les passages sous collecteurs, canaux et autres lignes descendent à 12-19 m (voir ancrages).
+- id: metro_profondeur_quai_type_station_ancienne
+  family: metro
+  object: profondeur, stations sous voirie
+  quantity: profondeur type du quai sous la chaussée
+  unit: m
+  value_type: 6.6
+  min: 3.8
+  max: 11.0
+  sigma: 2.0
+  applicability: Stations du réseau ancien hors stations profondes
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : profondeur type du rail moins 0,85 à 1,0 m de hauteur de quai.'
+- id: metro_profondeur_rail_l1_sebastopol
+  family: metro
+  object: profondeur, passage sous collecteur
+  quantity: profondeur du rail sous la chaussée
+  unit: m
+  value_type: 13.7
+  min: 13.7
+  max: 13.7
+  sigma: 0.2
+  applicability: M1, rue de Rivoli au droit du boulevard de Sébastopol (passage sous collecteur) ; exemple de point bas
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: le rail a dû être descendu à 13 m. 70
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: metro_profondeur_rail_l3_canal_saint_martin
+  family: metro
+  object: profondeur, passage sous canal
+  quantity: profondeur du rail sous la chaussée
+  unit: m
+  value_type: 19.0
+  min: 19.0
+  max: 19.0
+  sigma: 0.5
+  applicability: M3 sous le canal Saint-Martin (avenue de la République / boulevard Richard-Lenoir)
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: le rail a été placé à 19 mètres au-dessous de la chaussée
+  note: ''
+- id: metro_profondeur_quais_abbesses
+  family: metro
+  object: profondeur, station profonde
+  quantity: profondeur des quais sous le sol
+  unit: m
+  value_type: 36
+  min: 36
+  max: 36
+  sigma: 1.0
+  applicability: M12, Abbesses (butte Montmartre) ; maximum du réseau ancien
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Abbesses_(métro_de_Paris)
+  quote: Les quais se situent à 36 mètres sous le niveau du sol
+  note: ''
+- id: metro_profondeur_quais_lamarck
+  family: metro
+  object: profondeur, station profonde
+  quantity: profondeur des quais sous le niveau de l'entrée
+  unit: m
+  value_type: 25
+  min: 25
+  max: 25
+  sigma: 1.0
+  applicability: M12, Lamarck - Caulaincourt
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Lamarck_-_Caulaincourt_(métro_de_Paris)
+  quote: Les quais sont établis à 25 mètres sous le niveau de l'entrée
+  note: ''
+- id: metro_profondeur_quais_cite
+  family: metro
+  object: profondeur, station sous-fluviale
+  quantity: profondeur des quais sous le sol
+  unit: m
+  value_type: 25
+  min: 25
+  max: 25
+  sigma: 1.0
+  applicability: M4, Cité (passage sous la Seine)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Cité_(métro_de_Paris)
+  quote: établis à une profondeur de 25 mètres sous le niveau du sol
+  note: La même page cite un texte d'époque disant aussi 25 mètres sous terre.
+- id: metro_profondeur_quais_l3bis
+  family: metro
+  object: profondeur, stations profondes
+  quantity: profondeur des quais sous la surface
+  unit: m
+  value_type: 22
+  min: 19
+  max: 25
+  sigma: 2.0
+  applicability: 'M3 bis : Pelleport, Saint-Fargeau, Porte des Lilas'
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_3_bis_du_métro_de_Paris
+  quote: situés entre 19 et 25 mètres sous la surface
+  note: ''
+- id: metro_profondeur_ascenseurs_7bis
+  family: metro
+  object: profondeur, stations profondes
+  quantity: course des ascenseurs de grande profondeur (≈ profondeur des quais)
+  unit: m
+  value_type: 24.5
+  min: 20.32
+  max: 28.7
+  sigma: 3.0
+  applicability: Place des Fêtes et Buttes-Chaumont (M7 bis)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: à Place des Fêtes (20,32 m) et à Buttes-Chaumont (28,70 m)
+  note: L'objet mesuré est la course d'ascenseur de 1912, pas strictement la profondeur du quai.
+- id: metro_profondeur_type_lignes_profondes
+  family: metro
+  object: profondeur, tronçons profonds du réseau ancien
+  quantity: profondeur type des quais sous le sol
+  unit: m
+  value_type: 24
+  min: 15
+  max: 36
+  sigma: 5.0
+  applicability: M12 sous Montmartre, M7 bis / M3 bis / M11 sous Belleville-Ménilmontant, M4 sous la Seine
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique tirée des ancrages sourcés ci-dessus (n = 7 valeurs : 19, 20,32, 25, 25, 25, 28,70, 36).'
+- id: metro_profondeur_tunnel_l14
+  family: metro
+  object: profondeur, ligne 14
+  quantity: profondeur type du tunnel
+  unit: m
+  value_type: 25
+  min: 12
+  max: 35
+  sigma: 5.0
+  applicability: M14 tronçon central (tunnel foré sous la nappe)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_14_du_métro_de_Paris
+  quote: Le tunnel est foré à environ 25 m de profondeur
+  note: 'Min 12 : Pyramides est dite « à faible profondeur » ; plage approximative.'
+- id: metro_profondeur_quais_l14_type
+  family: metro
+  object: profondeur, ligne 14
+  quantity: profondeur type des quais
+  unit: m
+  value_type: 20
+  min: 12
+  max: 30
+  sigma: 5.0
+  applicability: Stations de M14
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Approximation ; la RATP évoque « plus de 20 mètres » pour la ligne (résultat de recherche non vérifié mot à mot).
+- id: metro_seuil_ascenseur_1906
+  family: metro
+  object: profondeur, indice ascenseur
+  quantity: profondeur des quais au-delà de laquelle la CMP devait installer des ascenseurs
+  unit: m
+  value_type: 12
+  min: 12
+  max: 13
+  sigma: 0.5
+  applicability: 'Convention de 1906 : une station ancienne équipée d''ascenseurs d''origine a des quais à plus de 12 m'
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Aménagement_des_stations_du_métro_de_Paris
+  quote: entre le sol et les quais est supérieure à 12 m
+  note: Biette 1906 donne 13 mètres. Utile comme contrainte d'inégalité.
+- id: metro_viaduc_hauteur_libre_sous_poutres
+  family: metro
+  object: viaduc métallique
+  quantity: hauteur libre entre la chaussée et les poutres
+  unit: m
+  value_type: 5.2
+  min: 5.2
+  max: 5.2
+  sigma: 0.1
+  applicability: Viaducs de M2, M5, M6
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_2_du_métro_de_Paris
+  quote: une hauteur libre de 5,20 mètres entre la voirie et les poutres
+  note: Confirmé par Biette 1906.
+- id: metro_viaduc_hauteur_rail_min
+  family: metro
+  object: viaduc métallique
+  quantity: hauteur minimale du rail au-dessus de la chaussée
+  unit: m
+  value_type: 6.36
+  min: 6.36
+  max: 6.36
+  sigma: 0.1
+  applicability: Viaducs de M2, M5, M6
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: le rail a été placé à 6 m. 36, au moins
+  note: ''
+- id: metro_viaduc_hauteur_rail_type
+  family: metro
+  object: viaduc métallique
+  quantity: hauteur type du rail au-dessus de la chaussée
+  unit: m
+  value_type: 7.0
+  min: 6.36
+  max: 12.0
+  sigma: 1.0
+  applicability: Viaducs de M2, M5, M6 ; plus haut sur les ponts de Seine (Bir-Hakeim, Bercy, Austerlitz) et au-dessus des faisceaux ferroviaires
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique : minimum sourcé 6,36 m + marge ; max approximatif.'
+- id: metro_viaduc_largeur_tablier
+  family: metro
+  object: viaduc métallique
+  quantity: largeur du tablier à deux voies
+  unit: m
+  value_type: 8.6
+  min: 8.0
+  max: 9.0
+  sigma: 0.3
+  applicability: Sourcé pour le viaduc d'Austerlitz (M5) ; supposé voisin pour les viaducs courants de M2 et M6
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Viaduc_d'Austerlitz
+  quote: 'Largeur du tablier : 8,60 m'
+  note: ''
+- id: metro_viaduc_portee_type
+  family: metro
+  object: viaduc métallique
+  quantity: portée type des travées courantes
+  unit: m
+  value_type: 22
+  min: 15
+  max: 76
+  sigma: 5.0
+  applicability: Viaducs de M2, M5, M6
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: une ouverture voisine de 22 mètres
+  note: 'Max 76 m : travées au-dessus des voies du Nord et de l''Est (même source, 76 m. 26).'
+- id: metro_rampe_transition_pente
+  family: metro
+  object: rampe viaduc / tunnel
+  quantity: pente de la rampe de transition
+  unit: ‰
+  value_type: 40
+  min: 33
+  max: 41
+  sigma: 2.0
+  applicability: Trémies entre viaduc et tunnel de M2, M5, M6 (et M8 à Charenton, M13 à Malakoff)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_2_du_métro_de_Paris
+  quote: grâce à une pente de 40 ‰
+  note: ''
+- id: metro_rampe_transition_longueur
+  family: metro
+  object: rampe viaduc / tunnel
+  quantity: longueur de la transition complète (rail de +6,5 m à -7 m)
+  unit: m
+  value_type: 340
+  min: 250
+  max: 450
+  sigma: 50
+  applicability: Transitions viaduc / tunnel de M2, M5, M6
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : dénivelé ≈ 13,5 m à 40 ‰ = 338 m, hors raccordements de profil. La partie à ciel ouvert (trémie) est plus courte : 70 m cités pour M8 à Charenton.'
+- id: metro_tremie_longueur_l8
+  family: metro
+  object: trémie
+  quantity: longueur d'une trémie à ciel ouvert
+  unit: m
+  value_type: 70
+  min: 50
+  max: 150
+  sigma: 20
+  applicability: M8 à Charenton ; ordre de grandeur pour les autres trémies
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_8_du_métro_de_Paris
+  quote: le souterrain par une trémie de 70 mètres
+  note: ''
+- id: rer_a_tunnel_2v_diametre_interieur
+  family: rer
+  object: tunnel à double voie RER A
+  quantity: diamètre intérieur
+  unit: m
+  value_type: 8.7
+  min: 8.7
+  max: 8.7
+  sigma: 0.1
+  applicability: RER A, tronçon central (bouclier, années 1960) ; valeur par défaut pour un monotube RER à deux voies
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_A_du_RER_d'Île-de-France
+  quote: d'un diamètre intérieur de 8,70 mètres
+  note: ''
+- id: rer_tunnel_2v_diametre_exterieur
+  family: rer
+  object: tunnel à double voie RER
+  quantity: diamètre / largeur hors tout
+  unit: m
+  value_type: 10.0
+  min: 9.5
+  max: 11.5
+  sigma: 0.5
+  applicability: RER A, tunnel B/D Châtelet - Gare du Nord, RER E ouest (monotube)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Approximation : intérieur 8,7 à 9,1 m + revêtement. RER E ouest : tunnelier d''environ 11 m (non vérifié).'
+- id: rer_bd_tunnel_chatelet_gare_du_nord_diametre
+  family: rer
+  object: tunnel Châtelet - Gare du Nord
+  quantity: diamètre du tunnel à deux voies
+  unit: m
+  value_type: 9.1
+  min: 9.1
+  max: 9.1
+  sigma: 0.1
+  applicability: RER B et D, tronçon central du tunnel (1 257 m)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Tunnel_Châtelet-Gare_du_Nord
+  quote: un boyau de 9,10 m de diamètre, accueillant deux voies
+  note: ''
+- id: rer_bd_tunnel_chatelet_gare_du_nord_profondeur
+  family: rer
+  object: tunnel Châtelet - Gare du Nord
+  quantity: profondeur du tunnel
+  unit: m
+  value_type: 19
+  min: 13
+  max: 25
+  sigma: 4.0
+  applicability: RER B et D entre Châtelet - Les Halles et Gare du Nord
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Tunnel_Châtelet-Gare_du_Nord
+  quote: Sa profondeur varie de 13 m à 25 m
+  note: Valeur type = milieu de la plage publiée ; point de mesure (rail ou voûte) non précisé.
+- id: rer_tunnel_1v_diametre_interieur
+  family: rer
+  object: tunnel à voie unique RER
+  quantity: diamètre intérieur
+  unit: m
+  value_type: 6.3
+  min: 5.8
+  max: 7.3
+  sigma: 0.5
+  applicability: 'Tubes à voie unique : RER E tronçon parisien, RER D Châtelet - Gare de Lyon, raccordements'
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé. Ordre de grandeur pour gabarit ferroviaire avec caténaire.
+- id: rer_c_tranchee_couverte_largeur
+  family: rer
+  object: tranchée couverte RER C
+  quantity: largeur intérieure à deux voies
+  unit: m
+  value_type: 9.0
+  min: 8.0
+  max: 10.0
+  sigma: 0.7
+  applicability: RER C le long des quais de Seine (ligne d'Orsay / des Invalides, 1900, et jonction de 1979)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé ; ouvrage à faible profondeur, cadre ou voûte surbaissée.
+- id: rer_c_tranchee_couverte_hauteur
+  family: rer
+  object: tranchée couverte RER C
+  quantity: hauteur intérieure au-dessus du rail
+  unit: m
+  value_type: 5.5
+  min: 4.8
+  max: 6.5
+  sigma: 0.5
+  applicability: RER C le long des quais de Seine
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé (caténaire 1,5 kV).
+- id: rer_gabarit_normal_largeur
+  family: rer
+  object: gabarit ferroviaire normal
+  quantity: largeur du gabarit
+  unit: m
+  value_type: 3.2
+  min: 2.8
+  max: 3.2
+  sigma: 0.1
+  applicability: Gabarit des grands réseaux, opposé au gabarit métro de 2,40 m ; les matériels RER font environ 2,8 à 3,06 m de large
+  status: source
+  source_url: https://archive.org/details/le-chemin-de-fer-metropolitain-de-paris-1931
+  quote: plus étroit que le gabarit normal (3 m. 20)
+  note: 'Source : brochure CMP de 1931. La largeur des caisses RER est une approximation.'
+- id: rer_quai_longueur
+  family: rer
+  object: quai RER
+  quantity: longueur type des quais
+  unit: m
+  value_type: 225
+  min: 200
+  max: 315
+  sigma: 10
+  applicability: Gares souterraines des RER A, B, D, E ; Châtelet - Les Halles 315 m
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_A_du_RER_d'Île-de-France
+  quote: quais hauts de 1,10 mètre et de 225 mètres de longueur
+  note: 'Confirmé : Étoile 225 m, Nation 228 m, La Défense RER E 225 m.'
+- id: rer_quai_hauteur_a_b
+  family: rer
+  object: quai RER (RATP)
+  quantity: hauteur du quai au-dessus du rail
+  unit: m
+  value_type: 1.1
+  min: 1.1
+  max: 1.2
+  sigma: 0.05
+  applicability: RER A et B (zones RATP)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_A_du_RER_d'Île-de-France
+  quote: quais hauts de 1,10 mètre et de 225 mètres de longueur
+  note: ''
+- id: rer_quai_hauteur_sncf
+  family: rer
+  object: quai RER (SNCF)
+  quantity: hauteur du quai au-dessus du rail
+  unit: m
+  value_type: 0.92
+  min: 0.55
+  max: 0.92
+  sigma: 0.1
+  applicability: RER E (et par extension C, D en zone SNCF)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_E_du_RER_d'Île-de-France
+  quote: des quais de plus de 0,92 m au lieu de 1,20 m
+  note: 'Min 0,55 : quais bas SNCF (approximatif).'
+- id: rer_quai_largeur
+  family: rer
+  object: quai RER
+  quantity: largeur type du quai
+  unit: m
+  value_type: 8.0
+  min: 2.0
+  max: 11.0
+  sigma: 2.5
+  applicability: Gares souterraines centrales
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Approximation bornée par des valeurs sourcées : Nation 7 et 11 m, RER E Haussmann/Magenta 6 et 10 m (Wikipédia), Saint-Michel - Notre-Dame moins de 2 m par endroits.'
+- id: rer_gare_nation_ouverture_voute
+  family: rer
+  object: gare de Nation (RER A)
+  quantity: ouverture de la voûte
+  unit: m
+  value_type: 25
+  min: 25
+  max: 25
+  sigma: 1.0
+  applicability: RER A, Nation
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_Nation
+  quote: L'ouverture de la voûte est de 25 m
+  note: 'La même page donne aussi 36,4 m de largeur au niveau des quais : objets mesurés différents.'
+- id: rer_gare_nation_largeur_niveau_quais
+  family: rer
+  object: gare de Nation (RER A)
+  quantity: largeur au niveau des quais
+  unit: m
+  value_type: 36.4
+  min: 36.4
+  max: 36.4
+  sigma: 1.0
+  applicability: RER A, Nation
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_Nation
+  quote: une largeur au niveau des quais de 36,4 m
+  note: ''
+- id: rer_gare_nation_longueur_quais
+  family: rer
+  object: gare de Nation (RER A)
+  quantity: longueur des quais
+  unit: m
+  value_type: 228
+  min: 228
+  max: 228
+  sigma: 1.0
+  applicability: RER A, Nation
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_Nation
+  quote: Les quais ont une longueur de 228 m
+  note: ''
+- id: rer_gare_etoile_largeur
+  family: rer
+  object: gare de Charles-de-Gaulle - Étoile (RER A)
+  quantity: largeur de la gare
+  unit: m
+  value_type: 21
+  min: 21
+  max: 21
+  sigma: 1.0
+  applicability: RER A, Étoile
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_Charles-de-Gaulle_-_Étoile
+  quote: 225 mètres de long sur 21 mètres de large
+  note: ''
+- id: rer_gare_etoile_longueur
+  family: rer
+  object: gare de Charles-de-Gaulle - Étoile (RER A)
+  quantity: longueur de la gare
+  unit: m
+  value_type: 225
+  min: 225
+  max: 225
+  sigma: 1.0
+  applicability: RER A, Étoile
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_Charles-de-Gaulle_-_Étoile
+  quote: 225 mètres de long sur 21 mètres de large
+  note: ''
+- id: rer_gare_chatelet_les_halles_longueur
+  family: rer
+  object: gare de Châtelet - Les Halles
+  quantity: longueur de la gare
+  unit: m
+  value_type: 315
+  min: 315
+  max: 315
+  sigma: 3.0
+  applicability: RER A, B, D, Châtelet - Les Halles
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_Châtelet_-_Les_Halles
+  quote: elle mesure 315 mètres de long et 63 mètres de large
+  note: ''
+- id: rer_gare_chatelet_les_halles_largeur
+  family: rer
+  object: gare de Châtelet - Les Halles
+  quantity: largeur de la gare
+  unit: m
+  value_type: 63
+  min: 63
+  max: 68
+  sigma: 3.0
+  applicability: RER A, B, D, Châtelet - Les Halles
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_Châtelet_-_Les_Halles
+  quote: elle mesure 315 mètres de long et 63 mètres de large
+  note: L'étude préalable du projet donne 68 m pour la salle d'échanges (max).
+- id: rer_gare_haussmann_saint_lazare_largeur
+  family: rer
+  object: gare de Haussmann - Saint-Lazare (RER E)
+  quantity: width
+  unit: m
+  value_type: 58
+  min: 58
+  max: 58
+  sigma: 3.0
+  applicability: RER E, Haussmann - Saint-Lazare
+  status: source
+  source_url: https://structurae.net/en/structures/haussmann-saint-lazare-station
+  quote: 58 m
+  note: Fiche Structurae lue par l'outil de lecture de page (largeur 58 m, hauteur environ 15 m, longueur 255 m) ; libellés non recopiés.
+- id: rer_gare_haussmann_saint_lazare_hauteur
+  family: rer
+  object: gare de Haussmann - Saint-Lazare (RER E)
+  quantity: height
+  unit: m
+  value_type: 15
+  min: 12
+  max: 18
+  sigma: 2.0
+  applicability: RER E, Haussmann - Saint-Lazare
+  status: source
+  source_url: https://structurae.net/en/structures/haussmann-saint-lazare-station
+  quote: ca. 15 m
+  note: ''
+- id: rer_gare_haussmann_saint_lazare_longueur
+  family: rer
+  object: gare de Haussmann - Saint-Lazare (RER E)
+  quantity: length
+  unit: m
+  value_type: 255
+  min: 255
+  max: 255
+  sigma: 3.0
+  applicability: RER E, Haussmann - Saint-Lazare
+  status: source
+  source_url: https://structurae.net/en/structures/haussmann-saint-lazare-station
+  quote: 255 m
+  note: ''
+- id: rer_gare_la_defense_e_largeur_quai
+  family: rer
+  object: gare de La Défense (RER E)
+  quantity: largeur du quai central
+  unit: m
+  value_type: 25
+  min: 22
+  max: 28
+  sigma: 2.0
+  applicability: RER E, La Défense (sous le Cnit)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_La_Défense
+  quote: une largeur d'environ 25 mètres
+  note: ''
+- id: rer_gare_la_defense_e_hauteur
+  family: rer
+  object: gare de La Défense (RER E)
+  quantity: hauteur de l'espace des quais
+  unit: m
+  value_type: 15
+  min: 15
+  max: 15
+  sigma: 1.0
+  applicability: RER E, La Défense
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_La_Défense
+  quote: le tout dans un espace de 15 mètres de haut
+  note: ''
+- id: rer_gare_la_defense_e_profondeur
+  family: rer
+  object: gare de La Défense (RER E)
+  quantity: profondeur de la gare
+  unit: m
+  value_type: 34
+  min: 32
+  max: 36
+  sigma: 2.0
+  applicability: RER E, La Défense
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_La_Défense
+  quote: 32 mètres ou 36 mètres de profondeur (suivant les documents)
+  note: 'Deux sources en désaccord : médiane, sigma élargi à l''écart.'
+- id: rer_gare_auber_largeur
+  family: rer
+  object: gare d'Auber (RER A)
+  quantity: largeur du volume voûté des quais
+  unit: m
+  value_type: 40
+  min: 24
+  max: 45
+  sigma: 8.0
+  applicability: RER A, Auber
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Aucune dimension publique vérifiée (Wikipédia FR/EN et Structurae sans cotes). Ordre de grandeur de mémoire de la littérature (≈ 225 × 40 m), à confirmer.
+- id: rer_gare_cathedrale_largeur_type
+  family: rer
+  object: gare souterraine « cathédrale »
+  quantity: largeur type du volume des quais
+  unit: m
+  value_type: 36
+  min: 21
+  max: 58
+  sigma: 10
+  applicability: Gares centrales profondes à volume unique (Auber, Étoile, Nation, Magenta, Haussmann - Saint-Lazare, La Défense)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique tirée des valeurs sourcées : Étoile 21, Nation 36,4, Haussmann 58.'
+- id: rer_gare_cathedrale_hauteur_type
+  family: rer
+  object: gare souterraine « cathédrale »
+  quantity: hauteur type du volume des quais
+  unit: m
+  value_type: 15
+  min: 9
+  max: 20
+  sigma: 4.0
+  applicability: Gares centrales profondes à volume unique
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique : Haussmann environ 15 m, La Défense RER E 15 m ; autres non sourcées.'
+- id: rer_profondeur_a_troncon_central
+  family: rer
+  object: profondeur, RER A central
+  quantity: profondeur type du tunnel sous la surface
+  unit: m
+  value_type: 25
+  min: 18
+  max: 32
+  sigma: 4.0
+  applicability: RER A entre Auber et Nation (tréfonds d'immeubles, sous la nappe)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_A_du_RER_d'Île-de-France
+  quote: en tréfonds d'immeubles à vingt-cinq mètres de profondeur
+  note: ''
+- id: rer_puits_la_defense_profondeur
+  family: rer
+  object: profondeur, RER A La Défense
+  quantity: profondeur du puits d'attaque
+  unit: m
+  value_type: 23
+  min: 23
+  max: 23
+  sigma: 1.0
+  applicability: RER A, La Défense (puits de descente du bouclier, 1962)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_A_du_RER_d'Île-de-France
+  quote: le puits de La Défense profond de 23 mètres
+  note: ''
+- id: rer_profondeur_e_troncon_central
+  family: rer
+  object: profondeur, RER E central
+  quantity: profondeur de la ligne sous la surface
+  unit: m
+  value_type: 30
+  min: 25
+  max: 45
+  sigma: 6.0
+  applicability: RER E, tunnel parisien (Magenta, Haussmann - Saint-Lazare) et prolongement ouest
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Réseau_express_régional_d'Île-de-France
+  quote: entre 25 et 45 mètres sous la surface
+  note: ''
+- id: rer_profondeur_magenta
+  family: rer
+  object: profondeur, gare de Magenta
+  quantity: profondeur de la gare
+  unit: m
+  value_type: 30
+  min: 30
+  max: 30
+  sigma: 2.0
+  applicability: RER E, Magenta
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_Magenta
+  quote: La gare a été construite à 30 m de profondeur
+  note: ''
+- id: rer_profondeur_chatelet_les_halles
+  family: rer
+  object: profondeur, Châtelet - Les Halles
+  quantity: profondeur des quais RER
+  unit: m
+  value_type: 24.5
+  min: 22.0
+  max: 27.5
+  sigma: 2.5
+  applicability: RER A, B, D, Châtelet - Les Halles
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Fourchette de l'étude préalable du projet (22 m, 25 m, fosse de 27,5 m) ; non revérifiée ici. Médiane et sigma élargi.
+- id: rer_profondeur_gares_centrales_type
+  family: rer
+  object: profondeur, gares centrales
+  quantity: profondeur type des quais des gares souterraines centrales
+  unit: m
+  value_type: 25
+  min: 13
+  max: 45
+  sigma: 6.0
+  applicability: RER A, B, D, E dans Paris (hors RER C)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique tirée des valeurs sourcées : 13-25 (tunnel B/D), 25 (A), 30 (Magenta), 32-36 (La Défense E), 25-45 (E).'
+- id: rer_c_profondeur_rail_type
+  family: rer
+  object: profondeur, RER C
+  quantity: profondeur type du rail sous les quais hauts de la Seine
+  unit: m
+  value_type: 7.0
+  min: 4.0
+  max: 12.0
+  sigma: 2.5
+  applicability: RER C en tranchée couverte le long de la Seine (Austerlitz - Invalides - Champ de Mars)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé : ouvrage à faible profondeur, proche du niveau de la Seine (inondable en crue).'
+- id: pente_metro_max_cahier_des_charges
+  family: slope
+  object: voie métro
+  quantity: déclivité maximale du cahier des charges
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: Tout le réseau ancien (1900) ; dépassements locaux listés par ligne
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Métro_de_Paris
+  quote: une déclivité maximale de 40 mm/m
+  note: Confirmé par Biette 1906 et la brochure CMP 1931 (rampes maxima de 40 m/m).
+- id: rayon_metro_min_cahier_des_charges
+  family: slope
+  object: voie métro
+  quantity: rayon de courbure minimal du cahier des charges
+  unit: m
+  value_type: 75
+  min: 40
+  max: 75
+  sigma: 5.0
+  applicability: Tout le réseau ancien ; non respecté à Bastille et Notre-Dame-de-Lorette
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Métro_de_Paris
+  quote: un rayon de courbure minimal de 75 mètres
+  note: 'Min 40 m : valeur approximative pour les exceptions (Bastille).'
+- id: rayon_metro_min_exceptionnel
+  family: slope
+  object: voie métro
+  quantity: rayon de courbure minimal exceptionnel
+  unit: m
+  value_type: 50
+  min: 40
+  max: 50
+  sigma: 5.0
+  applicability: Exceptions du réseau ancien et raccordements à voie unique
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: exceptionnellement, il est vrai, jusqu'à 50 mètres
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: pente_max_m1
+  family: slope
+  object: ligne 1
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 60
+  min: 0
+  max: 60
+  sigma: 2.0
+  applicability: M1 (pneu)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_1_du_métro_de_Paris
+  quote: une rampe de 60 ‰, la plus forte du réseau parisien
+  note: 'Point singulier (rampe du pont de Neuilly). Ailleurs sur la ligne : rampes de 40 ‰ (même page).'
+- id: pente_max_m2
+  family: slope
+  object: ligne 2
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: M2 (fer)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_2_du_métro_de_Paris
+  quote: Après une pente d'ascension de 40 ‰
+  note: ''
+- id: pente_max_m3
+  family: slope
+  object: ligne 3
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: M3 (fer)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_3_du_métro_de_Paris
+  quote: longue de 831 mètres et en pente de 40 ‰
+  note: ''
+- id: pente_max_m3b
+  family: slope
+  object: ligne 3 bis
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 2.0
+  applicability: M3 bis (fer)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Aucune valeur publiée trouvée ; plafond du cahier des charges.
+- id: pente_max_m4
+  family: slope
+  object: ligne 4
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: M4 (pneu)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_4_du_métro_de_Paris
+  quote: la ligne plonge par une rampe de 40 ‰
+  note: ''
+- id: pente_max_m5
+  family: slope
+  object: ligne 5
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: M5 (fer)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_5_du_métro_de_Paris
+  quote: rentre sous terre par une pente de 40 ‰
+  note: ''
+- id: pente_max_m6
+  family: slope
+  object: ligne 6
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 33.2
+  min: 0
+  max: 40
+  sigma: 3.0
+  applicability: M6 (pneu)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_6_du_métro_de_Paris
+  quote: descend en rampe de 33,2 ‰
+  note: Seule valeur publiée trouvée ; contrôle à 40 ‰ (plafond du cahier des charges).
+- id: pente_max_m7
+  family: slope
+  object: ligne 7
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: M7 (fer)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_7_du_métro_de_Paris
+  quote: plonge alors sous la Seine en pente de 40 ‰
+  note: ''
+- id: pente_max_m7b
+  family: slope
+  object: ligne 7 bis
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: M7 bis (fer)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_7_bis_du_métro_de_Paris
+  quote: Le tracé amorce ici une rampe de 40 ‰
+  note: ''
+- id: pente_max_m8
+  family: slope
+  object: ligne 8
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40.14
+  min: 0
+  max: 41
+  sigma: 1.0
+  applicability: M8 (fer)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_8_du_métro_de_Paris
+  quote: longs de 199 m et de pente 40,14 ‰
+  note: Viaduc de Charenton - Maisons-Alfort ; ailleurs 40 ‰.
+- id: pente_max_m9
+  family: slope
+  object: ligne 9
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 2.0
+  applicability: M9 (fer)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Aucune valeur publiée trouvée ; plafond du cahier des charges.
+- id: pente_max_m10
+  family: slope
+  object: ligne 10
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: M10 (fer)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_10_du_métro_de_Paris
+  quote: André Citroën par une rampe de 40 ‰
+  note: ''
+- id: pente_max_m11
+  family: slope
+  object: ligne 11
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: M11 (pneu)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_11_du_métro_de_Paris
+  quote: une première rampe de 40 ‰
+  note: ''
+- id: pente_max_m12
+  family: slope
+  object: ligne 12
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 1.0
+  applicability: M12 (fer)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_12_du_métro_de_Paris
+  quote: avec de nombreuses rampes de 40 ‰
+  note: ''
+- id: pente_max_m13
+  family: slope
+  object: ligne 13
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 50
+  min: 0
+  max: 50
+  sigma: 2.0
+  applicability: M13 (fer)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_13_du_métro_de_Paris
+  quote: une très forte rampe de 50 ‰
+  note: Maximum du réseau sur fer (vers Mairie de Clichy / Gabriel Péri) ; aussi 41 ‰ à Malakoff.
+- id: pente_max_m14
+  family: slope
+  object: ligne 14
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 50
+  min: 0
+  max: 50
+  sigma: 2.0
+  applicability: M14 (pneu)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Ligne_14_du_métro_de_Paris
+  quote: une forte rampe de 50 ‰ pour desservir la station Cour Saint-Émilion
+  note: Aussi 45 ‰ vers Pyramides, 28 ‰ puis 40 ‰ sous la Seine (même page).
+- id: pente_rer_max_normale
+  family: slope
+  object: voie RER
+  quantity: déclivité maximale normalement admissible
+  unit: ‰
+  value_type: 35
+  min: 0
+  max: 35
+  sigma: 2.0
+  applicability: Infrastructure RER neuve (référence donnée pour le prolongement du RER E)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Prolongement_de_la_ligne_E_du_RER_à_l'ouest
+  quote: au maximum normalement admissible (35 mm/m)
+  note: ''
+- id: pente_max_rer_a
+  family: slope
+  object: RER A
+  quantity: pente maximale
+  unit: ‰
+  value_type: 30
+  min: 0
+  max: 35
+  sigma: 5.0
+  applicability: RER A, tronçon central
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Aucune valeur publiée pour le tronçon central ; 25 mm/m sourcé sur la branche de Cergy (Wikipédia). Contrôle à 35 ‰.
+- id: pente_max_rer_b
+  family: slope
+  object: RER B
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 45
+  min: 0
+  max: 45
+  sigma: 3.0
+  applicability: RER B entre Saint-Michel - Notre-Dame et Luxembourg (600 m)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Prolongement_de_la_ligne_E_du_RER_à_l'ouest
+  quote: la pente du tunnel du RER B est de 45 mm/m
+  note: 'Valeur citée à titre de comparaison dans l''article sur le prolongement du RER E ; à recouper. Tunnel Châtelet - Gare du Nord : 37,9 mm/m.'
+- id: pente_max_rer_bd_tunnel_chatelet_gare_du_nord
+  family: slope
+  object: RER B et D
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 37.9
+  min: 0
+  max: 37.9
+  sigma: 1.0
+  applicability: Tunnel Châtelet - Gare du Nord, à l'approche de Paris-Nord
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Tunnel_Châtelet-Gare_du_Nord
+  quote: atteignant 37,9 mm/m à l'approche de la gare de Paris-Nord
+  note: ''
+- id: pente_max_rer_c
+  family: slope
+  object: RER C
+  quantity: pente maximale
+  unit: ‰
+  value_type: 35
+  min: 0
+  max: 40
+  sigma: 5.0
+  applicability: RER C dans Paris
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Aucune valeur publiée trouvée ; norme RER (35) avec tolérance.
+- id: pente_max_rer_d
+  family: slope
+  object: RER D
+  quantity: pente maximale
+  unit: ‰
+  value_type: 37.9
+  min: 0
+  max: 40
+  sigma: 3.0
+  applicability: RER D dans Paris (tunnel commun avec le B, tunnel Châtelet - Gare de Lyon)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Tunnel_Châtelet-Gare_du_Nord
+  quote: atteignant 37,9 mm/m à l'approche de la gare de Paris-Nord
+  note: Sourcé pour le tunnel commun B/D ; tunnel Châtelet - Gare de Lyon non documenté.
+- id: pente_max_rer_e
+  family: slope
+  object: RER E
+  quantity: pente maximale publiée
+  unit: ‰
+  value_type: 40
+  min: 0
+  max: 40
+  sigma: 2.0
+  applicability: 'RER E : rampe dérogatoire avant Nanterre-La Folie ; trémies de la rue du Maroc (28 et 40 mm/m)'
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Prolongement_de_la_ligne_E_du_RER_à_l'ouest
+  quote: une rampe de 40 mm/m dérogatoire
+  note: ''
+- id: rayon_rer_tunnel_type
+  family: slope
+  object: voie RER
+  quantity: rayon de courbure type en tunnel
+  unit: m
+  value_type: 500
+  min: 250
+  max: 1000
+  sigma: 150
+  applicability: Tunnels RER centraux
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Tunnel_Châtelet-Gare_du_Nord
+  quote: Les courbes sont larges avec un rayon d'environ 500 m chacune
+  note: Min/max approximatifs.
+- id: seine_retenue_normale_ngf
+  family: water
+  object: Seine, bief de Paris
+  quantity: altitude du plan d'eau à la retenue normale
+  unit: m NGF
+  value_type: 26.72
+  min: 26.7
+  max: 26.92
+  sigma: 0.1
+  applicability: Seine dans Paris (bief de Suresnes), hors crue
+  status: source
+  source_url: https://realestate.haropaport.com/appel_a_projets/41/telechargement/354/annexe-navigation-regles-incontournables
+  quote: Retenue Normale (RN) est de 26,72 m NGF (IGN 69)
+  note: Document VNF/HAROPA. Wikipédia « Seine à Paris » donne 26,7 m et, ailleurs, 26,92 m (max).
+- id: seine_profondeur
+  family: water
+  object: Seine, bief de Paris
+  quantity: profondeur d'eau
+  unit: m
+  value_type: 4.5
+  min: 3.4
+  max: 5.7
+  sigma: 0.8
+  applicability: Seine dans Paris
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Seine_à_Paris
+  quote: de 3,4 à 5,7 mètres de profondeur
+  note: ''
+- id: seine_cote_fond_ngf
+  family: water
+  object: Seine, bief de Paris
+  quantity: altitude du fond du lit
+  unit: m NGF
+  value_type: 22.2
+  min: 21.0
+  max: 23.3
+  sigma: 1.0
+  applicability: Seine dans Paris
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : 26,72 moins 3,4 à 5,7 m. Toute voûte de tunnel sous-fluvial doit rester sous cette cote.'
+- id: seine_zero_echelle_austerlitz_ngf
+  family: water
+  object: Seine, échelle d'Austerlitz
+  quantity: altitude du zéro de l'échelle
+  unit: m NGF
+  value_type: 25.9
+  min: 25.9
+  max: 25.9
+  sigma: 0.05
+  applicability: Référence des hauteurs de crue à Paris
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Seine_à_Paris
+  quote: correspond à une altitude de 25,90 m
+  note: ''
+- id: canal_saint_martin_profondeur
+  family: water
+  object: canal Saint-Martin
+  quantity: profondeur d'eau
+  unit: m
+  value_type: 2.2
+  min: 1.9
+  max: 2.5
+  sigma: 0.2
+  applicability: Canal Saint-Martin (y compris parties voûtées)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Canal_Saint-Martin
+  quote: La profondeur y est de 2,2 m
+  note: ''
+- id: metro_l4_seine_extrados_sous_plan_eau
+  family: water
+  object: traversée sous-fluviale de la ligne 4
+  quantity: profondeur de l'extrados de la voûte sous le plan d'eau normal
+  unit: m
+  value_type: 5.62
+  min: 5.62
+  max: 5.62
+  sigma: 0.2
+  applicability: M4, caisson du grand bras de la Seine (côté Châtelet)
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: l'extrados de la voûte à 5 m. 62 en contre-bas
+  note: 'Soit un extrados vers 21,1 m NGF avec la retenue actuelle : le caisson affleure presque le fond du lit.'
+- id: metro_l4_seine_rail_sous_plan_eau
+  family: water
+  object: traversée sous-fluviale de la ligne 4
+  quantity: profondeur du rail sous le plan d'eau normal
+  unit: m
+  value_type: 11.15
+  min: 11.15
+  max: 11.15
+  sigma: 0.2
+  applicability: M4, caisson du grand bras de la Seine
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: le rail se trouve placé à 11 m. 15
+  note: Citation OCR avec espace parasite retiré (« 11 m. 1 5 »).
+- id: metro_l4_seine_caisson_largeur
+  family: water
+  object: traversée sous-fluviale de la ligne 4
+  quantity: largeur des caissons du tunnel
+  unit: m
+  value_type: 9.6
+  min: 9.6
+  max: 9.6
+  sigma: 0.1
+  applicability: M4, caissons du grand bras (longueurs 36 à 43,20 m)
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: caissons de 9 m. 60 de largeur
+  note: ''
+- id: metro_l4_seine_caisson_hauteur
+  family: water
+  object: traversée sous-fluviale de la ligne 4
+  quantity: hauteur des caissons du tunnel
+  unit: m
+  value_type: 9.05
+  min: 9.05
+  max: 9.05
+  sigma: 0.1
+  applicability: M4, caissons du grand bras
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: 9 m. 05 de hauteur
+  note: Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m).
+- id: couverture_min_sous_lit_caisson
+  family: water
+  object: passage sous la Seine, ouvrage en caissons
+  quantity: couverture minimale entre le fond du lit et l'extrados
+  unit: m
+  value_type: 1.0
+  min: 0.0
+  max: 3.0
+  sigma: 1.0
+  applicability: Traversées en caissons foncés (M4, M10, M8 en partie)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique : l''extrados du caisson de M4 est à 5,62 m sous le plan d''eau pour 3,4 à 5,7 m d''eau.'
+- id: couverture_min_sous_lit_tunnel_fore
+  family: water
+  object: passage sous la Seine, tunnel foré
+  quantity: couverture minimale entre le fond du lit et l'extrados
+  unit: m
+  value_type: 8.0
+  min: 4.0
+  max: 20.0
+  sigma: 4.0
+  applicability: Tunnels au bouclier ou au tunnelier (M12, M7, M13, M14, RER A, B, D, E)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique d''usage (de l''ordre d''un diamètre). M14 : tunnel à environ 25 m de profondeur.'
+- id: couverture_min_sous_canal
+  family: water
+  object: passage sous un canal
+  quantity: couverture minimale entre le radier du canal et l'extrados
+  unit: m
+  value_type: 3.0
+  min: 1.0
+  max: 12.0
+  sigma: 2.0
+  applicability: Canal Saint-Martin, canal Saint-Denis, bassin de la Villette
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique. Ancrage sourcé : rail de M3 à 19 m sous la chaussée au droit du canal Saint-Martin.'
+- id: pieton_marche_hauteur
+  family: pedestrian
+  object: escalier fixe
+  quantity: hauteur d'une marche
+  unit: m
+  value_type: 0.16
+  min: 0.14
+  max: 0.18
+  sigma: 0.01
+  applicability: 'Escaliers des espaces voyageurs (norme ERP : 16 cm au plus ; ouvrages anciens jusqu''à ~17-18 cm)'
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Escalier
+  quote: ne doivent plus excéder 16 cm pour les lieux accueillant du public
+  note: ''
+- id: pieton_marche_giron
+  family: pedestrian
+  object: escalier fixe
+  quantity: giron d'une marche (minimum réglementaire)
+  unit: m
+  value_type: 0.28
+  min: 0.28
+  max: 0.34
+  sigma: 0.02
+  applicability: Escaliers des espaces voyageurs
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Escalier
+  quote: 28 cm de giron minimum
+  note: La source donne le minimum réglementaire ; 0,30 m est une valeur d'usage (approximative) pour convertir un nombre de marches en longueur.
+- id: pieton_escalier_fixe_pente
+  family: pedestrian
+  object: escalier fixe
+  quantity: slope
+  unit: degrés
+  value_type: 30
+  min: 27
+  max: 35
+  sigma: 2.0
+  applicability: Escaliers des espaces voyageurs
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Escalier
+  quote: la pente de ces marches est de 30° environ
+  note: ''
+- id: pieton_escalier_mecanique_pente
+  family: pedestrian
+  object: escalier mécanique
+  quantity: inclination
+  unit: degrés
+  value_type: 30
+  min: 27
+  max: 35
+  sigma: 1.0
+  applicability: Escaliers mécaniques du métro et du RER
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Escalier_mécanique
+  quote: jusqu'à 30° environ d'inclinaison pour le parcours principal
+  note: ''
+- id: pieton_escalier_mecanique_vitesse
+  family: pedestrian
+  object: escalier mécanique
+  quantity: vitesse linéaire
+  unit: m/s
+  value_type: 0.6
+  min: 0.5
+  max: 0.75
+  sigma: 0.08
+  applicability: Escaliers mécaniques
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Escalier_mécanique
+  quote: La vitesse moyenne linéaire d'un escalier mécanique est de 0,6 m/s
+  note: ''
+- id: pieton_escalier_mecanique_vitesse_verticale
+  family: pedestrian
+  object: escalier mécanique
+  quantity: vitesse verticale
+  unit: m/s
+  value_type: 0.28
+  min: 0.25
+  max: 0.38
+  sigma: 0.04
+  applicability: Escaliers mécaniques ; aussi ordre de grandeur de la montée à pied d'un escalier fixe
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Escalier_mécanique
+  quote: soit 2 km/h, et verticale de 1 km/h
+  note: 1 km/h = 0,28 m/s.
+- id: pieton_escalier_acces_largeur
+  family: pedestrian
+  object: escalier d'accès depuis la voirie
+  quantity: width
+  unit: m
+  value_type: 3.25
+  min: 2.0
+  max: 3.5
+  sigma: 0.4
+  applicability: Accès d'origine des stations CMP (une volée droite)
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: a de 3 m. à 3 m. 50 de largeur
+  note: 'Citation transcrite du texte OCR avec correction des confusions de chiffres (o→0, i→1, ni→m). Min 2,0 : accès secondaires (approximatif).'
+- id: pieton_escalier_salle_quai_largeur
+  family: pedestrian
+  object: escalier salle des billets - quai
+  quantity: width
+  unit: m
+  value_type: 2.75
+  min: 2.0
+  max: 4.0
+  sigma: 0.4
+  applicability: Stations CMP d'origine
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: par un autre escalier large de 2 m. 75
+  note: ''
+- id: pieton_passerelle_largeur
+  family: pedestrian
+  object: passerelle au-dessus des voies
+  quantity: width
+  unit: m
+  value_type: 3.0
+  min: 2.5
+  max: 4.0
+  sigma: 0.3
+  applicability: Stations CMP d'origine (accès au quai opposé par-dessus la voûte)
+  status: source
+  source_url: https://archive.org/details/lemtropolitaind00bietgoog
+  quote: au moyen d'une passerelle de 3 mètres
+  note: ''
+- id: pieton_couloir_largeur
+  family: pedestrian
+  object: couloir de correspondance
+  quantity: largeur type
+  unit: m
+  value_type: 3.0
+  min: 2.0
+  max: 6.0
+  sigma: 1.0
+  applicability: Couloirs du métro ancien ; jusqu'à 6 m et plus dans les grands pôles
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé ; cohérent avec les largeurs d'escaliers et de passerelle de 1906 (2,75 à 3,5 m).
+- id: pieton_couloir_hauteur_sous_plafond
+  family: pedestrian
+  object: couloir de correspondance
+  quantity: hauteur sous plafond (ou sous clé)
+  unit: m
+  value_type: 2.5
+  min: 2.2
+  max: 3.2
+  sigma: 0.3
+  applicability: Couloirs voûtés du métro ancien
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé.
+- id: pieton_salle_billets_hauteur_sous_plafond
+  family: pedestrian
+  object: salle des billets
+  quantity: hauteur sous plafond
+  unit: m
+  value_type: 3.0
+  min: 2.5
+  max: 4.0
+  sigma: 0.5
+  applicability: Salles des billets des stations de métro anciennes
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé.
+- id: pieton_grand_pole_hauteur_sous_plafond
+  family: pedestrian
+  object: salle d'échanges de grand pôle
+  quantity: hauteur sous plafond
+  unit: m
+  value_type: 5.0
+  min: 3.0
+  max: 8.0
+  sigma: 1.5
+  applicability: Grands pôles (Châtelet - Les Halles, Auber, La Défense, Saint-Lazare, Gare de Lyon)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé ici ; l'étude préalable du projet relève un hall de 7 m sous plafond à Châtelet - Les Halles.
+- id: pieton_dalle_epaisseur
+  family: pedestrian
+  object: plancher entre niveaux
+  quantity: épaisseur de dalle (structure comprise)
+  unit: m
+  value_type: 0.8
+  min: 0.4
+  max: 1.5
+  sigma: 0.3
+  applicability: Espaces voyageurs souterrains
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé ; à titre de comparaison la voûte de station fait 0,70 m et le tablier métallique 1,02 m (sourcés).
+- id: pieton_hauteur_etage_metro
+  family: pedestrian
+  object: niveau d'une station de métro
+  quantity: hauteur d'étage (de plancher à plancher)
+  unit: m
+  value_type: 4.0
+  min: 3.0
+  max: 5.5
+  sigma: 1.0
+  applicability: Stations de métro à faible profondeur (salle des billets au-dessus des quais)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : ~3,0 m sous plafond + ~0,8 m de dalle, recoupé avec quai à ~6,6 m et salle des billets à ~3-4 m sous la rue.'
+- id: pieton_hauteur_etage_grand_pole
+  family: pedestrian
+  object: niveau d'un grand pôle
+  quantity: hauteur d'étage (de plancher à plancher)
+  unit: m
+  value_type: 5.5
+  min: 4.0
+  max: 8.0
+  sigma: 1.5
+  applicability: Grands pôles et gares RER profondes
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Dérivé : 5 m sous plafond + dalle ; cohérent avec Châtelet - Les Halles (niveau -5 à 22-25 m).'
+- id: pieton_osm_level_hauteur_metro
+  family: pedestrian
+  object: conversion du tag OSM level
+  quantity: hauteur par niveau
+  unit: m/niveau
+  value_type: 4.2
+  min: 3.0
+  max: 6.0
+  sigma: 1.5
+  applicability: Stations de métro (level=-1 salle des billets, -2 quais, etc.) ; z ≈ sol - 4,2 × |level|
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Heuristique. Le sigma s'applique par niveau et croît avec |level| (prendre sigma × racine de |level| au minimum).
+- id: pieton_osm_level_hauteur_grand_pole
+  family: pedestrian
+  object: conversion du tag OSM level
+  quantity: hauteur par niveau
+  unit: m/niveau
+  value_type: 5.0
+  min: 4.0
+  max: 7.0
+  sigma: 2.0
+  applicability: Grands pôles (Châtelet - Les Halles, La Défense, Gare du Nord / Magenta, Saint-Lazare / Haussmann, Gare de Lyon)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique calée sur Châtelet - Les Halles : quai RER en level=-5 pour 22 à 27,5 m de profondeur, soit 4,4 à 5,5 m par niveau. Les niveaux OSM ne sont pas régulièrement espacés : préférer tout
+    ancrage publié.'
+- id: pieton_osm_level_plancher_niveau_moins_1
+  family: pedestrian
+  object: conversion du tag OSM level
+  quantity: profondeur du plancher du niveau -1 sous la chaussée
+  unit: m
+  value_type: 4.0
+  min: 2.5
+  max: 6.0
+  sigma: 1.0
+  applicability: Stations de métro à faible profondeur
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Heuristique : salle des billets sous ~1 m de couverture et ~3 m de hauteur.'
+- id: pieton_ascenseur_cabine_largeur
+  family: pedestrian
+  object: elevator
+  quantity: largeur intérieure de cabine
+  unit: m
+  value_type: 1.1
+  min: 1.0
+  max: 1.6
+  sigma: 0.15
+  applicability: Ascenseurs voyageurs accessibles (cabine type 630 kg)
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé ici (dimension usuelle des cabines accessibles 1,10 × 1,40 m).
+- id: pieton_ascenseur_cabine_profondeur
+  family: pedestrian
+  object: elevator
+  quantity: profondeur intérieure de cabine
+  unit: m
+  value_type: 1.4
+  min: 1.25
+  max: 2.1
+  sigma: 0.15
+  applicability: Ascenseurs voyageurs accessibles
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé ici.
+- id: pieton_ascenseur_gaine_cote
+  family: pedestrian
+  object: elevator
+  quantity: côté de la gaine (emprise en plan)
+  unit: m
+  value_type: 2.0
+  min: 1.6
+  max: 2.8
+  sigma: 0.3
+  applicability: Ascenseurs voyageurs
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé : cabine + contrepoids + parois.'
+- id: pieton_ascenseur_vitesse
+  family: pedestrian
+  object: elevator
+  quantity: speed
+  unit: m/s
+  value_type: 1.0
+  min: 0.6
+  max: 2.5
+  sigma: 0.4
+  applicability: Ascenseurs de gares et lieux publics
+  status: approximatif
+  source_url: https://fr.wikipedia.org/wiki/Ascenseur
+  quote: null
+  note: Valeur type 1,0 m/s approximative. La plage 0,6 à 2,5 m/s est celle que la page Wikipédia « Ascenseur » donne pour les gares et lieux publics.
+- id: pieton_vitesse_marche_correspondance
+  family: pedestrian
+  object: marche en correspondance
+  quantity: vitesse de marche à plat
+  unit: m/s
+  value_type: 1.2
+  min: 1.0
+  max: 1.4
+  sigma: 0.2
+  applicability: Conversion longueur de couloir ↔ temps de correspondance
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé pour l''Île-de-France. Valeurs d''usage des calculateurs : 4 km/h (1,11 m/s) à 5 km/h (1,39 m/s).'
+- id: pieton_correspondance_marge_tampon
+  family: pedestrian
+  object: temps de correspondance publié
+  quantity: marge incluse en plus du temps de marche
+  unit: s
+  value_type: 60
+  min: 0
+  max: 180
+  sigma: 60
+  applicability: Temps de correspondance de type GTFS (transfers.txt, min_transfer_time) publiés par Île-de-France Mobilités
+  status: approximatif
+  source_url: https://gtfs.org/documentation/schedule/reference/
+  quote: null
+  note: 'Convention GTFS (gtfs.org) : min_transfer_time est en secondes et doit suffire à un voyageur type, marge pour aléas d''horaire comprise. La marge chiffrée est une hypothèse : une longueur déduite
+    d''un temps publié est donc une borne supérieure.'
+- id: pieton_chatelet_tapis_roulant_longueur
+  family: pedestrian
+  object: tapis roulants de Châtelet
+  quantity: length
+  unit: m
+  value_type: 150
+  min: 150
+  max: 185
+  sigma: 10
+  applicability: Couloir de correspondance Châtelet - Les Halles / Châtelet (pilote)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Gare_de_Châtelet_-_Les_Halles
+  quote: trois tapis roulants parallèles de plus de 150 mètres de long
+  note: ''
+- id: carrieres_catacombes_profondeur
+  family: quarries
+  object: catacombes (ossuaire municipal)
+  quantity: profondeur sous la surface
+  unit: m
+  value_type: 20
+  min: 18
+  max: 20
+  sigma: 1.0
+  applicability: Catacombes de Paris (14e), circuit de visite
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Catacombes_de_Paris
+  quote: situées à vingt mètres sous la surface
+  note: La galerie de sortie est à dix-huit mètres (même page).
+- id: carrieres_calcaire_profondeur_type
+  family: quarries
+  object: anciennes carrières de calcaire grossier
+  quantity: profondeur type du sol de carrière sous la surface
+  unit: m
+  value_type: 20
+  min: 5
+  max: 35
+  sigma: 6.0
+  applicability: Rive gauche (5e, 6e, 13e, 14e, 15e) et 12e, 16e
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Heuristique tirée des exemples sourcés (13, 18, 19, 19, 20 m) ; plus profond sous les points hauts (Montsouris, Val-de-Grâce), affleurant en vallée de la Bièvre.
+- id: carrieres_calcaire_profondeur_exemple_denfert
+  family: quarries
+  object: anciennes carrières de calcaire grossier
+  quantity: profondeur (exemple)
+  unit: m
+  value_type: 19
+  min: 19
+  max: 19
+  sigma: 1.0
+  applicability: Carrière aménagée en abri près de la place Denfert-Rochereau
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Carrières_souterraines_de_Paris
+  quote: profondeur de 19 mètres, hauteur sous le ciel de 2,40 mètres
+  note: ''
+- id: carrieres_calcaire_hauteur_exemple_denfert
+  family: quarries
+  object: anciennes carrières de calcaire grossier
+  quantity: hauteur sous ciel (exemple)
+  unit: m
+  value_type: 2.4
+  min: 2.4
+  max: 2.4
+  sigma: 0.1
+  applicability: Carrière aménagée en abri près de la place Denfert-Rochereau
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Carrières_souterraines_de_Paris
+  quote: profondeur de 19 mètres, hauteur sous le ciel de 2,40 mètres
+  note: ''
+- id: carrieres_calcaire_deux_etages_profondeur
+  family: quarries
+  object: anciennes carrières de calcaire grossier
+  quantity: profondeur des deux étages (exemple)
+  unit: m
+  value_type: 16
+  min: 13
+  max: 19
+  sigma: 3.0
+  applicability: Carrière à deux étages (ancienne brasserie, 14e)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Carrières_souterraines_de_Paris
+  quote: à 13 mètres pour le premier et à 19 mètres
+  note: Montre l'écart d'environ 6 m entre étage supérieur et étage inférieur.
+- id: carrieres_calcaire_galerie_profondeur_exemple
+  family: quarries
+  object: anciennes carrières de calcaire grossier
+  quantity: profondeur (exemple)
+  unit: m
+  value_type: 18
+  min: 18
+  max: 18
+  sigma: 1.0
+  applicability: Galerie sous la rue Rémy-Dumoncel (14e)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Catacombes_de_Paris
+  quote: creusée dix-huit mètres sous la rue Rémy-Dumoncel
+  note: ''
+- id: carrieres_calcaire_galerie_hauteur
+  family: quarries
+  object: galerie de carrière ou d'inspection
+  quantity: hauteur type
+  unit: m
+  value_type: 1.9
+  min: 1.0
+  max: 3.5
+  sigma: 0.4
+  applicability: Galeries du grand réseau sud et galeries d'inspection
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé en valeur type ; exemple sourcé à 2,40 m, les rapports de l'IGC évoquent 1 à 2,50 m par niveau à Bagneux (résultat de recherche non vérifié mot à mot).
+- id: carrieres_calcaire_galerie_largeur
+  family: quarries
+  object: galerie de carrière ou d'inspection
+  quantity: largeur type
+  unit: m
+  value_type: 1.5
+  min: 0.8
+  max: 3.0
+  sigma: 0.5
+  applicability: Galeries d'inspection maçonnées
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé.
+- id: carrieres_calcaire_grossier_epaisseur
+  family: quarries
+  object: banc de calcaire grossier
+  quantity: épaisseur de la formation
+  unit: m
+  value_type: 37
+  min: 30
+  max: 45
+  sigma: 5.0
+  applicability: Sous-sol de Paris ; borne l'épaisseur de la couche où se trouvent les carrières
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Carrières_souterraines_de_Paris
+  quote: Il mesure entre 30 et 45 mètres d'épaisseur selon les endroits
+  note: ''
+- id: carrieres_gypse_profondeur_type
+  family: quarries
+  object: anciennes carrières de gypse
+  quantity: profondeur type sous la surface
+  unit: m
+  value_type: 25
+  min: 5
+  max: 60
+  sigma: 12
+  applicability: 'Nord et est : Montmartre, Buttes-Chaumont, Belleville, Ménilmontant (10e, 18e, 19e, 20e)'
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé : plusieurs masses de gypse superposées, souvent exploitées à flanc de butte ; carrières comblées ou inaccessibles.'
+- id: carrieres_gypse_hauteur_vides
+  family: quarries
+  object: anciennes carrières de gypse
+  quantity: hauteur type des vides exploités
+  unit: m
+  value_type: 8
+  min: 2
+  max: 20
+  sigma: 5.0
+  applicability: Nord et est de Paris
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé en valeur type ; nettement plus haut que le calcaire (voir maximum sourcé).
+- id: carrieres_gypse_cavage_hauteur_max
+  family: quarries
+  object: anciennes carrières de gypse
+  quantity: dimension maximale des cavages (entrées à flanc de butte)
+  unit: m
+  value_type: 20
+  min: 10
+  max: 20
+  sigma: 3.0
+  applicability: Plus grandes exploitations de gypse
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Carrières_souterraines_de_Paris
+  quote: jusqu'à 20 mètres pour les plus importants
+  note: 'La phrase parle de cavages « de plus en plus grands » : la dimension visée (hauteur) est probable mais pas explicite.'
+- id: carrieres_gypse_danube_hauteur_viaduc
+  family: quarries
+  object: anciennes carrières de gypse
+  quantity: hauteur du viaduc souterrain portant la station (≈ hauteur du remblai de carrière)
+  unit: m
+  value_type: 34
+  min: 30
+  max: 35
+  sigma: 2.0
+  applicability: M7 bis, station Danube (carrières d'Amérique)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Histoire_du_métro_de_Paris
+  quote: perchée à 34 m de hauteur sur un viaduc souterrain
+  note: Ordre de grandeur de la profondeur du sol de carrière sous la station.
+- id: egouts_elementaire_largeur
+  family: sewers
+  object: égout élémentaire
+  quantity: width
+  unit: m
+  value_type: 1.3
+  min: 1.0
+  max: 1.6
+  sigma: 0.15
+  applicability: Égouts sous chaque rue de Paris
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Égouts_de_Paris
+  quote: égouts élémentaires (1,30 mètre de large), sous chaque rue
+  note: ''
+- id: egouts_elementaire_hauteur
+  family: sewers
+  object: égout élémentaire
+  quantity: hauteur intérieure (section ovoïde visitable)
+  unit: m
+  value_type: 2.1
+  min: 1.7
+  max: 2.4
+  sigma: 0.25
+  applicability: Égouts élémentaires visitables
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé : galerie visitable debout, section ovoïde.'
+- id: egouts_elementaire_profondeur_radier
+  family: sewers
+  object: égout élémentaire
+  quantity: profondeur du radier sous la chaussée
+  unit: m
+  value_type: 4.0
+  min: 2.5
+  max: 6.0
+  sigma: 1.0
+  applicability: Égouts élémentaires
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé : ~1 à 2 m de couverture + hauteur de l''ouvrage. Plus haut que le rail du métro ancien (~7,5 m), ce qui explique les déviations d''égouts lors de sa construction.'
+- id: egouts_collecteur_secondaire_largeur
+  family: sewers
+  object: collecteur secondaire
+  quantity: width
+  unit: m
+  value_type: 3.0
+  min: 2.4
+  max: 4.0
+  sigma: 0.4
+  applicability: Collecteurs secondaires
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Égouts_de_Paris
+  quote: collecteurs secondaires (3 mètres de large avec cunette de 1,20 mètre)
+  note: ''
+- id: egouts_collecteur_secondaire_hauteur
+  family: sewers
+  object: collecteur secondaire
+  quantity: hauteur intérieure
+  unit: m
+  value_type: 3.0
+  min: 2.3
+  max: 4.0
+  sigma: 0.5
+  applicability: Collecteurs secondaires
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé.
+- id: egouts_collecteur_principal_largeur
+  family: sewers
+  object: collecteur principal
+  quantity: width
+  unit: m
+  value_type: 5.5
+  min: 5.0
+  max: 6.0
+  sigma: 0.4
+  applicability: Collecteurs principaux, en général sous les boulevards
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Égouts_de_Paris
+  quote: de 5 à 6 mètres de large avec cunette de 3,50 mètres
+  note: ''
+- id: egouts_collecteur_principal_hauteur
+  family: sewers
+  object: collecteur principal
+  quantity: hauteur intérieure
+  unit: m
+  value_type: 4.5
+  min: 3.5
+  max: 5.5
+  sigma: 0.6
+  applicability: Collecteurs principaux
+  status: approximatif
+  source_url: null
+  quote: null
+  note: Non sourcé.
+- id: egouts_collecteur_profondeur_radier
+  family: sewers
+  object: collector
+  quantity: profondeur du radier sous la chaussée
+  unit: m
+  value_type: 7.0
+  min: 4.0
+  max: 12.0
+  sigma: 2.0
+  applicability: Collecteurs secondaires et principaux
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé. Le métro passe en général dessous : rail de M1 à 13,70 m sous un collecteur (sourcé).'
+- id: egouts_emissaire_diametre
+  family: sewers
+  object: émissaire
+  quantity: diamètre
+  unit: m
+  value_type: 4.0
+  min: 2.5
+  max: 6.0
+  sigma: 1.0
+  applicability: Émissaires vers les stations d'épuration (non visitables)
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Égouts_de_Paris
+  quote: égouts ronds de 2,50 à 6 mètres de diamètre, non visitables
+  note: ''
+- id: egouts_emissaire_profondeur
+  family: sewers
+  object: émissaire
+  quantity: profondeur de l'axe sous la surface
+  unit: m
+  value_type: 20
+  min: 8
+  max: 40
+  sigma: 8.0
+  applicability: Émissaires et tunnels-réservoirs
+  status: approximatif
+  source_url: null
+  quote: null
+  note: 'Non sourcé en valeur type ; ancrage sourcé : tunnel Ivry-Masséna à 30 m.'
+- id: egouts_tima_profondeur
+  family: sewers
+  object: tunnel-réservoir Ivry-Masséna (TIMA)
+  quantity: depth
+  unit: m
+  value_type: 30
+  min: 30
+  max: 30
+  sigma: 2.0
+  applicability: 12e et 13e arrondissements
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Égouts_de_Paris
+  quote: à 30 mètres sous les 12e et 13e arrondissements
+  note: ''
+- id: egouts_tima_diametre
+  family: sewers
+  object: tunnel-réservoir Ivry-Masséna (TIMA)
+  quantity: diamètre
+  unit: m
+  value_type: 6.8
+  min: 6.8
+  max: 6.8
+  sigma: 0.1
+  applicability: 12e et 13e arrondissements
+  status: source
+  source_url: https://fr.wikipedia.org/wiki/Égouts_de_Paris
+  quote: avec un diamètre de 6,8 mètres
+  note: ''

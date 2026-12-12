@@ -1,0 +1,140 @@
+{
+ "portal": "sncf",
+ "dataset": "liste-des-gares",
+ "title": "Liste des gares",
+ "license": "Open Database License (ODbL)",
+ "modified": "2022-03-24T10:25:26+00:00",
+ "data_processed": "2026-11-23T14:31:29+00:00",
+ "num_records": 6469,
+ "publisher": "SNCF Réseau",
+ "themes": [
+  "Réseau"
+ ],
+ "keywords": [
+  "SNCF RESEAU",
+  "Gares",
+  "Infrastructure",
+  "Géolocalisation"
+ ],
+ "territory": [
+  "World"
+ ],
+ "geometries": [
+  "world"
+ ],
+ "fields": [
+  {
+   "display_name": "code_uic",
+   "caption": "CODE_UIC",
+   "type": "text",
+   "description": "Code UIC de la gare"
+  },
+  {
+   "display_name": "libelle",
+   "caption": "LIBELLE",
+   "type": "text",
+   "description": "Libellé de la gare"
+  },
+  {
+   "display_name": "fret",
+   "caption": "FRET",
+   "type": "text",
+   "description": "Indique si la gare dispose d'installations ou d'une ouverture pour l'activité de transport de marchandises (fret). Avec les valeurs: O (Oui) ou N (Non)."
+  },
+  {
+   "display_name": "voyageurs",
+   "caption": "VOYAGEURS",
+   "type": "text",
+   "description": "Indique si la gare est ouverte au public pour le transport de voyageurs (accueil et desserte commerciale). Avec les valeurs : O (Oui) ou N (Non)."
+  },
+  {
+   "display_name": "code_ligne",
+   "caption": "CODE_LIGNE",
+   "type": "text",
+   "description": "Identifiant SNCF Réseau d'une ligne ferroviaire du réseau ferré national (RFN)\n"
+  },
+  {
+   "display_name": "rg_troncon",
+   "caption": "RG_TRONCON",
+   "type": "int",
+   "description": "Numéro d'ordre identifiant un segment de ligne ferroviaire au sein du réseau ferré national (RFN)\n"
+  },
+  {
+   "display_name": "pk",
+   "caption": "PK",
+   "type": "text",
+   "description": "Point Kilométrique de la gare"
+  },
+  {
+   "display_name": "commune",
+   "caption": "COMMUNE",
+   "type": "text",
+   "description": "Commune de la gare."
+  },
+  {
+   "display_name": "departemen",
+   "caption": "DEPARTEMEN",
+   "type": "text",
+   "description": "Département de la gare."
+  },
+  {
+   "display_name": "idreseau",
+   "caption": "IDRESEAU",
+   "type": "int",
+   "description": "Identifiant de la gare dans la base Reseau"
+  },
+  {
+   "display_name": "idgaia",
+   "caption": "IDGAIA",
+   "type": "text",
+   "description": "Identifiant technique de l'objet\n"
+  },
+  {
+   "display_name": "x_l93",
+   "caption": "X_L93",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection Lambert 93 d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "y_l93",
+   "caption": "Y_L93",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection Lambert 93 d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "x_wgs84",
+   "caption": "X_WGS84",
+   "type": "double",
+   "description": "Coordonnée X (longitude) en projection WGS84 d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "y_wgs84",
+   "caption": "Y_WGS84",
+   "type": "double",
+   "description": "Coordonnée Y (latitude) en projection WGS84 d'une voie ferroviaire.\n"
+  },
+  {
+   "display_name": "c_geo",
+   "caption": "C_GEO",
+   "type": "geo_point_2d",
+   "description": "Code de localisation géographique associé au point géographique.\n"
+  },
+  {
+   "display_name": "geo_point_2d",
+   "caption": "Geo Point",
+   "type": "geo_point_2d",
+   "description": "Donnée non significative, centroïde générée automatiquement à partir des données forme (Geo Shape)\n"
+  },
+  {
+   "display_name": "geo_shape",
+   "caption": "Geo Shape",
+   "type": "geo_shape",
+   "description": "Forme géolocalisée de la portion de voie ferrée \n"
+  }
+ ],
+ "attached_parts": [],
+ "description": "🔹 Que représente ce jeu de données ? Ce jeu de données recense les gares du Réseau Ferré National et précise leur type : gare voyageurs ou gare de fret. Les éléments d’infrastructure sont localisés par projection sur la ou les lignes ferroviaires correspondantes. Les coordonnées proposées représentent donc la position de l’objet sur la ligne et peuvent différer de sa position géographique réelle. Lorsqu’une gare se trouve à proximité de plusieurs lignes, elle peut être représentée sur chacune d’elles. 📦 Information sur le format Format : Shapefile (fichiers .shp, .dbf, .shx, .prj). Géométrie : Lignes (LineString ou MultiLineString). Système de coordonnées : Lambert 93 et WGS84 (EPSG : 3857). 🎯 Utilisations préconisées et non conseillées ✅ Préconisé : Cartographier les gares voyageurs et les gares de fret du RFN. Réaliser des analyses territoriales sur la desserte et la répartition des installations ferroviaires. ❌ Non conseillé : Assimiler chaque géométrie à l’emprise, au bâtiment ou à l’entrée exacte de la gare. Utiliser ces données seules pour connaître l’offre voyageurs, les services disponibles ou l’état d’exploitation actuel. 🏭 Information sur la production Producteur : SNCF Réseau. Référentiel : Référentiel Géographique SNCF Réseau - RGI. Contact : LD_RESEAU_GUICHET_DATA@reseau.sncf.fr . Fréquence de mise à jour : Annuelle. Dernière date d’extraction : 28/03/2024. ⚠️ Précision et qualité des données Actualisation : La publication Annuelle peut ne pas refléter la réalité",
+ "url_page": "https://ressources.data.sncf.com/explore/dataset/liste-des-gares/information/",
+ "url_export_forbidden_by_robots": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/liste-des-gares/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

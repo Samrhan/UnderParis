@@ -1,0 +1,27 @@
+{
+ "n_station_line": 522,
+ "n_stations": 420,
+ "kept_stairs": 5754,
+ "kept_elevators": 636,
+ "escalators": 1120,
+ "stairs_with_step_count": 2137,
+ "stairs_with_level": 2671,
+ "stairs_level_non_numeric": 4,
+ "stations_with_stairs": 412,
+ "stations_with_step_count": 355,
+ "stations_with_level": 182,
+ "stations_with_fixed_sc_and_2_floor_levels": 113,
+ "station_line_platform_with_level": 213,
+ "station_line_underground_platform_level": 166,
+ "station_line_complete": 26,
+ "stations_complete": 23,
+ "station_line_incomplete": 52,
+ "station_line_none_pair": 88,
+ "statuses": {
+  "quai sans level": 309,
+  "aucun couple mesure": 88,
+  "incomplete": 52,
+  "quai au niveau 0 ou au-dessus (aérien, surface ou level relatif)": 47,
+  "complete": 26
+ }
+}

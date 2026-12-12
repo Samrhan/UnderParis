@@ -1,0 +1,26 @@
+{
+ "portal": "paris",
+ "dataset": "zonage-pluvial",
+ "title": "Zonage pluvial",
+ "license": "http://opendatacommons.org/licenses/odbl/",
+ "modified": "2026-12-01T06:20:08+00:00",
+ "data_processed": null,
+ "num_records": null,
+ "publisher": "Direction de la Propreté et de l'Eau - Ville de Paris",
+ "themes": null,
+ "keywords": [
+  "Parispluie",
+  "eaux pluviales",
+  "Réglementation",
+  "Environnement",
+  "Données"
+ ],
+ "territory": "Paris",
+ "geometries": null,
+ "fields": [],
+ "attached_parts": [],
+ "description": "Zonage du Règlement pluvial de Paris Le zonage pluvial de Paris, opposable depuis mars 2018 et annexé au PLUb, a fait l'objet d'une révision en octobre 2025. Cette révision est entrée en vigueur le 1er janvier 2026. L'objectif du zonage pluvial est de valoriser l'eau de pluie au plus près de l'endroit où elle tombe et de réduire les rejets vers le réseau d'assainissement, afin de préserver la qualité de la Seine et la ressource en eau, de réduire le risque d’inondation par débordement du réseau, de favoriser la création d’îlots de fraîcheur et de soutenir la biodiversité. Le zonage pluvial fixe les règles de gestion des eaux pluviales applicables à tous les projets de construction ou d'aménagement, publics et privés, entrant dans le champ d'application du règlement. Pour tout projet, l'objectif optimal à rechercher est la gestion à la source d'une pluie décennale, sans rejet vers le réseau d'assainissement. Par ailleurs, les projets concernés doivent respecter les objectifs minimums suivants : la gestion à la source des pluies courantes (jusqu'à 10 mm) dans Paris intra-muros. la gestion à la source de la pluie décennale (48 mm en 4 heures) dans les bois de Vincennes et de Boulogne. le stockage de la pluie décennale (48 mm en 4 heures) et la limitation du débit de rejet au réseau (10 L/s/ha au maximum), dans les secteurs les plus sensibles aux mises en charge du réseau d'assainissement en cas de fortes pluies. D'autres dispositions sont également définies dans le règlement du ",
+ "url_page": "https://opendata.paris.fr/explore/dataset/zonage-pluvial/information/",
+ "url_export_forbidden_by_robots": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/zonage-pluvial/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

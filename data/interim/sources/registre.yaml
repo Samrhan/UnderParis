@@ -1,0 +1,949 @@
+# Registre des sources (Éclaireur de sources). Généré par pipeline/adapters/registry.py : ne pas éditer à la main.
+# acces : ok | partiel | inaccessible | bloque. Licence inconnue ou non vérifiée => republiable: non.
+- id: idfm_acces
+  title: 'Référentiel des arrêts : Accès'
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/acces/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 61f2a5824f1b8cd0336dfb1ae78aaa9f41b41edd9bee2392a7f8a7f545b2b123
+  access: inaccessible
+  file: data/raw/idfm_ods/acces.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 2532 enregistrements annoncés. Champs : accid,
+    accversion, acccreated, accchanged, fournisseurid, fournisseurname, accname, accshortname, accdescription, accprivatecode, accxespg2154, accyespg2154,
+    accisentry, accisexit, accgeopoint.'
+- id: idfm_accessibilite-en-gare
+  title: Accessibilité en gare
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/accessibilite-en-gare/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-07-06'
+  sha256: 73fa6257377409b86b143ef05e4555d3b76fbc57c9da1e89014c4cdd168b88ba
+  access: inaccessible
+  file: data/raw/idfm_ods/accessibilite-en-gare.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 459 enregistrements annoncés. Champs : stop_point_id,
+    accessibility_level_id, accessibility_level_name, commentaire, stop_name, stop_point_geopoint.'
+- id: idfm_arrets-lignes
+  title: Arrêts et lignes associées
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/arrets-lignes/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence ODbL Version Française
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 23bc44861104ba83815682d65526746c14e7f341e80f659237498006e964e62d
+  access: inaccessible
+  file: data/raw/idfm_ods/arrets-lignes.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 75022 enregistrements annoncés. Champs : id, route_long_name,
+    stop_id, stop_name, stop_lon, stop_lat, operatorname, shortname, bookingrules, mode, pointgeo, nom_commune, code_insee.'
+- id: idfm_arrets-transporteur
+  title: 'Référentiel des arrêts : Arrêts transporteur'
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/arrets-transporteur/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 13fd9ad3e9afecc9b77710fb82a880b6ed3902de47dfb9ae55e8f7c94239ec7a
+  access: inaccessible
+  file: data/raw/idfm_ods/arrets-transporteur.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 49992 enregistrements annoncés. Champs : artid,
+    artversion, artcreated, artchanged, fournisseurid, fournisseurname, artname, artxepsg2154, artyepsg2154, arrid, arttype, artfarezone, artaccessibility,
+    artaudiblesignals, artvisualsigns, arttown, artpostalregion, privatecode, publiccode, artgeopoint.'
+- id: idfm_arrets
+  title: 'Référentiel des arrêts : Arrêts'
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/arrets/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: a9b6122a5dd94ebcccf33ed8be794e99f984caa6a4d4d6541160363e51f03a37
+  access: inaccessible
+  file: data/raw/idfm_ods/arrets.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 37836 enregistrements annoncés. Champs : arrid,
+    arrversion, arrcreated, arrchanged, arrname, arrtype, arrxepsg2154, arryepsg2154, arrtown, arrpostalregion, arraccessibility, arraudiblesignals,
+    arrvisualsigns, arrfarezone, zdaid, arrgeopoint.'
+- id: idfm_ecarts-arrets-referentiel-et-openstreetmap
+  title: Écarts arrêts Transporteurs (référentiel arrêts) et arrêts OpenStreetMap
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/ecarts-arrets-referentiel-et-openstreetmap/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence ODbL Version Française
+  republishable: yes
+  date: '2026-12-10'
+  sha256: a9fe5a0ee1eb8f6229b71388cf6cf228c747b9405c54d90efe9db9e753211555
+  access: inaccessible
+  file: data/raw/idfm_ods/ecarts-arrets-referentiel-et-openstreetmap.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 43957 enregistrements annoncés. Champs : name,
+    osm_geopoint, artgeopoint, ref_fr_stif, id_arr, artid, route_ref, distance_km, distance_m, osm_geo_shape, wheelchair, source_wheelchair, artname,
+    stif_zone, bench, bin, lit, shelter, tactile_paving, fournisseurid, fournisseurname, arttown, artpostalregion, publiccode.'
+- id: idfm_emplacement-des-gares-idf-data-generalisee
+  title: Gares et stations du réseau ferré d'Île-de-France (donnée généralisée)
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/emplacement-des-gares-idf-data-generalisee/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-10-21'
+  sha256: f94e545c0774d331d1ab518e8bf95171ed254a8213ef229c92938d5dcd426522
+  access: inaccessible
+  file: data/raw/idfm_ods/emplacement-des-gares-idf-data-generalisee.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 1002 enregistrements annoncés. Champs : geo_point_2d,
+    geo_shape, objectid_1, codeunique, nom_long, nom_so_gar, nom_su_gar, id_ref_zdc, nom_zdc, id_ref_zda, nom_zda, idrefliga, idrefligc, res_com,
+    mode, train, rer, metro, tramway, val, tertrain, terrer, termetro, tertram, terval, exploitant, idf, principal, x, y.'
+- id: idfm_emplacement-des-gares-idf
+  title: Gares et stations du réseau ferré d'Île-de-France (par ligne)
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/emplacement-des-gares-idf/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-10-21'
+  sha256: e9a1f478a5f03c082cccc3abc51f5753b8243cc871b870dce4ee79e18bbbd1c3
+  access: inaccessible
+  file: data/raw/idfm_ods/emplacement-des-gares-idf.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 1287 enregistrements annoncés. Champs : geo_point_2d,
+    geo_shape, id_gares, id_gare_g, nom_gares, nom_so_gar, nom_su_gar, id_ref_zdc, nom_zdc, id_ref_zda, nom_zda, idrefliga, idrefligc, res_com,
+    indice_lig, mode, tertrain, terrer, termetro, tertram, terval, exploitant, idf, principal, date_mise, x, y, picto, nom_iv.'
+- id: idfm_etat-des-ascenseurs
+  title: État des ascenseurs
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/etat-des-ascenseurs/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Mobilité
+  republishable: yes
+  date: '2026-12-11'
+  sha256: cb2d2d65ffa3172c2269fafbcfa20f9f4a922c44396e2d3a5c2fea842f782957
+  access: inaccessible
+  file: data/raw/idfm_ods/etat-des-ascenseurs.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 998 enregistrements annoncés. Champs : zdcid,
+    zdcxepsg2154, zdcyepsg2154, liftid, liftreason, liftstatus, privateelevatorid, liftsituation, liftdirection, liftstateupdate, zdcname, centroidzdc.'
+- id: idfm_referentiel-arret-tc-idf
+  title: 'Référentiel des arrêts : fichiers SIG'
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/referentiel-arret-tc-idf/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 8dea0994d0f4ca74068fc3964e9516beb2ac17cd799cc514630f5e57279f371d
+  access: inaccessible
+  file: data/raw/idfm_ods/referentiel-arret-tc-idf.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 3 enregistrements annoncés. Champs : fichier,
+    format, lien_de_telechargement.'
+- id: idfm_referentiel-des-lignes
+  title: Référentiel des lignes de transport en commun d’île-de-France - lignes actives et prochainement actives
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/referentiel-des-lignes/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence ODbL Version Française
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 114109075eaa62a1971f4446ff028bcff1051db4eab4a0902dd7f9cf654f333e
+  access: inaccessible
+  file: data/raw/idfm_ods/referentiel-des-lignes.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 2134 enregistrements annoncés. Champs : id_line,
+    name_line, shortname_line, transportmode, transportsubmode, type, operatorref, operatorname, additionaloperators, networkname, colourweb_hexa,
+    textcolourweb_hexa, colourprint_cmjn, textcolourprint_hexa, accessibility, audiblesigns_available, visualsigns_available, id_groupoflines,
+    shortname_groupoflines, notice_title, notice_text, picto, valid_fromdate, valid_todate, status, privatecode, air_conditioning, id_bus_contrat.'
+- id: idfm_relations-acces
+  title: 'Référentiel des arrêts : Relations accès'
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/relations-acces/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: cb1e36977c33713e6891edd3ff2ec2b218099f5917376c5ec61477074c44ff8c
+  access: inaccessible
+  file: data/raw/idfm_ods/relations-acces.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 2581 enregistrements annoncés. Champs : zdaid,
+    version, accid, accversion.'
+- id: idfm_relations
+  title: 'Référentiel des arrêts : Relations'
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/relations/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: e5e7459837ac78cf46db90f83b40dd42938caa26c1407654347378efb7870445
+  access: inaccessible
+  file: data/raw/idfm_ods/relations.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 50014 enregistrements annoncés. Champs : pdeid,
+    pdeversion, zdcid, version, zdaid, zdaversion, arrid, arrversion, artid, artversion, arrgeopoint, artgeopoint.'
+- id: idfm_schema_gares-gf
+  title: Gares et stations du réseau ferré schématique d'Île-de-France (grand format)
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/schema_gares-gf/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2024-01-17'
+  sha256: 2914387a839f20702c1730758c47571cafcf34d5a2d12b3c5565835fb04b1fc3
+  access: inaccessible
+  file: data/raw/idfm_ods/schema_gares-gf.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 1216 enregistrements annoncés. Champs : geo_point_2d,
+    geo_shape, id_ref_zdl, gares_id, nom_gare, nom_iv, mode, terminus, idrefliga, res_com, ligne_code, indice_lig, x, y.'
+- id: idfm_traces-des-lignes-de-transport-en-commun-idfm
+  title: Tracés des lignes de transport en commun d'Île-de-France (source GTFS)
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/traces-des-lignes-de-transport-en-commun-idfm/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence ODbL Version Française
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 5b4643ca041f35ff8ed9ba42004477205c84880eec3cd2b3dc39739cc6927d37
+  access: inaccessible
+  file: data/raw/idfm_ods/traces-des-lignes-de-transport-en-commun-idfm.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 2032 enregistrements annoncés. Champs : route_id,
+    route_short_name, route_long_name, route_type, route_color, route_url, shape, id_ilico, operatorname, networkname, id_bus_contrat, url, type,
+    long_name_first, geo_point_2d.'
+- id: idfm_traces-du-reseau-ferre-idf
+  title: Tracés du réseau de transport ferré d'Ile-de-France
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/traces-du-reseau-ferre-idf/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-10-21'
+  sha256: 968800288616cefb96cfbded6347980b661810d6516f6a158d068e3f6b71a154
+  access: inaccessible
+  file: data/raw/idfm_ods/traces-du-reseau-ferre-idf.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 1676 enregistrements annoncés. Champs : geo_point_2d,
+    geo_shape, objectid_1, idrefliga, idrefligc, res_com, reseau, mode, train, rer, metro, tramway, val, exploitant, date_mes, idf, extcode, indice_lig,
+    shape_leng, colourweb_hexa, colourprint_cmjn, picto, picto_final.'
+- id: idfm_zones-d-arrets
+  title: 'Référentiel des arrêts : Zones d''arrêts'
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/zones-d-arrets/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: f1259ef78a36b9df3c75699e936708fb11fbd727d4b50e0b0d510cc96cac27e5
+  access: inaccessible
+  file: data/raw/idfm_ods/zones-d-arrets.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 17971 enregistrements annoncés. Champs : zdaid,
+    zdaversion, zdacreated, zdachanged, zdaname, zdaxepsg2154, zdayepsg2154, zdcid, zdapostalregion, zdatown, zdatype.'
+- id: idfm_zones-de-correspondance
+  title: 'Référentiel des arrêts : Zones de correspondance'
+  url: https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/zones-de-correspondance/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 08ee14db52d90c5f475872f1ad64783d83ea0c5d3e12d25acfaaea0c445beed0
+  access: inaccessible
+  file: data/raw/idfm_ods/zones-de-correspondance.information.html
+  layer: reference
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 15553 enregistrements annoncés. Champs : zdcid,
+    zdcversion, zdccreated, zdcchanged, zdcname, zdcxepsg2154, zdcyepsg2154, zdctown, zdcpostalregion, zdctype.'
+- id: paris_plan-de-voirie-acces-pietons-metro-et-parkings
+  title: Plan de voirie - Accès piétons Métro et Parkings
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-acces-pietons-metro-et-parkings/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-10'
+  sha256: 4d371021b2ac0d55274b160de230a96b0ec58542c17337335b3194deb1d2a95a
+  access: inaccessible
+  file: data/raw/paris_ods/plan-de-voirie-acces-pietons-metro-et-parkings.information.html
+  layer: pedestrian
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plan-de-voirie-chaussees
+  title: Plan de voirie - Chaussées
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-chaussees/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-10'
+  sha256: 48d557df687f9479db94d98c643b3f9187deee6f7847e9b79860c3c8c12b7ed6
+  access: inaccessible
+  file: data/raw/paris_ods/plan-de-voirie-chaussees.information.html
+  layer: roads
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plan-de-voirie-emprises-ferroviaires
+  title: Plan de voirie - Emprises Ferroviaires
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-emprises-ferroviaires/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-10'
+  sha256: 694171be25e1fe4c049057ba026295b2300db8ec9a24c3e5de95fd319f0e53b3
+  access: inaccessible
+  file: data/raw/paris_ods/plan-de-voirie-emprises-ferroviaires.information.html
+  layer: roads
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plan-de-voirie-points-de-nivellement-etiquettes
+  title: Plan de voirie - Points de nivellement - Etiquettes
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-points-de-nivellement-etiquettes/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-11'
+  sha256: d228fccb72b8c41dd6e5bc2c642099d33fea1446cc79b29b9312132759ad2ef9
+  access: inaccessible
+  file: data/raw/paris_ods/plan-de-voirie-points-de-nivellement-etiquettes.information.html
+  layer: terrain
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plan-de-voirie-points-de-nivellement-reperes
+  title: Plan de voirie - Points de nivellement - Repères
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-points-de-nivellement-reperes/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 85e2258ee9ccfc2a62156bbec88d24be0282d0732118579327d330a8fad3ba23
+  access: inaccessible
+  file: data/raw/paris_ods/plan-de-voirie-points-de-nivellement-reperes.information.html
+  layer: terrain
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plan-de-voirie-rampes-de-souterrains
+  title: Plan de voirie - Rampes de souterrains
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-rampes-de-souterrains/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-10'
+  sha256: 92242ace231f5f7ef51b9bb3874658e802374141d1060a270b9dcbf8f5000f71
+  access: inaccessible
+  file: data/raw/paris_ods/plan-de-voirie-rampes-de-souterrains.information.html
+  layer: roads
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plan-de-voirie-repere-de-nivellement
+  title: Plan de voirie - Repère de nivellement
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-repere-de-nivellement/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-10'
+  sha256: 788b33e2e7a4946ec405a0794e554dad0fa1f815f1c840d34cd4638a81cf6ba1
+  access: inaccessible
+  file: data/raw/paris_ods/plan-de-voirie-repere-de-nivellement.information.html
+  layer: terrain
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plan-de-voirie-voies-deau
+  title: Plan de voirie - Voies d'eau
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-voies-deau/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-10'
+  sha256: 0952bdbda2fbe32d493562f03d0bed99d1faed542dc3c84536b739ac3ccd6b03
+  access: inaccessible
+  file: data/raw/paris_ods/plan-de-voirie-voies-deau.information.html
+  layer: roads
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plub_carriere
+  title: PLU bioclimatique - Secteurs de risque - Carrières
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plub_carriere/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2025-06-05'
+  sha256: 91c1d3f322ac8b14235e63456eb9574f9172537f8b981da9a001d0e82425a0cb
+  access: inaccessible
+  file: data/raw/paris_ods/plub_carriere.information.html
+  layer: quarries
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plub_gypse
+  title: PLU bioclimatique - Secteurs de risque - Gypse
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plub_gypse/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2025-06-05'
+  sha256: 78b4dbe024a7047619504d9056f78917d14170dcb9642fe48604aa404c0b248f
+  access: inaccessible
+  file: data/raw/paris_ods/plub_gypse.information.html
+  layer: quarries
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_plub_pprizone
+  title: PLU bioclimatique - Secteurs de risque - Inondations
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plub_pprizone/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2025-06-05'
+  sha256: b2227c13075a0a39cb2e36169f573703bdb9ccc51b075cd4b6bfe46a7d7c639d
+  access: inaccessible
+  file: data/raw/paris_ods/plub_pprizone.information.html
+  layer: risks
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_troncon_voie
+  title: Tronçons de Voies
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/troncon_voie/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-07'
+  sha256: 22c61ec65be3f1dd17aa90529d73644923d9578eae4ba24212bd8e7ed6365f67
+  access: inaccessible
+  file: data/raw/paris_ods/troncon_voie.information.html
+  layer: roads
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_voie
+  title: Filaire de voies
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-07'
+  sha256: acbaa6cda5fe17e92bf9cf339aef1b9e0da6e22a7f6e2f013be7dda373fadb11
+  access: inaccessible
+  file: data/raw/paris_ods/voie.information.html
+  layer: roads
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_zonage-pluvial
+  title: Zonage pluvial
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/zonage-pluvial/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-01'
+  sha256: bd13624ced47f6282f4566809328b4a159339bb30030b29a4c0a3429ca5e8573
+  access: inaccessible
+  file: data/raw/paris_ods/zonage-pluvial.information.html
+  layer: sewers
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: paris_zones-de-caves-inondees-1910
+  title: Zones des caves inondées - 1910
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/zones-de-caves-inondees-1910/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2017-02-17'
+  sha256: 54d774625a8878c7f355c8b79c3b200a4efdda444727038ee8a7a6899b44247a
+  access: inaccessible
+  file: data/raw/paris_ods/zones-de-caves-inondees-1910.information.html
+  layer: sewers
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données.'
+- id: sncf_accessibilite_gares
+  title: Accessibilité des gares
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/accessibilite_gares/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Data Commons Open Database License (ODbL)
+  republishable: yes
+  date: '2026-05-21'
+  sha256: 3c649a76f4bfc2d7bca2c42ee928f154cb1ae08e576be33b07de501b025f722c
+  access: inaccessible
+  file: data/raw/sncf_ods/accessibilite_gares.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 1 enregistrements annoncés. Champs : donnees,
+    format, download.'
+- id: sncf_caracteristique-des-voies-et-declivite
+  title: Caractéristique des voies et déclivité
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/caracteristique-des-voies-et-declivite/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2020-05-26'
+  sha256: b052b9991aa72ed0a17334ef38401a40528f9d9afac7bba0d6dc9214a175b363
+  access: inaccessible
+  file: data/raw/sncf_ods/caracteristique-des-voies-et-declivite.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 7889 enregistrements annoncés. Champs : code_ligne,
+    lib_ligne, nom_voie, code_voie, type, valeur, rg_troncon, pkd, pkf, idgaia, x_d_l93, y_d_l93, x_f_l93, y_f_l93, x_d_wgs84, y_d_wgs84, x_f_wgs84,
+    y_f_wgs84, c_geo_d, c_geo_f, ligne_libelle.'
+- id: sncf_equipements-accessibilite-en-gare
+  title: Equipements d’accessibilité en gare
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/equipements-accessibilite-en-gare/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Data Commons Open Database License (ODbL)
+  republishable: yes
+  date: '2026-08-12'
+  sha256: ef7e678b078c0b3d064a87dc3bf1457740703fd26df5f973b185d3f935a8d771
+  access: inaccessible
+  file: data/raw/sncf_ods/equipements-accessibilite-en-gare.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 1717 enregistrements annoncés. Champs : uic, nom_de_la_gare,
+    adresse, codepostal, ville, accessibilite.'
+- id: sncf_etat-fonctionnement-elevatique-gare
+  title: Etat de fonctionnement des équipements d'élévatique en gare
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/etat-fonctionnement-elevatique-gare/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Data Commons Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: ea175a392c5a202e0d4d7219f3735a894295647b668bb5bfccd5c7e2db556de0
+  access: inaccessible
+  file: data/raw/sncf_ods/etat-fonctionnement-elevatique-gare.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 2580 enregistrements annoncés. Champs : gareid,
+    id, libelle, localisationdescriptive, etat_de_fonctionnement.'
+- id: sncf_fichier-de-formes-des-voies-du-reseau-ferre-national
+  title: Fichier de formes des voies du Réseau Ferré National
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/fichier-de-formes-des-voies-du-reseau-ferre-national/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2020-09-29'
+  sha256: 699d1227ae37cd7d339f24499d8a833d21e0b1ea8edb483f83851063c6b11590
+  access: inaccessible
+  file: data/raw/sncf_ods/fichier-de-formes-des-voies-du-reseau-ferre-national.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 9956 enregistrements annoncés. Champs : geo_point_2d,
+    geo_shape, code_ligne, idgaia, rg_troncon, ligne, nom_voie, code_voie, pk_debut_r, pk_fin_r, type_voie, x_d_l93, y_d_l93, x_f_l93, y_f_l93,
+    x_d_wgs84, y_d_wgs84, x_f_wgs84, y_f_wgs84.'
+- id: sncf_formes-des-lignes-du-rfn
+  title: Fichier de formes des lignes du Réseau Ferré National
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/formes-des-lignes-du-rfn/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2022-03-24'
+  sha256: e43cf0b23a635b47aba0755430c80daf83211357148316d9475af8d38da56181
+  access: inaccessible
+  file: data/raw/sncf_ods/formes-des-lignes-du-rfn.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 1638 enregistrements annoncés. Champs : geo_point_2d,
+    geo_shape, code_ligne, libelle, mnemo, mnemo_type, pk_debut_r, pk_fin_r, rg_troncon.'
+- id: sncf_gares-de-voyageurs
+  title: Gares de voyageurs
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/gares-de-voyageurs/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Data Commons Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 88d8de74f105540a881c1cc9afc61b0d9d21fa4990026af10e409f3ab7e98e4f
+  access: inaccessible
+  file: data/raw/sncf_ods/gares-de-voyageurs.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 2792 enregistrements annoncés. Champs : nom, libellecourt,
+    segment_drg, position_geographique, codeinsee, codes_uic, id.'
+- id: sncf_lignes-par-type
+  title: Lignes par type
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/lignes-par-type/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2020-05-26'
+  sha256: 2c77a09a0d524a7032a61087491c52adc35091feac4dad24a317aa383193f801
+  access: inaccessible
+  file: data/raw/sncf_ods/lignes-par-type.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 3010 enregistrements annoncés. Champs : type_ligne,
+    idgaia, code_ligne, lib_ligne, rg_troncon, pkd, pkf, x_d_l93, y_d_l93, x_f_l93, y_f_l93, x_d_wgs84, y_d_wgs84, x_f_wgs84, y_f_wgs84, c_geo_d,
+    c_geo_f, geo_point_2d, geo_shape.'
+- id: sncf_liste-des-gares
+  title: Liste des gares
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/liste-des-gares/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2022-03-24'
+  sha256: 116db42ab091940b55bd6e681a22fe361e4be0bb9c38d4247e80e442cdbedd4a
+  access: inaccessible
+  file: data/raw/sncf_ods/liste-des-gares.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 6469 enregistrements annoncés. Champs : code_uic,
+    libelle, fret, voyageurs, code_ligne, rg_troncon, pk, commune, departemen, idreseau, idgaia, x_l93, y_l93, x_wgs84, y_wgs84, c_geo, geo_point_2d,
+    geo_shape.'
+- id: sncf_particularite-dexploitation-des-voies
+  title: Particularité d'exploitation des voies
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/particularite-dexploitation-des-voies/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2020-05-26'
+  sha256: c520e8b034ed671c3bb3a0a6897294caa81a024fb52a988a2815d4fd8f997ca1
+  access: inaccessible
+  file: data/raw/sncf_ods/particularite-dexploitation-des-voies.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 2573 enregistrements annoncés. Champs : nom_voie,
+    code_voie, code_ligne, pexp, rg_troncon, pkd, pkf, idgaia, idreseau, x_d_l93, y_d_l93, x_f_l93, y_f_l93, x_d_wgs84, y_d_wgs84, x_f_wgs84,
+    y_f_wgs84, c_geo_d, c_geo_f, geo_point_2d, geo_shape.'
+- id: sncf_vitesse-maximale-nominale-sur-ligne
+  title: Vitesse maximale nominale sur ligne
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/vitesse-maximale-nominale-sur-ligne/exports/geojson
+  format: GeoJSON/CSV/Parquet (export Opendatasoft)
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2022-03-24'
+  sha256: 94217091e2d97adb099b0f7707d0c05829d7644963d784d4575d41396f3fda04
+  access: inaccessible
+  file: data/raw/sncf_ods/vitesse-maximale-nominale-sur-ligne.information.html
+  layer: rer
+  note: 'robots.txt du portail : « User-agent: * / Disallow: /api/ » et « Disallow: /explore/dataset/*/download » ; export non téléchargé. Métadonnées
+    lues dans la page HTML autorisée ; sha256 et fichier désignent cette page, pas les données. 2373 enregistrements annoncés. Champs : code_ligne,
+    v_max, rg_troncon, pkd, pkf, idgaia, x_d_l93, y_d_l93, x_f_l93, y_f_l93, x_d_wgs84, y_d_wgs84, x_f_wgs84, y_f_wgs84, c_geo_d, c_geo_f, geo_point_2d,
+    geo_shape.'
+- id: apur_station_transport
+  title: 'Apur : stations de transport en commun (schématique)'
+  url: https://carto2.apur.org/apur/rest/services/OPENDATA/STATION_TRANSPORT/MapServer/0
+  format: GeoJSON paginé
+  license: ODbL 1.0 (Apur)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 95df038c20ce07d21c6d11c4eddb8baa43c2353044964b6fbd946586fb8ec0c0
+  access: ok
+  file: data/raw/apur/STATION_TRANSPORT.*.geojson
+  layer: metro
+  note: '1131 points station×mode (MET 319, RER 238, TRA 201, TRM 253…). Aucune altitude. 2 page(s) brutes ; sha256 = empreinte du manifeste des
+    pages (chaque page a son .sha256). Table : data/interim/apur/stations.parquet.'
+- id: apur_ligne_transport
+  title: 'Apur : lignes de transport en commun (schématique)'
+  url: https://carto2.apur.org/apur/rest/services/OPENDATA/LIGNE_TRANSPORT/MapServer/0
+  format: GeoJSON paginé
+  license: ODbL 1.0 (Apur)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 21228f162469927ca5063b1364c954ae5e2e860711eb7399e4139f0fa18c6905
+  access: ok
+  file: data/raw/apur/LIGNE_TRANSPORT.*.geojson
+  layer: metro
+  note: '606 tronçons, année de mise en service (n_annee). Aucune altitude. 1 page(s) brutes ; sha256 = empreinte du manifeste des pages (chaque
+    page a son .sha256). Table : data/interim/apur/lines.parquet.'
+- id: apur_voie_ferree
+  title: 'Apur : axes des voies ferrées (surface, 2013)'
+  url: https://carto2.apur.org/apur/rest/services/OPENDATA/VOIE_FERREE/MapServer/0
+  format: GeoJSON paginé
+  license: ODbL 1.0 (Apur)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: dd015007b6ee5e3564e801d8fed499ef5630043a6085762b07c5cb1c6615a7d7
+  access: ok
+  file: data/raw/apur/VOIE_FERREE.*.geojson
+  layer: rer
+  note: '34 934 axes de voies à l''air libre ou couvertes (b_visi), domaine SNCF/RATP ; rien en tunnel profond. Filtré sur l''emprise. 18 page(s)
+    brutes ; sha256 = empreinte du manifeste des pages (chaque page a son .sha256). Table : data/interim/apur/railway_tracks.parquet.'
+- id: apur_troncon_voie_paris
+  title: 'Apur : tronçons de voie de Paris (filaire des rues)'
+  url: https://carto2.apur.org/apur/rest/services/OPENDATA/TRONCON_VOIE_PARIS/MapServer/0
+  format: GeoJSON paginé
+  license: ODbL 1.0 (Apur)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 2b0a5cfa1c21e6ae06cda023028b1e4e615e3621627e56e7174ff2ac13a163e3
+  access: ok
+  file: data/raw/apur/TRONCON_VOIE_PARIS.*.geojson
+  layer: roads
+  note: '25 013 tronçons, Paris intra-muros ; c_niveau (0, -1, 1), largeurs de trottoir. 13 page(s) brutes ; sha256 = empreinte du manifeste des
+    pages (chaque page a son .sha256). Table : data/interim/roads/spans.parquet.'
+- id: apur_type_reseau_eau
+  title: 'Apur : type de réseau d''assainissement dominant par commune'
+  url: https://carto2.apur.org/apur/rest/services/OPENDATA/TYPE_RESEAU_EAU/MapServer/0
+  format: GeoJSON paginé
+  license: ODbL 1.0 (Apur)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 9884604d695f8dd450c3b30fb7cb52fec3dfc1bc082a2273c14d498664e31df6
+  access: ok
+  file: data/raw/apur/TYPE_RESEAU_EAU.*.geojson
+  layer: sewers
+  note: '145 polygones communaux (unitaire / séparatif). Pas de tracé d''égout. 1 page(s) brutes ; sha256 = empreinte du manifeste des pages (chaque
+    page a son .sha256). Table : data/interim/apur/type_network_water.parquet.'
+- id: apur_ponctuel_infra_transports
+  title: 'Apur : équipements ponctuels d''infrastructure de transport'
+  url: https://carto2.apur.org/apur/rest/services/OPENDATA/EQUIPEMENT_PONCTUEL/MapServer/11
+  format: GeoJSON paginé
+  license: ODbL 1.0 (Apur)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 0d595d86cd6b25f5cf379fc0312dc3a4429790a82d33edd714cef5ce20a0e5b1
+  access: ok
+  file: data/raw/apur/PONCTUEL_INFRA_TRANSPORTS.*.geojson
+  layer: reference
+  note: '321 points (gares, dépôts, parkings relais…). Filtré sur l''emprise. 1 page(s) brutes ; sha256 = empreinte du manifeste des pages (chaque
+    page a son .sha256). Table : data/interim/apur/infra_transports.parquet.'
+- id: gpu_plu_paris_prescription_surf_carri
+  title: 'GPU, PLU de Paris : zones d''anciennes carrières souterraines'
+  url: https://data.geopf.fr/wfs/ows?TYPENAMES=wfs_du:prescription_surf&CQL_FILTER=partition='DU_75056' AND libelle ILIKE '%carri%'
+  format: GeoJSON paginé
+  license: 'Licence Ouverte (IGN, fiche du service API Carto GPU sur data.gouv.fr, lue le 2026-12-12 : « Les données servies par l''API urbanisme sont en licence ouverte ») ; mention de la source requise ; le même jeu est en ODbL sur opendata.paris.fr (plub_carriere)'
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 12190c212d6437ef3b913e8cd35dd2b47bfa3ae8d04a35eb31ad8b034521bb0f
+  access: ok
+  file: data/raw/gpu_plu_paris/prescription_surf_carri.*.geojson
+  layer: quarries
+  note: '23 multipolygones, 30,2 km² (28,7 % de Paris). PLU 75056_PLU_20260616. Emprises 2D, aucune cote. 1 page(s) brutes ; sha256 = empreinte
+    du manifeste des pages (chaque page a son .sha256). Table : data/interim/quarries/zones.parquet.'
+- id: gpu_plu_paris_prescription_surf_gypse
+  title: 'GPU, PLU de Paris : zones de poches de gypse antéludien'
+  url: https://data.geopf.fr/wfs/ows?TYPENAMES=wfs_du:prescription_surf&CQL_FILTER=partition='DU_75056' AND libelle ILIKE '%gypse%'
+  format: GeoJSON paginé
+  license: 'Licence Ouverte (IGN, fiche du service API Carto GPU sur data.gouv.fr, lue le 2026-12-12 : « Les données servies par l''API urbanisme sont en licence ouverte ») ; mention de la source requise ; le même jeu est en ODbL sur opendata.paris.fr (plub_gypse)'
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 1070af62eba21785267aa126b240332ed913a96f250cb51d3fb192969bcd3945
+  access: ok
+  file: data/raw/gpu_plu_paris/prescription_surf_gypse.*.geojson
+  layer: quarries
+  note: '11 multipolygones, 21,0 km² (19,9 % de Paris). Emprises 2D, aucune cote. 1 page(s) brutes ; sha256 = empreinte du manifeste des pages
+    (chaque page a son .sha256). Table : data/interim/quarries/zones.parquet.'
+- id: ign_bdtopo_troncon_de_voie_ferree
+  title: 'IGN BD TOPO v3 (2026-09-15) : tronçons de voie ferrée sur l''emprise'
+  url: https://data.geopf.fr/wfs/ows?TYPENAMES=BDTOPO_V3:troncon_de_voie_ferree&BBOX=48.74,2.17,48.96,2.57
+  format: GeoJSON paginé
+  license: Licence Ouverte Etalab 2.0 (IGN)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 631585fc93f6239297bc3e55795781ef4439d146d8a9ff064294ecf0e43eb6f0
+  access: ok
+  file: data/raw/ign_bdtopo/troncon_de_voie_ferree.*.geojson
+  layer: rer
+  note: 'Source nouvelle (hors liste). 6076 tronçons ; champ position_par_rapport_au_sol (-4 à 2) ; Z présent mais = -1000 (inconnu) sur 2075
+    sommets souterrains. Pas de métro souterrain. 2 page(s) brutes ; sha256 = empreinte du manifeste des pages (chaque page a son .sha256). Table
+    : data/interim/ign/railway_tracks.parquet.'
+- id: wikidata_qlever
+  title: 'Wikidata via QLever : stations métro de Paris et gares RER (12 requêtes SPARQL)'
+  url: https://qlever.dev/api/wikidata
+  format: SPARQL results JSON
+  license: CC0 1.0 (Wikidata)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 63f62f4844682a464a5926bc9556769ce5c0bdc0e439f4b4ea645788b0bcd092
+  access: ok
+  file: data/raw/wikidata_qlever/*.json
+  layer: metro
+  note: 'Miroir public indépendant (dumps Wikidata du 2026-11-23, mis à jour en continu) utilisé parce que query.wikidata.org/sparql est interdit
+    aux robots. sha256 = empreinte du manifeste. Table : data/interim/wikidata/stations.parquet (636 lignes, 631 stations).'
+- id: wikidata_entites
+  title: 'Wikidata officiel : entité complète de chaque station (Special:EntityData)'
+  url: https://www.wikidata.org/wiki/Special:EntityData/<QID>.json
+  format: JSON (une entité par fichier)
+  license: CC0 1.0 (Wikidata)
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 0c844f9970cc927180c8e79eadf8070d6bb1234f21a4a80d29a3bf794a56b2c7
+  access: ok
+  file: data/raw/wikidata_entites/Q*.json
+  layer: metro
+  note: '636 entités ; chemin explicitement autorisé par robots.txt (« Allow: /wiki/Special:EntityData/*. »). Déclarations, qualificatifs et références
+    complets. sha256 = empreinte du manifeste. Contrôle : data/interim/wikidata/check_entities.csv.'
+- id: wikidata_sparql_officiel
+  title: Wikidata Query Service (point SPARQL officiel)
+  url: https://query.wikidata.org/sparql
+  format: SPARQL
+  license: CC0 1.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: null
+  access: inaccessible
+  file: null
+  layer: metro
+  note: 'robots.txt : « User-agent: * / Disallow: /sparql ». Non interrogé.'
+- id: idfm_gtfs
+  title: 'IDFM : offre théorique GTFS (stops, pathways, shapes, accès StopPlaceEntrance)'
+  url: https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip
+  format: GTFS zip (171 Mo)
+  license: Licence Mobilité
+  republishable: yes
+  date: '2026-12-11'
+  sha256: null
+  access: inaccessible
+  file: null
+  layer: reference
+  note: 'Hôte eu.ftp.opendatasoft.com : robots.txt « Disallow: / ». Une copie archivée existe sur le point d''accès national (transport.data.gouv.fr,
+    ressource 80921, fichiers pathways.txt, shapes.txt, stops.txt, object_codes_extension.txt) ; son téléchargement a été refusé par le système
+    de permissions de la session (considéré comme un contournement). À trancher par l''utilisateur.'
+- id: datagouv_cheminement_assainissement
+  title: Cheminement d'assainissement (Ville de Paris, 2013-2014)
+  url: https://www.data.gouv.fr/fr/datasets/cheminement-d-assainissement-prs/
+  format: CSV/JSON/XLS/SHP (annoncés)
+  license: ODbL (fiche prs) ; non spécifiée (fiche ods)
+  republishable: yes
+  date: '2014-07-11'
+  sha256: 3541084bc78b2509deb7a8b3750306868c5c1566714863b072b94b2d03f9a42e
+  access: inaccessible
+  file: data/raw/datagouv_assainissement/*.json
+  layer: sewers
+  note: 'Trois fiches orphelines sur data.gouv.fr (métadonnées seules, conservées). Les ressources pointent vers opendata.paris.fr/explore/dataset/cheminement_d_assainissement/download
+    (interdit par robots.txt) et le jeu n''existe plus à la source : page HTML 404, absent du sitemap, liens marqués indisponibles (404) par data.gouv.fr.
+    Inexploitable. sha256 = empreinte du manifeste des 3 fiches JSON.'
+- id: clh_8e95
+  title: Présentation des architectes, 18/01/2011
+  url: https://cdn.paris.fr/paris/2020/02/26/8e9522769196a2c12ef62cbaa29b7826.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF)
+  republishable: non
+  date: '2026-12-11'
+  sha256: cb32742f40e8fca1bcab402867875a96bcd70432b6a77df396f855007d819b60
+  access: ok
+  file: data/raw/docs_clh/8e9522769196a2c12ef62cbaa29b7826.pdf
+  layer: documents
+  note: '24 page(s), texte extractible : oui (5240 caractères, 21 pages avec texte, 118 images). Titre PDF : Evaluation de l’impact opérationnel
+    à partir de l’expérience d’un ERP ; créé 20110121.'
+- id: clh_3e0e
+  title: Microsoft PowerPoint - CHL_2009-09-07_GTT Transport VDEF.ppt
+  url: https://cdn.paris.fr/paris/2020/02/26/3e0e05fff58b2977137885f58dcc2f9d.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF)
+  republishable: non
+  date: '2026-12-11'
+  sha256: d176b8627a11af6b1b52e7a115438a2a04eedf15aa3dfd7271e3b1b236cc1b40
+  access: ok
+  file: data/raw/docs_clh/3e0e05fff58b2977137885f58dcc2f9d.pdf
+  layer: documents
+  note: '38 page(s), texte extractible : oui (9452 caractères, 36 pages avec texte, 1071 images). Titre PDF : Microsoft PowerPoint - CHL_2009-09-07_GTT
+    Transport VDEF.ppt ; créé 20090930.'
+- id: clh_276c
+  title: Document Châtelet-Les Halles
+  url: https://cdn.paris.fr/paris/2020/02/26/276c81f06538fe44a6b4a3cb2e0dad75.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF)
+  republishable: non
+  date: '2026-12-11'
+  sha256: 1906c7f1af1e621a9940403087b42b043a5c873aba739b91ccf776bf9c90ca5d
+  access: ok
+  file: data/raw/docs_clh/276c81f06538fe44a6b4a3cb2e0dad75.pdf
+  layer: documents
+  note: '2 page(s), texte extractible : oui (15951 caractères, 2 pages avec texte, 38 images). Titre PDF : — ; créé 20091209.'
+- id: clh_38cb
+  title: Rapport d'enquête publique 2010
+  url: https://cdn.paris.fr/paris/2020/02/26/38cb9e38b3cd0e0f6e540b5a3b548474.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF)
+  republishable: non
+  date: '2026-12-11'
+  sha256: de4668be2c5c65958dbb725dca3bb71f67f3528d6531a22b4e12c2b1d5a933d1
+  access: ok
+  file: data/raw/docs_clh/38cb9e38b3cd0e0f6e540b5a3b548474.pdf
+  layer: documents
+  note: '117 page(s), texte extractible : oui (312260 caractères, 114 pages avec texte, 13 images). Titre PDF : Microsoft Word - rapport pole
+    RER Chatelet les Halles vff.doc ; créé 20100720.'
+- id: clh_b00e
+  title: Conclusions de l'enquête publique
+  url: https://cdn.paris.fr/paris/2020/02/26/b00e6026168c414fa2d943f90143e906.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF)
+  republishable: non
+  date: '2026-12-11'
+  sha256: 9b1200e371f4f722825c6d4ebd571802b39eddcd2775bbe941315a2e47f05d86
+  access: ok
+  file: data/raw/docs_clh/b00e6026168c414fa2d943f90143e906.pdf
+  layer: documents
+  note: '27 page(s), texte extractible : oui (66123 caractères, 24 pages avec texte, 4 images). Titre PDF : Microsoft Word - conclusions et avis
+    pôle RER Châtelet les Halles vff.doc ; créé 20100720.'
+- id: clh_aut
+  title: Panneaux de concertation 2007
+  url: https://www.aut-idf.org/IMG/pdf/Les_Halles_Panneaux_concertation.pdf
+  format: PDF
+  license: Non précisée (document public Ville de Paris / STIF)
+  republishable: non
+  date: '2026-12-11'
+  sha256: 908e9272bb6099e89e3133704c3c9ac731cebb2e7852c6fd5af9cd82cd575051
+  access: ok
+  file: data/raw/docs_clh/Les_Halles_Panneaux_concertation.pdf
+  layer: documents
+  note: '5 page(s), texte extractible : oui (12798 caractères, 5 pages avec texte, 614 images). Titre PDF : 2007-01-22-panneaux-concertation-STIF-v2-2.indd
+    ; créé 20070213.'
+- id: cartometro_paris
+  title: CartoMetroParis v4.15 (plan de voies détaillé)
+  url: https://cartometro.com/documents/CartoMetroParis.v4.15.pdf
+  format: PDF vectoriel (1 page, 4238×3328 pt)
+  license: Tous droits réservés (F. Jarrier) ; consultation personnelle libre, diffusion interdite sans autorisation
+  republishable: non
+  date: '2026-12-11'
+  sha256: 695d682bf40cb936163511951bd985f662fd2d4efa31ec626a441718961c1edb
+  access: ok
+  file: data/private/cartometro/CartoMetroParis.v4.15.pdf
+  layer: metro
+  note: 'robots.txt : « Allow: / ». Version courante v4.15 (PDF daté du 2026-12-03), la v4.14 n''est plus en ligne. Usage : lecture privée de
+    topologie uniquement ; ne copier aucun tracé ; tout dérivé est non republiable. 1 page(s), texte extractible : oui (22894 caractères, 1 pages
+    avec texte, 0 images).'
+- id: atlas_igc_index
+  title: Index des 458 planches de l'Atlas IGC (catacombes-carte.vercel.app)
+  url: https://catacombes-carte.vercel.app/data.js
+  format: 'JavaScript (tableau JSON : n, année, emprise, URL)'
+  license: Inconnue (dépôt GitHub Rayandri/catacombes-atlas, licence non vérifiée)
+  republishable: non
+  date: '2026-12-11'
+  sha256: 21e52d59cbd19d7e27f5c9966ed92e9ae0b1f23bb4069cb37f2ef846491dbeb2
+  access: ok
+  file: data/private/atlas_igc_index/data.js
+  layer: quarries
+  note: 'robots.txt : « Allow: / ». 458 planches au 1/1000 (années 1955-2023), emprise WGS84 de chaque planche, 58 planches « Grand Réseau Sud
+    ». Simple index : les PDF restent sur capgeo.sig.paris.fr.'
+- id: atlas_igc_planches
+  title: Atlas des anciennes carrières (IGC), 458 planches PDF au 1/1000
+  url: https://capgeo.sig.paris.fr/PdfEtImages/AtlasAnciennesCarrieres/<n>/<n>_<année>.pdf
+  format: PDF raster/vecteur par planche
+  license: Ville de Paris / IGC ; mention « Reproduction interdite » sur les planches
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: blocked
+  file: null
+  layer: quarries
+  note: 'Aucun téléchargement. robots.txt de capgeo.sig.paris.fr répond HTTP 500 (3 essais le 2026-12-12) : hôte considéré fermé aux robots (RFC
+    9309). Diagnostic : erreur serveur sur /robots.txt, pas une interdiction explicite ; à réessayer. Les planches portent des cotes (hauteur
+    de ciel, niveaux sous le sol).'
+- id: albertguillaumes_stations
+  title: Stations and transfers (axonométries de stations, A. Guillaumes)
+  url: http://stations.albertguillaumes.cat/
+  format: PNG (axonométries, pas à l'échelle), quelques glTF, index js/dades.js
+  license: Aucune licence affichée (© Albert Guillaumes Marcer, 2022)
+  republishable: non
+  date: '2026-12-12'
+  sha256: null
+  access: partial
+  file: null
+  layer: pedestrian
+  note: Lecture seule, rien n'est conservé. 336 stations parisiennes indexées, dont « Châtelet / Châtelet - Les Halles / Les Halles » (paris/chatelet_les_halles.png).
+    HTTPS invalide sur le sous-domaine (certificat pour www seulement) ; accessible en HTTP ou via https://www.albertguillaumes.cat/estacions.
+    Pas de robots.txt (404).
+- id: brgm_siges_tertiaire
+  title: 'BRGM : modèle géologique 3D du Tertiaire du Bassin parisien (SIGES Seine-Normandie)'
+  url: https://www.siges.fr/fr/mon-territoire/seine-normandie/modele-tridimensionnel-du-tertiaire-du-bassin-parisien-log-geo
+  format: Grille 250 m, 16 unités ; consultation cartographique (mapid=287) et outil « log géo-hydrogéologique »
+  license: Non précisée sur la page (mentions légales BRGM)
+  republishable: non
+  date: '2018'
+  sha256: null
+  access: partial
+  file: null
+  layer: geology
+  note: 'sigessn.brgm.fr redirige vers www.siges.fr (robots.txt n''interdit que /node/add/ et /search/). Page lue ; modèle version 2010, mise
+    à jour de la page 2018. Aucun lien de téléchargement direct de la grille : consultation en ligne seulement, maille par maille. Optionnel en
+    V0.'

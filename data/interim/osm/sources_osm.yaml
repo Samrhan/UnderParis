@@ -1,0 +1,99 @@
+- id: osm_pilote_objets
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/pilote_objets.overpassql
+  file: data/raw/osm/pilote_objets.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: true
+  date: '2026-12-11T23:34:56.751677+00:00'
+  state_osm: '2026-12-11T23:33:36Z'
+  sha256: 5665a20c165d492fa5fa695939e6d343b588baf7a433af3bfd364412047c900b
+  access_state: ok
+- id: osm_reseau_eau
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/reseau_eau.overpassql
+  file: data/raw/osm/reseau_eau.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: true
+  date: '2026-12-11T23:34:12.421689+00:00'
+  state_osm: '2026-12-11T23:32:33Z'
+  sha256: 6128c0b54575725c482d4569dd76c43b9129314de0496cb650865d672c9c9dc7
+  access_state: ok
+- id: osm_reseau_metro_voies
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/reseau_metro_voies.overpassql
+  file: data/raw/osm/reseau_metro_voies.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: true
+  date: '2026-12-11T23:27:48.241886+00:00'
+  state_osm: '2026-12-11T23:26:20Z'
+  sha256: 78514807c62ba65bc8ecf7812f886bbda20c67bafd2d96d2e79271394d7e04b2
+  access_state: ok
+- id: osm_reseau_quais
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/reseau_quais.overpassql
+  file: data/raw/osm/reseau_quais.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: true
+  date: '2026-12-11T23:32:55.893298+00:00'
+  state_osm: '2026-12-11T23:31:26Z'
+  sha256: c48ced15fc0db7629514bdaf14d43377b0963343bcac22106e410ea1ae0e22e7
+  access_state: ok
+- id: osm_reseau_rail_connexe
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/reseau_rail_connexe.overpassql
+  file: data/raw/osm/reseau_rail_connexe.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: true
+  date: '2026-12-11T23:29:58.302018+00:00'
+  state_osm: '2026-12-11T23:28:21Z'
+  sha256: cc2f92016e5b5d76543861261cabe62797ddbc034cb090880b802f0cb910ac05
+  access_state: ok
+- id: osm_reseau_relations
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/reseau_relations.overpassql
+  file: data/raw/osm/reseau_relations.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: true
+  date: '2026-12-11T23:26:57.017572+00:00'
+  state_osm: '2026-12-11T23:25:21Z'
+  sha256: 32255be3a6c435d7c43a6ccfde124d16aa7b83b68ef3b355e77362aa58924295
+  access_state: ok
+- id: osm_reseau_rer_voies
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/reseau_rer_voies.overpassql
+  file: data/raw/osm/reseau_rer_voies.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: true
+  date: '2026-12-11T23:29:15.597849+00:00'
+  state_osm: '2026-12-11T23:28:21Z'
+  sha256: 6d486fc5fa0c38fcad57225761b0bc2674d9abeabe6a2ed15f6397dd4e24b993
+  access_state: ok
+- id: osm_reseau_stations
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/reseau_stations.overpassql
+  file: data/raw/osm/reseau_stations.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: true
+  date: '2026-12-11T23:31:36.871445+00:00'
+  state_osm: '2026-12-11T23:30:23Z'
+  sha256: 9c2397a484c8c93c31a014975cd8420b8f4614436100bf727069d15d3671e8d7
+  access_state: ok
+- id: osm_reseau_stations_emprises
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/reseau_stations_emprises.overpassql
+  file: data/raw/osm/reseau_stations_emprises.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: true
+  date: '2026-12-11T23:37:04.275943+00:00'
+  state_osm: '2026-12-11T23:35:35Z'
+  sha256: 189a9035c4aa85be0d9e9c4020a540d484a32829d244a34099ce831ff5bf267f
+  access_state: ok

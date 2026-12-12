@@ -1,0 +1,28 @@
+{
+ "portal": "paris",
+ "dataset": "zones-de-caves-inondees-1910",
+ "title": "Zones des caves inondées - 1910",
+ "license": "http://opendatacommons.org/licenses/odbl/",
+ "modified": "2017-02-17T16:48:19+00:00",
+ "data_processed": null,
+ "num_records": null,
+ "publisher": "Direction de la Prévention et de la Protection - Ville de Paris",
+ "themes": null,
+ "keywords": [
+  "caves",
+  "crues",
+  "inondation",
+  "eau",
+  "DPSP",
+  "Urbanisme et Logements",
+  "Données"
+ ],
+ "territory": "Île-de-France",
+ "geometries": null,
+ "fields": [],
+ "attached_parts": [],
+ "description": "Secteurs de caves inondées, dans l'hypothèse d'une crue type 1910. Les enregistrements de la colonne CDEP égales à 0 correspondent à des zones situées au-delà des territoires de Paris et des 3 départements de la petite couronne.",
+ "url_page": "https://opendata.paris.fr/explore/dataset/zones-de-caves-inondees-1910/information/",
+ "url_export_forbidden_by_robots": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/zones-de-caves-inondees-1910/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

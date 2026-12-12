@@ -1,0 +1,214 @@
+[
+ {
+  "id": "m01_m04_a001",
+  "verdict": "indecidable",
+  "rationale": "Citation exacte (WP FR Cité), mais la phrase « 25 mètres sous le niveau du sol » renvoie à la réf. [1] Hasquenoph (louvrepourtous.fr), le même article qui cite G. Cain « passera ici à 25 mètres sous terre » : valeur littéraire reprise comme profondeur de quai. Contredite par trois sources techniques ou indépendantes (19 m quais, rail 16,05, 19,83 m). Probablement un autre objet ou une approximation : ne pas retenir comme ancrage de quai."
+ },
+ {
+  "id": "m01_m04_a002",
+  "verdict": "disagreement",
+  "rationale": "doublon de m01_m04_a001 (même source : article Hasquenoph, citation de G. Cain, texte littéraire au futur, antérieur à l'ouverture)."
+ },
+ {
+  "id": "m01_m04_a003",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (WP DE). Objet non dit : « inconnu » correct. Valeur indépendante de WP FR (FR donne 25 m)."
+ },
+ {
+  "id": "m01_m04_a004",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (WP IT). 20 m ne reprend ni WP FR (25 m) ni WP EN (aucune valeur) : pas de doublon décelable dans le lot. Objet « inconnu » correct."
+ },
+ {
+  "id": "m01_m04_a005",
+  "verdict": "disagreement",
+  "rationale": "borne (« a más de 20 metros »)."
+ },
+ {
+  "id": "m01_m04_a006",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Génie civil t. 48 p. 69) : « Les quais de la station de la Cité seront situés à environ 19 mètres au-dessous de la chaussée ». Valeur de projet (déc. 1905) ; station construite par caissons selon ce projet (ouverte en 1910), cohérente avec le rail à 16,05."
+ },
+ {
+  "id": "m01_m04_a007",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Mémoires ICF 1905 p. 912) : « La voie est en palier sous le grand bras de la Seine et l'île de la Cité, le rail étant à la cote (16,05) ». Le palier couvre la station. Projet confirmé exécuté au moins pour le grand bras (Biette 1906 p. 53 : premier caisson à son niveau définitif, rail à 11,15 m sous 27,20)."
+ },
+ {
+  "id": "m01_m04_a008",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (WP DE). Objet « inconnu » correct. WP FR Saint-Michel ne donne aucune profondeur : source non traduite du lot."
+ },
+ {
+  "id": "m01_m04_a009",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'image agrandie (Génie civil t. 48 p. 69) : « 15m 50 » ; le 5 a la barre plate, le 3 de « 13 mètres » de la même page est arrondi : la lecture 30 de l'OCR est fausse. Valeur de projet. Doute de cohérence (pas de lecture) : avec le rail à 19,17 il faudrait une chaussée vers 35,7 alors que le modèle donne 34,2."
+ },
+ {
+  "id": "m01_m04_a010",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Mémoires ICF 1905 p. 912) : « l'on arrive en palier à la station de la place Saint-Michel où le rail est à la cote (19,17) ». Projet de 1905, station construite selon ce plan."
+ },
+ {
+  "id": "m01_m04_a011",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (dossier de presse RATP 2022, p. 5) : « 20 mètres de profondeur de quai ». Source indépendante de l'AFTES."
+ },
+ {
+  "id": "m01_m04_a012",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (AFTES 2022, diapositive 25, station « Verdun Sud » = Barbara, puits avenue de Stalingrad). Désaccord réel avec la RATP (20 m) : on garde les deux ; aucune des deux ne se désigne comme un autre objet (toutes deux disent « quai »)."
+ },
+ {
+  "id": "m01_m04_a013",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (WP FR), réf. Le Parisien 24/12/2021, indépendante de l'AFTES et de la RATP. « Creusée à » : l'objet peut être le fond de fouille ; « inconnu » correct."
+ },
+ {
+  "id": "m01_m04_a014",
+  "verdict": "disagreement",
+  "rationale": "doublon de m01_m04_a013 (WP NL, même valeur et même formule que WP FR, sans référence propre)."
+ },
+ {
+  "id": "m01_m04_a015",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (dossier de presse RATP 2022, p. 5) : « 8 mètres de profondeur de quai »."
+ },
+ {
+  "id": "m01_m04_a016",
+  "verdict": "agreement",
+  "rationale": "Citation exacte (WP FR), réf. Le Parisien 24/12/2021 (source distincte du dossier RATP). Objet « inconnu » correct."
+ },
+ {
+  "id": "m01_m04_a017",
+  "verdict": "agreement",
+  "rationale": "Fourchette rattachée nommément par la source aux trois stations (« les quais des stations Pelleport, Saint-Fargeau et Porte des Lilas sont situés entre 19 et 25 mètres sous la surface »). Le milieu 22 n'est pas une mesure : sigma = demi-largeur.",
+  "correction": {
+   "sigma": 3.0
+  }
+ },
+ {
+  "id": "m01_m04_a018",
+  "verdict": "agreement",
+  "rationale": "Fourchette rattachée nommément par la source aux trois stations (« les quais des stations Pelleport, Saint-Fargeau et Porte des Lilas sont situés entre 19 et 25 mètres sous la surface »). Le milieu 22 n'est pas une mesure : sigma = demi-largeur.",
+  "correction": {
+   "sigma": 3.0
+  }
+ },
+ {
+  "id": "m01_m04_a019",
+  "verdict": "agreement",
+  "rationale": "Fourchette rattachée nommément par la source aux trois stations (« les quais des stations Pelleport, Saint-Fargeau et Porte des Lilas sont situés entre 19 et 25 mètres sous la surface »). Le milieu 22 n'est pas une mesure : sigma = demi-largeur.",
+  "correction": {
+   "sigma": 3.0
+  }
+ },
+ {
+  "id": "m01_m04_a020",
+  "verdict": "disagreement",
+  "rationale": "doublon de m01_m04_a019 (WP DE, même fourchette 19-25 m traduite de la page FR de la ligne 3 bis ; « Stationen A und B » n'ajoute rien)."
+ },
+ {
+  "id": "m01_m04_a021",
+  "verdict": "disagreement",
+  "rationale": "borne (« à plus de 13 mètres », Hervieu 1903 p. 183, lu sur l'image ; la station est bien Père-Lachaise, ligne 2)."
+ },
+ {
+  "id": "m01_m04_a022",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Mémoires ICF 1905 p. 420) : « la station du Père-Lachaise, où la ligne n° 2 Nord descend à 13 m au-dessous de la chaussée ». Objet non dit : « inconnu » correct."
+ },
+ {
+  "id": "m01_m04_a023",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Mémoires ICF 1905 p. 408 ; l'OCR lisait « là ») : « Les quais de la plus basse sont à 13 m au-dessous de la chaussée », la plus basse étant la station de la ligne 2 Nord sous l'avenue de Wagram."
+ },
+ {
+  "id": "m01_m04_a024",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Génie civil t. 48 p. 69) : « la station la plus basse située en ce point, sur la ligne Place Dauphine-Place de la Nation, a ses quais à 13 mètres au-dessous du niveau du sol ». Publication distincte de l'ICF, pas une traduction : gardée."
+ },
+ {
+  "id": "m01_m04_a025",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Mémoires ICF 1905 p. 426) : rails de la ligne 3, ouvrage commun de la place de l'Opéra, cote 29,73. La station M3 (élargissement du souterrain sur la fig. 61) touche l'ouvrage."
+ },
+ {
+  "id": "m01_m04_a026",
+  "verdict": "disagreement",
+  "rationale": "fourchette de tronçon. Valeur lue sur l'image (AFAS 1900 p. 315 : « En dehors de ces abaissements exceptionnels, le rail se tient sous la rue de Rivoli entre les cotes 27 et 29 »), mais aucune station n'y est nommée ; l'étendue des abaissements n'est pas donnée (à Sébastopol, la descente occupe les 162 m entre rue Saint-Martin et rue des Halles, juste à côté de Châtelet et d'Hôtel de Ville). À garder comme contrainte de tronçon, pas comme ancrage de station."
+ },
+ {
+  "id": "m01_m04_a027",
+  "verdict": "disagreement",
+  "rationale": "fourchette de tronçon. Valeur lue sur l'image (AFAS 1900 p. 315 : « En dehors de ces abaissements exceptionnels, le rail se tient sous la rue de Rivoli entre les cotes 27 et 29 »), mais aucune station n'y est nommée ; l'étendue des abaissements n'est pas donnée (à Sébastopol, la descente occupe les 162 m entre rue Saint-Martin et rue des Halles, juste à côté de Châtelet et d'Hôtel de Ville). À garder comme contrainte de tronçon, pas comme ancrage de station."
+ },
+ {
+  "id": "m01_m04_a028",
+  "verdict": "disagreement",
+  "rationale": "fourchette de tronçon. Valeur lue sur l'image (AFAS 1900 p. 315 : « En dehors de ces abaissements exceptionnels, le rail se tient sous la rue de Rivoli entre les cotes 27 et 29 »), mais aucune station n'y est nommée ; l'étendue des abaissements n'est pas donnée (à Sébastopol, la descente occupe les 162 m entre rue Saint-Martin et rue des Halles, juste à côté de Châtelet et d'Hôtel de Ville). À garder comme contrainte de tronçon, pas comme ancrage de station."
+ },
+ {
+  "id": "m01_m04_a029",
+  "verdict": "disagreement",
+  "rationale": "fourchette de tronçon. Valeur lue sur l'image (AFAS 1900 p. 315 : « En dehors de ces abaissements exceptionnels, le rail se tient sous la rue de Rivoli entre les cotes 27 et 29 »), mais aucune station n'y est nommée ; l'étendue des abaissements n'est pas donnée (à Sébastopol, la descente occupe les 162 m entre rue Saint-Martin et rue des Halles, juste à côté de Châtelet et d'Hôtel de Ville). À garder comme contrainte de tronçon, pas comme ancrage de station."
+ },
+ {
+  "id": "m01_m04_a030",
+  "verdict": "disagreement",
+  "rationale": "fourchette de tronçon. Valeur lue sur l'image (AFAS 1900 p. 315 : « En dehors de ces abaissements exceptionnels, le rail se tient sous la rue de Rivoli entre les cotes 27 et 29 »), mais aucune station n'y est nommée ; l'étendue des abaissements n'est pas donnée (à Sébastopol, la descente occupe les 162 m entre rue Saint-Martin et rue des Halles, juste à côté de Châtelet et d'Hôtel de Ville). À garder comme contrainte de tronçon, pas comme ancrage de station."
+ },
+ {
+  "id": "m01_m04_a031",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (AFAS 1900 p. 315) : « la cote du rail descend ainsi à 25,40 rue Crozatier » (l'OCR lisait « 2o,40 »). Localisation sûre : collecteur des Coteaux à la traversée de la rue Crozatier, boulevard Diderot, entre Gare de Lyon et Reuilly-Diderot."
+ },
+ {
+  "id": "m01_m04_a032",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (AFAS 1900 p. 315) : « 23,96 avenue Ledru-Rollin ». Localisation sûre : rue de Lyon à la traversée de l'avenue Ledru-Rollin (Biette 1906 p. 42), entre Gare de Lyon et Bastille."
+ },
+ {
+  "id": "m01_m04_a033",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Hervieu 1903 p. 90) : « (cote du rail 22,69) », rue de Rivoli à la traversée du boulevard de Sébastopol. Localisation sûre à 50 m près (AFAS : « à l'alignement de la grille du square de la Tour Saint-Jacques », dans les 162 m entre rue Saint-Martin et rue des Halles), entre Châtelet et Hôtel de Ville."
+ },
+ {
+  "id": "m01_m04_a034",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Biette 1906 p. 42) : « Au boulevard de Sébastopol, le rail a dû être descendu à 13 m. 70 en contre-bas de la chaussée ». Même point que a033 (AFAS donne aussi 22,69 et 13,70 ensemble) ; grandeur différente : ce n'est pas un doublon."
+ },
+ {
+  "id": "m01_m04_a035",
+  "verdict": "indecidable",
+  "rationale": "Valeur exacte (Hervieu 1903 p. 90, image : « le rail descend jusqu'à la cote 21,73 » ; AFAS p. 315 aussi). Le lieu « traversée de la rue Royale » est dans la source (AFAS p. 329, lu sur l'OCR). Le côté n'est pas tranché : l'axe de la rue Royale, prolongé par le tracé du M12 en cache, coupe le M1 vers x 650400, y 6863135 (L93, déduit). C'est environ 40 m à l'ouest du point d'arrêt M1 de Concorde (650440), donc à la tête ouest de la station ou dans son emprise, pas nettement entre Concorde et Champs-Élysées - Clemenceau. On ne peut pas le placer à 50 m près par rapport à la station."
+ },
+ {
+  "id": "m01_m04_a036",
+  "verdict": "indecidable",
+  "rationale": "Valeur exacte (Hervieu 1903 p. 134, image : « le niveau du rail était à une profondeur de 11,43 m. au-dessous de la chaussée », passage sous le collecteur d'Asnières ; AFAS p. 329 : « A la traversée de la rue Royale »). Même point et même doute de côté que a035."
+ },
+ {
+  "id": "m01_m04_a037",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Hervieu 1908 p. 346) : « le rail du chemin de fer était prévu à la cote 29,73 m. ». Le texte décrit l'exécution (voûte du collecteur coupée, rail gardé à ce niveau), et l'ICF 1905 donne 29,73 à l'Opéra : la valeur est celle de l'ouvrage construit. Localisation sûre : carrefour des rues Auber et Scribe, entre Opéra et Havre-Caumartin."
+ },
+ {
+  "id": "m01_m04_a038",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Hervieu 1908 p. 354) : « le radier du souterrain est à la cote 16,52 m. » (l'OCR lisait 46,32). Objet : radier. Localisation sûre : sous le canal Saint-Martin, boulevard Richard-Lenoir, à 115 + 155 m de la station République, donc entre République et Parmentier."
+ },
+ {
+  "id": "m01_m04_a039",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Biette 1906 p. 43) : « le rail a été placé à 19 mètres au-dessous de la chaussée », à la rencontre du canal Saint-Martin (p. 42 : croisée de l'avenue de la République et du boulevard Richard-Lenoir). Localisation sûre."
+ },
+ {
+  "id": "m01_m04_a040",
+  "verdict": "agreement",
+  "rationale": "Lu sur l'image (Biette 1906 p. 53) : « le rail se trouve placé à 11 m. 15 » en contre-bas du plan d'eau normal de la Seine (premier caisson du grand bras, côté Châtelet, déjà à son niveau définitif). Localisation sûre : palier sous le grand bras entre Châtelet et Cité. Attention, la profondeur se compte sous la Seine et non sous le sol : la cote équivalente 16,05 est donnée en clair par l'ICF p. 912.",
+  "correction": {
+   "altitude_ngf_m": 16.05
+  }
+ }
+]

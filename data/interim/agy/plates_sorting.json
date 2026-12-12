@@ -1,0 +1,700 @@
+{
+ "archiveorg_lechemindefermt01biengoog:1": [
+  {
+   "view": 45,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 46,
+   "type": "plan",
+   "visible_digits": false
+  }
+ ],
+ "archiveorg_lechemindefermt01biengoog:49": [
+  {
+   "view": 49,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 50,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 51,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 58,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 59,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 72,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 73,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 88,
+   "type": "other_drawing",
+   "visible_digits": true
+  },
+  {
+   "view": 90,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 92,
+   "type": "plan",
+   "visible_digits": false
+  }
+ ],
+ "archiveorg_lechemindefermt01biengoog:97": [
+  {
+   "view": 103,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 105,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 108,
+   "type": "long_profile",
+   "visible_digits": true
+  },
+  {
+   "view": 111,
+   "type": "long_profile",
+   "visible_digits": true
+  },
+  {
+   "view": 116,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 123,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 124,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 125,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 127,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 131,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 135,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 139,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 143,
+   "type": "section",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt01biengoog:145": [
+  {
+   "view": 149,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 152,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 161,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 180,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 181,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 183,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 190,
+   "type": "other_drawing",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt01biengoog:193": [
+  {
+   "view": 209,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 211,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 215,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 216,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 217,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 218,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 220,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 236,
+   "type": "section",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt01biengoog:241": [
+  {
+   "view": 280,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 282,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 284,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 286,
+   "type": "long_profile",
+   "visible_digits": true
+  },
+  {
+   "view": 288,
+   "type": "section",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt01biengoog:289": [
+  {
+   "view": 290,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 292,
+   "type": "other_drawing",
+   "visible_digits": true
+  },
+  {
+   "view": 294,
+   "type": "other_drawing",
+   "visible_digits": true
+  },
+  {
+   "view": 296,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 300,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 302,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 304,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 306,
+   "type": "long_profile",
+   "visible_digits": true
+  },
+  {
+   "view": 308,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 310,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 312,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 314,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 316,
+   "type": "section",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:1": [
+  {
+   "view": 25,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 29,
+   "type": "plan",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:49": [
+  {
+   "view": 70,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 73,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 76,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 77,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 78,
+   "type": "section",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:97": [
+  {
+   "view": 97,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 98,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 103,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 112,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 115,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 116,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 119,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 121,
+   "type": "other_drawing",
+   "visible_digits": true
+  },
+  {
+   "view": 137,
+   "type": "other_drawing",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:145": [
+  {
+   "view": 152,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 157,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 158,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 159,
+   "type": "other_drawing",
+   "visible_digits": true
+  },
+  {
+   "view": 173,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 175,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 176,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 180,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 189,
+   "type": "plan",
+   "visible_digits": false
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:193": [
+  {
+   "view": 218,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 223,
+   "type": "other_drawing",
+   "visible_digits": false
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:241": [
+  {
+   "view": 259,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 260,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 267,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 268,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 282,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 283,
+   "type": "other_drawing",
+   "visible_digits": true
+  },
+  {
+   "view": 287,
+   "type": "other_drawing",
+   "visible_digits": false
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:289": [
+  {
+   "view": 290,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 292,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 300,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 302,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 307,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 322,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 324,
+   "type": "other_drawing",
+   "visible_digits": true
+  },
+  {
+   "view": 328,
+   "type": "other_drawing",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:337": [
+  {
+   "view": 349,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 350,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 356,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 357,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 358,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 359,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 360,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 361,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 362,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 363,
+   "type": "plan",
+   "visible_digits": true
+  },
+  {
+   "view": 364,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 372,
+   "type": "other_drawing",
+   "visible_digits": true
+  },
+  {
+   "view": 380,
+   "type": "other_drawing",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:385": [
+  {
+   "view": 388,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 394,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 395,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 396,
+   "type": "long_profile",
+   "visible_digits": false
+  },
+  {
+   "view": 398,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 399,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 408,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 410,
+   "type": "long_profile",
+   "visible_digits": true
+  },
+  {
+   "view": 412,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 414,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 415,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 419,
+   "type": "section",
+   "visible_digits": true
+  },
+  {
+   "view": 420,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 423,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 424,
+   "type": "section",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:433": [
+  {
+   "view": 438,
+   "type": "other_drawing",
+   "visible_digits": false
+  },
+  {
+   "view": 446,
+   "type": "plan",
+   "visible_digits": false
+  },
+  {
+   "view": 455,
+   "type": "section",
+   "visible_digits": false
+  },
+  {
+   "view": 457,
+   "type": "section",
+   "visible_digits": true
+  }
+ ],
+ "archiveorg_lechemindefermt00biengoog:481": [],
+ "archiveorg_lemtropolitaind00bietgoog:1": [],
+ "archiveorg_lemtropolitaind00bietgoog:49": [],
+ "archiveorg_lemtropolitaind00bietgoog:97": []
+}

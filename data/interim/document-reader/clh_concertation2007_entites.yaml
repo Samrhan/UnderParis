@@ -1,0 +1,155 @@
+# Entités proposées par le lecteur de documents, lot clh_concertation2007
+# (panneaux de la concertation préalable, STIF, février 2007 ; registre : id clh_aut).
+# Aucune de ces entités n'est citée dans le champ "entites" des faits : elles sont nommées dans la note
+# ("Entité proposée : ...") en attendant leur ajout à ENTITES.yaml. Les faits listés sont à rattacher ensuite.
+source_id: clh_concertation2007
+proposed_entities:
+- id: clh_ascenseur_ferronnerie
+  display_name: Ascenseur de la rue de la Ferronnerie
+  type: elevator
+  alias:
+  - Ascenseur Rue de la Ferronnerie
+  - accès ascenseur
+  station: chatelet_les_halles
+  justification: Seul accès direct depuis la voirie en 2007 (texte p. 2, vue aérienne p. 2-4, plan p. 1). Niveau d'arrivée non précisé.
+  facts: [clh_concertation2007_p1_13, clh_concertation2007_p2_11]
+- id: clh_porte_saint_eustache
+  display_name: Porte Saint-Eustache
+  type: access
+  alias:
+  - Porte Saint Eustache
+  - Porte St Eustache
+  station: chatelet_les_halles
+  justification: Accès existant aux niveaux -1 -2 -3 depuis la voirie (légende p. 2), flèche vers la Place Carrée sur la coupe schématique.
+  facts: [clh_concertation2007_p2_18, clh_concertation2007_p2_35]
+- id: clh_acces_rambuteau_m4
+  display_name: Accès rue Rambuteau de la station Les Halles (ligne 4)
+  type: access
+  alias:
+  - Rue Rambuteau
+  - accès Rambuteau
+  station: chatelet_les_halles
+  line: M4
+  justification: Pastille verte distincte de la Porte Rambuteau du Forum (légende "Accès existant station Les Halles - Métro ligne 4").
+  facts: [clh_concertation2007_p2_25, clh_concertation2007_p2_41]
+- id: clh_place_basse
+  display_name: Place basse de l'ancien Forum (cratère à ciel ouvert, niveau -3)
+  type: space
+  alias:
+  - place basse
+  station: chatelet_les_halles
+  justification: Libellé de la coupe schématique p. 2 ; vide central du Forum dont le sol est juste au-dessus de la salle d'échanges.
+  facts: [clh_concertation2007_p2_30]
+- id: clh_couloir_tapis_m1_m7
+  display_name: Couloir à tapis roulants entre Châtelet ligne 1 et Châtelet lignes 7 et 11
+  type: corridor
+  alias:
+  - tapis roulants (sud)
+  station: chatelet_les_halles
+  justification: >-
+    Le plan p. 1 désigne par "tapis roulants" deux ouvrages distincts. Celui du nord (salle d'échanges vers Châtelet
+    lignes 4 et 1) a été rattaché à clh_couloir_m4_m7 ; celui du sud (ligne 1 vers lignes 11 et 7) n'a pas d'entité.
+    Si clh_couloir_m4_m7 désigne en réalité l'ouvrage sud, permuter les rattachements des faits p1_16 à p1_22.
+  facts: [clh_concertation2007_p1_20, clh_concertation2007_p1_21, clh_concertation2007_p1_22]
+- id: clh_metro_m4_chatelet
+  display_name: Station Châtelet ligne 4
+  type: station_metro
+  alias:
+  - Châtelet (ligne 4)
+  station: chatelet_les_halles
+  line: M4
+  justification: >-
+    ENTITES.yaml distingue clh_metro_m4_les_halles mais range Châtelet ligne 4 sous l'entité générique clh_metro_m4.
+    Le document traite les deux stations séparément (accès au niveau -3 depuis la place Marguerite de Navarre).
+  facts: [clh_concertation2007_p1_16, clh_concertation2007_p1_23, clh_concertation2007_p3_6, clh_concertation2007_p3_16, clh_concertation2007_p4_12]
+- id: clh_niveau_3bis
+  display_name: Niveau -3bis (sous l'hôtel de la place Marguerite de Navarre)
+  type: floor_level
+  alias:
+  - -3bis
+  station: chatelet_les_halles
+  justification: Plancher intermédiaire entre -2 et -3 étiqueté sur la coupe "état actuel" p. 3 ; absent des autres figures.
+  facts: [clh_concertation2007_p3_14]
+- id: clh_rampe_parkings_navarre
+  display_name: Rampe d'accès aux parcs de stationnement, place Marguerite de Navarre
+  type: access
+  alias:
+  - rampe d'accès aux parcs de stationnement Novotel et Berger
+  station: chatelet_les_halles
+  justification: Emprise réutilisée par le nouvel accès (texte p. 3) ; rampe en spirale visible sur le plan "aujourd'hui".
+  facts: [clh_concertation2007_p3_1, clh_concertation2007_p3_20]
+- id: clh_parking_novotel
+  display_name: Parc de stationnement Novotel
+  type: space
+  alias:
+  - parking Novotel
+  station: chatelet_les_halles
+  justification: Libellé groupé "parcs de stationnement Novotel et Berger" éclaté (texte p. 3).
+  facts: [clh_concertation2007_p3_1, clh_concertation2007_p3_2]
+- id: clh_parking_berger
+  display_name: Parc de stationnement Berger
+  type: space
+  alias:
+  - parking Berger
+  station: chatelet_les_halles
+  justification: Libellé groupé "parcs de stationnement Novotel et Berger" éclaté (texte p. 3).
+  facts: [clh_concertation2007_p3_1, clh_concertation2007_p3_2]
+- id: clh_parcs_stationnement_s4
+  display_name: Parcs de stationnement au niveau -4 (ouest et sud-ouest de la salle d'échanges)
+  type: space
+  alias:
+  - Parcs de stationnement
+  station: chatelet_les_halles
+  justification: Poste de légende du plan de la salle p. 4 ; peut recouvrir les parcs Novotel et Berger (non établi par le document).
+  facts: [clh_concertation2007_p4_17]
+- id: clh_locaux_techniques_s4
+  display_name: Locaux techniques au niveau -4 (nord, est et sud-est de la salle d'échanges)
+  type: space
+  alias:
+  - Locaux techniques
+  station: chatelet_les_halles
+  justification: Poste de légende du plan de la salle p. 4.
+  facts: [clh_concertation2007_p4_18]
+- id: clh_rer_a
+  display_name: RER A à Châtelet-Les Halles
+  type: line
+  alias: [RER A, ligne A]
+  station: chatelet_les_halles
+  line: RER A
+  justification: Les faits de flux et d'ordre des lignes citent les lignes, pas les voies ; rattachés faute de mieux à la gare, aux quais ou au niveau des quais.
+  facts: [clh_concertation2007_p1_1, clh_concertation2007_p1_4, clh_concertation2007_p2_2, clh_concertation2007_p2_33]
+- id: clh_rer_b
+  display_name: RER B à Châtelet-Les Halles
+  type: line
+  alias: [RER B, ligne B]
+  station: chatelet_les_halles
+  line: RER B
+  justification: Idem clh_rer_a.
+  facts: [clh_concertation2007_p1_1, clh_concertation2007_p1_4, clh_concertation2007_p2_2, clh_concertation2007_p2_33]
+- id: clh_rer_d
+  display_name: RER D à Châtelet-Les Halles
+  type: line
+  alias: [RER D, ligne D]
+  station: chatelet_les_halles
+  line: RER D
+  justification: Idem clh_rer_a.
+  facts: [clh_concertation2007_p1_1, clh_concertation2007_p1_4, clh_concertation2007_p2_33]
+
+# Libellés du document qui désignent des entités déjà connues : à ajouter comme alias.
+proposed_alias:
+- entity: clh_sortie_1_porte_saint_honore
+  alias: [Marguerite de Navarre, nouvel accès Marguerite de Navarre, Place Marguerite de Navarre]
+- entity: clh_porte_du_pont_neuf
+  alias: [Porte Pont-Neuf, Porte Pont Neuf]
+- entity: clh_place_carree
+  alias: [accès Place Carrée]
+- entity: clh_porte_lescot
+  alias: [Rue Pierre Lescot]
+- entity: clh_couloir_m4_m7
+  alias: [tapis roulants, tapis roulant]
+- entity: clh_salle_echanges
+  alias: [salle d'échanges RER]
+- entity: clh_pole
+  alias: [pôle de transport, pôle d'échanges de Châtelet-Les Halles, pôle transport]
+- entity: clh_voirie_souterraine
+  alias: [voiries souterraines]

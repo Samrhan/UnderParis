@@ -1,0 +1,208 @@
+# Sources nouvelles du lot poles_interieurs (bruts OSM des grands pôles). Ne modifie pas SOURCES.yaml.
+- id: osm_poles_gare_de_lyon
+  title: 'OSM : intérieurs du pôle Gare de Lyon (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T11:46:57.809785+00:00'
+  sha256: 828bb601eceee9a5edd479473afde06321f69f4fbf81e0bc4a982de2d895d9b9
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T11:45:21Z'
+  file: data/raw/osm/poles_gare_de_lyon.json
+  query: data/raw/osm/poles_gare_de_lyon.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_gare_du_nord
+  title: 'OSM : intérieurs du pôle Gare du Nord - Magenta - La Chapelle (indoor, level, couloirs, escaliers, ascenseurs, quais,
+    accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T12:12:19.226567+00:00'
+  sha256: a1767fd250f91154e5d214c947485df8570b714aeb51eb673adcda9c445be939
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T12:10:31Z'
+  file: data/raw/osm/poles_gare_du_nord.json
+  query: data/raw/osm/poles_gare_du_nord.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_saint_lazare_auber_opera
+  title: 'OSM : intérieurs du pôle Saint-Lazare - Haussmann - Auber - Opéra (indoor, level, couloirs, escaliers, ascenseurs,
+    quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T12:08:43.567705+00:00'
+  sha256: 3e88e51a949f66d237d27f8211e954daf531f29baf208bc35295b5b5e2204a86
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T12:07:36Z'
+  file: data/raw/osm/poles_saint_lazare_auber_opera.json
+  query: data/raw/osm/poles_saint_lazare_auber_opera.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_montparnasse_bienvenue
+  title: 'OSM : intérieurs du pôle Montparnasse-Bienvenüe (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T11:51:43.347454+00:00'
+  sha256: f38f8b14ee40d8399fb9d5c19c2ab4d8c2f01b829864f1bdb2b4699dfb5cc040
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T11:50:20Z'
+  file: data/raw/osm/poles_montparnasse_bienvenue.json
+  query: data/raw/osm/poles_montparnasse_bienvenue.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_gare_de_l_est
+  title: 'OSM : intérieurs du pôle Gare de l''Est (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T11:52:39.978497+00:00'
+  sha256: 2d2ed8af7c02f58e1cfd40d9e9a99e1bf21e8182bfd5e481ac7398b233eb771d
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T11:51:20Z'
+  file: data/raw/osm/poles_gare_de_l_est.json
+  query: data/raw/osm/poles_gare_de_l_est.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_la_defense
+  title: 'OSM : intérieurs du pôle La Défense (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T11:55:04.148078+00:00'
+  sha256: 5e7d8710bc5567bfcb39a3d8886318811911dabfe553cdd651bc87021760ed13
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T11:53:21Z'
+  file: data/raw/osm/poles_la_defense.json
+  query: data/raw/osm/poles_la_defense.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_nation
+  title: 'OSM : intérieurs du pôle Nation (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T11:56:02.366381+00:00'
+  sha256: 74b6a1237ae4f6706e6ba3c514b6d759642a3779b59242de1802f63859abac7e
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T11:54:20Z'
+  file: data/raw/osm/poles_nation.json
+  query: data/raw/osm/poles_nation.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_republique
+  title: 'OSM : intérieurs du pôle République (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T12:09:48.855721+00:00'
+  sha256: 2aa4f68aad1213bbd0eeb9175cfc73792169a6b2b027e5a2ab964374097b290f
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T12:08:36Z'
+  file: data/raw/osm/poles_republique.json
+  query: data/raw/osm/poles_republique.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_charles_de_gaulle_etoile
+  title: 'OSM : intérieurs du pôle Charles de Gaulle - Étoile (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T11:58:51.135064+00:00'
+  sha256: df49badffa3d5f726428af82e841426d290b6123f687303cddfcdc8217da68e7
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T11:57:28Z'
+  file: data/raw/osm/poles_charles_de_gaulle_etoile.json
+  query: data/raw/osm/poles_charles_de_gaulle_etoile.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_saint_michel_notre_dame
+  title: 'OSM : intérieurs du pôle Saint-Michel - Notre-Dame (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T11:59:51.113433+00:00'
+  sha256: 3ccddbbc2fb8e794d8422daba80cda6dc84d3c14b1a7d41e2d1bcd25f3c8ac2d
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T11:58:29Z'
+  file: data/raw/osm/poles_saint_michel_notre_dame.json
+  query: data/raw/osm/poles_saint_michel_notre_dame.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_bibliotheque_francois_mitterrand
+  title: 'OSM : intérieurs du pôle Bibliothèque François-Mitterrand (indoor, level, couloirs, escaliers, ascenseurs, quais,
+    accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T12:02:38.890227+00:00'
+  sha256: 0e3abac242aee16e970ca149fc6e6d0bda52ce77be6d7d7e671d1d07a8765cf4
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T12:00:36Z'
+  file: data/raw/osm/poles_bibliotheque_francois_mitterrand.json
+  query: data/raw/osm/poles_bibliotheque_francois_mitterrand.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_invalides
+  title: 'OSM : intérieurs du pôle Invalides (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T12:03:44.745016+00:00'
+  sha256: 05f12b8cfc410549a853f95f46ad821d573fa787d6c19bc9a1105716ab339ccf
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T12:01:35Z'
+  file: data/raw/osm/poles_invalides.json
+  query: data/raw/osm/poles_invalides.overpassql
+  layer: pedestrian
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
+    couloirs, escaliers et ascenseurs du pôle exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).

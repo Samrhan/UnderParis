@@ -1,0 +1,170 @@
+{
+ "portal": "idfm",
+ "dataset": "traces-du-reseau-ferre-idf",
+ "title": "Tracés du réseau de transport ferré d'Ile-de-France",
+ "license": "Licence Ouverte v2.0 (Etalab)",
+ "modified": "2026-10-21T15:46:08+00:00",
+ "data_processed": "2026-10-21T15:46:08+00:00",
+ "num_records": 1676,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Lignes"
+ ],
+ "keywords": [
+  "Réseau ferré",
+  "Plateforme numérique",
+  "Opérateur de transport",
+  "Collectivité"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "geo_point_2d",
+   "caption": "Geo Point",
+   "type": "geo_point_2d",
+   "description": "Point géographique  "
+  },
+  {
+   "display_name": "geo_shape",
+   "caption": "Geo Shape",
+   "type": "geo_shape",
+   "description": "Shape d'un tracé d'une ligne"
+  },
+  {
+   "display_name": "objectid_1",
+   "caption": "OBJECTID_1",
+   "type": "int",
+   "description": null
+  },
+  {
+   "display_name": "idrefliga",
+   "caption": "idrefliga",
+   "type": "text",
+   "description": "Identifiant unique de la ligne administrative issu du référentiel CodifLigne"
+  },
+  {
+   "display_name": "idrefligc",
+   "caption": "idrefligc",
+   "type": "text",
+   "description": "Identifiant unique de la ligne commerciale issue du référentiel CodifLigne"
+  },
+  {
+   "display_name": "res_com",
+   "caption": "res_com",
+   "type": "text",
+   "description": "Nom commercial du réseau décrit par le tronçon de ligne.\nValeurs: M1 à M14 / RER A à E / LIGNE H à U / FUNICULAIRE MONTMARTRE / CDGVAL / ORLYVAL / T1 à T8 / TER"
+  },
+  {
+   "display_name": "reseau",
+   "caption": "reseau",
+   "type": "text",
+   "description": "Nom du réseau ferré (au sens SNCF);\nValeurs: Métro / TRAMWAY / RER A / RER B / RER C / RER D / RER E / SNCF NORD / SNCF SAINT-LAZARE / PARIS SUD EST / PARIS RIVE GAUCHE / PARIS NORD / PARIS EST / LA VERRIERE-LA DEFENSE / ORLYVAL / CDGVAL / FUNICULAIRE MONTMARTRE / GRANDES LIGNES"
+  },
+  {
+   "display_name": "mode",
+   "caption": "mode",
+   "type": "text",
+   "description": "Nom du mode.\nValeurs: Metro / Navette / RER / Train / Tramway"
+  },
+  {
+   "display_name": "train",
+   "caption": "train",
+   "type": "int",
+   "description": "Indique si l'objet décrit est une ligne ferrée (mode Train).\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "rer",
+   "caption": "rer",
+   "type": "int",
+   "description": "Indique si l'objet décrit est une ligne ferrée (mode RER).\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "metro",
+   "caption": "metro",
+   "type": "int",
+   "description": "Indique si l'objet décrit est une ligne de métro.\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "tramway",
+   "caption": "tramway",
+   "type": "int",
+   "description": "Indique si l'objet décrit est une ligne de tramway.\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "val",
+   "caption": "val",
+   "type": "int",
+   "description": "Indique si l'objet décrit est une ligne dite navette, à savoir funiculaire ou val.\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "exploitant",
+   "caption": "exploitant",
+   "type": "text",
+   "description": "Nom de l'exploitant de la ligne"
+  },
+  {
+   "display_name": "date_mes",
+   "caption": "date_mes",
+   "type": "datetime",
+   "description": "Date de mise en service du tronçon."
+  },
+  {
+   "display_name": "idf",
+   "caption": "idf",
+   "type": "int",
+   "description": "Indique si le tronçon de ligne se situe en Ile de France.\nValeurs: 1 [=oui] / 0 [=non]"
+  },
+  {
+   "display_name": "extcode",
+   "caption": "extcode",
+   "type": "text",
+   "description": "Code Externe de ligne (utilisé dans les fichiers GTFS at API)"
+  },
+  {
+   "display_name": "indice_lig",
+   "caption": "indice_lig",
+   "type": "text",
+   "description": "Nom de l'indice de ligne (selon le nom commercial de la ligne).\nValeurs: 1 2 3 3b 4 5 6 7 7b 8 9 10 11 12 13 14 A B C D E H J K L N P R U CDG FUN GL ORL TER. (Attention : les indices 1-2-3-4-5-6-7-8 concernent le métro ET le tramway.)"
+  },
+  {
+   "display_name": "shape_leng",
+   "caption": "SHAPE_Leng",
+   "type": "double",
+   "description": "Longueur du troncon dans le SIG"
+  },
+  {
+   "display_name": "colourweb_hexa",
+   "caption": "ColourWeb_hexa",
+   "type": "text",
+   "description": "Couleur de la ligne exprimée en web hexa"
+  },
+  {
+   "display_name": "colourprint_cmjn",
+   "caption": "ColourPrint_CMJN",
+   "type": "text",
+   "description": "Couleur de la ligne exprimée en CMJN"
+  },
+  {
+   "display_name": "picto",
+   "caption": "picto_initial",
+   "type": "file",
+   "description": "Picto de ligne initial"
+  },
+  {
+   "display_name": "picto_final",
+   "caption": "picto_final",
+   "type": "text",
+   "description": "Picto de ligne final"
+  }
+ ],
+ "attached_parts": [],
+ "description": "Description linéaire du réseau ferré d’Ile-de-France, avec mise en avant des lignes de Transport en Commun subventionnées par Ile-de-France Mobilités. Généalogie Les sources de cette donnée sont les éléments transmis par les transporteurs, ainsi que la BD TOPO de l'IGN et la photo aérienne pour les tronçons non souterrains. Qualité Autant que possible, les imprécisions ont été rectifiées, permettant à cette donnée d’être utilisée comme référence. Les linéaires sont dupliqués et superposés lorsque plusieurs lignes empruntent les mêmes tronçons. Un objet décrit tout ou partie d’une ligne commerciale. Les lignes sont tronçonnées entre chaque gare, et aux croisements de plusieurs lignes (fourches). Historique des modifications Octobre 2026 : Ajout du Métro 18 de Massy - Palaiseau à Christ de Saclay Décembre 2025 : Ajout du câble C1 Avril 2025 : C orrection d'une anomalie sur le RER C à versailles Chantiers et correction d'un identifiant TER à persan beaumont Mars 2025 : Ajout de la ligne T14 Janvier 2025 : Ajout de la station Villejuif Gustave Roussy Décembre 2024 : Ajout de la ligne V Juin 2024 : Ajout du prolongement du métro 11 et 14 Avril 2024 : Ajout du prolongement du RER E Avril 2024 : Ajout du prolongement du T3b Porte d'Asnières > Porte Dauphine Décembre 2023 : Ajout de la ligne TRAM T12 de Massy-Palaiseau à Evry Courcouronnes Août 2023 : Reprise du tracé du TRAM 10 ; Prise en compte du défaut d'attribut d'un des segments de la branche RER C (entre les gares d'Egly et de",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/traces-du-reseau-ferre-idf/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/traces-du-reseau-ferre-idf/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

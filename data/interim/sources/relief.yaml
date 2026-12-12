@@ -1,0 +1,34 @@
+# Lot « relief » : enregistrements à fusionner dans SOURCES.yaml.
+# Écrit par pipeline/adapters/terrain.py ; ne pas modifier à la main.
+sources:
+- id: ign_rge_alti_wms
+  title: IGN, RGE ALTI (modèle numérique de terrain), service WMS-Raster de la Géoplateforme
+  url: https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&CRS=EPSG:2154&BBOX=638900,6848900,668600,6873700&FORMAT=image/geotiff
+  format: GeoTIFF float32, EPSG:2154, pas de 5 m, 9 tuiles
+  license: 'Licence Ouverte / Open Licence Etalab (mention : IGN, RGE ALTI)'
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 17f5d21f1a345e33d036a2dc40a43d41143b4705f0cafc2f59914ed7b82abfcd
+  access: ok
+  file: data/raw/ign_alti/SHA256SUMS
+  note: 'Sans clé. Le champ sha256 est l''empreinte de SHA256SUMS, qui liste l''empreinte de chaque fichier
+    brut de data/raw/ign_alti/ (tuiles, masque de source, points de contrôle de l''API d''altimétrie).
+    Produit dérivé : data/interim/terrain/dem.tif (pas de 10 m, sha256 10723df4f7b73847a03d1ed0e3b802d735bebc8836c3e494316b0b4245b2ac30).
+    Altitudes NGF-IGN69 du sol (MNT) ; les plans d''eau sont modélisés à la surface de l''eau, les ponts
+    sont ouverts. Exactitude altimétrique annoncée par l''IGN (EMQ) : 0,2 m contrôlé en zone LiDAR (classe
+    publiée « Emq < 30 cm »), 0,5 à 0,7 m en corrélation d''images, 2 à 8 m là où la BD ALTI 25 m est
+    incorporée ; exactitude planimétrique 0,6 m en zone LiDAR. Mise à jour du produit arrêtée en 2024.
+    Métadonnées : https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&elementSetName=full&ID=IGNF_RGE-ALTI
+    ; descriptif de contenu : https://data.geopf.fr/annexes/ressources/documentation/DC_RGEALTI_2-0.pdf'
+- id: ign_rge_alti_masque_source
+  title: IGN, masque de source du RGE ALTI (origine et exactitude par zone), WFS Géoplateforme
+  url: https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=ELEVATIONGRIDCOVERAGE.HIGHRES.QUALITY:source_fra&SRSNAME=EPSG:2154&BBOX=638900,6848900,668600,6873700,EPSG:2154&OUTPUTFORMAT=application/json
+  format: GeoJSON, EPSG:2154
+  license: 'Licence Ouverte / Open Licence Etalab (mention : IGN, RGE ALTI)'
+  republishable: yes
+  date: '2026-12-11'
+  sha256: 59b814e6ed0948ee87ac4f099560cafbd359ce8ff88028fb0f8ed7b188fef71b
+  access: ok
+  file: data/raw/ign_alti/rgealti_source_fra_638900_6848900_668600_6873700.geojson
+  note: 'Sans clé. Pixellisé dans data/interim/terrain/dem_source.tif (codes 1 à 8, 0 : non renseigné).
+    Sert à donner une incertitude au relief : voir emq_annoncee().'

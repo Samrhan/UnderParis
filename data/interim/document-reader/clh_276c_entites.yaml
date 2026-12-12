@@ -1,0 +1,102 @@
+# Entités proposées par le lecteur de documents, lot clh_276c (plaquette STIF de décembre 2009).
+# Aucune n'existe dans ENTITES.yaml (comparaison faite avec les noms et les alias). ENTITES.yaml n'est pas modifié.
+# Dans clh_276c.jsonl, ces identifiants n'apparaissent jamais dans `entites`, `de` ou `vers` :
+# le fait est rattaché aux entités existantes les plus proches et sa note se termine par
+# « Entité proposée : <id>. ». La liste `faits` ci-dessous donne les faits à rattacher après fusion.
+source_id: clh_276c
+proposed_entities:
+- id: clh_porte_saint_eustache
+  display_name: Porte Saint-Eustache
+  type: access
+  alias:
+  - Porte St Eustache
+  - PORTE ST EUSTACHE
+  station: chatelet_les_halles
+  pages: [2]
+  justification: Porte du Forum nommée sur la coupe « état existant » et sur la vue aérienne ; les portes voisines (Jour, Louvre, Pont-Neuf) sont déjà dans le socle, pas celle-ci.
+  facts: [clh_276c_p2_42, clh_276c_p2_82]
+- id: clh_parking_berger
+  display_name: Parking Berger
+  type: space
+  alias:
+  - parking Berger
+  - parking Berger (niveau C)
+  - Parking Berger niveau C
+  station: chatelet_les_halles
+  pages: [2]
+  justification: Parc de stationnement contigu à la salle d'échanges ; une partie de son niveau C (de plain-pied avec le niveau -4) est reconvertie. Distinct de la voirie souterraine.
+  facts: [clh_276c_p2_12, clh_276c_p2_13, clh_276c_p2_16, clh_276c_p2_58, clh_276c_p2_60, clh_276c_p2_72]
+- id: clh_galerie_circulation
+  display_name: Nouvelle galerie de circulation (niveau -4)
+  type: corridor
+  alias:
+  - nouvelle galerie de circulation
+  - galerie latérale de circulation
+  - galerie de circulation
+  station: chatelet_les_halles
+  pages: [2]
+  justification: Galerie projetée en bordure de la salle d'échanges, entre la Place Carrée et l'accès Marguerite de Navarre ; objet distinct de la salle sur le plan (couleur propre).
+  facts: [clh_276c_p2_18, clh_276c_p2_19, clh_276c_p2_20, clh_276c_p2_52, clh_276c_p2_58, clh_276c_p2_59]
+- id: clh_mail_marguerite_de_navarre
+  display_name: Mail Marguerite de Navarre (niveau -3)
+  type: corridor
+  alias:
+  - mail commercial
+  - le nouveau mail
+  - Mail Marguerite de Navarre
+  station: chatelet_les_halles
+  pages: [2]
+  justification: Mail commercial projeté au niveau -3, entre l'accès Marguerite de Navarre et le Forum.
+  facts: [clh_276c_p2_3, clh_276c_p2_4, clh_276c_p2_68, clh_276c_p2_69, clh_276c_p2_70, clh_276c_p2_72, clh_276c_p2_75]
+- id: clh_ascenseur_ferronnerie
+  display_name: Ascenseur de la rue de la Ferronnerie
+  type: elevator
+  alias:
+  - ascenseur rue de la Ferronnerie
+  - ASCENSEUR RUE DE LA FERRONNERIE
+  station: chatelet_les_halles
+  pages: [1, 2]
+  justification: Seul ascenseur reliant la voirie à la salle d'échanges en 2009 ; nommé dans le texte et repéré sur la vue aérienne.
+  facts: [clh_276c_p1_4, clh_276c_p2_67, clh_276c_p2_87]
+  doubt: Le rattachement du fait p2_67 (pictogramme isolé sur le plan) à cet ascenseur n'est pas établi.
+- id: clh_place_basse
+  display_name: Place basse du Forum (ancien forum)
+  type: space
+  alias:
+  - place basse
+  station: chatelet_les_halles
+  pages: [2]
+  justification: Espace à ciel ouvert au centre de l'ancien Forum, au niveau -3, au-dessus de la salle d'échanges (coupe « état existant »).
+  facts: [clh_276c_p2_40, clh_276c_p2_69]
+  doubt: Le libellé « Patio » du plan du mail (niveau -3) désigne probablement le même espace ; alias non proposé faute de preuve.
+
+# Alias proposés pour des entités déjà présentes dans ENTITES.yaml (libellés du document).
+proposed_alias:
+- id: clh_sortie_1_porte_saint_honore
+  alias:
+  - accès Place Marguerite de Navarre
+  - Place Marguerite de Navarre
+  - Nouvel accès Marguerite de Navarre
+  - Sortie Place Marguerite de Navarre
+- id: clh_sortie_5_porte_berger
+  alias:
+  - Accès Berger
+  - Accès Berger existant
+  - Accès Berger projeté
+- id: clh_porte_du_pont_neuf
+  alias:
+  - Porte Pont Neuf
+- id: clh_place_carree
+  alias:
+  - accès Place Carrée
+  - Sortie Place Carrée
+- id: clh_salle_echanges
+  alias:
+  - pôle d'échanges RER (niveau -4 du Forum)
+- id: clh_niveau_quais_rer
+  alias:
+  - "-5"
+- id: clh_couloir_m4_m7
+  alias:
+  - Trottoir roulant
+  doubt: Sur le plan, le trottoir roulant part de la salle d'échanges vers Châtelet (lignes 1, 7, 11) ; identité avec le « couloir de correspondance Les Halles – Châtelet » du socle à confirmer.

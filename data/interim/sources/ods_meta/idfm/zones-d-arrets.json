@@ -1,0 +1,96 @@
+{
+ "portal": "idfm",
+ "dataset": "zones-d-arrets",
+ "title": "Référentiel des arrêts : Zones d'arrêts",
+ "license": "Licence Ouverte v2.0 (Etalab)",
+ "modified": "2026-12-11T01:40:56+00:00",
+ "data_processed": "2026-12-11T01:40:56+00:00",
+ "num_records": 17971,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Arrêts"
+ ],
+ "keywords": [
+  "Référentiel",
+  "Arrêts"
+ ],
+ "territory": [
+  "Île-de-France"
+ ],
+ "geometries": [
+  "fr_40_11"
+ ],
+ "fields": [
+  {
+   "display_name": "zdaid",
+   "caption": "ZdAId",
+   "type": "text",
+   "description": "Identifiant Référentiel de l’objet "
+  },
+  {
+   "display_name": "zdaversion",
+   "caption": "ZdAVersion",
+   "type": "text",
+   "description": "Numéro de version\n"
+  },
+  {
+   "display_name": "zdacreated",
+   "caption": "ZdACreated",
+   "type": "datetime",
+   "description": "Date de création de l’objet"
+  },
+  {
+   "display_name": "zdachanged",
+   "caption": "ZdAChanged",
+   "type": "datetime",
+   "description": "Date de dernière modification de l’objet\n"
+  },
+  {
+   "display_name": "zdaname",
+   "caption": "ZdAName",
+   "type": "text",
+   "description": "Nom de la Zone d’arrêts"
+  },
+  {
+   "display_name": "zdaxepsg2154",
+   "caption": "ZdAXEpsg2154",
+   "type": "int",
+   "description": "Coordonnées X en Lambert 93 du centroïde"
+  },
+  {
+   "display_name": "zdayepsg2154",
+   "caption": "ZdAYEpsg2154",
+   "type": "int",
+   "description": "Coordonnées Y en Lambert 93 du centroïde"
+  },
+  {
+   "display_name": "zdcid",
+   "caption": "ZdCId",
+   "type": "text",
+   "description": "Zone de correspondance parente"
+  },
+  {
+   "display_name": "zdapostalregion",
+   "caption": "ZdAPostalRegion",
+   "type": "text",
+   "description": "Code INSEE de la commune (centroïde)"
+  },
+  {
+   "display_name": "zdatown",
+   "caption": "ZdATown",
+   "type": "text",
+   "description": "Libellé de la commune "
+  },
+  {
+   "display_name": "zdatype",
+   "caption": "ZdAType",
+   "type": "text",
+   "description": "Type de véhicule desservant cette zone d'arrêt"
+  }
+ ],
+ "attached_parts": [],
+ "description": "Ce jeu de données propose les zones d'arrêts du référentiel des arrêts d'Île-de-France. Cela représente les zones monomodales basés avant tout sur une cohérence commerciale (et géographique) : connu du public sous la même appellation commerciale. Documentation Une documentation relative aux référentiels de transport d’Île-de-France Mobilités est disponible. Consulter la documentation sur les référentiels Autres jeux de données du référentiel des arrêts Arrêts Arrêts Transporteurs Accès Zone d'arrêts Zones de correspondance Pôles d'échange Relations Relations accès Fichiers SIG",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/zones-d-arrets/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/zones-d-arrets/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

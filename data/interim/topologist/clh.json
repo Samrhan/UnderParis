@@ -1,0 +1,2597 @@
+{
+ "rule_republication": "version publiée : les éléments tirés de la lecture privée d'un plan de voies ont été retirés (D-018) ; la version complète reste hors dépôt",
+ "batch": "clh",
+ "hub": "chatelet_les_halles",
+ "date": "2026-12-12",
+ "crs": "EPSG:2154",
+ "footprint_pilot_l93": [
+  651575.2,
+  6862198.3,
+  652462.9,
+  6863080.6
+ ],
+ "footprint_hub_l93": [
+  651575.2,
+  6862000.0,
+  652462.9,
+  6863080.6
+ ],
+ "sources": {
+  "osm": [
+   "osm_pilote_objets",
+   "osm_reseau_rer_voies",
+   "osm_reseau_metro_voies",
+   "osm_reseau_quais",
+   "osm_reseau_stations",
+   "osm_reseau_eau"
+  ],
+  "wikipedia_fr": [
+   "Châtelet (métro de Paris)",
+   "Gare de Châtelet - Les Halles",
+   "Les Halles (métro de Paris)",
+   "Ligne 1 du métro de Paris",
+   "Ligne 11 du métro de Paris",
+   "Ligne 14 du métro de Paris",
+   "Ligne 4 du métro de Paris",
+   "Ligne 7 du métro de Paris",
+   "Ligne B du RER d'Île-de-France",
+   "Ligne D du RER d'Île-de-France"
+  ],
+  "declaration": "data/interim/sources_nouvelles/topologue_clh.yaml"
+ },
+ "axis_rail_station": {
+  "center_l93": [
+   652094.7,
+   6862557.4
+  ],
+  "azimut_deg": -12.9,
+  "order_east_verified_west": [
+   "voie 1A",
+   "quai 1",
+   "voie 1B",
+   "voie 3",
+   "quai 3",
+   "voie Z",
+   "quai 4",
+   "voie 4",
+   "voie 2B",
+   "quai 2",
+   "voie 2A"
+  ],
+  "method": "axe principal des quatre quais OSM ; 5 coupes perpendiculaires de -80 m à +80 m ; ordre identique sur les 5 coupes"
+ },
+ "tracks_a_platform": [
+  {
+   "ref_track": "1A",
+   "fids": [
+    "osm:way:135681294"
+   ],
+   "node_stop": 3190768000,
+   "nodes_stop": [
+    {
+     "node": 3190768000,
+     "ref_osm": "1A",
+     "xy_l93": [
+      652159.1,
+      6862501.6
+     ]
+    }
+   ],
+   "lines": [
+    "A"
+   ],
+   "lines_situation_disrupted": [],
+   "sens": "north_to_south",
+   "direction": "RER A vers l'est (Gare de Lyon)",
+   "platforms": [
+    "1"
+   ],
+   "long_length_of_platform_m": {
+    "1": 266
+   },
+   "track_ref_osm": null,
+   "service_osm": null,
+   "level_osm": "-5",
+   "layer_osm": "-5",
+   "deviation_transversal_m_is_positive": 47.4,
+   "evidence": "point d'arrêt OSM ref=1A posé sur la way ; ordre transversal vérifié par 5 coupes perpendiculaires à l'axe des quais ; affectation ligne/sens : relation de ligne OSM + texte Wikipédia (section Quais)",
+   "source": [
+    "osm",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "ref_track": "1B",
+   "fids": [
+    "osm:way:667743424",
+    "osm:way:540442123"
+   ],
+   "node_stop": 3190767999,
+   "nodes_stop": [
+    {
+     "node": 3190767999,
+     "ref_osm": "1B",
+     "xy_l93": [
+      652139.6,
+      6862499.2
+     ]
+    }
+   ],
+   "lines": [
+    "B"
+   ],
+   "lines_situation_disrupted": [],
+   "sens": "north_to_south",
+   "direction": "RER B vers le sud (Saint-Michel)",
+   "platforms": [
+    "1"
+   ],
+   "long_length_of_platform_m": {
+    "1": 258
+   },
+   "track_ref_osm": null,
+   "service_osm": null,
+   "level_osm": "-5",
+   "layer_osm": "-5",
+   "deviation_transversal_m_is_positive": 27.9,
+   "evidence": "point d'arrêt OSM ref=1B posé sur la way ; ordre transversal vérifié par 5 coupes perpendiculaires à l'axe des quais ; affectation ligne/sens : relation de ligne OSM + texte Wikipédia (section Quais)",
+   "source": [
+    "osm",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "ref_track": "3",
+   "fids": [
+    "osm:way:667743423",
+    "osm:way:330993925"
+   ],
+   "node_stop": 3190767998,
+   "nodes_stop": [
+    {
+     "node": 3190767998,
+     "ref_osm": "3",
+     "xy_l93": [
+      652135.3,
+      6862498.5
+     ]
+    }
+   ],
+   "lines": [
+    "D"
+   ],
+   "lines_situation_disrupted": [
+    "B"
+   ],
+   "sens": "north_to_south",
+   "direction": "RER D vers le sud (Gare de Lyon)",
+   "platforms": [
+    "3"
+   ],
+   "long_length_of_platform_m": {
+    "3": 265
+   },
+   "track_ref_osm": "1S",
+   "service_osm": null,
+   "level_osm": "-5",
+   "layer_osm": "-5",
+   "deviation_transversal_m_is_positive": 23.5,
+   "evidence": "point d'arrêt OSM ref=3 posé sur la way ; ordre transversal vérifié par 5 coupes perpendiculaires à l'axe des quais ; affectation ligne/sens : relation de ligne OSM + texte Wikipédia (section Quais)",
+   "source": [
+    "osm",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "ref_track": "Z",
+   "fids": [
+    "osm:way:540442121"
+   ],
+   "node_stop": 3380425728,
+   "nodes_stop": [
+    {
+     "node": 3380425728,
+     "ref_osm": "3Z",
+     "xy_l93": [
+      652092.4,
+      6862611.7
+     ]
+    },
+    {
+     "node": 5895999713,
+     "ref_osm": "4Z",
+     "xy_l93": [
+      652060.9,
+      6862726.9
+     ]
+    }
+   ],
+   "lines": [
+    "D"
+   ],
+   "lines_situation_disrupted": [],
+   "sens": "reversible",
+   "direction": "RER D, sud ou nord (terminus, situation perturbée)",
+   "platforms": [
+    "3",
+    "4"
+   ],
+   "long_length_of_platform_m": {
+    "3": 265,
+    "4": 297
+   },
+   "track_ref_osm": "Z",
+   "service_osm": "crossover",
+   "level_osm": "-5",
+   "layer_osm": "-5",
+   "deviation_transversal_m_is_positive": 12.0,
+   "evidence": "point d'arrêt OSM ref=3Z/4Z posé sur la way ; ordre transversal vérifié par 5 coupes perpendiculaires à l'axe des quais ; affectation ligne/sens : relation de ligne OSM + texte Wikipédia (section Quais)",
+   "source": [
+    "osm",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "ref_track": "4",
+   "fids": [
+    "osm:way:585900401"
+   ],
+   "node_stop": 3190767997,
+   "nodes_stop": [
+    {
+     "node": 3190767997,
+     "ref_osm": "4",
+     "xy_l93": [
+      652049.7,
+      6862725.6
+     ]
+    },
+    {
+     "node": 11576177957,
+     "ref_osm": null,
+     "xy_l93": [
+      652080.8,
+      6862610.5
+     ]
+    }
+   ],
+   "lines": [
+    "D"
+   ],
+   "lines_situation_disrupted": [
+    "B"
+   ],
+   "sens": "south_to_north",
+   "direction": "RER D vers le nord (Gare du Nord)",
+   "platforms": [
+    "4"
+   ],
+   "long_length_of_platform_m": {
+    "4": 297
+   },
+   "track_ref_osm": "2S",
+   "service_osm": null,
+   "level_osm": "-5",
+   "layer_osm": "-5",
+   "deviation_transversal_m_is_positive": 0.4,
+   "evidence": "point d'arrêt OSM ref=4 posé sur la way ; ordre transversal vérifié par 5 coupes perpendiculaires à l'axe des quais ; affectation ligne/sens : relation de ligne OSM + texte Wikipédia (section Quais)",
+   "source": [
+    "osm",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "ref_track": "2B",
+   "fids": [
+    "osm:way:432812204"
+   ],
+   "node_stop": 3190767996,
+   "nodes_stop": [
+    {
+     "node": 3190767996,
+     "ref_osm": "2B",
+     "xy_l93": [
+      652052.8,
+      6862696.1
+     ]
+    }
+   ],
+   "lines": [
+    "B"
+   ],
+   "lines_situation_disrupted": [],
+   "sens": "south_to_north",
+   "direction": "RER B vers le nord (Gare du Nord)",
+   "platforms": [
+    "2"
+   ],
+   "long_length_of_platform_m": {
+    "2": 241
+   },
+   "track_ref_osm": null,
+   "service_osm": null,
+   "level_osm": "-5",
+   "layer_osm": "-5",
+   "deviation_transversal_m_is_positive": -3.8,
+   "evidence": "point d'arrêt OSM ref=2B posé sur la way ; ordre transversal vérifié par 5 coupes perpendiculaires à l'axe des quais ; affectation ligne/sens : relation de ligne OSM + texte Wikipédia (section Quais)",
+   "source": [
+    "osm",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "ref_track": "2A",
+   "fids": [
+    "osm:way:256833481"
+   ],
+   "node_stop": 3190767995,
+   "nodes_stop": [
+    {
+     "node": 3190767995,
+     "ref_osm": "2A",
+     "xy_l93": [
+      652033.3,
+      6862690.4
+     ]
+    }
+   ],
+   "lines": [
+    "A"
+   ],
+   "lines_situation_disrupted": [],
+   "sens": "south_to_north",
+   "direction": "RER A vers l'ouest (Auber)",
+   "platforms": [
+    "2"
+   ],
+   "long_length_of_platform_m": {
+    "2": 232
+   },
+   "track_ref_osm": null,
+   "service_osm": null,
+   "level_osm": "-5",
+   "layer_osm": "-4",
+   "deviation_transversal_m_is_positive": -24.1,
+   "evidence": "point d'arrêt OSM ref=2A posé sur la way ; ordre transversal vérifié par 5 coupes perpendiculaires à l'axe des quais ; affectation ligne/sens : relation de ligne OSM + texte Wikipédia (section Quais)",
+   "source": [
+    "osm",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  }
+ ],
+ "crossovers": [
+  {
+   "id": "S1",
+   "elevation": "south",
+   "of_track": "B voie 2 amont (depuis Saint-Michel)",
+   "to_track": "4",
+   "fids": [
+    "osm:way:330993934"
+   ],
+   "nodes_extremities": [
+    3380425741,
+    3380425743
+   ],
+   "xy_extremities_l93": [
+    [
+     652148.3,
+     6862324.5
+    ],
+    [
+     652137.0,
+     6862397.6
+    ]
+   ],
+   "length_m": 74.0,
+   "service_osm": "crossover",
+   "sens_osm": "forward",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "linked_B_and_of": true,
+   "role": "entrée sud : un train B montant est reçu voie 4 (quai 4, RER D)",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies ; Wikipédia, voie 4 : « ligne B en direction du nord en situation perturbée »",
+   "source": [
+    "osm",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "S2",
+   "elevation": "south",
+   "of_track": "3",
+   "to_track": "B voie 1 aval (vers Saint-Michel)",
+   "fids": [
+    "osm:way:330993933"
+   ],
+   "nodes_extremities": [
+    3380425744,
+    3380233350
+   ],
+   "xy_extremities_l93": [
+    [
+     652167.8,
+     6862393.2
+    ],
+    [
+     652201.8,
+     6862335.4
+    ]
+   ],
+   "length_m": 67.1,
+   "service_osm": "crossover",
+   "sens_osm": "forward",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "linked_B_and_of": true,
+   "role": "sortie sud : un train B descendant reçu voie 3 rejoint le tunnel B vers Saint-Michel",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies ; Wikipédia, voie 3 : « ligne B en direction du sud en situation perturbée »",
+   "source": [
+    "osm",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "S3",
+   "elevation": "south",
+   "of_track": "D voie 2S (depuis Gare de Lyon)",
+   "to_track": "Z",
+   "fids": [
+    "osm:way:330993930"
+   ],
+   "nodes_extremities": [
+    3380233348,
+    3380425745
+   ],
+   "xy_extremities_l93": [
+    [
+     652184.4,
+     6862264.3
+    ],
+    [
+     652143.7,
+     6862424.1
+    ]
+   ],
+   "length_m": 164.9,
+   "service_osm": "siding",
+   "sens_osm": "forward",
+   "lines": [
+    "D"
+   ],
+   "linked_B_and_of": false,
+   "role": "accès sud à la voie Z depuis la voie montante D (service=siding)",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies",
+   "source": [
+    "osm"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "S4",
+   "elevation": "south",
+   "of_track": "Z",
+   "to_track": "D voie 1S (vers Gare de Lyon)",
+   "fids": [
+    "osm:way:330993926"
+   ],
+   "nodes_extremities": [
+    3380425745,
+    3380233349
+   ],
+   "xy_extremities_l93": [
+    [
+     652143.7,
+     6862424.1
+    ],
+    [
+     652197.3,
+     6862311.8
+    ]
+   ],
+   "length_m": 124.5,
+   "service_osm": "siding",
+   "sens_osm": "forward",
+   "lines": [
+    "D"
+   ],
+   "linked_B_and_of": false,
+   "role": "sortie sud de la voie Z vers la voie descendante D (service=siding)",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies",
+   "source": [
+    "osm"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "N1",
+   "elevation": "north",
+   "of_track": "tronc commun B+D voie V1B (depuis Gare du Nord)",
+   "to_track": "3",
+   "fids": [
+    "osm:way:330993925"
+   ],
+   "nodes_extremities": [
+    3380233378,
+    5837300539
+   ],
+   "xy_extremities_l93": [
+    [
+     652031.4,
+     6862884.4
+    ],
+    [
+     652081.3,
+     6862695.1
+    ]
+   ],
+   "length_m": 195.8,
+   "service_osm": null,
+   "sens_osm": "non renseigné",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "linked_B_and_of": true,
+   "role": "entrée nord : bifurcation à l'aiguillage 3380233378 (branche B vers 1B, branche D vers 3) ; un train B descendant peut être reçu voie 3. Voie courante de la ligne D, pas un service=crossover",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies ; tronc commun à deux voies, Wikipédia RER B : « la ligne partage ses voies avec le RER D dans le tunnel »",
+   "source": [
+    "osm",
+    "wikipedia_fr:Ligne B du RER d'Île-de-France",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "N2",
+   "elevation": "north",
+   "of_track": "4",
+   "to_track": "tronc commun B+D voie 2B (vers Gare du Nord)",
+   "fids": [
+    "osm:way:541635239"
+   ],
+   "nodes_extremities": [
+    2965508591,
+    3380233377
+   ],
+   "xy_extremities_l93": [
+    [
+     652047.0,
+     6862736.6
+    ],
+    [
+     652015.6,
+     6862860.7
+    ]
+   ],
+   "length_m": 128.0,
+   "service_osm": null,
+   "sens_osm": "forward",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "linked_B_and_of": true,
+   "role": "sortie nord : convergence à l'aiguillage 3380233377 (2B et 4 vers le tronc commun) ; un train B reçu voie 4 repart vers Gare du Nord. Voie courante de la ligne D, pas un service=crossover",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies ; tronc commun, Wikipédia RER B : « la ligne partage ses voies avec le RER D dans le tunnel »",
+   "source": [
+    "osm",
+    "wikipedia_fr:Ligne B du RER d'Île-de-France",
+    "wikipedia_fr:Gare de Châtelet - Les Halles"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "N3",
+   "elevation": "north",
+   "of_track": "tronc commun B+D voie V1B (depuis Gare du Nord)",
+   "to_track": "Z",
+   "fids": [
+    "osm:way:330993929"
+   ],
+   "nodes_extremities": [
+    3380425761,
+    3380425758
+   ],
+   "xy_extremities_l93": [
+    [
+     651992.4,
+     6863045.0
+    ],
+    [
+     652000.3,
+     6862978.0
+    ]
+   ],
+   "length_m": 67.4,
+   "service_osm": "crossover",
+   "sens_osm": "non renseigné",
+   "lines": [
+    "D"
+   ],
+   "linked_B_and_of": false,
+   "role": "entrée nord de la voie Z depuis la voie descendante du tronc commun (usage D selon Wikipédia ; physiquement accessible à un train B)",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies",
+   "source": [
+    "osm"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "N4",
+   "elevation": "north",
+   "of_track": "Z",
+   "to_track": "tronc commun B+D voie 2B (vers Gare du Nord)",
+   "fids": [
+    "osm:way:539777638"
+   ],
+   "nodes_extremities": [
+    3380425758,
+    3380425762
+   ],
+   "xy_extremities_l93": [
+    [
+     652000.3,
+     6862978.0
+    ],
+    [
+     651980.5,
+     6863084.3
+    ]
+   ],
+   "length_m": 108.1,
+   "service_osm": "crossover",
+   "sens_osm": "non renseigné",
+   "lines": [
+    "D"
+   ],
+   "linked_B_and_of": false,
+   "role": "sortie nord de la voie Z vers la voie montante du tronc commun (retournement des trains D terminus)",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies",
+   "source": [
+    "osm"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "N5",
+   "elevation": "north",
+   "of_track": "Z (prolongement nord)",
+   "to_track": "3",
+   "fids": [
+    "osm:way:330993932"
+   ],
+   "nodes_extremities": [
+    3380425757,
+    3380425754
+   ],
+   "xy_extremities_l93": [
+    [
+     652047.4,
+     6862776.9
+    ],
+    [
+     652070.6,
+     6862733.8
+    ]
+   ],
+   "length_m": 48.9,
+   "service_osm": "crossover",
+   "sens_osm": "forward",
+   "lines": [
+    "D"
+   ],
+   "linked_B_and_of": false,
+   "role": "liaison entre le prolongement nord de la voie Z et la tête nord de la voie 3 (réception voie 3 depuis Z, ou départ de la voie 3 vers le nord via Z et N4)",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies",
+   "source": [
+    "osm"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "N6",
+   "elevation": "north",
+   "of_track": "A voie 1 amont (depuis Auber, amont de 1A)",
+   "to_track": "1B",
+   "fids": [
+    "osm:way:330993935"
+   ],
+   "nodes_extremities": [
+    3380425755,
+    3380425752
+   ],
+   "xy_extremities_l93": [
+    [
+     652072.4,
+     6862817.4
+    ],
+    [
+     652079.3,
+     6862718.8
+    ]
+   ],
+   "length_m": 98.9,
+   "service_osm": "crossover",
+   "sens_osm": "forward",
+   "lines": [
+    "A",
+    "B"
+   ],
+   "linked_B_and_of": false,
+   "role": "communication A/B côté nord, sens descendant (même quai 1)",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies",
+   "source": [
+    "osm"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "N7",
+   "elevation": "north",
+   "of_track": "2B",
+   "to_track": "A voie 2 aval (vers Auber, aval de 2A)",
+   "fids": [
+    "osm:way:330993931"
+   ],
+   "nodes_extremities": [
+    3380425753,
+    3380425756
+   ],
+   "xy_extremities_l93": [
+    [
+     652048.2,
+     6862714.3
+    ],
+    [
+     652016.3,
+     6862781.6
+    ]
+   ],
+   "length_m": 74.5,
+   "service_osm": "crossover",
+   "sens_osm": "forward",
+   "lines": [
+    "A",
+    "B"
+   ],
+   "linked_B_and_of": false,
+   "role": "communication A/B côté nord, sens montant (même quai 2)",
+   "outside_footprint_pilot": false,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies",
+   "source": [
+    "osm"
+   ],
+   "origin": "osm",
+   "republishable": true
+  },
+  {
+   "id": "N8",
+   "elevation": "north",
+   "of_track": "tronc commun B+D voie 2B",
+   "to_track": "tronc commun B+D voie V1B",
+   "fids": [
+    "osm:way:607319054"
+   ],
+   "nodes_extremities": [
+    5222676784,
+    5755816755
+   ],
+   "xy_extremities_l93": [
+    [
+     651973.5,
+     6863187.9
+    ],
+    [
+     651982.9,
+     6863277.2
+    ]
+   ],
+   "length_m": 89.7,
+   "service_osm": "crossover",
+   "sens_osm": "non renseigné",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "linked_B_and_of": false,
+   "role": "communication entre les deux voies du tronc commun, environ 100 à 200 m au nord de la limite du pilote",
+   "outside_footprint_pilot": true,
+   "evidence": "way OSM raccordée par nœuds communs aux deux voies",
+   "source": [
+    "osm"
+   ],
+   "origin": "osm",
+   "republishable": true
+  }
+ ],
+ "crossovers_context": {
+  "north": {
+   "finding": "B et D partagent les deux voies du tunnel vers Gare du Nord : côté nord, la liaison B/D est la bifurcation elle-même (aiguillages 3380233378 et 3380233377), pas une way service=crossover",
+   "quote": "la ligne partage ses voies avec le RER D dans le tunnel",
+   "source": "wikipedia_fr:Ligne B du RER d'Île-de-France"
+  },
+  "south": {
+   "finding": "B (vers Saint-Michel) et D (vers Gare de Lyon) ont des tunnels distincts : côté sud, la liaison B/D passe par deux ways service=crossover (S1, S2)",
+   "quote": "deux tunnels à voie unique entre la gare souterraine",
+   "source": "wikipedia_fr:Ligne D du RER d'Île-de-France"
+  },
+  "assumed_crossover": null,
+  "conclusion": "OSM porte un chemin B par les voies D dans chaque sens (voir chemins_verifies) : aucune communication B/D supposée n'est nécessaire"
+ },
+ "verified_paths": {
+  "B_rising_by_track_4": {
+   "from": "tunnel B depuis Saint-Michel (nœud 5836211906)",
+   "via_stop": 3190767997,
+   "to": "tronc commun vers Gare du Nord (nœud 3380425762)",
+   "fids": [
+    "osm:way:256833480",
+    "osm:way:330993934",
+    "osm:way:585900401",
+    "osm:way:541635239",
+    "osm:way:330993923"
+   ]
+  },
+  "B_descendant_by_track_3": {
+   "from": "tronc commun depuis Gare du Nord (nœud 2624635196)",
+   "via_stop": 3190767998,
+   "to": "tunnel B vers Saint-Michel (nœud 5836211902)",
+   "fids": [
+    "osm:way:256833478",
+    "osm:way:330993925",
+    "osm:way:667743423",
+    "osm:way:1465286298",
+    "osm:way:330993933",
+    "osm:way:330993924"
+   ]
+  },
+  "B_rising_normal_2B": {
+   "fids": [
+    "osm:way:256833480",
+    "osm:way:432812204",
+    "osm:way:540442122",
+    "osm:way:330993923"
+   ]
+  },
+  "B_descendant_normal_1B": {
+   "fids": [
+    "osm:way:256833478",
+    "osm:way:432812205",
+    "osm:way:540442123",
+    "osm:way:667743424",
+    "osm:way:330993924"
+   ]
+  },
+  "of_rising_normal_4": {
+   "fids": [
+    "osm:way:256833479",
+    "osm:way:1465287084",
+    "osm:way:585900401",
+    "osm:way:541635239",
+    "osm:way:330993923"
+   ]
+  },
+  "of_descendant_normal_3": {
+   "fids": [
+    "osm:way:256833478",
+    "osm:way:330993925",
+    "osm:way:667743423",
+    "osm:way:1465286298",
+    "osm:way:585900402"
+   ]
+  },
+  "of_south_to_Z_then_north": {
+   "fids": [
+    "osm:way:256833479",
+    "osm:way:330993930",
+    "osm:way:540442121",
+    "osm:way:539777638"
+   ]
+  },
+  "of_north_to_Z_then_south": {
+   "fids": [
+    "osm:way:256833478",
+    "osm:way:330993929",
+    "osm:way:540442121",
+    "osm:way:330993926",
+    "osm:way:585900402"
+   ]
+  }
+ },
+ "crossovers_metro": [
+  {
+   "id": "M7-Z",
+   "line": "M7",
+   "place": "interstation Pont Neuf - Châtelet, sous le quai de la Mégisserie",
+   "of_track": "voie de circulation (une extrémité)",
+   "to_track": "voie de circulation (l'autre extrémité)",
+   "assumed": {
+    "of_node": null,
+    "to_node": null,
+    "length_m": 100,
+    "sigma_length_m": 50,
+    "method": "cite (ordre de grandeur du texte)",
+    "note": "non placée : OSM ne trace ici qu'une way pour la ligne (plus le doublon isolé, voir m7_troncons_isoles) ; à placer entre les deux voies, entre l'extrémité est des quais de Pont Neuf et l'extrémité ouest des quais M7 de Châtelet"
+   },
+   "evidence": "texte Wikipédia (Ligne 7, tracé) : « le tunnel est élargi à trois voies sur une centaine de mètres » ; « une voie de garage centrale, raccordée à une voie de circulation »",
+   "quote": "une voie de garage centrale, raccordée à une voie de circulation",
+   "source": "wikipedia_fr:Ligne 7 du métro de Paris",
+   "origin": "assumed",
+   "republishable": true,
+   "confidence": 0.85,
+   "note": "le côté de raccordement à chaque extrémité n'est pas dit par le texte"
+  }
+ ],
+ "switches": [
+  {
+   "node": 3380233348,
+   "xy_l93": [
+    652184.4,
+    6862264.3
+   ],
+   "network": "RER",
+   "tracks": [
+    "D voie 2S (depuis Gare de Lyon)",
+    "raccord 330993930",
+    "D voie 2S amont (Gare de Lyon vers 4)"
+   ],
+   "fids": [
+    "osm:way:256833479",
+    "osm:way:330993930",
+    "osm:way:1465287084"
+   ],
+   "elevation": "south",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380233349,
+   "xy_l93": [
+    652197.3,
+    6862311.8
+   ],
+   "network": "RER",
+   "tracks": [
+    "raccord 330993926",
+    "D voie 1S (vers Gare de Lyon)",
+    "D voie 1S aval (3 vers Gare de Lyon)"
+   ],
+   "fids": [
+    "osm:way:330993926",
+    "osm:way:585900402",
+    "osm:way:1465286298"
+   ],
+   "elevation": "south",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380425741,
+   "xy_l93": [
+    652148.3,
+    6862324.5
+   ],
+   "network": "RER",
+   "tracks": [
+    "B voie 2 amont (Saint-Michel vers 2B)",
+    "communication 330993934",
+    "2B"
+   ],
+   "fids": [
+    "osm:way:256833480",
+    "osm:way:330993934",
+    "osm:way:432812204"
+   ],
+   "elevation": "south",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true,
+   "note": "origine de la communication S1 (B montant vers voie 4)"
+  },
+  {
+   "node": 3380425744,
+   "xy_l93": [
+    652167.8,
+    6862393.2
+   ],
+   "network": "RER",
+   "tracks": [
+    "communication 330993933",
+    "D voie 1S aval (3 vers Gare de Lyon)"
+   ],
+   "fids": [
+    "osm:way:330993933",
+    "osm:way:1465286298"
+   ],
+   "elevation": "south",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true,
+   "note": "origine de la communication S2 sur la voie D descendante (aval de la voie 3)"
+  },
+  {
+   "node": 3380425743,
+   "xy_l93": [
+    652137.0,
+    6862397.6
+   ],
+   "network": "RER",
+   "tracks": [
+    "communication 330993934",
+    "4"
+   ],
+   "fids": [
+    "osm:way:330993934",
+    "osm:way:585900401"
+   ],
+   "elevation": "south",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true,
+   "note": "arrivée de S1 sur la voie 4"
+  },
+  {
+   "node": 3380425745,
+   "xy_l93": [
+    652143.7,
+    6862424.1
+   ],
+   "network": "RER",
+   "tracks": [
+    "raccord 330993926",
+    "raccord 330993930",
+    "Z"
+   ],
+   "fids": [
+    "osm:way:330993926",
+    "osm:way:330993930",
+    "osm:way:540442121"
+   ],
+   "elevation": "south",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true,
+   "note": "un seul nœud pour trois branches (voie Z et deux raccords vers les voies D) : représente au moins deux appareils de voie réels"
+  },
+  {
+   "node": 3380425753,
+   "xy_l93": [
+    652048.2,
+    6862714.3
+   ],
+   "network": "RER",
+   "tracks": [
+    "communication 330993931",
+    "2B",
+    "B voie 2 aval (2B vers tronc commun)"
+   ],
+   "fids": [
+    "osm:way:330993931",
+    "osm:way:432812204",
+    "osm:way:540442122"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380425752,
+   "xy_l93": [
+    652079.3,
+    6862718.8
+   ],
+   "network": "RER",
+   "tracks": [
+    "communication 330993935",
+    "B voie 1 amont (tronc commun vers 1B)",
+    "1B (amorce nord)"
+   ],
+   "fids": [
+    "osm:way:330993935",
+    "osm:way:432812205",
+    "osm:way:540442123"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380425754,
+   "xy_l93": [
+    652070.6,
+    6862733.8
+   ],
+   "network": "RER",
+   "tracks": [
+    "D voie 1 amont (tronc commun vers 3)",
+    "communication 330993932"
+   ],
+   "fids": [
+    "osm:way:330993925",
+    "osm:way:330993932"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380425757,
+   "xy_l93": [
+    652047.4,
+    6862776.9
+   ],
+   "network": "RER",
+   "tracks": [
+    "communication 330993932",
+    "Z"
+   ],
+   "fids": [
+    "osm:way:330993932",
+    "osm:way:540442121"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380425756,
+   "xy_l93": [
+    652016.3,
+    6862781.6
+   ],
+   "network": "RER",
+   "tracks": [
+    "communication 330993931",
+    "A voie 2 aval (2A vers Auber)"
+   ],
+   "fids": [
+    "osm:way:330993931",
+    "osm:way:539777641"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380425755,
+   "xy_l93": [
+    652072.4,
+    6862817.4
+   ],
+   "network": "RER",
+   "tracks": [
+    "1A",
+    "communication 330993935"
+   ],
+   "fids": [
+    "osm:way:135681294",
+    "osm:way:330993935"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380233377,
+   "xy_l93": [
+    652015.6,
+    6862860.7
+   ],
+   "network": "RER",
+   "tracks": [
+    "tronc commun B+D voie 2B (vers Gare du Nord)",
+    "B voie 2 aval (2B vers tronc commun)",
+    "D voie 2 aval (4 vers tronc commun)"
+   ],
+   "fids": [
+    "osm:way:330993923",
+    "osm:way:540442122",
+    "osm:way:541635239"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true,
+   "note": "convergence nord B/D, sens montant (2B et 4 vers le tronc commun)"
+  },
+  {
+   "node": 3380233378,
+   "xy_l93": [
+    652031.4,
+    6862884.4
+   ],
+   "network": "RER",
+   "tracks": [
+    "tronc commun B+D voie V1B (depuis Gare du Nord)",
+    "D voie 1 amont (tronc commun vers 3)",
+    "B voie 1 amont (tronc commun vers 1B)"
+   ],
+   "fids": [
+    "osm:way:256833478",
+    "osm:way:330993925",
+    "osm:way:432812205"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true,
+   "note": "bifurcation nord B/D, sens descendant (tronc commun vers 1B ou vers 3)"
+  },
+  {
+   "node": 3380425758,
+   "xy_l93": [
+    652000.3,
+    6862978.0
+   ],
+   "network": "RER",
+   "tracks": [
+    "communication 330993929",
+    "communication 539777638",
+    "Z"
+   ],
+   "fids": [
+    "osm:way:330993929",
+    "osm:way:539777638",
+    "osm:way:540442121"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true,
+   "note": "un seul nœud pour trois branches (voie Z, communications N3 et N4) : représente au moins deux appareils de voie réels"
+  },
+  {
+   "node": 3380425761,
+   "xy_l93": [
+    651992.4,
+    6863045.0
+   ],
+   "network": "RER",
+   "tracks": [
+    "tronc commun B+D voie V1B (depuis Gare du Nord)",
+    "communication 330993929"
+   ],
+   "fids": [
+    "osm:way:256833478",
+    "osm:way:330993929"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380425762,
+   "xy_l93": [
+    651980.5,
+    6863084.3
+   ],
+   "network": "RER",
+   "tracks": [
+    "tronc commun B+D voie 2B (vers Gare du Nord)",
+    "communication 539777638",
+    "tronc commun B+D voie 2B (suite nord)"
+   ],
+   "fids": [
+    "osm:way:330993923",
+    "osm:way:539777638",
+    "osm:way:585488093"
+   ],
+   "elevation": "north",
+   "assumed": false,
+   "origin": "osm",
+   "evidence": "nœud OSM railway=switch",
+   "source": "osm",
+   "republishable": true
+  },
+  {
+   "node": 3380233350,
+   "xy_l93": [
+    652201.8,
+    6862335.4
+   ],
+   "network": "RER",
+   "tracks": [
+    "B voie 1 aval (1B vers Saint-Michel)",
+    "communication 330993933",
+    "1B"
+   ],
+   "fids": [
+    "osm:way:330993924",
+    "osm:way:330993933",
+    "osm:way:667743424"
+   ],
+   "assumed": false,
+   "origin": "inferred",
+   "evidence": "nœud OSM commun à trois branches de voie, sans tag railway=switch (topologie OSM)",
+   "source": "osm",
+   "republishable": true,
+   "outside_footprint_pilot": false,
+   "note": "arrivée de la communication S2 sur la voie B descendante (jonction 1B / S2 / tunnel vers Saint-Michel) : aiguillage certain, tag manquant dans OSM"
+  },
+  {
+   "node": 11563929744,
+   "xy_l93": [
+    652101.3,
+    6862182.4
+   ],
+   "network": "M11",
+   "tracks": [
+    "M11 tiroir d'arrière-gare",
+    "M11 raccord voie d'arrivée - tiroir"
+   ],
+   "fids": [
+    "osm:way:321058969",
+    "osm:way:1244037171"
+   ],
+   "assumed": false,
+   "origin": "inferred",
+   "evidence": "nœud OSM commun à trois branches de voie, sans tag railway=switch (topologie OSM)",
+   "source": "osm",
+   "republishable": true,
+   "outside_footprint_pilot": true,
+   "note": "terminus M11 : raccord de la voie d'arrivée au tiroir"
+  },
+  {
+   "node": 11563929745,
+   "xy_l93": [
+    652090.7,
+    6862187.0
+   ],
+   "network": "M11",
+   "tracks": [
+    "M11 tiroir d'arrière-gare",
+    "M11 raccord troisième voie - tiroir"
+   ],
+   "fids": [
+    "osm:way:321058969",
+    "osm:way:1244037172"
+   ],
+   "assumed": false,
+   "origin": "inferred",
+   "evidence": "nœud OSM commun à trois branches de voie, sans tag railway=switch (topologie OSM)",
+   "source": "osm",
+   "republishable": true,
+   "outside_footprint_pilot": true,
+   "note": "terminus M11 : raccord de la troisième voie (sud) au tiroir"
+  },
+  {
+   "node": 11563929678,
+   "xy_l93": [
+    652262.1,
+    6862110.7
+   ],
+   "network": "M11",
+   "tracks": [
+    "M11 troisième voie (sud)",
+    "M11 voie de départ (vers Hôtel de Ville)"
+   ],
+   "fids": [
+    "osm:way:1244037169",
+    "osm:way:1449404795"
+   ],
+   "assumed": false,
+   "origin": "inferred",
+   "evidence": "nœud OSM commun à trois branches de voie, sans tag railway=switch (topologie OSM)",
+   "source": "osm",
+   "republishable": true,
+   "outside_footprint_pilot": true,
+   "note": "terminus M11 : raccord de la troisième voie (sud) à la voie de départ vers Hôtel de Ville"
+  },
+  {
+   "node": null,
+   "xy_l93": null,
+   "network": "M7",
+   "tracks": [
+    "M7 voie de circulation",
+    "voie de garage centrale (Z)"
+   ],
+   "fids": [
+    "osm:way:49993490"
+   ],
+   "place": "interstation Pont Neuf - Châtelet, extrémité côté Pont Neuf",
+   "assumed": true,
+   "origin": "assumed",
+   "evidence": "texte Wikipédia : « une voie de garage centrale, raccordée à une voie de circulation »",
+   "source": "wikipedia_fr:Ligne 7 du métro de Paris",
+   "republishable": true,
+   "crossover": "M7-Z",
+   "note": "non placé"
+  },
+  {
+   "node": null,
+   "xy_l93": null,
+   "network": "M7",
+   "tracks": [
+    "M7 voie de circulation",
+    "voie de garage centrale (Z)"
+   ],
+   "fids": [
+    "osm:way:49993490",
+    "osm:way:576298610"
+   ],
+   "place": "interstation Pont Neuf - Châtelet, extrémité côté Châtelet",
+   "assumed": true,
+   "origin": "assumed",
+   "evidence": "texte Wikipédia : « une voie de garage centrale, raccordée à une voie de circulation »",
+   "source": "wikipedia_fr:Ligne 7 du métro de Paris",
+   "republishable": true,
+   "crossover": "M7-Z",
+   "note": "non placé"
+  }
+ ],
+ "metro": [
+  {
+   "line": "M1",
+   "station": "Châtelet",
+   "in_footprint_pilot": true,
+   "fids_tracks": [
+    "osm:way:525012821",
+    "osm:way:531018896"
+   ],
+   "detail_tracks": {
+    "osm:way:525012821": "voie nord, vers La Défense (longe le quai 394652572)",
+    "osm:way:531018896": "voie sud, vers Château de Vincennes (longe le quai 591790618)"
+   },
+   "nodes_stop": [
+    3175323853,
+    5226630384
+   ],
+   "platforms_osm": [
+    {
+     "osm_id": "way/394652572",
+     "geometry": "surface",
+     "level": "-2",
+     "layer": NaN,
+     "surface_m2": 273,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M1 / Châtelet"
+    },
+    {
+     "osm_id": "way/591790618",
+     "geometry": "surface",
+     "level": "-2",
+     "layer": NaN,
+     "surface_m2": 289,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M1 / Châtelet"
+    },
+    {
+     "osm_id": "way/330978942",
+     "geometry": "bord de quai (ligne)",
+     "level": NaN,
+     "layer": "-2",
+     "surface_m2": null,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M1 / Châtelet"
+    },
+    {
+     "osm_id": "way/330978943",
+     "geometry": "bord de quai (ligne)",
+     "level": NaN,
+     "layer": "-2",
+     "surface_m2": null,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M1 / Châtelet"
+    }
+   ],
+   "level_osm": {
+    "platforms": "-2",
+    "tracks": "-2 (525012821) ; absent (531018896)"
+   },
+   "layer_osm": {
+    "platforms": "-2 (bords de quai) ; absent (surfaces)",
+    "tracks": "-2"
+   },
+   "fids_line_footprint": [
+    "osm:way:525012821",
+    "osm:way:531018896",
+    "osm:way:531018897"
+   ],
+   "gaps": [
+    "aucun appareil de voie dans OSM",
+    "level absent sur la way 531018896",
+    "deux quais décrits deux fois (surface + bord de quai)"
+   ],
+   "evidence": "Wikipédia : « à deux quais encadrant deux voies sous une voûte elliptique »",
+   "source": [
+    "osm",
+    "wikipedia_fr:Châtelet (métro de Paris)"
+   ]
+  },
+  {
+   "line": "M4",
+   "station": "Châtelet",
+   "in_footprint_pilot": true,
+   "fids_tracks": [
+    "osm:way:605581742",
+    "osm:way:576319285",
+    "osm:way:576319355",
+    "osm:way:1445819586",
+    "osm:way:576319354"
+   ],
+   "detail_tracks": {
+    "osm:way:605581742": "voie ouest, vers Bagneux (de Les Halles à Châtelet)",
+    "osm:way:576319285": "voie ouest, suite sud",
+    "osm:way:576319355": "voie est, vers Porte de Clignancourt (arrivée en station)",
+    "osm:way:1445819586": "voie est, sortie nord de la station",
+    "osm:way:576319354": "voie est, de Châtelet vers Les Halles"
+   },
+   "nodes_stop": [
+    3164606078,
+    5527816418
+   ],
+   "platforms_osm": [
+    {
+     "osm_id": "way/330978940",
+     "geometry": "surface",
+     "level": "-3.5",
+     "layer": NaN,
+     "surface_m2": 292,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M4 / Châtelet (Métro 4)"
+    },
+    {
+     "osm_id": "way/330978941",
+     "geometry": "surface",
+     "level": "-3.5",
+     "layer": NaN,
+     "surface_m2": 289,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M4 / Châtelet (Métro 4)"
+    }
+   ],
+   "level_osm": {
+    "platforms": "-3.5",
+    "tracks": "-3.5 (605581742, 576319355) ; absent (576319354, 576319285, 1445819586)"
+   },
+   "layer_osm": {
+    "platforms": "missing",
+    "tracks": "-3 (605581742) ; -2 (576319355, 576319285) ; -4 (576319354, 1445819586)"
+   },
+   "fids_line_footprint": [
+    "osm:way:1244037176",
+    "osm:way:1244037177",
+    "osm:way:1445819582",
+    "osm:way:1445819583",
+    "osm:way:1445819584",
+    "osm:way:1445819585",
+    "osm:way:1445819586",
+    "osm:way:576317671",
+    "osm:way:576319285",
+    "osm:way:576319354",
+    "osm:way:576319355",
+    "osm:way:605581740",
+    "osm:way:605581742",
+    "osm:way:629824239",
+    "osm:way:629824240",
+    "osm:way:996669199",
+    "osm:way:996669201"
+   ],
+   "gaps": [
+    "aucun appareil de voie dans OSM",
+    "layer incohérent entre les deux voies d'une même station (-3, -2, -4) : inutilisable comme altitude",
+    "au sud, les ways 996669199/996669201 portent layer=-2 comme la ligne 1 qu'elles croisent : ordre vertical indéterminé par OSM seul"
+   ],
+   "evidence": "Wikipédia : « à deux quais encadrant deux voies sous une voûte elliptique »",
+   "source": [
+    "osm",
+    "wikipedia_fr:Châtelet (métro de Paris)"
+   ]
+  },
+  {
+   "line": "M4",
+   "station": "Les Halles",
+   "in_footprint_pilot": true,
+   "fids_tracks": [
+    "osm:way:605581740",
+    "osm:way:605581742",
+    "osm:way:1445819584",
+    "osm:way:1445819585",
+    "osm:way:576317671"
+   ],
+   "detail_tracks": {
+    "osm:way:605581740": "voie ouest (vers Bagneux), longe le quai 331602720",
+    "osm:way:605581742": "voie ouest, sortie sud",
+    "osm:way:1445819584": "voie est (vers Porte de Clignancourt), longe le quai 331602721",
+    "osm:way:1445819585": "voie est, entrée sud",
+    "osm:way:576317671": "voie est, sortie nord"
+   },
+   "nodes_stop": [
+    264513655,
+    5527818022
+   ],
+   "platforms_osm": [
+    {
+     "osm_id": "way/331602720",
+     "geometry": "surface",
+     "level": "-2",
+     "layer": "-2",
+     "surface_m2": 511,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M4 / Les Halles"
+    },
+    {
+     "osm_id": "way/331602721",
+     "geometry": "surface",
+     "level": "-2",
+     "layer": "-2",
+     "surface_m2": 483,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M4 / Les Halles"
+    }
+   ],
+   "level_osm": {
+    "platforms": "-2",
+    "tracks": "-2"
+   },
+   "layer_osm": {
+    "platforms": "-2",
+    "tracks": "-3"
+   },
+   "fids_line_footprint": [
+    "osm:way:1244037176",
+    "osm:way:1244037177",
+    "osm:way:1445819582",
+    "osm:way:1445819583",
+    "osm:way:1445819584",
+    "osm:way:1445819585",
+    "osm:way:1445819586",
+    "osm:way:576317671",
+    "osm:way:576319285",
+    "osm:way:576319354",
+    "osm:way:576319355",
+    "osm:way:605581740",
+    "osm:way:605581742",
+    "osm:way:629824239",
+    "osm:way:629824240",
+    "osm:way:996669199",
+    "osm:way:996669201"
+   ],
+   "gaps": [
+    "les ways 1445819584, 576317671 et 605581740 portent une note OSM disant que la voie est à déplacer (tracé de la station d'origine) : position en plan douteuse de quelques dizaines de mètres, alors que les quais OSM longent bien ces ways à 1,4 m",
+    "pas de mur central ni de demi-stations dans OSM (deux quais latéraux seulement)",
+    "aucun appareil de voie"
+   ],
+   "evidence": "Wikipédia : « Chaque demi-station comprend une voie du côté du mur »",
+   "source": [
+    "osm",
+    "wikipedia_fr:Les Halles (métro de Paris)"
+   ]
+  },
+  {
+   "line": "M7",
+   "station": "Châtelet",
+   "in_footprint_pilot": false,
+   "fids_tracks": [
+    "osm:way:49993490"
+   ],
+   "detail_tracks": {
+    "osm:way:49993490": "way unique passant entre les deux quais : représente à elle seule les deux voies (2 576 m d'un seul tenant depuis Pont Neuf vers le sud-est)"
+   },
+   "nodes_stop": [
+    3164606077
+   ],
+   "platforms_osm": [
+    {
+     "osm_id": "way/330993920",
+     "geometry": "surface",
+     "level": "-1",
+     "layer": "-2",
+     "surface_m2": 540,
+     "in_footprint_pilot": false,
+     "attribution_network_platforms": "M4;M7 / Cité"
+    },
+    {
+     "osm_id": "way/330993922",
+     "geometry": "surface",
+     "level": "-1",
+     "layer": "-2",
+     "surface_m2": 539,
+     "in_footprint_pilot": false,
+     "attribution_network_platforms": "M4;M7 / Cité"
+    }
+   ],
+   "level_osm": {
+    "platforms": "-1",
+    "tracks": "missing"
+   },
+   "layer_osm": {
+    "platforms": "-2",
+    "tracks": "-3"
+   },
+   "fids_line_footprint": [
+    "osm:way:49993490",
+    "osm:way:576298604",
+    "osm:way:576298610",
+    "osm:way:576298615",
+    "osm:way:576298636"
+   ],
+   "gaps": [
+    "station hors de l'emprise pilote (130 m au sud de sa limite) : absente de pilote_objets",
+    "une seule way pour les deux voies ; la seconde voie n'existe que sous forme du doublon isolé 576298636 + 576298610 (voir m7_troncons_isoles)",
+    "quais 330993920 et 330993922 attribués à tort à « M4;M7 / Cité » dans reseau_quais (attribution par proximité) : ce sont les quais M7 de Châtelet",
+    "voie de garage centrale Pont Neuf - Châtelet absente d'OSM (M7-Z)",
+    "layer des voies (-3) sous celui des quais (-2) et sous celui de la ligne 4 (-2), contraire aux textes"
+   ],
+   "evidence": "Wikipédia : « à deux quais encadrant deux voies sous une voûte elliptique »",
+   "source": [
+    "osm",
+    "wikipedia_fr:Châtelet (métro de Paris)"
+   ]
+  },
+  {
+   "line": "M11",
+   "station": "Châtelet",
+   "in_footprint_pilot": false,
+   "fids_tracks": [
+    "osm:way:1244037168",
+    "osm:way:1449404795",
+    "osm:way:1244037169",
+    "osm:way:321058969",
+    "osm:way:1244037171",
+    "osm:way:1244037172"
+   ],
+   "detail_tracks": {
+    "osm:way:1244037168": "voie d'arrivée (depuis Hôtel de Ville) jusqu'au point d'arrêt 11563901368",
+    "osm:way:1449404795": "voie de départ (vers Hôtel de Ville) depuis le point d'arrêt 3164606088",
+    "osm:way:1244037169": "troisième voie, côté sud",
+    "osm:way:321058969": "tiroir d'arrière-gare (113 m, en impasse au nœud 3175323855, seul tronçon dans l'emprise pilote)",
+    "osm:way:1244037171": "raccord voie d'arrivée - tiroir",
+    "osm:way:1244037172": "raccord troisième voie - tiroir"
+   },
+   "nodes_stop": [
+    11563901368,
+    3164606088
+   ],
+   "platforms_osm": [
+    {
+     "osm_id": "way/566440014",
+     "geometry": "surface",
+     "level": "-2",
+     "layer": "-2",
+     "surface_m2": 492,
+     "in_footprint_pilot": false,
+     "attribution_network_platforms": "M11 / Châtelet"
+    },
+    {
+     "osm_id": "way/566440015",
+     "geometry": "surface",
+     "level": "-2",
+     "layer": "-2",
+     "surface_m2": 493,
+     "in_footprint_pilot": false,
+     "attribution_network_platforms": "M11 / Châtelet"
+    }
+   ],
+   "level_osm": {
+    "platforms": "-2",
+    "tracks": "missing"
+   },
+   "layer_osm": {
+    "platforms": "-2",
+    "tracks": "-3 (voies à quai) ; -2 (tiroir et raccords) ; -7 sur la way 756780027 (2,1 km, incohérent avec sa jumelle 1244037170 à -3)"
+   },
+   "fids_line_footprint": [
+    "osm:way:1244037170",
+    "osm:way:321058969",
+    "osm:way:756780027"
+   ],
+   "gaps": [
+    "les quais M11 existent dans OSM (ways 566440014 et 566440015, level=-2) mais à 40-50 m au sud de la limite de l'emprise pilote : le constat « M11 sans quai » de l'audit vient de la découpe, pas d'OSM",
+    "arrière-gare : un seul tiroir tracé sur les trois voies de garage décrites ; ouvrage en impasse d'avant-gare (trois voies) absent : 5 voies de garage manquantes",
+    "aucun nœud railway=switch (3 jonctions déduites de la topologie)",
+    "level absent sur toutes les voies"
+   ],
+   "evidence": "Wikipédia : « deux quais encadrant deux voies ainsi qu'une troisième voie côté sud » ; « trois voies à quai, trois voies de garage en arrière-gare »",
+   "source": [
+    "osm",
+    "wikipedia_fr:Châtelet (métro de Paris)",
+    "wikipedia_fr:Ligne 11 du métro de Paris"
+   ]
+  },
+  {
+   "line": "M14",
+   "station": "Châtelet",
+   "in_footprint_pilot": true,
+   "fids_tracks": [
+    "osm:way:445446055",
+    "osm:way:1229873148"
+   ],
+   "detail_tracks": {
+    "osm:way:445446055": "voie 1 (way de 3,2 km)",
+    "osm:way:1229873148": "voie 2 (way de 3,2 km)"
+   },
+   "nodes_stop": [
+    3146958063,
+    11405200446
+   ],
+   "platforms_osm": [
+    {
+     "osm_id": "way/567437776",
+     "geometry": "surface",
+     "level": "-5",
+     "layer": NaN,
+     "surface_m2": 748,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M14 / Châtelet"
+    },
+    {
+     "osm_id": "way/567437777",
+     "geometry": "surface",
+     "level": "-5",
+     "layer": NaN,
+     "surface_m2": 522,
+     "in_footprint_pilot": true,
+     "attribution_network_platforms": "M14 / Châtelet"
+    }
+   ],
+   "level_osm": {
+    "platforms": "-5",
+    "tracks": "-5"
+   },
+   "layer_osm": {
+    "platforms": "missing",
+    "tracks": "-6 (au nord du nœud 4318493041) ; -4 puis -5 au sud-est (ways 1219562945, 1229873149, hors emprise)"
+   },
+   "fids_line_footprint": [
+    "osm:way:1229873148",
+    "osm:way:445446055"
+   ],
+   "gaps": [
+    "aucun appareil de voie dans OSM",
+    "layer absent sur les quais",
+    "level=-5 identique à celui des quais RER : niveaux de deux ouvrages distincts, à ne pas confondre en altitude"
+   ],
+   "evidence": "OSM (quais en surface, level=-5)",
+   "source": [
+    "osm"
+   ]
+  }
+ ],
+ "metro_neighboring_stations": [
+  {
+   "line": "M1",
+   "station": "Louvre - Rivoli",
+   "platforms_osm": [
+    "way/394652535",
+    "way/394652562"
+   ],
+   "note": "dans l'emprise pilote, hors pôle"
+  },
+  {
+   "line": "M7",
+   "station": "Pont Neuf",
+   "platforms_osm": [
+    "way/576298626",
+    "way/1104897796"
+   ],
+   "note": "dans l'emprise pilote, hors pôle ; les deux ways M7 parallèles y longent chacune un quai"
+  },
+  {
+   "line": "M4",
+   "station": "Étienne Marcel",
+   "platforms_osm": [
+    "way/629807463",
+    "way/629807464"
+   ],
+   "note": "dans l'emprise pilote, hors pôle"
+  }
+ ],
+ "metro_tie_ins": {
+  "finding": "aucun raccordement entre les cinq lignes de métro dans le pôle",
+  "quote": "aucun raccordement de service entre les différentes lignes de métro",
+  "source": "wikipedia_fr:Châtelet (métro de Paris)",
+  "osm": "aucune way commune ni nœud commun entre lignes de métro différentes",
+  "republishable": true
+ },
+ "m7_isolated_spans": {
+  "fids": [
+   "osm:way:576298636",
+   "osm:way:576298610"
+  ],
+  "conclusion": "Seconde voie principale de la ligne 7 (voie sud, côté Seine, sens Pont Neuf vers Châtelet), tracée en doublon sur 703 m de part et d'autre de la station Pont Neuf. Dans ce secteur OSM représente les deux voies de la ligne 7 par une seule way (49993490, 576298604, 576298615, membres de la relation) ; les deux ways isolées sont l'ébauche de la voie parallèle, jamais raccordée ni ajoutée à la relation. Ce n'est ni un raccordement ni la voie de garage.",
+  "elements": {
+   "osm:way:576298636": {
+    "length_m": 334.2,
+    "from": [
+     651578,
+     6862448
+    ],
+    "to": [
+     651766,
+     6862247
+    ],
+    "deviation_to_main_way_m": {
+     "min": 4.2,
+     "median": 5.4,
+     "max": 6.2
+    },
+    "indices": [
+     "point d'arrêt OSM 5527702556 « Pont Neuf » posé dessus",
+     "longe le bord de quai sud de Pont Neuf (way 576298626) à 3,9 m, la way principale longeant le quai nord (way 1104897796) à 3,7 m"
+    ]
+   },
+   "osm:way:576298610": {
+    "length_m": 369.3,
+    "from": [
+     651766,
+     6862247
+    ],
+    "to": [
+     652103,
+     6862097
+    ],
+    "deviation_to_main_way_m": {
+     "min": 5.3,
+     "median": 5.9,
+     "max": 6.9
+    },
+    "indices": [
+     "prolonge 576298636 vers l'est (nœud commun 5527702544)",
+     "s'arrête en impasse 88 m avant le point d'arrêt M7 de Châtelet, sans converger vers la way principale"
+    ]
+   }
+  },
+  "tags": "identiques à ceux de la ligne (railway=subway, ref=7, tunnel=yes, layer=-3), sans service=*",
+  "state_in_model": {
+   "line_method": "tag_of_track",
+   "assumed_tie": "suppose:lien:m7:5527702561:635039724",
+   "length_tie_m": 4.8,
+   "note": "D-008 a déjà rattaché cette composante par une communication supposée de 4,8 m (nœuds 5527702561 - 635039724) à l'extrémité nord-ouest ; l'extrémité est (nœud 5527702554) reste en impasse"
+  },
+  "consequence": "à traiter comme voie principale parallèle (pas comme voie de service) ; dans le reste du secteur la way unique vaut pour deux voies. La voie de garage centrale décrite par Wikipédia entre Pont Neuf et Châtelet (M7-Z) est un troisième objet, absent d'OSM.",
+  "evidence": "géométrie et topologie OSM (écart constant de 4 à 7 m sur 703 m, point d'arrêt, quais)",
+  "source": "osm",
+  "origin": "inferred",
+  "republishable": true,
+  "confidence": 0.85
+ },
+ "order_vertical": [
+  {
+   "above": "M1",
+   "below": "M14",
+   "place": "station Châtelet : le quai nord de la ligne 1 surplombe la station de la ligne 14 ; croisement des voies à l'est",
+   "xy_l93": [
+    652050,
+    6862316
+   ],
+   "evidence": "texte + layer OSM",
+   "quote": "celui vers La Défense est situé au-dessus de la ligne 14",
+   "source": [
+    "wikipedia_fr:Châtelet (métro de Paris)",
+    "wikipedia_fr:Ligne 14 du métro de Paris",
+    "osm"
+   ],
+   "confidence": 0.95,
+   "osm": {
+    "above": "layer -2, level -2",
+    "below": "layer -6, level -5",
+    "agreement": true
+   },
+   "republishable": true,
+   "quote_2": "passe sous la ligne 1 puis la ligne 4"
+  },
+  {
+   "above": "M1",
+   "below": "M4",
+   "place": "rue de Rivoli, 100 m au sud des quais M4 de Châtelet",
+   "xy_l93": [
+    652120,
+    6862281
+   ],
+   "evidence": "texte ; OSM indéterminé (layers égaux)",
+   "quote": "la ligne plonge par une rampe de 40 ‰ sous trois lignes",
+   "source": [
+    "wikipedia_fr:Ligne 4 du métro de Paris",
+    "wikipedia_fr:Ligne 1 du métro de Paris",
+    "osm"
+   ],
+   "confidence": 0.9,
+   "osm": {
+    "above": "layer -2",
+    "below": "layer -2 (way 996669201 sans level ; quais M4 à level -3.5 contre -2 pour M1)",
+    "agreement": "indéterminé"
+   },
+   "republishable": true,
+   "quote_2": "Elle passe alors au-dessus du RER et de trois lignes de métro"
+  },
+  {
+   "above": "M4",
+   "below": "M14",
+   "place": "entre la rue de Rivoli et l'avenue Victoria",
+   "xy_l93": [
+    652116,
+    6862213
+   ],
+   "evidence": "texte + layer OSM",
+   "quote": "passe sous la ligne 1 puis la ligne 4",
+   "source": [
+    "wikipedia_fr:Ligne 14 du métro de Paris",
+    "osm"
+   ],
+   "confidence": 0.9,
+   "osm": {
+    "above": "layer -2",
+    "below": "layer -6, level -5",
+    "agreement": true
+   },
+   "republishable": true
+  },
+  {
+   "above": "M11 (tiroir et voies de garage)",
+   "below": "M4",
+   "place": "avenue Victoria, arrière-gare du terminus M11",
+   "xy_l93": [
+    652114,
+    6862177
+   ],
+   "evidence": "texte ; OSM indéterminé (layers égaux)",
+   "quote": "Les tunnels des lignes 4 et 14 passent en dessous",
+   "source": [
+    "wikipedia_fr:Châtelet (métro de Paris)",
+    "wikipedia_fr:Ligne 4 du métro de Paris",
+    "osm"
+   ],
+   "confidence": 0.9,
+   "osm": {
+    "above": "layer -2",
+    "below": "layer -2",
+    "agreement": "indéterminé"
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true,
+   "quote_2": "la ligne plonge par une rampe de 40 ‰ sous trois lignes"
+  },
+  {
+   "above": "M11 (terminus et garages)",
+   "below": "M14",
+   "place": "avenue Victoria, sous les voies à quai du terminus M11",
+   "xy_l93": [
+    652152,
+    6862159
+   ],
+   "evidence": "texte + layer OSM",
+   "quote": "sous le terminus et les garages de la ligne 11",
+   "source": [
+    "wikipedia_fr:Ligne 14 du métro de Paris",
+    "wikipedia_fr:Châtelet (métro de Paris)",
+    "osm"
+   ],
+   "confidence": 0.95,
+   "osm": {
+    "above": "layer -3",
+    "below": "layer -4, level -4",
+    "agreement": true
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true
+  },
+  {
+   "above": "M7",
+   "below": "M4",
+   "place": "quai de Gesvres, à l'ouest des quais M7 de Châtelet, juste avant la traversée de la Seine",
+   "xy_l93": [
+    652131,
+    6862091
+   ],
+   "evidence": "texte ; contredit par layer OSM",
+   "quote": "la ligne plonge par une rampe de 40 ‰ sous trois lignes",
+   "source": [
+    "wikipedia_fr:Ligne 4 du métro de Paris",
+    "osm"
+   ],
+   "confidence": 0.8,
+   "osm": {
+    "above": "layer -3",
+    "below": "layer -2",
+    "agreement": false
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true,
+   "disagreement": "OSM donne la ligne 4 (layer -2) au-dessus de la ligne 7 (layer -3). Les deux sont gardés ; le texte l'emporte : la ligne 4 passe sous trois lignes (1, 11, 7) puis sous le fleuve, ce qui est aussi la seule lecture physiquement plausible (le croisement est à 24 m de la rive selon OSM, et la ligne 4 passe ensuite sous le lit du fleuve). Le layer OSM de la ligne 4 est à traiter comme faux ici."
+  },
+  {
+   "above": "M7",
+   "below": "M14",
+   "place": "sous les quais de Seine, à l'est de Châtelet (pas de croisement en plan dans le pôle selon OSM)",
+   "xy_l93": null,
+   "evidence": "text",
+   "quote": "et enfin, deux fois sous la ligne 7 du métro",
+   "source": [
+    "wikipedia_fr:Ligne 14 du métro de Paris",
+    "wikipedia_fr:Ligne 7 du métro de Paris"
+   ],
+   "confidence": 0.85,
+   "osm": {
+    "above": "layer -3",
+    "below": "layer -4 à -5",
+    "agreement": true
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true,
+   "quote_2": "situé au-dessus du tunnel de la ligne 14"
+  },
+  {
+   "above": "M14",
+   "below": "RER B (deux tunnels à voie unique vers Saint-Michel)",
+   "place": "place du Châtelet / avenue Victoria",
+   "xy_l93": [
+    652193,
+    6862111
+   ],
+   "evidence": "texte + layer OSM",
+   "quote": "au-dessus des deux tunnels monotubes de la ligne B du RER",
+   "source": [
+    "wikipedia_fr:Ligne 14 du métro de Paris",
+    "osm"
+   ],
+   "confidence": 0.9,
+   "osm": {
+    "above": "layer -4, level -4",
+    "below": "layer -5 (voie montante) et -6 (voie descendante)",
+    "agreement": true
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true
+  },
+  {
+   "above": "M1",
+   "below": "RER A, B et D (voies au sud de la gare)",
+   "place": "rue de Rivoli, entre Châtelet et Hôtel de Ville",
+   "xy_l93": [
+    652152,
+    6862266
+   ],
+   "evidence": "texte + layer OSM",
+   "quote": "Elle passe alors au-dessus du RER et de trois lignes de métro",
+   "source": [
+    "wikipedia_fr:Ligne 1 du métro de Paris",
+    "osm"
+   ],
+   "confidence": 0.95,
+   "osm": {
+    "above": "layer -2",
+    "below": "layer -4 à -6 (RER A 256833481 et 1153299767, RER B 256833480 et 330993924, RER D 256833479 et 585900402)",
+    "agreement": true
+   },
+   "republishable": true
+  },
+  {
+   "above": "M1",
+   "below": "M11",
+   "place": "rue de Rivoli, à l'ouest de Hôtel de Ville",
+   "xy_l93": [
+    652408,
+    6862140
+   ],
+   "evidence": "layer OSM ; cohérent avec le texte (trois lignes de métro sous la ligne 1)",
+   "quote": "Elle passe alors au-dessus du RER et de trois lignes de métro",
+   "source": [
+    "osm",
+    "wikipedia_fr:Ligne 1 du métro de Paris"
+   ],
+   "confidence": 0.8,
+   "osm": {
+    "above": "layer -2",
+    "below": "layer -3 (1244037170) ; -7 (756780027, valeur douteuse)",
+    "agreement": true
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true
+  },
+  {
+   "above": "M1",
+   "below": "M7",
+   "place": "rue de Rivoli / rue du Louvre, bord ouest de l'emprise (entre Palais Royal et Pont Neuf)",
+   "xy_l93": [
+    651589,
+    6862549
+   ],
+   "evidence": "texte + layer OSM",
+   "quote": "passe sous le tunnel de la ligne 1",
+   "source": [
+    "wikipedia_fr:Ligne 7 du métro de Paris",
+    "osm"
+   ],
+   "confidence": 0.9,
+   "osm": {
+    "above": "layer -2",
+    "below": "layer -3",
+    "agreement": true
+   },
+   "republishable": true
+  },
+  {
+   "above": "M4 (station Les Halles et voies au nord)",
+   "below": "RER A, B, D (tête nord de la gare : voies 2A, tronc B/D, voie Z, communications N5 à N7)",
+   "place": "Forum des Halles, extrémité nord des quais RER",
+   "xy_l93": [
+    652051,
+    6862764
+   ],
+   "evidence": "layer et level OSM seulement",
+   "quote": null,
+   "source": [
+    "osm"
+   ],
+   "confidence": 0.8,
+   "osm": {
+    "above": "layer -3, level -2 (quais M4 level -2)",
+    "below": "layer -5, level -5",
+    "agreement": true
+   },
+   "republishable": true,
+   "note": "aucun texte lu ne le dit explicitement ; 18 croisements en plan, tous dans le même sens"
+  },
+  {
+   "above": "M11",
+   "below": "RER A, B et D (voies au sud de la gare)",
+   "place": "avenue Victoria / rue de Rivoli",
+   "xy_l93": [
+    652187,
+    6862142
+   ],
+   "evidence": "layer OSM seulement",
+   "quote": null,
+   "source": [
+    "osm"
+   ],
+   "confidence": 0.7,
+   "osm": {
+    "above": "layer -3",
+    "below": "layer -4 à -6",
+    "agreement": true
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true,
+   "note": "cohérent par transitivité pour le RER B : M11 au-dessus de M14 au-dessus du RER B (textes)"
+  },
+  {
+   "above": "M7",
+   "below": "RER B",
+   "place": "quai de Gesvres",
+   "xy_l93": [
+    652196,
+    6862061
+   ],
+   "evidence": "layer OSM ; transitivité des textes (M7 sur M14 sur RER B)",
+   "quote": "au-dessus des deux tunnels monotubes de la ligne B du RER",
+   "source": [
+    "osm",
+    "wikipedia_fr:Ligne 14 du métro de Paris"
+   ],
+   "confidence": 0.85,
+   "osm": {
+    "above": "layer -3",
+    "below": "layer -5 et -6",
+    "agreement": true
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true
+  },
+  {
+   "above": "RER A (voie 2A, depuis Gare de Lyon)",
+   "below": "RER B (voies vers et depuis Saint-Michel)",
+   "place": "sud de la gare, sous la rue de Rivoli / avenue Victoria",
+   "xy_l93": [
+    652168,
+    6862234
+   ],
+   "evidence": "layer OSM seulement",
+   "quote": null,
+   "source": [
+    "osm"
+   ],
+   "confidence": 0.6,
+   "osm": {
+    "above": "layer -4 (level -5)",
+    "below": "layer -5 (256833480) et -6 (330993924)",
+    "agreement": true
+   },
+   "republishable": true,
+   "note": "saut-de-mouton de la voie 2A par-dessus les voies B ; à confirmer"
+  },
+  {
+   "above": "RER D (voies vers Gare de Lyon)",
+   "below": "RER B (voie descendante vers Saint-Michel)",
+   "place": "sud de la gare",
+   "xy_l93": [
+    652265,
+    6862138
+   ],
+   "evidence": "layer OSM seulement",
+   "quote": null,
+   "source": [
+    "osm"
+   ],
+   "confidence": 0.6,
+   "osm": {
+    "above": "layer -4 (432805261) et -5 (1593199084)",
+    "below": "layer -6",
+    "agreement": true
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true
+  },
+  {
+   "above": "RER B+D (tronc commun, voie Z nord, communications N3 et N4)",
+   "below": "RER A (voie 1, depuis Auber vers 1A)",
+   "place": "nord de la gare, 300 m au nord du centre des quais",
+   "xy_l93": [
+    652000,
+    6863012
+   ],
+   "evidence": "layer OSM seulement",
+   "quote": null,
+   "source": [
+    "osm"
+   ],
+   "confidence": 0.6,
+   "osm": {
+    "above": "layer -5",
+    "below": "layer -6",
+    "agreement": true
+   },
+   "republishable": true,
+   "note": "la voie A descendante passe sous le faisceau B/D pour gagner le côté est de la gare"
+  },
+  {
+   "above": "Seine (grand bras)",
+   "below": "M4 (entre Châtelet et Cité)",
+   "place": "entre le quai de Gesvres et l'île de la Cité",
+   "xy_l93": null,
+   "evidence": "texte + tunnel OSM traversant le polygone du fleuve (117 m et 120 m sous le lit)",
+   "quote": "puis sous le grand bras de la Seine",
+   "source": [
+    "wikipedia_fr:Ligne 4 du métro de Paris",
+    "osm"
+   ],
+   "confidence": 0.99,
+   "osm": {
+    "above": "water",
+    "below": "ways 996669199 et 996669200, tunnel=yes, layer -2",
+    "agreement": true
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true
+  },
+  {
+   "above": "Seine (grand bras)",
+   "below": "RER B (entre Châtelet - Les Halles et Saint-Michel)",
+   "place": "entre le quai de Gesvres et l'île de la Cité",
+   "xy_l93": null,
+   "evidence": "texte + tunnel OSM traversant le polygone du fleuve (94 m et 90 m sous le lit)",
+   "quote": "en passant par Saint-Michel et sous la Seine",
+   "source": [
+    "wikipedia_fr:Ligne B du RER d'Île-de-France",
+    "osm"
+   ],
+   "confidence": 0.99,
+   "osm": {
+    "above": "water",
+    "below": "ways 256833480 et 330993924, tunnel=yes, layer -5 et -6",
+    "agreement": true
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true
+  },
+  {
+   "above": "Seine (berge, selon le texte)",
+   "below": "M7, quai sud de la station Châtelet",
+   "place": "quai de Gesvres",
+   "xy_l93": null,
+   "evidence": "texte ; OSM place le quai 330993922 à 11 m du polygone du fleuve",
+   "quote": "le quai vers Ivry/Villejuif est situé sous la Seine",
+   "source": [
+    "wikipedia_fr:Châtelet (métro de Paris)",
+    "osm"
+   ],
+   "confidence": 0.5,
+   "osm": {
+    "above": "water",
+    "below": "quai way 330993922, level -1",
+    "agreement": "partial"
+   },
+   "republishable": true,
+   "outside_footprint_pilot": true,
+   "note": "le quai est sous le quai de Gesvres en encorbellement plutôt que sous le lit ; écart de 11 m dans l'ordre de l'imprécision d'OSM"
+  },
+  {
+   "above": "Forum des Halles et salle d'échanges RER (level -4)",
+   "below": "quais et voies RER (level -5)",
+   "place": "gare de Châtelet - Les Halles",
+   "xy_l93": [
+    652095,
+    6862557
+   ],
+   "evidence": "texte + level OSM",
+   "quote": "La gare se trouve au-dessous du centre commercial du Forum des Halles",
+   "source": [
+    "wikipedia_fr:Gare de Châtelet - Les Halles",
+    "osm"
+   ],
+   "confidence": 0.95,
+   "osm": {
+    "above": "relation 13878511 « Salle d'échange RER », level -4",
+    "below": "quais 1 à 4 et voies, level -5",
+    "agreement": true
+   },
+   "republishable": true
+  }
+ ],
+ "stacking": {
+  "sector_rivoli_of_top_to_bottom": [
+   "M1",
+   "M4",
+   "M14"
+  ],
+  "sector_seine_of_top_to_bottom": [
+   "M7 et M11 (terminus, garages)",
+   "M4",
+   "M14",
+   "RER B"
+  ],
+  "note": "M4 sous M1, M11 et M7 ; M14 sous M1, M4, M11 et M7 mais au-dessus des deux tunnels du RER B ; M1 au-dessus de tout, RER compris. Ordre relatif M7/M11 et M4/RER B non établi (pas de croisement décrit).",
+  "source": [
+   "wikipedia_fr:Ligne 14 du métro de Paris",
+   "wikipedia_fr:Ligne 4 du métro de Paris",
+   "wikipedia_fr:Ligne 1 du métro de Paris",
+   "wikipedia_fr:Châtelet (métro de Paris)"
+  ]
+ },
+ "assumed_part": {
+  "definition": "supposé = élément sans tracé OSM, connu par un texte ; déduit = présent dans la géométrie OSM mais sans le tag attendu. Longueurs OSM mesurées dans l'emprise pilote (RER) et dans le pôle étendu au sud jusqu'à y = 6 862 000 (métro).",
+  "RER": {
+   "tracks_a_platform": 7,
+   "tracks_a_assumed_platform": 0,
+   "crossovers_osm": 12,
+   "crossovers_B_of_osm": 4,
+   "assumed_crossovers": 0,
+   "switches_osm": 17,
+   "inferred_switches": 1,
+   "assumed_switches": 0,
+   "length_osm_footprint_pilot_m": {
+    "RER A": 1858,
+    "RER B": 1406,
+    "RER D": 1416,
+    "RER B;RER D": 1648,
+    "RER A;RER B": 173
+   },
+   "length_total_osm_m": 6501,
+   "assumed_length_m": 0,
+   "part_assumed_length": 0.0,
+   "detail": "tout le RER est porté par OSM ; seule l'affectation fine des voies (qui emprunte quoi, dans quel sens) repose sur Wikipédia"
+  },
+  "metro": {
+   "M7": {
+    "republishable": true,
+    "assumed_elements": 1,
+    "assumed_length_m": 100.0,
+    "assumed_switches": 2,
+    "inferred_switches": 0,
+    "switches_osm": 0,
+    "length_osm_footprint_pilot_m": 1021,
+    "length_osm_hub_m": 1748,
+    "part_assumed_length_hub": 0.054,
+    "detail": "voie de garage centrale M7-Z (texte Wikipédia, environ 100 m) ; le lien de 4,8 m déjà supposé par le modèle (D-008) est compté à part",
+    "assumed_tie_of_model_m": 4.8
+   },
+   "M11": {
+    "republishable": true,
+    "assumed_elements": 5,
+    "assumed_length_m": 400.0,
+    "assumed_switches": null,
+    "inferred_switches": 3,
+    "switches_osm": 0,
+    "length_osm_footprint_pilot_m": 179,
+    "length_osm_hub_m": 1194,
+    "part_assumed_length_hub": 0.251,
+    "detail": "5 voies de garage décrites par Wikipédia et absentes d'OSM ; longueur inconnue, 80 m par voie retenus par heuristique (une rame de 5 voitures) ; nombre d'aiguillages inconnu"
+   },
+   "M14": {
+    "republishable": true,
+    "assumed_elements": 0,
+    "assumed_length_m": 0.0,
+    "assumed_switches": 0,
+    "inferred_switches": 0,
+    "switches_osm": 0,
+    "length_osm_footprint_pilot_m": 1605,
+    "length_osm_hub_m": 2223,
+    "part_assumed_length_hub": 0.0,
+    "detail": "rien de supposé"
+   }
+  },
+  "hub": {
+   "assumed_elements": 6,
+   "assumed_length_m": 500.0,
+   "length_osm_m": 16251,
+   "part_assumed_length": 0.031
+  },
+  "order_vertical": {
+   "relations": 21,
+   "with_text": 16,
+   "layer_osm_only": 5,
+   "osm_undetermined_or_contrary": 4
+  }
+ }
+}

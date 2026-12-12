@@ -1,0 +1,133 @@
+# Sources utilisées par le topologue des voies, lot clh (Châtelet - Les Halles). Ne modifie pas SOURCES.yaml.
+# Champs : id, url, format, licence, republiable, date, sha256, etat_acces (+ fichier, usage, note).
+- id: wikipedia_fr:Gare de Châtelet - Les Halles
+  url: https://fr.wikipedia.org/wiki/Gare_de_Châtelet_-_Les_Halles
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 9ee01e9900da4bb997d66efabf7ea58ab2883aeb7b5047a327fdd30ad56db9b2
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Châtelet - Les Halles.html
+  usage: voies à quai, lignes et sens par voie, usage des voies 3 et 4 par le RER B en situation perturbée
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: wikipedia_fr:Châtelet (métro de Paris)
+  url: https://fr.wikipedia.org/wiki/Châtelet_(métro_de_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: debdbfbca636a09143aaabe9354df0d4a732b286e48dfe10056d3ccd9809dd0f
+  access_state: ok
+  file: data/raw/wikipedia/fr/Châtelet (métro de Paris).html
+  usage: configuration des stations des cinq lignes, absence de raccordement, superpositions M1/M14, M11 sur M4 et M14
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: wikipedia_fr:Les Halles (métro de Paris)
+  url: https://fr.wikipedia.org/wiki/Les_Halles_(métro_de_Paris)
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: b02af925380b1bba07498598e8ce989b0ae9a94ba5d9f341f4a386c6ac9e67df
+  access_state: ok
+  file: data/raw/wikipedia/fr/Les Halles (métro de Paris).html
+  usage: station M4 déplacée en 1977, deux demi-stations
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: wikipedia_fr:Ligne 1 du métro de Paris
+  url: https://fr.wikipedia.org/wiki/Ligne_1_du_métro_de_Paris
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 5c19f1a65dba56f640339a0a147f01a9389b292761b2bb442f28265d16ab5ebe
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne 1 du métro de Paris.html
+  usage: M1 au-dessus du RER et de trois lignes à Châtelet
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: wikipedia_fr:Ligne 4 du métro de Paris
+  url: https://fr.wikipedia.org/wiki/Ligne_4_du_métro_de_Paris
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 08aadd3bb73450c27336596b6a0ea48e7b893054529681e0ce7ee129433c2327
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne 4 du métro de Paris.html
+  usage: M4 sous trois lignes puis sous la Seine après Châtelet
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: wikipedia_fr:Ligne 7 du métro de Paris
+  url: https://fr.wikipedia.org/wiki/Ligne_7_du_métro_de_Paris
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 86598de6976149785b3d59520a01f390504fdc1b44c34304bc990cef321b80bd
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne 7 du métro de Paris.html
+  usage: voie de garage centrale entre Pont Neuf et Châtelet ; M7 sous M1, au-dessus de M14
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: wikipedia_fr:Ligne 11 du métro de Paris
+  url: https://fr.wikipedia.org/wiki/Ligne_11_du_métro_de_Paris
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 55f621240ee7066c842ade0dae19d11cc66d16616bfda4869435a9188e09c537
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne 11 du métro de Paris.html
+  usage: 'terminus Châtelet : trois voies à quai, trois voies d''arrière-gare, ouvrage d''avant-gare à trois voies'
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: wikipedia_fr:Ligne 14 du métro de Paris
+  url: https://fr.wikipedia.org/wiki/Ligne_14_du_métro_de_Paris
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: ce612f13b13aae6d28f7762053ad2f68341f12754b4ed022a0dd534b4b1a4432
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne 14 du métro de Paris.html
+  usage: ordre vertical de M14 par rapport à M1, M4, M11, RER B, M7
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: wikipedia_fr:Ligne B du RER d'Île-de-France
+  url: https://fr.wikipedia.org/wiki/Ligne_B_du_RER_d'Île-de-France
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 316d7fd158781bdab8654c85ab4eced1bb9fa764faa601d99772ad11f6af6b77
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne B du RER d'Île-de-France.html
+  usage: tronc commun B/D à deux voies entre Gare du Nord et Châtelet - Les Halles
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: wikipedia_fr:Ligne D du RER d'Île-de-France
+  url: https://fr.wikipedia.org/wiki/Ligne_D_du_RER_d'Île-de-France
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: d1e866b52ea3665687a4b774228e4de686af0a4399248d97a944c3a9c8310c9a
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ligne D du RER d'Île-de-France.html
+  usage: deux tunnels à voie unique vers Gare de Lyon, trois voies centrales
+  note: Déjà en cache (adaptateur pipeline/adapters/wikipedia.py, pages /wiki/ seulement, D-005) ; aucun téléchargement par le topologue. Citations de 12 mots au
+    plus.
+- id: cartometro_lecture_privee
+  url: https://cartometro.com/documents/CartoMetroParis.v4.15.pdf
+  format: PDF vectoriel, 1 page
+  license: tous droits réservés (reproduction interdite)
+  republishable: non
+  date: '2026-12-11'
+  sha256: 695d682bf40cb936163511951bd985f662fd2d4efa31ec626a441718961c1edb
+  access_state: ok (lecture privée)
+  file: data/private/cartometro/CartoMetroParis.v4.15.pdf
+  usage: 'consultation en lecture seule pour la topologie d''un pôle ; ce qui en avait été déduit est retiré de la version publiée (D-018)'
+  note: 'Lecture seule. Aucun tracé, aucune coordonnée, aucune image repris. Rien de ce qui en dérive n''est dans le dépôt publié (D-018).'

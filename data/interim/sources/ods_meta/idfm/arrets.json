@@ -1,0 +1,126 @@
+{
+ "portal": "idfm",
+ "dataset": "arrets",
+ "title": "Référentiel des arrêts : Arrêts",
+ "license": "Licence Ouverte v2.0 (Etalab)",
+ "modified": "2026-12-11T00:41:25+00:00",
+ "data_processed": "2026-12-11T00:41:25+00:00",
+ "num_records": 37836,
+ "publisher": "Île-de-France Mobilités",
+ "themes": [
+  "Arrêts"
+ ],
+ "keywords": [
+  "Référentiel",
+  "Arrêts"
+ ],
+ "territory": [
+  "France"
+ ],
+ "geometries": [
+  "world_fr"
+ ],
+ "fields": [
+  {
+   "display_name": "arrid",
+   "caption": "ArRId",
+   "type": "text",
+   "description": "Identifiant Réferentiel de l'objet"
+  },
+  {
+   "display_name": "arrversion",
+   "caption": "ArRVersion",
+   "type": "text",
+   "description": "Numéro de version de l’objet "
+  },
+  {
+   "display_name": "arrcreated",
+   "caption": "ArRCreated",
+   "type": "datetime",
+   "description": "Date de création de l’objet"
+  },
+  {
+   "display_name": "arrchanged",
+   "caption": "ArRChanged",
+   "type": "datetime",
+   "description": "Date de la dernière modification de l’objet"
+  },
+  {
+   "display_name": "arrname",
+   "caption": "ArRName",
+   "type": "text",
+   "description": "Nom de la zone d'embarquement\n"
+  },
+  {
+   "display_name": "arrtype",
+   "caption": "ArRType",
+   "type": "text",
+   "description": "Type d’arrêt"
+  },
+  {
+   "display_name": "arrxepsg2154",
+   "caption": "ArRXEpsg2154",
+   "type": "int",
+   "description": "Coordonnées X en Lambert 93"
+  },
+  {
+   "display_name": "arryepsg2154",
+   "caption": "ArRYEpsg2154",
+   "type": "int",
+   "description": "Coordonnées Y en Lambert 93"
+  },
+  {
+   "display_name": "arrtown",
+   "caption": "ArRTown",
+   "type": "text",
+   "description": "Libellé de la commune"
+  },
+  {
+   "display_name": "arrpostalregion",
+   "caption": "ArRPostalRegion",
+   "type": "text",
+   "description": "Code insee de la commune"
+  },
+  {
+   "display_name": "arraccessibility",
+   "caption": "ArRAccessibility",
+   "type": "text",
+   "description": "Accessibilité UFR"
+  },
+  {
+   "display_name": "arraudiblesignals",
+   "caption": "ArRAudibleSignals",
+   "type": "text",
+   "description": "Présence d’informations sonores "
+  },
+  {
+   "display_name": "arrvisualsigns",
+   "caption": "ArRVisualSigns",
+   "type": "text",
+   "description": "Présence d’informations dynamiques "
+  },
+  {
+   "display_name": "arrfarezone",
+   "caption": "ArRFareZone",
+   "type": "text",
+   "description": "Zones tarifaires"
+  },
+  {
+   "display_name": "zdaid",
+   "caption": "ZdAId",
+   "type": "text",
+   "description": "Identifiant de la zone d'arrêt parente  "
+  },
+  {
+   "display_name": "arrgeopoint",
+   "caption": "ArRGeopoint",
+   "type": "geo_point_2d",
+   "description": null
+  }
+ ],
+ "attached_parts": [],
+ "description": "Ce jeu de données propose les arrêts de référence du référentiel des arrêts d'Île-de-France. Ces arrêts correspondent aux endroits, tels que des plateformes, zones ou quais/voies, où le voyageur attend, monte ou descend du véhicule. Documentation Une documentation relative aux référentiels de transport d’Île-de-France Mobilités est disponible. Consulter la documentation sur les référentiels Autres jeux de données du référentiel des arrêts Arrêts Arrêts Transporteurs Accès Zone d'arrêts Zones de correspondance Pôles d'échange Relations Relations accès Fichiers SIG",
+ "url_page": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets/information/",
+ "url_export_forbidden_by_robots": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/arrets/exports/geojson",
+ "export_api_robots": "interdit par robots.txt"
+}

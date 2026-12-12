@@ -1,0 +1,140 @@
+[
+ {
+  "id": "clh_b00e_p5_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.5 : foncier « localisé dans les volumes souterrains adjacents à la Place Marguerite de Navarre », requis aussi pour les voiries souterraines ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p6_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.6 : « la construction de la « Canopée », nouvelle émergence du Forum des Halles » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p6_4",
+  "verdict": "agreement",
+  "rationale": "Texte p.6 : « une compensation de la perte des possibilités d'évacuation vers le parking Berger » : la salle s'évacue donc aujourd'hui en partie vers ce parking ; la contiguïté reste une déduction dite en note.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p7_7",
+  "verdict": "agreement",
+  "rationale": "Texte p.7 : « Un centre commercial de 60 000 m2 » ; existant ; sigma 5 000 = résolution.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p8_1",
+  "verdict": "agreement",
+  "rationale": "Texte p.8 : « d'accroitre la surface de 4000 m2 soit 50 % de la surface existante » ; projeté ; sigma 900 = 500 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p8_2",
+  "verdict": "agreement",
+  "rationale": "Même phrase : « soit 50 % de la surface existante » ; projeté ; sigma 5,5 = 0,5 + 10 %. Fait redondant avec p8_1.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p8_5",
+  "verdict": "agreement",
+  "rationale": "Texte p.8 : « passeront de 5 500 à 6 700 m² (+22%) » ; 5 500 existant ; sigma 50.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p8_6",
+  "verdict": "agreement",
+  "rationale": "Même phrase ; 6 700 projeté ; sigma 720 = 50 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p8_7",
+  "verdict": "agreement",
+  "rationale": "Texte p.8 : « passeront de 7 200 à 11 600 m², soit une augmentation 61% » ; 7 200 existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p8_8",
+  "verdict": "agreement",
+  "rationale": "Même phrase ; 11 600 projeté ; sigma 1 210 = 50 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p8_19",
+  "verdict": "agreement",
+  "rationale": "Texte p.8 : continuités piétonnes « entre la rue St Honoré et les rues de la Ferronnerie et des Innocents » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p9_3",
+  "verdict": "agreement",
+  "rationale": "Texte p.9 : « L'élargissement des escaliers d'accès à la ligne 4 » ; projeté. La note suppose la station Les Halles ; le rapport d'enquête (clh_38cb p.97, « La station Ligne 4 Châtelet ») et la plaquette clh_276c (« quais de la station Châtelet - ligne 4 ») désignent Châtelet.",
+  "proposed_correction": "Corriger la note : station Châtelet de la ligne 4."
+ },
+ {
+  "id": "clh_b00e_p9_9",
+  "verdict": "agreement",
+  "rationale": "Texte p.9 : « Chacun des 131 millions de voyageurs annuels économisera en moyenne 15 secondes » ; année non dite, état inconnu justifié ; sigma 19,65 M au-dessus du minimum (0,5 M + 10 %).",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p10_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.10 : « Le prolongement des deux accès Berger et Rambuteau du niveau -3 à la salle d'échanges au niveau -4 » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p10_7",
+  "verdict": "agreement",
+  "rationale": "Texte p.10 : commerces « partiellement ou totalement impactés par le projet (700 m² environ) » ; projeté ; sigma 120 = 50 + 10 %.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p10_9",
+  "verdict": "agreement",
+  "rationale": "Texte p.10 : l'accès Marguerite de Navarre « est possible grâce à la réutilisation d'une trémie de parking existante » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p10_10",
+  "verdict": "agreement",
+  "rationale": "Texte p.10 : la trémie « permet aujourd'hui à la fois d'accéder au parking Novotel depuis la rue des Halles » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p10_11",
+  "verdict": "agreement",
+  "rationale": "Même phrase : « et également de permettre la liaison des différents niveaux du parking Berger » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p10_12",
+  "verdict": "agreement",
+  "rationale": "Texte p.10 : extension de la salle « en récupérant des surfaces occupées aujourd'hui par le niveau C du parking Berger » ; projeté.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p11_4",
+  "verdict": "agreement",
+  "rationale": "Tableau p.11 : « Niveau C du parking Berger 282 282 0 » ; 0 place à terme ; projeté ; sigma 0,5.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p11_10",
+  "verdict": "agreement",
+  "rationale": "Texte p.11 : « les parcs nord (Rambuteau) et sud (Berger) » ; Rambuteau au nord ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p11_11",
+  "verdict": "agreement",
+  "rationale": "Même citation ; Berger au sud, « Seul le parc sud (Berger) est concerné » ; existant.",
+  "proposed_correction": null
+ },
+ {
+  "id": "clh_b00e_p22_2",
+  "verdict": "agreement",
+  "rationale": "Texte p.22 : « de 520 000 personnes dans la salle d'échanges » ; existant ; sigma 26 000 (5 % par jugement) au-dessus de la résolution.",
+  "proposed_correction": null
+ }
+]
