@@ -588,6 +588,28 @@ def _write(display_name: str, obj) -> int:
     return f.stat().st_size
 
 
+def _hub_map(p: dict) -> dict:
+    """Lightweight entry of a hub for the map: selector, info card, framing, filter of `poles:<pôle>:` features."""
+    q = p.get("quality_detail") or {}
+    # name without a repeated segment (« Javel - Javel - André Citroën » -> « Javel - André Citroën »)
+    seen, parts = set(), []
+    for s in str(p.get("display_name") or p["id"]).split(" - "):
+        if s.strip() and s.strip() not in seen:
+            seen.add(s.strip())
+            parts.append(s.strip())
+    return {
+        "id": p["id"], "display_name": " - ".join(parts), "large_hub": bool(p.get("large_hub")),
+        "station_id": p["station_id"], "station_ids": p.get("station_ids") or [p["station_id"]],
+        "lines": p.get("lines") or [], "center": p["center"],
+        "footprint_south_west_north_east": p["footprint_south_west_north_east"],
+        "objects_models": p.get("objects_models", 0), "types": p.get("types") or {},
+        "quality": p.get("quality"), "source_id": p.get("source_id"), "prefix_ids": p["prefix_ids"],
+        # share of assumed routes (links and flights added by the model, not in OpenStreetMap)
+        "assumed": q.get("assumed"), "assumed_part_objects": q.get("assumed_part_objects"),
+        "assumed_part_meters": q.get("assumed_part_meters"),
+    }
+
+
 def gauges_resume() -> dict:
     """A few gauges useful for display (typical floor height for the exploded view)."""
     out = {}
@@ -654,9 +676,10 @@ def export(republishable_only=True, step_terrain=100.0):
     sizes["graph.json"] = _write("graph.json", graph)
     stations = export_stations(stats_st, graph)
     sizes["stations.json"] = _write("stations.json", stations)
-    # modelled large hubs (pipeline.export.hub_interiors): list for the map selector
+    # hubs and stations whose interiors are modelled (pipeline.export.hub_interiors): only the fields
+    # the map uses; the full file (audit, links, components) stays in data/interim/hubs/
     fp = ROOT / "data/interim/hubs/hubs.json"
-    hubs = json.loads(fp.read_text())["hubs"] if fp.exists() else []
+    hubs = [_hub_map(p) for p in json.loads(fp.read_text())["hubs"]] if fp.exists() else []
     sizes["hubs.json"] = _write("hubs.json", hubs)
     terrain = export_terrain(ground, step_terrain)
     if terrain:

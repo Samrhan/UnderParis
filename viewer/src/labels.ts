@@ -1,6 +1,6 @@
 // Labels of the 3D scene (system font, no request) and vertical scale of the NGF altitudes.
 import type {Data, MapObject, RGB, Station} from './data';
-import {M_BY_DEG_LAT, memberOf, mByDegLon, groundA, textOn} from './data';
+import {M_BY_DEG_LAT, memberOf, mByDegLon, mainLargeHub, groundA, textOn} from './data';
 import type {Label, Scene} from './layers3d';
 
 type RGBA = [number, number, number, number];
@@ -50,7 +50,7 @@ export function labelsSet(of: Data, scene: Scene, zoom: number, tips: Set<string
     const n = s.lines.length;
     const tip = tips.has(s.id);
     // main station of a large hub: named from zoom 11,2, in light blue (the pilot keeps gold)
-    const gp = !!s.largeHub && of.hubById.get(s.largeHub)?.station_id === s.id;
+    const gp = mainLargeHub(of, s);
     const guard = s.pilot || zoom >= 13.2 || (zoom >= 12.2 ? n >= 2 || tip || gp : zoom >= 11.2 ? n >= 3 || tip || gp : n >= 4);
     if (!guard) continue;
     const priorite = s.pilot ? 1000 : Math.min(950, n * 120 + (tip ? 150 : 0) + Math.min(60, s.n / 10) + (gp ? 200 : 0));

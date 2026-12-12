@@ -184,18 +184,28 @@ def write():
     fp = ROOT / "data/interim/hubs/hubs.json"
     if fp.exists():
         hubs = json.loads(fp.read_text())["hubs"]
-        w("## Large hubs (interiors outside the pilot)")
+        large = [p for p in hubs if p.get("large_hub", True)]
+        other = [p for p in hubs if not p.get("large_hub", True)]
+        w("## Station interiors (outside the pilot)")
         w("")
-        w(f"Twelve other hubs have their passenger spaces in 3D ({sum(p['objects_models'] for p in hubs)} features), "
+        w(f"{len(hubs)} hubs have their passenger spaces in 3D ({sum(p['objects_models'] for p in hubs)} features): "
+          f"{len(large)} large hubs and {len(other)} stations or small groups of stations, "
           "by a generic modeler (`pipeline/export/hub_interiors.py`). These are NOT measured elevations: the "
           "geometry comes from OpenStreetMap interiors, and the altitude of each floor is interpolated between the IGN ground "
           "and the model platforms (`floor_level_converted` or `heuristic`, uncertainty of several metres).")
         w("")
         w("| Hub | Lines | Features | Assumed links | Quality |")
         w("|---|---|---|---|---|")
-        for p in hubs:
+        for p in large:
             w(f"| {p['display_name']} | {', '.join(p['lines'])} | {p['objects_models']} | {len(p.get('assumed_links') or [])} | {p['quality']} |")
         w("")
+        if other:
+            q = {k: sum(1 for p in other if p["quality"] == k) for k in ("complete", "access_links_only", "fragments")}
+            w(f"Les {len(other)} autres stations ({sum(p['objects_models'] for p in other)} objets) : {q['complete']} « complete », "
+              f"{q['access_links_only']} « accès et liaisons seulement », {q['fragments']} « fragments ». "
+              "A station has an interior only if OpenStreetMap describes at least three underground passenger spaces there; "
+              "elsewhere nothing is invented (D-019). Full table: `reports/hub_interiors.md`.")
+            w("")
         w("- When two stacked lines share the same floor in OpenStreetMap, the floor is split according to the "
           "model platforms (Gare de Lyon: RER A below RER D, order confirmed by the user; elsewhere, not confirmed).")
         w("- Interchanges missing from OpenStreetMap but attested (same station, Apur reference list, Wikipédia) are "
@@ -254,8 +264,9 @@ def write():
       "wrong by several metres, and the displayed uncertainty says so.")
     w("- OpenStreetMap `layer` and `level` values are not altitudes; they contradict each other in places.")
     w("- The volumes (tunnels, platforms, halls) are typical cross-sections per family of structures, not surveys.")
-    w("- Outside the pilot and the twelve large hubs, no station interior is modelled: only tracks, platforms "
-      "and surface entrances. In the large hubs, floors are inferred, not measured, and Nation and Étoile are almost empty.")
+    w("- About half of the stations have no interior: OpenStreetMap describes only their entrances and platforms, and "
+      "the project does not invent a typical interior. Where an interior exists, the floors are inferred, not measured; "
+      "many are partial or fragmentary, and Nation and Étoile are almost empty.")
     w("- No data was requested from anyone: that will be the subject of V1 (`V1_BACKLOG.md`).")
     w("")
     w("## Rejouer")

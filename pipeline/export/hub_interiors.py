@@ -20,7 +20,12 @@ what is specific to the pilot (documented level table, ticket hall, assumed path
      (maximum-weight monotonic subset); even spacing between fixed points; beyond them, typical storey
      height. A platform is never moved.
   4. No invented link, except a join of less than 15 m between the end of a staircase or lift and the platform on the same
-     level that it serves (`assumed`).
+     level that it serves (`assumed`), and attested interchanges (Apur, Wikipédia, same station) drawn along the shortest path,
+     without crossing a track at the same level or exceeding 300 m.
+  5. Existence rule: a hub is exported only if OSM describes at least THRESHOLD_OBJECTS_OSM underground passenger objects there
+     (counted before repair); quality « complet » / « accès et liaisons seulement » / « fragments » (qualite_pole).
+All hubs of poles_emprises.geojson are processed (12 large hubs extracted one by one, then the other stations
+extracted in batches); objects already modelled by the pilot are removed.
 """
 from __future__ import annotations
 
@@ -29,6 +34,7 @@ import itertools
 import json
 import math
 import re
+import time
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -70,6 +76,20 @@ NAMES = {
     "bibliotheque_francois_mitterrand": "Bibliothèque François-Mitterrand", "invalides": "Invalides",
 }
 HIGHWAY_FLAT = {"footway", "corridor", "path", "pedestrian"}
+INFO = {}                    # loading information carried over to the report
+NATURES_PASSENGERS = {"corridor", "stair", "escalator", "elevator", "space_polygonal"}
+RAW_HUB, NAME_HUB = {}, {}  # hub -> raw OSM actually read (`cache` property of the footprint); hub -> label
+
+
+def source_of(hub):
+    """Source identifier of the raw OSM of a hub: `osm_` + file name (`osm_poles_<pôle>` for a hub extracted alone,
+    `osm_poles_lot_<nn>` for a hub extracted in a batch)."""
+    b = RAW_HUB.get(hub)
+    return f"osm_{Path(b).stem}" if b else f"osm_poles_{hub}"
+
+
+def name_of(hub):
+    return NAMES.get(hub) or NAME_HUB.get(hub) or hub.replace("_", " ").title()
 
 
 # ------------------------------------------------------------------------------------------------ chargement
@@ -82,29 +102,64 @@ def _list(v):
     return list(v) if v is not None else []
 
 
+def pilot_objects():
+    """(osm_type, osm_id) of the OSM objects already modelled by the pilot (features and nodes of *_pilote): the pilot keeps
+    priority, no object is modelled twice."""
+    out = set()
+    for display_name, cols in (("features_pilot.parquet", ["id"]), ("nodes_pilot.parquet", ["id", "feature_id"])):
+        fp = PARTS / display_name
+        if not fp.exists():
+            continue
+        d = pd.read_parquet(fp, columns=cols)
+        for c in cols:
+            for t, i in d[c].dropna().astype(str).str.extract(r"osm:(way|node|relation):(\d+)").dropna().itertuples(index=False):
+                out.add((t, int(i)))
+    return out
+
+
 def common_load():
     emp = gpd.read_file(OSM / "hubs_footprints.geojson")
     o = gpd.read_parquet(OSM / "hubs_objects.parquet")
     o = o[o.geometry.notna()].copy()
-    presents = sorted(set(o.hub))
-    emp = emp[emp.hub.isin(presents)].reset_index(drop=True)
-    st = pd.read_parquet(ROOT / "data/interim/model/rail_stations.parquet")
-    # deduplication (objects in two footprints): hub whose footprint contains the object, otherwise hub of the nearest station
-    pts_hub = {}
+    # objects already modelled by the pilot (footprints of Étienne Marcel, Louvre-Rivoli, Pont Neuf...): removed
+    pil = pilot_objects()
+    in_pilot = np.array([(t, int(i)) in pil for t, i in zip(o.osm_type, o.osm_id)], dtype=bool)
+    removed_pilot = o[in_pilot].drop_duplicates(["osm_type", "osm_id"]).groupby("hub").size().to_dict()
+    o = o[~in_pilot].copy()
+    emp = emp.reset_index(drop=True)
     for r in emp.itertuples():
-        s = st[st.station_id.isin(_list(r.station_ids))]
-        pts_hub[r.hub] = s[["x", "y"]].to_numpy(float) if len(s) else None
+        if isinstance(getattr(r, "cache", None), str) and r.cache:
+            RAW_HUB[r.hub] = r.cache
+        if isinstance(getattr(r, "display_name", None), str) and r.display_name:
+            NAME_HUB[r.hub] = r.display_name
+    st = pd.read_parquet(ROOT / "data/interim/model/rail_stations.parquet")
+    canon = gpd.read_parquet(CANON / "features.parquet")
+    # deduplication (objects in several footprints): hub whose footprint contains the object, then hub with the nearest
+    # station, the distance to a station being the smallest of the distances to its point and to its model
+    # platforms (a large hub extends far from its station point: the point alone wrongly attached to the neighbouring station)
+    qc = canon[(canon["type"] == "platform") & canon.layer.isin(["metro", "rer"])]
+    geo_hub = {}
+    for r in emp.itertuples():
+        sids = _list(r.station_ids)
+        s = st[st.station_id.isin(sids)]
+        gs = [shapely.Point(x, y) for x, y in zip(s.x, s.y)] + [shapely.force_2d(g) for g in qc[qc.station.isin(sids)].geometry]
+        geo_hub[r.hub] = shapely.union_all(gs) if gs else None
+    rank_hub = {p: i for i, p in enumerate(emp.hub)}
     o["_c"] = o.geometry.representative_point()
     o["_rang"] = [0 if de else 1 for de in o.in_footprint]
-    o["_d"] = [float(np.min(np.hypot(pts_hub[p][:, 0] - c.x, pts_hub[p][:, 1] - c.y))) if pts_hub.get(p) is not None else 1e9
-               for p, c in zip(o.hub, o._c)]
+    o["_d"] = [float(geo_hub[p].distance(c)) if geo_hub.get(p) is not None else 1e9 for p, c in zip(o.hub, o._c)]
+    o["_rp"] = o.hub.map(rank_hub).fillna(1e6)
     n0 = len(o)
-    o = o.sort_values(["osm_type", "osm_id", "_rang", "_d", "hub"]).drop_duplicates(["osm_type", "osm_id"], keep="first")
+    lists = o[o.hub.isin(NAMES) & o.nature.isin(NATURES_PASSENGERS)][["osm_type", "osm_id", "hub"]]
+    o = o.sort_values(["osm_type", "osm_id", "_rang", "_d", "_rp"]).drop_duplicates(["osm_type", "osm_id"], keep="first")
+    guard = dict(zip(zip(o.osm_type, o.osm_id), o.hub))
+    INFO["cedes_par_grands"] = Counter((p, guard[(t, i)]) for t, i, p in zip(lists.osm_type, lists.osm_id, lists.hub)
+                                      if guard.get((t, i)) not in (None, p) and guard[(t, i)] not in NAMES)
     duplicates = n0 - len(o)
-    o = o.drop(columns=["_c", "_rang", "_d"])
+    o = o.drop(columns=["_c", "_rang", "_d", "_rp"])
+    INFO["removed_pilot"] = removed_pilot
     o["lv"] = o.level.map(floor_levels)
     o["t"] = o.tags.map(lambda s: json.loads(s) if isinstance(s, str) else {})
-    canon = gpd.read_parquet(CANON / "features.parquet")
     zc = pd.read_parquet(CANON / "z_values.parquet", columns=["feature_id", "anchor"])
     zc = zc[zc.anchor.fillna("") != ""]
     anc = zc.groupby("feature_id").anchor.first().to_dict()
@@ -216,6 +271,7 @@ class ModelHub(P.Model):
         self.access_z = {int(r.id.split(":")[-1]): float(r.geometry.z) for r in access.itertuples()}
         self.assumed = []
         self.joins = []
+        self.tracks_without_platform = None      # model tracks of the hub's stations, laid only if the hub has no platform
 
     def build_elevators(self):
         """Pilot variant: a stop is accepted if it touches an OSM space of the level, or a path connected to the
@@ -343,8 +399,15 @@ class ModelHub(P.Model):
             ys = [self.nodes[k]["y"] for k in comp]
             info = {"nodes": len(comp), "objects": len(objs), "names": names[:6], "levels": levels, "transport": transport[:6],
                     "other_tags": other, "center": (round(float(np.mean(xs))), round(float(np.mean(ys))))}
+            near_tracks = None
+            if self.tracks_without_platform is not None:
+                pts = shapely.MultiPoint([(self.nodes[k]["x"], self.nodes[k]["y"]) for k in comp])
+                near_tracks = float(pts.distance(self.tracks_without_platform))
             if transport:
                 info["decision"] = "kept (no platform but transport tag)"
+            elif near_tracks is not None and near_tracks <= NEAR_TRACKS_WITHOUT_PLATFORM:
+                info["decision"] = (f"kept (station without a platform in the model; component {near_tracks:.0f} m from the tracks of the "
+                                    "station)")
             else:
                 info["decision"] = "discarded (no platform, no transport tag)"
                 remove |= comp
@@ -358,6 +421,9 @@ class ModelHub(P.Model):
             self.spaces = {k: e for k, e in self.spaces.items() if k in guards or e["platform"]}
 
 
+# Station whose model has no platform (recent line, platform missing from OSM): an underground component without a transport tag
+# is kept if it passes within NEAR_TRACKS_WITHOUT_PLATFORM m in plan of the station's tracks (otherwise nothing would attach it).
+NEAR_TRACKS_WITHOUT_PLATFORM = 30.0
 TAGS_TRANSPORT = {"railway", "public_transport", "station", "subway", "train", "light_rail", "tram", "route_ref", "network", "ref:FR:STIF"}
 
 
@@ -390,7 +456,7 @@ class Scale:
 
     def z(self, L) -> Lbl:
         h2 = 0.5 * self.h
-        src = f"osm_poles_{self.hub}"
+        src = source_of(self.hub)
         if L >= 0:
             return Lbl(self.ground, "interpolated", 0.5, None, "ign_rge_alti", "surface: IGN DEM altitude")
         fx = dict(self.fixed)
@@ -688,7 +754,7 @@ def altitudes(m: ModelHub, platforms, sts, group_hub, diag):
                 sq = max(float(q["rquai"].sigma) for q in qs)
                 anc = ";".join(sorted({q["rquai"].anchor_z for q in qs if isinstance(q["rquai"].anchor_z, str)})) or None
                 deviation = abs(zq - base.z)
-                base = Lbl(zq, "floor_level_converted", 0.5 * h + sq, anc, f"osm_poles_{m.hub}",
+                base = Lbl(zq, "floor_level_converted", 0.5 * h + sq, anc, source_of(m.hub),
                             f"floor on the same level (level {L:g}) as platform {q0['fid']}: platform elevation re-read from the model "
                             f"(the scale gave {base.z:.1f} m)")
                 rule_pl = "platform"
@@ -770,7 +836,7 @@ def heights(m, esp_in, zesp, ground):
 def exits(m: ModelHub, platform_ids):
     from pipeline.adapters.terrain import altitude
     hub = m.hub
-    SRC = f"osm_poles_{hub}"
+    SRC = source_of(hub)
     pre = f"poles:{hub}:"
     F = lambda fid: fid if fid in platform_ids else pre + fid.replace("clh:", "")
     feats, zrows, info_flights, long_arc = [], [], {}, {}
@@ -976,6 +1042,12 @@ def exits(m: ModelHub, platform_ids):
                       "type": a["type"], "line": None, "station": m.st_node[a["u"]], "ref_track": None, "feature_id": F(a["fid"]),
                       "length": round(float(L), 3), "assumed": a["origin"] == "assumed", "origin": a["origin"],
                       "link_kind": a["link_kind"], "hub": hub})
+    # a linear model platform (way railway=platform also tagged highway) serves as a graph edge but is not re-exported:
+    # it already exists in the canonical model (its edges keep its identifier as feature_id)
+    if any(d["id"] in platform_ids for d in feats):
+        m.diag["quais_lineaires_non_reexportes"] += sorted({d["id"] for d in feats if d["id"] in platform_ids})
+        feats = [d for d in feats if d["id"] not in platform_ids]
+        zrows = [r for r in zrows if r[0] not in platform_ids]
     return feats, zrows, nodes, edges, info_flights, notes_h
 
 
@@ -996,7 +1068,48 @@ WRITTEN_CORRESP = [
     ("saint_lazare_auber_opera", "saint_augustin", ("saint_lazare",), "Saint-Augustin (métro de Paris)", "Saint-Lazare"),
 ]
 LONG_LINK = 300.0
+LINK_MAX = 300.0          # m: beyond this, an assumed link is not drawn (« refusées » list)
+TRIALS_PAIRS = 200          # node pairs tried in increasing distance before refusing a link
 FREE_JUNCTION = 60.0
+# Vertical clearance of an assumed path that crosses a track in plan (minimum gauge values, cautious: only a
+# clear conflict is refused): above, rail -> crown of a single-track tunnel + slab; below, corridor + slab + 0.5 m
+# of track bed.
+GUARD_ON_RAIL = float(table()["metro_tunnel_cmp_1v_hauteur_rail_cle"]["min"]) + float(table()["pieton_dalle_epaisseur"]["min"])
+GUARD_UNDER_RAIL = (float(table()["pieton_couloir_hauteur_sous_plafond"]["min"]) + float(table()["pieton_dalle_epaisseur"]["min"]) + 0.5)
+_TRACKS = {}
+
+
+def traverses_a_floor_level(seg, ignore=()):
+    """Model tracks (metro, RER) cut in plan by the 3D segment `seg` whose rail is too close in elevation:
+    list of (track id, line, segment - rail offset). `ignore`: (x, y) points laid on a track by construction (support
+    of a line without an OSM platform, on its rail); a crossing within 1 m of such a point is not one."""
+    if "tree" not in _TRACKS:
+        c = gpd.read_parquet(CANON / "features.parquet", columns=["id", "type", "layer", "line", "geometry"])
+        v = c[(c["type"] == "track") & c.layer.isin(["metro", "rer"])]
+        _TRACKS.update(geoms=v.geometry.values, ids=v.id.values, lines=v.line.values,
+                      tree=shapely.STRtree(shapely.force_2d(v.geometry.values)))
+    (x0, y0, z0), (x1, y1, z1) = seg[0], seg[-1]
+    l2 = shapely.LineString([(x0, y0), (x1, y1)])
+    if l2.length < 0.01:
+        return []
+    out = []
+    for j in _TRACKS["tree"].query(l2, predicate="intersects"):
+        vg = _TRACKS["geoms"][j]
+        for p in shapely.get_parts(l2.intersection(shapely.force_2d(vg))):
+            if p.is_empty:
+                continue
+            p = p if p.geom_type == "Point" else p.representative_point()
+            if any(math.hypot(p.x - ix, p.y - iy) < 1.0 for ix, iy in ignore):
+                continue
+            t = l2.project(p) / l2.length
+            zc = z0 + t * (z1 - z0)
+            vz = shapely.get_coordinates(vg, include_z=True)
+            zv = float(vz[int(np.argmin(np.hypot(vz[:, 0] - p.x, vz[:, 1] - p.y))), 2])
+            gap = zc - zv
+            if -GUARD_UNDER_RAIL < gap < GUARD_ON_RAIL:
+                out.append((str(_TRACKS["ids"][j]), str(_TRACKS["lines"][j]), round(gap, 1)))
+                break
+    return out
 
 
 def _lines_apur(txt):
@@ -1128,6 +1241,8 @@ def repair_connections(m, sids, canon, platforms, feats, zrows, nodes, edges, di
     slope = math.radians(G("pieton_escalier_fixe_pente"))
     hm = G("pieton_marche_hauteur")
     attested_non = []
+    seen_labs = Counter()
+    rejected, refusal = set(), []
     while True:
         cs = comps()
         if len(cs) < 2:
@@ -1152,39 +1267,85 @@ def repair_connections(m, sids, canon, platforms, feats, zrows, nodes, edges, di
                 d2 = ((xa[:, None, :] - xb[None, :, :]) ** 2).sum(-1)
                 ia, ib = np.unravel_index(int(np.argmin(d2)), d2.shape)
                 dd = float(math.sqrt(d2[ia, ib]))
-                if pv:
-                    cand.append((dd, A[ia], B[ib], pv, sorted(cs[i][1]), sorted(cs[j][1])))
-                else:
+                key = frozenset((frozenset(A), frozenset(B)))
+                if pv and key not in rejected:
+                    cand.append((dd, A, B, d2, pv, sorted(cs[i][1]), sorted(cs[j][1]), key))
+                elif not pv:
                     attested_non.append((sorted(cs[i][1]), sorted(cs[j][1]), round(dd)))
         if not cand:
             break
-        dd, ka, kb, pv, la, lb = min(cand, key=lambda t: t[0])
+        dd0, A, B, d2, pv, la0, lb0, key = min(cand, key=lambda t: t[0])
+
+        def geometry(ka, kb, la, lb):
+            na, nb = N[ka], N[kb]
+            if na["z"] < nb["z"]:
+                ka, kb, na, nb, la, lb = kb, ka, nb, na, lb, la
+            dd = math.hypot(na["x"] - nb["x"], na["y"] - nb["y"])
+            dz = na["z"] - nb["z"]
+            Ls = abs(dz) / math.tan(slope) if abs(dz) >= 0.5 else 0.0
+            ax, ay, bx, by = na["x"], na["y"], nb["x"], nb["y"]
+            if Ls == 0.0:
+                P = None
+            elif dd > Ls + 1.0:
+                t = (dd - Ls) / dd
+                P = (ax + t * (bx - ax), ay + t * (by - ay))
+            else:      # plan too short for the flight: perpendicular bend, flight of gauge length
+                ux, uy = ((bx - ax) / dd, (by - ay) / dd) if dd > 0.01 else (1.0, 0.0)
+                P = (bx - uy * Ls, by + ux * Ls)
+            segs = ([[(ax, ay, na["z"]), (bx, by, nb["z"])]] if P is None else
+                    [[(ax, ay, na["z"]), (P[0], P[1], na["z"])], [(P[0], P[1], na["z"]), (bx, by, nb["z"])]])
+            return ka, kb, na, nb, la, lb, dd, dz, P, segs
+
+        # safeguards (rule of this batch, applied to all hubs): no assumed link longer than LINK_MAX m, nor any
+        # path that would cut a model track at the same level (neither clearly above nor clearly below the rail); the
+        # node pairs of the two components are tried in increasing distance (at most TRIALS_PAIRS), the first pair
+        # without conflict is kept (it is the closest in the usual case, unchanged)
+        order = np.argsort(d2, axis=None)[:TRIALS_PAIRS]
+        choice, first = None, None
+        for flat in order:
+            ia, ib = np.unravel_index(int(flat), d2.shape)
+            gm = geometry(A[ia], B[ib], la0, lb0)
+            if gm[6] > LINK_MAX:
+                rationale = f"more than {LINK_MAX:g} m in plan ({gm[6]:.0f} m): shortest path not credible, not drawn"
+            else:
+                on_track = [(N[k_]["x"], N[k_]["y"]) for k_ in (gm[0], gm[1]) if ":supp:appui:" in k_ and N[k_].get("feature_id") is None]
+                cf = [c for sg in gm[9] for c in traverses_a_floor_level(sg, on_track)]
+                rationale = None if not cf else (
+                    "would cut at the same level track " + ", ".join(f"{v_} ({l_}, {gap:+.1f} m relative to the rail)" for v_, l_, gap in cf[:3])
+                    + f": passage over or under unknown, not drawn (clearance: {GUARD_UNDER_RAIL:g} m below the rail, "
+                    f"{GUARD_ON_RAIL:g} m au-dessus)")
+            if first is None:
+                first = (gm, rationale)
+            if rationale is None:
+                choice = gm
+                break
+            if gm[6] > LINK_MAX:
+                break
+        if choice is None:
+            gm, rationale = first
+            rejected.add(key)
+            refusal.append({"lines_a": gm[4], "lines_b": gm[5], "distance_m": round(gm[6], 1), "height_difference_m": round(gm[7], 1),
+                          "source_id": pv[0], "evidence": pv[1], "rationale": rationale + (f"; none of the {len(order)} closest "
+                                                                                 "node pairs fits" if len(order) > 1 else "")})
+            diag["refused_links"].append((hub, "/".join(gm[4]), "/".join(gm[5]), rationale))
+            continue
+        ka, kb, na, nb, la, lb, dd, dz, P, segs = choice
+        shifted = dd > dd0 + 0.05
         attested_non = []
-        na, nb = N[ka], N[kb]
-        if na["z"] < nb["z"]:
-            ka, kb, na, nb, la, lb = kb, ka, nb, na, lb, la
-        dz = na["z"] - nb["z"]
         lab = f"{'-'.join(x.replace(' ', '') for x in la)}_{'-'.join(x.replace(' ', '') for x in lb)}"
+        seen_labs[lab] += 1
+        if seen_labs[lab] > 1:      # second link between the same sets of lines (e.g. two passages between platforms)
+            lab = f"{lab}_{seen_labs[lab]}"
         src, text = pv
         sig = max(float(na["sigma"] or 0), float(nb["sigma"] or 0)) + 2.0
         orig = f"attested interchange ({src}), assumed path"
         rule = (f"interchange {'/'.join(la)} - {'/'.join(lb)} attested: {text}; path missing from OSM, assumed along the shortest line "
-                 f"between the closest nodes of the two components ({dd:.0f} m in plan, {dz:.1f} m height difference)")
+                 f"between the closest nodes of the two components ({dd:.0f} m in plan, {dz:.1f} m height difference)"
+                 + (f"; closest pair ({dd0:.0f} m) discarded because it would cut a track at the same level" if shifted else ""))
         free = g.degree(ka) <= 1 and g.degree(kb) <= 1 and dd < FREE_JUNCTION
-        Ls = abs(dz) / math.tan(slope) if abs(dz) >= 0.5 else 0.0
-        ax, ay, bx, by = na["x"], na["y"], nb["x"], nb["y"]
-        if Ls == 0.0:
-            P = None
-        elif dd > Ls + 1.0:
-            t = (dd - Ls) / dd
-            P = (ax + t * (bx - ax), ay + t * (by - ay))
-        else:      # plan too short for the flight: perpendicular bend, flight of gauge length
-            ux, uy = ((bx - ax) / dd, (by - ay) / dd) if dd > 0.01 else (1.0, 0.0)
-            P = (bx - uy * Ls, by + ux * Ls)
         new = []
         if P is None:
-            seg = [(ax, ay, na["z"]), (bx, by, nb["z"])]
-            new.append(("corridor", seg, ka, kb))
+            new.append(("corridor", segs[0], ka, kb))
         else:
             pid = f"{pre}supp:jonction:{lab}"
             N[pid] = {"id": pid, "graph": "pedestrian", "type": "junction", "x": P[0], "y": P[1], "z": round(na["z"], 3), "line": None,
@@ -1192,8 +1353,8 @@ def repair_connections(m, sids, canon, platforms, feats, zrows, nodes, edges, di
                       "method": "heuristic", "sigma": sig, "hub": hub}
             nodes.append(N[pid])
             g.add_node(pid)
-            new.append(("corridor", [(ax, ay, na["z"]), (P[0], P[1], na["z"])], ka, pid))
-            new.append(("stair", [(P[0], P[1], na["z"]), (bx, by, nb["z"])], pid, kb))
+            new.append(("corridor", segs[0], ka, pid))
+            new.append(("stair", segs[1], pid, kb))
         long_tot = 0.0
         for typ, c3, u, v in new:
             fid = f"{pre}supp:{typ}:{lab}"
@@ -1227,7 +1388,7 @@ def repair_connections(m, sids, canon, platforms, feats, zrows, nodes, edges, di
                          "long": dd > LONG_LINK, "free_junction": free})
     after = [sorted(ls) for _, ls, _ in comps()]
     m.connections = {"lines": lines_hub, "before": before, "after": after, "links": links,
-                         "attested_non": attested_non}
+                         "attested_non": attested_non, "refusees": refusal}
 
 
 
@@ -1303,6 +1464,13 @@ def build_hub(r, o_all, canon, anc, st_all, diag):
     o = preprocess(o, access_ids, diag)
     no_level = {int(i) for i, lv, lev in zip(o.osm_id, o.lv, o.level) if not floor_levels(lev)}
     m = ModelHub(hub, o, platforms, access, sts, diag)
+    vsout = canon[(canon["type"] == "track") & canon.station.isin(sids) & canon.layer.isin(["rer", "metro"])
+                  & canon.category.isin(["underground", "covered", "trench"])]
+    m.lines_underground_tracks = sorted({l for v in vsout.line for l in str(v).split(";") if l})
+    if not len(platforms):
+        vs = canon[(canon["type"] == "track") & canon.station.isin(sids) & canon.layer.isin(["rer", "metro"])]
+        if len(vs):
+            m.tracks_without_platform = shapely.union_all([shapely.force_2d(g) for g in vs.geometry])
     m.build_spaces()
     m.build_lines()
     for d in m.lines.values():
@@ -1319,22 +1487,116 @@ def build_hub(r, o_all, canon, anc, st_all, diag):
     supports = supports_floor_levels(platforms, canon, o_all, sids, anc)
     altitudes(m, supports, sts, r.group, diag)
     feats, zrows, nodes, edges, iv, notes_h = exits(m, set(platforms.id))
-    repair_connections(m, sids, canon, platforms, feats, zrows, nodes, edges, diag)
+    # existence rule, judged BEFORE any repair: assumed links never create an interior on their own
+    m.existence = existence(feats)
+    if m.existence["exporte"]:
+        repair_connections(m, sids, canon, platforms, feats, zrows, nodes, edges, diag)
+    else:
+        m.connections = {"lines": [], "before": [], "after": [], "links": [], "attested_non": []}
     cap_at_ground(feats, zrows, nodes, diag)
+    m.quality = quality_hub(m, feats, nodes, edges, platforms) if m.existence["exporte"] else None
     return m, platforms, sts, feats, zrows, nodes, edges, iv, notes_h
+
+
+# ------------------------------------------------------------------------------------------------ existence and quality
+# Existence rule (proposed for DECISIONS): a hub has an exported interior only if OpenStreetMap describes at least
+# THRESHOLD_OBJECTS_OSM underground passenger objects there (hall, corridor, staircase, escalator or lift drawn from an
+# OSM object, whose level is below the surface), counted before any repair of the interchanges. Below that (entrances and platforms
+# only, or an isolated staircase), nothing is exported: no typical interior, no assumed passage.
+THRESHOLD_OBJECTS_OSM = 3
+TYPES_INTERIOR = {"hall", "corridor", "stair", "escalator", "elevator"}
+# Quality: « complet » if at least THRESHOLD_COMPLETE underground OSM objects, at most ASSUMED_PART_COMPLETE assumed objects
+# and all lines of the hub with an underground platform have a platform connected to the surface in the graph; « fragments » if the
+# assumed objects are the majority (> ASSUMED_PART_FRAGMENTS, in number or in metres), if no component emerges at the
+# surface, or if none of the lines with an underground platform has a platform connected to the surface; otherwise « accès et liaisons seulement ».
+THRESHOLD_COMPLETE = 20
+ASSUMED_PART_COMPLETE = 0.25
+ASSUMED_PART_FRAGMENTS = 0.5
+
+
+def _underground_osm(d):
+    return (d["type"] in TYPES_INTERIOR and ":osm:" in d["id"] and d.get("floor_level") is not None
+            and d["floor_level"] == d["floor_level"] and float(d["floor_level"]) < 0)
+
+
+def existence(feats):
+    n = sum(1 for d in feats if _underground_osm(d))
+    by_type = Counter(d["type"] for d in feats if _underground_osm(d))
+    return {"objects_underground_osm": n, "by_type": dict(by_type), "exporte": n >= THRESHOLD_OBJECTS_OSM}
+
+
+def quality_hub(m, feats, nodes, edges, platforms):
+    L3 = lambda g: _long3(shapely.get_coordinates(g, include_z=True))
+    n_tot = len(feats)
+    n_sup = sum(1 for d in feats if d["assumed"])
+    lg = [(L3(d["geometry"]), d["assumed"]) for d in feats if d["type"] != "hall"]
+    m_tot = sum(x for x, _ in lg)
+    m_sup = sum(x for x, s_ in lg if s_)
+    g = nx.Graph()
+    g.add_nodes_from(n["id"] for n in nodes)
+    g.add_edges_from((e["u"], e["v"]) for e in edges)
+    N = {n["id"]: n for n in nodes}
+    ln = effective_lines(platforms) if len(platforms) else {}
+    lines_hub = sorted({l for v in platforms.line for l in str(v).split(";") if l})
+    # required lines: those with an underground platform in the model (a surface or elevated platform is not a node of the
+    # underground graph; its underground passage is judged by where it emerges at the surface)
+    qs_ = platforms[platforms.category.isin(["underground", "covered", "trench"])] if "category" in platforms else platforms
+    required = sorted({l for v in qs_.line for l in str(v).split(";") if l})
+    comps = [c for c in nx.connected_components(g) if len(c) >= 2]
+    reached_surface = False
+    linked, reached = set(), set()
+    for c in comps:
+        ls = set()
+        for k in c:
+            n = N[k]
+            if str(n["type"]).startswith("platform"):
+                fl = ln.get(n.get("feature_id"), n.get("line"))
+                ls |= {x for x in str(fl).split(";") if x and x != "None"}
+        reached |= ls
+        surf = any(N[k]["type"] == "access" or (N[k].get("floor_level") is not None and N[k]["floor_level"] == N[k]["floor_level"] and N[k]["floor_level"] >= 0)
+                   for k in c)
+        if surf:
+            linked |= ls
+            reached_surface = True
+    p_obj = n_sup / max(n_tot, 1)
+    p_m = m_sup / m_tot if m_tot > 0 else 0.0
+    n_osm = m.existence["objects_underground_osm"]
+    # underground lines without any platform in the model: they cannot be reached (no platform node), they
+    # prevent « complet » without making the station « fragments »
+    all_ = sorted(set(required) | set(getattr(m, "lines_underground_tracks", [])))
+    if (p_obj > ASSUMED_PART_FRAGMENTS or p_m > ASSUMED_PART_FRAGMENTS or not reached_surface
+            or (required and not (set(required) & linked))):
+        q = "fragments"
+    elif n_osm >= THRESHOLD_COMPLETE and p_obj <= ASSUMED_PART_COMPLETE and set(all_) <= linked:
+        q = "complete"
+    else:
+        q = "access_links_only"
+    return {"quality": q, "objects": n_tot, "assumed": n_sup, "assumed_part_objects": round(p_obj, 3),
+            "meters": round(m_tot, 1), "assumed_meters": round(m_sup, 1), "assumed_part_meters": round(p_m, 3),
+            "components": len(comps), "lines": lines_hub, "lines_underground_platform": required, "underground_lines": all_, "reached_lines": sorted(reached),
+            "linked_lines_surface": sorted(linked), "objects_underground_osm": n_osm}
 
 
 def build(write=True):
     emp, o, canon, anc, st_all, duplicates = common_load()
     allf, allz, alln, alle, ivs = [], [], [], [], {}
-    res = {}
+    res, no = {}, {}
+    t0 = time.time()
     for r in emp.itertuples():
         diag = defaultdict(list)
         m, platforms, sts, feats, zrows, nodes, edges, iv, notes_h = build_hub(r, o, canon, anc, st_all, diag)
+        n_obj = int((o.hub == r.hub).sum())
+        if not m.existence["exporte"]:
+            no[r.hub] = dict(emp=r, n_obj=n_obj, existence=m.existence, n_platforms=len(platforms),
+                                n_sout=int(((o.hub == r.hub) & o.lv.map(lambda lv: any(l < 0 for l in lv))).sum()))
+            continue
         res[r.hub] = dict(m=m, platforms=platforms, sts=sts, n_f=len(feats), diag=diag, notes_h=notes_h, emp=r,
-                           feats=feats, nodes=nodes, edges=edges, iv=iv, n_obj=int((o.hub == r.hub).sum()))
+                           feats=feats, nodes=nodes, edges=edges, iv=iv, n_obj=n_obj)
         allf += feats; allz += zrows; alln += nodes; alle += edges; ivs.update(iv)
-        print(f"{r.hub}: {len(feats)} objects, {len(nodes)} nodes, {len(edges)} edges; scale {m.mode_scale}")
+        if r.hub in NAMES:
+            print(f"{r.hub}: {len(feats)} objects, {len(nodes)} nodes, {len(edges)} edges; scale {m.mode_scale}; {m.quality['quality']}")
+    INFO["no"] = no
+    print(f"{len(res)} hubs exported, {len(no)} without interior ({time.time() - t0:.0f} s)")
     f = gpd.GeoDataFrame(allf, geometry="geometry", crs=schema.EPSG)
     z = pd.DataFrame(allz, columns=schema.Z_COLS)
     n = pd.DataFrame(alln)
@@ -1385,6 +1647,8 @@ def build(write=True):
 
 
 def write_hubs_json(res, f):
+    """One entry per exported hub (and only those). Historical fields unchanged; `quality` is « complet »,
+    « accès et liaisons seulement » or « fragments » according to the rule of qualite_pole; `quality_detail` gives the measurements."""
     out = []
     for p, d in res.items():
         r = d["emp"]
@@ -1392,59 +1656,158 @@ def write_hubs_json(res, f):
         lon, lat = TO_WGS.transform(float(sts.x.mean()), float(sts.y.mean()))
         sids = _list(r.station_ids)
         fp = f[f.hub == p]
+        m = d["m"]
+        cor = getattr(m, "connections", {})
         out.append({
-            "id": p, "display_name": NAMES.get(p, p.replace("_", " ").title()),
+            "id": p, "display_name": name_of(p),
             "station_id": sids[0], "station_ids": sids, "lines": _list(r.lines),
             "center": [round(lon, 6), round(lat, 6)], "footprint_south_west_north_east": _list(r.bbox_south_west_north_east),
             "objects_osm": d["n_obj"], "objects_models": int(len(fp)),
             "types": {k: int(v) for k, v in fp["type"].value_counts().items()},
-            "quality": "complete" if str(r.group).startswith("modélisable comme") else "access_links_only",
-            "group_audit": r.group, "scale_floor_levels": d["m"].mode_scale, "source_id": f"osm_poles_{p}",
+            "quality": m.quality["quality"],
+            "quality_detail": {k: v for k, v in m.quality.items() if k != "quality"},
+            "large_hub": p in NAMES,
+            "group_audit": r.group, "scale_floor_levels": m.mode_scale, "source_id": source_of(p),
             "prefix_ids": f"poles:{p}:",
             "split_floor_levels": [{"station": st_, "level_osm": L_, "decision": k_, "detail": t_}
-                                  for st_, L_, k_, t_ in getattr(d["m"], "journal_floor_levels", []) if L_ is not None],
-            "assumed_links": getattr(d["m"], "connections", {}).get("links", []),
-            "lines_by_component_before": getattr(d["m"], "connections", {}).get("before", []),
-            "lines_by_component_after": getattr(d["m"], "connections", {}).get("after", []),
-            "isolated_components": getattr(d["m"], "isolated", []),
+                                  for st_, L_, k_, t_ in getattr(m, "journal_floor_levels", []) if L_ is not None],
+            "assumed_links": cor.get("links", []),
+            "refused_links": _unique_refusal(cor.get("refusees", [])),
+            "lines_by_component_before": cor.get("before", []),
+            "lines_by_component_after": cor.get("after", []),
+            "isolated_components": getattr(m, "isolated", []),
         })
     OUTPUT_HUBS.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_HUBS.write_text(json.dumps({"generated_by": "pipeline.export.hub_interiors", "hubs": out}, ensure_ascii=False, indent=1) + "\n")
 
 
+def _unique_refusal(refusal):
+    """One refused link per pair of line sets (the refusal repeats as the components grow)."""
+    seen, out = set(), []
+    for x in refusal:
+        k = (tuple(x["lines_a"]), tuple(x["lines_b"]))
+        if k in seen or k[::-1] in seen:
+            continue
+        seen.add(k)
+        out.append(x)
+    return out
+
+
 def write_sources(res):
-    out = []
+    """One source per raw OSM actually read by an exported hub (sha256 and date re-read from the .meta.json, otherwise recomputed)."""
+    by_raw = defaultdict(list)
     for p in res:
-        raw = ROOT / f"data/raw/osm/poles_{p}.json"
-        meta = ROOT / f"data/raw/osm/poles_{p}.json.meta.json"
-        meta = ROOT / f"data/raw/osm/poles_{p}.meta.json" if not meta.exists() else meta
+        by_raw[RAW_HUB.get(p, f"data/raw/osm/poles_{p}.json")].append(p)
+    out = []
+    for raw_rel, hubs in by_raw.items():
+        raw = ROOT / raw_rel
+        stem = Path(raw_rel).stem
+        meta = raw.with_name(stem + ".meta.json")
+        meta = raw.with_name(raw.name + ".meta.json") if not meta.exists() else meta
         mt = json.loads(meta.read_text()) if meta.exists() else {}
-        sha = hashlib.sha256(raw.read_bytes()).hexdigest() if raw.exists() else None
+        sha = mt.get("sha256") or (hashlib.sha256(raw.read_bytes()).hexdigest() if raw.exists() else None)
+        only = len(hubs) == 1 and stem == f"poles_{hubs[0]}"
+        title = (f"OSM: interiors of the hub {name_of(hubs[0])} (indoor, level, corridors, staircases, lifts, platforms, entrances)" if only
+                 else f"OSM: interiors of the stations of batch {stem.replace('poles_', '')} ({', '.join(name_of(x) for x in hubs)})")
         out.append({
-            "id": f"osm_poles_{p}", "title": f"OSM: interiors of the hub {NAMES.get(p, p)} (indoor, level, corridors, staircases, lifts, platforms, entrances)",
+            "id": f"osm_{stem}", "title": title,
             "url": mt.get("url", "https://overpass-api.de/api/interpreter"), "format": "Overpass JSON",
             "license": "ODbL 1.0 (© les contributeurs d'OpenStreetMap)", "republishable": "yes",
             "date": mt.get("date_download"), "sha256": sha, "access": "ok", "access_state": "ok",
-            "state_osm": mt.get("osm_base"), "file": f"data/raw/osm/poles_{p}.json", "query": f"data/raw/osm/poles_{p}.overpassql",
-            "layer": "pedestrian",
-            "note": ("Raw data extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of the "
-                     "halls, corridors, staircases and lifts of the hub exported by pipeline.export.hub_interiors; elevations "
-                     "inferred from the OSM levels and the model platforms (never measured)."),
+            "state_osm": mt.get("osm_base"), "file": raw_rel, "query": str(Path(raw_rel).with_suffix(".overpassql")),
+            "layer": "pedestrian", "hubs": hubs,
+            "note": ("Raw file extracted by pipeline.adapters.osm_hubs (" + ("one query per hub" if only else "one query per batch of stations")
+                     + ", cache), read without modification. Geometry of halls, corridors, staircases and lifts exported by "
+                     "pipeline.export.hub_interiors; elevations inferred from the OSM levels and the model platforms (never measured)."),
         })
     NEW_SOURCES.parent.mkdir(parents=True, exist_ok=True)
-    NEW_SOURCES.write_text("# New sources of the poles_interieurs batch (raw OSM of the large hubs). Does not modify SOURCES.yaml.\n"
+    NEW_SOURCES.write_text("# New sources of the poles_interieurs batch (raw OSM of the hubs). Does not modify SOURCES.yaml.\n"
                             + yaml.safe_dump(out, allow_unicode=True, sort_keys=False, width=120))
 
 
 # ------------------------------------------------------------------------------------------------ rapport
+def other_report(w, other, no, f, n, e, ctl):
+    """Stations outside the twelve large hubs: one row per exported hub, then the list of hubs without an interior."""
+    w("## Other stations: summary\n")
+    w("One row per hub (one station, or a few interchange stations grouped by the extraction). Columns: underground OSM objects "
+      "counted for the existence rule; exported objects by type (halls / corridors / staircases / escalators / "
+      "lifts); assumed share in objects and in metres (linear objects); graph components of at least 2 nodes; lines with a platform "
+      "connected to the surface out of the hub's underground lines; assumed links drawn / refused.\n")
+    w("| hub | name | quality | underground OSM objects | hal/cor/sta/esc/lif | assumed (objects) | assumed (m) | components | platforms connected to the surface | links drawn / refused |")
+    w("|---|---|---|---|---|---|---|---|---|---|")
+    order = {"complete": 0, "access_links_only": 1, "fragments": 2}
+    for p, d in sorted(other.items(), key=lambda t: (order[t[1]["m"].quality["quality"]], -t[1]["m"].quality["objects_underground_osm"], t[0])):
+        q = d["m"].quality
+        cnt = f[f.hub == p]["type"].value_counts()
+        all_ = q["underground_lines"]
+        rel = [l for l in q["linked_lines_surface"]]
+        cor = getattr(d["m"], "connections", {})
+        w(f"| {p} | {name_of(p)} | {q['quality']} | {q['objects_underground_osm']} | "
+          f"{cnt.get('hall', 0)}/{cnt.get('corridor', 0)}/{cnt.get('stair', 0)}/{cnt.get('escalator', 0)}/{cnt.get('elevator', 0)} | "
+          f"{q['assumed']} ({q['assumed_part_objects']:.0%}) | {q['assumed_meters']:.0f} ({q['assumed_part_meters']:.0%}) | {q['components']} | "
+          f"{', '.join(rel) or '–'} / {', '.join(all_) or 'aucune (surface)'} | "
+          f"{len(cor.get('links', []))} / {len(_unique_refusal(cor.get('refusees', [])))} |")
+    w("")
+    lz = [(p, x) for p, d in other.items() for x in getattr(d["m"], "connections", {}).get("links", [])]
+    if lz:
+        w(f"Assumed links drawn outside the large hubs: {len(lz)}, {sum(x['length_plan_m'] for _, x in lz):.0f} m in plan; "
+          f"evidence: {', '.join(f'{k} {v}' for k, v in Counter(x['source_id'] for _, x in lz).most_common())}; the longest: "
+          + "; ".join(f"{p} {'/'.join(x['lines_a'])} - {'/'.join(x['lines_b'])} {x['distance_m']:.0f} m"
+                      for p, x in sorted(lz, key=lambda t: -t[1]["distance_m"])[:6]) + ".\n")
+    rf = [(p, x) for p, d in other.items() for x in _unique_refusal(getattr(d["m"], "connections", {}).get("refusees", []))]
+    if rf:
+        w(f"Attested links refused outside the large hubs: {len(rf)} ("
+          f"{sum(1 for _, x in rf if x['rationale'].startswith('couperait'))} would cut a track at the same level, "
+          f"{sum(1 for _, x in rf if x['rationale'].startswith('plus de'))} too long): "
+          + "; ".join(f"{p} {'/'.join(x['lines_a'])} - {'/'.join(x['lines_b'])}" for p, x in sorted(rf, key=lambda t: t[0])) + ".\n")
+    cx = [(p, k, v) for p in sorted(other) for k, v in sorted(ctl.get(p, {}).items()) if v]
+    w("Internal checks (pilot rules, per station; flagged, non-blocking) outside the large hubs: "
+      + ("; ".join(f"{p} : {k} {len(v)}" for p, k, v in cx) if cx else "no deviation") + ".\n")
+    w("## Hubs extracted without an exported interior\n")
+    w(f"{len(no)} hubs: OSM does not describe at least {THRESHOLD_OBJECTS_OSM} usable underground passenger objects there (often: entrances "
+      "and platforms only, surface or elevated station, or a few objects at a negative level without a link). In parentheses, the objects "
+      "kept underground, when there are any.\n")
+    w(", ".join(f"{p}" + (f" ({d['existence']['objects_underground_osm']})" if d["existence"]["objects_underground_osm"] else "")
+                for p, d in sorted(no.items())) + ".\n")
+
+
 def report(res, f, z, n, e, ctl, ivs, duplicates):
     L3 = lambda g: _long3(shapely.get_coordinates(g, include_z=True))
     o = []
     w = o.append
-    w("# Interiors of the large hubs (outside the pilot)\n")
+    large = {p: d for p, d in res.items() if p in NAMES}
+    other = {p: d for p, d in res.items() if p not in NAMES}
+    no = INFO.get("no", {})
+    cq = Counter(d["m"].quality["quality"] for d in res.values())
+    w("# Interiors of the hubs and stations (outside the pilot)\n")
     w("Produced by `uv run python -m pipeline.export.hub_interiors` (reproducible; the platform elevations are re-read from "
-      "`data/canonical/` on every run). Geometry source: OpenStreetMap (ODbL), `osm_poles_<pôle>`. "
-      f"Objects present in two footprints: {duplicates}, kept once (hub whose footprint contains them, otherwise nearest station).\n")
+      "`data/canonical/` on every run). Geometry source: OpenStreetMap (ODbL), `osm_poles_<pôle>` for the twelve large "
+      "hubs extracted one by one, `osm_poles_lot_<nn>` for the stations extracted in batches. "
+      f"Objects present in several footprints: {duplicates}, kept once (hub whose footprint contains them, then nearest "
+      "station, distance taken to the station point or to its model platforms). Objects already modelled by the Châtelet-Les Halles pilot, "
+      "removed from the hubs (the pilot keeps priority): "
+      + (", ".join(f"{k} {v}" for k, v in sorted(INFO.get("removed_pilot", {}).items(), key=lambda t: -t[1])) or "none") + ".\n")
+    w(f"**{len(res)} hubs or stations have an exported interior** ({len(large)} large hubs, {len(other)} others): "
+      + ", ".join(f"{cq.get(k, 0)} « {k} »" for k in ("complete", "access_links_only", "fragments"))
+      + f"; {len(no)} extracted hubs have no interior (existence rule below). Exported objects: {len(f)} "
+      f"({', '.join(f'{k} {v}' for k, v in f['type'].value_counts().items())}), of which {int(f.assumed.sum())} assumed.\n")
+    w("## Existence rule and quality\n")
+    w(f"- **Existence**: a hub has an exported interior (and an entry in `poles.json`) only if OSM describes at least "
+      f"{THRESHOLD_OBJECTS_OSM} underground passenger objects there (hall, corridor, staircase, escalator or lift from an OSM object, with a "
+      "level below the surface), counted after the filters and BEFORE any interchange repair. Below that, nothing is exported: "
+      "no typical interior, no passage between platforms, no assumed link. The repairs apply only to the retained hubs.")
+    w(f"- **Quality**: « complet » if at least {THRESHOLD_COMPLETE} underground OSM objects, at most {ASSUMED_PART_COMPLETE:.0%} of "
+      "assumed objects and all underground lines of the hub have a platform connected to the surface in the graph (an underground line without any "
+      "platform in the model prevents « complet »); « fragments » if the assumed objects are the majority (more than "
+      f"{ASSUMED_PART_FRAGMENTS:.0%} in number or in metres), if no component emerges at the surface, or if no line with an underground "
+      "platform has a platform connected to the surface; otherwise « accès et liaisons seulement ». For a surface station (no underground "
+      "line), « complet » means: underground passage described and connected to the surface.")
+    w(f"- **Safeguards for assumed links** (all hubs): no link longer than {LINK_MAX:g} m in plan; no path that "
+      f"would cut a model track in plan less than {GUARD_UNDER_RAIL:g} m below the rail or {GUARD_ON_RAIL:g} m above it (it is not known "
+      f"whether it passes over or under): the {TRIALS_PAIRS} closest node pairs of the two components are tried in "
+      "increasing distance, the first without conflict is kept, otherwise the link is refused and listed.")
+    w(f"- **Station without a platform in the model**: an underground component without a transport tag is kept if it passes within "
+      f"{NEAR_TRACKS_WITHOUT_PLATFORM:g} m in plan of the station's tracks (otherwise it would be discarded as a car park or neighbouring basement).\n")
     w("## Method and labels\n")
     w("- Underground only: objects with `level` < 0; at the surface, only the upper ends of links that go down, the entrances and "
       f"the level 0 paths shorter than {LONG_MAX_SURFACE:g} m that touch them. Aberrant levels (> 5 or < -10) ignored; "
@@ -1466,11 +1829,11 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
     w(f"- Graph: nodes at the ends and junctions, corridor / staircase / escalator / lift edges; contiguous spaces of the same level connected "
       f"(OSM contiguity, as in the pilot). No invented interchange: only a join of less than {JOIN_MAX:g} m between a free "
       "staircase or lift end and the platform of the same level is added, `assumed`.\n")
-    w("## Summary\n")
+    w("## Summary of the twelve large hubs\n")
     w("| hub | quality | halls | corridors | staircases | escalators | lifts | assumed (objects) | assumed (m) | scale | components (≥ 2 nodes) | lines connected to each other |")
     w("|---|---|---|---|---|---|---|---|---|---|---|---|")
     det = []
-    for p, d in res.items():
+    for p, d in large.items():
         fp = f[f.hub == p]
         lin = fp[fp["type"] != "hall"]
         lg = np.array([L3(g) for g in lin.geometry]) if len(lin) else np.array([])
@@ -1492,7 +1855,7 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
                 ln_comp.append((ls, ac, len(c), surf))
         best = max(ln_comp, key=lambda t: len(t[0]))[0] if ln_comp else []
         cnt = fp["type"].value_counts()
-        w(f"| {p} | {'complete' if str(d['emp'].group).startswith('modélisable comme') else 'access_links_only'} | "
+        w(f"| {p} | {d['m'].quality['quality']} | "
           f"{cnt.get('hall', 0)} | {cnt.get('corridor', 0)} | {cnt.get('stair', 0)} | {cnt.get('escalator', 0)} | "
           f"{cnt.get('elevator', 0)} | {sup_n} ({sup_n / max(len(fp), 1):.1%}) | {sup_m:.0f} ({sup_m / max(lg.sum(), 1):.1%}) | "
           f"{d['m'].mode_scale} | {len(comps)} | {', '.join(best) or '–'} |")
@@ -1500,7 +1863,7 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
     w("")
     for p, d, fp, ln_comp, comps, np_ in det:
         m = d["m"]
-        w(f"## {p} ({NAMES.get(p, p)})\n")
+        w(f"## {p} ({name_of(p)})\n")
         w(f"Stations: {', '.join(_list(d['emp'].station_ids))}; audit group: {d['emp'].group}. OSM objects of the hub: {d['n_obj']}; "
           f"exported objects: {len(fp)} ({', '.join(f'{k} {v}' for k, v in fp['type'].value_counts().sort_index().items())}); "
           f"nodes {len(np_)}, edges {int((e.hub == p).sum())}.\n")
@@ -1561,6 +1924,7 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
         c = ctl.get(p, {})
         if c:
             w("Internal checks (pilot rules, per station): " + "; ".join(f"{k} {len(v)}" for k, v in sorted(c.items())) + ".\n")
+    other_report(w, other, no, f, n, e, ctl)
     w("## Split storeys (sub-levels)\n")
     w("In a station, the platforms of the same `level` are grouped by line (effective line for a shared platform: the one whose "
       "single-line platforms in the station have the closest model elevation). Groups more than 4 m apart split the level: the "
@@ -1570,22 +1934,22 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
       "is placed by OSM at another level (platform or track) is not split: the platform is discarded from the fixed points of that level (line wrongly "
       "assigned by the model). A line without a platform at a negative level is supported on the model tracks of the same level (rail + 1,0 m).\n")
     w("Known orders (safeguard, never an elevation): " + "; ".join(f"{o_['hub']} : {o_['below']} sous {o_['above']} ({o_['source']})" for o_ in KNOWN_ORDERS) + ".\n")
-    for p, d in res.items():
+    for p, d in large.items():
         for st_, L_, k_, t_ in getattr(d["m"], "journal_floor_levels", []):
             w(f"- {p} : {t_}")
     w("")
     w("## Capping at the ground, floor sigmas, isolated components\n")
-    w("No object vertex is above the IGN ground directly over it (terrain interpolated at the point; assertion on the twelve hubs). A staircase "
+    w("No object vertex is above the IGN ground directly over it (terrain interpolated at the point; assertion on all exported hubs). A staircase "
       "head that emerges is brought back to the ground; a hall is capped as a block at the lowest ground of its outline.\n")
     w("| hub | capped vertices (objects) | max excess before (m) | max floor sigma (m) | limit = (ground - lowest platform) / 2 (m) | floors beyond |")
     w("|---|---|---|---|---|---|")
-    for p, d in res.items():
+    for p, d in large.items():
         pl = d["diag"]["plafonnes_au_sol"]
         sp = d.get("sigma_planchers", {})
         w(f"| {p} | {len(pl)} | {max((x[2] for x in pl), default=0):.2f} | {sp.get('max') or 0:.1f} | "
           f"{(sp.get('limit') or 0):.1f} | {len(sp.get('at_beyond', []))} |")
     w("")
-    for p, d in res.items():
+    for p, d in large.items():
         sp = d.get("sigma_planchers", {})
         if sp.get("at_beyond"):
             nv = sorted({x["floor_level"] for x in sp["at_beyond"]})
@@ -1597,7 +1961,7 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
     w("")
     w("Components without a platform: discarded if none of their objects carries a public transport tag (`railway`, `public_transport`, "
       "`station`, `subway`, `train`, `network`…), kept otherwise. General rule, no identifier.\n")
-    for p, d in res.items():
+    for p, d in large.items():
         for i_ in getattr(d["m"], "isolated", []):
             if i_["nodes"] < 5 and i_["decision"].startswith("kept"):
                 continue
@@ -1617,17 +1981,19 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
       "(passage over or under assumed), not avoided.\n")
     w("| hub | lines per component before | after | links added | length in plan (m) |")
     w("|---|---|---|---|---|")
-    for p, d in res.items():
+    for p, d in large.items():
         c_ = getattr(d["m"], "connections", {})
         lz = c_.get("links", [])
         w(f"| {p} | {' ; '.join('/'.join(x) for x in c_.get('before', []))} | {' ; '.join('/'.join(x) for x in c_.get('after', []))} | "
           f"{len(lz)} | {sum(x['length_plan_m'] for x in lz):.0f} |")
     w("")
-    for p, d in res.items():
+    for p, d in large.items():
         c_ = getattr(d["m"], "connections", {})
         for x in c_.get("links", []):
             w(f"- {p}: {'/'.join(x['lines_a'])} - {'/'.join(x['lines_b'])}: {x['distance_m']:.0f} m in plan between components, "
               f"height difference {x['height_difference_m']:.1f} m; evidence: {x['evidence']}" + ("; MORE THAN 300 M, to be checked" if x["long"] else ""))
+        for x in _unique_refusal(c_.get("refusees", [])):
+            w(f"- {p}: attested link NOT drawn {'/'.join(x['lines_a'])} - {'/'.join(x['lines_b'])}: {x['rationale']}")
         for a_, b_, dd_ in c_.get("attested_non", []):
             w(f"- {p}: probable interchange not attested in the project sources: {'/'.join(a_)} - {'/'.join(b_)} ({dd_} m)")
         if len(c_.get("after", [])) > 1:
@@ -1636,6 +2002,13 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
         for l_, s_, g_, id_, z_ in d["diag"]["appuis_lignes_absentes"]:
             w(f"- {p}: line {l_} missing from the OSM graph, supported on the model {g_} {id_} ({s_}, {z_:.1f} m)")
     w("")
+    ced = INFO.get("cedes_par_grands", {})
+    if ced:
+        w("## Effect of deduplication on the twelve large hubs\n")
+        w("Passenger objects (corridors, staircases, lifts, spaces) listed in the footprint of a large hub but attached to a neighbouring "
+          "station now extracted, which is closer (station point or platform): " + "; ".join(
+              f"{a} -> {b} : {v}" for (a, b), v in sorted(ced.items(), key=lambda t: -t[1])) + ". These objects are modelled in the "
+          "hub of the neighbouring station if it passes the existence rule, otherwise nowhere.\n")
     w("## Limites\n")
     w("- Floor elevations are conversions of `level` supported on the model platforms, themselves often `heuristic` or "
       "`floor_level_converted` with sigmas of several metres: the shape (what is above what, where the corridors are) is reliable, the elevation is not.")
@@ -1644,6 +2017,10 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
     w("- Hall heights and widths: gauges, never measured. `indoor=room` spaces (shops, premises) are not exported.")
     w("- Interchanges missing from OSM: drawn only if attested (see above), path assumed along the shortest line; no published "
       "interchange time was used as a check (none is available and verified).")
+    w("- Attachment of an object present in several footprints: to the nearest (station point or model platform), object by "
+      "object; a continuous OSM network can thus be shared between two neighbouring hubs. Doubtful case: the underpass « sortie "
+      "Château-Landon » (under the tracks of the gare de l'Est) now goes to the chateau_landon hub (nearest station) and no "
+      "longer to gare_du_nord.")
     w("- Nothing is taken from the axonometric drawings or from cartometro. No inaccessible source: everything comes from the raw files already on disk.")
     REPORT.write_text("\n".join(o) + "\n")
 

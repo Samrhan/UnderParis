@@ -83,6 +83,9 @@ const NARROW = [
 
 // Large hubs in station mode (deep link `&pole=<id>`): additional captures, outside viewer_check.json.
 const HUBS = ['gare_de_lyon', 'gare_du_nord', 'saint_lazare_auber_opera'].map(id => ({mode: 'station', display_name: `pole_${id}`, query: `pole=${id}`}));
+// Stations whose interior is modelled outside the large hubs (deep link `&station=<id>`): one « complet », one
+// « fragments »; additional captures, outside viewer_check.json.
+const STATIONS = ['porte_maillot', 'gambetta'].map(id => ({mode: 'station', display_name: `station_${id}`, query: `station=${id}`}));
 
 // Depth reading (additional captures, outside viewer_check.json): colour by depth, long
 // profile of a line with the cursor on a station, view from below a hub.
@@ -196,7 +199,7 @@ async function main() {
       console.log(`${e.display_name} (${e.width} x ${e.height}) erreurs : ${r.errors.length}  capture : ${(size / 1024).toFixed(0)} Ko`);
       for (const x of r.errors) console.log(`    - ${x}`);
     }
-    for (const e of [...HUBS, ...READING]) {
+    for (const e of [...HUBS, ...STATIONS, ...READING]) {
       const r = await capture(browser, base, e.mode, e);
       const size = existsSync(r.image) ? statSync(r.image).size : 0;
       console.log(`${e.display_name} erreurs : ${r.errors.length}  rendus : ${LAYERS.map(c => `${c}=${Number(r.layers[c]) || 0}`).join(' ')}  capture : ${(size / 1024).toFixed(0)} Ko`);

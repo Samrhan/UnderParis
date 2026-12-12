@@ -9,7 +9,7 @@ import {CheckOrientation, INCLINATION_MAX} from './orientation';
 import {MapView, WebMercatorViewport} from '@deck.gl/core';
 import type {PickingInfo} from '@deck.gl/core';
 import type {Geometry} from '@luma.gl/engine';
-import {atVertex, load, LAYERS, CAPTION_LAYER, M_BY_DEG_LAT, memberOf, mByDegLon, groundA, hubStation} from './data';
+import {atVertex, load, LAYERS, duplicateOfLargeHub, isLargeHub, CAPTION_LAYER, M_BY_DEG_LAT, memberOf, mByDegLon, datumInterior, groundA, hubStation} from './data';
 import type {LayerName, Data, MapObject, Hub, Station} from './data';
 import {colorItinerary, stateInitial, CAPTION_METHOD, CAPTION_TYPE, MODES, strokeOf} from './state';
 import type {State, Mode} from './state';
@@ -72,7 +72,7 @@ load()
 function start(of: Data) {
   const m = of.manifest;
   const stationDefault = (m.pilot.present && of.stationById.has(m.pilot.id) ? m.pilot.id : [...of.stations].sort((a, b) => b.n - a.n)[0]?.id) ?? '';
-  // deep link: `&pole=<id>` (large hub) or `&station=<id>`; a station that belongs to a large hub opens the hub
+  // deep link: `&pole=<id>` (hub from poles.json) or `&station=<id>`; a station whose interior is modelled opens its hub
   const stationRequested = params.get('station');
   const hubRequested = params.get('hub');
   const hubInitial: Hub | null = (hubRequested ? of.hubById.get(hubRequested) : undefined) ?? (stationRequested ? of.StationHub.get(stationRequested) : undefined) ?? null;
@@ -504,7 +504,7 @@ function start(of: Data) {
     if (state.mode === 'overview') {
       p.delete('station');
       p.delete('hub');
-    } else if (state.hub) {
+    } else if (state.hub && isLargeHub(of.hubById.get(state.hub))) {
       p.set('hub', state.hub);
       p.delete('station');
     } else {
@@ -574,8 +574,9 @@ function start(of: Data) {
         h('div', {}, s.lines.join(' · ') || 'line not specified'),
         h('div', {class: 'note'}, `${s.n} objects · altitudes ${fr(s.zmin)} to ${fr(s.zmax)} m NGF${s.zsol != null ? ` · sol ${fr(s.zsol)} m` : ''}`),
         s.pilot ? h('div', {class: 'note'}, 'Pilot hub: passenger spaces in 3D') : null,
-        gp ? h('div', {class: 'note'}, `Large hub “${gp.display_name}”: ${gp.objects_models} passenger spaces in 3D${gp.quality !== 'complete' ? ` (${gp.quality})` : ''}`) : null,
-        h('div', {class: 'note'}, gp ? 'Click to open the hub' : 'Click to open the station')
+        gp ? h('div', {class: 'note'}, `${isLargeHub(gp) ? `Grand pôle « ${gp.display_name} »` : gp.station_ids.length > 1 ? `Groupe « ${gp.display_name} »` : 'Intérieur'}: ${gp.objects_models} passenger spaces in 3D${gp.quality !== 'complete' ? ` (${gp.quality})` : ''}`) : null,
+        !gp && !s.pilot ? h('div', {class: 'note'}, 'Passenger spaces not described in OpenStreetMap') : null,
+        h('div', {class: 'note'}, gp && isLargeHub(gp) ? 'Click to open the hub' : 'Click to open the station')
       ].filter((x): x is HTMLElement => !!x));
       defineHover(null);
       return;
@@ -715,7 +716,7 @@ function start(of: Data) {
     add('Path source', o.src ?? MISSING);
     if (o.la != null || o.ha != null) add('Section', `${o.la != null ? fr(o.la) : '?'} × ${o.ha != null ? fr(o.ha) : '?'} m${o.sd ? ' (valeur d’affichage par défaut)' : ''}`);
     if (o.nv != null) add(gp ? 'Niveau' : 'Niveau OSM', gp ? `${fr(o.nv, Number.isInteger(o.nv) ? 0 : 1)} (OpenStreetMap floor; displayed rank ${o.rank > 0 ? '+' : ''}${o.rank})` : String(o.nv));
-    if (gp) add('Hub', `${gp.display_name} — floor inferred from the OSM floor, fitted on the model’s ground and platforms: not a measured elevation`);
+    if (gp) add(isLargeHub(gp) ? 'Hub' : 'Interior', `${gp.display_name} — floor inferred from the OSM floor, fitted on the model’s ground and platforms: not a measured elevation`);
     const marks = [o.sup ? 'assumed path' : null, method === 'heuristic' ? 'estimated altitude (typical value), not a measurement' : null, o.aer ? 'elevated' : null, o.cl, o.rep ? null : 'path not republishable (source licence)'].filter(Boolean).join(' · ');
     lines.push(dl);
     if (marks) lines.push(h('div', {class: o.sup || !o.rep ? 'note alerte' : 'note'}, marks));
@@ -839,8 +840,14 @@ function start(of: Data) {
 
   // ---- tools placed on the map: search, views, help, reading map
   const places: Place[] = [
-    ...of.hubs.map(p => ({id: p.id, display_name: p.display_name, detail: `hub · ${p.lines.join(', ')}`, type: 'hub' as const, key: noAccents(`${p.display_name} ${p.lines.join(' ')}`)})),
-    ...of.stations.map(st => ({id: st.id, display_name: st.display_name, detail: st.lines.join(', ') || 'station', type: 'station' as const, key: noAccents(`${st.display_name} ${st.lines.join(' ')}`)}))
+    // large hubs only: a station whose interior is modelled remains a « station » entry (which opens it)
+    ...of.hubs.filter(p => isLargeHub(p)).map(p => ({id: p.id, display_name: p.display_name, detail: `hub · ${p.lines.join(', ')}`, type: 'hub' as const, key: noAccents(`${p.display_name} ${p.lines.join(' ')}`)})),
+    // (a station with the same name as its large hub, such as « Gare de Lyon », is not proposed twice)
+    ...of.stations.filter(st => !duplicateOfLargeHub(of, st)).map(st => {
+      const p = st.largeHub ? of.hubById.get(st.largeHub) : undefined;
+      const rep = isLargeHub(p) ? 'in a large hub' : datumInterior(p);
+      return {id: st.id, display_name: st.display_name, detail: [st.lines.join(', ') || 'station', rep].filter(Boolean).join(' · '), type: 'station' as const, key: noAccents(`${st.display_name} ${st.lines.join(' ')}`)};
+    })
   ];
   const STEP_EXAG = [1, 1.5, 2, 3, 4, 5, 6, 8, 10];
   tools = createTools(document.getElementById('carte-cadre')!, places, {

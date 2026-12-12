@@ -1,8 +1,8 @@
 # UnderParis: the Paris underground in 3D
 
 A local, approximate 3D map of what lies beneath Paris: the whole metro and RER network with estimated depths, the
-interior of a dozen large hubs (Châtelet-Les Halles, Gare de Lyon, Gare du Nord, Saint-Lazare, Auber,
-Opéra…), and, in the background, the zones of former quarries and the sewers. It is built only from
+interior of the stations that OpenStreetMap describes (Châtelet-Les Halles, a dozen large hubs and about 180 other
+stations, often only in part), and, in the background, the zones of former quarries and the sewers. It is built only from
 data that is already public.
 
 ![Overview, colored by depth](reports/captures/depth_color.png)

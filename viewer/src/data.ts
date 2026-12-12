@@ -132,7 +132,8 @@ export interface Station {
   zmax: number;
   zsol: number | null;
   pilot: boolean;
-  /** identifier of the large hub the station belongs to (poles.json), set at loading */
+  /** identifier of the hub (poles.json: large hub or single station) whose interior contains the station, set at
+   * loading; the name is historical: see `estGrandPole` for the real large hubs */
   largeHub?: string;
   /** station composed for a large hub: model stations that make it up */
   members?: string[];
@@ -140,20 +141,28 @@ export interface Station {
   hub?: Hub;
 }
 
-/** Large hub (poles.json): OpenStreetMap passenger spaces modelled over several model stations. */
+/** Hub (poles.json): OpenStreetMap passenger spaces modelled for a station or a group of stations of the
+ * model. `grand_pole`: one of the historical large hubs (listed separately in the selector). */
 export interface Hub {
   id: string;
   display_name: string;
+  /** missing in an old export (all hubs were then large hubs) */
+  large_hub?: boolean;
   station_id: string;
   station_ids: string[];
   lines: string[];
   center: [number, number];
   /** south, west, north, east */
   footprint_south_west_north_east: [number, number, number, number];
-  objects_osm: number;
+  objects_osm?: number;
   objects_models: number;
   types: Record<string, number>;
+  /** « complet », « accès et liaisons seulement » or « fragments » */
   quality: string;
+  /** assumed paths (links added by the model): number, share of the objects, share of the length */
+  assumed?: number | null;
+  assumed_part_objects?: number | null;
+  assumed_part_meters?: number | null;
   scale_floor_levels?: string;
   source_id?: string;
   prefix_ids: string;
@@ -387,6 +396,28 @@ export function hubStation(of: Data, p: Hub): Station {
     members: members.map(s => s.id),
     hub: p
   };
+}
+
+/** Is the hub a large hub (old export without the field: yes)? */
+export const isLargeHub = (p: Hub | undefined): boolean => !!p && p.large_hub !== false;
+
+/** Main station of a large hub (light blue marker in the overview). */
+export function mainLargeHub(of: Data, s: Station): boolean {
+  const p = s.largeHub ? of.hubById.get(s.largeHub) : undefined;
+  return isLargeHub(p) && p!.station_id === s.id;
+}
+
+/** Station with the same name as the large hub that contains it (« Gare de Lyon »): a single entry, the hub's, is enough. */
+export function duplicateOfLargeHub(of: Data, s: Station): boolean {
+  const p = s.largeHub ? of.hubById.get(s.largeHub) : undefined;
+  const norme = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  return isLargeHub(p) && norme(p!.display_name) === norme(s.display_name);
+}
+
+/** Short marker of a hub's interior, for the list and the search. */
+export function datumInterior(p: Hub | undefined): string {
+  if (!p) return '';
+  return p.quality === 'complete' ? 'interior' : p.quality === 'fragments' ? 'fragmentary interior' : 'partial interior';
 }
 
 /** Is the model station `st` part of the station (or composed hub) `s`? */

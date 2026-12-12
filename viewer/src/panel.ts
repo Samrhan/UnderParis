@@ -1,5 +1,5 @@
 // Settings panel: modes, filters, exaggeration, section plane, levels, legend.
-import {LAYERS, COLOR_LAYER, COLOR_TYPE, hexToRgb, CAPTION_LAYER, textOn} from './data';
+import {LAYERS, COLOR_LAYER, COLOR_TYPE, duplicateOfLargeHub, isLargeHub, hexToRgb, CAPTION_LAYER, datumInterior, textOn} from './data';
 import type {LayerName, Data} from './data';
 import type {State, Mode} from './state';
 
@@ -37,7 +37,8 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
       mode === 'overview' ? 'Ensemble' : mode === 'station' ? 'Station' : 'Voies')
   );
 
-  // station: pilot hub, large hubs (poles.json), then the other stations
+  // station: pilot hub, large hubs (poles.json), then the other stations; a station whose interior OpenStreetMap
+  // describes carries a discreet marker (« interior », « partial », « fragmentary ») and opens it
   const choice = h('select', {id: 'choix-station', onchange: () => {
     const v = choice.value;
     if (v.startsWith('pole:') && of.hubById.has(v.slice(5))) {
@@ -52,33 +53,37 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
     maj('station');
   }});
   const pilot = of.stations.filter(s => s.pilot), other = of.stations.filter(s => !s.pilot);
+  const large = of.hubs.filter(p => isLargeHub(p));
+  const partial = (q: string) => q !== 'complete';
   if (pilot.length) choice.append(h('optgroup', {label: 'Pilot hub'}, ...pilot.map(s => h('option', {value: s.id}, s.display_name))));
-  if (of.hubs.length) {
-    const partial = (q: string) => q !== 'complete';
-    choice.append(h('optgroup', {label: 'Large hubs'}, ...of.hubs.map(p =>
-      h('option', {value: `pole:${p.id}`, title: partial(p.quality) ? `${p.quality}: ${p.objects_models} modelled spaces` : `${p.objects_models} modelled spaces`},
+  if (large.length) {
+    choice.append(h('optgroup', {label: 'Large hubs'}, ...large.map(p =>
+      h('option', {value: `pole:${p.id}`, title: `${p.objects_models} modelled passenger spaces${partial(p.quality) ? ` (${p.quality})` : ''}`},
         `${p.display_name}${p.lines.length ? ' — ' + p.lines.join(', ') : ''}${partial(p.quality) ? ' (partiel)' : ''}`))));
   }
-  choice.append(h('optgroup', {label: 'Stations'}, ...other.map(s => {
-    const gp = s.largeHub ? of.hubById.get(s.largeHub) : undefined;
-    return h('option', {value: s.id, title: gp ? `opens the hub ${gp.display_name}` : null}, `${s.display_name}${s.lines.length ? ' — ' + s.lines.join(', ') : ''}${gp ? ' ↗ pôle' : ''}`);
+  const nInt = other.filter(s => s.largeHub && !isLargeHub(of.hubById.get(s.largeHub))).length;
+  choice.append(h('optgroup', {label: `Stations (${nInt} with interior)`}, ...other.filter(s => !duplicateOfLargeHub(of, s)).map(s => {
+    const p = s.largeHub ? of.hubById.get(s.largeHub) : undefined;
+    const large = isLargeHub(p);
+    const rep = large ? ' ↗ hub' : p ? ` · ${datumInterior(p)}` : '';
+    const title = large ? `opens the hub ${p!.display_name}` : p ? `${p.objects_models} passenger spaces (${p.quality})${p.station_ids.length > 1 ? ` ; ouvre le groupe ${p.display_name}` : ''}` : 'OpenStreetMap does not describe the passenger spaces here';
+    return h('option', {value: s.id, title: title}, `${s.display_name}${s.lines.length ? ' — ' + s.lines.join(', ') : ''}${rep}`);
   })));
-  // sheet of the displayed large hub: lines, spaces by type, nature of the altitudes
+
+  // sheet of the displayed station or hub: what is shown, and how reliable it is
   const cardHub = h('div', {class: 'fiche-pole'});
   let cardOf = '';
   const LIB_TYPES: [string, string, string][] = [['corridor', 'corridor', 'corridors'], ['hall', 'hall', 'halls'], ['stair', 'stair', 'stairs'], ['escalator', 'escalier mécanique', 'escaliers mécaniques'], ['elevator', 'elevator', 'elevators']];
-  const majCard = () => {
-    const p = state.hub ? of.hubById.get(state.hub) : undefined;
-    const key = p?.id ?? '';
-    cardHub.hidden = !p;
-    if (key === cardOf) return;
-    cardOf = key;
-    if (!p) {
-      cardHub.replaceChildren();
-      return;
-    }
+  const QUALITY: Record<string, string> = {
+    'complete': 'Complete interior: from the street, each underground platform is reached through spaces described in OpenStreetMap, with few assumed links.',
+    'access_links_only': 'Partial interior (entrances and links only): the street is linked to at least one platform, but there are missing spaces, unlinked platforms or too many assumed links to speak of a complete interior.',
+    'fragments': 'Fragmentary interior: OpenStreetMap only describes pieces, with no continuous route from the street to the platforms, or with a large share of assumed links.'
+  };
+
+  const pc = (v: number) => `${Math.round(v * 100)} %`;
+  const bulletsLines = (lines: string[]) => {
     const bullets = h('div', {class: 'puces'});
-    for (const l of p.lines) {
+    for (const l of lines) {
       const info = m.lines.find(x => x.id === l);
       const b = h('span', {class: `puce statique${l.startsWith('RER') ? ' rer' : ''}`}, l.replace('RER ', ''));
       if (info) {
@@ -87,17 +92,46 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
       }
       bullets.append(b);
     }
+    return bullets;
+  };
+  const majCard = () => {
+    const p = state.hub ? of.hubById.get(state.hub) : undefined;
+    const st = of.stationById.get(state.station);
+    const key = p ? `pole:${p.id}` : st ? `st:${st.id}` : '';
+    if (key === cardOf) return;
+    cardOf = key;
+    if (!p && !st) {
+      cardHub.replaceChildren();
+      return;
+    }
+    if (!p) {
+      cardHub.replaceChildren(...([
+        bulletsLines(st!.lines),
+        st!.pilot
+          ? h('p', {class: 'note'}, 'Pilot hub: passenger spaces mostly from OpenStreetMap, modelled separately; hover over an object to see the nature of its altitude.')
+          : h('p', {class: 'note'}, 'OpenStreetMap does not describe the underground passenger spaces of this station: only the entrances, platforms, tracks and tunnels are shown.')
+      ]));
+      return;
+    }
+    const nTypes = LIB_TYPES.reduce((t, [k]) => t + (p.types[k] ?? 0), 0);
     const types = LIB_TYPES.filter(([t]) => (p.types[t] ?? 0) > 0).map(([t, a, plu]) => `${p.types[t]} ${p.types[t] > 1 ? plu : a}`).join(' · ');
-    const otherSt = p.station_ids.filter(i => i !== p.station_id).map(i => of.stationById.get(i)?.display_name ?? i);
+    const members = p.station_ids.map(i => of.stationById.get(i)?.display_name ?? i);
+    const nSup = p.assumed ?? null;
+    const assumed = nSup == null ? null
+      : nSup === 0 ? 'No assumed path: all the spaces shown are drawn in OpenStreetMap.'
+      : `${nSup} assumed path${nSup > 1 ? 's' : ''} out of ${p.objects_models} (${pc(p.assumed_part_objects ?? nSup / Math.max(1, p.objects_models))} of the spaces${p.assumed_part_meters != null ? `, ${pc(p.assumed_part_meters)} de la longueur` : ''}): links added where OpenStreetMap does not connect two spaces, drawn as pale line${nSup > 1 ? 's' : ''}.`;
+    const src = p.source_id ? m.sources[p.source_id] : undefined;
     cardHub.replaceChildren(...([
-      bullets,
-      h('p', {class: 'note'}, `${p.objects_models} modelled spaces${types ? ' : ' + types : ''}.`),
-      otherSt.length ? h('p', {class: 'note'}, `Regroupe aussi : ${otherSt.join(', ')}.`) : null,
-      p.quality !== 'complete' ? h('p', {class: 'note alerte'}, `Partial modelling (${p.quality}): OpenStreetMap does not describe the interior of this hub well enough.`) : null,
-      h('p', {class: 'note'}, 'Altitudes: floors inferred from the OpenStreetMap floors (level) and fitted on the model’s ground and platforms; they are not measured elevations (uncertainty from a few metres to more than 15 m, see the tooltip). The assumed corridors are pale.')
+      bulletsLines(p.lines),
+      h('p', {class: 'note'}, `${nTypes || p.objects_models} passenger spaces shown${types ? ' : ' + types : ''}.`),
+      members.length > 1 ? h('p', {class: 'note'}, `Groups ${members.length} model stations: ${members.join(', ')}.`) : null,
+      h('p', {class: partial(p.quality) ? 'note alerte' : 'note'}, QUALITY[p.quality] ?? `Quality: ${p.quality}.`),
+      assumed ? h('p', {class: 'note'}, assumed) : null,
+      h('p', {class: 'note'}, `Path source: OpenStreetMap${src?.license ? ` — ${src.license}` : ' (ODbL)'}.`),
+      h('p', {class: 'note'}, 'Altitudes inferred from the OpenStreetMap floors, fitted on the ground and the platforms: not measured elevations (uncertainty from a few metres to more than 15 m, see the tooltip).')
     ] as (HTMLElement | null)[]).filter((x): x is HTMLElement => !!x));
   };
-  const blockStation = h('section', {class: 'bloc'}, h('label', {for: 'choix-station', class: 'titre'}, 'Displayed hub'), choice, cardHub);
+  const blockStation = h('section', {class: 'bloc'}, h('label', {for: 'choix-station', class: 'titre'}, 'Displayed station or hub'), choice, cardHub);
 
   // couches
   const counters = {} as Record<LayerName, HTMLElement>;
@@ -259,7 +293,7 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
       const station = state.mode !== 'overview';
       blockStation.hidden = !station;
       blockFloorLevels.hidden = !station;
-      const value = state.hub ? `pole:${state.hub}` : state.station;
+      const value = state.hub && isLargeHub(of.hubById.get(state.hub)) ? `pole:${state.hub}` : state.station;
       if (choice.value !== value) choice.value = value;
       majCard();
       noteSewers.hidden = !(state.mode === 'overview' && !state.layers.sewers);

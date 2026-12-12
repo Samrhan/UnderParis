@@ -4,7 +4,7 @@ import {PathLayer, ScatterplotLayer, SolidPolygonLayer, TextLayer} from '@deck.g
 import {SimpleMeshLayer} from '@deck.gl/mesh-layers';
 import {PathStyleExtension} from '@deck.gl/extensions';
 import type {Geometry} from '@luma.gl/engine';
-import {LAYERS, COLOR_LAYER, COLOR_TYPE, readable, M_BY_DEG_LAT, mByDegLon} from './data';
+import {LAYERS, COLOR_LAYER, COLOR_TYPE, readable, M_BY_DEG_LAT, mByDegLon, mainLargeHub} from './data';
 import type {LayerName, Data, MapObject, RGB, Station} from './data';
 import type {State} from './state';
 import {strokeOf} from './state';
@@ -373,7 +373,7 @@ export function buildLayers(of: Data, state: State, opt: OptionsLayers): Layer[]
   }
 
   if (overview && opt.stations.length) {
-    const largeHub = (s: Station) => !!s.largeHub && of.hubById.get(s.largeHub)?.station_id === s.id;
+    const largeHub = (s: Station) => mainLargeHub(of, s);
     const zsol = (s: Station) => scene.zr(null, s.zsol ?? of.manifest.zref) + 2;
     layers.push(
       new ScatterplotLayer<Station>({

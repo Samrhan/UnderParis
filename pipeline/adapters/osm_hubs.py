@@ -29,7 +29,7 @@ import geopandas as gpd
 import pandas as pd
 from pyproj import Transformer
 from shapely import STRtree
-from shapely.geometry import Point, box, mapping
+from shapely.geometry import LineString, Point, box, mapping
 
 from . import osm
 from . import osm_queries as Q
@@ -155,6 +155,261 @@ def download(verbeux: bool = True, network: bool = False) -> tuple[dict, dict, d
             states[hub] = f"echec : {exc}"[:400]
             print(f"[poles] {hub} not extracted: {exc}", file=sys.stderr)
     return raw, footprints, states
+
+
+# --------------------------------------------------------------------------- remaining stations
+#
+# All model stations outside the pilot and outside the 12 hubs above, generated from
+# rail_stations.parquet: one hub per station_id (identifier = station_id), except interchange
+# complexes grouped by the following rule (agent's choice, cautious):
+#   two station_id are in the same complex if their points (mean of the station×line points,
+#   EPSG:2154) are less than DIST_GROUPING_M apart AND
+#     (a) their OSM station objects (osm_type, osm_id) belong to the same stop_area_group
+#         relation (column stop_area_group_id of data/interim/osm/network_stations.parquet), or
+#     (b) their names have the same root: the set of significant words of one (normalised name,
+#         without accents or generic words « gare », « paris », « rer », articles, line letters)
+#         is included in that of the other;
+#   transitive closure (union-find). Distance alone is not enough (Mabillon and Saint-Germain-
+#   des-Prés are 89 m apart without being an interchange).
+# Identifier of a group: the station_id with the most lines in the model, then the shortest,
+# then the first alphabetically.
+#
+# Download in batches: one Overpass query covers at most STATIONS_BY_BATCH footprints (union
+# of the requete_pole statements repeated per footprint, same filters), raw file
+# data/raw/osm/poles_lot_<nn>.json; each footprint is preceded in the query by a comment
+# /* pole=<id> stations=<ids> */ that lets the replay reread the composition of the batch from the cache.
+# Batches formed by successive bisections (longest axis, median) of the footprint centres, on
+# only the hubs not covered by a batch already cached; numbering continues from the largest existing batch.
+# Local distribution: a node or a way goes to the hub whose WGS84 footprint intersects its geometry
+# (Overpass selection criterion); a relation, if the geometry of a member intersects the footprint
+# or if a member is already assigned to the hub (parent relations, like `relation(bn/bw/br.o)`).
+
+PILOT_STATIONS = {"chatelet", "les_halles", "chatelet_les_halles"}   # module pilote, exclu
+DIST_GROUPING_M = 400.0
+STATIONS_BY_BATCH = 16
+NETWORK_STATIONS = osm.INTERIM / "network_stations.parquet"
+GENERIC_WORDS = {"rail_station", "paris", "rer", "de", "du", "des", "la", "le", "les", "d", "l", "et",
+                   "a", "b", "c", "e", "aux", "au", "sur"}
+_BATCH_RE = re.compile(r"/\* pole=(\S+) stations=(\S+) \*/\s*\n\s*nwr\[\"railway\"\]"
+                     r"\(([-0-9.]+),([-0-9.]+),([-0-9.]+),([-0-9.]+)\)")
+
+
+def root(display_name: str) -> frozenset:
+    return frozenset(m for m in osm.normalize(display_name).split() if m not in GENERIC_WORDS)
+
+
+def _key_line(li: str) -> tuple:
+    m = re.match(r"^(M|RER )(\d+|[A-Z])(bis)?$", li)
+    if not m:
+        return (9, li)
+    return (0 if m.group(1) == "M" else 1, int(m.group(2)) if m.group(2).isdigit() else 0,
+            m.group(2), m.group(3) or "")
+
+
+def sort_lines(lines) -> list[str]:
+    return sorted(set(lines), key=_key_line)
+
+
+def name_station(stations: pd.DataFrame, sid: str) -> str:
+    vc = stations.loc[stations.station_id == sid, "display_name"].value_counts()
+    return sorted(vc.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+
+
+def name_hub(stations: pd.DataFrame, ids: list[str]) -> str:
+    return " - ".join(name_station(stations, s) for s in ids)
+
+
+def hubs_stations(stations: pd.DataFrame) -> dict[str, dict]:
+    """Hubs generated for the remaining stations (grouping rule at the head of the section)."""
+    already = PILOT_STATIONS | {s for d in HUBS.values() for s in d["stations"]}
+    rs = pd.read_parquet(NETWORK_STATIONS, columns=["osm_type", "osm_id", "stop_area_group_id"])
+    m = stations.merge(rs, on=["osm_type", "osm_id"], how="left")
+    st = m[~m.station_id.isin(already)]
+    g = st.groupby("station_id").agg(x=("x", "mean"), y=("y", "mean"),
+                                     n_lines=("line", "nunique"),
+                                     sag=("stop_area_group_id",
+                                          lambda v: frozenset(int(a) for a in v.dropna())))
+    g = g.sort_index()
+    ids = list(g.index)
+    names = {s: name_station(stations, s) for s in ids}
+    U = Graph()
+    rationales: dict[frozenset, str] = {}
+    for i, a in enumerate(ids):
+        U.r(a)
+        for b in ids[i + 1:]:
+            d = math.hypot(g.at[a, "x"] - g.at[b, "x"], g.at[a, "y"] - g.at[b, "y"])
+            if d >= DIST_GROUPING_M:
+                continue
+            ra, rb = root(names[a]), root(names[b])
+            common = g.at[a, "sag"] & g.at[b, "sag"]
+            same_root = bool(ra and rb and (ra <= rb or rb <= ra))
+            if common or same_root:
+                U.u(a, b)
+                rationales[frozenset((a, b))] = (
+                    f"{a} / {b} : {d:.0f} m, "
+                    + " et ".join(([f"stop_area_group {', '.join(str(x) for x in sorted(common))}"]
+                                   if common else []) + (["same name root"] if same_root else [])))
+    comp: dict[str, list[str]] = defaultdict(list)
+    for s in ids:
+        comp[U.r(s)].append(s)
+    out: dict[str, dict] = {}
+    for members in comp.values():
+        members = sorted(members)
+        pid = sorted(members, key=lambda s: (-g.at[s, "n_lines"], len(s), s))[0]
+        lines = sort_lines(stations.loc[stations.station_id.isin(members), "line"])
+        rule = [v for k, v in sorted(rationales.items(), key=lambda kv: sorted(kv[0]))
+                 if k <= set(members)]
+        out[pid] = {"stations": members, "lines": lines, "display_name": name_hub(stations, members),
+                    "regroupement": rule}
+    collision = set(out) & set(HUBS)
+    assert not collision, f"colliding hub identifiers: {collision}"
+    return dict(sorted(out.items()))
+
+
+def query_batch(blocks: list[tuple[str, list[str], tuple]]) -> str:
+    """Union of the requete_pole statements for several footprints (same filters, same outputs)."""
+    body = []
+    for hub, ids, bb in blocks:
+        body.append(f"  /* pole={hub} stations={','.join(ids)} */")
+        body += [l for l in query_hub(bb).split("\n")
+                  if l.startswith("  nwr[") or l.startswith("  relation[")]
+    return f"""{Q.HEADER}
+(
+{chr(10).join(body)}
+)->.o;
+.o out body geom qt;
+(
+  relation(bn.o);
+  relation(bw.o);
+  relation(br.o);
+)->.rel;
+(.rel; - .o;);
+out body qt;
+"""
+
+
+def batches_in_cache() -> dict[str, list[tuple[str, list[str], tuple]]]:
+    out = {}
+    for p in sorted(overpass.RAW_DIR.glob("poles_lot_*.overpassql")):
+        display_name = p.name[: -len(".overpassql")]
+        if not overpass.in_cache(display_name):
+            continue
+        out[display_name] = [(m.group(1), m.group(2).split(","), tuple(float(v) for v in m.groups()[2:]))
+                    for m in _BATCH_RE.finditer(p.read_text(encoding="utf-8"))]
+    return out
+
+
+def plan_batches(centers: dict[str, tuple[float, float]], size: int) -> list[list[str]]:
+    """Successive bisections (widest axis, median) until <= taille hubs per batch."""
+    def section(ids: list[str]) -> list[list[str]]:
+        if len(ids) <= size:
+            return [sorted(ids)]
+        xs = [centers[i][0] for i in ids]
+        ys = [centers[i][1] for i in ids]
+        axis = 0 if (max(xs) - min(xs)) >= (max(ys) - min(ys)) else 1
+        ids = sorted(ids, key=lambda i: (centers[i][axis], i))
+        k = len(ids) // 2
+        return section(ids[:k]) + section(ids[k:])
+    return section(sorted(centers)) if centers else []
+
+
+def _num_batch(display_name: str) -> int:
+    return int(display_name.rsplit("_", 1)[1])
+
+
+def download_stations(stations: pd.DataFrame, new: dict[str, dict], network: bool,
+                         verbeux: bool = True) -> tuple[dict, dict, dict]:
+    """Returns (batches {name: (doc, blocks)}, footprints {pole: {...}}, states {pole: str}).
+    Without network: only cached batches are read; hubs not covered are not extracted."""
+    _politique_network()
+    batches: dict[str, tuple[dict | None, list]] = {}
+    footprints, states = {}, {}
+    caches = batches_in_cache()
+    covered = set()
+    for display_name, blocks in caches.items():
+        doc = overpass.query(display_name, overpass.paths(display_name)["ql"].read_text(encoding="utf-8"),
+                               verbeux=verbeux)
+        batches[display_name] = (doc, blocks)
+        for hub, ids, bb in blocks:
+            covered.add(hub)
+            bb_calc, manq = computed_footprint(stations, ids) if hub in new else (None, [])
+            footprints[hub] = {"bbox": bb, "bbox_recalculee": bb_calc or bb,
+                              "stations_absentes_du_modele": manq, "cache": display_name,
+                              "stations_cache": ids}
+            states[hub] = "cache"
+    remaining = {p: d for p, d in new.items() if p not in covered}
+    bbs = {p: computed_footprint(stations, d["stations"]) for p, d in remaining.items()}
+    centers = {p: ((b[0][1] + b[0][3]) / 2, (b[0][0] + b[0][2]) / 2) for p, b in bbs.items()}
+    n0 = max((_num_batch(n) for n in caches), default=0)
+    for k, members in enumerate(plan_batches(centers, STATIONS_BY_BATCH), n0 + 1):
+        display_name = f"poles_lot_{k:02d}"
+        blocks = [(p, remaining[p]["stations"], bbs[p][0]) for p in members]
+        for p, ids, bb in blocks:
+            footprints[p] = {"bbox": bb, "bbox_recalculee": bb,
+                           "stations_absentes_du_modele": bbs[p][1], "cache": display_name,
+                           "stations_cache": ids}
+        if not network:
+            previous = [e for e in overpass.failures() if e.get("display_name") == display_name]
+            msg = ("not extracted: " + " | ".join(
+                f"{e['date'][:16]} " + ", ".join(j["diagnostic"] for j in e["trials"])
+                for e in previous)) if previous else "not extracted: no raw file in cache"
+            for p in members:
+                states[p] = msg
+            continue
+        try:
+            doc = overpass.query(display_name, query_batch(blocks), verbeux=verbeux)
+            batches[display_name] = (doc, blocks)
+            for p in members:
+                states[p] = "downloaded"
+        except overpass.OverpassFailure as exc:
+            for p in members:
+                states[p] = f"echec : {exc}"[:400]
+            print(f"[poles] {display_name} not extracted: {exc}", file=sys.stderr)
+    return batches, footprints, states
+
+
+def _geom_wgs(e: dict):
+    """Raw WGS84 geometry (lon, lat) of a node or way returned by `out geom`."""
+    if "lat" in e and "lon" in e:
+        return Point(e["lon"], e["lat"])
+    g = [(p["lon"], p["lat"]) for p in e.get("geometry", []) or [] if p]
+    if len(g) >= 2:
+        return LineString(g)
+    if len(g) == 1:
+        return Point(g[0])
+    return None
+
+
+def distribute(doc: dict, blocks: list[tuple[str, list[str], tuple]]) -> dict[str, dict]:
+    """Overpass sub-documents per hub of a batch (rule at the head of the section)."""
+    T = osm.by_type(doc)
+    frames = {p: box(bb[1], bb[0], bb[3], bb[2]) for p, _, bb in blocks}
+    attrib: dict[str, set] = {p: set() for p in frames}
+    for typ in ("node", "way"):
+        for i, e in T[typ].items():
+            g = _geom_wgs(e)
+            if g is None:
+                continue
+            for p, c in frames.items():
+                if g.intersects(c):
+                    attrib[p].add((typ, i))
+    rels = T["relation"]
+    geoms_rel = {}
+    for i, e in rels.items():
+        gs = [_geom_wgs(m) for m in e.get("members", []) if m.get("type") in ("node", "way")]
+        geoms_rel[i] = [g for g in gs if g is not None]
+    for p, c in frames.items():
+        for i in sorted(rels):
+            if any(g.intersects(c) for g in geoms_rel[i]):
+                attrib[p].add(("relation", i))
+    # parent relations of a selected object (a single level, like relation(bn/bw/br.o))
+    for p in frames:
+        selection = set(attrib[p])
+        for i, e in rels.items():
+            if ("relation", i) not in selection and any(
+                    (m.get("type"), m.get("ref")) in selection for m in e.get("members", [])):
+                attrib[p].add(("relation", i))
+    return {p: {"elements": [T[t][i] for t, i in sorted(attrib[p])]} for p in frames}
 
 
 # --------------------------------------------------------------------------- objets
@@ -392,7 +647,7 @@ def analyze(hub: str, o: gpd.GeoDataFrame, st_hub: pd.DataFrame, ql: dict,
             platforms.at[idx, "methode_q"] = "proximity"
     by_line = {}
     for li in expected_lines:
-        q = platforms[platforms["lignes_q"].map(lambda s: li in s)]
+        q = platforms[platforms["lignes_q"].map(lambda s: li in s).astype(bool)]
         by_line[li] = {
             "polygons": int((q.nature == "platform_polygon").sum()),
             "lines": int((q.nature == "platform_line").sum()),
@@ -439,7 +694,7 @@ def analyze(hub: str, o: gpd.GeoDataFrame, st_hub: pd.DataFrame, ql: dict,
             pass
         G.r(("n", int(r.osm_id)))
     comp_q = {li: {G.r(("q", r.osm_type, int(r.osm_id)))
-                   for r in platforms[platforms["lignes_q"].map(lambda s: li in s)].itertuples()}
+                   for r in platforms[platforms["lignes_q"].map(lambda s: li in s).astype(bool)].itertuples()}
               for li in expected_lines}
     access = o[(o.osm_type == "node") & (o.nature == "access")]
     comp_access = {G.r(("n", int(r.osm_id))) for r in access.itertuples()
@@ -540,7 +795,7 @@ def scale(o, platforms, st_hub) -> dict:
     out = {}
     for (sid, li), g in st_hub.groupby(["station_id", "line"]):
         pt = g.geometry.iloc[0]
-        q = platforms[platforms["lignes_q"].map(lambda s: li in s) & platforms.lvl.notna()]
+        q = platforms[platforms["lignes_q"].map(lambda s: li in s).astype(bool) & platforms.lvl.notna().astype(bool)]
         zl = z[(z["line_dom"] == li) & (z.geometry.distance(pt) < 120)]
         zm = float(zl["z"].median()) if len(zl) else None
         depth = float((zl["ground"] - zl["z"]).median()) if len(zl) else None
@@ -632,12 +887,15 @@ def judgment_scale(res: dict, hub: str, n_stations: int) -> str:
     return " ; ".join(words)
 
 
-def report(tables: dict, analyses: dict, footprints: dict, states: dict, st: pd.DataFrame) -> str:
-    out = ["# OSM audit: interiors of the major hubs\n",
+def report(tables: dict, analyses: dict, footprints: dict, states: dict, st: pd.DataFrame,
+            section_stations: str = "") -> str:
+    out = ["# OSM audit: interiors of the major hubs and of the other stations\n",
            f"Generated by `uv run python -m pipeline.adapters.osm_hubs` on "
            f"{datetime.now(timezone.utc).date().isoformat()}. Source: OpenStreetMap via Overpass "
-           "(ODbL, republishable with attribution), one query per hub, raw files in "
-           "`data/raw/osm/poles_<pole>.json` (+ `.sha256`, `.overpassql`, `.meta.json`). "
+           "(ODbL, republishable with attribution), one query per major hub, raw files in "
+           "`data/raw/osm/poles_<pole>.json` (+ `.sha256`, `.overpassql`, `.meta.json`); the other "
+           "model stations are extracted in batches (`poles_lot_<nn>.json`, dedicated section at the end "
+           "of the report). "
            "Nothing is corrected: counts and inconsistencies concern the tags as they are.\n",
            "## Method\n",
            f"- Footprint: rectangle bounding the points of the model stations "
@@ -758,6 +1016,8 @@ def report(tables: dict, analyses: dict, footprints: dict, states: dict, st: pd.
         note = NOTES.get(hub)
         if note:
             out.append(f"Agent's reading: {note}\n")
+    if section_stations:
+        out.append(section_stations)
     out.append("## Pitfalls for the Interior Modeler\n")
     out += [f"- {p}" for p in TRAPS]
     out.append("")
@@ -832,9 +1092,16 @@ TRAPS: list[str] = [
     "untagged ramp or error; do not infer a floor jump from it.",
     "Platforms without a line: SNCF platforms, relation/way duplicates, untagged bus platforms; the line of each "
     "platform is in the network table, not in poles_objets (column `nature` only).",
-    "Three hubs not extracted (Overpass answered HTTP 502 twice): gare_du_nord, "
-    "saint_lazare_auber_opera, republique ; `uv run python -m pipeline.adapters.osm_hubs --network` "
-    "will retry only those (raw files present are never redone).",
+    "`uv run python -m pipeline.adapters.osm_hubs --network` only retries the hubs and batches without "
+    "a cached raw file (raw files present are never redone); without `--network`, replay on the cache alone.",
+    "Remaining stations: one hub per `station_id` (or per grouped complex, list in the dedicated "
+    "section); property `display_name` of the footprints = model names joined by « - ». In dense areas (inner "
+    "Paris, stations 100-400 m apart), the footprint of a station often contains corridors, "
+    "stairs and entrances of the neighbouring station (Mabillon / Saint-Germain-des-Prés, Rennes / "
+    "Saint-Placide): attach an object to its station through the pedestrian graph and the platforms, not through the "
+    "seule colonne `hub`.",
+    "Remaining stations without any pedestrian object with level < 0: OSM does not describe the interior there (or "
+    "describes it without `level`); the entrances (`railway=subway_entrance`) and platforms remain usable.",
 ]
 
 
@@ -853,10 +1120,36 @@ def main() -> int:
         lines += rows
         g = gpd.GeoDataFrame(pd.DataFrame(rows, columns=COLS), geometry="geometry", crs=2154)
         analyses[hub] = analyze(hub, g, st[st.station_id.isin(d["stations"])], ql, d["lines"])
+    # ---- stations restantes (lots)
+    new = hubs_stations(st)
+    batches, emprises2, etats2 = download_stations(st, new, network="--network" in sys.argv)
+    for display_name, (doc, blocks) in batches.items():
+        for hub, ids, bb in blocks:
+            if hub not in new or new[hub]["stations"] != ids:
+                # the cache is authoritative: composition reread from the batch query
+                new[hub] = {"stations": ids,
+                                  "lines": sort_lines(st.loc[st.station_id.isin(ids), "line"]),
+                                  "display_name": name_hub(st, ids),
+                                  "regroupement": ["composition reread from the cache " + display_name]}
+    new = dict(sorted(new.items()))
+    analyses2, indic2, rows2 = {}, {}, {}
+    for display_name, (doc, blocks) in sorted(batches.items()):
+        under = distribute(doc, blocks)
+        for hub, ids, bb in blocks:
+            rows2[hub] = build_hub(hub, under[hub], bb)
+    for hub, d in new.items():
+        if hub not in rows2:
+            continue
+        lines += rows2[hub]
+        g = gpd.GeoDataFrame(pd.DataFrame(rows2[hub], columns=COLS), geometry="geometry", crs=2154)
+        analyses2[hub] = analyze(hub, g, st[st.station_id.isin(d["stations"])], ql, d["lines"])
+        indic2[hub] = indicators(g)
+
     objects = gpd.GeoDataFrame(pd.DataFrame(lines, columns=COLS), geometry="geometry", crs=2154)
     osm.INTERIM.mkdir(parents=True, exist_ok=True)
     objects.to_parquet(OUTPUT_OBJECTS, index=False)
-    print(f"[poles] {OUTPUT_OBJECTS.relative_to(ROOT)} : {len(objects)} lignes")
+    print(f"[poles] {OUTPUT_OBJECTS.relative_to(ROOT)}: {len(objects)} rows, "
+          f"{objects.hub.nunique()} hubs")
     feats = []
     for hub, d in HUBS.items():
         s, o_, n, e = footprints[hub]["bbox"]
@@ -864,15 +1157,170 @@ def main() -> int:
             "hub": hub, "station_ids": d["stations"], "lines": d["lines"],
             "bbox_south_west_north_east": list(footprints[hub]["bbox"]), "margin_m": MARGIN_M,
             "cache": f"data/raw/osm/poles_{hub}.json", "state": states.get(hub),
-            "group": group(analyses[hub], d["lines"])[0] if hub in analyses else "not extracted"}})
+            "group": group(analyses[hub], d["lines"])[0] if hub in analyses else "not extracted",
+            "display_name": name_hub(st, d["stations"])}})
+    for hub, d in new.items():
+        em = emprises2[hub]
+        s, o_, n, e = em["bbox"]
+        feats.append({"type": "Feature", "geometry": mapping(box(o_, s, e, n)), "properties": {
+            "hub": hub, "station_ids": d["stations"], "lines": d["lines"],
+            "bbox_south_west_north_east": list(em["bbox"]), "margin_m": MARGIN_M,
+            "cache": f"data/raw/osm/{em['cache']}.json", "state": etats2.get(hub),
+            "group": group(analyses2[hub], d["lines"])[0] if hub in analyses2 else "not extracted",
+            "display_name": d["display_name"]}})
     OUTPUT_FOOTPRINTS.write_text(json.dumps({"type": "FeatureCollection", "name": "hubs_footprints",
                                            "crs_note": "WGS84 (EPSG:4326)", "features": feats},
                                           ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"[poles] {OUTPUT_FOOTPRINTS.relative_to(ROOT)}")
     REPORT.parent.mkdir(parents=True, exist_ok=True)
-    REPORT.write_text(report({}, analyses, footprints, states, st), encoding="utf-8")
+    section = report_stations(new, analyses2, indic2, emprises2, etats2, batches, objects, st)
+    REPORT.write_text(report({}, analyses, footprints, states, st, section), encoding="utf-8")
     print(f"[poles] {REPORT.relative_to(ROOT)}")
     return 0
+
+
+# --------------------------------------------------------------------------- stations: audit
+
+UNDERGROUND_NATURES = ["corridor", "stair", "escalator", "elevator",
+                      "space_polygonal", "access"]
+NATURES_PLATFORM = ("platform_polygon", "platform_line", "platform_point")
+
+
+def indicators(g: gpd.GeoDataFrame) -> dict:
+    """Summary indicators of a hub (retained objects only, tags as they are)."""
+    o = g[g["selection"] == "object"]
+    lvl = o["level"].map(floor_levels)
+    cnt = o["nature"].value_counts()
+    esc = o["nature"].isin(["stair", "escalator"])
+    platform = o["nature"].isin(NATURES_PLATFORM)
+    pedestrian = o["nature"].isin(PEDESTRIAN_NATURES)
+    neg = lvl.map(lambda v: v is not None and min(v) < 0)
+    return {"comptes": {k: int(cnt.get(k, 0)) for k in UNDERGROUND_NATURES},
+            "n_esc": int(esc.sum()), "n_esc_level": int((esc & lvl.notna()).sum()),
+            "n_platforms": int(platform.sum()), "n_quais_level": int((platform & lvl.notna()).sum()),
+            "n_pieton_negatif": int((pedestrian & neg).sum()),
+            "n_pieton_negatif_hors_quais": int((pedestrian & neg & ~platform).sum())}
+
+
+def report_stations(new, analyses, indic, footprints, states, batches, objects, st) -> str:
+    out = ["## Remaining stations (excluding the pilot and the 12 hubs)\n"]
+    sizes = {n: overpass.meta(n) for n in batches}
+    n_planned_batches = sorted({footprints[p]["cache"] for p in new if p in footprints})
+    failure = [n for n in n_planned_batches if n not in batches]
+    vol = sum(m.get("octets", 0) for m in sizes.values()) / 1e6
+    out.append(
+        f"{len(new)} hubs generated from `rail_stations.parquet` (one per `station_id`, excluding "
+        f"pilot {', '.join(sorted(PILOT_STATIONS))} and excluding stations of the 12 hubs), downloaded in "
+        f"{len(n_planned_batches)} Overpass batches of at most {STATIONS_BY_BATCH} footprints "
+        f"(`data/raw/osm/poles_lot_<nn>.json`, {vol:.1f} MB in total, main server only); "
+        f"batches not extracted: {', '.join(failure) if failure else 'none'}. Hubs extracted: "
+        f"{len(analyses)}/{len(new)}.\n")
+    out.append("### Method specific to the remaining stations\n")
+    out += [
+        f"- Footprint: as for the 12 hubs (rectangle of the model points + {MARGIN_M:.0f} m, "
+        "WGS84 rounded outwards).",
+        f"- Grouping (agent's rule): two `station_id` form the same hub if their points "
+        f"are less than {DIST_GROUPING_M:.0f} m apart AND (same OSM `stop_area_group` relation, read "
+        "in `network_stations.parquet`, OR same name root: significant words of one included "
+        "in those of the other, generic words « gare », « paris », « rer », articles and letters "
+        "removed). Distance alone is not enough: Mabillon and Saint-Germain-des-Prés are 89 m apart, "
+        "Rennes and Saint-Placide 135 m, without an interchange. Group identifier: the station "
+        "with the most lines, then the shortest identifier. `display_name`: station names joined "
+        "par « - ».",
+        "- Batch: union of the `query_hub` statements repeated for each footprint (identical filters and "
+        "outputs), preceded by a comment `/* pole=… stations=… */` that lets the replay "
+        "reread the composition of the batch from the cache. Batches formed by successive bisections of the "
+        "footprint centres (longest axis, median).",
+        "- Local distribution: node or way assigned to each hub whose footprint (WGS84) intersects "
+        "its geometry; relation, if the geometry of one of its members intersects it, or if it is "
+        "the direct parent of an assigned object (equivalent of `relation(bn/bw/br.o)`). A parent "
+        "relation can thus carry its full geometry (returned for another hub of the batch) where an "
+        "isolated query would have returned it only without geometry.",
+        "- Table columns: counts by `nature` (corridors = lines, polygonal spaces = halls "
+        "and area corridors, entrances = `railway=subway_entrance|train_station_entrance`); « pedestrian "
+        "level<0 » = corridors, stairs, escalators, moving walkways, lifts, spaces "
+        "with a negative `level`, platforms excluded; stairs with level = fixed stairs and escalators "
+        "with a usable `level`; platforms with level = platforms (polygon, line, point) with a usable `level`; "
+        "audit group = same rule as for the 12 hubs.\n"]
+    grp = [(p, d) for p, d in new.items() if len(d["stations"]) > 1]
+    out.append(f"### Station groups ({len(grp)})\n")
+    for p, d in grp:
+        out.append(f"- `{p}` : {', '.join(d['stations'])} ({d['display_name']}) ; lignes {', '.join(d['lines'])} ; "
+                   + " ; ".join(d["regroupement"]))
+    out.append("")
+    # pilote
+    frame_pil = osm.footprint_l93(Q.FOOTPRINT_PILOT)
+    in_pil = sorted({s for s, x, y in zip(st.station_id, st.x, st.y)
+                       if frame_pil.contains(Point(x, y)) and s not in PILOT_STATIONS})
+    if in_pil:
+        out.append(f"Stations outside the Châtelet-Les Halles complex but whose point is in the footprint "
+                   f"of the pilot: {', '.join(in_pil)}; they have their own hub here (their objects "
+                   "figurent aussi dans `pilot_objects`).\n")
+    # lots
+    out.append("### Lots\n")
+    lines_l = []
+    for n in n_planned_batches:
+        members = [p for p in new if footprints.get(p, {}).get("cache") == n]
+        m = sizes.get(n, {})
+        lines_l.append([n, len(members), f"{m.get('octets', 0) / 1e6:.1f}" if m else "–",
+                         (m.get("date_download") or "")[:16] or "–",
+                         "extrait" if n in batches else states.get(members[0], "not extracted")[:120]])
+    out.append(osm_audit_table(["batch", "hubs", "Mo", "downloaded (UTC)", "state"], lines_l))
+    out.append("")
+    hist = [e for e in overpass.failures() if e.get("display_name", "").startswith("poles_lot_")
+            and not overpass.in_cache(e["display_name"])]
+    if hist:
+        out.append("Recorded failures of batches without a raw file (`_echecs.jsonl`); their hubs were rescheduled "
+                   "in a later batch on the `--network` replay: " + " ; ".join(
+                       f"{e['display_name']} {e['date'][:16]} ({', '.join(j['diagnostic'] for j in e['trials'])})"
+                       for e in hist) + ".\n")
+    # summary table
+    out.append("### Summary by hub\n")
+    rows = []
+    for p, d in new.items():
+        if p not in analyses:
+            rows.append([p, d["display_name"], ", ".join(d["lines"])] + ["–"] * 9 + [states.get(p, "not extracted")[:60]])
+            continue
+        i, r = indic[p], analyses[p]
+        c = i["comptes"]
+        rows.append([p, d["display_name"], ", ".join(d["lines"]), c["corridor"], c["stair"],
+                     c["escalator"], c["elevator"], c["space_polygonal"], c["access"],
+                     i["n_pieton_negatif_hors_quais"],
+                     f"{i['n_esc_level']}/{i['n_esc']}" if i["n_esc"] else "–",
+                     f"{i['n_quais_level']}/{i['n_platforms']}" if i["n_platforms"] else "–",
+                     group(r, d["lines"])[0]])
+    out.append(osm_audit_table(["hub", "display_name", "lines", "corridors", "stairs", "escal.",
+                                "elevators", "espaces polyg.", "entrances", "pedestrian level<0",
+                                "stairs with level", "platforms with level", "groupe d'audit"], rows))
+    out.append("")
+    # bilan
+    gcount = Counter(group(analyses[p], new[p]["lines"])[0] for p in analyses)
+    with_ = [p for p in analyses if indic[p]["n_pieton_negatif_hors_quais"] > 0]
+    top = sorted(analyses, key=lambda p: (-indic[p]["n_pieton_negatif_hors_quais"], p))[:10]
+    out.append("### Bilan\n")
+    out.append("Audit groups: " + ", ".join(f"{k} {v}" for k, v in gcount.most_common()) + ".\n")
+    out.append(f"Hubs with at least one pedestrian object with `level` < 0 excluding platforms: {len(with_)}/"
+               f"{len(analyses)}. The best described (pedestrian objects with level < 0): "
+               + ", ".join(f"{p} ({indic[p]['n_pieton_negatif_hors_quais']})" for p in top) + ".\n")
+    sub = objects[objects.hub.isin(list(analyses))]
+    dup = sub.groupby(["osm_type", "osm_id"]).hub.nunique()
+    out.append(f"Objects present in several hubs (overlapping footprints): {int((dup > 1).sum())} "
+               f"out of {len(dup)} distinct objects; deduplicate by (osm_type, osm_id).\n")
+    # inconsistencies
+    out.append("### Tag inconsistencies (recorded, not corrected)\n")
+    agg: Counter = Counter()
+    lines_inc = []
+    for p in analyses:
+        inc = analyses[p]["incoherences"]
+        for x in inc:
+            agg[re.sub(r"\s*\(ex\..*$", "", re.sub(r"^\d+(/\d+)?\s*", "", x)).split(" : ")[0]] += 1
+        if inc:
+            lines_inc.append(f"- `{p}` : " + " ; ".join(inc))
+    out.append("Types of inconsistency (number of hubs concerned): "
+               + ("; ".join(f"{k} ({v})" for k, v in agg.most_common()) or "none") + ".\n")
+    out += lines_inc
+    out.append("")
+    return "\n".join(out)
 
 
 if __name__ == "__main__":

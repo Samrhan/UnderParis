@@ -14,12 +14,12 @@ Cette carte est une **estimation réaliste**, pas un relevé. Les tracés en pla
 | **Voies souterraines seules** (594 km) | 3 % | 65 % | 31 % |
 | Métro (4381 objets, par nombre) | 23 % | 50 % | 27 % |
 | RER (3967 objets, par nombre) | 50 % | 28 % | 22 % |
-| Espaces voyageurs (5518 objets, par nombre) | 34 % | 63 % | 3 % |
+| Espaces voyageurs (8280 objets, par nombre) | 22 % | 60 % | 17 % |
 | Carrières (3915 objets, par nombre) | 0 % | 0 % | 100 % |
 | Égouts (23565 objets, par nombre) | 0 % | 0 % | 100 % |
 
 - Le « sourcé » des voies est presque entièrement fait des sections **à l'air libre**, dont l'altitude est celle du relief IGN. Sous terre, la part sourcée est de 3 %.
-- Objets dont le tracé même est supposé : 27672 sur 41346 (67 %) ; hors carrières et égouts : 192 sur 13866.
+- Objets dont le tracé même est supposé : 27936 sur 44108 (63 %) ; hors carrières et égouts : 456 sur 16628.
 - Incertitude annoncée (un écart-type) sur l'altitude du rail en souterrain : médiane 3.1 m, 9e décile 5.8 m.
 - Validation croisée sur 129 profondeurs publiées (une station retirée à la fois) : erreur médiane **2.3 m** après ajustement contre 3.3 m pour l'estimation naïve (moyennes 3.0 m et 4.8 m). Facteur d'élargissement appliqué aux incertitudes : 1.80.
 - Les **égouts** sont entièrement supposés (un égout type sous l'axe de chaque rue de Paris, aucun tracé public). Les **carrières** sont des périmètres réglementaires du PLU extrudés à une profondeur type : ils disent où des vides peuvent exister, pas où ils sont.
@@ -42,17 +42,17 @@ Puis ouvrir l'adresse affichée (http://localhost:5173 par défaut). Modes : `?m
 | Métro | quai | 400 | 0 |
 | Métro | voie | 3676 | 3 |
 | Espaces voyageurs | acces | 1766 | 0 |
-| Espaces voyageurs | ascenseur | 131 | 0 |
-| Espaces voyageurs | couloir | 1942 | 36 |
-| Espaces voyageurs | escalier | 697 | 109 |
-| Espaces voyageurs | escalier_mecanique | 527 | 44 |
-| Espaces voyageurs | salle | 455 | 0 |
+| Espaces voyageurs | ascenseur | 256 | 0 |
+| Espaces voyageurs | couloir | 3392 | 108 |
+| Espaces voyageurs | escalier | 1473 | 279 |
+| Espaces voyageurs | escalier_mecanique | 760 | 66 |
+| Espaces voyageurs | salle | 633 | 0 |
 | RER | aiguillage | 588 | 0 |
 | RER | quai | 278 | 0 |
 | RER | voie | 3101 | 0 |
 
-- Altitudes enregistrées : 108076 ; par méthode : {'heuristique': 43469, 'cite': 26935, 'interpole': 21767, 'niveau_converti': 14964, 'cote_document': 941}.
-- Graphe ferroviaire : 6433 nœuds, 6777 arcs ; graphe piéton : 5766 nœuds, 9849 arcs.
+- Altitudes enregistrées : 115309 ; par méthode : {'heuristique': 46615, 'cite': 26935, 'interpole': 23416, 'niveau_converti': 17402, 'cote_document': 941}.
+- Graphe ferroviaire : 6433 nœuds, 6777 arcs ; graphe piéton : 10067 nœuds, 14747 arcs.
 - Stations du référentiel appariées à OSM : 413 sur 414 (100 %). Le référentiel est celui de l'Apur complété par Wikidata, celui d'Île-de-France Mobilités étant fermé aux robots.
 
 ## Profondeurs publiées (ancrages)
@@ -78,24 +78,26 @@ Puis ouvrir l'adresse affichée (http://localhost:5173 par défaut). Modes : `?m
 - Voies à quai du RER : 1A, 1B, 3, Z, 4, 2B, 2A et quatre quais, tirés d'OpenStreetMap ; communications entre les voies B et D attestées par OSM au nord et au sud. Niveaux : cotes d'une coupe de 2011 (35,5 / 31,1 / 27,0 / 21,5 / 17,6 m, référentiel NGF probable mais non écrit) et quais à +12,50 NGF (avis de l'Autorité environnementale, 2012).
 - Détail des espaces voyageurs, de ce qui est attesté et de ce qui est supposé : `reports/interior-modeler/clh.md`.
 
-## Grands pôles (intérieurs hors pilote)
+## Intérieurs des stations (hors pilote)
 
-Douze autres pôles ont leurs espaces voyageurs en 3D (3404 objets), par un modeleur générique (`pipeline/export/hub_interiors.py`). Ce ne sont PAS des cotes mesurées : la géométrie vient des intérieurs d'OpenStreetMap, et l'altitude de chaque étage est interpolée entre le sol IGN et les quais du modèle (`floor_level_converted` ou `heuristic`, incertitude de plusieurs mètres).
+193 pôles ont leurs espaces voyageurs en 3D (6166 objets) : 12 grands pôles et 181 stations ou petits groupes de stations, par un modeleur générique (`pipeline/export/hub_interiors.py`). Ce ne sont PAS des cotes mesurées : la géométrie vient des intérieurs d'OpenStreetMap, et l'altitude de chaque étage est interpolée entre le sol IGN et les quais du modèle (`floor_level_converted` ou `heuristic`, incertitude de plusieurs mètres).
 
 | Pôle | Lignes | Objets | Liaisons supposées | Qualité |
 |---|---|---|---|---|
 | Gare de Lyon | M1, M14, RER A, RER D | 230 | 2 | complet |
-| Gare du Nord - Magenta - La Chapelle | M2, M4, M5, RER B, RER D, RER E | 647 | 2 | complet |
-| Saint-Lazare - Haussmann - Auber - Opéra | M3, M7, M8, M9, M12, M13, M14, RER A, RER E | 762 | 5 | complet |
-| Montparnasse-Bienvenüe | M4, M6, M12, M13 | 195 | 1 | complet |
-| Gare de l'Est | M4, M5, M7 | 188 | 1 | complet |
+| Gare du Nord - Magenta - La Chapelle | M2, M4, M5, RER B, RER D, RER E | 597 | 2 | complet |
+| Saint-Lazare - Haussmann - Auber - Opéra | M3, M7, M8, M9, M12, M13, M14, RER A, RER E | 744 | 5 | complet |
+| Montparnasse-Bienvenüe | M4, M6, M12, M13 | 193 | 1 | complet |
+| Gare de l'Est | M4, M5, M7 | 189 | 1 | complet |
 | La Défense | M1, RER A, RER E | 575 | 0 | complet |
-| Nation | M1, M2, M6, M9, RER A | 23 | 7 | accès et liaisons seulement |
+| Nation | M1, M2, M6, M9, RER A | 18 | 3 | fragments |
 | République | M3, M5, M8, M9, M11 | 106 | 2 | complet |
-| Charles de Gaulle - Étoile | M1, M2, M6, RER A | 18 | 7 | accès et liaisons seulement |
-| Saint-Michel - Notre-Dame | M4, M10, RER B, RER C | 181 | 2 | accès et liaisons seulement |
+| Charles de Gaulle - Étoile | M1, M2, M6, RER A | 20 | 6 | fragments |
+| Saint-Michel - Notre-Dame | M4, M10, RER B, RER C | 181 | 2 | complet |
 | Bibliothèque François-Mitterrand | M14, RER C | 373 | 1 | complet |
 | Invalides | M8, M13, RER C | 106 | 0 | complet |
+
+Les 181 autres stations (2834 objets) : 22 « complet », 116 « accès et liaisons seulement », 43 « fragments ». Une station n'a un intérieur que si OpenStreetMap y décrit au moins trois espaces voyageurs souterrains ; ailleurs rien n'est inventé (D-019). Tableau complet : `reports/hub_interiors.md`.
 
 - Quand deux lignes superposées partagent un même étage dans OpenStreetMap, l'étage est dédoublé d'après les quais du modèle (Gare de Lyon : RER A sous RER D, ordre confirmé par l'utilisateur ; ailleurs, non confirmé).
 - Les correspondances absentes d'OpenStreetMap mais attestées (même station, référentiel Apur, Wikipédia) sont rétablies par des couloirs et escaliers SUPPOSÉS : leur existence est établie, leur tracé ne l'est pas.
@@ -123,7 +125,7 @@ Contrôles de la section 11 (`uv run python -m pipeline.checks`, détail dans `r
 
 ## Sources
 
-- 492 sources au registre (`SOURCES.yaml`) ; état d'accès : {'ok': 361, 'inaccessible': 92, 'introuvable': 27, 'bloque': 6, 'partiel': 2, 'a-verifier': 2, 'non-telecharge': 1, 'ok (lecture privée)': 1}.
+- 524 sources au registre (`SOURCES.yaml`) ; état d'accès : {'ok': 393, 'inaccessible': 92, 'introuvable': 27, 'bloque': 6, 'partiel': 2, 'a-verifier': 2, 'non-telecharge': 1, 'ok (lecture privée)': 1}.
 - **Inaccessibles sans contournement** (robots.txt fermé, compte ou clé exigés) : portail open data et référentiel d'Île-de-France Mobilités, open data SNCF, opendata.paris.fr, Gallica, plusieurs sites de maîtres d'ouvrage. Rien n'a été contourné ; les contenus équivalents ont été pris chez d'autres éditeurs publics quand ils existaient.
 
 ## Choix faits sans vous consulter, à connaître
@@ -143,7 +145,7 @@ Contrôles de la section 11 (`uv run python -m pipeline.checks`, détail dans `r
 - Sous terre, une altitude sans ancrage proche est une valeur type corrigée par des contraintes : elle peut être fausse de plusieurs mètres, et l'incertitude affichée le dit.
 - Les `layer` et `level` d'OpenStreetMap ne sont pas des altitudes ; ils se contredisent par endroits.
 - Les volumes (tunnels, quais, salles) sont des gabarits types par famille d'ouvrage, pas des relevés.
-- Hors du pilote et des douze grands pôles, aucun intérieur de station n'est modélisé : seulement voies, quais et accès de surface. Dans les grands pôles, les étages sont déduits, pas mesurés, et Nation et Étoile sont presque vides.
+- Environ la moitié des stations n'ont aucun intérieur : OpenStreetMap n'y décrit que les accès et les quais, et le projet n'invente pas d'intérieur type. Là où un intérieur existe, les étages sont déduits, pas mesurés ; beaucoup sont partiels ou en fragments, et Nation et Étoile sont presque vides.
 - Aucune donnée n'a été demandée à qui que ce soit : ce sera l'objet de la V1 (`V1_BACKLOG.md`).
 
 ## Rejouer

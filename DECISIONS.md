@@ -193,3 +193,34 @@ no circumvention). What « publiable » means here, and what was done:
 
 To go back: `pipeline/publication.py` (cleanup and check), `object_republishable` in
 `pipeline/export/tiles.py` (point 3).
+
+## D-019: interiors of all stations (user request, 13 December 2026)
+
+Request: « ajoute les reliefs des autres stations, toutes celles que tu peux trouver ». The OSM extraction of
+interiors, limited to 12 large hubs, now covers all the stations in the model (397 hubs: the 12, plus
+385 stations or small groups of stations). Rules adopted:
+
+1. **Extraction.** Overpass requests in batches of 11 to 12 bounding boxes (32 batches, main server only, one request at a
+   time, immutable cache), then local distribution among stations. Two `station_id` form the same hub if they are
+   less than 400 m apart and share the OSM `stop_area_group` relation or the root of their name (9 groups); distance
+   alone is not enough.
+2. **Existence.** A station only has an interior (and an entry in `hubs.json`) if OpenStreetMap describes there at
+   least 3 underground passenger objects (hall, corridor, stair, escalator, elevator), counted before any
+   repair. Below that, nothing is exported: no typical interior, no passage between platforms, no assumed link.
+   The project does not invent the interior of a station that no open source describes.
+3. **Displayed quality.** « complet »: at least 20 underground OSM objects, at most 25% assumed objects, and all
+   underground lines have a platform connected to the surface. « fragments »: assumed objects in the majority, or nothing opens
+   onto the surface, or no platform connected to the surface. « accès et liaisons seulement »: the rest.
+4. **Assumed links (all hubs).** Always based on an attested connection (Apur, Wikipedia), with a project
+   layout labeled « supposé ». New safeguards: no more than 300 m in plan; no layout that would cross a track
+   of the model less than 3.1 m below the rail or 4.4 m above. A link that finds no admissible layout is
+   refused and listed (29 outside the large hubs); the station remains in several pieces.
+5. **Object present in several bounding boxes.** Attached to the hub whose bounding box contains it, otherwise to the nearest station
+   (station point or platforms). Consequence for the 12 hubs: 70 objects move to the neighboring station
+   now extracted (Château-Landon underpass, halls of Madeleine, two halls of Falguière). Objects already
+   modeled by the pilot are not taken over.
+6. **Altitudes.** Unchanged: `floor_level_converted`, `heuristic` or `interpolated`, never `cited` or `elevation_document`; a
+   platform of the model is never moved.
+
+To go back: `pipeline/adapters/osm_hubs.py` (batches, groups), existence and quality constants at the
+top of `pipeline/export/hub_interiors.py`.
