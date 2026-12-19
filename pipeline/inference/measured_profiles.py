@@ -1,6 +1,6 @@
 """Graphical measurement of the scaled long profiles (Hervieu 1903, folded sheets): rail altitude at the stations.
 
-Input: data/interim/agy/profils_reperage.json (location by Antigravity: station axes, strokes, datum
+Input: data/interim/agy/profiles_location.json (location by Antigravity: station axes, strokes, datum
 plane, in normalised coordinates). Here: snapping of each point to the actual stroke of the image, calibration of
 the height scale, conversion to altitude.
 
@@ -11,8 +11,8 @@ or taken from the scale of another row of the same sheet. The residuals of this 
 The rail is the thin (sometimes dashed) stroke drawn just above the thick stroke of the invert: it is the one measured.
 (First version: underside of the invert + 1,0 m; the Verifier showed a 0,5 m bias, reports/verification/ancrages_d.md.)
 
-`uv run python -m pipeline.inference.measured_profiles` -> data/interim/agy/profils_mesures.json,
-   data/interim/depth-hunter/agy_profils.jsonl (candidate anchors, to be verified), reports/profils_mesures.md
+`uv run python -m pipeline.inference.measured_profiles` -> data/interim/agy/measured_profiles.json,
+   data/interim/depth-hunter/agy_profils.jsonl (candidate anchors, to be verified), reports/measured_profiles.md
 """
 from __future__ import annotations
 
@@ -120,12 +120,12 @@ def _horizontal_line(img, y, window=50):
 
 
 def measure():
-    rep = json.loads((ROOT / "data/interim/agy/profils_reperage.json").read_text())
+    rep = json.loads((ROOT / "data/interim/agy/profiles_location.json").read_text())
     stl = pd.read_parquet(ROOT / "data/interim/model/rail_stations.parquet")
     ground = {(r.station_id, r.line): float(r.ground) for r in stl.itertuples()}
     measures, txt = [], ["# Long profiles measured to scale", "",
                         "Produced by `uv run python -m pipeline.inference.measured_profiles`. Location of the stations and strokes:",
-                        "Antigravity (data/interim/agy/profils_reperage.json); pixel snapping, calibration and conversion: here.", ""]
+                        "Antigravity (data/interim/agy/profiles_location.json); pixel snapping, calibration and conversion: here.", ""]
     for key, table in STATIONS.items():
         sid, view = key.split(":")
         img = _image(sid, int(view))
@@ -234,7 +234,7 @@ def measure():
                            f"**{rail:.1f}** ± {m['sigma']:.1f} | {m['depth']:.1f} | {ce} |")
             txt.append("")
     out = ROOT / "data/interim/agy"
-    (out / "profils_mesures.json").write_text(json.dumps(measures, ensure_ascii=False, indent=1))
+    (out / "measured_profiles.json").write_text(json.dumps(measures, ensure_ascii=False, indent=1))
     with (ROOT / "data/interim/depth-hunter/agy_profils.jsonl").open("w") as f:
         for m in measures:
             k = IDS.index((m["station_id"], m["line"]))
@@ -247,7 +247,7 @@ def measure():
                 "reader": "antigravity:gemini-4-neon-medium (location) + pipeline.inference.measured_profiles (measurement)",
                 "note": f"Measured on the drawing: {m['rail_stroke']} (underside of invert {m['invert']:.2f}); {m['calibration']}; "
                         f"drawn ground {m['drawn_ground']:.1f} for {m['ground_ign']:.1f} IGN."}, ensure_ascii=False) + "\n")
-    (ROOT / "reports/profils_mesures.md").write_text("\n".join(txt) + "\n")
+    (ROOT / "reports/measured_profiles.md").write_text("\n".join(txt) + "\n")
     print("\n".join(txt[5:]))
 
 

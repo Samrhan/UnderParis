@@ -1,38 +1,38 @@
-# Appuis directs de Saint-Michel - Notre-Dame et Cluny - La Sorbonne (lot `saint_michel_1987`)
+# Direct supports for Saint-Michel - Notre-Dame and Cluny - La Sorbonne (batch `saint_michel_1987`)
 
-Produit par `uv run python -m pipeline.inference.saint_michel_anchors` (rejouable). Le lot attend les verdicts du Vérificateur ; sans verdict, `pipeline.inference.anchors` ne retient rien.
+Produced by `uv run python -m pipeline.inference.saint_michel_anchors` (rerunnable). The batch awaits the Verifier's verdicts; without a verdict, `pipeline.inference.anchors` retains nothing.
 
 ## Candidats
 
-| Id | Station | Ligne | Objet | Cote écrite (m) | Rail (m) | Sigma (m) | Modèle actuel (m) | Appuis actuels | Fait |
+| Id | Station | Line | Object | Written elevation (m) | Rail (m) | Sigma (m) | Current model (m) | Current supports | Fact |
 |---|---|---|---|---|---|---|---|---|---|
-| sm_001 | saint_michel_notre_dame | RER C | rail | 27.85 | 27.85 | 0.71 | 27.73 | cn_081 29.73 ± 4.7 | smn_eq_053 |
-| sm_002 | saint_michel_notre_dame | RER B | quai (déduit) | 8.90 | 7.80 | 1.16 | 7.89 | aucun | smn_eq_047 |
-| sm_003 | cluny_la_sorbonne | M10 | rail (déduit) | 25.15 | 25.15 | 1.12 | 22.34 | aucun | smn_eq_043 |
+| sm_001 | saint_michel_notre_dame | RER C | rail | 27.85 | 27.85 | 0.71 | 27.80 | sm_001 27.85 ± 0.7 | smn_eq_053 |
+| sm_002 | saint_michel_notre_dame | RER B | platform (inferred) | 8.90 | 7.80 | 1.16 | 7.82 | sm_002 7.80 ± 1.2 | smn_eq_047 |
+| sm_003 | cluny_la_sorbonne | M10 | rail (inferred) | 25.15 | 25.15 | 1.12 | 24.92 | sm_003 25.15 ± 1.5 | smn_eq_043 |
 
-Rail = cote écrite pour un rail ; cote − hauteur type du quai pour un quai (RER B : 1,10 m, + 0,1 de sigma ajouté par le pipeline).
+Rail = written elevation for a rail; elevation − typical platform height for a platform (RER B: 1,10 m, + 0,1 of sigma added by the pipeline).
 
-### Détail
+### Details
 
-- **sm_001** — Études-Projets n° 1 de 1987 (revue RATP), PDF p. 38, fig. 42 « Accès est "Petit Pont" : coupe longitudinale » : « Rail (27.85) » et « Quai (28.25) » sous le train de la ligne C. Gare de la ligne C en service depuis 1979 : état existant. Recoupements : « (28.00) » non légendée dans la gare C (fig. 12) ; salle des échanges (21.50) + gaine mécanisée vers le quai C de 6,70 m (article de 1988) = 28,20, contre quai 28.25. Sigma 0.71 : cote nette, « Rail » écrit à côté (0,5) ; repère tenu pour NGF par recoupement (0.5). Remplace l'appui cn_081 (table `REPLACEMENTS` de `pipeline/inference/anchors.py`, effective seulement si ce candidat est retenu).
-- **sm_002** — Études-Projets n° 1 de 1987 (revue RATP), PDF p. 22-24, fig. 11 et 12 : « (8.90) » au pied des deux gaines, dans le couloir horizontal qui longe la gare B ; le texte (p. 22) dit que les gaines débouchent « dans un couloir horizontal relié au niveau des quais par des pénétrations de 3,50 m » : le couloir est au niveau des quais. Gare ouverte en 1988 : l'article de 1988 confirme la gaine « de 12,50 m d'élévation » (21.50 − 12,50 = 9,00) et la profondeur « de 26 m » (35.15 − 26 = 9,15, référence non écrite). Le fond du puits en Seine « jusqu'à la cote 9,00 environ » (p. 28) est un autre objet. Sigma 1.16 : objet déduit du texte : la cote est dans le couloir horizontal bas où débouchent les gaines, « relié au niveau des quais par des pénétrations » (1) ; repère tenu pour NGF par recoupement (0.5) ; passage du quai au rail : hauteur du quai non écrite (0,3).
-- **sm_003** — Études-Projets n° 1 de 1987 (revue RATP), PDF p. 40, fig. 46 « Salle des billets "Cluny" - Schéma de principe : plan et coupe » : « (25.15) » sur le trait mixte légendé « Voie 2 » et « Voie 1 » dans le tunnel de la ligne 10, sous la salle des billets (31.70) et le boulevard Saint-Germain (35.75). Tunnel de la ligne 10 existant (station rouverte en 1988) : état existant. Le texte situe la salle et la coupe à l'extrémité de la station, dans l'avant-gare à trois voies (ouvrage d'avant-gare de Cluny), pas entre les quais : la cote centrée peut porter sur la voie de raccordement (verdict : sigma relevé à 1,5). Rail à 10,6 m sous le sol écrit, 6,5 m sous la cote de la salle : cohérent avec une salle posée sur la voûte du tunnel (texte p. 38). Sigma 1.12 : objet déduit d'une convention de dessin nommée : la cote est sur le trait mixte qui porte les légendes « Voie 1 » et « Voie 2 » (plan de roulement), « Rail » non écrit (1) ; repère tenu pour NGF par recoupement (0.5).
+- **sm_001** — Études-Projets no. 1 of 1987 (RATP journal), PDF p. 38, fig. 42 « Accès est "Petit Pont" : coupe longitudinale »: « Rail (27.85) » and « Quai (28.25) » under the line C train. Line C station in service since 1979: existing state. Cross-checks: uncaptioned « (28.00) » in station C (fig. 12); interchange hall (21.50) + mechanised shaft to platform C of 6,70 m (1988 article) = 28,20, versus platform 28.25. Sigma 0.71 : clear elevation, « Rail » written next to it (0,5) ; datum taken as NGF by cross-check (0.5). Replaces support cn_081 (table `REPLACEMENTS` in `pipeline/inference/anchors.py`, effective only if this candidate is retained).
+- **sm_002** — Études-Projets no. 1 of 1987 (RATP journal), PDF p. 22-24, fig. 11 and 12: « (8.90) » at the foot of the two shafts, in the horizontal corridor that runs along station B; the text (p. 22) says that the shafts open « dans un couloir horizontal relié au niveau des quais par des pénétrations de 3,50 m »: the corridor is at platform level. Station opened in 1988: the 1988 article confirms the shaft « de 12,50 m d'élévation » (21.50 − 12,50 = 9,00) and the depth « de 26 m » (35.15 − 26 = 9,15, reference not written). The bottom of the shaft in the Seine « jusqu'à la cote 9,00 environ » (p. 28) is another object. Sigma 1.16 : object inferred from the text: the elevation is in the lower horizontal corridor into which the shafts open, « relié au niveau des quais par des pénétrations » (1) ; datum taken as NGF by cross-check (0.5) ; from platform to rail: platform height not written (0,3).
+- **sm_003** — Études-Projets no. 1 of 1987 (RATP journal), PDF p. 40, fig. 46 « Salle des billets "Cluny" - Schéma de principe : plan et coupe »: « (25.15) » on the dash-dot line captioned « Voie 2 » and « Voie 1 » in the line 10 tunnel, under the ticket hall (31.70) and boulevard Saint-Germain (35.75). Line 10 tunnel existing (station reopened in 1988): existing state. The text places the hall and the section at the end of the station, in the three-track station throat (Cluny station-throat structure), not between the platforms: the centred elevation may refer to the connecting track (verdict: sigma raised to 1,5). Rail 10,6 m below the written ground, 6,5 m below the hall elevation: consistent with a hall resting on the tunnel vault (text p. 38). Sigma 1.12 : object inferred from a named drawing convention: the elevation is on the dash-dot line that carries the captions « Voie 1 » and « Voie 2 » (running surface), « Rail » not written (1) ; datum taken as NGF by cross-check (0.5).
 
-## Repère
+## Datum
 
-Tenu pour NGF par recoupement : chaînage écrit : étiage « 26,50 NGF » (texte, p. 22) et « (26.50) » sur la Seine (fig. 11 et 12) ; cotes partagées entre figures (sol 35.15, salle des échanges 21.50, gare B 8.90 sur les fig. 11 et 12) ; salle 21.50 + 6,70 m de gaine vers le quai C (article de 1988) = 28,20 contre « Quai (28.25) » (fig. 42). Incertitude de repère portée au sigma (0,5).
+Taken as NGF by cross-check: written chain: low-water level « 26,50 NGF » (text, p. 22) and « (26.50) » on the Seine (fig. 11 and 12); elevations shared between figures (ground 35.15, interchange hall 21.50, station B 8.90 on fig. 11 and 12); hall 21.50 + 6,70 m of shaft to platform C (1988 article) = 28,20 versus « Quai (28.25) » (fig. 42). Datum uncertainty added to the sigma (0,5).
 
 ## Verdicts (2026-12-14)
 
-sm_001 accord ; sm_002 accord ; sm_003 accord avec sigma relevé à 1,5 (cote dans l'avant-gare à trois voies). La correction de sigma d'un verdict est appliquée par `pipeline.inference.anchors` (champ `correction.sigma`, jamais en baisse ; testé). Après les verdicts : étiquettes sans mention du relief IGN ; sm_002 porte « objet déduit du texte » et un terme propre de 0,3 m pour la hauteur de quai non écrite (sigma 1,12 → 1,16, en hausse seulement).
+sm_001 accord; sm_002 accord; sm_003 accord with sigma raised to 1,5 (elevation in the three-track station throat). The sigma correction of a verdict is applied by `pipeline.inference.anchors` (field `correction.sigma`, never downwards; tested). After the verdicts: labels without mention of the IGN terrain; sm_002 carries « object inferred from the text » and its own 0,3 m term for the unwritten platform height (sigma 1,12 → 1,16, upwards only).
 
-## Écartés ou non retenus
+## Discarded or not retained
 
-| Objet | Raison |
+| Object | Reason |
 |---|---|
-| saint_michel M4 | quais « à près de 15 m sous le niveau du sol » (1976, smn_eq_084) et 15,50 m sous la chaussée (1905, smn_eq_105) : profondeurs rondes déjà prises par les appuis m01_m04_a008 à a010 (même valeur de 1905) ; gardées comme recoupement, pas un nouvel appui |
-| salle des échanges (21.50), palier (20.50), couloir nord (13.40), couloirs et salles (28.00, 29.70, 31.70, 32.70) | objets absents du modèle des voies (espaces voyageurs) ; pour le Modeleur d'intérieurs |
-| (28.00) de la gare C (fig. 12) | non légendée, entre le rail (27.85) et le quai (28.25) de la fig. 42 : recoupement de sm_001 seulement |
-| écarts entre lignes | RER C − RER B et M10 − RER B : les cotes sont déjà des altitudes directes du même document ; un écart les compterait deux fois. Aucun écart écrit |
-| lot bastille | aucune cote d'altitude ni de profondeur (largeurs et longueurs de quais seulement) |
-| lot place_d_italie | couloir CR 218 à +47,85 NGF et escaliers de « 5 m » sans rattachement écrit (voir le lot ecarts_entre_lignes) |
+| saint_michel M4 | platforms « à près de 15 m sous le niveau du sol » (1976, smn_eq_084) and 15,50 m below the roadway (1905, smn_eq_105): round depths already taken by supports m01_m04_a008 to a010 (same 1905 value); kept as a cross-check, not a new support |
+| interchange hall (21.50), landing (20.50), north corridor (13.40), corridors and halls (28.00, 29.70, 31.70, 32.70) | objects absent from the track model (passenger spaces); for the Interior Modeler |
+| (28.00) of station C (fig. 12) | uncaptioned, between the rail (27.85) and the platform (28.25) of fig. 42: cross-check of sm_001 only |
+| offsets between lines | RER C − RER B and M10 − RER B: the elevations are already direct altitudes from the same document; an offset would count them twice. No written offset |
+| lot bastille | no altitude or depth elevation (platform widths and lengths only) |
+| lot place_d_italie | corridor CR 218 at +47,85 NGF and staircases of « 5 m » without a written link (see the batch ecarts_entre_lignes) |

@@ -151,7 +151,7 @@ def write():
             if nm:
                 w(f"- Of which {nm} altitudes **measured on a scaled long profile** (1903 work, figures illegible "
                   "but drawing usable): these are not written elevations, their uncertainty is at least 1 m "
-                  "(`reports/profils_mesures.md`).")
+                  "(`reports/measured_profiles.md`).")
     fe = ROOT / "data/interim/stairs/depths.jsonl"
     if fe.exists():
         ne = sum(1 for l in fe.read_text().splitlines() if l.strip())
@@ -205,7 +205,7 @@ def write():
         w("")
         if other:
             q = {k: sum(1 for p in other if p["quality"] == k) for k in ("complete", "access_links_only", "fragments")}
-            w(f"Les {len(other)} autres stations ({sum(p['objects_models'] for p in other)} objets) : {q['complete']} « complete », "
+            w(f"The {len(other)} other stations ({sum(p['objects_models'] for p in other)} objects): {q['complete']} « complete », "
               f"{q['access_links_only']} « accès et liaisons seulement », {q['fragments']} « fragments ». "
               "A station has an interior only if OpenStreetMap describes at least three underground passenger spaces there; "
               "elsewhere nothing is invented (D-019). Full table: `reports/hub_interiors.md`.")

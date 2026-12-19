@@ -2,6 +2,7 @@
 import type {Data, MapObject, RGB, Station} from './data';
 import {M_BY_DEG_LAT, memberOf, mByDegLon, mainLargeHub, groundA, textOn} from './data';
 import type {Label, Scene} from './layers3d';
+import {trn, trl} from './i18n';
 
 type RGBA = [number, number, number, number];
 const WHITE: RGBA = [236, 240, 245, 255];
@@ -168,8 +169,8 @@ export function graduation(of: Data, scene: Scene, s: Station, objects: MapObjec
   if (ground != null) {
     const zz = scene.zr(null, ground);
     strokes.push({path: [lon - tick * 2, lat, zz, lon + tick * 2, lat, zz], color: [255, 210, 60, 255], width: 2.5});
-    texts.push({text: `sol ${ground.toFixed(1).replace('.', ',')} m`, pos: [lon + tick * 2, lat, zz], size: 11, color: [255, 222, 120, 255], priorite: 300, anchor: 'start', offset: [4, 0]});
+    texts.push({text: trl`ground ${ground.toFixed(1).replace('.', ',')} m`, pos: [lon + tick * 2, lat, zz], size: 11, color: [255, 222, 120, 255], priorite: 300, anchor: 'start', offset: [4, 0]});
   }
-  texts.push({text: 'altitudes m NGF', pos: [lon, lat, scene.zr(null, top)], size: 11, color: [180, 192, 206, 255], priorite: 200, offset: [0, -16]});
+  texts.push({text: trn('elevations m NGF'), pos: [lon, lat, scene.zr(null, top)], size: 11, color: [180, 192, 206, 255], priorite: 200, offset: [0, -16]});
   return {strokes, texts};
 }

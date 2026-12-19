@@ -178,8 +178,8 @@ def confirm(access: gpd.GeoDataFrame, idfm: pd.DataFrame):
 # ------------------------------------------------------------------------------------------------ rule 2
 def match_footprints(access: gpd.GeoDataFrame, emp: gpd.GeoDataFrame):
     """Plan de voirie footprint for each entrance, without ambiguity. Returns (matches, counters)."""
-    n = {"dans_une": 0, "seule_15m": 0, "ambigus_plusieurs_emprises": 0, "ambigus_point_dans_plusieurs": 0,
-         "emprise_deja_prise": 0, "sans_emprise_15m": 0}
+    n = {"inside_one": 0, "only_15m": 0, "ambiguous_several_footprints": 0, "ambiguous_point_in_several": 0,
+         "footprint_already_taken": 0, "no_footprint_15m": 0}
     emp = emp.reset_index(drop=True)
     sidx = emp.sindex
     cand = []                      # (entrance id, footprint index, rule, distance)
@@ -187,7 +187,7 @@ def match_footprints(access: gpd.GeoDataFrame, emp: gpd.GeoDataFrame):
         p = shapely.Point(r.geometry.x, r.geometry.y)
         idx = sidx.query(p.buffer(THRESHOLD))
         if not len(idx):
-            n["sans_emprise_15m"] += 1
+            n["no_footprint_15m"] += 1
             continue
         dd = np.array([emp.geometry.iloc[k].distance(p) for k in idx])
         inside = [k for k, dk in zip(idx, dd) if dk == 0.0]
@@ -195,13 +195,13 @@ def match_footprints(access: gpd.GeoDataFrame, emp: gpd.GeoDataFrame):
         if len(inside) == 1:
             cand.append((r.id, int(inside[0]), RULE_IN, 0.0))
         elif len(inside) > 1:
-            n["ambigus_point_dans_plusieurs"] += 1
+            n["ambiguous_point_in_several"] += 1
         elif len(close) == 1:
             cand.append((r.id, int(close[0]), RULE_ONLY, float(dd[list(idx).index(close[0])])))
         elif len(close) > 1:
-            n["ambigus_plusieurs_emprises"] += 1
+            n["ambiguous_several_footprints"] += 1
         else:
-            n["sans_emprise_15m"] += 1
+            n["no_footprint_15m"] += 1
     # a footprint claimed by several entrances: to the only entrance it contains, otherwise to none
     by_emp: dict[int, list] = {}
     for c in cand:
@@ -214,13 +214,13 @@ def match_footprints(access: gpd.GeoDataFrame, emp: gpd.GeoDataFrame):
         inside = [c for c in cs if c[2] == RULE_IN]
         if len(inside) == 1:
             guards.append(inside[0])
-            n["emprise_deja_prise"] += len(cs) - 1
+            n["footprint_already_taken"] += len(cs) - 1
         else:
-            n["emprise_deja_prise"] += len(cs)
+            n["footprint_already_taken"] += len(cs)
     rows = []
     for oid, k, rule, dist in sorted(guards):
         e = emp.iloc[k]
-        n["dans_une" if rule == RULE_IN else "seule_15m"] += 1
+        n["inside_one" if rule == RULE_IN else "only_15m"] += 1
         rows.append({"id": oid, "objectid": int(e.objectid), "rule": rule, "dist_m": round(dist, 2),
                      "source_id": str(e.get("source_id") or SRC_PVP), "geometry": e.geometry})
     m = gpd.GeoDataFrame(rows, columns=["id", "objectid", "rule", "dist_m", "source_id", "geometry"],
@@ -388,9 +388,9 @@ def process(canon: gpd.GeoDataFrame, write: bool = True, folder: Path = CONTRIBU
         info["added"] = len(feats)
     if ext["pvp"] is not None:
         emp_m, ne = match_footprints(access, ext["pvp"])
-        info["emprises_total"] = len(ext["pvp"])
+        info["footprints_total"] = len(ext["pvp"])
         info["footprints"] = ne
-        info["emprises_appariees"] = len(emp_m)
+        info["footprints_matched"] = len(emp_m)
         info["eclaireur_osm_apparie"] = int(ext["pvp"].osm_matched_id.notna().sum()) if "osm_matched_id" in ext["pvp"] else None
     # sidecar file for the map: one row per enriched OSM entrance, then one per added entrance
     side = conf.merge(pd.DataFrame(emp_m.drop(columns="geometry")).assign(footprint_wkb=[shapely.to_wkb(g) for g in emp_m.geometry])
@@ -426,7 +426,7 @@ def process(canon: gpd.GeoDataFrame, write: bool = True, folder: Path = CONTRIBU
 # ------------------------------------------------------------------------------------------------ carte
 def enrich(f: gpd.GeoDataFrame, sidecar: Path = SIDECAR) -> gpd.GeoDataFrame:
     """Applies the sidecar file to the canonical objects before the map export. Without a file: `f` unchanged.
-    Added columns: nom_idfm, sens_idfm, src_attributs, forme_source, forme_regle, note_acces."""
+    Added columns: name_idfm, sens_idfm, src_attributes, shape_source, shape_rule, note_access."""
     if not Path(sidecar).exists():
         return f
     try:
@@ -435,12 +435,12 @@ def enrich(f: gpd.GeoDataFrame, sidecar: Path = SIDECAR) -> gpd.GeoDataFrame:
         print(f"  ! {Path(sidecar).name} unreadable ({type(ex).__name__}): entrances not enriched")
         return f
     f = f.copy()
-    for c in ("name_idfm", "sens_idfm", "src_attributs", "shape_source", "forme_regle", "note_access"):
+    for c in ("name_idfm", "sens_idfm", "src_attributes", "shape_source", "shape_rule", "note_access"):
         if c not in f:
             f[c] = None
     pos = {i: k for k, i in enumerate(f.id.astype(str))}
     geoms = list(f.geometry)
-    col = {c: f[c].tolist() for c in ("name_idfm", "sens_idfm", "src_attributs", "shape_source", "forme_regle", "note_access", "display_name")}
+    col = {c: f[c].tolist() for c in ("name_idfm", "sens_idfm", "src_attributes", "shape_source", "shape_rule", "note_access", "display_name")}
     additions = []
     for r in s.itertuples(index=False):
         k = pos.get(r.id)
@@ -455,7 +455,7 @@ def enrich(f: gpd.GeoDataFrame, sidecar: Path = SIDECAR) -> gpd.GeoDataFrame:
         if isinstance(r.name_idfm, str):
             col["name_idfm"][k] = r.name_idfm
             col["sens_idfm"][k] = r.sens if isinstance(r.sens, str) else None
-            col["src_attributs"][k] = r.source_attributes
+            col["src_attributes"][k] = r.source_attributes
             if not isinstance(col["display_name"][k], str) and not tokens(r.name_idfm) == frozenset():
                 col["display_name"][k] = r.name_idfm
         w = getattr(r, "footprint_wkb", None)
@@ -465,7 +465,7 @@ def enrich(f: gpd.GeoDataFrame, sidecar: Path = SIDECAR) -> gpd.GeoDataFrame:
             poly = shapely.from_wkb(w)
             geoms[k] = shapely.force_3d(poly, z)       # ground shape, entrance altitude unchanged
             col["shape_source"][k] = r.footprint_source
-            col["forme_regle"][k] = r.footprint_rule
+            col["shape_rule"][k] = r.footprint_rule
     for c, v in col.items():
         f[c] = v
     f = f.set_geometry(gpd.GeoSeries(geoms, crs=f.crs, index=f.index))
@@ -473,7 +473,7 @@ def enrich(f: gpd.GeoDataFrame, sidecar: Path = SIDECAR) -> gpd.GeoDataFrame:
         rows = [{"id": r.id, "layer": "pedestrian", "type": "access", "geometry": shapely.Point(r.x, r.y, r.z),
                  "floor_level": 0.0, "station": r.station, "source_id": SRC_IDFM, "assumed": False, "elevated": False,
                  "method": "cited", "sigma": 0.5, "category": "surface", "display_name": r.name_idfm, "name_idfm": r.name_idfm,
-                 "sens_idfm": r.sens if isinstance(r.sens, str) else None, "src_attributs": SRC_IDFM,
+                 "sens_idfm": r.sens if isinstance(r.sens, str) else None, "src_attributes": SRC_IDFM,
                  "note_access": r.note_access} for r in additions]
         f = gpd.GeoDataFrame(pd.concat([f, gpd.GeoDataFrame(rows, geometry="geometry", crs=f.crs)], ignore_index=True),
                              geometry="geometry", crs=f.crs)
@@ -502,12 +502,12 @@ def lines_report(info: dict) -> list[str]:
         w.append(f"- IDFM entrances without an OSM entrance within {THRESHOLD:g} m: {info['missing']}; decisions: "
                  + ", ".join(f"{k} {v}" for k, v in sorted(dec.items())) + f". Added as points « {NOTE_ADDITION} »: "
                  f"{info['added']} (no stairs, corridor or edge). Detail: `{CHECK.relative_to(ROOT)}`.")
-    if "emprises_total" in info:
+    if "footprints_total" in info:
         ne = info["footprints"]
-        w.append(f"- Plan de voirie footprints (`{SRC_PVP}`, ODbL): {info['emprises_total']}; given as ground shape to "
-                 f"{info['emprises_appariees']} entrances ({ne['dans_une']} point inside the footprint, {ne['seule_15m']} only footprint "
-                 f"within {THRESHOLD:g} m); not assigned: {ne['ambigus_plusieurs_emprises']} entrances between several footprints, "
-                 f"{ne['ambigus_point_dans_plusieurs']} entrances whose point falls in several footprints, {ne['emprise_deja_prise']} entrances excluded from a "
+        w.append(f"- Plan de voirie footprints (`{SRC_PVP}`, ODbL): {info['footprints_total']}; given as ground shape to "
+                 f"{info['footprints_matched']} entrances ({ne['inside_one']} point inside the footprint, {ne['only_15m']} only footprint "
+                 f"within {THRESHOLD:g} m); not assigned: {ne['ambiguous_several_footprints']} entrances between several footprints, "
+                 f"{ne['ambiguous_point_in_several']} entrances whose point falls in several footprints, {ne['footprint_already_taken']} entrances excluded from a "
                  "footprint claimed twice. Entrance altitudes unchanged; unmatched footprints not added.")
     if info.get("gap"):
         w.append(f"- Missing extract: {', '.join(info['gap'])} (the corresponding rule is not applied).")

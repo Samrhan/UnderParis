@@ -45,6 +45,6 @@ def test_hall_and_links(hub):
     # relaxed on 2026-12-14: the written level (M7 support - 5,30 m) crosses the M5 track at grade; the path retained is the variant
     # without level, and the deviation of the flight at 5,30 m is reported (never forced)
     if m7["status"].startswith("drawn (assumed)"):
-        assert any("5,3 m" in n and "au tracé" in n for n in m7["notes"])
+        assert any("5,3 m" in n and "on the path" in n for n in m7["notes"])
         if not m7["trace"]["floor_level"]:
-            assert any("variante écartée" in n and "with level" in n for n in m7["notes"])
+            assert any("variant discarded" in n and "with level" in n for n in m7["notes"])

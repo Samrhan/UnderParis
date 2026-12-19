@@ -59,11 +59,11 @@ def horizontal_platforms(f=None):
     for r in f[f["type"] == "platform"].itertuples():
         z = shapely.get_coordinates(r.geometry, include_z=True)[:, 2]
         if np.ptp(z) > 0.01:
-            out.append(_v("quai_horizontal", r.id, np.ptp(z), 0.01))
+            out.append(_v("platform_horizontal", r.id, np.ptp(z), 0.01))
     for r in f[(f["type"] == "track") & f.station.notna()].itertuples():
         z = shapely.get_coordinates(r.geometry, include_z=True)[:, 2]
         if np.ptp(z) > 0.10:
-            out.append(_v("voie_a_quai_horizontale", r.id, np.ptp(z), 0.10))
+            out.append(_v("platform_track_horizontal", r.id, np.ptp(z), 0.10))
     return out
 
 
@@ -81,7 +81,7 @@ def crossings():
     deviation = np.where(c.above == "p", zp - zq, zq - zp)
     for k in np.where(active & (deviation < c.guard - TOL_Z))[0]:
         r = c.iloc[k]
-        out.append(_v("croisement_garde", f"{r.fid_p} x {r.fid_q}", deviation[k], r.guard, f"ordre selon {r.order_source}"))
+        out.append(_v("crossing_clearance", f"{r.fid_p} x {r.fid_q}", deviation[k], r.guard, f"ordre selon {r.order_source}"))
     removed = int(c.order_source.astype(str).str.startswith("removed").sum())
     if removed > 0.01 * len(c):
         out.append(_v("crossings_removed", "reports/crossings_removed.csv", removed, 0.01 * len(c),
@@ -99,15 +99,15 @@ def ground_and_water():
     top, bottom = A.neighborhood_ground(nd, seg, cl)
     out = []
     for k in np.where((cl == "underground") & (z > top + TOL_Z))[0]:
-        out.append(_v("souterrain_sous_le_relief", f"noeud {nd.id.values[k]}", z[k], top[k]))
+        out.append(_v("underground_below_terrain", f"node {nd.id.values[k]}", z[k], top[k]))
     for k in np.where((cl == "elevated") & (z < bottom - TOL_Z))[0]:
-        out.append(_v("aerien_au_dessus_du_sol", f"noeud {nd.id.values[k]}", z[k], bottom[k]))
+        out.append(_v("elevated_above_ground", f"node {nd.id.values[k]}", z[k], bottom[k]))
     water = A.nodes_under_water(nd, seg)
     if len(water):
         zz = z[water.k.values]
         for r, zk in zip(water.itertuples(), zz):
             if zk > r.ceiling + TOL_Z:
-                out.append(_v("tunnel_sous_l_eau", f"noeud {nd.id.values[r.k]} ({r.cours})", zk, r.ceiling))
+                out.append(_v("tunnel_under_water", f"node {nd.id.values[r.k]} ({r.cours})", zk, r.ceiling))
     return out
 
 
@@ -133,7 +133,7 @@ def nothing_above_terrain(f=None):
     out = []
     for k, e, s_ in zip(med.index.values, med.values, threshold):
         if e > s_:
-            out.append(_v("objet_souterrain_au_dessus_du_relief", g.id.values[k], float(e), float(s_)))
+            out.append(_v("underground_object_above_terrain", g.id.values[k], float(e), float(s_)))
     return out
 
 
@@ -170,7 +170,7 @@ def depths(f=None):
     for k, pk in zip(p.index.values, p.values):
         lim = bound(g.line.values[k])
         if pk > lim:
-            out.append(_v("profondeur_hors_fourchette", g.id.values[k], pk, lim, f"ligne {g.line.values[k]}"))
+            out.append(_v("depth_out_of_range", g.id.values[k], pk, lim, f"ligne {g.line.values[k]}"))
     return out
 
 
@@ -215,7 +215,7 @@ def corridors_and_time():
             continue
         v = L / float(r.value)
         if not (0.4 <= v <= 1.8):
-            out.append(_v("couloir_vs_temps", f"{de} -> {to}", v, 1.8, f"{L:.0f} m en {r.value} s ({r.fact_id})"))
+            out.append(_v("corridor_vs_time", f"{de} -> {to}", v, 1.8, f"{L:.0f} m en {r.value} s ({r.fact_id})"))
     return out
 
 
@@ -247,14 +247,14 @@ def labels(f=None):
     z = pd.read_parquet(CANON / "z_values.parquet")
     out = []
     if (~z.method.isin(schema.METHODS)).any() or (z.sigma <= 0).any():
-        out.append(_v("etiquette_altitude", "z_values", int((~z.method.isin(schema.METHODS)).sum() + (z.sigma <= 0).sum()), 0))
+        out.append(_v("altitude_label", "z_values", int((~z.method.isin(schema.METHODS)).sum() + (z.sigma <= 0).sum()), 0))
     no = z[(z.source_id.fillna("") == "") & (z.rule.fillna("") == "")]
     if len(no):
-        out.append(_v("altitude_sans_source_ni_regle", "z_values", len(no), 0))
+        out.append(_v("altitude_without_source_or_rule", "z_values", len(no), 0))
     # a « cote_document » altitude must cite an anchor
     false = z[(z.method == "elevation_document") & (z.anchor.fillna("") == "")]
     if len(false):
-        out.append(_v("cote_document_sans_ancrage", "z_values", len(false), 0))
+        out.append(_v("document_elevation_without_anchor", "z_values", len(false), 0))
     return out
 
 
@@ -281,7 +281,7 @@ def run_all(report=True):
         try:
             v = ctl(f) if ctl.__code__.co_argcount else ctl()
         except FileNotFoundError as e:
-            v = [_v("controle_impossible", ctl.__name__, 1, 0, str(e))]
+            v = [_v("check_impossible", ctl.__name__, 1, 0, str(e))]
         summary.append((ctl.__name__, (ctl.__doc__ or "").strip().splitlines()[0], len(v)))
         violations += v
     if report:

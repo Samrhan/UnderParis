@@ -163,7 +163,7 @@ Pourquoi les valeurs sont trop basses aux deux quais profonds :
   2. rail − 1 m (chasseurs et `anchors.parquet`) ;
   3. objet inconnu (pris comme quai).
 - Les « ordonnées de profil en long » sans profondeur ne sont pas utilisées.
-- `methode: niveau_converti` ; règle « nombre de marches OSM x hauteur de marche type » ; gabarit
+- `method: floor_level_converted` ; règle « nombre de marches OSM x hauteur de marche type » ; gabarit
   `pieton_marche_hauteur` (0,16 m ; fourchette 0,14–0,18 m donnée dans `range_tread_m`).
 
 ## 7. Recommandation

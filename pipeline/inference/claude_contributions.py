@@ -33,7 +33,7 @@ from pipeline.inference import agy_contributions as agy_
 ROOT = agy_.ROOT
 OUTPUT = ROOT / "data/interim/document-reader/apports_claude"          # hors Git
 BATCH = ROOT / "data/interim/document-reader/apports_claude.jsonl"
-STATE = OUTPUT / "batch.json"
+STATE = OUTPUT / "lot.json"
 MODEL = "claude-opus-5-5"
 EFFORT = "high"          # exhaustive extraction: reading depth matters more than cost
 MAX_TOKENS = 32_000
@@ -89,7 +89,7 @@ def _client():
 def documents() -> list[dict]:
     """Documents already read by Antigravity (reading returned, even empty), excluding image-only ones."""
     out = []
-    for f in sorted(agy_.OUTPUT.glob("*/reading.json")):
+    for f in sorted(agy_.OUTPUT.glob("*/lecture.json")):
         r = json.loads(f.read_text())
         if r.get("facts") is None:
             continue
@@ -175,7 +175,7 @@ def _write_response(doc_id: str, info: dict, message) -> dict:
     r = {"id": doc_id, "model": MODEL, "stop_reason": message.stop_reason, "pages_envoyees": info.get("pages"),
          "jetons_entree": u.input_tokens, "jetons_sortie": u.output_tokens, "facts": facts,
          "raw_response": text if facts is None else None}
-    (d / "reading.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
+    (d / "lecture.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
     return r
 
 
@@ -193,7 +193,7 @@ def trial(doc_id: str) -> dict:
 def submit(ceiling: float) -> dict:
     from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
     from anthropic.types.messages.batch_create_params import Request
-    already = {p.parent.name for p in OUTPUT.glob("*/reading.json")}
+    already = {p.parent.name for p in OUTPUT.glob("*/lecture.json")}
     docs = [d for d in documents() if d["id"] not in already]
     east = {e["id"]: e for e in estimate()}
     total, reqs, infos = 0.0, [], {}
@@ -240,7 +240,7 @@ def batch() -> int:
     names = agy_._stations()
     by_id = {d["id"]: d for d in documents()}
     lines, k = [], 0
-    for f in sorted(OUTPUT.glob("*/reading.json")):
+    for f in sorted(OUTPUT.glob("*/lecture.json")):
         r = json.loads(f.read_text())
         doc = by_id.get(r["id"])
         if doc is None or not r.get("facts"):

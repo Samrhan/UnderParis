@@ -25,7 +25,7 @@ Le lot est `data/interim/document-reader/apports_claude_retenus.jsonl` : 78 fait
 | den_ascenseur_quai_sud (Denfert, quai RER B direction Robinson) | cl_ap_0204 | refusée : seul le bas est écrit ; « étage 0 » n'est pas un niveau absolu |
 | mdl_ascenseur_m11 (Mairie des Lilas) | cl_ap_0327 | refusée : niveaux et position non écrits ; aucun ascenseur dans OSM, la liaison reste manquante |
 
-« Cité » veut dire suivi dans `poles.json` avec sa provenance. Ces 4 liaisons sont refusées : rien n'a été dessiné, et la part de supposé ajoutée est nulle.
+« Cité » veut dire suivi dans `hubs.json` avec sa provenance. Ces 4 liaisons sont refusées : rien n'a été dessiné, et la part de supposé ajoutée est nulle.
 
 ## Réponses aux pistes du Vérificateur
 

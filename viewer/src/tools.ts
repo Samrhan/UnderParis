@@ -1,6 +1,7 @@
 // Tools placed on the map: station or hub search, predefined views, help and shortcuts,
 // first-use tip, reading map (colour, line style, vertical exaggeration).
 import {gradientCss, DEPTH_MAX, ELEVATED_COLOR, UNKNOWN_COLOR} from './depth';
+import {trn, trl} from './i18n';
 
 export interface Place {
   id: string;
@@ -35,22 +36,22 @@ function el<K extends keyof HTMLElementTagNameMap>(display_name: K, attrs: Recor
 }
 
 const VIEWS: {v: NameView; text: string; title: string; key: string}[] = [
-  {v: 'departure', text: '⌂', title: 'Back to the starting view', key: '0'},
-  {v: 'above', text: 'Dessus', title: 'Top view, north up', key: '1'},
-  {v: 'oblique', text: 'Oblique', title: 'Vue oblique', key: '2'},
-  {v: 'north', text: 'N', title: 'Side view, from the north (looking south)', key: 'N'},
-  {v: 'east', text: 'E', title: 'Side view, from the east (looking west)', key: 'E'},
-  {v: 'south', text: 'S', title: 'Side view, from the south (looking north)', key: 'S'},
-  {v: 'west', text: 'O', title: 'Side view, from the west (looking east)', key: 'O'},
-  {v: 'below', text: 'Dessous', title: 'Under the network, looking up', key: '4'}
+  {v: 'departure', text: '⌂', title: trn('Back to the starting view'), key: '0'},
+  {v: 'above', text: trn('Above'), title: trn('Top view, north up'), key: '1'},
+  {v: 'oblique', text: 'Oblique', title: trn('Oblique view'), key: '2'},
+  {v: 'north', text: 'N', title: trn('Side view, from the north (looking south)'), key: 'N'},
+  {v: 'east', text: 'E', title: trn('Side view, from the east (looking west)'), key: 'E'},
+  {v: 'south', text: 'S', title: trn('Side view, from the south (looking north)'), key: 'S'},
+  {v: 'west', text: 'O', title: trn('Side view, from the west (looking east)'), key: 'O'},
+  {v: 'below', text: trn('Below'), title: trn('Under the network, looking up'), key: '4'}
 ];
 
 export function createTools(frame: HTMLElement, places: Place[], r: CallbacksTools): {majReading(): void} {
   // ---------------- search (accessible drop-down list, accent-insensitive)
   const bar = el('div', {class: 'outils-carte'});
   const box = el('div', {class: 'recherche', role: 'search'});
-  const field = el('input', {type: 'search', placeholder: 'Station or hub…  ( / )', 'aria-label': 'Search for a station or a hub', role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'recherche-liste', 'aria-autocomplete': 'list', autocomplete: 'off', spellcheck: 'false'});
-  const list = el('ul', {id: 'recherche-liste', role: 'listbox', 'aria-label': 'Results'});
+  const field = el('input', {type: 'search', placeholder: trn('Station or hub…  ( / )'), 'aria-label': trn('Search for a station or a hub'), role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'recherche-liste', 'aria-autocomplete': 'list', autocomplete: 'off', spellcheck: 'false'});
+  const list = el('ul', {id: 'recherche-liste', role: 'listbox', 'aria-label': trn('Results')});
   list.hidden = true;
   box.append(field, list);
   let results: Place[] = [];
@@ -63,7 +64,7 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
   const show = () => {
     list.replaceChildren();
     if (!results.length) {
-      const li = el('li', {class: 'vide'}, 'No station or hub with this name');
+      const li = el('li', {class: 'vide'}, trn('No station or hub with this name'));
       list.append(li);
     }
     results.forEach((l, i) => {
@@ -123,36 +124,36 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
   });
 
   // ---------------- predefined views
-  const views = el('div', {class: 'vues', role: 'group', 'aria-label': 'Predefined views'});
+  const views = el('div', {class: 'vues', role: 'group', 'aria-label': trn('Predefined views')});
   for (const v of VIEWS) {
     const b = el('button', {type: 'button', title: `${v.title} (${v.key})`, 'aria-label': v.title, class: v.text.length === 1 ? 'short' : ''}, v.text);
     b.addEventListener('click', () => r.view(v.v));
-    if (v.v === 'north') views.append(el('span', {class: 'sep', 'aria-hidden': 'true'}, 'side'));
+    if (v.v === 'north') views.append(el('span', {class: 'sep', 'aria-hidden': 'true'}, trn('side')));
     views.append(b);
   }
 
   // ---------------- aide
-  const buttonHelp = el('button', {type: 'button', class: 'bouton-aide', title: 'Help: gestures and shortcuts (?)', 'aria-label': 'Help: gestures and shortcuts', 'aria-expanded': 'false', 'aria-controls': 'help'}, '?');
-  const help = el('div', {id: 'help', class: 'aide', role: 'dialog', 'aria-label': 'Gestes et raccourcis'});
+  const buttonHelp = el('button', {type: 'button', class: 'bouton-aide', title: trn('Help: gestures and shortcuts (?)'), 'aria-label': trn('Help: gestures and shortcuts'), 'aria-expanded': 'false', 'aria-controls': 'help'}, '?');
+  const help = el('div', {id: 'help', class: 'aide', role: 'dialog', 'aria-label': trn('Gestures and shortcuts')});
   help.hidden = true;
   const linesHelp: [string, string][] = [
-    ['Glisser', 'pan'],
-    ['Right-click + drag (or Ctrl + drag)', 'rotate and tilt'],
-    ['Wheel', 'zoomer'],
-    ['Double-click on an object', 'centre the view on it (then rotate around it)'],
-    ['Click on a station', 'open the station or the hub'],
-    ['/', 'search for a station or a hub'],
-    ['0 · 1 · 2 · 4', 'starting view · top · oblique · below'],
-    ['N · E · S · O', 'side view from the north, the east, the south, the west'],
-    ['Shift + arrows', 'rotate and tilt'],
-    ['C', 'colour by line or by depth'],
-    ['P', 'long profile of the hovered or chosen line'],
-    ['[ · ]', 'decrease or increase the vertical exaggeration'],
-    ['Esc', 'close'],
+    [trn('Drag'), trn('pan')],
+    [trn('Right-click + drag (or Ctrl + drag)'), trn('rotate and tilt')],
+    [trn('Wheel'), trn('zoom')],
+    [trn('Double-click on an object'), trn('centre the view on it (then rotate around it)')],
+    [trn('Click on a station'), trn('open the station or the hub')],
+    ['/', trn('search for a station or a hub')],
+    ['0 · 1 · 2 · 4', trn('starting view · top · oblique · below')],
+    ['N · E · S · O', trn('side view from the north, the east, the south, the west')],
+    [trn('Shift + arrows'), trn('rotate and tilt')],
+    ['C', trn('colour by line or by depth')],
+    ['P', trn('long profile of the hovered or chosen line')],
+    ['[ · ]', trn('decrease or increase the vertical exaggeration')],
+    [trn('Esc'), trn('close')],
   ];
   const dl = el('dl');
   for (const [k, v] of linesHelp) dl.append(el('dt', {}, k), el('dd', {}, v));
-  help.append(el('h2', {}, 'Gestes et raccourcis'), dl);
+  help.append(el('h2', {}, trn('Gestures and shortcuts')), dl);
   const toggleHelp = (open = help.hidden) => {
     help.hidden = !open;
     buttonHelp.setAttribute('aria-expanded', String(open));
@@ -173,7 +174,7 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
   if (!view) {
     const tip = el('div', {class: 'astuce', role: 'note'});
     tip.append(
-      el('span', {}, 'Drag: pan'), el('span', {}, 'Right-click + drag: rotate, tilt'), el('span', {}, 'Double-click on an object: centre'), el('span', {}, '? : aide')
+      el('span', {}, trn('Drag: pan')), el('span', {}, trn('Right-click + drag: rotate, tilt')), el('span', {}, trn('Double-click on an object: centre')), el('span', {}, trn('?: help'))
     );
     frame.append(tip);
     const remove = () => {
@@ -191,17 +192,17 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
   }
 
   // ---------------- reading map: colour, line style, exaggeration
-  const reading = el('section', {class: 'lecture', 'aria-label': 'Map reading'});
+  const reading = el('section', {class: 'lecture', 'aria-label': trn('Map reading')});
   const head = el('div', {class: 'lecture-tete'});
-  const bLine = el('button', {type: 'button', 'aria-pressed': 'false'}, 'By line');
-  const bDepth = el('button', {type: 'button', 'aria-pressed': 'false'}, 'Par profondeur');
+  const bLine = el('button', {type: 'button', 'aria-pressed': 'false'}, trn('By line'));
+  const bDepth = el('button', {type: 'button', 'aria-pressed': 'false'}, trn('By depth'));
   bLine.addEventListener('click', () => r.color() !== 'line' && r.toggleColor());
   bDepth.addEventListener('click', () => r.color() !== 'depth' && r.toggleColor());
-  const choiceColor = el('div', {class: 'segmente', role: 'group', 'aria-label': 'Path colour (C)', title: 'Path colour (C)'});
+  const choiceColor = el('div', {class: 'segmente', role: 'group', 'aria-label': trn('Path colour (C)'), title: trn('Path colour (C)')});
   choiceColor.append(bLine, bDepth);
   // collapsible legend (remembered): the map stays readable on a small screen
-  const collapse = el('button', {type: 'button', class: 'lecture-replier', 'aria-expanded': 'true', title: 'Collapse the legend'}, 'collapse');
-  head.append(el('span', {class: 'titre-lecture'}, 'Color'), choiceColor, collapse);
+  const collapse = el('button', {type: 'button', class: 'lecture-replier', 'aria-expanded': 'true', title: trn('Collapse the legend')}, trn('collapse'));
+  head.append(el('span', {class: 'titre-lecture'}, trn('Color')), choiceColor, collapse);
   const rampe = el('div', {class: 'rampe'});
   const barRampe = el('div', {class: 'rampe-barre'});
   barRampe.style.background = gradientCss();
@@ -211,7 +212,7 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
     t.style.left = `${(p / DEPTH_MAX) * 100}%`;
     ticks.append(t);
   }
-  const plus = el('span', {}, `${DEPTH_MAX} m et +`);
+  const plus = el('span', {}, trl`${DEPTH_MAX} m and more`);
   plus.style.left = '100%';
   plus.className = 'fin';
   ticks.append(plus);
@@ -223,29 +224,29 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
     s.append(i, t);
     return s;
   };
-  other.append(badge(ELEVATED_COLOR, 'above ground'), badge(UNKNOWN_COLOR, 'sol inconnu'));
-  rampe.append(el('div', {class: 'note'}, 'Depth below ground (m), central value'), barRampe, ticks, other);
+  other.append(badge(ELEVATED_COLOR, trn('above ground')), badge(UNKNOWN_COLOR, trn('ground unknown')));
+  rampe.append(el('div', {class: 'note'}, trn('Depth below ground (m), central value')), barRampe, ticks, other);
   const strokes = el('div', {class: 'lecture-traits note'});
   strokes.innerHTML =
-    '<span><svg viewBox="0 0 26 6" aria-hidden="true"><line x1="1" x2="25" y1="3" y2="3"/></svg>published or dimensioned</span>' +
-    '<span><svg viewBox="0 0 26 6" aria-hidden="true"><line x1="1" x2="25" y1="3" y2="3" stroke-dasharray="6 3"/></svg>converted, interpolated</span>' +
-    '<span><svg viewBox="0 0 26 6" aria-hidden="true"><line x1="1" x2="25" y1="3" y2="3" stroke-dasharray="1.5 2.5"/></svg>valeur type</span>';
+    trn('<span><svg viewBox="0 0 26 6" aria-hidden="true"><line x1="1" x2="25" y1="3" y2="3"/></svg>published or dimensioned</span>') +
+    trn('<span><svg viewBox="0 0 26 6" aria-hidden="true"><line x1="1" x2="25" y1="3" y2="3" stroke-dasharray="6 3"/></svg>converted, interpolated</span>') +
+    trn('<span><svg viewBox="0 0 26 6" aria-hidden="true"><line x1="1" x2="25" y1="3" y2="3" stroke-dasharray="1.5 2.5"/></svg>typical value</span>');
   const exag = el('div', {class: 'lecture-exag'});
-  const minus = el('button', {type: 'button', 'aria-label': 'Decrease the vertical exaggeration', title: 'Decrease the vertical exaggeration ( [ )'}, '−');
+  const minus = el('button', {type: 'button', 'aria-label': trn('Decrease the vertical exaggeration'), title: trn('Decrease the vertical exaggeration ( [ )')}, '−');
   const valExag = el('output', {'aria-live': 'polite'});
-  const plusB = el('button', {type: 'button', 'aria-label': 'Increase the vertical exaggeration', title: 'Increase the vertical exaggeration ( ] )'}, '+');
+  const plusB = el('button', {type: 'button', 'aria-label': trn('Increase the vertical exaggeration'), title: trn('Increase the vertical exaggeration ( ] )')}, '+');
   minus.addEventListener('click', () => r.changeExag(-1));
   plusB.addEventListener('click', () => r.changeExag(1));
-  const bProfile = el('button', {type: 'button', class: 'bouton-profil', 'aria-pressed': 'false', title: 'Long profile of a line (P)'}, 'Long profile');
+  const bProfile = el('button', {type: 'button', class: 'bouton-profil', 'aria-pressed': 'false', title: trn('Long profile of a line (P)')}, trn('Long profile'));
   bProfile.addEventListener('click', () => r.toggleProfile());
-  exag.append(el('span', {class: 'titre-lecture'}, 'Hauteurs'), minus, valExag, plusB, bProfile);
+  exag.append(el('span', {class: 'titre-lecture'}, trn('Heights')), minus, valExag, plusB, bProfile);
   reading.append(head, rampe, strokes, exag);
   frame.append(reading);
   const KEY_LEGEND = 'underparis.legende.replie';
   const applyFallback = (folded: boolean) => {
     reading.classList.toggle('replie', folded);
-    collapse.textContent = folded ? 'legend' : 'collapse';
-    collapse.title = folded ? 'Expand the legend' : 'Collapse the legend';
+    collapse.textContent = folded ? trn('legend') : trn('collapse');
+    collapse.title = folded ? trn('Expand the legend') : trn('Collapse the legend');
     collapse.setAttribute('aria-expanded', String(!folded));
   };
   try {
@@ -290,7 +291,7 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
       bDepth.setAttribute('aria-pressed', String(depth));
       rampe.hidden = !depth;
       valExag.textContent = `×${fr(r.exag(), r.exag() % 1 ? 1 : 0)}`;
-      valExag.title = r.exag() === 1 ? 'true scale' : `heights multiplied by ${fr(r.exag(), 1)} relative to ground distances`;
+      valExag.title = r.exag() === 1 ? trn('true scale') : trl`heights multiplied by ${fr(r.exag(), 1)} relative to ground distances`;
       bProfile.setAttribute('aria-pressed', String(r.openProfile()));
     }
   };

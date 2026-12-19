@@ -12,10 +12,14 @@ the download) are in `SOURCES.yaml`.
 | `data/interim/osm/`, `parts/`, `model/`, `stairs/` | extracts and intermediate products of the network | OpenStreetMap | ODbL 1.0 |
 | `data/interim/terrain/`, `ign/` | resampled digital terrain model, railway tracks from BD TOPO | IGN (RGE ALTI, BD TOPO) | Licence Ouverte Etalab 2.0; attribution: IGN |
 | `data/interim/apur/`, `roads/`, `reference_substitute/` | stations, lines, streets, type of sewerage network | Apur (open data) | ODbL 1.0; attribution: Apur |
+| `data/interim/hubs/` (confirmed entrances, `access_contributions.parquet`) and entrance objects in `data/canonical/` | names and direction of use of entrances, added entrances | Île-de-France Mobilités, référentiel des arrêts, datasets « Accès » and « Relations accès » | Licence Ouverte v2.0 (Etalab); attribution: Île-de-France Mobilités, with the download date (`SOURCES.yaml`) |
+| footprints of entrance stairs, assumed gallery of the catacombs, assumed corridors under the streets (`data/canonical/`, `data/interim/catacombs/`, `hubs/`); street names on the long profile (`viewer/public/data/streets.json`, regenerated, outside Git) | positions and paths taken or followed | Ville de Paris: Plan de voirie (« Accès piétons Métro et Parkings », « Chaussées »), « Filaire de voies » | ODbL 1.0; attribution: Ville de Paris |
+| `data/interim/catacombs/` | entrances and stairs of the public visitor route of the Catacombs | OpenStreetMap, Ville de Paris, cited public pages | ODbL 1.0 for the positions; the cited values are facts |
+| `data/interim/document_campaign/` | tracking of the document campaign and list of documents to be downloaded by the user (addresses, titles) | this project | metadata; the documents are not in the repository |
 | `data/interim/quarries/` | zones of former quarries and of gypsum from the Paris PLU | Géoportail de l'urbanisme (IGN) | Licence Ouverte Etalab 2.0 |
 | `data/interim/wikidata/` | station identifiers and properties | Wikidata | CC0 1.0 |
 | `data/interim/wikipedia/` and quotations in the batches | short sentences quoted with their page | Wikipedia | CC BY-SA 4.0; attribution: Wikipedia authors, link to the page |
-| `data/interim/depth-hunter/`, `documentalist/`, `facts/`, `document-reader/`, `agy/` | values collected from documents (elevations, depths), each with a quotation of a few words, its page and its source | digitized works, public documents, web pages | the values are facts; the quotations are short sourced quotations; the documents themselves are NOT in the repository |
+| `data/interim/depth-hunter/`, `documentalist/`, `facts/`, `document-reader/`, `agy/`, `interior-modeler/` and written tables in `hubs/` | values collected from documents (elevations, depths), each with a quotation of a few words, its page and its source | digitized works, public documents, web pages | the values are facts; the quotations are short sourced quotations; the documents themselves are NOT in the repository |
 | `data/interim/sources/`, `new_sources/` | source registers: address, recorded license, date, fingerprint; descriptive records from open data portals | open data portals (Licence Ouverte, ODbL), this project | metadata; dataset descriptions keep the license of their portal |
 | `data/interim/topologist/`, `hubs/`, `estimator/`, `model/` and files at the root of `data/interim/` (`anchors*.parquet`, `constraints.parquet`, `station_join.parquet`, `campaign.csv`) | track graph, supports, typical values, campaign tracking | products of the project from OpenStreetMap, IGN and the cited values | ODbL 1.0 for whatever carries OpenStreetMap geometries or identifiers; the rest like the project texts |
 | `reports/captures/` | screenshots of the map | this project, from the data above | ODbL 1.0 for the data shown |
@@ -53,7 +57,7 @@ AGPL 3.0 license; the other dependencies are under permissive licenses (see `pyp
 
 ## If you reuse this data
 
-- Credit: “© OpenStreetMap contributors”, “IGN”, “Apur”, and this project.
+- Credit: “© OpenStreetMap contributors”, “IGN”, “Apur”, “Île-de-France Mobilités”, “Ville de Paris”, and this project.
 - A database derived from `data/canonical/` that you distribute must remain under the ODbL (share-alike).
 - The altitudes are labeled ESTIMATES (`method`, `sigma`), not surveys: keep these labels.
 

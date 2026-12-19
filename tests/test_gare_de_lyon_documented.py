@@ -73,4 +73,4 @@ def test_rer_m1_without_projected_walkway(corresp):
 
 def test_published_text_osm_not_stated_as_assumed():
     main = (ROOT / "viewer/src/main.ts").read_text()
-    assert "o.sup ? `${o.doc} — assumed path`" in main
+    assert "o.sup ? trl`${o.doc} — assumed path`" in main

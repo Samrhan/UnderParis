@@ -9,7 +9,7 @@ Méthode : tests écrits avant le code et vus en échec, puis tables (`data/inte
 1. **Contrôle NGF** (`checks_ngf` dans `documented_annotations.yaml`, fonction `check_ngf`). Il compare
    l'altitude du modèle à une cote écrite. L'objet comparé peut être un plancher OSM, le haut d'une volée, un quai précis
    (`platform_id`) ou le sol de référence de l'échelle (`ground`). L'écart vaut modèle - écrit. Il est rapporté, jamais corrigé.
-   Il apparaît dans `poles.json` et dans une colonne du rapport des pôles.
+   Il apparaît dans `hubs.json` et dans une colonne du rapport des pôles.
 2. **Level calé sur une dénivelée écrite** (nouvelle table `data/interim/hubs/written_floor_levels.yaml`, fonctions
    `written_points`, `written_floor_level_admissible`). Un level OSM reçoit un point fixe « quai du modèle + dz écrit ». La méthode
    est `floor_level_converted`, avec une règle affichée « écart écrit ajouté au quai du modèle ».
@@ -176,7 +176,7 @@ Contrôles (écrit / modèle / écart, en m) :
   - étages OSM ;
   - tracés supposés placés entre les espaces qu'ils relient ;
   - valeur type.
-- `sentence_altitudes` écrit la phrase à partir de ce compte. Les deux champs sont dans `quality_detail` (`poles.json`).
+- `sentence_altitudes` écrit la phrase à partir de ce compte. Les deux champs sont dans `quality_detail` (`hubs.json`).
   `tiles.py` exporte la phrase (une clé) ; `panel.ts` l'affiche, avec l'ancienne phrase par défaut ; `data.ts`
   ajoute le champ.
 - Exemple, Place d'Italie : « 2 à une altitude NGF écrite dans un document… ; 10 tracés supposés placés entre les espaces

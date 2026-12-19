@@ -133,7 +133,7 @@ def test_text_report():
     assert "2 station x line pairs" in t
     for e in V.TRACKS_SUPERPOSED.values():
         assert e["station_id"] in t
-    assert V.text_report(li, active=False).startswith("- Tracks of the same line") and "coupée" in V.text_report(li, active=False)
+    assert V.text_report(li, active=False).startswith("- Tracks of the same line") and "disabled" in V.text_report(li, active=False)
 
 
 @pytest.fixture(scope="module")
@@ -178,7 +178,7 @@ def test_real_network_solution_provided(real):
     """Runs on a supplied solution: UNDERPARIS_Z_RAIL=<path of z_rail.parquet> (production computation)."""
     path = os.environ.get("UNDERPARIS_Z_RAIL")
     if not path:
-        pytest.skip("UNDERPARIS_Z_RAIL non fourni")
+        pytest.skip("UNDERPARIS_Z_RAIL not given")
     nd, seg, zn, stl, idx = real
     z = pd.read_parquet(path).set_index("id").z.reindex(nd.id.values).to_numpy(dtype=float)
     deviations = V.deviations_solution(z, stl, idx, V.main_nodes(seg, len(nd)))

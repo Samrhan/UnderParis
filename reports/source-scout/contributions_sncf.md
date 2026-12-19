@@ -209,6 +209,6 @@ des fichiers finaux (`profil_deduit.parquet` 429 lignes, `differences_entre_gare
 - La position réelle des quais d'Austerlitz-Souterrain sur les PK (le PK H+566 est la fin de la ligne 984000 ; les quais
   semblent se prolonger sur les voies 3S/4S de 570000, sans déclivité publiée).
 - Le contenu du NeTEx d'accessibilité (non déposé). La date de mise à jour de `gares-de-voyageurs`.
-- La jointure des équipements avec les liaisons verticales du modèle (`poles.json`).
+- La jointure des équipements avec les liaisons verticales du modèle (`hubs.json`).
 - Les écarts en plan au-delà de 30 m ne sont pas attribués (voie SNCF grossière, voie absente du modèle, ou étiquette de
   ligne du modèle) ; les gares où la transversale coupe plusieurs lignes ne sont pas comparables.

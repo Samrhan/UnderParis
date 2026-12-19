@@ -8,6 +8,7 @@ import {atVertex, readable, M_BY_DEG_LAT, mByDegLon, groundA} from './data';
 import type {Graph} from './graph';
 import {CAPTION_METHOD, strokeOf} from './state';
 import type {Stroke} from './state';
+import {trn, trl, lang} from './i18n';
 
 export interface PointProfile {
   /** abscissa along the route, m */
@@ -312,9 +313,9 @@ export class PanelProfile {
     root.replaceChildren();
     const head = document.createElement('header');
     const title = document.createElement('h2');
-    title.textContent = 'Long profile';
+    title.textContent = trn('Long profile');
     this.choice = document.createElement('select');
-    this.choice.setAttribute('aria-label', 'Profile line');
+    this.choice.setAttribute('aria-label', trn('Profile line'));
     for (const l of of.manifest.lines) {
       const o = document.createElement('option');
       o.value = l.id;
@@ -328,21 +329,21 @@ export class PanelProfile {
     close.type = 'button';
     close.className = 'profil-fermer';
     close.textContent = '×';
-    close.title = 'Close the profile (P)';
-    close.setAttribute('aria-label', 'Close the long profile');
+    close.title = trn('Close the profile (P)');
+    close.setAttribute('aria-label', trn('Close the long profile'));
     close.addEventListener('click', () => callbacks.choose(null));
     const legend = document.createElement('p');
     legend.className = 'profil-legende note';
     legend.innerHTML =
-      '<span><svg viewBox="0 0 30 6" aria-hidden="true"><line x1="1" x2="29" y1="3" y2="3" class="l"/></svg>published or dimensioned</span>' +
-      '<span><svg viewBox="0 0 30 6" aria-hidden="true"><line x1="1" x2="29" y1="3" y2="3" class="l" stroke-dasharray="7 4"/></svg>converted or interpolated</span>' +
-      '<span><svg viewBox="0 0 30 6" aria-hidden="true"><line x1="1" x2="29" y1="3" y2="3" class="l" stroke-dasharray="1.5 3"/></svg>typical value (estimated)</span>' +
-      '<span><i class="bande"></i>± σ</span><span><i class="losange"></i>published fact</span><span><i class="sol"></i>ground (IGN DEM)</span>';
+      trn('<span><svg viewBox="0 0 30 6" aria-hidden="true"><line x1="1" x2="29" y1="3" y2="3" class="l"/></svg>published or dimensioned</span>') +
+      trn('<span><svg viewBox="0 0 30 6" aria-hidden="true"><line x1="1" x2="29" y1="3" y2="3" class="l" stroke-dasharray="7 4"/></svg>converted or interpolated</span>') +
+      trn('<span><svg viewBox="0 0 30 6" aria-hidden="true"><line x1="1" x2="29" y1="3" y2="3" class="l" stroke-dasharray="1.5 3"/></svg>typical value (estimated)</span>') +
+      trn('<span><i class="bande"></i>± σ</span><span><i class="losange"></i>published fact</span><span><i class="sol"></i>ground (IGN DEM)</span>');
     if (of.manifest.street_profile) {
       const r = document.createElement('span');
       r.className = 'profil-rues';
-      r.textContent = 'street name: inferred from the map, Paris only';
-      r.title = `The name of the street above the rail (« sous la rue… », « croise… », « au-dessus du boulevard… ») is a ${of.manifest.street_profile.method}. Nothing is shown when the rule is not certain (under buildings, outside Paris).`;
+      r.textContent = trn('street name: inferred from the map, Paris only');
+      r.title = trl`The name of the street above the rail (« sous la rue… », « croise… », « au-dessus du boulevard… ») is a ${of.manifest.street_profile.method}. Nothing is shown when the rule is not certain (under buildings, outside Paris).`;
       legend.append(r);
       void loadStreets(of).then(x => (this.streets = x));
     }
@@ -387,7 +388,7 @@ export class PanelProfile {
     this.cursor = null;
     this.scale = null;
     if (!p) {
-      this.resume.textContent = 'No track graph for this line.';
+      this.resume.textContent = trn('No track graph for this line.');
       return;
     }
     const W = Math.max(300, this.frame.clientWidth), H = Math.max(120, this.frame.clientHeight);
@@ -410,10 +411,10 @@ export class PanelProfile {
     const cl = `rgb(${col.join(',')})`;
     const nPub = p.points.filter(q => strokeOf(q.method) === 'full').length;
     const nType = p.points.filter(q => strokeOf(q.method) === 'dotted').length;
-    this.resume.textContent = `${fr(p.length / 1000)} km · ${p.stations.length} stations · ${p.points.length} vertices: ${nPub} published or dimensioned, ${nType} as typical value · heights ×${fr(ex, 0)} · hover to read, click to centre the 3D view`;
-    this.resume.title = 'One track from end to end, between the two points of the line furthest apart; the other branches are not followed. The rail is drawn vertex by vertex, without smoothing; the ground is read from the IGN DEM every 20 m.';
+    this.resume.textContent = trl`${fr(p.length / 1000)} km · ${p.stations.length} stations · ${p.points.length} vertices: ${nPub} published or dimensioned, ${nType} as typical value · heights ×${fr(ex, 0)} · hover to read, click to centre the 3D view`;
+    this.resume.title = trn('One track from end to end, between the two points of the line furthest apart; the other branches are not followed. The rail is drawn vertex by vertex, without smoothing; the ground is read from the IGN DEM every 20 m.');
 
-    const s = svg('svg', {width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `Long profile of line ${p.line}`});
+    const s = svg('svg', {width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': trl`Long profile of line ${p.line}`});
     // earth: below the IGN ground
     let earth = '';
     let open = false;
@@ -576,12 +577,12 @@ export class PanelProfile {
       el.textContent = t;
       this.reading.append(el);
     };
-    l('big', depth != null ? `${estimated ? '≈ ' : ''}${fr(Math.abs(depth))} m ${depth >= 0 ? 'sous le sol' : 'au-dessus du sol'}` : 'unknown depth (no ground)');
-    l('', `rail ${fr(q.z, 1)} m NGF${q.sigma != null ? ` ± ${fr(q.sigma, 1)} m` : ''}${q.zsol != null ? ` · sol ${fr(q.zsol, 1)} m` : ''}`);
-    l('', `${CAPTION_METHOD[q.method] ?? (q.method || 'méthode non renseignée')}`);
-    if (an) l('', `supported by a published fact [${an.facts.map(f => f.id).join(', ')}]`);
+    l('big', depth != null ? trl`${estimated ? '≈ ' : ''}${fr(Math.abs(depth))} m ${depth >= 0 ? trn('below the ground') : trn('above the ground')}` : trn('unknown depth (no ground)'));
+    l('', `rail ${fr(q.z, 1)} m NGF${q.sigma != null ? ` ± ${fr(q.sigma, 1)} m` : ''}${q.zsol != null ? trl` · ground ${fr(q.zsol, 1)} m` : ''}`);
+    l('', trl`${CAPTION_METHOD[q.method] ?? (q.method || trn('method not given'))}`);
+    if (an) l('', trl`supported by a published fact [${an.facts.map(f => f.id).join(', ')}]`);
     const street = streetA(this.streets, q);
-    l('note', `km ${fr(q.s / 1000, 2)}${street ? ` · ${street}` : ''}${st && Math.abs(st.s - q.s) < 400 ? ` · près ${/^[AÀÂEÉÈÊIÎOÔUY]/i.test(st.display_name) ? 'd’' : 'de '}${st.display_name}` : ''}`);
+    l('note', `km ${fr(q.s / 1000, 2)}${street ? ` · ${street}` : ''}${st && Math.abs(st.s - q.s) < 400 ? (lang === 'fr' ? ` · près ${/^[AÀÂEÉÈÊIÎOÔUY]/i.test(st.display_name) ? 'd’' : 'de '}${st.display_name}` : ` · near ${st.display_name}`) : ''}`);
     this.reading.hidden = false;
     const larg = this.reading.offsetWidth;
     this.reading.style.left = `${Math.min(this.frame.clientWidth - larg - 6, xx + 12)}px`;

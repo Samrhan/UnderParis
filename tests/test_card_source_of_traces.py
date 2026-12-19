@@ -29,7 +29,11 @@ def test_etoile_both_lists():
 
 
 def test_panel_separates_the_two_cases():
-    s = (ROOT / "viewer/src/panel.ts").read_text()
+    en = (ROOT / "viewer/src/panel.ts").read_text()
+    # French interface texts live in the French dictionary of the viewer (src/i18n_fr.ts)
+    s = en + (ROOT / "viewer/src/i18n_fr.ts").read_text()
+    assert "objects added from texts (position and path assumed)" in en
+    assert "OpenStreetMap objects annotated by texts" in en
     assert "objets ajoutés d’après des textes (position et tracé supposés)" in s
     assert "objets d’OpenStreetMap annotés par des textes" in s
     assert "objets attestés par des textes (position et tracé supposés)" not in s

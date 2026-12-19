@@ -122,7 +122,7 @@ def test_projected_widened(lot2):
     for d in lot2:
         if d["state"] == "projected":
             assert d["sigma"] >= 1.0, d["id"]
-            assert "projet" in d["note"].lower(), d["id"]
+            assert "project" in d["note"].lower(), d["id"]
 
 
 def test_platform_gives_the_platform_height(lot2):

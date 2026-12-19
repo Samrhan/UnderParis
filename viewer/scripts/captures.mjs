@@ -59,7 +59,7 @@ async function launchBrowser() {
   const args = ['--ignore-gpu-blocklist', '--enable-webgl', '--enable-unsafe-swiftshader', '--use-angle=swiftshader'];
   const trials = [
     {display_name: 'Chrome installed', options: {channel: 'chrome', headless: true, args}},
-    {display_name: 'Chromium de Playwright', options: {headless: true, args}}
+    {display_name: 'Playwright Chromium', options: {headless: true, args}}
   ];
   const failures = [];
   for (const e of trials) {
@@ -81,8 +81,8 @@ const NARROW = [
   {mode: 'tracks', display_name: 'narrow_tracks', width: 800, height: 1000}
 ];
 
-// Large hubs in station mode (deep link `&pole=<id>`): additional captures, outside viewer_check.json.
-const HUBS = ['gare_de_lyon', 'gare_du_nord', 'saint_lazare_auber_opera'].map(id => ({mode: 'station', display_name: `hub_${id}`, query: `pole=${id}`}));
+// Large hubs in station mode (deep link `&hub=<id>`): additional captures, outside viewer_check.json.
+const HUBS = ['gare_de_lyon', 'gare_du_nord', 'saint_lazare_auber_opera'].map(id => ({mode: 'station', display_name: `hub_${id}`, query: `hub=${id}`}));
 // Stations whose interior is modelled outside the large hubs (deep link `&station=<id>`): one « complet », one
 // « fragments »; additional captures, outside viewer_check.json.
 const STATIONS = ['porte_maillot', 'gambetta'].map(id => ({mode: 'station', display_name: `station_${id}`, query: `station=${id}`}));
@@ -90,9 +90,11 @@ const STATIONS = ['porte_maillot', 'gambetta'].map(id => ({mode: 'station', disp
 // Depth reading (additional captures, outside viewer_check.json): colour by depth, long
 // profile of a line with the cursor on a station, view from below a hub.
 const READING = [
-  {mode: 'overview', display_name: 'depth_color', query: 'couleur=profondeur'},
+  {mode: 'overview', display_name: 'depth_color', query: 'color=depth'},
+  // interface in English (?lang=en): same map, panel and tooltips in English
+  {mode: 'station', display_name: 'english_interface', query: 'lang=en&hub=gare_de_lyon'},
   {
-    mode: 'overview', display_name: 'section_line', query: 'couleur=profondeur&profil=M14',
+    mode: 'overview', display_name: 'section_line', query: 'color=depth&profile=M14',
     action: async page => {
       const r = await page.locator('.profil-cadre').boundingBox();
       if (r) await page.mouse.move(r.x + r.width * 0.36, r.y + r.height * 0.7);
@@ -100,7 +102,7 @@ const READING = [
     }
   },
   {
-    mode: 'station', display_name: 'station_below_depth', query: 'couleur=profondeur',
+    mode: 'station', display_name: 'station_below_depth', query: 'color=depth',
     action: async page => {
       await page.keyboard.press('4');
       await page.waitForFunction(() => window.__map.getPitch() > 120, null, {timeout: 60_000});
@@ -139,7 +141,7 @@ async function capture(browser, base, mode, {display_name = mode, width = 1600, 
     if (msg.type() === 'error') note(`console : ${msg.text()}`);
   });
   page.on('pageerror', err => note(`page : ${err.message}`));
-  page.on('requestfailed', req => note(`network: ${req.url().replace(base, '')} — ${req.failure()?.errorText ?? 'échec'}`));
+  page.on('requestfailed', req => note(`network: ${req.url().replace(base, '')} — ${req.failure()?.errorText ?? 'failed'}`));
   page.on('response', rep => {
     if (rep.status() >= 400) note(`network: ${rep.url().replace(base, '')} — HTTP ${rep.status()}`);
   });
@@ -177,7 +179,7 @@ async function capture(browser, base, mode, {display_name = mode, width = 1600, 
     note(`chargement : ${String(err.message).split('\n')[0]}`);
     state = await page.evaluate(() => (window.__underparis ? JSON.parse(JSON.stringify(window.__underparis)) : null)).catch(() => null);
   }
-  for (const e of state?.errors ?? []) note(`application : ${e}`);
+  for (const e of state?.errors ?? []) note(`application: ${e}`);
   if (state && state.mode !== mode) note(`mode shown « ${state.mode} » instead of « ${mode} »`);
   const image = join(CAPTURES, `${display_name}.png`);
   await page.screenshot({path: image}).catch(err => note(`capture : ${err.message}`));
@@ -201,19 +203,19 @@ async function main() {
       result.modes[mode] = {errors: r.errors};
       for (const c of LAYERS) result.layers[c] = Math.max(result.layers[c], Number(r.layers[c]) || 0);
       const size = existsSync(r.image) ? statSync(r.image).size : 0;
-      console.log(`${mode.padEnd(9)} erreurs : ${r.errors.length}  rendus : ${LAYERS.map(c => `${c}=${Number(r.layers[c]) || 0}`).join(' ')}  capture : ${(size / 1024).toFixed(0)} Ko`);
+      console.log(`${mode.padEnd(9)} errors: ${r.errors.length}  rendered: ${LAYERS.map(c => `${c}=${Number(r.layers[c]) || 0}`).join(' ')}  capture: ${(size / 1024).toFixed(0)} kB`);
       for (const e of r.errors) console.log(`    - ${e}`);
     }
     for (const e of NARROW) {
       const r = await capture(browser, base, e.mode, e);
       const size = existsSync(r.image) ? statSync(r.image).size : 0;
-      console.log(`${e.display_name} (${e.width} x ${e.height}) erreurs : ${r.errors.length}  capture : ${(size / 1024).toFixed(0)} Ko`);
+      console.log(`${e.display_name} (${e.width} x ${e.height}) errors: ${r.errors.length}  capture: ${(size / 1024).toFixed(0)} kB`);
       for (const x of r.errors) console.log(`    - ${x}`);
     }
     for (const e of [...HUBS, ...STATIONS, ...READING, CATACOMBS]) {
       const r = await capture(browser, base, e.mode, e);
       const size = existsSync(r.image) ? statSync(r.image).size : 0;
-      console.log(`${e.display_name} erreurs : ${r.errors.length}  rendus : ${LAYERS.map(c => `${c}=${Number(r.layers[c]) || 0}`).join(' ')}  capture : ${(size / 1024).toFixed(0)} Ko`);
+      console.log(`${e.display_name} errors: ${r.errors.length}  rendered: ${LAYERS.map(c => `${c}=${Number(r.layers[c]) || 0}`).join(' ')}  capture: ${(size / 1024).toFixed(0)} kB`);
       for (const x of r.errors) console.log(`    - ${x}`);
     }
   } finally {

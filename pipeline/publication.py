@@ -28,7 +28,7 @@ PRIVATE_KEYS = ("lecture_privee_cartometro", "manques_lecture_privee")
 # wordings that would reproduce what the private map shows (findings of the publication audit of 2026-12-12)
 RATIONALES_CONTENT = re.compile(
     r"M[14]-C1|communications M1 et M4|communication M1|deux communications de (métro|voies)|lues? en privé sur|"
-    r"faisceaux du terminus M11|Le plan (cartometro )?ne détaille pas|tracé estompé|dont_non_republiable", re.I)
+    r"faisceaux du terminus M11|Le plan (cartometro )?ne détaille pas|tracé estompé|dont_non_republiable|of_which_non_republishable", re.I)
 
 
 def private_reading_active() -> bool:

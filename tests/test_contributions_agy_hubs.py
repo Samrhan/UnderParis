@@ -200,7 +200,7 @@ def test_added_orders():
     o = {(x["hub"], x["below"], x["above"]) for x in P.KNOWN_ORDERS}
     assert ("la_defense", "RER E", "RER A") in o and ("saint_lazare_auber_opera", "RER A", "M3") in o
     p = _hub("la_defense")
-    assert any("RER E sous RER A" in x["detail"] for x in p["known_orders"])
+    assert any("RER E below RER A" in x["detail"] for x in p["known_orders"])
 
 
 def test_porte_de_saint_ouen_written_link():

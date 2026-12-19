@@ -189,7 +189,7 @@ def test_written_vertical_links():
         d = f[f.id == t["feature_id"]]
         assert len(d) == 1, t["id"]
         d = d.iloc[0]
-        assert bool(d.assumed) and d["type"] in ("elevator", "escalator") and d.origin.startswith("liaison écrite")
+        assert bool(d.assumed) and d["type"] in ("elevator", "escalator") and d.origin.startswith("written link")
         assert "position" in d.doc_part and "assumed" in d.doc_part
         c = shapely.get_coordinates(d.geometry, include_z=True)
         assert abs((c[:, 2].max() - c[:, 2].min()) - t["dz_model"]) < 0.01

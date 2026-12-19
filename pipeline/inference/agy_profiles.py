@@ -5,7 +5,7 @@ smudged, but the drawing (ground, structure, datum plane) is sharp and to scale.
 designates, for each drawn station, the station axis and the lines it cuts (normalised coordinates
 0-1000). The measurement step (pipeline/inference/measured_profiles.py) snaps these points to the strokes of the image.
 
-`uv run python -m pipeline.inference.agy_profiles` -> data/interim/agy/profils_reperage.json
+`uv run python -m pipeline.inference.agy_profiles` -> data/interim/agy/profiles_location.json
 """
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ from pipeline.adapters import agy
 from pipeline.inference.agy_plates import STRUCTURES
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "data/interim/agy/profils_reperage.json"
+OUT = ROOT / "data/interim/agy/profiles_location.json"
 T1, T2 = "archiveorg_lechemindefermt01biengoog", "archiveorg_lechemindefermt00biengoog"
 PLATES = [(T1, 286), (T1, 306), (T1, 316), (T1, 108), (T1, 111), (T2, 396), (T2, 410)]
 DPI = 400
@@ -33,10 +33,10 @@ Q = ("This is a long-profile plate of the Paris metro (1903-1908), digitised fol
      "y where this axis cuts the thin ground line, the y where it cuts the upper thick line, the y where it cuts the "
      "lower thick line (null if a line is missing), any elevation written near the station with its label (for example "
      "« Rail (42.60) »), and the distances written between neighbouring stations if they are legible. Format: "
-     "{\"titre\": ..., \"ligne\": ..., \"echelles\": ..., \"legende_des_traits\": ..., \"rangees\": [{\"y_plan_comparaison\": ..., "
-     "\"valeur_plan_comparaison\": ..., \"stations\": [{\"nom\": ..., \"x_axe\": ..., \"y_sol\": ..., \"y_trait_haut\": ..., "
-     "\"y_trait_bas\": ..., \"cotes_ecrites\": [{\"libelle\": ..., \"valeur\": ...}], \"distance_suivante\": ...}], "
-     "\"autres_reperes\": [{\"nom\": ..., \"x\": ..., \"y\": ...}]}], \"remarques\": ...}.")
+     "{\"title\": ..., \"line\": ..., \"echelles\": ..., \"legende_des_traits\": ..., \"rows\": [{\"y_plan_comparison\": ..., "
+     "\"value_plan_comparison\": ..., \"stations\": [{\"display_name\": ..., \"x_axis\": ..., \"y_ground\": ..., \"y_trait_haut\": ..., "
+     "\"y_stroke_bottom\": ..., \"written_elevations\": [{\"caption\": ..., \"value\": ...}], \"distance_suivante\": ...}], "
+     "\"autres_reperes\": [{\"display_name\": ..., \"x\": ..., \"y\": ...}]}], \"remarques\": ...}.")
 
 
 def locate(n_by=3):

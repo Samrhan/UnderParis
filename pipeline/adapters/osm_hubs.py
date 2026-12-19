@@ -909,7 +909,7 @@ def report(tables: dict, analyses: dict, footprints: dict, states: dict, st: pd.
            "relations parentes.",
            "- Natures (column `nature`, inferred from the tags): `space_polygonal` (closed way indoor="
            "room/area/corridor or room=*), `corridor` (highway=corridor, or footway/pedestrian with "
-           "level, indoor, tunnel, covered ou layer<0), `stair` (highway=steps hors surface), "
+           "level, indoor, tunnel, covered or layer<0), `stair` (highway=steps off the surface), "
            "`escalator` (conveying), `elevator` (highway=elevator, elevator=yes, indoor="
            "elevator), `platform_polygon`/`platform_line`/`platform_point` (railway ou public_transport=platform, "
            "excluding bus and tram), `access` (railway=subway_entrance/train_station_entrance), `inner_gate` (entrance=* node with "
@@ -973,7 +973,7 @@ def report(tables: dict, analyses: dict, footprints: dict, states: dict, st: pd.
         c, cl = r["comptes"], r["comptes_level"]
         names = {"space_polygonal": "polygonal spaces (halls, area corridors)",
                 "corridor": "corridors (lines)", "stair": "fixed stairs",
-                "escalator": "escalators", "moving_walkway": "trottoirs roulants",
+                "escalator": "escalators", "moving_walkway": "moving walkways",
                 "elevator": "elevators", "platform_polygon": "quais polygonaux",
                 "platform_line": "line-shaped platforms", "platform_point": "point platforms",
                 "access": "passenger entrances (railway=*_entrance)",
@@ -1255,7 +1255,7 @@ def report_stations(new, analyses, indic, footprints, states, batches, objects, 
     if in_pil:
         out.append(f"Stations outside the Châtelet-Les Halles complex but whose point is in the footprint "
                    f"of the pilot: {', '.join(in_pil)}; they have their own hub here (their objects "
-                   "figurent aussi dans `pilot_objects`).\n")
+                   "also appear in `pilot_objects`).\n")
     # lots
     out.append("### Lots\n")
     lines_l = []

@@ -23,7 +23,7 @@ Il n'y a eu aucun accès réseau, aucun commit et aucune question. `data/canonic
      - trottoirs roulants d'Invalides : second trottoir de 168 m, 1988.
    - Comme au premier lot, tout est **comparé, jamais corrigé**.
 4. **Liaisons verticales écrites absentes d'OSM**
-   - Nouvelle table `data/interim/hubs/vertical_links_written.yaml` et nouveau mécanisme `vertical_links`, avec le suivi `vertical_links_written` dans `poles.json` et une section au rapport des pôles.
+   - Nouvelle table `data/interim/hubs/vertical_links_written.yaml` et nouveau mécanisme `vertical_links`, avec le suivi `vertical_links_written` dans `hubs.json` et une section au rapport des pôles.
    - Le dessin est pâle (`suppose: true`, méthode `heuristic`).
    - La position est choisie et dite : au milieu du quai cité, ou au droit de l'accès OSM nommé (le plus proche du bas).
    - La dénivelée est celle du **modèle** (relief IGN au point moins le bas), jamais une valeur écrite.

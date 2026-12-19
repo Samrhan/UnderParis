@@ -1,6 +1,7 @@
 // Application state, shared between the 3D view, the panel and the track plan.
 import type {LayerName} from './data';
 import type {Itinerary} from './graph';
+import {trn} from './i18n';
 
 export type Mode = 'overview' | 'station' | 'tracks';
 export const MODES: Mode[] = ['overview', 'station', 'tracks'];
@@ -98,25 +99,25 @@ export function strokeOf(method: string | undefined): Stroke {
 }
 
 export const CAPTION_METHOD: Record<string, string> = {
-  cited: 'cited (published altitude or depth)',
-  elevation_document: 'elevation read from a document',
-  floor_level_converted: 'OSM level converted to metres',
-  interpolated: 'interpolated under constraints',
-  heuristic: 'heuristic (typical value)'
+  cited: trn('cited (published altitude or depth)'),
+  elevation_document: trn('elevation read from a document'),
+  floor_level_converted: trn('OSM level converted to metres'),
+  interpolated: trn('interpolated under constraints'),
+  heuristic: trn('heuristic (typical value)')
 };
 
 export const CAPTION_TYPE: Record<string, string> = {
-  track: 'Voie',
-  switch: 'Aiguillage',
-  platform: 'Platform',
-  corridor: 'Couloir',
-  stair: 'Escalier',
-  escalator: 'Escalator',
-  elevator: 'Ascenseur',
-  hall: 'Salle',
-  access: 'Entrance',
-  tunnel: 'Tunnel',
-  zone: 'Zone'
+  track: trn('Track'),
+  switch: trn('Switch'),
+  platform: trn('Platform'),
+  corridor: trn('Corridor'),
+  stair: trn('Stair'),
+  escalator: trn('Escalator'),
+  elevator: trn('Elevator'),
+  hall: trn('Hall'),
+  access: trn('Entrance'),
+  tunnel: trn('Tunnel'),
+  zone: trn('Zone')
 };
 
 /** One colour per route, used in the list, on the diagram and in the 3D view. */

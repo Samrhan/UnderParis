@@ -25,7 +25,7 @@ ni la chaîne d'export. Aucun candidat n'entre dans le modèle sans verdict d'un
   - `campagne_apports.jsonl` : `96d0a655…af63` avant et après.
 
   Le script a aussi réécrit `reports/campaign_anchors.md`, qui est son rapport rejouable.
-- Tests : j'ai écrit `tests/test_anchors_apports2.py` (17 tests) avant le code. Je n'ai modifié aucun test existant.
+- Tests : j'ai écrit `tests/test_anchors_contributions2.py` (17 tests) avant le code. Je n'ai modifié aucun test existant.
   Résultats de `uv run pytest tests -q` :
   - juste après l'écriture du lot : **88 passed** ;
   - au dernier passage : **1 failed, 87 passed**. L'échec est `tests/acceptance/test_v0.py::test_c4_realism` (7 violations

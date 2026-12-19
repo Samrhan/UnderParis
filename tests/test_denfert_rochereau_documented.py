@@ -57,7 +57,7 @@ def test_m4_m6_link_drawn(hub):
     # so little space. The guards are not forced: refusal reported, with its reasons
     c = {x["id"]: x for x in hub["documented_connections"]}
     st = c["den_m4_m6"]["status"]
-    assert st.startswith("tracé (supposé)") or (st.startswith("documented path refused by the guards")
+    assert st.startswith("drawn (assumed)") or (st.startswith("documented path refused by the guards")
                                                 and any("would cut at the same level" in n for n in c["den_m4_m6"]["notes"]))
     assert hub["split_floor_levels"] == [] or all(d["decision"] != "inverse" for d in hub["split_floor_levels"])
 

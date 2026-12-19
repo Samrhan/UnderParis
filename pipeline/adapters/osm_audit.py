@@ -164,7 +164,7 @@ def section_network(t: dict[str, gpd.GeoDataFrame], stats: dict) -> list[str]:
                f"(metro {int((v.network == 'metro').sum())} ways / {km(L[v.network == 'metro'].sum())} km; "
                f"RER {int((v.network == 'rer').sum())} ways / {km(L[v.network == 'rer'].sum())} km).")
     src = v.groupby(["network", v["line_source"].fillna("none")]).size()
-    out.append("- Origine de `lines` : " + " ; ".join(
+    out.append("- Origin of `lines`: " + " ; ".join(
         f"{r} {s} = {k}" for (r, s), k in src.items()) + ".")
     conn = v[(v.network == "rer") & (v["jumps"] > 0)]
     out.append(f"- RER, tracks outside relations added by connectivity: {len(conn)} ways, "

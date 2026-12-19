@@ -83,7 +83,7 @@ RAW_HUB, NAME_HUB = {}, {}  # hub -> raw OSM actually read (`cache` property of 
 
 
 def source_of(hub):
-    """Source identifier of the raw OSM of a hub: `osm_` + file name (`osm_poles_<pôle>` for a hub extracted alone,
+    """Source identifier of the raw OSM of a hub: `osm_` + file name (`osm_poles_<hub>` for a hub extracted alone,
     `osm_poles_lot_<nn>` for a hub extracted in a batch)."""
     b = RAW_HUB.get(hub)
     return f"osm_{Path(b).stem}" if b else f"osm_poles_{hub}"
@@ -709,7 +709,7 @@ def fixed_points(platforms, hub, journal=None):
             zu = [p_["z"] for p_ in out.values() if o_["above"] in p_["lines"]]
             if zd and zu:
                 ok = max(zd) < min(zu)
-                journal.append(("*", None, "order_ok" if ok else "ordre_inverse",
+                journal.append(("*", None, "order_ok" if ok else "order_inverse",
                                 f"known order {o_['below']} below {o_['above']} ({o_['source']}): "
                                 + ("respected by the fixed points" if ok else "CONTRADICTED by the model fixed points, to be reviewed")
                                 + f" ({o_['below']} {min(zd):.1f}-{max(zd):.1f} m, {o_['above']} {min(zu):.1f}-{max(zu):.1f} m)"))
@@ -1498,7 +1498,7 @@ def z_reference(m, platforms, ln, by_id, r, seen=None):
     pre = f"poles:{m.hub}:"
     seen = seen or {}
     if r.get("hall_doc"):
-        r = dict(r, osm=f"doc:salle:{r['hall_doc']}")
+        r = dict(r, osm=f"doc:hall:{r['hall_doc']}")
     if r.get("osm"):
         ds = seen.get(r["osm"]) or by_id.get(pre + r["osm"], [])
         if not ds:
@@ -2071,7 +2071,7 @@ def halls_doc(m, sids, canon, feats, zrows, nodes, diag):
             meth = "heuristic"
             and_r = f"elevation of this level: {et.r}"
         poly = shapely.Polygon([(float(p[0]), float(p[1]), zf) for p in corners])
-        fid = f"{pre}doc:salle:{s['id']}"
+        fid = f"{pre}doc:hall:{s['id']}"
         dim_txt = f"{_fr(round(L, 1))} m x {_fr(round(W, 1))} m"
         if P_["placement"] != "footprint_platforms":
             n_exit = (f"sortie {P_['access'].get('number', '')} {P_['access']['display_name']}".replace("  ", " ") if P_.get("access")
@@ -2381,7 +2381,7 @@ def connections_doc(m, sids, canon, N, g, lines_node, comps, nodes, feats, zrows
                 key = Bt["osm"].replace("osm:", "")
                 return [k for k in N if k == f"{pre}centre:{key}"]
             if Bt.get("hall"):
-                k = f"{pre}doc:salle:{Bt['hall']}"
+                k = f"{pre}doc:hall:{Bt['hall']}"
                 return [k] if k in N else []
             if Bt.get("access"):
                 ref = np.median(np.array([(N[k]["x"], N[k]["y"]) for k in lines_node]), axis=0) if lines_node else \
@@ -2494,7 +2494,7 @@ def connections_doc(m, sids, canon, N, g, lines_node, comps, nodes, feats, zrows
 
         def cands(C, Bt):
             if Bt.get("hall"):      # the corridor starts from the hall itself, never from another node of its component
-                return [f"{pre}doc:salle:{Bt['hall']}"]
+                return [f"{pre}doc:hall:{Bt['hall']}"]
             if Bt.get("osm", "").startswith("osm:node:"):
                 return [f"{pre}{Bt['osm']}"]
             if Bt.get("osm"):
@@ -2802,11 +2802,11 @@ def connections_doc(m, sids, canon, N, g, lines_node, comps, nodes, feats, zrows
         if PB and B.get("elevation"):
             written.append(f"end {B['elevation']} ({B['station']})")
         if d.get("written_length_m") is not None:
-            written.append(f"longueur {_fr(d['written_length_m'])} m")
+            written.append(f"length {_fr(d['written_length_m'])} m")
         if d.get("length_equipment_m"):
             written.append(f"length of the {d['length_equipment_m']['object'].split(' (')[0]} {_fr(d['length_equipment_m']['value'])} m")
         if d.get("written_width_m") is not None:
-            written.append(f"largeur {_fr(d['written_width_m'])} m")
+            written.append(f"width {_fr(d['written_width_m'])} m")
         if with_lvl and not lvl_sup:
             written.append("floor_level")
         for x in d.get("written_height_differences_m") or []:
@@ -2814,7 +2814,7 @@ def connections_doc(m, sids, canon, N, g, lines_node, comps, nodes, feats, zrows
         part = (f"written: {', '.join(written)}; assumed: "
                 + (f"the link itself ({d.get('deduction')}), " if inferred else "")
                 + "path in plan, joins to the platforms, location and slope of the flights"
-                + (" (flight placed within the hall footprint, descent first)" if any("descente d'abord" in x for x in s["notes"]) else "")
+                + (" (flight placed within the hall footprint, descent first)" if any("descent first" in x for x in s["notes"]) else "")
                 + ("" if with_lvl and not lvl_sup else (f", elevation of the landing (assumed level {float(app['level']):g})" if lvl_sup else ", elevation of the landing")))
         evidence = (f"assumed path; {', '.join(written[1:]) or ('existence' if not inferred else 'link inferred from both ends')} according to "
                   f"{d.get('caption_source') or ', '.join(d['source_ids'])}")
@@ -3011,7 +3011,7 @@ def stairs_extremity(d, esc, groups, pts, ka, kb, N, g, nodes, feats, zrows, edg
         dz = float(el["height_difference_m"]) * (1 if esc.get("sens", "rising") == "rising" else -1)
         Lp = abs(dz) / math.tan(slope)
         c3 = [(x0, y0, z0), (x0 + ux * Lp, y0 + uy * Lp, z0 + dz)]
-        fid = f"{pre}supp:escalier_mecanique:doc:{d['id']}:extremite:{k + 1}"
+        fid = f"{pre}supp:escalator:doc:{d['id']}:extremite:{k + 1}"
         top = f"{fid}:haut"
         N[top] = {"id": top, "graph": "pedestrian", "type": "junction", "x": c3[1][0], "y": c3[1][1], "z": round(c3[1][2], 3), "line": None,
                   "station": N[kb]["station"], "feature_id": None, "assumed": True, "floor_level": None, "method": "heuristic",
@@ -3796,7 +3796,7 @@ def other_report(w, other, no, f, n, e, ctl):
     rf = [(p, x) for p, d in other.items() for x in _unique_refusal(getattr(d["m"], "connections", {}).get("refusees", []))]
     if rf:
         w(f"Attested links refused outside the large hubs: {len(rf)} ("
-          f"{sum(1 for _, x in rf if x['rationale'].startswith('couperait'))} would cut a track at the same level, "
+          f"{sum(1 for _, x in rf if x['rationale'].startswith('would cut'))} would cut a track at the same level, "
           f"{sum(1 for _, x in rf if x['rationale'].startswith('plus de'))} too long): "
           + "; ".join(f"{p} {'/'.join(x['lines_a'])} - {'/'.join(x['lines_b'])}" for p, x in sorted(rf, key=lambda t: t[0])) + ".\n")
     cx = [(p, k, v) for p in sorted(other) for k, v in sorted(ctl.get(p, {}).items()) if v]
@@ -3946,7 +3946,7 @@ def documented_report(w, res):
             tr = s["trace"]
             lines.append(f"stated end applied: start {'yes' if tr['elevation_a'] else 'no'}, arrival {'yes' if tr['elevation_b'] else 'no'}; "
                           f"written level applied: {'yes (landing at ' + format(tr['z_landing'], '.1f') + ' m)' if tr['floor_level'] else 'no'}; "
-                          f"objets {', '.join(tr['ids'])}")
+                          f"objects {', '.join(tr['ids'])}")
         lines += (s or {}).get("notes", [])
         lines += [f"disagreement kept: {x}" for x in t.get("disagreements") or []]
         if t.get("note"):
@@ -3976,7 +3976,7 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
     cq = Counter(d["m"].quality["quality"] for d in res.values())
     w("# Interiors of the hubs and stations (outside the pilot)\n")
     w("Produced by `uv run python -m pipeline.export.hub_interiors` (reproducible; the platform elevations are re-read from "
-      "`data/canonical/` on every run). Geometry source: OpenStreetMap (ODbL), `osm_poles_<pôle>` for the twelve large "
+      "`data/canonical/` on every run). Geometry source: OpenStreetMap (ODbL), `osm_poles_<hub>` for the twelve large "
       "hubs extracted one by one, `osm_poles_lot_<nn>` for the stations extracted in batches. "
       f"Objects present in several footprints: {duplicates}, kept once (hub whose footprint contains them, then nearest "
       "station, distance taken to the station point or to its model platforms). Objects already modelled by the Châtelet-Les Halles pilot, "
@@ -3987,7 +3987,7 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
       + f"; {len(no)} extracted hubs have no interior (existence rule below). Exported objects: {len(f)} "
       f"({', '.join(f'{k} {v}' for k, v in f['type'].value_counts().items())}), of which {int(f.assumed.sum())} assumed.\n")
     w("## Existence rule and quality\n")
-    w(f"- **Existence**: a hub has an exported interior (and an entry in `poles.json`) only if OSM describes at least "
+    w(f"- **Existence**: a hub has an exported interior (and an entry in `hubs.json`) only if OSM describes at least "
       f"{THRESHOLD_OBJECTS_OSM} underground passenger objects there (hall, corridor, staircase, escalator or lift from an OSM object, with a "
       "level below the surface), counted after the filters and BEFORE any interchange repair. Below that, nothing is exported: "
       "no typical interior, no passage between platforms, no assumed link. The repairs apply only to the retained hubs.")
@@ -4134,7 +4134,7 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
       "nearest platform in plan; at equal distance, upper sub-level, `heuristic`, sigma widened by half the difference. A group whose line "
       "is placed by OSM at another level (platform or track) is not split: the platform is discarded from the fixed points of that level (line wrongly "
       "assigned by the model). A line without a platform at a negative level is supported on the model tracks of the same level (rail + 1,0 m).\n")
-    w("Known orders (safeguard, never an elevation): " + "; ".join(f"{o_['hub']} : {o_['below']} sous {o_['above']} ({o_['source']})" for o_ in KNOWN_ORDERS) + ".\n")
+    w("Known orders (safeguard, never an elevation): " + "; ".join(f"{o_['hub']} : {o_['below']} below {o_['above']} ({o_['source']})" for o_ in KNOWN_ORDERS) + ".\n")
     for p, d in large.items():
         for st_, L_, k_, t_ in getattr(d["m"], "journal_floor_levels", []):
             w(f"- {p} : {t_}")
@@ -4168,15 +4168,15 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
                 continue
             w(f"- {p}: {i_['decision']}; {i_['nodes']} nodes, {i_['objects']} OSM objects, centre {i_['center']} (L93); names: "
               f"{', '.join(i_['names']) or 'none'}; levels {', '.join(i_['levels']) or 'none'}; transport tags: "
-              f"{', '.join(i_['transport']) or 'none'} ; autres : {', '.join(i_['other_tags'])}")
+              f"{', '.join(i_['transport']) or 'none'} ; other: {', '.join(i_['other_tags'])}")
     w("")
     w("## Repaired interchanges\n")
-    w("Evidence of existence required before any path: (a) same model station serving both lines (`rule:correspondance_supposee`); "
+    w("Evidence of existence required before any path: (a) same model station serving both lines (`regle:correspondance_supposee`); "
       "(b) Apur reference (`apur_station_transport`): a station that itself serves one of the lines is announced there with the other; "
       "(c) sentence of a cached Wikipédia article (`wikipedia_fr`, keyword re-read on every run). No cartometro fact or topology "
       "exists for these hubs (only `clh.json` in `data/interim/topologist/`). The components are connected along the shortest line "
       "(closest nodes in plan), starting with the closest attested pair; assumed flat corridor then assumed staircase "
-      "with gauge slope (30°, step 0,16 m), perpendicular bend if the plan is too short. Ids `poles:<pôle>:supp:`; "
+      "with gauge slope (30°, step 0,16 m), perpendicular bend if the plan is too short. Ids `poles:<hub>:supp:`; "
       "`assumed` true, `heuristic`, sigma = largest sigma of the two ends + 2 m. A line missing from the OSM graph is supported on the "
       "model platform of the nearest station, otherwise on its track (rail + 1,0 m). The crossing of a track in plan is flagged "
       "(passage over or under assumed), not avoided.\n")
@@ -4218,7 +4218,7 @@ def report(res, f, z, n, e, ctl, ivs, duplicates):
     w("## Entrances: open contributions (IDFM, Plan de voirie de Paris)\n")
     w("Module `pipeline/export/contributed_accesses.py`, called here; details and manual check: "
       "`reports/modeleur-interieurs/contributed_accesses.md`. The entrances remain objects of the network part (OSM); their added "
-      "attributes and their shape are in `data/interim/poles/access_contributions.parquet`, applied by `pipeline.export.tiles`, and the "
+      "attributes and their shape are in `data/interim/hubs/access_contributions.parquet`, applied by `pipeline.export.tiles`, and the "
       "added entrances in `data/interim/parts/features_access_idfm.parquet` (without node or edge).")
     for l in contributed_accesses.lines_report(INFO.get("contributed_accesses") or {"present": False}):
         w(l)

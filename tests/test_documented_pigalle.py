@@ -17,5 +17,5 @@ def test_written_order():
 def test_order_check_in_the_record():
     """The check of the order against the fixed points is exported (respected or contradicted: never imposed)."""
     p = [x for x in json.loads((ROOT / "data/interim/hubs/hubs.json").read_text())["hubs"] if x["id"] == HUB][0]
-    o = [x for x in p["known_orders"] if "M12 sous M2" in x["detail"]]
-    assert len(o) == 1 and o[0]["decision"] in ("order_ok", "ordre_inverse")
+    o = [x for x in p["known_orders"] if "M12 below M2" in x["detail"]]
+    assert len(o) == 1 and o[0]["decision"] in ("order_ok", "order_inverse")

@@ -2,7 +2,7 @@
 
 1. A platform labelled with several lines (« RER B;RER D ») counts for each of its lines when looking for the platform
    of a line (checks, fitted levels « quai + dénivelée écrite »).
-2. An assumed platform (rule `rule:quai_type_suppose`) does not serve as a fixed point of the level scale; a fitted level
+2. An assumed platform (rule `regle:quai_type_suppose`) does not serve as a fixed point of the level scale; a fitted level
    or a check against it says so; the altitude sentence counts separately what is placed relative to it.
 The assumed platforms do not exist in the outputs yet: they are built here."""
 from types import SimpleNamespace

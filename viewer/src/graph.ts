@@ -1,6 +1,7 @@
 // Rail graph: adjacency, subgraph of a hub, routes passing through a switch.
 import type {Data, RawGraph, MapObject} from './data';
 import {M_BY_DEG_LAT, mByDegLon} from './data';
+import {trn, trl} from './i18n';
 
 export interface Node {
   i: number;
@@ -181,11 +182,11 @@ function viaOf(g: Graph, arcs: number[], from: string | null, to: string | null)
 function captionEnd(of: Data, g: Graph, c: HalfPath): string {
   const n = g.nodes[c.end];
   const last = g.arcs[c.arcs[c.arcs.length - 1]];
-  const track = last.refTrack ? `voie ${last.refTrack}` : null;
+  const track = last.refTrack ? trl`track ${last.refTrack}` : null;
   const st = n.station ?? last.station;
   const nameSt = st ? of.stationById.get(st)?.display_name ?? st : null;
   const line = last.line ?? n.line;
-  const what = n.type === 'point_stop' ? "stopping point" : n.type === 'buffer_stop' ? 'buffer_stop' : c.truncated ? `beyond ${Math.round(c.length)} m` : 'fin du graphe';
+  const what = n.type === 'point_stop' ? trn("stopping point") : n.type === 'buffer_stop' ? 'buffer_stop' : c.truncated ? trl`beyond ${Math.round(c.length)} m` : trn('end of the graph');
   return [what, nameSt, track, line].filter(Boolean).join(' · ');
 }
 

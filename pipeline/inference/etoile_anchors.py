@@ -241,7 +241,7 @@ def build_candidate(c, facts):
             rationales.append(f"blurred digit: half-spread of the readings {half:.3f} m covered")
         sigma = math.hypot(floor, half)
         val = round(s - r, 3)
-        lect = (f"{r:.3f} (milieu de {', '.join(f'{_floating(v):.2f}' for v in fr['possible_readings'])})"
+        lect = (f"{r:.3f} (middle of {', '.join(f'{_floating(v):.2f}' for v in fr['possible_readings'])})"
                 if dr else f"{r:.2f}")
         computation = (f"ground − rail = {s:.2f} − {lect} = {val:.3f} m (facts {c['ground']} and {c['rail']}, same figure; "
                   f"datum not written, no conversion)")
@@ -265,8 +265,8 @@ def build_candidate(c, facts):
     sources = sorted({str(f.get("source_id")) for f in fs})
     rationale_sigma = " ; ".join(rationales)
     note = (f"{c['note']} Computation: {computation}. Sigma {sigma:.2f} m: {rationale_sigma}. Original facts: {', '.join(refs)}"
-            f"{' ; confirmation : ' + ', '.join(c['confirmation']) if c['confirmation'] else ''}"
-            f"{' ; recoupement : ' + ', '.join(c['cross_check']) if c['cross_check'] else ''}.")
+            f"{'; confirmation: ' + ', '.join(c['confirmation']) if c['confirmation'] else ''}"
+            f"{'; cross-check: ' + ', '.join(c['cross_check']) if c['cross_check'] else ''}.")
     base.update({"resolution": max([float(f.get("resolution") or 0.0) for f in fs] + [0.005]), "sigma": round(sigma, 3),
                  "evidence": evidence, "label_evidence": label,
                  "quote": " / ".join(str(f.get("quote") or "").strip() for f in fs)[:160],

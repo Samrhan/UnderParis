@@ -23,7 +23,7 @@ gardes la refusent aujourd'hui. Le reste : ordres écrits, annotations, contrôl
   Si la volée tracée est plus basse que la dénivelée écrite, rien n'est coupé.
 - `bouts_stricts: true` (correspondances) : seuls les nœuds des quais nommés sont essayés. Sans lui, le traceur
   partait d'un nœud au niveau du sol de la composante M3 (essai vu, puis corrigé).
-- `known_orders` dans chaque fiche de `poles.json` : le contrôle de chaque ordre de `KNOWN_ORDERS` contre les points
+- `known_orders` dans chaque fiche de `hubs.json` : le contrôle de chaque ordre de `KNOWN_ORDERS` contre les points
   fixes (« respecté » ou « contredit »). Avant, il n'était écrit au rapport que pour les grands pôles.
 - `KNOWN_ORDERS` : Réaumur (M3 sous M4), Strasbourg (M9 sous M8, M8 sous M4), Arts et Métiers (M11 sous M3),
   Pigalle (M12 sous M2), Sèvres - Babylone (M10 sous M12).
@@ -153,7 +153,7 @@ Valeurs du modèle de ce jour. Les voies vont être recalculées : aucune n'est 
   - `tests/test_documented_pigalle.py`, `tests/test_documented_jussieu.py`, `tests/test_sevres_babylone_documented.py` ;
   - `tests/test_documented_duroc.py`, `tests/test_trocadero_motte_picquet_documented.py` ;
   - `tests/test_saint_ouen_documented.py`, `tests/test_pont_cardinet_documented.py` ; ce rapport.
-- Régénérés : `data/interim/parts/*_hubs.parquet`, `poles.json`, `reports/hub_interiors.md`, `data/canonical/`.
+- Régénérés : `data/interim/parts/*_hubs.parquet`, `hubs.json`, `reports/hub_interiors.md`, `data/canonical/`.
 - Non touchés : `tiles.py`, `viewer/src/*.ts`, `written_floor_levels.yaml`.
 
 ## Tests
@@ -162,7 +162,7 @@ Valeurs du modèle de ce jour. Les voies vont être recalculées : aucune n'est 
 - Deux fichiers regroupent deux pôles sans valeur à appliquer : Pyramides et Palais Royal, Trocadéro et La Motte-Picquet.
   Leurs tests passaient avant le code : ce sont des gardes « rien d'inventé ».
 - Un de mes tests a changé avant de passer. Pigalle : le contrôle de l'ordre était lu dans le rapport des pôles, qui ne
-  l'écrit que pour les grands pôles. Il est maintenant lu dans `poles.json` (clé ajoutée).
+  l'écrit que pour les grands pôles. Il est maintenant lu dans `hubs.json` (clé ajoutée).
 - Le test de Réaumur admet « tracé ou refusé ». S'il est tracé, il exige un escalier mécanique de 6,15 m et un escalier
   fixe de 2,40 m. Le mécanisme a aussi un test unitaire.
 

@@ -1,27 +1,27 @@
-# Graphe ferroviaire
+# Rail graph
 
-Produit par `uv run python -m pipeline.inference.rail_graph`.
+Produced by `uv run python -m pipeline.inference.rail_graph`.
 
-Nœuds : 60285 (dont 36496 sommets ajoutés par densification à 20 m). Segments : 60595. Ways : 2991.
+Nodes: 60285 (of which 36496 vertices added by densification at 20 m). Segments: 60595. Ways: 2991.
 
-## Choix
+## Choices
 
-- Ways OSM en entrée : 3106. Écartées : 60 (autre réseau 19, sans ligne du périmètre 41 : Orlyval, lignes 15 à 18, faisceaux sans voisin).
-- M2 : composante de 0.8 km reliée par une communication SUPPOSÉE de 3.0 m (nœuds 12802018096 – 3703619719) ; OSM ne cartographie aucun raccord.
-- M7 : composante de 0.7 km reliée par une communication SUPPOSÉE de 4.8 m (nœuds 5527702561 – 635039724) ; OSM ne cartographie aucun raccord.
-- M14 : composante de 27.4 km reliée par une communication SUPPOSÉE de 2.0 m (nœuds 11405147430 – 7309402516) ; OSM ne cartographie aucun raccord.
-- RER C : composante de 5.2 km écartée de la ligne (à 558 m du reste ; isolée par la découpe de l'emprise ou tronçon sans raccord).
-- RER C : composante de 5.2 km écartée de la ligne (à 573 m du reste ; isolée par la découpe de l'emprise ou tronçon sans raccord).
-- RER C : composante de 3.8 km écartée de la ligne (à 5785 m du reste ; isolée par la découpe de l'emprise ou tronçon sans raccord).
-- RER C : composante de 3.8 km écartée de la ligne (à 5784 m du reste ; isolée par la découpe de l'emprise ou tronçon sans raccord).
-- Nœuds OSM partagés par deux lignes qui les traversent (croisement ou superposition dessinés avec des nœuds communs, pas une jonction) : 34, dédoublés : 264475311 (M8 / M9 -> -36463), 1481147746 (M12 / M4 -> -36464), 6898067273 (M1 / M9 -> -36465), 6898067274 (M1 / M9 -> -36466), 8515111471 (M8 / M9 -> -36467), 8515111484 (M8 / M9 -> -36468), 8515111490 (M8 / M9 -> -36469), 10271553600 (M13 / M6 -> -36470), 10271553601 (M13 / M6 -> -36471), 11563663279 (M8 / M9 -> -36472), 11563663283 (M8 / M9 -> -36473), 11563663284 (M8 / M9 -> -36474), 11563663285 (M8 / M9 -> -36475), 11563663286 (M8 / M9 -> -36476), 11563663287 (M8 / M9 -> -36477), 11563663288 (M8 / M9 -> -36478), 11563663289 (M8 / M9 -> -36479), 11563663290 (M8 / M9 -> -36480), 11563663295 (M8 / M9 -> -36481), 11563663296 (M8 / M9 -> -36482), 11563663297 (M8 / M9 -> -36483), 11563663298 (M8 / M9 -> -36484), 11563663299 (M8 / M9 -> -36485), 11563663300 (M8 / M9 -> -36486), 11563663301 (M8 / M9 -> -36487), 11563663302 (M8 / M9 -> -36488), 11563663303 (M8 / M9 -> -36489), 11563663304 (M8 / M9 -> -36490), 11563663305 (M8 / M9 -> -36491), 11563663306 (M8 / M9 -> -36492), 11563663311 (M8 / M9 -> -36493), 11563663316 (M8 / M9 -> -36494), 11563663317 (M8 / M9 -> -36495), 11563663318 (M8 / M9 -> -36496).
-- Pôle chatelet_les_halles : 7 voies à quai nommées (1A, 1B, 2A, 2B, 3, 4, Z), 109 nœuds, un seul niveau de quais.
-- Stations x ligne : 522 ; sans voie rattachée : 5 (Orly Ville RER C, Rungis - La Fraternelle RER C, Chemin d'Antony RER C, Pont de Rungis Aéroport d'Orly RER C, Pierrefitte - Stains RER D).
-- Origine de la zone de quai : {'points_d_arret+quais': 282, 'points_d_arret': 195, 'noeud_station': 36, 'voie_a_moins_de_150_m': 5, 'noeud_station+quais': 4}.
+- Input OSM ways: 3106. Discarded: 60 (other network 19, without a line in the perimeter 41: Orlyval, lines 15 to 18, track bundles without neighbours).
+- M2: component of 0.8 km linked by an ASSUMED crossover of 3.0 m (nodes 12802018096 – 3703619719); OSM maps no connection.
+- M7: component of 0.7 km linked by an ASSUMED crossover of 4.8 m (nodes 5527702561 – 635039724); OSM maps no connection.
+- M14: component of 27.4 km linked by an ASSUMED crossover of 2.0 m (nodes 11405147430 – 7309402516); OSM maps no connection.
+- RER C: component of 5.2 km discarded from the line (558 m from the rest; isolated by the footprint clipping or a section without a connection).
+- RER C: component of 5.2 km discarded from the line (573 m from the rest; isolated by the footprint clipping or a section without a connection).
+- RER C: component of 3.8 km discarded from the line (5785 m from the rest; isolated by the footprint clipping or a section without a connection).
+- RER C: component of 3.8 km discarded from the line (5784 m from the rest; isolated by the footprint clipping or a section without a connection).
+- OSM nodes shared by two lines that pass through them (crossing or stacking drawn with shared nodes, not a junction): 34, split: 264475311 (M8 / M9 -> -36463), 1481147746 (M12 / M4 -> -36464), 6898067273 (M1 / M9 -> -36465), 6898067274 (M1 / M9 -> -36466), 8515111471 (M8 / M9 -> -36467), 8515111484 (M8 / M9 -> -36468), 8515111490 (M8 / M9 -> -36469), 10271553600 (M13 / M6 -> -36470), 10271553601 (M13 / M6 -> -36471), 11563663279 (M8 / M9 -> -36472), 11563663283 (M8 / M9 -> -36473), 11563663284 (M8 / M9 -> -36474), 11563663285 (M8 / M9 -> -36475), 11563663286 (M8 / M9 -> -36476), 11563663287 (M8 / M9 -> -36477), 11563663288 (M8 / M9 -> -36478), 11563663289 (M8 / M9 -> -36479), 11563663290 (M8 / M9 -> -36480), 11563663295 (M8 / M9 -> -36481), 11563663296 (M8 / M9 -> -36482), 11563663297 (M8 / M9 -> -36483), 11563663298 (M8 / M9 -> -36484), 11563663299 (M8 / M9 -> -36485), 11563663300 (M8 / M9 -> -36486), 11563663301 (M8 / M9 -> -36487), 11563663302 (M8 / M9 -> -36488), 11563663303 (M8 / M9 -> -36489), 11563663304 (M8 / M9 -> -36490), 11563663305 (M8 / M9 -> -36491), 11563663306 (M8 / M9 -> -36492), 11563663311 (M8 / M9 -> -36493), 11563663316 (M8 / M9 -> -36494), 11563663317 (M8 / M9 -> -36495), 11563663318 (M8 / M9 -> -36496).
+- Hub chatelet_les_halles: 7 named platform tracks (1A, 1B, 2A, 2B, 3, 4, Z), 109 nodes, a single platform level.
+- Stations x line: 522; without a linked track: 5 (Orly Ville RER C, Rungis - La Fraternelle RER C, Chemin d'Antony RER C, Pont de Rungis Aéroport d'Orly RER C, Pierrefitte - Stains RER D).
+- Origin of the platform zone: {'points_of_stop+quais': 282, 'points_of_stop': 195, 'node_station': 36, 'track_a_minus_of_150_m': 5, 'node_station+quais': 4}.
 
-## Par ligne
+## By line
 
-| ligne | km de voies | composantes | souterrain | aérien | liens supposés | stations |
+| line | km of track | components | underground | elevated | assumed links | stations |
 |---|---|---|---|---|---|---|
 | M1 | 39.8 | 1 | 97 % | 1 % | 0 | 25 |
 | M2 | 30.6 | 1 | 83 % | 13 % | 1 | 25 |

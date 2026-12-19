@@ -1,5 +1,5 @@
 {
- "generated_by": "pipeline.export.apports_claude_tri",
+ "generated_by": "pipeline.export.contributions_claude_sorting",
  "order_tracks_chatelet": {
   "written": [
    "1A",
@@ -29,7 +29,7 @@
    34.8
   ],
   "platforms_model": 4,
-  "verdict": "concorde (lu dans l'autre sens)"
+  "verdict": "agrees (read the other way)"
  },
  "facts": [
   {
@@ -43,8 +43,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "dimension d'un tunnel ou d'un ouvrage de ligne, hors des intérieurs de pôle"
+   "decision": "not integrated",
+   "rationale": "dimension of a tunnel or of a line structure, outside the hub interiors"
   },
   {
    "id": "cl_ap_0002",
@@ -57,8 +57,8 @@
    "hub": "porte_de_clichy",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "correspondance M13 - M14 à Porte de Clichy : M13 et M14 déjà dans la même composante du graphe du pôle, rien à ajouter"
+   "decision": "not integrated",
+   "rationale": "M13 - M14 interchange at Porte de Clichy: M13 and M14 already in the same component of the hub graph, nothing to add"
   },
   {
    "id": "cl_ap_0003",
@@ -71,8 +71,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "sans station sûre (liaison entre deux gares, ligne entière ou nom ambigu)"
+   "decision": "not integrated",
+   "rationale": "no reliable station (link between two stations, whole line or ambiguous name)"
   },
   {
    "id": "cl_ap_0004",
@@ -85,8 +85,8 @@
    "hub": "mairie_de_saint_ouen",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "correspondance M13 - M14 à Mairie de Saint-Ouen : M13 et M14 déjà dans la même composante du graphe du pôle, rien à ajouter"
+   "decision": "not integrated",
+   "rationale": "M13 - M14 interchange at Mairie de Saint-Ouen: M13 and M14 already in the same component of the hub graph, nothing to add"
   },
   {
    "id": "cl_ap_0005",
@@ -99,8 +99,8 @@
    "hub": "pont_cardinet",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "correspondance de Pont Cardinet (M14 - Transilien) : lue sur un plan de ligne, sans cheminement"
+   "decision": "not integrated",
+   "rationale": "Pont Cardinet interchange (M14 - Transilien): read on a line plan, without a walkway"
   },
   {
    "id": "cl_ap_0006",
@@ -113,8 +113,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "dimension d'un tunnel ou d'un ouvrage de ligne, hors des intérieurs de pôle"
+   "decision": "not integrated",
+   "rationale": "dimension of a tunnel or of a line structure, outside the hub interiors"
   },
   {
    "id": "cl_ap_0007",
@@ -127,8 +127,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0012",
@@ -141,8 +141,8 @@
    "hub": "gare_de_l_est",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0013",
@@ -155,8 +155,8 @@
    "hub": "gare_de_l_est",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0014",
@@ -169,8 +169,8 @@
    "hub": "gare_du_nord",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0015",
@@ -183,8 +183,8 @@
    "hub": "gare_du_nord",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0016",
@@ -197,8 +197,8 @@
    "hub": "gare_de_l_est",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0017",
@@ -211,8 +211,8 @@
    "hub": "gare_de_l_est",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0018",
@@ -225,8 +225,8 @@
    "hub": "gare_de_l_est",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0019",
@@ -239,8 +239,8 @@
    "hub": "gare_de_l_est",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0020",
@@ -253,8 +253,8 @@
    "hub": "gare_de_l_est",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0042",
@@ -267,8 +267,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "sans station sûre (liaison entre deux gares, ligne entière ou nom ambigu)"
+   "decision": "not integrated",
+   "rationale": "no reliable station (link between two stations, whole line or ambiguous name)"
   },
   {
    "id": "cl_ap_0054",
@@ -281,8 +281,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "Châtelet-Les Halles : pilote, table du pilote non modifiée ; 4 quais écrits, ceux du modèle sont 4 (concorde)"
+   "decision": "not integrated",
+   "rationale": "Châtelet-Les Halles: pilot, pilot table not modified; 4 platforms written, the model has 4 (consistent)"
   },
   {
    "id": "cl_ap_0055",
@@ -295,8 +295,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "Châtelet-Les Halles : pilote, table du pilote non modifiée ; ordre écrit 1A 1B 3 Z 4 2B 2A, modèle 2A 2B 4 Z 3 1B 1A : concorde (lu dans l'autre sens) (schéma Commons : licence à vérifier, lecture d'un dessin)"
+   "decision": "not integrated",
+   "rationale": "Châtelet-Les Halles: pilot, pilot table not modified; written order 1A 1B 3 Z 4 2B 2A, model 2A 2B 4 Z 3 1B 1A: agrees (read the other way) (Commons diagram: licence to be checked, reading of a drawing)"
   },
   {
    "id": "cl_ap_0058",
@@ -309,8 +309,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "sans station sûre (liaison entre deux gares, ligne entière ou nom ambigu)"
+   "decision": "not integrated",
+   "rationale": "no reliable station (link between two stations, whole line or ambiguous name)"
   },
   {
    "id": "cl_ap_0062",
@@ -323,8 +323,8 @@
    "hub": "la_defense",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "hypothese_etude : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "hypothese_etude: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0065",
@@ -337,8 +337,8 @@
    "hub": "la_defense",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "variante_non_retenue : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "variante_kept_non: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0066",
@@ -351,8 +351,8 @@
    "hub": "la_defense",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "variante_non_retenue : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "variante_kept_non: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0067",
@@ -365,8 +365,8 @@
    "hub": "la_defense",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "variante_non_retenue : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "variante_kept_non: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0068",
@@ -379,8 +379,8 @@
    "hub": "la_defense",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "variante_non_retenue : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "variante_kept_non: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0069",
@@ -393,8 +393,8 @@
    "hub": "la_defense",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "variante_non_retenue : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "variante_kept_non: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0072",
@@ -407,8 +407,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "dimension d'un tunnel ou d'un ouvrage de ligne, hors des intérieurs de pôle"
+   "decision": "not integrated",
+   "rationale": "dimension of a tunnel or of a line structure, outside the hub interiors"
   },
   {
    "id": "cl_ap_0073",
@@ -421,8 +421,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "station sans intérieur exporté (pôle absent : OSM n'y décrit pas l'intérieur)"
+   "decision": "not integrated",
+   "rationale": "station without an exported interior (hub missing: OSM does not describe the interior there)"
   },
   {
    "id": "cl_ap_0074",
@@ -435,8 +435,8 @@
    "hub": "mairie_de_saint_ouen",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "correspondance M13 - M14 à Mairie de Saint-Ouen : M13 et M14 déjà dans la même composante du graphe du pôle, rien à ajouter"
+   "decision": "not integrated",
+   "rationale": "M13 - M14 interchange at Mairie de Saint-Ouen: M13 and M14 already in the same component of the hub graph, nothing to add"
   },
   {
    "id": "cl_ap_0099",
@@ -449,8 +449,8 @@
    "hub": "porte_maillot",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0103",
@@ -463,8 +463,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "Pyramides : pôle non exporté (OSM n'y décrit pas l'intérieur) ; 4 niveaux nommés (salle des billets, correspondance, palier intermédiaire, quai) sans ordre écrit"
+   "decision": "not integrated",
+   "rationale": "Pyramides: hub not exported (OSM does not describe the interior there); 4 named levels (ticket hall, interchange, intermediate landing, platform) without a written order"
   },
   {
    "id": "cl_ap_0120",
@@ -477,8 +477,8 @@
    "hub": "nation",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "Nation : gare du RER A sous voûte ; disposition générale, aucun objet du pôle ne porte la voûte (quais et voies sont ceux du modèle du rail)"
+   "decision": "not integrated",
+   "rationale": "Nation: RER A station under a vault; general layout, no object of the hub carries the vault (platforms and tracks are those of the rail model)"
   },
   {
    "id": "cl_ap_0122",
@@ -491,8 +491,8 @@
    "hub": "choisy_le_roi",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "historique : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "history: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0123",
@@ -505,8 +505,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : coupe type du RER C rive gauche (gabarit ; opération CASTOR)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: typical cross-section of RER C left bank (gauge; CASTOR operation)"
   },
   {
    "id": "cl_ap_0125",
@@ -519,8 +519,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : coupe type du RER C rive gauche (gabarit ; opération CASTOR)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: typical cross-section of RER C left bank (gauge; CASTOR operation)"
   },
   {
    "id": "cl_ap_0126",
@@ -533,8 +533,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : coupe type du RER C rive gauche (gabarit ; opération CASTOR)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: typical cross-section of RER C left bank (gauge; CASTOR operation)"
   },
   {
    "id": "cl_ap_0131",
@@ -547,8 +547,8 @@
    "hub": "val_de_fontenay_rer_a",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "Val de Fontenay : quai Sud direction Paris ; les quais sont ceux du modèle du rail, pas des objets du pôle"
+   "decision": "not integrated",
+   "rationale": "Val de Fontenay: south platform towards Paris; the platforms are those of the rail model, not objects of the hub"
   },
   {
    "id": "cl_ap_0132",
@@ -561,8 +561,8 @@
    "hub": "val_de_fontenay_rer_a",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "Val de Fontenay : salle des billets d'un plan schématique, sans position ni niveau écrits"
+   "decision": "not integrated",
+   "rationale": "Val de Fontenay: ticket hall from a schematic plan, without written position or level"
   },
   {
    "id": "cl_ap_0133",
@@ -575,8 +575,8 @@
    "hub": "val_de_fontenay_rer_a",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0134",
@@ -589,8 +589,8 @@
    "hub": "val_de_fontenay_rer_a",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0135",
@@ -603,8 +603,8 @@
    "hub": "val_de_fontenay_rer_a",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0137",
@@ -617,8 +617,8 @@
    "hub": "val_de_fontenay_rer_a",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0138",
@@ -631,8 +631,8 @@
    "hub": "val_de_fontenay_rer_a",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0140",
@@ -645,8 +645,8 @@
    "hub": "saint_lazare_auber_opera",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0148",
@@ -659,8 +659,8 @@
    "hub": "val_de_fontenay_rer_a",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0149",
@@ -673,8 +673,8 @@
    "hub": "val_de_fontenay_rer_a",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0153",
@@ -687,8 +687,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "tunnel de Château-Landon : existence seule, de Magenta à Château-Landon (deux pôles) ; aucun objet OSM nommé"
+   "decision": "not integrated",
+   "rationale": "Château-Landon tunnel: existence only, from Magenta to Château-Landon (two hubs); no named OSM object"
   },
   {
    "id": "cl_ap_0154",
@@ -701,8 +701,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0158",
@@ -714,11 +714,11 @@
    "kept_station": "saint_michel_notre_dame",
    "hub": "saint_michel_notre_dame",
    "cited_by": [
-    "liaisons_verticales_ecrites:smn_rer_c_ascenseur_ajoute",
-    "liaisons_verticales_ecrites:smn_rer_c_escaliers_mecaniques_ajoutes"
+    "vertical_links_written:smn_rer_c_ascenseur_ajoute",
+    "vertical_links_written:smn_rer_c_escaliers_mecaniques_ajoutes"
    ],
    "rail": false,
-   "decision": "intégré",
+   "decision": "integrated",
    "rationale": null
   },
   {
@@ -731,10 +731,10 @@
    "kept_station": "saint_michel_notre_dame",
    "hub": "saint_michel_notre_dame",
    "cited_by": [
-    "liaisons_verticales_ecrites:smn_rer_c_escaliers_mecaniques_ajoutes"
+    "vertical_links_written:smn_rer_c_escaliers_mecaniques_ajoutes"
    ],
    "rail": false,
-   "decision": "intégré",
+   "decision": "integrated",
    "rationale": null
   },
   {
@@ -747,10 +747,10 @@
    "kept_station": "saint_michel_notre_dame",
    "hub": "saint_michel_notre_dame",
    "cited_by": [
-    "liaisons_verticales_ecrites:smn_rer_c_ascenseur_ajoute"
+    "vertical_links_written:smn_rer_c_ascenseur_ajoute"
    ],
    "rail": false,
-   "decision": "intégré",
+   "decision": "integrated",
    "rationale": null
   },
   {
@@ -764,8 +764,8 @@
    "hub": "saint_michel_notre_dame",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0204",
@@ -777,10 +777,10 @@
    "kept_station": "denfert_rochereau",
    "hub": "denfert_rochereau",
    "cited_by": [
-    "liaisons_verticales_ecrites:den_ascenseur_quai_sud"
+    "vertical_links_written:den_ascenseur_quai_sud"
    ],
    "rail": false,
-   "decision": "intégré",
+   "decision": "integrated",
    "rationale": null
   },
   {
@@ -794,8 +794,8 @@
    "hub": "gare_de_lyon",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "historique : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "history: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0225",
@@ -808,8 +808,8 @@
    "hub": "montparnasse_bienvenue",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0227",
@@ -822,8 +822,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "station sans intérieur exporté (pôle absent : OSM n'y décrit pas l'intérieur)"
+   "decision": "not integrated",
+   "rationale": "station without an exported interior (hub missing: OSM does not describe the interior there)"
   },
   {
    "id": "cl_ap_0234",
@@ -836,8 +836,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : définitions des catégories rue-quai des livrets (seuils 6 et 7,5 m déjà employés)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: definitions of the street-platform categories of the booklets (thresholds 6 and 7.5 m already used)"
   },
   {
    "id": "cl_ap_0235",
@@ -850,8 +850,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : définitions des catégories rue-quai des livrets (seuils 6 et 7,5 m déjà employés)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: definitions of the street-platform categories of the booklets (thresholds 6 and 7.5 m already used)"
   },
   {
    "id": "cl_ap_0236",
@@ -864,8 +864,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : définitions des catégories rue-quai des livrets (seuils 6 et 7,5 m déjà employés)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: definitions of the street-platform categories of the booklets (thresholds 6 and 7.5 m already used)"
   },
   {
    "id": "cl_ap_0273",
@@ -878,8 +878,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : définitions des catégories rue-quai des livrets (seuils 6 et 7,5 m déjà employés)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: definitions of the street-platform categories of the booklets (thresholds 6 and 7.5 m already used)"
   },
   {
    "id": "cl_ap_0280",
@@ -892,8 +892,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "projet : un projet, une variante ou un état ancien n'est pas l'existant"
+   "decision": "not integrated",
+   "rationale": "project: a project, a variant or a former state is not the existing state"
   },
   {
    "id": "cl_ap_0285",
@@ -906,8 +906,8 @@
    "hub": "bastille",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0289",
@@ -920,8 +920,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "sans station sûre (liaison entre deux gares, ligne entière ou nom ambigu)"
+   "decision": "not integrated",
+   "rationale": "no reliable station (link between two stations, whole line or ambiguous name)"
   },
   {
    "id": "cl_ap_0293",
@@ -934,8 +934,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "station sans intérieur exporté (pôle absent : OSM n'y décrit pas l'intérieur)"
+   "decision": "not integrated",
+   "rationale": "station without an exported interior (hub missing: OSM does not describe the interior there)"
   },
   {
    "id": "cl_ap_0296",
@@ -948,8 +948,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "sans station sûre (liaison entre deux gares, ligne entière ou nom ambigu)"
+   "decision": "not integrated",
+   "rationale": "no reliable station (link between two stations, whole line or ambiguous name)"
   },
   {
    "id": "cl_ap_0313",
@@ -962,8 +962,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "station sans intérieur exporté (pôle absent : OSM n'y décrit pas l'intérieur)"
+   "decision": "not integrated",
+   "rationale": "station without an exported interior (hub missing: OSM does not describe the interior there)"
   },
   {
    "id": "cl_ap_0314",
@@ -976,8 +976,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "station sans intérieur exporté (pôle absent : OSM n'y décrit pas l'intérieur)"
+   "decision": "not integrated",
+   "rationale": "station without an exported interior (hub missing: OSM does not describe the interior there)"
   },
   {
    "id": "cl_ap_0323",
@@ -990,8 +990,8 @@
    "hub": "saint_lazare_auber_opera",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0326",
@@ -1004,8 +1004,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "Porte des Lilas : pôle non exporté ; ascenseur sans niveaux ni position écrits"
+   "decision": "not integrated",
+   "rationale": "Porte des Lilas: hub not exported; lift without written levels or position"
   },
   {
    "id": "cl_ap_0327",
@@ -1017,10 +1017,10 @@
    "kept_station": "mairie_des_lilas",
    "hub": "mairie_des_lilas",
    "cited_by": [
-    "liaisons_verticales_ecrites:mdl_ascenseur_m11"
+    "vertical_links_written:mdl_ascenseur_m11"
    ],
    "rail": false,
-   "decision": "intégré",
+   "decision": "integrated",
    "rationale": null
   },
   {
@@ -1034,8 +1034,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : définitions des catégories rue-quai des livrets (seuils 6 et 7,5 m déjà employés)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: definitions of the street-platform categories of the booklets (thresholds 6 and 7.5 m already used)"
   },
   {
    "id": "cl_ap_0339",
@@ -1048,8 +1048,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : définitions des catégories rue-quai des livrets (seuils 6 et 7,5 m déjà employés)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: definitions of the street-platform categories of the booklets (thresholds 6 and 7.5 m already used)"
   },
   {
    "id": "cl_ap_0340",
@@ -1062,8 +1062,8 @@
    "hub": null,
    "cited_by": [],
    "rail": true,
-   "decision": "non intégré",
-   "rationale": "rien sur le rail : listé au rapport, non intégré ; groupe : définitions des catégories rue-quai des livrets (seuils 6 et 7,5 m déjà employés)"
+   "decision": "not integrated",
+   "rationale": "nothing on the rail: listed in the report, not integrated; group: definitions of the street-platform categories of the booklets (thresholds 6 and 7.5 m already used)"
   },
   {
    "id": "cl_ap_0380",
@@ -1076,8 +1076,8 @@
    "hub": "saint_michel_notre_dame",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0397",
@@ -1090,8 +1090,8 @@
    "hub": "denfert_rochereau",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0450",
@@ -1104,8 +1104,8 @@
    "hub": "saint_michel_notre_dame",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0457",
@@ -1118,8 +1118,8 @@
    "hub": "saint_michel_notre_dame",
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "aucun objet OSM rapprochable avec sûreté ni mécanisme pour le placer (liaison ou disposition rapportée)"
+   "decision": "not integrated",
+   "rationale": "no OSM object that can be reliably matched and no mechanism to place it (link or reported layout)"
   },
   {
    "id": "cl_ap_0460",
@@ -1132,8 +1132,8 @@
    "hub": null,
    "cited_by": [],
    "rail": false,
-   "decision": "non intégré",
-   "rationale": "station sans intérieur exporté (pôle absent : OSM n'y décrit pas l'intérieur)"
+   "decision": "not integrated",
+   "rationale": "station without an exported interior (hub missing: OSM does not describe the interior there)"
   }
  ]
 }

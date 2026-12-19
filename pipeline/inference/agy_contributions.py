@@ -152,7 +152,7 @@ def prepare(doc: dict, folder: Path) -> dict:
         guard.append(i)
         n += len(pages[i])
     guard.sort()
-    (folder / "text.txt").write_text("".join(f"=== page {i + 1} ===\n{pages[i]}\n" for i in guard))
+    (folder / "texte.txt").write_text("".join(f"=== page {i + 1} ===\n{pages[i]}\n" for i in guard))
     images = []
     if pdf:
         cand = [i for s, i in notes if s and DRAWING.search(pages[i])][:MAX_IMAGES]
@@ -174,7 +174,7 @@ def read(doc: dict) -> dict:
     out.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="agy_apport_") as tmp:
         info = prepare(doc, Path(tmp))
-        (out / "text.txt").write_text((Path(tmp) / "text.txt").read_text())
+        (out / "texte.txt").write_text((Path(tmp) / "texte.txt").read_text())
         files = {f.name: f for f in Path(tmp).iterdir()}
         q = QUESTION.format(title=doc["title"], interest=("Expected interest: " + doc["interest"]) if doc.get("interest") else "")
         intro = (f"This folder contains {len(files)} file(s) ({', '.join(sorted(files))}) taken from a public "
@@ -184,7 +184,7 @@ def read(doc: dict) -> dict:
     facts = agy.json_of(e["response"])
     r = {**doc, **info, "error": e["error"], "duration_s": e["duration_s"],
          "facts": facts if isinstance(facts, list) else None, "raw_response": None if isinstance(facts, list) else e["response"][:4000]}
-    (out / "reading.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
+    (out / "lecture.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
     return r
 
 
@@ -198,9 +198,9 @@ def batch() -> int:
     """Rewrites the batch of candidate facts from the readings made; checks the quotes against the text."""
     names = _stations()
     lines, k = [], 0
-    for f in sorted(OUTPUT.glob("*/reading.json")):
+    for f in sorted(OUTPUT.glob("*/lecture.json")):
         r = json.loads(f.read_text())
-        text = (f.parent / "text.txt").read_text() if (f.parent / "text.txt").exists() else ""
+        text = (f.parent / "texte.txt").read_text() if (f.parent / "texte.txt").exists() else ""
         pages = {int(m.group(1)): m.group(2) for m in re.finditer(r"=== page (\d+) ===\n(.*?)(?=\n=== page |\Z)", text, re.S)}
         for fa in r.get("facts") or []:
             if not isinstance(fa, dict):
@@ -292,7 +292,7 @@ def main(a: list[str]) -> None:
     if a[0] == "read":
         by = int(a[a.index("--by") + 1]) if "--by" in a else 2
         nb = int(a[1]) if len(a) > 1 and a[1].isdigit() else None
-        facts = {p.parent.name for p in OUTPUT.glob("*/reading.json")
+        facts = {p.parent.name for p in OUTPUT.glob("*/lecture.json")
                  if json.loads(p.read_text()).get("facts") is not None}
         rest = [d for d in docs if d["id"] not in facts][:nb]
         print(len(rest), "documents to read,", by, "at a time", flush=True)

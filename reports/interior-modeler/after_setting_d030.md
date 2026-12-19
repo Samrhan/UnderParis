@@ -17,13 +17,13 @@ Rails à Madeleine (`z_rail`, nœuds des stations) :
 
 - Avant, la ligne 12 était au-dessus de la ligne 8, contre `or_001`. Elle est maintenant dessous, comme le veut l'ordre écrit.
 - Quais : M8 à 21,87, M12 à 16,11. Le dédoublement du level −2 donne « confirme », et l'ordre connu donne `order_ok`.
-- Une reconstitution de l'état d'avant (section 3) redonne bien `inverse` et `ordre_inverse`.
+- Une reconstitution de l'état d'avant (section 3) redonne bien `inverse` et `order_inverse`.
 
 ### Assertion réécrite
 
 L'ancienne assertion exigeait `"inverse"` : elle figeait le défaut. La nouvelle vérifie trois choses, sans figer le sens :
 - la décision vaut `confirmed` si le quai M12 du modèle est sous le quai M8, sinon `inverse` ;
-- l'ordre connu donne `order_ok` ou `ordre_inverse`, en cohérence avec cette décision ;
+- l'ordre connu donne `order_ok` ou `order_inverse`, en cohérence avec cette décision ;
 - l'export des pôles ne touche pas aux voies : aucun objet `track` ou `platform` sous `poles:madeleine:`, et les voies et quais de Madeleine du canonique ont les mêmes coordonnées (z compris) que `features_network`.
 
 Le changement est signalé dans le fichier. La docstring est mise à jour.
@@ -120,7 +120,7 @@ Les écarts ci-dessous sont dus à D-030 seul.
 
 ### Ordres connus et dédoublements
 
-- **Madeleine :** M12 sous M8 passe de `ordre_inverse` / `inverse` à `order_ok` / `confirmed`.
+- **Madeleine :** M12 sous M8 passe de `order_inverse` / `inverse` à `order_ok` / `confirmed`.
 - **Franklin D. Roosevelt :** le level −2 est désormais dédoublé d'après le modèle, sans confirmation écrite : M1 à 28,6 m, M9 à 21,9 m (lignes dessoudées).
 - Aucun autre ordre connu ne change. Invalides, Denfert-Rochereau, Gare de Lyon, Réaumur et Pigalle restent `order_ok`.
 

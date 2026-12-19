@@ -1,3 +1,4 @@
+import {trn} from './i18n';
 // Screen layout: collapsible settings panel, collapsible and resizable track plan.
 // The choices are remembered (localStorage, on this machine only), separately for wide and
 // narrow windows: under 1000 px wide, the panel is collapsed by default and opens over the map, and the track
@@ -30,7 +31,7 @@ export function plugLayout(o: {app: HTMLElement; panel: HTMLElement; scene: HTML
   const body = document.body;
 
   // ---- settings panel
-  const open = h('button', {type: 'button', id: 'ouvrir-panneau', class: 'bouton-flottant', 'aria-controls': 'panel', 'aria-expanded': 'false', title: 'Show the settings'}, '☰ Settings');
+  const open = h('button', {type: 'button', id: 'ouvrir-panneau', class: 'bouton-flottant', 'aria-controls': 'panel', 'aria-expanded': 'false', title: trn('Show the settings')}, trn('☰ Settings'));
   o.frameMap.append(open);
   const background = h('div', {id: 'voile-panneau', 'aria-hidden': 'true'});
   o.app.append(background);
@@ -62,15 +63,15 @@ export function plugLayout(o: {app: HTMLElement; panel: HTMLElement; scene: HTML
   });
 
   // ---- track plan: collapse and size
-  const toggleSchema = h('button', {type: 'button', class: 'schema-bascule', 'aria-controls': 'schema', title: 'Collapse the track plan'}, '');
+  const toggleSchema = h('button', {type: 'button', class: 'schema-bascule', 'aria-controls': 'schema', title: trn('Collapse the track plan')}, '');
   o.schema.append(toggleSchema);
-  const handle = h('div', {class: 'poignee-schema', role: 'separator', tabindex: '0', 'aria-label': 'Resize the track plan (arrow keys)', 'aria-controls': 'schema'});
+  const handle = h('div', {class: 'poignee-schema', role: 'separator', tabindex: '0', 'aria-label': trn('Resize the track plan (arrow keys)'), 'aria-controls': 'schema'});
   o.scene.insertBefore(handle, o.frameMap);
   const applySchema = () => {
     const folded = read(`underparis.schema.${category()}`) === 'folded';
     body.classList.toggle('schema-replie', folded);
-    toggleSchema.textContent = folded ? (mq.matches ? '▲ Track plan' : '›') : mq.matches ? '▼' : '‹';
-    toggleSchema.title = folded ? 'Expand the track plan' : 'Collapse the track plan';
+    toggleSchema.textContent = folded ? (mq.matches ? trn('▲ Track plan') : '›') : mq.matches ? '▼' : '‹';
+    toggleSchema.title = folded ? trn('Expand the track plan') : trn('Collapse the track plan');
     toggleSchema.setAttribute('aria-expanded', String(!folded));
     const size = Number(read(`underparis.schema.taille.${category()}`));
     if (size > 0) o.scene.style.setProperty('--schema-size', `${size}px`);
@@ -120,7 +121,7 @@ export function plugLayout(o: {app: HTMLElement; panel: HTMLElement; scene: HTML
 
   return {
     buttonPanel() {
-      const b = h('button', {type: 'button', class: 'replier-panneau', 'aria-controls': 'panel', 'aria-expanded': String(!body.classList.contains('panneau-replie')), title: 'Collapse the settings (Esc on small screens)'}, '‹ Replier');
+      const b = h('button', {type: 'button', class: 'replier-panneau', 'aria-controls': 'panel', 'aria-expanded': String(!body.classList.contains('panneau-replie')), title: trn('Collapse the settings (Esc on small screens)')}, trn('‹ Collapse'));
       b.addEventListener('click', () => {
         applyPanel(true, true);
         open.focus();

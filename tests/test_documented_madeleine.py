@@ -84,8 +84,8 @@ def test_level_fitted_to_platform_m12(hub):
     d = [x for x in hub["split_floor_levels"] if x["level_osm"] == -2.0]
     expected = "confirmed" if _zq("M12") < _zq("M8") else "inverse"
     assert d and d[0]["decision"] == expected, "the order check is stated and reflects the model"
-    o = [x for x in hub["known_orders"] if "M12 sous M8" in x["detail"]]
-    assert o and o[0]["decision"] == ("order_ok" if expected == "confirmed" else "ordre_inverse")
+    o = [x for x in hub["known_orders"] if "M12 below M8" in x["detail"]]
+    assert o and o[0]["decision"] == ("order_ok" if expected == "confirmed" else "order_inverse")
     fp = gpd.read_parquet(FEATS)
     assert not fp[fp.id.str.startswith(f"poles:{HUB}:")]["type"].isin(["track", "platform"]).any(), "tracks not touched"
     fr = gpd.read_parquet(ROOT / "data/interim/parts/features_network.parquet").set_index("id")

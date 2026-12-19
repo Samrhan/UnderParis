@@ -432,7 +432,7 @@ def report(res):
           "- The altitudes at the crossing are those of the last run of the model (z_rail.parquet), not of a "
           "trial; the order and its source are those of the crossings file of that run.",
           "- An order fixed by a text can still be reversed by two opposing supports of more than 3 m "
-          "(`orders_by_anchors`), comme ceux du Topologue.", ""]
+          "(`orders_by_anchors`), like those of the Topologist.", ""]
     return "\n".join(L)
 
 

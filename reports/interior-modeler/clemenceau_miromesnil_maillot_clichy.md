@@ -177,7 +177,7 @@ Faits : les pôles 1 à 5. Pas fait : Réaumur - Sébastopol, Strasbourg - Saint
   - `tests/test_porte_de_clichy_documented.py` ;
   - `tests/test_documented_odeon.py` ;
   - `tests/test_saint_lazare_documented_opera.py`.
-- Régénérés : `data/interim/parts/*_hubs.parquet`, `poles.json`, `reports/hub_interiors.md`, `data/canonical/`.
+- Régénérés : `data/interim/parts/*_hubs.parquet`, `hubs.json`, `reports/hub_interiors.md`, `data/canonical/`.
 - Non touchés : `tiles.py`, `viewer/src/*.ts`.
 
 ## Tests

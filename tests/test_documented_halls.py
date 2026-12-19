@@ -143,7 +143,7 @@ def test_halls_connected(exits):
     n = pd.read_parquet(NODES)
     e = pd.read_parquet(ROOT / "data/interim/parts/edges_hubs.parquet")
     g = nx.from_pandas_edgelist(e, "u", "v")
-    sal = n[(n.type == "hall") & n.id.str.contains(":doc:salle:")]
+    sal = n[(n.type == "hall") & n.id.str.contains(":doc:hall:")]
     assert len(sal[sal.id.str.startswith(f"poles:{ETOILE}:")]) == 3
     for k in sal.id:
         assert k in g and g.degree(k) >= 1, k

@@ -1,20 +1,20 @@
-# Contrôles de réalisme
+# Realism checks
 
-Produit par `uv run python -m pipeline.checks`.
+Produced by `uv run python -m pipeline.checks`.
 
-| Contrôle | Règle | Violations |
+| Check | Rule | Violations |
 |---|---|---|
-| pentes | Pente de chaque segment de voie <= pente maximale de la ligne. | 0 |
-| quais_horizontaux | Quais horizontaux ; voies le long d'un quai horizontales (10 cm de tolérance par tronçon). | 0 |
-| croisements | Ordre vertical aux croisements conforme à la source retenue, avec la garde exigée. | 0 |
-| sol_et_eau | Aérien au-dessus du sol, souterrain sous le sol, tunnels sous le lit de l'eau. | 0 |
-| rien_au_dessus_du_relief | Aucun objet souterrain (toutes couches) au-dessus du relief. | 0 |
-| profondeurs | Profondeur du rail dans la fourchette sourcée de la famille d'ouvrage, élargie de 20 %. | 0 |
-| niveaux_ordonnes | Dans un pôle, les niveaux se superposent dans l'ordre : un niveau plus bas a une altitude plus basse. | 0 |
-| couloirs_et_temps | Longueurs de cheminement compatibles avec les temps de correspondance publiés (0,4 à 1,8 m/s). | 0 |
-| dimensions | Dimensions des objets dans les fourchettes des gabarits. | 0 |
-| etiquettes | Aucune valeur déduite ne passe pour une mesure : toute altitude a une méthode, un sigma, une source ou règle. | 0 |
-| catacombes_hors_ouvrages | Le parcours des catacombes ne coupe en volume ni voie, ni quai, ni couloir, ni salle du réseau. | 0 |
+| slopes | Slope of each track segment <= maximum slope of the line. | 0 |
+| horizontal_platforms | Horizontal platforms; tracks along a platform horizontal (10 cm tolerance per section). | 0 |
+| crossings | Vertical order at crossings consistent with the retained source, with the required clearance. | 0 |
+| ground_and_water | Elevated above the ground, underground below the ground, tunnels below the water bed. | 0 |
+| nothing_above_terrain | No underground object (all layers) above the terrain. | 0 |
+| depths | Rail depth within the sourced range of the structure family, widened by 20 %. | 0 |
+| floor_levels_ordered | Within a hub, levels are stacked in order: a lower level has a lower altitude. | 0 |
+| corridors_and_time | Walking lengths compatible with the published transfer times (0.4 to 1.8 m/s). | 0 |
+| dimensions | Object dimensions within the gauge ranges. | 0 |
+| labels | No inferred value passes for a measurement: every altitude has a method, a sigma, a source or rule. | 0 |
+| catacombs_outside_structures | The catacombs route does not intersect in volume any track, platform, corridor or hall of the network. | 0 |
 
-Ordres verticaux d'OSM abandonnés car intenables (exceptions listées) : 2.
+OSM vertical orders abandoned as untenable (listed exceptions): 2.
 

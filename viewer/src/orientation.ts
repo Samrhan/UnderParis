@@ -4,6 +4,7 @@
  * the structures are seen from below.
  */
 import type {IControl, Map as Map} from 'maplibre-gl';
+import {trn} from './i18n';
 
 /** maximum tilt: 90° = horizontal, 180° = vertical under the network */
 export const INCLINATION_MAX = 155;
@@ -119,7 +120,7 @@ export class CheckOrientation implements IControl {
     const el = (this.el = document.createElement('div'));
     el.className = 'maplibregl-ctrl maplibregl-ctrl-group ctrl-orientation';
     el.setAttribute('role', 'group');
-    el.setAttribute('aria-label', 'View orientation');
+    el.setAttribute('aria-label', trn('View orientation'));
     const button = (text: string, title: string, action: () => void) => {
       const b = document.createElement('button');
       b.type = 'button';
@@ -130,11 +131,11 @@ export class CheckOrientation implements IControl {
       el.appendChild(b);
       return b;
     };
-    button('↺', 'Rotate left (Shift + ←, or right-click + drag)', () => this.rotate(-STEP_ROTATION));
-    button('↻', 'Rotate right (Shift + →, or right-click + drag)', () => this.rotate(STEP_ROTATION));
-    button('⤒', 'Tilt to a top view (Shift + ↓)', () => this.toggle(-STEP_TOGGLE));
-    button('⤓', 'Tilt towards the horizon then under the network (Shift + ↑)', () => this.toggle(STEP_TOGGLE));
-    this.buttonBelow = button('Dessous', '', () => {
+    button('↺', trn('Rotate left (Shift + ←, or right-click + drag)'), () => this.rotate(-STEP_ROTATION));
+    button('↻', trn('Rotate right (Shift + →, or right-click + drag)'), () => this.rotate(STEP_ROTATION));
+    button('⤒', trn('Tilt to a top view (Shift + ↓)'), () => this.toggle(-STEP_TOGGLE));
+    button('⤓', trn('Tilt towards the horizon then under the network (Shift + ↑)'), () => this.toggle(STEP_TOGGLE));
+    this.buttonBelow = button(trn('Below'), '', () => {
       this.tilt(map.getPitch() > 90 ? ABOVE : BELOW, 900);
     });
     this.buttonBelow.classList.add('ctrl-orientation-texte');
@@ -250,8 +251,8 @@ export class CheckOrientation implements IControl {
     const b = this.buttonBelow, c = this.map;
     if (!b || !c) return;
     const below = c.getPitch() > 90;
-    b.textContent = below ? 'Dessus' : 'Dessous';
-    b.title = below ? 'Back to the top view' : 'Go under the network and look up';
+    b.textContent = below ? trn('Above') : trn('Below');
+    b.title = below ? trn('Back to the top view') : trn('Go under the network and look up');
     b.setAttribute('aria-label', b.title);
     b.setAttribute('aria-pressed', String(below));
   }

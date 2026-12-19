@@ -1,11 +1,11 @@
-# Sources nouvelles du lot poles_interieurs (bruts OSM des pôles). Ne modifie pas SOURCES.yaml.
+# New sources of the poles_interieurs batch (raw OSM of the hubs). Does not modify SOURCES.yaml.
 - id: osm_poles_gare_de_lyon
-  title: 'OSM : intérieurs du pôle Gare de Lyon (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  title: 'OSM: interiors of the hub Gare de Lyon (indoor, level, corridors, staircases, lifts, platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T11:46:57.809785+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 828bb601eceee9a5edd479473afde06321f69f4fbf81e0bc4a982de2d895d9b9
   access: ok
   access_state: ok
@@ -15,17 +15,17 @@
   layer: pedestrian
   hubs:
   - gare_de_lyon
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_gare_du_nord
-  title: 'OSM : intérieurs du pôle Gare du Nord - Magenta - La Chapelle (indoor, level, couloirs, escaliers, ascenseurs, quais,
-    accès)'
+  title: 'OSM: interiors of the hub Gare du Nord - Magenta - La Chapelle (indoor, level, corridors, staircases, lifts, platforms,
+    entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T12:12:19.226567+00:00'
+  republishable: 'yes'
+  date: null
   sha256: a1767fd250f91154e5d214c947485df8570b714aeb51eb673adcda9c445be939
   access: ok
   access_state: ok
@@ -35,17 +35,17 @@
   layer: pedestrian
   hubs:
   - gare_du_nord
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_saint_lazare_auber_opera
-  title: 'OSM : intérieurs du pôle Saint-Lazare - Haussmann - Auber - Opéra (indoor, level, couloirs, escaliers, ascenseurs,
-    quais, accès)'
+  title: 'OSM: interiors of the hub Saint-Lazare - Haussmann - Auber - Opéra (indoor, level, corridors, staircases, lifts,
+    platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T12:08:43.567705+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 3e88e51a949f66d237d27f8211e954daf531f29baf208bc35295b5b5e2204a86
   access: ok
   access_state: ok
@@ -55,16 +55,16 @@
   layer: pedestrian
   hubs:
   - saint_lazare_auber_opera
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_montparnasse_bienvenue
-  title: 'OSM : intérieurs du pôle Montparnasse-Bienvenüe (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  title: 'OSM: interiors of the hub Montparnasse-Bienvenüe (indoor, level, corridors, staircases, lifts, platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T11:51:43.347454+00:00'
+  republishable: 'yes'
+  date: null
   sha256: f38f8b14ee40d8399fb9d5c19c2ab4d8c2f01b829864f1bdb2b4699dfb5cc040
   access: ok
   access_state: ok
@@ -74,16 +74,16 @@
   layer: pedestrian
   hubs:
   - montparnasse_bienvenue
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_gare_de_l_est
-  title: 'OSM : intérieurs du pôle Gare de l''Est (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  title: 'OSM: interiors of the hub Gare de l''Est (indoor, level, corridors, staircases, lifts, platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T11:52:39.978497+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 2d2ed8af7c02f58e1cfd40d9e9a99e1bf21e8182bfd5e481ac7398b233eb771d
   access: ok
   access_state: ok
@@ -93,16 +93,16 @@
   layer: pedestrian
   hubs:
   - gare_de_l_est
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_la_defense
-  title: 'OSM : intérieurs du pôle La Défense (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  title: 'OSM: interiors of the hub La Défense (indoor, level, corridors, staircases, lifts, platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T11:55:04.148078+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 5e7d8710bc5567bfcb39a3d8886318811911dabfe553cdd651bc87021760ed13
   access: ok
   access_state: ok
@@ -112,16 +112,16 @@
   layer: pedestrian
   hubs:
   - la_defense
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_nation
-  title: 'OSM : intérieurs du pôle Nation (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  title: 'OSM: interiors of the hub Nation (indoor, level, corridors, staircases, lifts, platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T11:56:02.366381+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 74b6a1237ae4f6706e6ba3c514b6d759642a3779b59242de1802f63859abac7e
   access: ok
   access_state: ok
@@ -131,16 +131,16 @@
   layer: pedestrian
   hubs:
   - nation
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_republique
-  title: 'OSM : intérieurs du pôle République (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  title: 'OSM: interiors of the hub République (indoor, level, corridors, staircases, lifts, platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T12:09:48.855721+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 2aa4f68aad1213bbd0eeb9175cfc73792169a6b2b027e5a2ab964374097b290f
   access: ok
   access_state: ok
@@ -150,16 +150,16 @@
   layer: pedestrian
   hubs:
   - republique
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_charles_de_gaulle_etoile
-  title: 'OSM : intérieurs du pôle Charles de Gaulle - Étoile (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  title: 'OSM: interiors of the hub Charles de Gaulle - Étoile (indoor, level, corridors, staircases, lifts, platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T11:58:51.135064+00:00'
+  republishable: 'yes'
+  date: null
   sha256: df49badffa3d5f726428af82e841426d290b6123f687303cddfcdc8217da68e7
   access: ok
   access_state: ok
@@ -169,16 +169,16 @@
   layer: pedestrian
   hubs:
   - charles_de_gaulle_etoile
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_saint_michel_notre_dame
-  title: 'OSM : intérieurs du pôle Saint-Michel - Notre-Dame (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  title: 'OSM: interiors of the hub Saint-Michel - Notre-Dame (indoor, level, corridors, staircases, lifts, platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T11:59:51.113433+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 3ccddbbc2fb8e794d8422daba80cda6dc84d3c14b1a7d41e2d1bcd25f3c8ac2d
   access: ok
   access_state: ok
@@ -188,17 +188,17 @@
   layer: pedestrian
   hubs:
   - saint_michel_notre_dame
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_bibliotheque_francois_mitterrand
-  title: 'OSM : intérieurs du pôle Bibliothèque François-Mitterrand (indoor, level, couloirs, escaliers, ascenseurs, quais,
-    accès)'
+  title: 'OSM: interiors of the hub Bibliothèque François-Mitterrand (indoor, level, corridors, staircases, lifts, platforms,
+    entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T12:02:38.890227+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 0e3abac242aee16e970ca149fc6e6d0bda52ce77be6d7d7e671d1d07a8765cf4
   access: ok
   access_state: ok
@@ -208,16 +208,16 @@
   layer: pedestrian
   hubs:
   - bibliotheque_francois_mitterrand
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_invalides
-  title: 'OSM : intérieurs du pôle Invalides (indoor, level, couloirs, escaliers, ascenseurs, quais, accès)'
+  title: 'OSM: interiors of the hub Invalides (indoor, level, corridors, staircases, lifts, platforms, entrances)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T12:03:44.745016+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 05f12b8cfc410549a853f95f46ad821d573fa787d6c19bc9a1105716ab339ccf
   access: ok
   access_state: ok
@@ -227,17 +227,17 @@
   layer: pedestrian
   hubs:
   - invalides
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par pôle, cache), lu sans modification. Géométrie des salles,
-    couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level OSM et
-    des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per hub, cache), read without modification. Geometry of
+    halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from the OSM levels
+    and the model platforms (never measured).
 - id: osm_poles_lot_28
-  title: 'OSM : intérieurs des stations du lot lot_28 (Aimé Césaire, Basilique de Saint-Denis, Front Populaire, Mairie d''Aubervilliers,
-    Porte de la Chapelle, Saint-Denis - Porte de Paris, Stade de France - Saint-Denis)'
+  title: 'OSM: interiors of the stations of batch lot_28 (Aimé Césaire, Basilique de Saint-Denis, Front Populaire, Mairie
+    d''Aubervilliers, Porte de la Chapelle, Saint-Denis - Porte de Paris, Stade de France - Saint-Denis)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:30:31.964477+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 781a6f0fe0f9ac5d3cbea4f8ee1543a7763640c0c34d7ffda5ac6c548e573f07
   access: ok
   access_state: ok
@@ -253,17 +253,17 @@
   - porte_de_la_chapelle
   - saint_denis_porte_de_paris
   - stade_de_france_saint_denis
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_06
-  title: 'OSM : intérieurs des stations du lot lot_06 (Alésia, Cité Universitaire, Denfert-Rochereau, Gaîté, Mouton-Duvernet,
+  title: 'OSM: interiors of the stations of batch lot_06 (Alésia, Cité Universitaire, Denfert-Rochereau, Gaîté, Mouton-Duvernet,
     Plaisance, Porte d''Orléans, Porte de Vanves)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:43:34.083210+00:00'
+  republishable: 'yes'
+  date: null
   sha256: e89f6e89404a00aefe15445b8150c5d05dd4ec422718a900c4c6deb485d2700d
   access: ok
   access_state: ok
@@ -280,16 +280,16 @@
   - plaisance
   - porte_d_orleans
   - porte_de_vanves
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_03
-  title: 'OSM : intérieurs des stations du lot lot_03 (Antony, Convention, Corentin Celton)'
+  title: 'OSM: interiors of the stations of batch lot_03 (Antony, Convention, Corentin Celton)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:38:33.494785+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 4bdb314473fa54803f7ea258a614af50c1fe10b45e0610bf4ae914532e0f4e9c
   access: ok
   access_state: ok
@@ -301,17 +301,17 @@
   - antony
   - convention
   - corentin_celton
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_25
-  title: 'OSM : intérieurs des stations du lot lot_25 (Arts et Métiers, Chemin Vert, Filles du Calvaire, Hôtel de Ville, Jacques
-    Bonsergent, Rambuteau, Réaumur - Sébastopol, Saint-Sébastien - Froissart, Strasbourg - Saint-Denis)'
+  title: 'OSM: interiors of the stations of batch lot_25 (Arts et Métiers, Chemin Vert, Filles du Calvaire, Hôtel de Ville,
+    Jacques Bonsergent, Rambuteau, Réaumur - Sébastopol, Saint-Sébastien - Froissart, Strasbourg - Saint-Denis)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:23:51.676410+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 05b76b46731815d61ef20f06826a63cb09ccf08d64ad9449ae962ec7752fb780
   access: ok
   access_state: ok
@@ -329,17 +329,17 @@
   - reaumur_sebastopol
   - saint_sebastien_froissart
   - strasbourg_saint_denis
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_13
-  title: 'OSM : intérieurs des stations du lot lot_13 (Assemblée Nationale, Chaussée d''Antin - La Fayette, Concorde, Madeleine,
+  title: 'OSM: interiors of the stations of batch lot_13 (Assemblée Nationale, Chaussée d''Antin - La Fayette, Concorde, Madeleine,
     Musée d''Orsay, Palais Royal - Musée du Louvre)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:00:50.456124+00:00'
+  republishable: 'yes'
+  date: null
   sha256: f675f20126ad0eef81353a009da4a90707ba5cde7f21f5709215751f0b62d38a
   access: ok
   access_state: ok
@@ -354,17 +354,17 @@
   - madeleine
   - musee_d_orsay
   - palais_royal_musee_du_louvre
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_30
-  title: 'OSM : intérieurs des stations du lot lot_30 (Aubervilliers - Pantin - Quatre Chemins, Église de Pantin, Fort d''Aubervilliers,
-    Hoche, La Courneuve - 8 mai 1945, Ourcq, Pantin, Porte de la Villette, Porte de Pantin)'
+  title: 'OSM: interiors of the stations of batch lot_30 (Aubervilliers - Pantin - Quatre Chemins, Église de Pantin, Fort
+    d''Aubervilliers, Hoche, La Courneuve - 8 mai 1945, Ourcq, Pantin, Porte de la Villette, Porte de Pantin)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:34:07.849953+00:00'
+  republishable: 'yes'
+  date: null
   sha256: bfe592cc07841b1423dfc945c3c7bd8cf9b571bdc63fa824b4d9f92ad2c95c48
   access: ok
   access_state: ok
@@ -382,17 +382,17 @@
   - pantin
   - porte_de_la_villette
   - porte_de_pantin
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_32
-  title: 'OSM : intérieurs des stations du lot lot_32 (Aulnay-sous-Bois, Bondy, Le Blanc-Mesnil, Sevran - Beaudottes, Sevran
+  title: 'OSM: interiors of the stations of batch lot_32 (Aulnay-sous-Bois, Bondy, Le Blanc-Mesnil, Sevran - Beaudottes, Sevran
     Livry)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:39:51.931024+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 8a3b44f199c1d9c405ce7a54e1299b1f0912e813900e96d5a6557669164d7bfe
   access: ok
   access_state: ok
@@ -406,18 +406,18 @@
   - le_blanc_mesnil
   - sevran_beaudottes
   - sevran_livry
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_09
-  title: 'OSM : intérieurs des stations du lot lot_09 (Avenue Foch - Porte Dauphine, Avenue Henri Martin, Esplanade de La
-    Défense, Houilles Carrières-sur-Seine, Boulainvilliers - La Muette, Nanterre La Folie, Nanterre - Université, Pont de
-    Neuilly)'
+  title: 'OSM: interiors of the stations of batch lot_09 (Avenue Foch - Porte Dauphine, Avenue Henri Martin, Esplanade de
+    La Défense, Houilles Carrières-sur-Seine, Boulainvilliers - La Muette, Nanterre La Folie, Nanterre - Université, Pont
+    de Neuilly)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:51:36.008666+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 6621b7952999e2dfde7b0a492a113bde0f2b631f87469f53370b63694669e0cc
   access: ok
   access_state: ok
@@ -434,16 +434,16 @@
   - nanterre_la_folie
   - nanterre_universite
   - pont_de_neuilly
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_05
-  title: 'OSM : intérieurs des stations du lot lot_05 (Barbara, Chemin d''Antony, Mairie de Montrouge)'
+  title: 'OSM: interiors of the stations of batch lot_05 (Barbara, Chemin d''Antony, Mairie de Montrouge)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:41:46.950325+00:00'
+  republishable: 'yes'
+  date: null
   sha256: cce353fde56f98d28087596d969711521b7a67327646a7de8f84c3adedd7dbbb
   access: ok
   access_state: ok
@@ -455,17 +455,17 @@
   - barbara
   - chemin_d_antony
   - mairie_de_montrouge
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_27
-  title: 'OSM : intérieurs des stations du lot lot_27 (Barbès - Rochechouart, Château Landon, Crimée, Laumière, Louis Blanc,
+  title: 'OSM: interiors of the stations of batch lot_27 (Barbès - Rochechouart, Château Landon, Crimée, Laumière, Louis Blanc,
     Marcadet - Poissonniers, Marx Dormoy, Riquet, Stalingrad)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:29:04.834635+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 08d9a0a67868884b72ea7515ac9d5012c9fbd30a176bdbc6c49d18623b0a1c65
   access: ok
   access_state: ok
@@ -483,16 +483,16 @@
   - marx_dormoy
   - riquet
   - stalingrad
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_19
-  title: 'OSM : intérieurs des stations du lot lot_19 (Bastille, Gare d''Austerlitz - Paris Austerlitz RER, Jussieu, Saint-Marcel)'
+  title: 'OSM: interiors of the stations of batch lot_19 (Bastille, Gare d''Austerlitz - Paris Austerlitz RER, Jussieu, Saint-Marcel)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:14:14.759359+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 65de89afa93aa103a58ffca4d8a77049f911cb56286b5f86e27afa7770a083ee
   access: ok
   access_state: ok
@@ -505,16 +505,17 @@
   - gare_d_austerlitz
   - jussieu
   - saint_marcel
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_26
-  title: 'OSM : intérieurs des stations du lot lot_26 (Belleville, Goncourt, Parmentier, Rue Saint-Maur, Saint-Ambroise, Voltaire)'
+  title: 'OSM: interiors of the stations of batch lot_26 (Belleville, Goncourt, Parmentier, Rue Saint-Maur, Saint-Ambroise,
+    Voltaire)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:25:45.700497+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 59c12ef20834b983c188130dfe3b997eaf5f0c0ba68a212bae8d727b65f989a6
   access: ok
   access_state: ok
@@ -529,16 +530,16 @@
   - rue_saint_maur
   - saint_ambroise
   - voltaire
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_22
-  title: 'OSM : intérieurs des stations du lot lot_22 (Bérault, Porte de Montreuil, Saint-Mandé)'
+  title: 'OSM: interiors of the stations of batch lot_22 (Bérault, Porte de Montreuil, Saint-Mandé)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:18:54.639768+00:00'
+  republishable: 'yes'
+  date: null
   sha256: feb5a61fa50a1e92c69dec25cd68212f060e683d2edcee03ee8e892c89f3d663
   access: ok
   access_state: ok
@@ -550,16 +551,16 @@
   - berault
   - porte_de_montreuil
   - saint_mande
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_20
-  title: 'OSM : intérieurs des stations du lot lot_20 (Bercy, Charonne, Daumesnil, Dugommier, Faidherbe — Chaligny, Ledru-Rollin)'
+  title: 'OSM: interiors of the stations of batch lot_20 (Bercy, Charonne, Daumesnil, Dugommier, Faidherbe — Chaligny, Ledru-Rollin)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:16:01.052155+00:00'
+  republishable: 'yes'
+  date: null
   sha256: f2a2b664dcf39acbce965bc13329607625f62bde0077acb4ed0db4e9ae6568ba
   access: ok
   access_state: ok
@@ -574,17 +575,17 @@
   - dugommier
   - faidherbe_chaligny
   - ledru_rollin
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_01
-  title: 'OSM : intérieurs des stations du lot lot_01 (Billancourt, Boulogne - Pont de Saint-Cloud, Meudon Val Fleury, Pont
-    de Sèvres, Porte d''Auteuil, Viroflay Rive Gauche)'
+  title: 'OSM: interiors of the stations of batch lot_01 (Billancourt, Boulogne - Pont de Saint-Cloud, Meudon Val Fleury,
+    Pont de Sèvres, Porte d''Auteuil, Viroflay Rive Gauche)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:35:33.565081+00:00'
+  republishable: 'yes'
+  date: null
   sha256: c051035bad62f0ae09b01e781ddd9b1bd52c64c64de9ed25135a15db64ded0b3
   access: ok
   access_state: ok
@@ -599,16 +600,17 @@
   - pont_de_sevres
   - porte_d_auteuil
   - viroflay_rive_gauche
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_04
-  title: 'OSM : intérieurs des stations du lot lot_04 (Bir-Hakeim - Champ de Mars - Tour Eiffel, Commerce, Félix Faure, Vaugirard)'
+  title: 'OSM: interiors of the stations of batch lot_04 (Bir-Hakeim - Champ de Mars - Tour Eiffel, Commerce, Félix Faure,
+    Vaugirard)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:40:10.265951+00:00'
+  republishable: 'yes'
+  date: null
   sha256: d59b863f561b82b96dd27c50f68f051afc0e9b04855be0fca72ea9f1220eb8d7
   access: ok
   access_state: ok
@@ -621,17 +623,17 @@
   - commerce
   - felix_faure
   - vaugirard
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_31
-  title: 'OSM : intérieurs des stations du lot lot_31 (Bobigny - Pablo Picasso, Bobigny - Pantin - Raymond Queneau, Croix
+  title: 'OSM: interiors of the stations of batch lot_31 (Bobigny - Pablo Picasso, Bobigny - Pantin - Raymond Queneau, Croix
     de Chavaux, Gallieni, Le Bourget, Mairie des Lilas, Montreuil - Hôpital, Noisy-le-Sec, Romainville - Carnot, Serge Gainsbourg)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:35:45.583370+00:00'
+  republishable: 'yes'
+  date: null
   sha256: e3056675449a1e8551e260359da1852e2b61959f93798391b4cbfdfddf77602d
   access: ok
   access_state: ok
@@ -650,17 +652,17 @@
   - noisy_le_sec
   - romainville_carnot
   - serge_gainsbourg
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_24
-  title: 'OSM : intérieurs des stations du lot lot_24 (Boissy-Saint-Léger, Le Parc de Saint-Maur, Saint-Maur – Champigny,
+  title: 'OSM: interiors of the stations of batch lot_24 (Boissy-Saint-Léger, Le Parc de Saint-Maur, Saint-Maur – Champigny,
     Val de Fontenay - Val-de-Fontenay (RER A))'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:22:04.735576+00:00'
+  republishable: 'yes'
+  date: null
   sha256: a3a3dbc808285090af30eccebc059b106e7f43412143e764b78cf72d1f025399
   access: ok
   access_state: ok
@@ -673,17 +675,17 @@
   - le_parc_de_saint_maur
   - saint_maur_champigny
   - val_de_fontenay_rer_a
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_14
-  title: 'OSM : intérieurs des stations du lot lot_14 (Bonne Nouvelle, Bourse, Étienne Marcel, Grands Boulevards, Poissonnière,
+  title: 'OSM: interiors of the stations of batch lot_14 (Bonne Nouvelle, Bourse, Étienne Marcel, Grands Boulevards, Poissonnière,
     Pont Neuf, Richelieu - Drouot, Saint-Georges, Sentier)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:02:41.320882+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 281e2cb01dd294a25cb470fb02e55d6a3eb60906561c350bef4e7fe3dca2b7d5
   access: ok
   access_state: ok
@@ -701,17 +703,17 @@
   - richelieu_drouot
   - saint_georges
   - sentier
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_16
-  title: 'OSM : intérieurs des stations du lot lot_16 (Brochant, Carrefour Pleyel, Garibaldi, Guy Môquet, Jules Joffrin, Mairie
-    de Saint-Ouen, Porte de Clignancourt, Porte de Saint-Ouen, Saint-Ouen, Simplon)'
+  title: 'OSM: interiors of the stations of batch lot_16 (Brochant, Carrefour Pleyel, Garibaldi, Guy Môquet, Jules Joffrin,
+    Mairie de Saint-Ouen, Porte de Clignancourt, Porte de Saint-Ouen, Saint-Ouen, Simplon)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:07:48.186688+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 533d20789000db15d6f3bb15ddb4bce64aa8cec60b47b0d5b9852fa9012ee7a7
   access: ok
   access_state: ok
@@ -730,17 +732,17 @@
   - porte_de_saint_ouen
   - saint_ouen
   - simplon
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_11
-  title: 'OSM : intérieurs des stations du lot lot_11 (Champs-Élysées - Clemenceau, Franklin D. Roosevelt, Kléber, Miromesnil,
+  title: 'OSM: interiors of the stations of batch lot_11 (Champs-Élysées - Clemenceau, Franklin D. Roosevelt, Kléber, Miromesnil,
     Pont de l''Alma)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:56:00.738976+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 1148479c16680d7eae69007733062ee73d896faf9cf5dc5a37265eb924c4079f
   access: ok
   access_state: ok
@@ -754,17 +756,17 @@
   - kleber
   - miromesnil
   - pont_de_l_alma
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_21
-  title: 'OSM : intérieurs des stations du lot lot_21 (Charenton - Écoles, Choisy-le-Roi, École Vétérinaire de Maisons-Alfort,
+  title: 'OSM: interiors of the stations of batch lot_21 (Charenton - Écoles, Choisy-le-Roi, École Vétérinaire de Maisons-Alfort,
     Liberté, Maisons-Alfort — Stade, Orly Ville, Villeneuve-le-Roi)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:17:29.714173+00:00'
+  republishable: 'yes'
+  date: null
   sha256: c330c4a0bf1deea30eb5d7cf028e2d0257a58e9c01be636d4a3618e6919156db
   access: ok
   access_state: ok
@@ -780,17 +782,17 @@
   - maisons_alfort_stade
   - orly_ville
   - villeneuve_le_roi
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_23
-  title: 'OSM : intérieurs des stations du lot lot_23 (Château de Vincennes, Fontenay-sous-Bois, Maisons-Alfort — Les Juilliottes,
+  title: 'OSM: interiors of the stations of batch lot_23 (Château de Vincennes, Fontenay-sous-Bois, Maisons-Alfort — Les Juilliottes,
     Nogent-sur-Marne)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:20:22.385327+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 25c4b0dd7b7291903929de850fd66ddb02bba576267e29e1c923b6829c807b72
   access: ok
   access_state: ok
@@ -803,16 +805,16 @@
   - fontenay_sous_bois
   - maisons_alfort_les_juilliottes
   - nogent_sur_marne
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_33
-  title: 'OSM : intérieurs des stations du lot lot_33 (Château Rouge, Pigalle, Place de Clichy, Pont Cardinet)'
+  title: 'OSM: interiors of the stations of batch lot_33 (Château Rouge, Pigalle, Place de Clichy, Pont Cardinet)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:41:39.313313+00:00'
+  republishable: 'yes'
+  date: null
   sha256: fda8e49da5882ffa8e78c87c93d237099c9c23058d096366bcf88f4d4ec0dd5e
   access: ok
   access_state: ok
@@ -825,16 +827,16 @@
   - pigalle
   - place_de_clichy
   - pont_cardinet
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_08
-  title: 'OSM : intérieurs des stations du lot lot_08 (Cité, Luxembourg, Vavin)'
+  title: 'OSM: interiors of the stations of batch lot_08 (Cité, Luxembourg, Vavin)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:48:36.360166+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 302150a9f4c7d7b5ffbaf012c330a20c482abdd81eee7c27946da9e54ddb9df0
   access: ok
   access_state: ok
@@ -846,17 +848,17 @@
   - cite
   - luxembourg
   - vavin
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_18
-  title: 'OSM : intérieurs des stations du lot lot_18 (Cour Saint-Émilion, Maison Blanche, Place d''Italie, Porte d''Ivry,
+  title: 'OSM: interiors of the stations of batch lot_18 (Cour Saint-Émilion, Maison Blanche, Place d''Italie, Porte d''Ivry,
     Porte de Choisy, Tolbiac)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:12:40.013888+00:00'
+  republishable: 'yes'
+  date: null
   sha256: c37af9cd5494a899311e458e2482b38542e331d6f8ef5aef2480f86bd2b26c48
   access: ok
   access_state: ok
@@ -871,16 +873,16 @@
   - porte_d_ivry
   - porte_de_choisy
   - tolbiac
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_07
-  title: 'OSM : intérieurs des stations du lot lot_07 (Duroc, Pasteur, Volontaires)'
+  title: 'OSM: interiors of the stations of batch lot_07 (Duroc, Pasteur, Volontaires)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:45:27.135601+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 153c46b379aebd24d2be478f06c5d53cdbe914895ff9d330eb4add53b70818f4
   access: ok
   access_state: ok
@@ -892,17 +894,17 @@
   - duroc
   - pasteur
   - volontaires
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_12
-  title: 'OSM : intérieurs des stations du lot lot_12 (Épinay-sur-Seine, Gabriel Péri, Mairie de Clichy, Pereire - Pereire
+  title: 'OSM: interiors of the stations of batch lot_12 (Épinay-sur-Seine, Gabriel Péri, Mairie de Clichy, Pereire - Pereire
     - Levallois, Porte de Champerret, Porte de Clichy, Villiers)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:57:39.103009+00:00'
+  republishable: 'yes'
+  date: null
   sha256: fdac89c0093eae9028c9c96fd60dd7d9c3da34683f90ab558fb077416e33ad6b
   access: ok
   access_state: ok
@@ -918,16 +920,16 @@
   - porte_de_champerret
   - porte_de_clichy
   - villiers
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_29
-  title: 'OSM : intérieurs des stations du lot lot_29 (Gambetta, Porte de Bagnolet)'
+  title: 'OSM: interiors of the stations of batch lot_29 (Gambetta, Porte de Bagnolet)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:32:20.836524+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 60ae3028bf23b65be7721bf7fdf8bd9bf137534ad3eb9a47f2df63ff331e278e
   access: ok
   access_state: ok
@@ -938,18 +940,18 @@
   hubs:
   - gambetta
   - porte_de_bagnolet
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_17
-  title: 'OSM : intérieurs des stations du lot lot_17 (Hôpital Bicêtre, Ivry-sur-Seine, Le Kremlin-Bicêtre, Mairie d''Ivry,
+  title: 'OSM: interiors of the stations of batch lot_17 (Hôpital Bicêtre, Ivry-sur-Seine, Le Kremlin-Bicêtre, Mairie d''Ivry,
     Pierre et Marie Curie, Pont de Rungis Aéroport d''Orly - Thiais - Orly, Villejuif - Léo Lagrange, Villejuif - Louis Aragon,
     Villejuif - Paul Vaillant-Couturier)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T22:11:01.290586+00:00'
+  republishable: 'yes'
+  date: null
   sha256: a0007e70ac2d8de71c659ff220c5fb0db7e8eb5df48757f9a787a7a61d18e196
   access: ok
   access_state: ok
@@ -967,16 +969,16 @@
   - villejuif_leo_lagrange
   - villejuif_louis_aragon
   - villejuif_paul_vaillant_couturier
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_02
-  title: 'OSM : intérieurs des stations du lot lot_02 (Javel - Javel - André Citroën)'
+  title: 'OSM: interiors of the stations of batch lot_02 (Javel - Javel - André Citroën)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:37:04.825467+00:00'
+  republishable: 'yes'
+  date: null
   sha256: de26166f9460286aeeb89f019e591b921c9fd68622f66cc7a3176f7a0cb2ac7d
   access: ok
   access_state: ok
@@ -986,17 +988,17 @@
   layer: pedestrian
   hubs:
   - javel
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).
 - id: osm_poles_lot_10
-  title: 'OSM : intérieurs des stations du lot lot_10 (Louise Michel, Pont de Levallois - Bécon, Neuilly - Porte Maillot -
-    Porte Maillot, Trocadéro)'
+  title: 'OSM: interiors of the stations of batch lot_10 (Louise Michel, Pont de Levallois - Bécon, Neuilly - Porte Maillot
+    - Porte Maillot, Trocadéro)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:52:58.063933+00:00'
+  republishable: 'yes'
+  date: null
   sha256: 89cdaa2959648cd7f750f1e7b6f61a8bcd34c03e15d03e203372d1e29e418632
   access: ok
   access_state: ok
@@ -1009,6 +1011,6 @@
   - pont_de_levallois_becon
   - porte_maillot
   - trocadero
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
+  note: Raw file extracted by pipeline.adapters.osm_hubs (one query per batch of stations, cache), read without modification.
+    Geometry of halls, corridors, staircases and lifts exported by pipeline.export.hub_interiors; elevations inferred from
+    the OSM levels and the model platforms (never measured).

@@ -135,7 +135,7 @@ def test_assumed_gallery_short_and_stated_as_such():
     z = shapely.get_coordinates(g["geometry"], include_z=True)[:, 2]
     assert np.allclose(z, 40.0)
     assert g["width"] == G("carrieres_calcaire_galerie_largeur") and g["height"] == G("carrieres_calcaire_galerie_hauteur")
-    assert "1,5 km" in g["doc_text"] and "not known" in g["doc_text"]
+    assert "1.5 km" in g["doc_text"] and "not known" in g["doc_text"]
     assert shapely.length(g["geometry"]) == pytest.approx(400.0)              # not lengthened towards 1 500 m
     zg = [r for r in zrows if r[0] == g["id"]]
     assert {r[3] for r in zg} == {"cited"} and min(r[4] for r in zg) >= 2.0

@@ -682,7 +682,7 @@ def build_candidate(c, facts):
     note = (f"{c['note']} Computation: {computation}. Sigma {sigma:.2f} m: {c['rationale_sigma']}"
             f"{' + 0,5 (projected state)' if state == 'projected' else ''}{'; reading sigma carried over' if sl else ''}."
             f" Original facts: {', '.join(refs)}"
-            f"{' ; recoupement : ' + ', '.join(c['cross_check']) if c['cross_check'] else ''}.")
+            f"{'; cross-check: ' + ', '.join(c['cross_check']) if c['cross_check'] else ''}.")
     line.update({"resolution": res, "sigma": round(sigma, 3), "evidence": evidence, "quote": _quote(fs),
                   "source_id": ";".join(sources), "source_url": next((f.get("source_url") for f in fs if f.get("source_url")), None),
                   "state": state, "note": note, "page": _pages(fs), "file": fs[0].get("file"),

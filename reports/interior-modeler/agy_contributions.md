@@ -12,7 +12,7 @@ catacombes, `data/canonical/` (sauf régénération par `canonical`).
   - Vérifié contre une copie d'avant.
   - Seule différence d'altitude : 4 lignes de Porte de Clichy (couloir M13_M14 devenu M14_M13), présentes avant tout changement de ma part. Elles viennent du canonique relu (déjà signalé dans `apres_reglage_d030.md`). Deux exécutions de suite donnent le même résultat.
 - **40 objets annotés** dans 9 pôles portent la provenance de chaque apport dans `doc_text` : source, page, citation de 12 mots au plus, et la mention « lu par Antigravity, vérifié » ou « accepté par échantillon ».
-  - Les suivis de `poles.json` (annotations, salles, correspondances, contrôles) portent la même provenance dans une clé `contributions` : 60 entrées.
+  - Les suivis de `hubs.json` (annotations, salles, correspondances, contrôles) portent la même provenance dans une clé `contributions` : 60 entrées.
 - **35 contrôles écrits** dans 19 pôles : 18 dénivelées ou profondeurs, 11 ordres, 6 niveaux nommés.
   - **7 désaccords de plus de 1 m** parmi ces contrôles, plus 1 dans un contrôle d'annotation (escalier de 25 m à La Défense) et une incohérence de niveaux (section 4).
   - Rien n'est corrigé.
@@ -27,7 +27,7 @@ catacombes, `data/canonical/` (sauf régénération par `canonical`).
   - Les 9 faits retirés par le Vérificateur (0182, 0183, 0241, 0242, 0244, 0247, 0338, 0342, 0557) ne peuvent donc pas être cités.
   - Le test `test_refused_loading_a_fact_removed` le vérifie.
 - **Provenance** (`provenance_contributions`, `mention_contributions`, `short_quote`) : ajoutée automatiquement à la fiche de tout objet dont l'entrée cite un apport (annotations, salles, correspondances).
-- **Table nouvelle `data/interim/hubs/written_checks.yaml`** (`written_check`, clé `written_checks` de `poles.json`, section du rapport `reports/hub_interiors.md`). Trois types :
+- **Table nouvelle `data/interim/hubs/written_checks.yaml`** (`written_check`, clé `written_checks` de `hubs.json`, section du rapport `reports/hub_interiors.md`). Trois types :
   - `dz` : valeur, borne (`dz_min`, `dz_max`) ou plage ;
   - `order` ;
   - `floor_level` : numérotation, admise seulement dans un groupe où l'étage 0 est écrit comme la rue.

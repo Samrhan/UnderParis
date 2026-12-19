@@ -199,7 +199,7 @@ Remarques, sans effet sur le verdict :
 - Défaut inchangé au bit près : `z_rail.parquet` et `cross_validation.json` d'un calcul sans validation identiques
   avant et après le changement de code (SHA-256 `5ba4273e…f600a`) ; la validation croisée complète du réglage
   actuel redonne la référence au chiffre près.
-- Tests : `tests/test_altitudes_poids.py`, 10 tests, écrits avant le code et lancés en échec (facteur a priori : 4 sur
+- Tests : `tests/test_altitudes_weights.py`, 10 tests, écrits avant le code et lancés en échec (facteur a priori : 4 sur
   5 en échec, le cinquième vérifie seulement l'absence de nouvelle clé par défaut et passait déjà ; multiplicité :
   5 sur 5 en échec). Aucun test existant modifié. Suite complète : 109 tests passent.
 

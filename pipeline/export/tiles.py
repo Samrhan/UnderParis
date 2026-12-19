@@ -1,6 +1,6 @@
 """Export of the canonical model to the map: static files in viewer/public/data/.
 
-    uv run python -m pipeline.export.tiles [--republiable-seulement] [--step-terrain 100]
+    uv run python -m pipeline.export.tiles [--republishable-only] [--step-terrain 100]
 
 No tile server: the browser loads directly
   manifeste.json            volumes per layer, lines and colours, sources, footprint, terrain (meta)
@@ -610,7 +610,7 @@ def _write(display_name: str, obj) -> int:
 
 
 def _hub_map(p: dict) -> dict:
-    """Lightweight entry of a hub for the map: selector, info card, framing, filter of `poles:<pôle>:` features."""
+    """Lightweight entry of a hub for the map: selector, info card, framing, filter of `poles:<hub>:` features."""
     q = p.get("quality_detail") or {}
     # name without a repeated segment (« Javel - Javel - André Citroën » -> « Javel - André Citroën »)
     seen, parts = set(), []

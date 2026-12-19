@@ -60,7 +60,7 @@ def test_footprint_matching_without_ambiguity():
     assert got == {"osm:node:1": 1, "osm:node:2": 2, "osm:node:4": 5}
     rules = dict(zip(m.id, m.rule))
     assert rules["osm:node:1"] == A.RULE_IN and rules["osm:node:2"] == A.RULE_ONLY
-    assert n["ambigus_plusieurs_emprises"] == 1 and n["emprise_deja_prise"] == 1
+    assert n["ambiguous_several_footprints"] == 1 and n["footprint_already_taken"] == 1
 
 
 def test_confirmation_name_and_direction():

@@ -1043,19 +1043,19 @@ def system(nd, seg, zn, stl, idx, cross, water, anc, no=None, s_curvature=None, 
     of_head = dijkstra(g, directed=False, indices=heads, min_only=True, limit=250.0) if len(heads) else np.full(n, np.inf)
     couv = np.minimum(couv, np.maximum(0.0, (of_head - 10.0) * 0.025))
     k = np.where(cl == "underground")[0]
-    S_.max_z(k, ground_top[k] - couv[k], "sous_le_sol")
+    S_.max_z(k, ground_top[k] - couv[k], "below_ground")
     k = np.where(cl == "trench")[0]
-    S_.max_z(k, ground_top[k] + 0.5, "tranchee_sous_le_sol")
+    S_.max_z(k, ground_top[k] + 0.5, "trench_below_ground")
     k = np.where(cl == "elevated")[0]
-    S_.min_z(k, ground_bottom[k], "aerien_au_dessus_du_sol")
+    S_.min_z(k, ground_bottom[k], "elevated_above_ground")
     k = np.where(gate & (cl != "elevated"))[0]               # carried track: above ground, unknown height
     if len(k):
-        S_.min_z(k, ground_bottom[k], "porte_au_dessus_du_sol")
+        S_.min_z(k, ground_bottom[k], "carried_above_ground")
     if len(water):
-        S_.max_z(water.k.values, water.ceiling.values, "sous_l_eau")
+        S_.max_z(water.k.values, water.ceiling.values, "under_water")
     be = bounds_stairs(stl, idx, cl)
     if len(be):
-        S_.max_z(be.k0.values, be.zmax.values, "escaliers_borne")
+        S_.max_z(be.k0.values, be.zmax.values, "stairs_bound")
     if no is not None and "lifted_above" in cross:
         # lifted `layer` order (--lift-orders): it comes back if the removed station was the only one cited on one side
         from pipeline.inference.crossing_orders import restore
@@ -1200,7 +1200,7 @@ def text_orders_non_held(non_held):
 
 
 def options(argv):
-    """Command line: --no-validation, --curvature X, --output DOSSIER, --anchors DOSSIER, --apriori F,
+    """Command line: --no-validation, --curvature X, --output FOLDER, --anchors FOLDER, --apriori F,
     --multiplicity, --trial-deviations, --lift-orders, --trial-orders, --suspend-orders."""
     o = {"validation": "--no-validation" not in argv, "s_curvature": None, "exit": None, "anchors": None}
     if "--apriori" in argv:        # factor on the prior standard deviations (D-024); missing = current setting
@@ -1285,7 +1285,7 @@ def verdicts_contributions():
     """Verifier verdicts on the facts from the user's contributions (reports/verification/apports_*.json), by
     fact identifier: an offset from a trial folder carries the identifier of the fact it comes from."""
     v = {}
-    for f in sorted((ROOT / "reports/verification").glob("contributions_*.json")):
+    for f in sorted((ROOT / "reports/verification").glob("apports_*.json")):
         for r in json.loads(f.read_text()):
             if isinstance(r, dict) and "id" in r:
                 v[r["id"]] = r
@@ -1522,7 +1522,7 @@ def run(validation=True, s_curvature=None, exit=None, anchors=None, f_apriori=No
         "# Fit of the rail altitudes\n\nProduced by `uv run python -m pipeline.inference.altitudes`.\n\n"
         f"- Nodes: {n}; segments: {len(seg)}; anchors: {len(anc)}.\n"
         f"- Crossings in plan: {len(cross)}; vertical order by {cross.order_source.value_counts().to_dict()}.\n"
-        f"- Vertical orders removed as untenable: {len(withdrawals)} (reports/croisements_retires.csv; a written order "
+        f"- Vertical orders removed as untenable: {len(withdrawals)} (reports/crossings_removed.csv; a written order "
         f"is never removed).\n"
         + text_orders_non_held(info.get("written_orders_non_held", [])) +
         f"- Tunnel nodes under water: {len(water)} ({water.cours.value_counts().to_dict() if len(water) else {}}).\n"
@@ -1530,10 +1530,10 @@ def run(validation=True, s_curvature=None, exit=None, anchors=None, f_apriori=No
         f"- Methods (share of nodes): {out.method.value_counts(normalize=True).round(3).to_dict()}.\n"
         f"- Soft terms counted once per profile (parallel tracks of the same line, D-024): "
         f"{'yes' if multiplicity else 'no'}.\n"
-        f"- Curvature (S_COURBURE): {s_curvature:g}; carried tracks (layer >= 1 without bridge, heuristic method): "
+        f"- Curvature (S_CURVATURE): {s_curvature:g}; carried tracks (layer >= 1 without bridge, heuristic method): "
         f"{int(zn.gate.sum())} nodes.\n"
         f"- Stations whose published uncertainty is raised to the deviation between the model and the support: {n_c}.\n"
-        + (f"- Written offsets between two lines: {len(ec)} ({'essai explicite, sans verdict' if deviations_trial else 'verdict accord'}); "
+        + (f"- Written offsets between two lines: {len(ec)} ({'explicit trial, no verdict' if deviations_trial else 'verdict: agreement'}); "
            f"compliance (deviation in sigmas): {[(r_['id'], round(r_['deviation_in_sigma'], 2)) for r_ in report['deviations']]}.\n" if ec else "")
         + text_reduced_guards(guards_red)
         + (text_bounds(report.get("bounds", []), b_non) if bdf is not None else "")

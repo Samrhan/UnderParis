@@ -24,7 +24,7 @@ def f():
 def test_arrival_landings_at_platform_level(f):
     for fid in ("etoile_carnot_rer_proche:2", "etoile_carnot_rer_proche:3", "etoile_wagram_rer_oppose:3",
                 "etoile_friedland_rer_proche:3"):
-        r = f[f.id == f"poles:charles_de_gaulle_etoile:supp:couloir:doc:{fid}"]
+        r = f[f.id == f"poles:charles_de_gaulle_etoile:supp:corridor:doc:{fid}"]
         assert len(r) == 1, fid
         assert r.iloc[0].floor_level != -1.0, f"{fid}: landing at RER A platform level, not at the hall's level -1"
 
@@ -33,7 +33,7 @@ def test_documented_corridors_at_level_of_nodes_with_same_elevation(f):
     # a horizontal documented corridor carries the level of a non-assumed node of the hub located at its height (start or end)
     nds = pd.read_parquet(NODES)
     nds = nds[~nds.assumed.astype(bool) & nds.floor_level.notna()]
-    d = f[f.id.str.contains(":supp:couloir:doc:") & f.floor_level.notna()]
+    d = f[f.id.str.contains(":supp:corridor:doc:") & f.floor_level.notna()]
     seen = 0
     for r in d.itertuples():
         hub = r.id.split(":")[1]

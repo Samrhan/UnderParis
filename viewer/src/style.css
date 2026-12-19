@@ -1478,3 +1478,27 @@ body.panneau-replie .aide {
 .lecture.replie .lecture-traits {
   display: none !important;
 }
+
+/* source credits: fixed line in the bottom right corner, at most two lines, under the scale */
+#carte .maplibregl-ctrl-attrib {
+  max-width: min(380px, 45vw);
+  font-size: 10px;
+  line-height: 1.35;
+  background: rgba(20, 22, 28, 0.72);
+  color: #c9ccd3;
+}
+#carte .maplibregl-ctrl-attrib a { color: #e8d9a8; }
+
+/* language switch and contribute link, under the title of the panel */
+.langue { margin-top: 4px; }
+.bouton-langue {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.bouton-langue[aria-pressed='true'] { text-decoration: none; font-weight: 600; cursor: default; }
+.langue a { color: #e8d9a8; }

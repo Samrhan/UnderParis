@@ -1,17 +1,18 @@
 // Loading of the static files produced by `uv run python -m pipeline.export.tiles`.
 import type {FeatureCollection} from 'geojson';
+import {trn, trl} from './i18n';
 
 export const LAYERS = ['metro', 'rer', 'pedestrian', 'quarries', 'sewers', 'catacombs'] as const;
 export type LayerName = (typeof LAYERS)[number];
 export type RGB = [number, number, number];
 
 export const CAPTION_LAYER: Record<LayerName, string> = {
-  metro: 'Metro',
+  metro: trn('Metro'),
   rer: 'RER',
-  pedestrian: 'Espaces voyageurs',
-  quarries: 'Quarries',
-  sewers: 'Sewers',
-  catacombs: 'Catacombs (public route)'
+  pedestrian: trn('Passenger spaces'),
+  quarries: trn('Quarries'),
+  sewers: trn('Sewers'),
+  catacombs: trn('Catacombs (public route)')
 };
 export const COLOR_LAYER: Record<LayerName, RGB> = {
   metro: [150, 170, 195],
@@ -287,13 +288,13 @@ export async function load(): Promise<Data> {
     json<Station[]>('stations.json'),
     json<FeatureCollection>('water.geojson'),
     // poles.json is optional (announced by manifeste.poles): without it, only the pilot hub has its passenger spaces
-    (manifest.hubs?.length ? fetch(BASE + 'hubs.json') : Promise.reject(new Error('no large hubs')))
+    (manifest.hubs?.length ? fetch(BASE + 'hubs.json') : Promise.reject(new Error(trn('no large hubs'))))
       .then(r => (r.ok ? (r.json() as Promise<Hub[] | {hubs?: Hub[]}>) : []))
       .then(p => (Array.isArray(p) ? p : p.hubs ?? []))
       .catch(() => [] as Hub[]),
     manifest.terrain
       ? fetch(BASE + manifest.terrain.file).then(r => {
-          if (!r.ok) throw new Error(`Relief absent : data/${manifest.terrain!.file}`);
+          if (!r.ok) throw new Error(trl`Terrain missing: data/${manifest.terrain!.file}`);
           return r.arrayBuffer();
         })
       : Promise.resolve(null)
@@ -443,13 +444,19 @@ export function duplicateOfLargeHub(of: Data, s: Station): boolean {
 }
 
 /** Quality of a hub with no OSM interior, reconstructed from texts (D-026, supplement of 2026-12-14). */
-export const QUALITY_RECONSTRUCTED = "reconstructed";
+export const QUALITY_RECONSTRUCTED = trn("reconstructed");
+
+/** Label of a hub interior quality code (pipeline codes: complete, access_links_only, reconstructed, fragments). */
+export function qualityName(q: string): string {
+  return q === 'complete' ? trn('complete') : q === 'access_links_only' ? trn('entrances and links only')
+    : q === QUALITY_RECONSTRUCTED ? trn('reconstructed from texts, positions assumed') : q === 'fragments' ? trn('fragments') : q;
+}
 
 /** Short marker of a hub's interior, for the list and the search. */
 export function datumInterior(p: Hub | undefined): string {
   if (!p) return '';
-  return p.quality === 'complete' ? 'interior' : p.quality === 'fragments' ? 'fragmentary interior'
-    : p.quality === QUALITY_RECONSTRUCTED ? 'reconstructed interior (texts)' : 'partial interior';
+  return p.quality === 'complete' ? trn('interior') : p.quality === 'fragments' ? trn('fragmentary interior')
+    : p.quality === QUALITY_RECONSTRUCTED ? trn('reconstructed interior (texts)') : trn('partial interior');
 }
 
 /** Is the model station `st` part of the station (or composed hub) `s`? */

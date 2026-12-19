@@ -79,6 +79,12 @@ downloaded documents go into `data/raw/`, which is not in the repository.
 | `DECISIONS.md`, `JOURNAL.md`, `PLAN.md`, `GAPS.md`, `V1_BACKLOG.md` | choices made, work log, status, gaps, possible next steps |
 | `CONSIGNE.md`, `.claude/agents/` | the initial brief and the roles of the agents that did the work |
 
+## Contributing
+
+Published depths, altitudes and station layouts are the most useful contributions. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for what helps, the fact format and the rules (public documents only, NGF only
+when the document writes it).
+
 ## How this project was made
 
 The project was run by a main agent (Claude Code) and specialized subagents: searchers for published values,
@@ -91,4 +97,5 @@ document readers, verifiers with a fresh context, modelers. The rules of the gam
 - **Data**: it keeps the license of its sources, including the OpenStreetMap ODbL (share-alike). See
   [DATA_LICENSES.md](DATA_LICENSES.md).
 
-© OpenStreetMap contributors, IGN, Apur, Wikidata, Wikipedia authors.
+© OpenStreetMap contributors, IGN, Apur, Ville de Paris, Île-de-France Mobilités, Wikidata, Wikipedia
+authors.

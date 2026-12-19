@@ -70,7 +70,7 @@ EXITS = {
 def tables():
     gpd = pytest.importorskip("geopandas")
     if not (INTERIM / "network_tracks.parquet").exists():
-        pytest.skip("tables OSM non produites (uv run python -m pipeline.adapters.osm)")
+        pytest.skip("OSM tables not produced (uv run python -m pipeline.adapters.osm)")
     return {n: gpd.read_parquet(INTERIM / f"{n}.parquet") for n in EXITS}
 
 

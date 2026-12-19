@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pipeline.checks as C
 
-V = {"rule": "quai_horizontal", "object": "x", "value": 0.2, "limit": 0.01, "detail": ""}
+V = {"rule": "platform_horizontal", "object": "x", "value": 0.2, "limit": 0.01, "detail": ""}
 
 
 def test_exit_code(capsys):

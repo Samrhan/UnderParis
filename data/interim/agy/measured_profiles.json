@@ -18,11 +18,11 @@
     "value": null
    }
   ],
-  "calibration": "plan de comparaison coté, échelle de la planche ajustée sur le sol des stations",
+  "calibration": "datum plane with an elevation, scale of the sheet fitted on the ground of the stations",
   "scale_m_by_px": 0.04152216613528349,
   "floor_level_reference": 10.0,
   "rms_ground": 1.1611056526784214,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "porte_de_vincennes",
@@ -47,11 +47,11 @@
     "value": "0.091,80"
    }
   ],
-  "calibration": "échelle des autres rangées de la planche, profondeur mesurée sous le sol de la station",
+  "calibration": "scale of the other rows of the sheet, depth measured below the ground of the station",
   "scale_m_by_px": 0.04152216613528349,
   "floor_level_reference": 68.81435288196414,
   "rms_ground": 0.8,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "franklin_d_roosevelt",
@@ -72,11 +72,11 @@
     "value": null
    }
   ],
-  "calibration": "plan de comparaison coté, échelle de la planche ajustée sur le sol des stations",
+  "calibration": "datum plane with an elevation, scale of the sheet fitted on the ground of the stations",
   "scale_m_by_px": 0.04152216613528349,
   "floor_level_reference": 10.0,
   "rms_ground": 0.5,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "george_v",
@@ -97,11 +97,11 @@
     "value": null
    }
   ],
-  "calibration": "plan de comparaison coté, échelle de la planche ajustée sur le sol des stations",
+  "calibration": "datum plane with an elevation, scale of the sheet fitted on the ground of the stations",
   "scale_m_by_px": 0.04152216613528349,
   "floor_level_reference": 10.0,
   "rms_ground": 0.5,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "hotel_de_ville",
@@ -122,11 +122,11 @@
     "value": null
    }
   ],
-  "calibration": "échelle des autres rangées de la planche, profondeur mesurée sous le sol de la station",
+  "calibration": "scale of the other rows of the sheet, depth measured below the ground of the station",
   "scale_m_by_px": 0.04152216613528349,
   "floor_level_reference": 119.08941179510975,
   "rms_ground": 0.8,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "kleber",
@@ -142,11 +142,11 @@
   "sigma": 1.0,
   "depth": 8.217081731252918,
   "written_elevations": [],
-  "calibration": "échelle des autres rangées de la planche, niveau ajusté sur le sol",
+  "calibration": "scale of the other rows of the sheet, level fitted on the ground",
   "scale_m_by_px": 0.04152216613528349,
   "floor_level_reference": 178.647309326003,
   "rms_ground": 0.5,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "boissiere",
@@ -162,11 +162,11 @@
   "sigma": 1.0,
   "depth": 7.488391804510215,
   "written_elevations": [],
-  "calibration": "échelle des autres rangées de la planche, niveau ajusté sur le sol",
+  "calibration": "scale of the other rows of the sheet, level fitted on the ground",
   "scale_m_by_px": 0.04152216613528349,
   "floor_level_reference": 178.647309326003,
   "rms_ground": 0.5,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "trocadero",
@@ -187,11 +187,11 @@
     "value": null
    }
   ],
-  "calibration": "échelle des autres rangées de la planche, niveau ajusté sur le sol",
+  "calibration": "scale of the other rows of the sheet, level fitted on the ground",
   "scale_m_by_px": 0.04152216613528349,
   "floor_level_reference": 178.647309326003,
   "rms_ground": 0.5,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "blanche",
@@ -207,11 +207,11 @@
   "sigma": 1.0,
   "depth": 7.24762477445973,
   "written_elevations": [],
-  "calibration": "échelle et niveau ajustés sur le sol de trois stations",
+  "calibration": "scale and level fitted on the ground of three stations",
   "scale_m_by_px": 0.04908862649939672,
   "floor_level_reference": 21.282603545643376,
   "rms_ground": 0.5,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "pigalle",
@@ -227,11 +227,11 @@
   "sigma": 1.0,
   "depth": 7.4888722753334065,
   "written_elevations": [],
-  "calibration": "échelle et niveau ajustés sur le sol de trois stations",
+  "calibration": "scale and level fitted on the ground of three stations",
   "scale_m_by_px": 0.04908862649939672,
   "floor_level_reference": 21.282603545643376,
   "rms_ground": 0.5,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "anvers",
@@ -247,11 +247,11 @@
   "sigma": 1.0,
   "depth": 7.083397429188651,
   "written_elevations": [],
-  "calibration": "échelle et niveau ajustés sur le sol de trois stations",
+  "calibration": "scale and level fitted on the ground of three stations",
   "scale_m_by_px": 0.04908862649939672,
   "floor_level_reference": 21.282603545643376,
   "rms_ground": 0.5,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "belleville",
@@ -267,11 +267,11 @@
   "sigma": 1.3491781170567552,
   "depth": 7.251554428224331,
   "written_elevations": [],
-  "calibration": "échelle des autres rangées de la planche, niveau ajusté sur le sol",
+  "calibration": "scale of the other rows of the sheet, level fitted on the ground",
   "scale_m_by_px": 0.04908862649939672,
   "floor_level_reference": 24.114236777101194,
   "rms_ground": 1.228505799546447,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  },
  {
   "station_id": "couronnes",
@@ -287,10 +287,10 @@
   "sigma": 1.3491781170567552,
   "depth": 8.579527617831111,
   "written_elevations": [],
-  "calibration": "échelle des autres rangées de la planche, niveau ajusté sur le sol",
+  "calibration": "scale of the other rows of the sheet, level fitted on the ground",
   "scale_m_by_px": 0.04908862649939672,
   "floor_level_reference": 24.114236777101194,
   "rms_ground": 1.228505799546447,
-  "rail_stroke": "trait fin du rail lu sur le dessin"
+  "rail_stroke": "thin rail stroke read on the drawing"
  }
 ]

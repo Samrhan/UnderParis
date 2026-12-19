@@ -18,6 +18,15 @@ npm run captures   # builds, opens the three modes in a driven Chrome, writes re
 
 `npm run captures` uses Google Chrome if it is installed (otherwise: `npx playwright-core install chromium`).
 
+## Language
+
+The interface is bilingual: French by default, English with the « English » switch under the title of the
+panel or with `?lang=en` (`?lang=fr` goes back). The choice is remembered in the browser (`localStorage`). Station,
+street and place names are not translated. The interface texts and the codes of the map data (quality, method,
+type) are shown in the chosen language through `src/i18n.ts` (lookup keyed by the English text) and
+`src/i18n_fr.ts` (French dictionary). Free texts written into the data stay in their language: the notes produced by
+the pipeline are in English, the quotes and the notes collected from French documents are in French.
+
 ## Modes (`?mode=overview|station|tracks`, `&station=<id>` or `&hub=<id>`, `&color=depth`, `&profile=<line>`)
 
 - **Overview**: the whole network under the semi-transparent terrain; filters by layer and by line, vertical

@@ -27,7 +27,7 @@
   "exit": 57.5
  },
  "treads": {
-  "descent": {
+  "descente": {
    "written": {
     "131": [
      "cat_006",
@@ -43,7 +43,7 @@
    "inferred_height_m": 0.1533,
    "in_gauge": true
   },
-  "climb": {
+  "remontee": {
    "written": {
     "112": [
      "cat_007",

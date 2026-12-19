@@ -2,7 +2,7 @@
 
 Step 1, sorting: contact sheets of 12 views; the agent designates the views that carry a dimensioned technical drawing.
 Step 2, reading: each selected view is rendered at 150 dpi and read (elevations, what they measure, where).
-Outputs: data/interim/agy/planches_tri.json, data/interim/agy/planches_lectures.jsonl (raw readings, not verified).
+Outputs: data/interim/agy/plates_sorting.json, data/interim/agy/plates_readings.jsonl (raw readings, not verified).
 
 `uv run python -m pipeline.inference.agy_plates tri|lecture [n_paralleles]`
 """
@@ -29,17 +29,17 @@ Q_SORTING = ("Each image is a contact sheet of 12 views from an early twentieth-
          "Paris metro; the view number is written in red above each thumbnail. List only the views "
          "that contain a technical drawing: long profile, longitudinal or cross section, dimensioned plan or "
          "diagram (not photographs, not pages of text only, not tables). Format: "
-         "[{\"vue\": <number>, \"type\": \"profil_en_long|coupe|plan|autre_dessin\", \"chiffres_visibles\": true|false}]. "
+         "[{\"view\": <number>, \"type\": \"profil_en_long|coupe|plan|autre_dessin\", \"visible_digits\": true|false}]. "
          "If no view fits, answer [].")
 Q_READING = ("This is a page from a 1903-1908 book on the construction of the Paris metro (lines 1 to 8). It contains a "
              "technical drawing. Describe it in one sentence (exact title or caption if legible, metro line, "
              "place), then transcribe all the legible altitude or level elevations and vertical dimensions "
              "(elevation of the rail, the invert, the vault, the roadway, the water level, depth, height). For each one: "
              "the value as written, the unit, what it measures according to the drawing or its caption, and the "
-             "place (station, street, kilometre point) if the drawing says so. Format: {\"titre\": ..., \"ligne\": ..., "
-             "\"lieu\": ..., \"type\": \"profil_en_long|coupe_transversale|coupe_longitudinale|plan|autre\", "
-             "\"cotes\": [{\"valeur\": ..., \"unite\": \"m\", \"objet\": \"rail|radier|voute|chaussee|plan_d_eau|quai|"
-             "terrain|autre\", \"libelle_lu\": ..., \"lieu\": ..., \"lisibilite\": \"nette|douteuse\"}], \"remarques\": ...}.")
+             "place (station, street, kilometre point) if the drawing says so. Format: {\"title\": ..., \"line\": ..., "
+             "\"place\": ..., \"type\": \"profil_en_long|coupe_transversale|coupe_longitudinale|plan|autre\", "
+             "\"elevations\": [{\"value\": ..., \"unit\": \"m\", \"object\": \"rail|radier|voute|chaussee|plan_d_eau|quai|"
+             "terrain|autre\", \"libelle_lu\": ..., \"place\": ..., \"lisibilite\": \"nette|douteuse\"}], \"remarques\": ...}.")
 
 
 def _plate(doc, views, dest, width=440):
@@ -64,7 +64,7 @@ def _plate(doc, views, dest, width=440):
 
 def sorting(n_by=3, by_call=4):
     OUT.mkdir(parents=True, exist_ok=True)
-    f_out = OUT / "planches_tri.json"
+    f_out = OUT / "plates_sorting.json"
     fact = json.loads(f_out.read_text()) if f_out.exists() else {}
     with tempfile.TemporaryDirectory(prefix="planches_") as tmp:
         tasks = []
@@ -97,8 +97,8 @@ def sorting(n_by=3, by_call=4):
 
 
 def reading(n_by=3):
-    sorting_ = json.loads((OUT / "planches_tri.json").read_text())
-    f_out = OUT / "planches_lectures.jsonl"
+    sorting_ = json.loads((OUT / "plates_sorting.json").read_text())
+    f_out = OUT / "plates_readings.jsonl"
     already = {(d["source_id"], d["view"]) for d in map(json.loads, f_out.read_text().splitlines())} if f_out.exists() else set()
     tasks = []
     for key, views in sorting_.items():

@@ -88,4 +88,4 @@ Un point d'appui, c'est une cote de quai ou de rail ÉCRITE en NGF, ou une profo
 - La Défense dispose d'une cote de quai écrite : **+25,46 m NGF** (IESF 2020, diapositive 21). Elle est à faire
   contrôler par le Vérificateur avant d'en faire un ancrage (D-021, point 4).
 - Pour Porte Maillot RER E, il faudrait l'étude d'impact Eole de 2018 ou le dossier loi sur l'eau, p. 122, en meilleure
-  définition (déjà sur `reports/to_download_by_l_user.md` pour l'étude d'impact).
+  définition (déjà sur `reports/to_download_by_user.md` pour l'étude d'impact).

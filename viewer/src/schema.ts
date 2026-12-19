@@ -5,6 +5,7 @@ import type {State} from './state';
 import {colorItinerary, strokeOf} from './state';
 import type {Arc, Graph, Node} from './graph';
 import {arcsOfHub} from './graph';
+import {trn, trl} from './i18n';
 
 const SVG = 'http://www.w3.org/2000/svg';
 /** margin around the hub footprint, in metres */
@@ -103,7 +104,7 @@ export class SchemaTracks {
     const g = this.g;
     if (!station) {
       this.arcs = [];
-      this.header.replaceChildren(title('Track plan'), note('No station in the exported data.'));
+      this.header.replaceChildren(title(trn('Track plan')), note(trn('No station in the exported data.')));
       this.majList(state);
       return;
     }
@@ -134,7 +135,7 @@ export class SchemaTracks {
     const nAig = [...nodes].filter(i => g.nodes[i].type === 'switch').length;
 
     if (!arcs.length) {
-      this.header.replaceChildren(title(`Plan de voies — ${station.display_name}`), note("No track of the rail graph within this hub's footprint (or layers and lines hidden)."));
+      this.header.replaceChildren(title(trl`Track plan — ${station.display_name}`), note(trn("No track of the rail graph within this hub's footprint (or layers and lines hidden).")));
       this.majList(state);
       return;
     }
@@ -183,7 +184,7 @@ export class SchemaTracks {
       return [ox + (u - umin) * ex, oy + (vmax - v) * ey];
     };
 
-    const drawing = svg('svg', {viewBox: `0 0 ${L} ${H}`, width: '100%', height: '100%', role: 'img', 'aria-label': `Plan de voies de ${station.display_name}`});
+    const drawing = svg('svg', {viewBox: `0 0 ${L} ${H}`, width: '100%', height: '100%', role: 'img', 'aria-label': trl`Track plan of ${station.display_name}`});
     const view = svg('g');
     drawing.append(view);
     this.drawing = drawing;
@@ -200,8 +201,8 @@ export class SchemaTracks {
       if (o.sup) el.classList.add('suppose');
       const t = svg('title');
       t.textContent = o.sup
-        ? `Assumed platform${o.li ? ' · ' + o.li : ''} — typical platform, assumed position and layout`
-        : `Platform${o.rv ? ' voie ' + o.rv : ''}${o.li ? ' · ' + o.li : ''}`;
+        ? trl`Assumed platform${o.li ? ' · ' + o.li : ''} — typical platform, assumed position and layout`
+        : trl`Platform${o.rv ? trn(' track ') + o.rv : ''}${o.li ? ' · ' + o.li : ''}`;
       el.append(t);
       gPlatforms.append(el);
     }
@@ -225,7 +226,7 @@ export class SchemaTracks {
       const target = svg('path', {of: points, class: 'cible'});
       const id = a.object?.id ?? a.id;
       const t = svg('title');
-      t.textContent = [line || 'track', a.refTrack ? `voie ${a.refTrack}` : null, a.type === 'crossover' ? 'crossover' : null, a.assumed ? 'assumed' : null, `${Math.round(a.length)} m`].filter(Boolean).join(' · ');
+      t.textContent = [line || 'track', a.refTrack ? trl`track ${a.refTrack}` : null, a.type === 'crossover' ? 'crossover' : null, a.assumed ? trn('assumed') : null, `${Math.round(a.length)} m`].filter(Boolean).join(' · ');
       target.append(t);
       target.addEventListener('pointerenter', () => this.callbacks.hover(id));
       target.addEventListener('pointerleave', () => this.callbacks.hover(null));
@@ -331,7 +332,7 @@ export class SchemaTracks {
     const tn = svg('text', {x: (fx * 1.5).toFixed(1), y: (fy * 1.5 + 4).toFixed(1)});
     tn.textContent = 'N';
     const tt = svg('title');
-    tt.textContent = `North. The plan is rotated by ${Math.round((theta * 180) / Math.PI)}° and stretched ×${stretched.toFixed(1)} across the tracks: the angles are distorted.`;
+    tt.textContent = trl`North. The plan is rotated by ${Math.round((theta * 180) / Math.PI)}° and stretched ×${stretched.toFixed(1)} across the tracks: the angles are distorted.`;
     north.append(tn, tt);
     drawing.append(north);
     this.frame.append(drawing, legendSchema());
@@ -349,8 +350,8 @@ export class SchemaTracks {
       bullets.append(s);
     }
     this.header.replaceChildren(
-      title(`Plan de voies — ${station.display_name}`),
-      note(`${arcs.length} edges · ${nAig} turnout${nAig > 1 ? 's' : ''} · transverse spacing ×${stretched.toFixed(1)} · click a switch (white dot) for its routes`),
+      title(trl`Track plan — ${station.display_name}`),
+      note(trl`${arcs.length} edges · ${nAig} turnout${nAig > 1 ? 's' : ''} · transverse spacing ×${stretched.toFixed(1)} · click a switch (white dot) for its routes`),
       bullets
     );
     this.majState(state);
@@ -360,8 +361,8 @@ export class SchemaTracks {
   private markNode(nd: Node, x: number, y: number): SVGElement | null {
     const t = svg('title');
     if (nd.type === 'switch') {
-      const c = svg('circle', {cx: x.toFixed(1), cy: y.toFixed(1), r: 5, class: 'aiguillage', tabindex: 0, role: 'button', 'aria-label': `Switch ${nd.id}: see the routes`});
-      t.textContent = `Switch${nd.line ? ' · ' + nd.line : ''}${nd.assumed ? ' · supposé' : ''} — click to see the routes`;
+      const c = svg('circle', {cx: x.toFixed(1), cy: y.toFixed(1), r: 5, class: 'aiguillage', tabindex: 0, role: 'button', 'aria-label': trl`Switch ${nd.id}: see the routes`});
+      t.textContent = trl`Switch${nd.line ? ' · ' + nd.line : ''}${nd.assumed ? trn(' · assumed') : ''} — click to see the routes`;
       c.append(t);
       const activate = () => this.callbacks.switch(nd.i);
       c.addEventListener('click', activate);
@@ -375,19 +376,19 @@ export class SchemaTracks {
     }
     if (nd.type === 'buffer_stop') {
       const r = svg('rect', {x: (x - 3.5).toFixed(1), y: (y - 3.5).toFixed(1), width: 7, height: 7, class: 'heurtoir'});
-      t.textContent = 'Heurtoir';
+      t.textContent = trn('Buffer stop');
       r.append(t);
       return r;
     }
     if (nd.type === 'point_stop') {
       const c = svg('circle', {cx: x.toFixed(1), cy: y.toFixed(1), r: 3, class: 'point-arret'});
-      t.textContent = `Stopping point${nd.station ? ' · ' + (this.of.stationById.get(nd.station)?.display_name ?? nd.station) : ''}`;
+      t.textContent = trl`Stopping point${nd.station ? ' · ' + (this.of.stationById.get(nd.station)?.display_name ?? nd.station) : ''}`;
       c.append(t);
       return c;
     }
     if (nd.type === 'traverse') {
       const p = svg('path', {of: `M${x - 3},${y - 3}L${x + 3},${y + 3}M${x - 3},${y + 3}L${x + 3},${y - 3}`, class: 'traversee'});
-      t.textContent = 'Crossing';
+      t.textContent = trn('Crossing');
       p.append(t);
       return p;
     }
@@ -452,22 +453,22 @@ export class SchemaTracks {
     const l = this.list;
     l.replaceChildren();
     if (state.switch == null) {
-      l.append(note("Click a switch (white dot) to list the routes that pass through it up to the next stopping points or buffer stops. Wheel: zoom; drag: pan; double-click: reframe."));
+      l.append(note(trn("Click a switch (white dot) to list the routes that pass through it up to the next stopping points or buffer stops. Wheel: zoom; drag: pan; double-click: reframe.")));
       return;
     }
     const nd = this.g.nodes[state.switch];
     const t = document.createElement('div');
     t.className = 'iti-titre';
     const lib = document.createElement('strong');
-    lib.textContent = `Switch ${(nd.line ?? '').replace(/;/g, ' / ')} — ${state.itineraries.length} route${state.itineraries.length > 1 ? 's' : ''} (hover to isolate)`;
+    lib.textContent = trl`Switch ${(nd.line ?? '').replace(/;/g, ' / ')} — ${state.itineraries.length} route${state.itineraries.length > 1 ? 's' : ''} (hover to isolate)`;
     const clear = document.createElement('button');
     clear.type = 'button';
-    clear.textContent = 'Effacer';
+    clear.textContent = trn('Clear');
     clear.addEventListener('click', () => this.callbacks.switch(null));
     t.append(lib, clear);
     l.append(t);
     if (!state.itineraries.length) {
-      l.append(note('No route found: the graph does not continue on either side of this switch.'));
+      l.append(note(trn('No route found: the graph does not continue on either side of this switch.')));
       return;
     }
     const ol = document.createElement('ol');
@@ -479,7 +480,7 @@ export class SchemaTracks {
       const c = colorItinerary(k);
       b.style.setProperty('--c', `rgb(${c.join(',')})`);
       // end: station and track when they are known (otherwise the type of end: buffer stop, exploration limit…)
-      const tip = (st: string | null, v: string | null, fallback: string) => [st, v ? `voie ${v}` : null].filter(Boolean).join(', ') || fallback.split(' · ')[0];
+      const tip = (st: string | null, v: string | null, fallback: string) => [st, v ? trl`track ${v}` : null].filter(Boolean).join(', ') || fallback.split(' · ')[0];
       const head = document.createElement('span');
       head.className = 'iti-tete';
       const num = document.createElement('span');
@@ -491,7 +492,7 @@ export class SchemaTracks {
       lg.textContent = `${Math.round(it.length).toLocaleString('fr-FR')} m`;
       const detail = document.createElement('span');
       detail.className = 'iti-detail';
-      detail.textContent = [it.line?.replace(/;/g, ' / '), it.via.length ? `via voie${it.via.length > 1 ? 's' : ''} ${it.via.join(', ')}` : 'no other named track', `${it.arcs.length} arcs`, it.truncated ? 'limited exploration' : null].filter(Boolean).join(' · ');
+      detail.textContent = [it.line?.replace(/;/g, ' / '), it.via.length ? trl`via track${it.via.length > 1 ? 's' : ''} ${it.via.join(', ')}` : trn('no other named track'), `${it.arcs.length} arcs`, it.truncated ? trn('limited exploration') : null].filter(Boolean).join(' · ');
       b.append(head, lg, detail);
       b.title = `${it.from} → ${it.to}`;
       b.addEventListener('pointerenter', () => this.callbacks.itinerary(k));
@@ -536,7 +537,7 @@ function legendSchema(): HTMLElement {
   of.className = 'legende-schema';
   of.open = !window.matchMedia('(max-width: 999px)').matches;
   const r = document.createElement('summary');
-  r.textContent = 'Legend';
+  r.textContent = trn('Legend');
   const grid = document.createElement('div');
   grid.className = 'grille';
   of.append(r, grid);
@@ -552,16 +553,16 @@ function legendSchema(): HTMLElement {
     e.append(s, t);
     grid.append(e);
   };
-  line('<circle cx="15" cy="7" r="5" class="aiguillage" style="transform:none"/>', 'aiguillage (cliquable)');
-  line('<path d="M2 7H28" stroke="#9aa7b6" stroke-width="2"/><circle cx="15" cy="7" r="3" class="point-arret"/>', "stopping point");
-  line('<path d="M2 7H20" stroke="#9aa7b6" stroke-width="2"/><rect x="18" y="3.5" width="7" height="7" class="heurtoir"/>', 'buffer_stop');
-  line('<path d="M12 4L18 10M12 10L18 4" class="traversee"/>', 'crossing');
-  line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3"/>', 'cited or dimensioned altitude');
-  line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3" stroke-dasharray="6 3"/>', 'converted or interpolated');
-  line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3" stroke-dasharray="0.1 5" stroke-linecap="round"/>', 'heuristic');
-  line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3" opacity="0.4"/>', 'assumed track (pale)');
-  line('<rect x="2" y="3" width="26" height="8" fill="#2a3442" stroke="#4a5a70"/>', 'platform');
-  line('<rect x="2" y="3" width="26" height="8" fill="#2a3442" stroke="#4a5a70" stroke-dasharray="3 2" opacity="0.55"/>', 'assumed platform (typical platform)');
+  line('<circle cx="15" cy="7" r="5" class="aiguillage" style="transform:none"/>', trn('switch (clickable)'));
+  line('<path d="M2 7H28" stroke="#9aa7b6" stroke-width="2"/><circle cx="15" cy="7" r="3" class="point-arret"/>', trn("stopping point"));
+  line('<path d="M2 7H20" stroke="#9aa7b6" stroke-width="2"/><rect x="18" y="3.5" width="7" height="7" class="heurtoir"/>', trn('buffer stop'));
+  line('<path d="M12 4L18 10M12 10L18 4" class="traversee"/>', trn('crossing'));
+  line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3"/>', trn('cited or dimensioned altitude'));
+  line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3" stroke-dasharray="6 3"/>', trn('converted or interpolated'));
+  line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3" stroke-dasharray="0.1 5" stroke-linecap="round"/>', trn('heuristic'));
+  line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3" opacity="0.4"/>', trn('assumed track (pale)'));
+  line('<rect x="2" y="3" width="26" height="8" fill="#2a3442" stroke="#4a5a70"/>', trn('platform'));
+  line('<rect x="2" y="3" width="26" height="8" fill="#2a3442" stroke="#4a5a70" stroke-dasharray="3 2" opacity="0.55"/>', trn('assumed platform (typical platform)'));
   return of;
 }
 

@@ -11,7 +11,7 @@ faits cités existaient. **Rien n'a été vu à l'écran** : la chaîne (canoniq
    faits. Rien n'est ajouté ni déplacé. Le rapprochement objet OSM / objet du texte est dit supposé. Contrôles rapportés,
    jamais imposés : `checks_dz` (écart de deux cotes d'une même figure, ou dénivelée écrite d'escalier, comparé au modèle ;
    option `vertex` pour le haut d'une volée) et longueur écrite comparée à l'objet (tracé OSM, ou grand côté du rectangle
-   minimal pour une surface). Sortie : `documented_annotations` dans `poles.json`, section « Objets OSM annotés par des
+   minimal pour une surface). Sortie : `documented_annotations` dans `hubs.json`, section « Objets OSM annotés par des
    textes » dans `reports/hub_interiors.md`.
 2. **Bout `osm`** dans la table des correspondances : un couloir documenté peut aboutir au nœud central d'un espace OSM.
 3. **« Descente d'abord »** (bout de départ = salle documentée, niveau non écrit) : volée dans l'emprise de la salle, le long

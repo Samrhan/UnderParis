@@ -113,10 +113,10 @@ INSTRUCTIONS_SEARCH = (
     " You may and must search the web. Search only for PUBLIC documents, freely viewable without an account."
     " Do not write any file, do not download anything into this folder, do not write any script, do not contact anyone and do not fill in"
     " any form. Do not invent any address: list only documents that you actually opened or saw in"
-    " search results, and say which of the two (field `seen`). Answer only with JSON: a list of objects"
-    " {\"url\", \"titre\", \"editeur\", \"annee\", \"type\" (plan, coupe, profil, texte, photo, donnees), \"stations\" (list),"
-    " \"contenu\" (what useful content the document holds, one or two sentences), \"valeurs\" (depths, altitudes or lengths"
-    " read, with the measured object; empty list otherwise), \"acces\" (libre, compte requis, inconnu), \"licence\" (if stated),"
+    " search results, and say which of the two (field `vu`). Answer only with JSON: a list of objects"
+    " {\"url\", \"title\", \"publisher\", \"annee\", \"type\" (plan, coupe, profil, texte, photo, donnees), \"stations\" (list),"
+    " \"content\" (what useful content the document holds, one or two sentences), \"values\" (depths, altitudes or lengths"
+    " read, with the measured object; empty list otherwise), \"access\" (libre, compte requis, inconnu), \"license\" (if stated),"
     " \"vu\" (ouvert or resultat)}.")
 
 

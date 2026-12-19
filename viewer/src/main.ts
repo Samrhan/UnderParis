@@ -1,7 +1,7 @@
-// Sous Paris — local 3D map. Three modes: overview, station, tracks (?mode=ensemble|station|voies).
+// Sous Paris — local 3D map. Three modes: overview, station, tracks (?mode=overview|station|tracks, &lang=en for English).
 import 'maplibre-gl/dist/maplibre-gl.css';
 import './style.css';
-import {Map as MapFreeMap, NavigationControl, ScaleControl, setWorkerUrl} from 'maplibre-gl';
+import {AttributionControl, Map as MapFreeMap, NavigationControl, ScaleControl, setWorkerUrl} from 'maplibre-gl';
 import type {StyleSpecification} from 'maplibre-gl';
 import urlWorker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import {MapboxOverlay} from '@deck.gl/mapbox';
@@ -9,7 +9,7 @@ import {CheckOrientation, INCLINATION_MAX} from './orientation';
 import {MapView, WebMercatorViewport} from '@deck.gl/core';
 import type {PickingInfo} from '@deck.gl/core';
 import type {Geometry} from '@luma.gl/engine';
-import {atVertex, load, LAYERS, duplicateOfLargeHub, isLargeHub, CAPTION_LAYER, M_BY_DEG_LAT, memberOf, mByDegLon, datumInterior, groundA, hubStation} from './data';
+import {atVertex, load, LAYERS, duplicateOfLargeHub, isLargeHub, CAPTION_LAYER, M_BY_DEG_LAT, memberOf, mByDegLon, datumInterior, groundA, hubStation, qualityName} from './data';
 import type {LayerName, Data, MapObject, Hub, Station} from './data';
 import {colorItinerary, stateInitial, CAPTION_METHOD, CAPTION_TYPE, MODES, strokeOf} from './state';
 import type {State, Mode} from './state';
@@ -27,6 +27,7 @@ import {createPanel, h} from './panel';
 import {labelsSet, labelsHub, graduation, terminus} from './labels';
 import {plugLayout} from './layout';
 import type {Panel, Carried} from './panel';
+import {trn, trl} from './i18n';
 
 interface Report {
   pret: boolean;
@@ -45,6 +46,10 @@ const modeRequested = params.get('mode') as Mode | null;
 const modeInitial: Mode = modeRequested && MODES.includes(modeRequested) ? modeRequested : 'overview';
 const report: Report = (window.__underparis = {pret: false, mode: modeInitial, stats: {layers: emptyStats()}, errors: []});
 
+// texts of index.html (written in French there) in the interface language
+document.title = trn('Sous Paris — local 3D map (V0)');
+document.getElementById('panneau')?.setAttribute('aria-label', trn('Map settings'));
+document.getElementById('schema')?.setAttribute('aria-label', trn('Track plan'));
 const elBanner = document.getElementById('bandeau')!;
 const elTooltip = document.getElementById('infobulle')!;
 const elSchema = document.getElementById('schema')!;
@@ -52,13 +57,13 @@ const elPanel = document.getElementById('panneau')!;
 
 function flag(message: string) {
   report.errors.push(message);
-  elBanner.textContent = `Erreur : ${message}`;
+  elBanner.textContent = trl`Error: ${message}`;
   elBanner.classList.add('erreur');
 }
 window.addEventListener('error', e => flag(`${e.message}${e.filename ? ` (${e.filename.split('/').pop()}:${e.lineno})` : ''}`));
-window.addEventListener('unhandledrejection', e => flag(`Promise rejected: ${e.reason instanceof Error ? e.reason.message : String(e.reason)}`));
+window.addEventListener('unhandledrejection', e => flag(trl`Promise rejected: ${e.reason instanceof Error ? e.reason.message : String(e.reason)}`));
 
-elBanner.textContent = 'Loading data…';
+elBanner.textContent = trn('Loading data…');
 
 const fr = (v: number, of = 1) => v.toLocaleString('fr-FR', {minimumFractionDigits: of, maximumFractionDigits: of});
 
@@ -130,7 +135,14 @@ function start(of: Data) {
   map.doubleClickZoom.disable();
   Object.defineProperty(window, '__map', {value: map, configurable: true}); // for the trials and the captures
   map.addControl(new ScaleControl({unit: 'metric'}), 'bottom-right');
-  map.on('error', e => flag(`MapLibre : ${e.error?.message ?? 'erreur inconnue'}`));
+  // source credits, always visible (ODbL, Licence Ouverte); the online OSM background adds its own
+  map.addControl(new AttributionControl({compact: false, customAttribution: [
+    trn('© OpenStreetMap contributors (ODbL), IGN, Apur, Ville de Paris, IDFM, Wikidata, Wikipedia'),
+    `<a href="https://github.com/Samrhan/UnderParis/blob/main/DATA_LICENSES.md" target="_blank" rel="noopener">${trn('licenses')}</a>`,
+    `<a href="https://github.com/Samrhan/UnderParis/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${trn('contribute')}</a>`,
+    trn('estimated altitudes')
+  ]}), 'bottom-right');
+  map.on('error', e => flag(`MapLibre : ${e.error?.message ?? trn('unknown error')}`));
 
   let nRendered = 0;
   const overlay = new MapboxOverlay({
@@ -212,7 +224,7 @@ function start(of: Data) {
     if (!s) return;
     const mx = margin / mByDegLon(s.lat), my = margin / M_BY_DEG_LAT;
     const [w, su, e, n] = [s.bbox[0] - mx, s.bbox[1] - my, s.bbox[2] + mx, s.bbox[3] + my];
-    // large hub: its passenger spaces (identifiers prefixed `poles:<pôle>:`) and everything that, outside the other
+    // large hub: its passenger spaces (identifiers prefixed `poles:<hub>:`) and everything that, outside the other
     // hubs, is attached to one of its stations (tracks, platforms, tunnels, entrances); otherwise: the station alone
     const prefix = s.hub?.prefix_ids;
     const inHub = prefix
@@ -387,7 +399,7 @@ function start(of: Data) {
       probe = {
         vertex: [q.lon, q.lat, scene.zr(null, q.z) + dz],
         ground: q.zsol != null ? [q.lon, q.lat, scene.zr(null, q.zsol) + dz] : null,
-        text: depth == null ? 'sol inconnu' : `${q.estimated ? '≈ ' : ''}${fr(Math.abs(depth))} m ${depth >= 0 ? 'sous le sol' : 'au-dessus du sol'}`
+        text: depth == null ? trn('ground unknown') : trl`${q.estimated ? '≈ ' : ''}${fr(Math.abs(depth))} m ${depth >= 0 ? trn('below the ground') : trn('above the ground')}`
       };
     }
     const datum: [number, number, number] | null = state.datum ? [state.datum[0], state.datum[1], scene.zr(null, groundA(of, state.datum[0], state.datum[1]) ?? m.zref) + 2] : null;
@@ -449,11 +461,11 @@ function start(of: Data) {
     const total = LAYERS.reduce((s, c) => s + scene.stats[c], 0);
     const missing = LAYERS.filter(c => !(m.layers[c]?.objects > 0)).map(c => CAPTION_LAYER[c].toLowerCase());
     const s = station();
-    const head = state.mode === 'overview' ? 'Vue d’ensemble' : `${state.mode === 'station' ? 'Station' : 'Plan de voies'} · ${s ? s.display_name : 'aucune station'}`;
-    elBanner.textContent = `${head} · ${total.toLocaleString('fr-FR')} objects rendered · exaggeration ×${fr(state.exag)}` +
-      (state.mode !== 'overview' && state.deviation ? ` · levels spread by ${state.deviation} m (NGF scale hidden)` : '') +
-      (state.ortho ? ' · projection quasi orthographique' : '') +
-      (missing.length ? ` · layers missing from the data: ${missing.join(', ')}` : '');
+    const head = state.mode === 'overview' ? trn('Overview') : trl`${state.mode === 'station' ? trn('Station') : trn('Track plan')} · ${s ? s.display_name : trn('no station')}`;
+    elBanner.textContent = trl`${head} · ${total.toLocaleString('fr-FR')} objects rendered · exaggeration ×${fr(state.exag)}` +
+      (state.mode !== 'overview' && state.deviation ? trl` · levels spread by ${state.deviation} m (NGF scale hidden)` : '') +
+      (state.ortho ? trn(' · near-orthographic projection') : '') +
+      (missing.length ? trl` · layers missing from the data: ${missing.join(', ')}` : '');
   }
 
   /** Starting view of the current mode. */
@@ -492,7 +504,7 @@ function start(of: Data) {
   function majBackground() {
     const present = !!map.getSource('osm');
     if (state.backgroundOsm && !present) {
-      map.addSource('osm', {type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 19, attribution: '© les contributeurs d’OpenStreetMap'});
+      map.addSource('osm', {type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 19, attribution: trn('© OpenStreetMap contributors')});
       map.addLayer({id: 'osm', type: 'raster', source: 'osm', paint: {'raster-opacity': 0.55, 'raster-saturation': -0.7, 'raster-brightness-max': 0.75}}, 'emprise-bord');
     } else if (!state.backgroundOsm && present) {
       map.removeLayer('osm');
@@ -573,12 +585,12 @@ function start(of: Data) {
       const gp = of.StationHub.get(s.id);
       showTooltip(info.x, info.y, [
         h('strong', {}, s.display_name),
-        h('div', {}, s.lines.join(' · ') || 'line not specified'),
-        h('div', {class: 'note'}, `${s.n} objects · altitudes ${fr(s.zmin)} to ${fr(s.zmax)} m NGF${s.zsol != null ? ` · sol ${fr(s.zsol)} m` : ''}`),
-        s.pilot ? h('div', {class: 'note'}, 'Pilot hub: passenger spaces in 3D') : null,
-        gp ? h('div', {class: 'note'}, `${isLargeHub(gp) ? `Grand pôle « ${gp.display_name} »` : gp.station_ids.length > 1 ? `Groupe « ${gp.display_name} »` : 'Intérieur'}: ${gp.objects_models} passenger spaces in 3D${gp.quality !== 'complete' ? ` (${gp.quality})` : ''}`) : null,
-        !gp && !s.pilot ? h('div', {class: 'note'}, 'Passenger spaces not described in OpenStreetMap') : null,
-        h('div', {class: 'note'}, gp && isLargeHub(gp) ? 'Click to open the hub' : 'Click to open the station')
+        h('div', {}, s.lines.join(' · ') || trn('line not specified')),
+        h('div', {class: 'note'}, trl`${s.n} objects · altitudes ${fr(s.zmin)} to ${fr(s.zmax)} m NGF${s.zsol != null ? ` · sol ${fr(s.zsol)} m` : ''}`),
+        s.pilot ? h('div', {class: 'note'}, trn('Pilot hub: passenger spaces in 3D')) : null,
+        gp ? h('div', {class: 'note'}, trl`${isLargeHub(gp) ? trl`Large hub « ${gp.display_name} »` : gp.station_ids.length > 1 ? trl`Group « ${gp.display_name} »` : trn('Interior')}: ${gp.objects_models} passenger spaces in 3D${gp.quality !== 'complete' ? ` (${qualityName(gp.quality)})` : ''}`) : null,
+        !gp && !s.pilot ? h('div', {class: 'note'}, trn('Passenger spaces not described in OpenStreetMap')) : null,
+        h('div', {class: 'note'}, gp && isLargeHub(gp) ? trn('Click to open the hub') : trn('Click to open the station'))
       ].filter((x): x is HTMLElement => !!x));
       defineHover(null);
       return;
@@ -675,9 +687,9 @@ function start(of: Data) {
     const rule = m.rules[atVertex(o.rg, best) ?? -1] ?? '';
     const sourceZ = m.sources_z[atVertex(o.sz, best) ?? -1] ?? '';
     const st = o.st ? of.stationById.get(o.st)?.display_name ?? o.st : null;
-    // object of a large hub: identifier `poles:<pôle>:…`
+    // object of a large hub: identifier `poles:<hub>:…`
     const gp = o.id.startsWith('poles:') ? of.hubById.get(o.id.split(':')[1]) : undefined;
-    const title = [CAPTION_TYPE[o.t] ?? o.t, o.li?.replace(/;/g, ' / '), o.rv ? `voie ${o.rv}` : null].filter(Boolean).join(' · ');
+    const title = [CAPTION_TYPE[o.t] ?? o.t, o.li?.replace(/;/g, ' / '), o.rv ? trl`track ${o.rv}` : null].filter(Boolean).join(' · ');
     const lines: Node[] = [h('strong', {}, title)];
     const underTitle = [o.display_name && o.display_name !== o.li ? o.display_name : null, st].filter(Boolean).join(' — ');
     if (underTitle) lines.push(h('div', {}, underTitle));
@@ -688,63 +700,63 @@ function start(of: Data) {
       const depth = zsol - zsommet;
       big.append(
         h('span', {class: 'valeur'}, `${strokeM !== 'full' ? '≈ ' : ''}${fr(Math.abs(depth))} m`),
-        h('span', {class: 'unite'}, depth >= 0 ? ' below ground' : ' above ground')
+        h('span', {class: 'unite'}, depth >= 0 ? trn(' below ground') : trn(' above ground'))
       );
       if (sigma != null) big.append(h('span', {class: 'sigma'}, ` ± ${fr(sigma, 1)} m`));
-    } else big.append(h('span', {class: 'unite'}, 'unknown depth (no DEM ground here)'));
-    const nature = strokeM === 'full' ? 'published or dimensioned value' : strokeM === 'dashes' ? 'converted or interpolated value' : 'estimated typical value, not a measurement';
+    } else big.append(h('span', {class: 'unite'}, trn('unknown depth (no DEM ground here)')));
+    const nature = strokeM === 'full' ? trn('published or dimensioned value') : strokeM === 'dashes' ? trn('converted or interpolated value') : trn('estimated typical value, not a measurement');
     lines.push(big, h('div', {class: `nature ${strokeM}`}, h('i', {}), nature));
     const dl = h('dl', {});
     const add = (term: string, value: string | null) => {
       if (value) dl.append(h('dt', {}, term), h('dd', {}, value));
     };
     // always the same headings, in the same order: a missing value is stated as missing
-    const MISSING = 'not specified';
-    add('Altitude', `${fr(zsommet, 2)} m NGF${o.n > 1 && o.zmax - o.zmin > 0.05 ? ` (objet : ${fr(o.zmin)} à ${fr(o.zmax)})` : ''}`);
-    add('Ground', zsol != null ? `${fr(zsol)} m NGF (MNT IGN)` : 'unknown (no DEM ground here)');
-    add('Incertitude', sigma != null ? `± ${fr(sigma, 2)} m (from ${fr(zsommet - sigma, 2)} to ${fr(zsommet + sigma, 2)} m)` : MISSING);
+    const MISSING = trn('not specified');
+    add(trn('Altitude'), `${fr(zsommet, 2)} m NGF${o.n > 1 && o.zmax - o.zmin > 0.05 ? trl` (object: ${fr(o.zmin)} to ${fr(o.zmax)})` : ''}`);
+    add(trn('Ground'), zsol != null ? trl`${fr(zsol)} m NGF (IGN DEM)` : trn('unknown (no DEM ground here)'));
+    add(trn('Uncertainty'), sigma != null ? trl`± ${fr(sigma, 2)} m (from ${fr(zsommet - sigma, 2)} to ${fr(zsommet + sigma, 2)} m)` : MISSING);
     const stroke = strokeOf(method);
-    add('Method', `${o.ml ?? CAPTION_METHOD[method] ?? (method || MISSING)} — ${stroke === 'full' ? 'full' : stroke === 'dashes' ? 'en tirets' : 'en pointillés'} line`);
+    add(trn('Method'), trl`${o.ml ?? CAPTION_METHOD[method] ?? (method || MISSING)} — ${stroke === 'full' ? trn('solid line') : stroke === 'dashes' ? trn('dashed line') : trn('dotted line')}`);
     // catacombs: number of steps and length of the real route, read from the object's text (nothing is
     // fixed here), shown early: the gallery tooltip is long
     const cata = o.layer === 'catacombs';
     const treads = cata ? o.doc?.match(/(\d+) marches à (\p{L}+)( \([^)]*\))?/u) : null;
     const route = cata ? o.doc?.match(/parcours réel fait environ ([\d,.]+ ?k?m)/) : null;
-    const labelTrace = route ? `assumed path: real route of about ${route[1]}, path not known` : null;
-    if (treads) add('Marches', `${treads[1]} to ${treads[2]}${treads[3] ?? ''}`);
-    if (route) add('Path', `assumed — real route of about ${route[1]}, path not known`);
+    const labelTrace = route ? trl`assumed path: real route of about ${route[1]}, path not known` : null;
+    if (treads) add(trn('Steps'), trl`${treads[1]} to ${treads[2]}${treads[3] ?? ''}`);
+    if (route) add(trn('Path'), trl`assumed — real route of about ${route[1]}, path not known`);
     // anchor: published fact (depth or altitude) on which this altitude rests
     const iAn = atVertex(o.an ?? null, best);
     const an = iAn != null && iAn >= 0 ? m.anchors?.[iAn] : undefined;
     if (an) {
-      const desc = an.facts.map(f => [f.value?.replace(/_/g, ' ').replace(/^altitude ngf /i, 'altitude ').replace(/^altitude niveau /i, 'altitude of level '), f.object && f.object !== 'unknown' ? `(${f.object})` : null, f.source ? `— ${f.source}${f.page ? ` p. ${f.page}` : ''}` : null, `[${f.id}]`].filter(Boolean).join(' ')).join(' ; ');
+      const desc = an.facts.map(f => [f.value?.replace(/_/g, ' ').replace(/^altitude ngf /i, trn('altitude ')).replace(/^altitude niveau /i, trn('altitude of level ')), f.object && f.object !== 'unknown' ? `(${f.object})` : null, f.source ? `— ${f.source}${f.page ? ` p. ${f.page}` : ''}` : null, `[${f.id}]`].filter(Boolean).join(' ')).join(' ; ');
       const direct = method === 'cited' || method === 'elevation_document';
-      add(direct ? 'Published depth' : 'Based on', `${direct ? '' : 'valeur publiée : '}${desc}${an.rep ? '' : ' (document à licence non précisée : seule la valeur est reprise)'}`);
+      add(direct ? trn('Published depth') : trn('Based on'), trl`${direct ? '' : trn('published value: ')}${desc}${an.rep ? '' : trn(' (document with unstated licence: only the value is reused)')}`);
     }
-    add('Rule', rule || (method === 'cited' ? 'value taken as published' : MISSING));
-    add('Source altitude', sourceZ || MISSING);
-    add('Path source', o.src ?? MISSING);
+    add(trn('Rule'), rule || (method === 'cited' ? trn('value taken as published') : MISSING));
+    add(trn('Altitude source'), sourceZ || MISSING);
+    add(trn('Path source'), o.src ?? MISSING);
     // catacombs: the text mixes what is written and what is assumed, hence « What is known » rather than « Published text »
-    if (o.doc) add(cata ? 'What is known' : 'Published text', !cata && o.t !== 'hall' && o.sup ? `${o.doc} — assumed path` : o.doc);
+    if (o.doc) add(cata ? trn('What is known') : trn('Published text'), !cata && o.t !== 'hall' && o.sup ? trl`${o.doc} — assumed path` : o.doc);
     // documented halls and corridors: what is written, what is assumed (position, footprint, level, path)
-    if (o.dp) add('Written / assumed', o.dp);
+    if (o.dp) add(trn('Written / assumed'), o.dp);
     if (o.t === 'access') {
       // open contributions: name and direction declared by IDFM, ground shape from the Plan de voirie (pipeline.export.contributed_accesses)
       const titleSrc = (ids: string | null | undefined) => (ids ?? '').split('+').filter(Boolean).map(i => {
         const s = m.sources[i];
         return s ? `${s.title ?? i}${s.license ? ` (${s.license})` : ''}` : i;
       }).join(' ; ');
-      if (o.nor) add('Name declared by IDFM', o.nor);
-      if (o.na) add('Entrance', `${o.na}${o.se ? ` · ${o.se}` : ''} — no stairway or corridor drawn`);
-      else if (o.nor) add('Entrance', `confirmed by IDFM${o.se ? ` · ${o.se}` : ''}`);
-      if (o.sa) add('Attribute source', titleSrc(o.sa));
-      if (o.fs) add('Ground shape', `stair footprint, Plan de voirie of the Ville de Paris (${o.fr ?? 'appariement sans ambiguïté'}) — ${titleSrc(o.fs)}; entrance altitude unchanged`);
+      if (o.nor) add(trn('Name declared by IDFM'), o.nor);
+      if (o.na) add(trn('Entrance'), trl`${o.na}${o.se ? ` · ${o.se}` : ''} — no stairway or corridor drawn`);
+      else if (o.nor) add(trn('Entrance'), trl`confirmed by IDFM${o.se ? ` · ${o.se}` : ''}`);
+      if (o.sa) add(trn('Attribute source'), titleSrc(o.sa));
+      if (o.fs) add(trn('Ground shape'), trl`stair footprint, Plan de voirie of the Ville de Paris (${o.fr ?? trn('unambiguous match')}) — ${titleSrc(o.fs)}; entrance altitude unchanged`);
     }
-    if (o.la != null || o.ha != null) add('Section', `${o.la != null ? fr(o.la) : '?'} × ${o.ha != null ? fr(o.ha) : '?'} m${o.sd ? ' (valeur d’affichage par défaut)' : ''}`);
+    if (o.la != null || o.ha != null) add(trn('Section'), trl`${o.la != null ? fr(o.la) : '?'} × ${o.ha != null ? fr(o.ha) : '?'} m${o.sd ? trn(' (default display value)') : ''}`);
     const docHall = o.t === 'hall' && !!o.dp;   // hall documented by a text: level set by the project, not by OSM
-    if (o.nv != null) add(gp ? 'Niveau' : 'Niveau OSM', gp ? `${fr(o.nv, Number.isInteger(o.nv) ? 0 : 1)} (${docHall ? 'étage choisi par le projet, voir « Écrit / supposé »' : 'étage OpenStreetMap'}; displayed rank ${o.rank > 0 ? '+' : ''}${o.rank})` : String(o.nv));
-    if (gp) add(isLargeHub(gp) ? 'Hub' : 'Interior', `${gp.display_name} — ${docHall ? 'salle absente d’OpenStreetMap, connue par des textes : plancher selon « Écrit / supposé »' : 'plancher déduit de l’étage OSM, calé sur le sol et les quais du modèle'}: not a measured elevation`);
-    const marks = [o.sup ? (labelTrace ?? (cata && /emprise du puits non connues/.test(o.doc ?? '') ? 'assumed shaft: shape and footprint not known' : 'assumed path')) : null, method === 'heuristic' ? 'estimated altitude (typical value), not a measurement' : null, o.aer ? 'elevated' : null, o.cl, o.rep ? null : 'path not republishable (source licence)'].filter(Boolean).join(' · ');
+    if (o.nv != null) add(gp ? trn('Level') : trn('OSM level'), gp ? trl`${fr(o.nv, Number.isInteger(o.nv) ? 0 : 1)} (${docHall ? trn('storey chosen by the project, see « Written / assumed »') : trn('OpenStreetMap storey')}; displayed rank ${o.rank > 0 ? '+' : ''}${o.rank})` : String(o.nv));
+    if (gp) add(isLargeHub(gp) ? trn('Hub') : trn('Interior'), trl`${gp.display_name} — ${docHall ? trn('hall missing from OpenStreetMap, known from texts: floor according to « Written / assumed »') : trn('floor inferred from the OSM storey, fitted to the ground and the model platforms')}: not a measured elevation`);
+    const marks = [o.sup ? (labelTrace ?? (cata && /footprint of the shaft unknown/.test(o.doc ?? '') ? trn('assumed shaft: shape and footprint not known') : trn('assumed path'))) : null, method === 'heuristic' ? trn('estimated altitude (typical value), not a measurement') : null, o.aer ? trn('elevated') : null, o.cl, o.rep ? null : trn('path not republishable (source licence)')].filter(Boolean).join(' · ');
     lines.push(dl);
     if (marks) lines.push(h('div', {class: o.sup || !o.rep ? 'note alerte' : 'note'}, marks));
     return lines;
@@ -828,7 +840,7 @@ function start(of: Data) {
   // ---- long profile (panel under the 3D view)
   const elProfile = document.createElement('section');
   elProfile.id = 'profile';
-  elProfile.setAttribute('aria-label', 'Long profile');
+  elProfile.setAttribute('aria-label', trn('Long profile'));
   elProfile.hidden = true;
   document.getElementById('carte-cadre')!.append(elProfile);
   const profileProbe = (q: PointProfile | null) => {
@@ -868,11 +880,11 @@ function start(of: Data) {
   // ---- tools placed on the map: search, views, help, reading map
   const places: Place[] = [
     // large hubs only: a station whose interior is modelled remains a « station » entry (which opens it)
-    ...of.hubs.filter(p => isLargeHub(p)).map(p => ({id: p.id, display_name: p.display_name, detail: `hub · ${p.lines.join(', ')}`, type: 'hub' as const, key: noAccents(`${p.display_name} ${p.lines.join(' ')}`)})),
+    ...of.hubs.filter(p => isLargeHub(p)).map(p => ({id: p.id, display_name: p.display_name, detail: trl`hub · ${p.lines.join(', ')}`, type: 'hub' as const, key: noAccents(`${p.display_name} ${p.lines.join(' ')}`)})),
     // (a station with the same name as its large hub, such as « Gare de Lyon », is not proposed twice)
     ...of.stations.filter(st => !duplicateOfLargeHub(of, st)).map(st => {
       const p = st.largeHub ? of.hubById.get(st.largeHub) : undefined;
-      const rep = isLargeHub(p) ? 'in a large hub' : datumInterior(p);
+      const rep = isLargeHub(p) ? trn('in a large hub') : datumInterior(p);
       return {id: st.id, display_name: st.display_name, detail: [st.lines.join(', ') || 'station', rep].filter(Boolean).join(' · '), type: 'station' as const, key: noAccents(`${st.display_name} ${st.lines.join(' ')}`)};
     })
   ];
@@ -887,7 +899,7 @@ function start(of: Data) {
         state.datum = c;
         majLayers(false);
         orientation.goA({center: c, zoom: 15}, 1000);
-        elBanner.textContent = `${l.display_name}: click its station (circled dot) to open it`;
+        elBanner.textContent = trl`${l.display_name}: click its station (circled dot) to open it`;
         return;
       }
       state.datum = null;
