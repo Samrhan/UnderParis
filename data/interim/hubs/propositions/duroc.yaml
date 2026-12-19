@@ -1,0 +1,31 @@
+# Propositions pour le Modeleur : station duroc (M10, M13). Documentaliste, 2026-12-14, lot deux_lignes_c_equipements.
+# Faits : data/interim/documentalist/deux_lignes_c_equipements_faits.jsonl (dlc_eq_028 à dlc_eq_031) et
+# campagne_m10_m11_095 (station M10 de 1937 sous la rue de Sèvres, M13 sous le boulevard des Invalides).
+#
+# Ce qu'OpenStreetMap décrit : « accès et liaisons seulement » : 9 escaliers, 2 salles, 1 escalier mécanique ; altitudes
+# tirées des étages OSM (10 objets), 2 tracés supposés. Une salle OSM correspond peut-être à la salle de recette de
+# dlc_eq_031 : à rapprocher, ne pas doubler.
+#
+# ORDRE VERTICAL : au croisement (ouvrage de 1937 sous la place Léon-Paul-Fargue), les voies M10 passent SOUS les voies
+# M13 (dlc_eq_028, Wikipédia de, confiance 0,55). Les quais ne se croisent pas : stations en L (dlc_eq_029), donc
+# l'ordre des quais eux-mêmes n'est pas écrit.
+# HAUTEUR : non écrite. Remaniement de 1937 : décrit (dlc_eq_030), sans cote.
+
+propositions:
+
+- id: dlc_dur_salle_recette
+  link_kind: hall
+  station: duroc
+  display_name: salle de recette (1993)
+  written: ["salle de recette d'où l'on choisit couloir ou sortie (dlc_eq_031)"]
+  assumed: "niveau, dimensions"
+  osm: "Deux salles OSM exportées : rapprocher."
+  action: annoter la salle OSM si elle correspond ; sinon rien
+
+- id: dlc_dur_ordre_m10_m13
+  link_kind: constraint
+  station: duroc
+  display_name: voies M10 sous les voies M13 au croisement
+  written: ["dlc_eq_028", "stations de 75 m disposées en L (dlc_eq_029)"]
+  assumed: "écart vertical ; ordre des quais"
+  action: contrainte « au-dessous » sur les voies au croisement seulement (confiance moyenne)

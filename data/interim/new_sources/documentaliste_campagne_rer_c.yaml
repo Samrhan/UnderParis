@@ -1,0 +1,221 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots rer_c_1, rer_c_2 et rer_c_3. Consultation : 2026-12-13.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque.
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Vue N = image BookReader page=nN (feuillet archive.org N+1).
+sources:
+- id: archiveorg_geniecivil3318unse
+  title: 'Le Génie civil, t. XXXIII (mai-octobre 1898) ; article A. Dumas, « Nouvelles lignes concédées à la Compagnie de l''Ouest » (n° 1, 7 mai 1898, p. 1-6)'
+  url: https://archive.org/details/geniecivil3318unse
+  format: texte OCR (djvu.txt) + images de pages
+  license: 'domaine public probable (revue de 1898) ; aucune licence déclarée sur archive.org : traitée comme inconnue'
+  republishable: non
+  date: '2026-12-13'
+  sha256: 5241eed793b02da61c0e1110213a3f360b423cb508c94d37f029f7ee996d910e
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil3318unse/geniecivil3318unse_djvu.txt
+  files_annexes:
+  - file: data/raw/archiveorg_geniecivil3318unse/geniecivil3318unse_page_numbers.json
+    sha256: 105667b99059da429833b5680b273eb5897acf39de22d5189b1a2643a9ee1a21
+  - file: data/raw/archiveorg_geniecivil3318unse/vue11.jpg
+    sha256: 72b3270b67b8d006c04553e6636c93b1c2ea8ba54bb81ebb16022808fa68f4f7
+    nature: page 4 (feuillet 12)
+  - file: data/raw/archiveorg_geniecivil3318unse/vue12.jpg
+    sha256: e132bc853be2d682344be1699be5bf9c4d4aba03c6870079f3547df4fe084eb8
+    nature: page 5 (feuillet 13)
+  layer: tracks
+  note: 'Ligne Courcelles - Champ-de-Mars (actuelle branche VMI du RER C) : quadruplement de la ligne d''Auteuil entre Courcelles et
+    l''avenue Henri-Martin (Pereire, Neuilly, avenue du Bois-de-Boulogne), séparation d''avec la ligne d''Auteuil (cote 48,20), souterrains de
+    Passy (340 m avant Boulainvilliers, 275 m après), station de Boulainvilliers en tranchée ouverte, descente à la cote 30 du Champ-de-Mars,
+    ligne des Invalides « peu au-dessus du niveau normal de la Seine ». Planche I (profils en travers des stations) non trouvée dans le scan.'
+  expected_contribution: 'coupes cotées (profils en travers fig. 6 à 11 avec cotes de rail et de terrain) ; texte descriptif'
+  useful_pages:
+  - page_journal: 1-6
+    sheets: 9-14
+    nature: 'article complet ; p. 4 : altitudes 48,20 et 30, souterrains, Boulainvilliers, profils en travers cotés fig. 6-11'
+- id: archiveorg_geniecivil3418unse
+  title: 'Le Génie civil, t. XXXIV (novembre 1898 - avril 1899) ; articles sur la nouvelle gare d''Orsay (n° 3, p. 33-36) et le prolongement
+    de la ligne d''Orléans place Walhubert - quai d''Orsay (A. Boudon, n° 10, p. 145-147 ; n° 11, p. 162-164)'
+  url: https://archive.org/details/geniecivil3418unse
+  format: texte OCR (djvu.txt) + images de pages
+  license: 'domaine public probable (revue de 1898-1899) ; aucune licence déclarée sur archive.org : traitée comme inconnue'
+  republishable: non
+  date: '2026-12-13'
+  sha256: 250a5b2d209f12ead64a90afe82af0a0da4ff0fa9d1d649ab2f266be236ce110
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil3418unse/geniecivil3418unse_djvu.txt
+  files_annexes:
+  - file: data/raw/archiveorg_geniecivil3418unse/geniecivil3418unse_page_numbers.json
+    sha256: 5e56ca366f275e354227ccc2377d1fff082a609890d6997e692b5d23027967de
+  - file: data/raw/archiveorg_geniecivil3418unse/vue46.jpg
+    sha256: c3d5871028d1f0526882a1f3170ebb502d9d98d1f560d170c5a805917c8aa242
+    nature: page 33 (feuillet 47)
+  - file: data/raw/archiveorg_geniecivil3418unse/vue204.jpg
+    sha256: 1a8d4ef72898ad17a309a576dfe74d959acd34e929292ddf8925dc943bf816f9
+    nature: page 163 (feuillet 205)
+  layer: voies, pieton
+  note: 'Gare d''Orsay : voies à 5 m sous la chaussée, fouille à 5,50 m, fondations 1,50 à 2,50 m sous le niveau ordinaire de la Seine.
+    Austerlitz : souterrain de 66 m sous l''administration, rampe 11 mm/m, voûte place Walhubert (rails à 5 m sous la clé). Station du
+    quai Saint-Michel : 215 m, trottoirs 2,50 m, rails à 5,80 m sous les poutres, 3 escaliers, 26 baies dans le mur de quai. Fig. 2 (plan du
+    sous-sol d''Orsay), fig. 7 (coupe de la gare Saint-Michel), fig. 9 (coupe quai des Grands-Augustins) : coupes à lire par un Lecteur.'
+  expected_contribution: 'coupes (fig. 4, 7, 9) ; plan du sous-sol d''Orsay (fig. 2) ; texte descriptif coté'
+  useful_pages:
+  - page_journal: 33-36
+    sheets: 47-50
+    nature: gare d'Orsay, sous-sol, fig. 2 plan du sous-sol et des voies
+  - page_journal: 145-147
+    sheets: 185-187
+    nature: sortie d'Austerlitz, souterrain place Walhubert (fig. 2 à 5)
+  - page_journal: 162-164
+    sheets: 204-206
+    nature: station du quai Saint-Michel (fig. 6, 7), place Saint-Michel (fig. 8), quai des Grands-Augustins (fig. 9)
+  - page_journal: 107
+    nature: traction électrique ; ligne de 3 700 m dont 3 100 m souterrains
+- id: archiveorg_geniecivil4119unse
+  title: Le Génie civil, t. XLI (mai-octobre 1902)
+  url: https://archive.org/details/geniecivil4119unse
+  format: texte OCR (djvu.txt)
+  license: 'domaine public probable ; aucune licence déclarée : traitée comme inconnue'
+  republishable: non
+  date: '2026-12-13'
+  sha256: ecebfddf9d07ff8051de06b4c4e5dbdbe92ca4d288dfadb3a58b8c4cb61e18bb
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4119unse/geniecivil4119unse_djvu.txt
+  note: 'Parcouru : rien sur les gares du RER C dans Paris (seulement la ligne Invalides - Versailles, station de Chaville-Vélizy, vers la
+    l. 16851 de l''OCR, hors priorité).'
+  expected_contribution: aucun pour Paris
+- id: igedd_ae_austerlitz_2019
+  title: 'Ae (CGEDD), avis délibéré n° 2019-79 du 4 décembre 2019 : modernisation de la gare d''Austerlitz et construction de l''ensemble
+    immobilier A7A8 (75)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/191204_modernisation_gare_austerlitz_envoi_75_delibere_cle51112f.pdf
+  format: PDF (22 p., texte)
+  license: non précisée (document administratif)
+  republishable: non
+  date: '2026-12-13'
+  sha256: fb69ac5d955eff3ca763332deff1d037771888145d7289ed70793761e91d6f5f
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_austerlitz_2019/avis.pdf
+  layer: pedestrian
+  note: 'Pauvre en intérieur : l''Ae note que les travaux de correspondance métro 5 et 10 / RER C (gare souterraine) / grandes lignes ne
+    sont pas détaillés. Crue 1910 à 34,70 m NGF, nappe alluviale 27 à 30 m NGF. L''étude d''impact elle-même (enquête 2020) est sur un
+    site inaccessible.'
+  expected_contribution: texte descriptif (niveaux relatifs, repères d'eau)
+  useful_pages:
+  - page_pdf: 6
+    nature: RER C souterrain, grandes lignes au sol
+  - page_pdf: 9
+    nature: crue de référence
+  - page_pdf: 10
+    nature: water_table
+- id: igedd_decision_porte_maillot_eole_2018
+  title: 'Ae (CGEDD), décision du 4 mai 2018 après examen au cas par cas : création de la gare souterraine Porte Maillot et aménagements
+    annexes (prolongement du RER E vers l''ouest)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/180504_decision_gare_porte_maillot_eole_cle08db93.pdf
+  format: PDF (5 p., texte)
+  license: non précisée (document administratif)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 86f403431f76a25722ee81a05cce5d865f6847cb7cefd37230690d5c230e353b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_decision_porte_maillot_eole_2018/decision.pdf
+  layer: pedestrian
+  note: 'Correspondance RER C modifiée par une circulation élargie (couloir avec commerces) ; gare EOLE à deux quais latéraux sur six niveaux ;
+    reprise de la salle des billets de la ligne 1. Aucune cote.'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 2
+    nature: description du projet
+- id: afgc_porte_maillot_2021
+  title: 'AFGC, fiche chantier « La gare Porte Maillot » (Eole), 2021'
+  url: https://www.afgc.asso.fr/app/uploads/2021/10/11-Gare-de-la-Porte-Maillot.pdf
+  format: PDF (3 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 12078b01980c7150d56f5f4714f8a91d74e6b32b3aa5a5add6038295897717e3
+  access: ok
+  access_state: ok
+  file: data/raw/docs/afgc_porte_maillot_2021/gare_porte_maillot.pdf
+  layer: pedestrian
+  note: 'Distincte de afgc_porte_maillot_2020 (déjà au registre). Hall de correspondance vers le RER C et la ligne 1 ; la gare jouxte le
+    RER C ; plan de situation p. 2 (gare en gris, RER C voisin), vue 3D p. 3. Dimensions de la gare EOLE.'
+  expected_contribution: plans (situation de la gare EOLE par rapport au RER C) ; texte
+  useful_pages:
+  - page_pdf: 1
+    nature: chiffres clés, hall de correspondance
+  - page_pdf: 2
+    nature: environnement (RER C, ligne 1, RER A), plan
+- id: region_idf_austerlitz_liaisons_2026
+  title: 'Région Île-de-France, « RER C : création de liaisons verticales entre les quais de surface et souterrains de la gare de
+    Paris-Austerlitz » (délibération CP2026-062)'
+  url: https://www.iledefrance.fr/tous-les-services/ma-region-pres-de-chez-moi/transport-et-mobilite/transports-en-commun/250726-rer-c-creation-de-liaisons-verticales-entre-les-quais-de-surface-et-souterrains-de-la-gare-de-paris-austerlitz
+  format: page web
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: null
+  note: 'Lue en ligne, non téléchargée. Projet : prolonger l''ascenseur, 4 trémies, 2 escaliers mécaniques, 2 escaliers fixes entre quais
+    souterrains (RER C) et quais de surface.'
+  expected_contribution: texte descriptif (projet)
+- id: sncf_gc_cp_saint_michel_2022
+  title: 'SNCF Gares & Connexions, communiqué de presse : rénovation de la gare de Saint-Michel Notre-Dame (août 2022)'
+  url: https://www.garesetconnexions.sncf/sites/default/files/2022-08/COMMUNIQUE_DE_PRESSE_RENOVATION_DE_LA_GARE_DE_SAINT_MICHEL_NOTRE_DAME.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: robots.txt de garesetconnexions.sncf en 403 (hôte considéré fermé). Ajouté à a_telecharger.jsonl.
+  expected_contribution: 'texte descriptif (escaliers mécaniques, ascenseur, baies anti-crue)'
+- id: idfm_comites_travaux_rer_c
+  title: 'Île-de-France Mobilités : comités de ligne / travaux du RER C (20/06/2019 ; grands travaux été 2021-2022 ; 07/05/2026 lignes C et V)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/8aee9a20-81ae-4d3d-ad92-7928c0a7c7c5_Comit%C3%A9+de+ligne+Travaux+RER+C+20062019-+VF.pdf
+  format: PDF (trois documents)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: robots.txt de iledefrance-mobilites.fr en 403. Les trois adresses sont dans a_telecharger.jsonl.
+  expected_contribution: 'texte descriptif (travaux en gare : Invalides, Pont de l''Alma, Saint-Michel, Javel, Avenue Henri-Martin)'
+- id: pref_ep_austerlitz_2020
+  title: 'Préfecture d''Île-de-France : rapport de la commission d''enquête, modernisation de la gare d''Austerlitz et ensemble A7A8 (enquête
+    du 29/06 au 31/07/2020)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/Documents-publications/Consultations/Enquetes-publiques/Rapport-de-la-commission-d-enquete-projet-Austerlitz
+  format: page web + PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: page en 403 au téléchargeur. Ajoutée à a_telecharger.jsonl.
+  expected_contribution: 'texte descriptif (correspondances métro, RER C, grandes lignes)'
+- id: travaux_581_1983_vmi
+  title: 'Fournier et Muse, « Nouvelle liaison ferroviaire Vallée de Montmorency - Invalides », Travaux n° 581, oct. 1983, p. 33-43 ; Delpech,
+    « Liaison ferroviaire Vallée de Montmorency - Ermont - Les Invalides (VMI) », Travaux n° 632, mai 1988, p. 44-55'
+  url: https://structurae.net/fr/litterature/article-de-revue/liaison-ferroviaire-vallee-de-montmorency-ermont-les-invalides-vmi
+  format: références bibliographiques (Structurae)
+  license: sous droits
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: 'Aucune copie en ligne trouvée. Seuls documents techniques connus sur les gares VMI (Kennedy, Foch, Porte Maillot, Pereire, Porte de
+    Clichy, Saint-Ouen). Même cas : Barbier et Taralon, Travaux n° 613 (sept. 1986), gare Saint-Michel du RER B et correspondances RER C.'
+  expected_contribution: coupes et plans des gares VMI (inaccessibles)

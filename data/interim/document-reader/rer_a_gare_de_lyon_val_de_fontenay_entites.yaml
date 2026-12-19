@@ -1,0 +1,90 @@
+# Entités proposées par le lecteur de documents, lot rer_a_gare_de_lyon_val_de_fontenay
+# (demande d'examen au cas par cas, aile de Bercy de la gare de Lyon, SNCF G&C 13/02/2023 ;
+#  plans d'enquête parcellaire de l'accès Ouest de Val de Fontenay, géomètre pour la RATP, 2022-2023 ;
+#  plan général des travaux du pôle de Val de Fontenay, Egis 2020).
+# ENTITES.yaml ne couvre aucune de ces gares : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous ; `station` = identifiant de
+# data/interim/document_campaign/etat.json.
+sources:
+- sncfgc_casparcas_aile_bercy_gdl_2023
+- vdm_ep_pole_vdf_plans_parcellaires
+- fontenay_pem_vdf_plan_general_travaux
+proposed_entities:
+# ---- Gare de Lyon ----
+- id: gdl_ouvrage_aile_bercy
+  display_name: Ouvrage souterrain commun de l'aile Bercy (gare de Lyon, 1975-1980)
+  type: structure
+  alias: [ouvrage commun, ouvrage à affectation ferroviaire, aile Bercy, Aile de Bercy]
+  station: gare_de_lyon
+  note: >-
+    niveaux 17, 21, 26, 30, 33 et 38 ; numéros sans unité ni repère écrits dans le document
+- id: gdl_allee_bercy_n38
+  display_name: Dalle « Allée de Bercy », niveau 38 (niveau des quais de la gare de surface)
+  type: hall
+  alias: [N38, Niveau 38, Niveau GARE, Allée de Bercy, dalle Allée de Bercy]
+  station: gare_de_lyon
+- id: gdl_aile_bercy_n33
+  display_name: Espace sous dalle « Aile de Bercy », niveau 33 (niveau de la rue de Bercy)
+  type: hall
+  alias: [N33, Niveau 33, Niveau RUE, Aile de Bercy]
+  station: gare_de_lyon
+- id: gdl_galerie_n30
+  display_name: Galerie technique (galerie mixte), niveau 30
+  type: corridor
+  alias: [N30, Niveau 30, galerie technique, Galerie Mixte, niveau technique]
+  station: gare_de_lyon
+  note: la coupe dessine aussi un « NIVEAU TECHNIQUE » entre N33 et N30 ; possiblement le même ensemble
+- id: gdl_salle_echanges_n26
+  display_name: Salle d'échanges RATP de la gare de Lyon (RER A, RER D, M14), niveau 26
+  type: hall
+  alias: [N26, Niveau 26, Salle d'échange, salle d'échange RATP, SALLE DES ÉCHANGES, salle d'échanges]
+  station: gare_de_lyon
+- id: gdl_quais_rer_d
+  display_name: Quais du RER D à la gare de Lyon (premier étage de quais sous la salle d'échanges)
+  type: platform
+  alias: [RER D, quais RER D]
+  station: gare_de_lyon
+  line: RER D
+  note: niveau 21 probable par élimination, NON écrit dans le document
+- id: gdl_quais_rer_a
+  display_name: Quais du RER A à la gare de Lyon (étage le plus bas)
+  type: platform
+  alias: [RER A, quais RER A]
+  station: gare_de_lyon
+  line: RER A
+  note: niveau 17 probable par élimination, NON écrit dans le document
+# ---- Val de Fontenay ----
+- id: vdf_quai2_rer_a
+  display_name: Quai 2 du RER A (direction Paris) à Val de Fontenay
+  type: platform
+  alias: [QUAI 2 Dir. PARIS, quai 2, quai 2 direction Paris, quai Paris]
+  station: val_de_fontenay_rer_a
+  line: RER A
+- id: vdf_acces_ouest
+  display_name: Accès Ouest de Val de Fontenay (liaison verticale avenue du Val de Fontenay - quai 2), projet RATP
+  type: access
+  alias: [accès Ouest, nouvel accès Ouest]
+  station: val_de_fontenay_rer_a
+  line: RER A
+- id: vdf_trefonds_pc0_acces_ouest
+  display_name: Tréfonds PC0 de l'accès Ouest (sous le niveau 56,80 m Lallemand, parcelle AJ 272)
+  type: zone
+  alias: [PC0, tréfonds]
+  station: val_de_fontenay_rer_a
+  note: volume juridique, pas un espace voyageurs
+- id: vdf_paso_nord
+  display_name: Passage souterrain Nord (PASO Nord) du pôle de Val de Fontenay, projet
+  type: corridor
+  alias: [PASO Nord, Passage souterrain (PASO) Nord]
+  station: val_de_fontenay_rer_a
+- id: vdf_paso_nord_sud
+  display_name: Passage souterrain Nord-Sud (PASO Nord-Sud) du pôle de Val de Fontenay, projet
+  type: corridor
+  alias: [PASO Nord-Sud]
+  station: val_de_fontenay_rer_a
+- id: vdf_quais_rer_e
+  display_name: Quai central du RER E à Val de Fontenay (aérien, sur le terre-plein de l'A86)
+  type: platform
+  alias: [quais RER E, quai central RER E]
+  station: val_de_fontenay
+  line: RER E

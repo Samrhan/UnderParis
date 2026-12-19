@@ -1,0 +1,39 @@
+# Propositions pour le Modeleur : station trocadero (M6, M9). Documentaliste, 2026-12-14, lot deux_lignes_c_equipements.
+# Faits : data/interim/documentalist/deux_lignes_c_equipements_faits.jsonl (dlc_eq_023 à dlc_eq_027) et faits plus
+# anciens : m6_054 à m6_056 (axes des stations, 6 accès, voûtes), m6_118 et hgc1900_m1_080 (deux accès d'origine),
+# etm05_016 et etm05_018 (souterrain de 1900), andd_gc1921_010 (correspondance M9 - M6, projet 1921), den_eq_022.
+#
+# Ce qu'OpenStreetMap décrit : « fragments » : 6 couloirs et 2 escaliers ; aucune liaison avec la surface exportée ;
+# une liaison supposée M6 - M9 de 103 m en plan et 7,2 m de dénivelée (règle:correspondance_supposee), sans texte.
+#
+# ORDRE VERTICAL : M9 sous la M6 (dlc_eq_023, Wikipédia de, sans référence, confiance 0,55). Recoupement indirect : en
+# 1975 deux escaliers mécaniques montent des quais M9 « vers la sortie et les correspondances » (dlc_eq_026).
+# HAUTEUR ENTRE LES DEUX LIGNES : non écrite. Aucune élévation d'escalier mécanique, aucun nombre de marches.
+# « Grande salle sous la place » : AUCUN texte trouvé ne la décrit (ni bulletins 1963-1982, ni Génie civil 1921).
+
+propositions:
+
+- id: dlc_tro_em_quais_m9
+  link_kind: link
+  station: trocadero
+  display_name: deux escaliers mécaniques compacts au départ des quais M9 (1975)
+  written: ["un par quai, vers la sortie et les correspondances, 16 juin 1975 (dlc_eq_026)"]
+  assumed: "élévation, niveau d'arrivée (salle ou couloir au-dessus des quais M9)"
+  osm: "Escaliers OSM exportés : 2 ; à rapprocher avant d'ajouter."
+  action: ajouter ou annoter (montée depuis chaque quai M9, sans dénivelée écrite)
+
+- id: dlc_tro_em_debouche_1973
+  link_kind: link
+  station: trocadero
+  display_name: escalier mécanique compact dans un débouché extérieur (1973)
+  written: ["dlc_eq_025"]
+  assumed: "débouché concerné, élévation"
+  action: ajouter comme accès mécanisé sans dénivelée
+
+- id: dlc_tro_ordre_m6_m9
+  link_kind: constraint
+  station: trocadero
+  display_name: M9 sous la M6
+  written: ["dlc_eq_023 (Wikipédia de)", "stations de 75 m (dlc_eq_024)"]
+  assumed: "écart (la liaison supposée actuelle porte 7,2 m : à garder comme supposé)"
+  action: contrainte « au-dessous » (confiance moyenne) ; ne pas changer la dénivelée supposée faute de valeur écrite

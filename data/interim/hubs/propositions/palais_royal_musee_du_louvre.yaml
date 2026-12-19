@@ -1,0 +1,57 @@
+# Propositions pour le Modeleur : pôle palais_royal_musee_du_louvre (Palais-Royal - Musée du Louvre, lignes 1 et 7).
+# Documentaliste, lot deux_lignes_b, 2026-12-14. Une entrée par salle ou liaison que les faits permettent de décrire :
+# ce qui est ÉCRIT (avec les faits), ce qui reste SUPPOSÉ, les désaccords (gardés), ce qu'OpenStreetMap décrit déjà.
+# Faits : data/interim/documentalist/deux_lignes_b_equipements_faits.jsonl (dlb_eq_038 à dlb_eq_041) et faits déjà au
+# dépôt : campagne_m1_008, campagne_m1_042, campagne_m1_091 à campagne_m1_094, hgc1900_m1_010. Aucune valeur mesurée sur
+# un dessin.
+#
+# Disposition écrite : quais « quasi parallèlement », L1 sous la rue de Rivoli, L7 sous la rue Saint-Honoré (Wikipédia,
+#   texte de la page) — et non en équerre : la consigne parlait de « deux stations en équerre », les textes lus disent
+#   parallèles.
+# Qui passe au-dessus de qui : AUCUNE phrase écrite pour Palais-Royal. Indices seulement : L1 « établie à fleur de sol »
+#   sous tablier métallique (Wikipédia ; 13 poutres de 13,50 m, dlb_eq_038, dlb_eq_039) ; L7 voûtée, en courbe. Près de
+#   Louvre - Rivoli, « le tunnel de la ligne 7 passant juste en dessous » de la ligne 1 (campagne_m1_090, autre station).
+#   Hauteur entre les lignes : INTROUVABLE.
+# Couloirs de correspondance : aucune longueur écrite. Galerie Valois (couloir d'accès de 1916 vers la rue de Valois) :
+#   40 m sur 6 m (campagne_m1_091) ; crypte de 15 m prolongeant la station L1 (campagne_m1_094).
+# OSM (poles.json) : qualité « fragments », 13 objets souterrains (9 couloirs, 5 escaliers, 1 escalier mécanique) ; quai
+#   L7 sans lien à la surface ; liaison supposée M1_M7 de 60,9 m, dénivelé 4,8 m (règle générique) ; composantes isolées :
+#   « Passage du Grand Louvre / Pyramide inversée / Allée de Rivoli » (Carrousel, écartée), accès « Place du Palais Royal,
+#   Rue de Valois, Place Colette, Rue Saint-Honoré » (gardée), 74 objets indoor sans nom (écartés).
+
+propositions:
+
+- id: prl_passerelle_m7
+  link_kind: hall
+  station: palais_royal_musee_du_louvre
+  display_name: passerelle (ou mezzanine) au-dessus des quais de la ligne 7
+  written:
+    - "escaliers et passerelle de la station L7 (dlb_eq_040)"
+    - "légende « Vue des quais depuis la mezzanine » (dlb_eq_041)"
+  assumed: "position le long des quais, hauteur au-dessus des quais, liaison vers la ligne 1"
+  osm: "Les 9 couloirs et 5 escaliers OSM sont en fragments ; vérifier si un couloir OSM franchit les voies L7 avant d'ajouter."
+  action: annoter_si_rapproche
+  disagreements:
+    - "Passerelle (texte) et mezzanine (légende) : peut-être le même ouvrage, non tranché."
+
+- id: prl_couverture_l1
+  link_kind: annotation
+  station: palais_royal_musee_du_louvre
+  display_name: tablier de la station de la ligne 1 (à fleur de sol)
+  written:
+    - "13 poutres principales par station (1899, dlb_eq_039) ; poutres métalliques de 13,50 m (1995, dlb_eq_038)"
+  assumed: "largeur intérieure (la portée de la poutre en est une borne haute, pas une largeur écrite)"
+  osm: "Sans objet."
+  action: annoter
+  disagreements: []
+
+- id: prl_correspondance_l1_l7
+  link_kind: link
+  station: palais_royal_musee_du_louvre
+  display_name: correspondance lignes 1 et 7
+  written:
+    - "accès de 1900 placé pour desservir à la fois la ligne 1 et la ligne projetée Palais-Royal - place du Danube (campagne_m1_042)"
+  assumed: "tracé, longueur, dénivelée (aucune valeur écrite)"
+  osm: "Liaison supposée M1_M7 déjà tracée (60,9 m, dénivelé 4,8 m) : rien à ajouter."
+  action: aucune
+  disagreements: []

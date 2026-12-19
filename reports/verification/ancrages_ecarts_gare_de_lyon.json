@@ -1,0 +1,11 @@
+[
+  {
+    "id": "ec_011",
+    "verdict": "agreement",
+    "rationale": "Lecture à l'aveugle (les deux cotes du candidat figuraient dans les champs a et b lus avant l'ouverture : lecture moins aveugle que pour sm_001 à sm_003). Bulletin RATP de septembre 1977, PDF p. 18, figure unique « Coupe de l'ouvrage \"Gare de Lyon\" » : niveau « GARE SNCF », « 21.10 » avec le triangle de niveau posé sur le dessus des deux quais (le train est plus bas, sur la voie) ; niveau « STATION RER », « 14.90 » avec le triangle sur le dessus du quai, le train étant plus bas dans le tunnel. Les deux cotes sont écrites sur la même figure et désignent des quais. Gare SNCF de banlieue souterraine = quais de l'actuel RER D ; station RER = RER A. Différence écrite quai-quai : 6,20 m ; aucun repère utilisé. Passage au rail dit dans le calcul (quai RER D 0,92 m, quai RER A 1,10 m) : 6,38 m. Raisonnable, mais ces hauteurs ne sont pas écrites dans le document et la hauteur des quais de la gare SNCF (projet en 1977, ouverte ensuite) n'est pas sûre : 2 × 0,1 est trop serré. Sigma relevé à 0,66 (0,3 par hauteur de quai). État : ouvrage commun SNCF/RATP construit d'un bloc (fouille unique de 23 m) ; RER A en service fin 1977, niveau SNCF encore à équiper (texte au futur) ; aucune confirmation postérieure dans ce lot ; les deux niveaux sont fixés par la même structure. Double emploi avec cn_030 et cn_032 (mêmes cotes) admis par D-027.1.",
+    "value_reread": "21.10 (quais gare SNCF) ; 14.90 (quai station RER) ; même coupe ; différence 6,20 m",
+    "source_consulted": "histolab_ratp_per001_197709, PDF p. 18 (rendu 200 dpi, zooms 450 à 900 dpi)",
+    "correction": {"sigma": 0.66, "rationale": "hauteurs de quai types non écrites, celle des quais SNCF incertaine : 0,3 m par hauteur ; sqrt(0,5² + 0,3² + 0,3²) = 0,66"},
+    "passage": 1
+  }
+]

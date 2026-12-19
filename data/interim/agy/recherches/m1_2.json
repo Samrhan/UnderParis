@@ -1,0 +1,698 @@
+{
+ "date": "2026-12-13T01:47:10",
+ "batch": "m1_2",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 1), en Île-de-France : Les Sablons (M1) ; Louvre - Rivoli (M1) ; Palais Royal - Musée du Louvre (M1, M7) ; Pont de Neuilly (M1) ; Porte de Vincennes (M1) ; Reuilly — Diderot (M1, M8) ; Saint-Mandé (M1) ; Saint-Paul (M1) ; Tuileries (M1). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Plan_de_la_station_terminus_de_la_Porte_de_Vincennes.jpg",
+   "title": "Plan de la station terminus de la Porte de Vincennes (Le Génie civil, t. 37, n° 12)",
+   "publisher": "Le Génie civil / Wikimedia Commons (A. Dumas)",
+   "year": "1900",
+   "type": "plan",
+   "stations": [
+    "Porte de Vincennes"
+   ],
+   "content": "Plan historique détaillant la disposition de la station terminus de la Porte de Vincennes lors de la mise en service de la ligne 1 en juillet 1900, avec sa boucle de retournement et ses deux demi-stations à quai central.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public (CC PDM 1.0)",
+   "seen": "result"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Datei:Boucle_Porte_de_Vincennes.JPG",
+   "title": "Plan de la boucle terminale de la Porte de Vincennes (vers 1900)",
+   "publisher": "Wikipédia germanophone (d'après Jean Tricoire, Un siècle de métro en 14 lignes, p. 132)",
+   "year": "1900",
+   "type": "plan",
+   "stations": [
+    "Porte de Vincennes"
+   ],
+   "content": "Plan technique d'époque représentant la boucle de retournement et la configuration des voies de la station terminus Porte de Vincennes vers 1900, avant sa modification lors du prolongement de 1934.",
+   "values": [],
+   "access": "free",
+   "license": "PD-alt-100 (domaine public présumé)",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Plan_g%C3%A9n%C3%A9ral_de_la_partie_du_m%C3%A9tro_de_Paris_mise_en_service_en_1900.jpg",
+   "title": "Plan général de la partie du métro de Paris mise en service en 1900",
+   "publisher": "Le Génie civil / Wikimedia Commons (A. Dumas, t. 37, p. 202, fig. 9)",
+   "year": "1900",
+   "type": "plan",
+   "stations": [
+    "Louvre - Rivoli",
+    "Palais Royal - Musée du Louvre",
+    "Porte de Vincennes",
+    "Reuilly — Diderot",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Plan général d'époque publié dans Le Génie civil montrant l'implantation du tronçon initial de la ligne 1 entre Porte de Vincennes et Porte Maillot lors de l'ouverture de 1900.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public (CC PDM 1.0)",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6473911x",
+   "title": "Le Génie civil, tome XXXVII, n° 12 (21 juillet 1900) : Le Métropolitain de Paris",
+   "publisher": "Le Génie civil (A. Dumas) / Bibliothèque nationale de France (Gallica)",
+   "year": "1900",
+   "type": "profile",
+   "stations": [
+    "Louvre - Rivoli",
+    "Palais Royal - Musée du Louvre",
+    "Porte de Vincennes",
+    "Reuilly — Diderot",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Étude technique de référence (pp. 197-219) décrivant la construction de la ligne 1 inaugurée en juillet 1900, avec plans de stations (dont Porte de Vincennes), profils en long, sections transversales des tunnels et méthodes de creusement à faible profondeur sous la rue de Rivoli.",
+   "values": [
+    "Ligne 1 initiale (Porte de Vincennes – Porte Maillot) : longueur 10,3 km"
+   ],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k133122g",
+   "title": "Le chemin de fer métropolitain municipal de Paris : description du réseau général, lignes en exploitation, type des ouvrages, usines et sous-stations électriques",
+   "publisher": "Ch. Béranger (Jules Hervieu, préface de Fulgence Bienvenüe) / Bibliothèque nationale de France (Gallica)",
+   "year": "1903",
+   "type": "section",
+   "stations": [
+    "Louvre - Rivoli",
+    "Palais Royal - Musée du Louvre",
+    "Porte de Vincennes",
+    "Reuilly — Diderot",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Ouvrage d'ingénierie accompagné de planches hors-texte décrivant les ouvrages types de la ligne 1 (voûtes en maçonnerie, tabliers métalliques, stations souterraines), les profils en long et les méthodes constructives du réseau initial.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://cartometro.com/cartes/metro-paris/",
+   "title": "Carto.metro — Plan détaillé des voies du métro de Paris",
+   "publisher": "Carto.metro (Franklin Jarrier)",
+   "year": "",
+   "type": "plan",
+   "stations": [
+    "Les Sablons",
+    "Louvre - Rivoli",
+    "Palais Royal - Musée du Louvre",
+    "Pont de Neuilly",
+    "Porte de Vincennes",
+    "Reuilly — Diderot",
+    "Saint-Mandé",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Carte topographique détaillée des voies, tunnels, aiguillages, raccordements, garages et quais de tout le réseau parisien, montrant notamment la boucle de Porte de Vincennes, les quatre voies entre Les Sablons et Porte Maillot et les croisements de Palais Royal (M1/M7) et Reuilly — Diderot (M1/M8).",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://neurasystems.pro/metro-paris/",
+   "title": "Le métro de Paris en profondeur — Carte 3D interactive",
+   "publisher": "Neura Systems",
+   "year": "",
+   "type": "data",
+   "stations": [
+    "Palais Royal - Musée du Louvre",
+    "Pont de Neuilly",
+    "Reuilly — Diderot",
+    "Saint-Mandé",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Visualisation 3D interactive modélisant la profondeur des stations et tunnels du métro de Paris et fournissant des estimations de profondeur pour plusieurs stations de la ligne 1 et la correspondance M1/M8 à Reuilly — Diderot.",
+   "values": [
+    "Reuilly — Diderot : profondeur environ -7 m à -13 m selon les lignes",
+    "Pont de Neuilly : profondeur environ -6 m",
+    "Saint-Mandé : profondeur environ -7 m",
+    "Palais Royal - Musée du Louvre : profondeur environ -6 m à -6,5 m",
+    "Tuileries : profondeur environ -6 m",
+    "Saint-Paul : profondeur environ -6 m"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/decouvrir/projets/metro-1-prolongement-a-val-de-fontenay/mediateque/enquete-publique-2020-2022",
+   "title": "Enquête publique (2020-2022) — Métro 1 : Prolongement à Val-de-Fontenay",
+   "publisher": "Île-de-France Mobilités",
+   "year": "2021",
+   "type": "profile",
+   "stations": [
+    "Porte de Vincennes",
+    "Saint-Mandé"
+   ],
+   "content": "Médiathèque officielle regroupant les pièces du dossier d'enquête préalable à la DUP (notice explicative, plans des travaux, étude d'impact, profils en long géologiques et hydrogéologiques et rapport de la commission d'enquête) décrivant le raccordement est de la ligne 1 et les impacts sur le secteur Vincennes / Saint-Mandé.",
+   "values": [
+    "Prolongement est de la ligne 1 (Château de Vincennes – Val-de-Fontenay) : longueur environ 4,8 à 5 km",
+    "Nouvelles stations du prolongement est : profondeur des quais 25 à 30 m",
+    "Arrière-gare de Val-de-Fontenay : profondeur au niveau des rails 15 à 31 m par rapport au terrain naturel"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.val-de-marne.gouv.fr/Actions-de-l-Etat/Environnement-et-prevention-des-risques/Enquetes-publiques-et-concertations-prealables/Prolongement-de-la-Ligne-1-du-metro-publication-du-rapport-de-la-commission-d-enquete",
+   "title": "Prolongement de la Ligne 1 du métro : publication du rapport de la commission d'enquête",
+   "publisher": "Préfecture du Val-de-Marne",
+   "year": "2022",
+   "type": "text",
+   "stations": [
+    "Saint-Mandé"
+   ],
+   "content": "Page officielle mettant à disposition le rapport (4,97 Mo) et les conclusions (2,12 Mo) de la commission d'enquête publique de 2022 sur le prolongement est de la ligne 1 au-delà de Saint-Mandé et Château de Vincennes, incluant l'analyse géologique et hydrogéologique ayant motivé l'avis défavorable.",
+   "values": [
+    "Prolongement est de la ligne 1 : longueur du tunnel environ 5 km"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/projets/metro-1-prolongement-a-val-de-fontenay",
+   "title": "Métro 1 — Prolongement à Val-de-Fontenay",
+   "publisher": "Île-de-France Mobilités",
+   "year": "2026",
+   "type": "text",
+   "stations": [
+    "Saint-Mandé"
+   ],
+   "content": "Page institutionnelle du projet présentant l'actualisation des études de tracé, de profil en long et de la nouvelle concertation de fin 2026 dans le prolongement du tronçon est de la ligne 1 (après Porte de Vincennes, Saint-Mandé et Château de Vincennes).",
+   "values": [
+    "Prolongement est de la ligne 1 : longueur environ 5 km"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/acces/",
+   "title": "Référentiel des arrêts : Accès",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": "",
+   "type": "data",
+   "stations": [
+    "Les Sablons",
+    "Louvre - Rivoli",
+    "Palais Royal - Musée du Louvre",
+    "Pont de Neuilly",
+    "Porte de Vincennes",
+    "Reuilly — Diderot",
+    "Saint-Mandé",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Jeu de données ouvert recensant l'ensemble des bouches, entrées et sorties de chaque station du métro de Paris (identifiants IDFM, intitulés, rattachement aux zones d'arrêt et coordonnées géographiques).",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/etat-des-ascenseurs/",
+   "title": "État des ascenseurs",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": "",
+   "type": "data",
+   "stations": [
+    "Les Sablons",
+    "Louvre - Rivoli",
+    "Palais Royal - Musée du Louvre",
+    "Pont de Neuilly",
+    "Porte de Vincennes",
+    "Reuilly — Diderot",
+    "Saint-Mandé",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Jeu de données ouvert inventoriant les équipements d'accès vertical (ascenseurs) des gares et stations franciliennes exploitées par la RATP et la SNCF ainsi que leur disponibilité en temps réel.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00085989",
+   "title": "Métropolitain, station Palais-Royal (notice Mérimée PA00085989)",
+   "publisher": "Ministère de la Culture (POP — Base Mérimée)",
+   "year": "2016",
+   "type": "text",
+   "stations": [
+    "Palais Royal - Musée du Louvre"
+   ],
+   "content": "Notice patrimoniale des Monuments historiques décrivant les accès protégés de la station Palais-Royal conçus par Hector Guimard (place du Palais-Royal et rue de Rivoli contre le mur du Louvre), inscrits en 1978 puis par arrêté du 12 février 2016.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://hal.science/hal-05752763",
+   "title": "Présentation de l'exposition et de son catalogue « Du premier métro au Grand Paris Express - Petite histoire de la géologie et grands travaux »",
+   "publisher": "HAL / Travaux du Comité français d'Histoire de la Géologie (COFRHIGÉO, Philippe Le Vigouroux)",
+   "year": "2025",
+   "type": "text",
+   "stations": [
+    "Louvre - Rivoli",
+    "Palais Royal - Musée du Louvre",
+    "Porte de Vincennes",
+    "Reuilly — Diderot",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Article scientifique en accès libre (COFRHIGÉO, 3e série, t. 39, pp. 33-38) présentant les archives géologiques, les coupes du sous-sol parisien et l'histoire des grands travaux depuis le premier métro de Fulgence Bienvenüe jusqu'au Grand Paris Express.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/patrimoine/un-jour-une-station-saint-paul",
+   "title": "Un jour, une station : Saint-Paul",
+   "publisher": "RATP",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Saint-Paul"
+   ],
+   "content": "Notice historique de l'exploitant détaillant l'accès d'origine conçu par Hector Guimard (endommagé en 1918 et démoli en 1922) et la création en 1963 de la crypte soutenue par des piliers lors de l'allongement des quais pour les rames à six voitures sur pneumatiques.",
+   "values": [
+    "Saint-Paul : longueur des quais d'origine (1900) 75 m",
+    "Saint-Paul : longueur des quais après allongement (1963) 90 m",
+    "Saint-Paul : extension en crypte à piliers d'environ 20 m"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.lecercleguimard.fr/fr/category/metropolitain/lhistoire-compliquee-de-lacces-de-la-station-tuileries-du-metro-de-paris-avant-et-avec-guimard/",
+   "title": "L’histoire compliquée de l’accès de la station Tuileries du métro de Paris, avant et avec Guimard",
+   "publisher": "Le Cercle Guimard (Frédéric Descouturelle)",
+   "year": "2025",
+   "type": "text",
+   "stations": [
+    "Tuileries"
+   ],
+   "content": "Étude d'archives en deux parties (décembre 2024 – janvier 2025) décrivant l'implantation à faible profondeur sous un tablier métallique rue de Rivoli, la conception de la petite salle des billets souterraine et la réalisation des deux accès découverts distincts d'entrée et de sortie.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/art-et-culture/ligne-1-la-fresque-vegetale-de-la-station-tuileries",
+   "title": "Ligne 1 : la fresque végétale de la station Tuileries",
+   "publisher": "RATP",
+   "year": "2023",
+   "type": "text",
+   "stations": [
+    "Tuileries"
+   ],
+   "content": "Présentation officielle du réaménagement artistique des quais de la station Tuileries inauguré le 1er juin 2023 (fresque « Échappée » de Cyprien Chabert, prévue jusqu'en 2030), avec les dimensions des onze tableaux posés par pelliculage sur les piédroits.",
+   "values": [
+    "Tuileries : 11 tableaux sur les deux quais d'environ 3 m de hauteur sur 4 à 20 m de longueur"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://grandpalaisrmn.fr/actualites/station-louvre-rivoli-dix-moulages-restaurez-par-nos-artisans-retrouvent-le-metro-parisien",
+   "title": "Station Louvre-Rivoli : dix moulages restaurés par nos artisans retrouvent le métro parisien",
+   "publisher": "GrandPalaisRmn",
+   "year": "2026",
+   "type": "text",
+   "stations": [
+    "Louvre - Rivoli"
+   ],
+   "content": "Article documentant l'aménagement culturel muséographique des quais de Louvre - Rivoli (initié en 1968 par André Malraux) et la campagne de restauration de 2026 portant sur les dix sculptures et moulages replacés dans les niches des quais.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.defense-92.fr/transports/il-y-a-trente-ans-la-ligne-1-du-metro-atteignait-la-defense-73231",
+   "title": "Il y a trente ans la ligne 1 du métro atteignait La Défense",
+   "publisher": "Defense-92.fr",
+   "year": "2022",
+   "type": "text",
+   "stations": [
+    "Pont de Neuilly"
+   ],
+   "content": "Dossier rétrospectif sur le prolongement du 1er avril 1992 au départ de Pont de Neuilly, détaillant l'abandon du tunnel sous-fluvial au profit de la traversée de la Seine sur le pont élargi, la forte rampe de raccordement et la réutilisation d'une section des tunnels de l'autoroute A14.",
+   "values": [
+    "Prolongement Pont de Neuilly – La Défense (1992) : longueur 2 365 m",
+    "Rampe entre le pont de Neuilly et le tunnel de la ligne 1 : pente 60 ‰"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.neuillysurseine.fr/les-allees-de-neuilly",
+   "title": "Les Allées de Neuilly",
+   "publisher": "Ville de Neuilly-sur-Seine",
+   "year": "2026",
+   "type": "text",
+   "stations": [
+    "Les Sablons",
+    "Pont de Neuilly"
+   ],
+   "content": "Dossier municipal présentant la requalification 2016-2026 de l'avenue Charles-de-Gaulle (RN13), comprenant la création de deux esplanades piétonnes au droit des accès des stations Les Sablons et Pont de Neuilly ainsi que la nouvelle gare routière RATP au-dessus du tunnel de Neuilly.",
+   "values": [
+    "Avenue Charles-de-Gaulle réaménagée : longueur 3,8 km",
+    "Espaces publics redessinés (dont parvis des stations Les Sablons et Pont de Neuilly) : surface 10 ha"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/metro-modernisation-de-la-ligne-8",
+   "title": "Métro : modernisation de la ligne 8",
+   "publisher": "Île-de-France Mobilités",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Reuilly — Diderot"
+   ],
+   "content": "Page institutionnelle présentant le programme de modernisation des infrastructures et d'adaptation des stations de la ligne 8 en vue du déploiement des rames MF19, concernant notamment le pôle de correspondance de Reuilly — Diderot.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/le-groupe-ratp/une-ligne-une-histoire-la-ligne-1-du-metro",
+   "title": "Une ligne, une histoire : la ligne 1 du métro",
+   "publisher": "RATP",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Les Sablons",
+    "Louvre - Rivoli",
+    "Palais Royal - Musée du Louvre",
+    "Pont de Neuilly",
+    "Porte de Vincennes",
+    "Reuilly — Diderot",
+    "Saint-Mandé",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Synthèse officielle de la RATP retraçant les grandes étapes constructives et de modernisation de la ligne 1 : ouverture de 1900, prolongements de 1934 (Vincennes, fin de la boucle de Porte de Vincennes), 1937 (Pont de Neuilly) et 1992 (La Défense), ainsi que l'automatisation intégrale de 2011-2013 avec portes palières.",
+   "values": [
+    "Ligne 1 (La Défense – Château de Vincennes) : longueur totale 16,6 km"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.louvre.fr/en/se-preparer/map-entrances-directions",
+   "title": "Map, entrances & directions — Musée du Louvre",
+   "publisher": "Musée du Louvre",
+   "year": "",
+   "type": "plan",
+   "stations": [
+    "Palais Royal - Musée du Louvre"
+   ],
+   "content": "Plan et guide des accès officiels du musée du Louvre précisant la liaison piétonne souterraine directe depuis les quais de la station Palais Royal - Musée du Louvre (lignes 1 et 7) vers la galerie du Carrousel du Louvre et le hall sous la Pyramide.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.histoireetpatrimoinedu12.fr/les-125-ans-de-la-ligne-1-dans-le-12e",
+   "title": "Les 125 ans de la ligne 1 dans le 12e",
+   "publisher": "Association Histoire et Patrimoine du 12e (conférence de Pierre Tullin)",
+   "year": "2025",
+   "type": "text",
+   "stations": [
+    "Porte de Vincennes",
+    "Reuilly — Diderot"
+   ],
+   "content": "Présentation d'une conférence historique appuyée sur plus de 250 documents et photographies d'archives (1898-1948) retraçant les chantiers, les contraintes de nappes phréatiques et les aménagements des stations du 12e arrondissement, dont Porte de Vincennes et Reuilly — Diderot.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Liste_des_stations_du_m%C3%A9tro_de_Paris_ayant_une_configuration_particuli%C3%A8re",
+   "title": "Liste des stations du métro de Paris ayant une configuration particulière",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Louvre - Rivoli",
+    "Porte de Vincennes",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Recensement technique des architectures singulières des stations parisiennes : les extensions en cryptes à piliers de 1963 à Louvre - Rivoli, Saint-Paul et Tuileries, le tablier métallique de Tuileries et les deux demi-stations à quai central de l'ancienne boucle de Porte de Vincennes.",
+   "values": [
+    "Louvre - Rivoli, Saint-Paul, Tuileries : allongement des quais de 75 m à 90 m en 1963 par création d'une crypte"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ligne_1_du_m%C3%A9tro_de_Paris",
+   "title": "Ligne 1 du métro de Paris",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Les Sablons",
+    "Louvre - Rivoli",
+    "Palais Royal - Musée du Louvre",
+    "Pont de Neuilly",
+    "Porte de Vincennes",
+    "Reuilly — Diderot",
+    "Saint-Mandé",
+    "Saint-Paul",
+    "Tuileries"
+   ],
+   "content": "Article de synthèse documentant le tracé, le profil en long (notamment la rampe record de 60 ‰ à Pont de Neuilly), les longueurs de quais (90 m ou 105 m selon les sections), les prolongements successifs et l'automatisation intégrale de la ligne 1.",
+   "values": [
+    "Ligne 1 : longueur totale 16,6 km",
+    "Rampe entre Esplanade de la Défense et Pont de Neuilly : déclivité 60 ‰ (plus forte pente du réseau)"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Palais-Royal_-_Mus%C3%A9e_du_Louvre_(m%C3%A9tro_de_Paris)",
+   "title": "Palais-Royal - Musée du Louvre (métro de Paris)",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Palais Royal - Musée du Louvre"
+   ],
+   "content": "Notice détaillée sur la disposition dissociée des quais de la ligne 1 (sous la rue de Rivoli) et de la ligne 7 (sous la rue Saint-Honoré), l'organisation sur plusieurs niveaux (salle de distribution, couloirs de correspondance M1/M7, galerie directe vers le Carrousel du Louvre) et les sept accès dont le Kiosque des Noctambules.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Porte_de_Vincennes_(m%C3%A9tro_de_Paris)",
+   "title": "Porte de Vincennes (métro de Paris)",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Porte de Vincennes"
+   ],
+   "content": "Description de l'implantation peu profonde sous le cours de Vincennes, de l'ancienne boucle terminale de 1900 composée de deux demi-stations (tunnel sud d'arrivée et tunnel nord de départ à quai central encadré par deux voies), de son remaniement de 1934 et de son carrelage plat crème d'origine.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Reuilly_-_Diderot_(m%C3%A9tro_de_Paris)",
+   "title": "Reuilly - Diderot (métro de Paris)",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Reuilly — Diderot"
+   ],
+   "content": "Notice décrivant les quais superficiels de la ligne 1 (1900, sous le boulevard Diderot, allongés à 105 m dans les années 1930), les quais plus profonds en courbe de la ligne 8 (1931, sous la rue de Reuilly), les couloirs de correspondance multi-niveaux et les accès sur le boulevard Diderot.",
+   "values": [
+    "Reuilly — Diderot (ligne 1) : longueur des quais 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pont_de_Neuilly_(m%C3%A9tro_de_Paris)",
+   "title": "Pont de Neuilly (métro de Paris)",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Pont de Neuilly"
+   ],
+   "content": "Notice documentant la mise en service en 1937 comme terminus occidental de la ligne 1 sous l'avenue Charles-de-Gaulle, la longueur des quais de 105 m, la modification lors du prolongement de 1992 vers La Défense et le raccordement vers la traversée de la Seine.",
+   "values": [
+    "Pont de Neuilly : longueur des quais 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Les_Sablons_(m%C3%A9tro_de_Paris)",
+   "title": "Les Sablons (métro de Paris)",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Les Sablons"
+   ],
+   "content": "Notice précisant l'implantation peu profonde sous l'avenue Charles-de-Gaulle (ouverte le 29 avril 1937), les quatre accès, le tunnel à quatre voies vers Porte Maillot (avec deux voies centrales de garage) ainsi que les croisements souterrains profonds avec les tunnels du RER A et du RER E.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Saint-Mand%C3%A9_(m%C3%A9tro_de_Paris)",
+   "title": "Saint-Mandé (métro de Paris)",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Saint-Mandé"
+   ],
+   "content": "Notice documentant l'ouverture en mars 1934 (sous le nom Tourelle) lors du prolongement vers Château de Vincennes, son implantation souterraine sous l'avenue de Paris entre la place du Général-Leclerc et la rue du Parc, et ses quais construits d'emblée à 105 m.",
+   "values": [
+    "Saint-Mandé : longueur des quais 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Louvre_-_Rivoli_(m%C3%A9tro_de_Paris)",
+   "title": "Louvre - Rivoli (métro de Paris)",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Louvre - Rivoli"
+   ],
+   "content": "Notice décrivant la station souterraine peu profonde sous la rue de Rivoli, son allongement en crypte à piliers de 1963 portant les quais à 90 m, son aménagement culturel de 1968, ses rénovations des années 2010 (pierre de Bourgogne, grès cérame) et son accès rue de l'Amiral-de-Coligny.",
+   "values": [
+    "Louvre - Rivoli : longueur des quais portée à 90 m (années 1960)"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Tuileries_(m%C3%A9tro_de_Paris)",
+   "title": "Tuileries (métro de Paris)",
+   "publisher": "Wikipédia en français",
+   "year": "",
+   "type": "text",
+   "stations": [
+    "Tuileries"
+   ],
+   "content": "Notice présentant la couverture à tablier métallique à très faible profondeur sous la rue de Rivoli, l'allongement des quais de 75 m à 90 m avec création d'une crypte en 1963, les accès et la décoration murale renouvelée en 2023.",
+   "values": [
+    "Tuileries : longueur des quais portée de 75 m à 90 m (avec crypte)"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.sortiesdumetro.fr/palais-royal-musee-du-louvre.html",
+   "title": "Sorties et accès — Station Palais Royal - Musée du Louvre",
+   "publisher": "SortiesDuMetro.fr",
+   "year": "",
+   "type": "data",
+   "stations": [
+    "Palais Royal - Musée du Louvre"
+   ],
+   "content": "Inventaire détaillé des sept sorties numérotées de la station (dont le passage Richelieu, la place du Palais-Royal avec escalator, la place Colette et l'accès souterrain direct n° 6 vers le Carrousel du Louvre).",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.sortiesdumetro.fr/porte-de-vincennes.html",
+   "title": "Sorties et accès — Station Porte de Vincennes",
+   "publisher": "SortiesDuMetro.fr",
+   "year": "",
+   "type": "data",
+   "stations": [
+    "Porte de Vincennes"
+   ],
+   "content": "Inventaire des quatre accès numérotés de la station Porte de Vincennes (rue du Général-Niessel et passage de la Voûte équipés d'escalators, avenue du Docteur-Arnold-Netter et rue des Pyrénées).",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.sortiesdumetro.fr/reuilly-diderot.html",
+   "title": "Sorties et accès — Station Reuilly - Diderot",
+   "publisher": "SortiesDuMetro.fr",
+   "year": "",
+   "type": "data",
+   "stations": [
+    "Reuilly — Diderot"
+   ],
+   "content": "Inventaire des quatre accès numérotés du pôle Reuilly — Diderot (boulevard Diderot, rue Claude-Tillier, rue de Reuilly et rue de Chaligny) en lien avec les quais des lignes 1 et 8.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.sortiesdumetro.fr/saint-mande.html",
+   "title": "Sorties et accès — Station Saint-Mandé",
+   "publisher": "SortiesDuMetro.fr",
+   "year": "",
+   "type": "data",
+   "stations": [
+    "Saint-Mandé"
+   ],
+   "content": "Inventaire des cinq sorties numérotées de la station Saint-Mandé (avenue Joffre et avenue Foch dotées d'escalators, avenue du Général-de-Gaulle, rue du Parc et place de la Prévoyance).",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 678
+}

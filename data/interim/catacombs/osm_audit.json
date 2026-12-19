@@ -1,0 +1,38 @@
+{
+ "query": "data/raw/osm/catacombes_parcours.overpassql",
+ "osm_base": "2026-12-14T11:09:03Z",
+ "elements_rendered": 689,
+ "underground_paths_access_restricted_non_rendered": {
+  "nodes": "0",
+  "ways": "4",
+  "relations": "0",
+  "total": "4"
+ },
+ "useful_by_class": {
+  "route_public": 3,
+  "index_route": 2,
+  "context_denfert": 12
+ },
+ "kept_non_by_category": {
+  "underground_other": 60,
+  "attraction_or_museum": 8,
+  "historic": 135,
+  "entrance": 429,
+  "other": 2,
+  "underground_entrance": 1,
+  "underground_site_distinct_outside_perimeter": 1,
+  "underground_railway_track": 23,
+  "underground_historic": 1,
+  "underground_path": 10,
+  "path": 2
+ },
+ "route": {
+  "paths_traces": 0,
+  "traced_length_m": 0,
+  "stairs_traces": 0,
+  "with_level": 0,
+  "with_layer": 0,
+  "continuity_entrance_exit": false
+ },
+ "distance_straight_museum_exit_m": 497.1
+}

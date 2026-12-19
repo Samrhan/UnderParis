@@ -1,0 +1,66 @@
+# Sources nouvelles déclarées par le documentaliste, lot « saint_lazare_opera_equipements ». Consultation : 2026-12-14.
+# Question : équipements chiffrés (escaliers mécaniques, trottoirs roulants, couloirs) et niveaux nommés des stations
+# Saint-Lazare (M3, M12, M13, M14) et Opéra (M3, M7, M8), pôle du modèle saint_lazare_auber_opera.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, non redéclarées (faits tirés ici) : histolab_ratp_per001_196707, _196811, _197003, _197011, _197106,
+# _197209, _197211, _197305, _197401, _197404, _197409, _197504, _197611_sp__cial, histolab_ratp_per003_198801 ;
+# apport_eole_eia_2018_chap2 (fourni par l'utilisateur, lecture seule) ; wikipedia_fr (pages « Saint-Lazare (métro de
+# Paris) » et « Ligne 14 du métro de Paris », révision 241090211) ; wikipedia_en (« Paris Métro Line 14 »).
+# Lus sans fait nouveau : histolab_ratp_per001_197301 (approbation de la salle Caumartin), _197309, _197411, _197501,
+# _197806 (Saint-Lazare cité sans équipement) ; Génie civil t. XLII (1903, déjà exploité : gc03_m3m6_*, m3_127 à m3_133).
+sources:
+- id: structurae_saint_lazare_m14
+  title: 'Structurae : fiche « Saint-Lazare Metro Station (Line 14) » (structure 20011030)'
+  url: https://structurae.net/en/structures/saint-lazare-metro-station-line-14
+  format: HTML
+  license: inconnue (base Structurae ; extrait de Wikipédia EN sous CC BY-SA)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 43926ae252678f5dc00647c26c6fb48e73e0d7118d5a0008890084454d8af28e
+  access: ok
+  access_state: ok
+  file: data/raw/structurae_saint_lazare_m14/page.html
+  layer: pedestrian
+  note: 'Puits cylindrique (« cylindrical pit ») ; intervenants (RATP, Arte Charpentier, RFR). Bibliographie utile, non en ligne :
+    Rauzy, Travaux n° 705 (1995) ; Vergnaux, Tunnels et Ouvrages Souterrains n° 153 (1999) ; Edwards et Calloch, Construction
+    métallique n° 3 (2005) ; Formes et Structures n° 127. 1 fait (slo_eq_043).'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: null
+    nature: 'notes et bibliographie de la fiche'
+- id: arte_charpentier_meteor_saint_lazare
+  title: 'Arte Charpentier (architecte) : page de projet « Meteor Saint Lazare » (2003)'
+  url: https://www.arte-charpentier.com/en/projects/meteor-saint-lazare/
+  format: HTML
+  license: inconnue (site d'agence)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 820163b5f9bddc6c38a292b4c2a26b3c13152985e42207e25b222322e201eb25
+  access: ok
+  access_state: ok
+  file: data/raw/arte_charpentier_meteor_saint_lazare/page.html
+  layer: pedestrian
+  note: 'Lentille 15,5 m x 4 m (Wikipédia : 15,8 x 4,3 m) ; puits répartissant les services sur plusieurs niveaux ; deux escaliers
+    mécaniques, un escalier central et un appareil incliné pour PMR. Aucune profondeur ni dénivelée. 3 faits (slo_eq_042, 044, 045).'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: null
+    nature: 'texte « Concept » et « Specificities »'
+- id: ratp_etat_ascenseurs_saint_lazare_m14
+  title: 'RATP : page « État des ascenseurs du Métro 14 à la station Saint-Lazare »'
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_R_2070939383/ART_IDFM_462374
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'robots.txt autorise le chemin, mais le serveur répond 403 à l''outil du projet (trois essais de l''outil, une seule
+    commande). Non retenté autrement. Un moteur de recherche en cite des libellés de niveaux (« Niveau -5 [quai] », « Niveau -4 »
+    salle au-dessus des quais, « Niveau 0 » cour de Rome) : piste seulement, aucun fait.'
+  expected_contribution: niveaux nommés et ce que relie chaque ascenseur
+  useful_pages: []

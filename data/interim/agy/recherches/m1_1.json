@@ -1,0 +1,651 @@
+{
+ "date": "2026-12-13T01:35:52",
+ "batch": "m1_1",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 1), en Île-de-France : Argentine (M1) ; Bastille (M1, M5, M8) ; Bérault (M1) ; Champs-Élysées - Clemenceau (M1, M13) ; Château de Vincennes (M1) ; Concorde (M1, M8, M12) ; Esplanade de La Défense (M1) ; Franklin D. Roosevelt (M1, M9) ; George V (M1) ; Hôtel de Ville (M1, M11). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://archive.org/details/lechemindefermt01biengoog",
+   "title": "Le chemin de fer métropolitain municipal de Paris (avec préface de Fulgence Bienvenüe)",
+   "publisher": "Ch. Béranger (numérisé sur Internet Archive)",
+   "year": "1903",
+   "type": "section",
+   "stations": [
+    "Bastille",
+    "Hôtel de Ville",
+    "Concorde",
+    "Champs-Élysées - Clemenceau",
+    "Franklin D. Roosevelt",
+    "George V",
+    "Argentine"
+   ],
+   "content": "Monographie d'ingénierie de référence de Jules Hervieu sur la construction de la ligne 1 (lots 3 à 8), comportant le profil en long complet (planche IV), les coupes types voûtées et à tablier métallique (planche V), le plan et l'élévation de la station Bastille au-dessus du canal Saint-Martin (fig. 6 et pl. V fig. 13), ainsi que la construction détaillée des stations Hôtel de Ville, Concorde, Champs-Élysées, Marbeuf (Franklin D. Roosevelt), Alma (George V) et Obligado (Argentine).",
+   "values": [
+    "Longueur des stations à tablier métallique (Hôtel de Ville, Concorde, Champs-Élysées) : 75 m",
+    "Largeur dans œuvre des stations à tablier métallique : 13,30 m",
+    "Ouverture totale des stations voûtées (Marbeuf, Alma, Obligado) : 14,14 m, quais latéraux de 4,10 m",
+    "Hauteur hors œuvre des stations voûtées : 6,90 m ; profondeur sous radier ~8 m ; rail à ~7 m sous la chaussée ; descente voyageurs ~6 m (quais à 1,02 m au-dessus du rail)",
+    "Altitude du sol entre rue de Lyon et Champs-Élysées : entre 33 m et 37 m",
+    "Bastille (M1) : pont sous rails de 20 m de portée (105 t), pont sous chaussée de 20 m (270 t), élargissement de la place de 40 m, quais de 4 m de large, tranchée couverte à tablier métallique de 103 m vers la rue de Lyon, courbes de rayon 50 m séparées par un alignement droit de 33,45 m",
+    "Concorde (M1, passage sous le collecteur d'Asnières) : niveau du rail à 11,43 m sous la chaussée, fond de fouille à 5,82 m sous la nappe souterraine rencontrée à la cote 25,70 m",
+    "Hôtel de Ville (M1) : béton de fondation de la chaussée de la rue de Rivoli reposant directement sur le tablier métallique"
+   ],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "open"
+  },
+  {
+   "url": "https://cartometro.com/documents/CartoMetroParis.v4.15.pdf",
+   "title": "CartoMetro Paris — Plan détaillé du métro de Paris (voies, quais, niveaux, couloirs et raccordements, v4.15)",
+   "publisher": "CartoMetro (Franklin Jarrier)",
+   "year": "2025",
+   "type": "plan",
+   "stations": [
+    "Argentine",
+    "Bastille",
+    "Bérault",
+    "Champs-Élysées - Clemenceau",
+    "Château de Vincennes",
+    "Concorde",
+    "Esplanade de La Défense",
+    "Franklin D. Roosevelt",
+    "George V",
+    "Hôtel de Ville"
+   ],
+   "content": "Carte topographique détaillée au format PDF de l'ensemble du métro parisien indiquant l'implantation réelle des voies, quais, demi-stations, arrière-gares, superpositions de niveaux et liaisons de correspondance pour les dix stations étudiées (notamment le croisement à 3 niveaux de Bastille, l'étagement de Concorde, la station à 4 voies de Château de Vincennes, le quai central d'Esplanade de La Défense et le long couloir M1-M9 de Franklin D. Roosevelt).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/98cf0463-d778-4b06-942a-f36362a78fc2_M1-VDF_Piece_E_Chapitre-3-Description-projet.pdf",
+   "title": "Prolongement de la ligne 1 du métro de Château de Vincennes à Val de Fontenay — Dossier d'enquête publique, Pièce E : Étude d'impact, Chapitre 3 (Description du projet)",
+   "publisher": "Île-de-France Mobilités / RATP",
+   "year": "2021",
+   "type": "profile",
+   "stations": [
+    "Château de Vincennes"
+   ],
+   "content": "Pièce technique centrale de l'étude d'impact décrivant le raccordement du prolongement aux deux tunnels existants de l'arrière-gare de Château de Vincennes, la géométrie en plan et en profil en long, l'ouvrage d'entonnement préservant l'accès aux ateliers de Fontenay et les profondeurs des ouvrages souterrains.",
+   "values": [
+    "Arrière-gare existante de Château de Vincennes : environ 2 m de profondeur en lisière du bois de Vincennes",
+    "Longueur totale du prolongement : environ 5 km",
+    "Profondeur des nouvelles stations en aval : 25 à 31,1 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/249c13b4-7b6d-4ca0-8e48-36ccd6639e00_ScheCC81ma-de-Principe-PL1-site.pdf",
+   "title": "Schéma de principe du prolongement de la ligne 1 du métro à l'est, de Château de Vincennes à Val de Fontenay",
+   "publisher": "Île-de-France Mobilités / RATP",
+   "year": "2019",
+   "type": "profile",
+   "stations": [
+    "Château de Vincennes"
+   ],
+   "content": "Dossier technique de référence comportant les plans de piquetage général, le profil en long du tracé depuis l'arrière-gare de Château de Vincennes et les dispositions de transition altimétrique entre les ouvrages peu profonds de 1934 et le tunnel profond foré au tunnelier.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/171a8e41-5e88-4618-9a5b-b139007e1839_M1-VDF_Piece_I_Annexes-1.pdf",
+   "title": "Prolongement de la ligne 1 à Val de Fontenay — Dossier d'enquête publique, Pièce I : Annexes (tome 1)",
+   "publisher": "Île-de-France Mobilités / RATP",
+   "year": "2021",
+   "type": "plan",
+   "stations": [
+    "Château de Vincennes"
+   ],
+   "content": "Annexes cartographiques et techniques de l'enquête publique présentant les calages topographiques et repères altimétriques NGF du tracé depuis Château de Vincennes vers l'est.",
+   "values": [
+    "Repère altimétrique mentionné en aval (station Grands Pêchers) : environ 110 m NGF"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0002267106",
+   "title": "Profil en long géologique du prolongement de la ligne n° 1 du chemin de fer métropolitain en banlieue, de la Porte de Vincennes au Fort de Vincennes",
+   "publisher": "Service technique du Métropolitain / Bibliothèques spécialisées de la Ville de Paris (Robert Soyer)",
+   "year": "1933",
+   "type": "profile",
+   "stations": [
+    "Bérault",
+    "Château de Vincennes"
+   ],
+   "content": "Plan et profil en long géologique original dressé par le géologue Robert Soyer lors des travaux de prolongement de la ligne 1 en 1933, calé en altitudes NGF et détaillant la stratigraphie traversée (remblais, alluvions, calcaire de Saint-Ouen, sables de Beauchamp) sous l'avenue de Paris à Bérault et Château de Vincennes.",
+   "values": [
+    "Échelles du profil en long : 1:1000 pour les longueurs et 1:100 pour les hauteurs (calage NGF)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://fra.sika.com/fr/documents-outils/references-chantiers/sortie-metro-champs-elysees-paris.html",
+   "title": "Sortie du métro Champs-Élysées - Clemenceau, Paris (référence chantier)",
+   "publisher": "Sika France (chantier Colas Génie Civil / S3R)",
+   "year": "2019",
+   "type": "text",
+   "stations": [
+    "Champs-Élysées - Clemenceau"
+   ],
+   "content": "Fiche technique de génie civil décrivant le percement entre mai 2017 et fin 2019 d'un nouveau couloir souterrain et d'une sortie directe côté Grand Palais à la station Champs-Élysées - Clemenceau, avec raccordement aux niveaux existants de la station et cuvelage étanche.",
+   "values": [
+    "Longueur du nouveau couloir d'accès côté Grand Palais : 50 m",
+    "Niveaux raccordés dans la station existante : R-3 et R-1",
+    "Volume de terre excavée : 4 000 m³ ; béton : 1 000 m³ ; membranes d'étanchéité : plus de 2 000 m²"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://fra.sika.com/dam/dms/fr01/v/fr-saw-sortie-metro-champs-elysees.pdf",
+   "title": "Sika at Work — Sortie du métro Champs-Élysées - Clemenceau, Paris (fiche chantier PDF)",
+   "publisher": "Sika France",
+   "year": "2019",
+   "type": "text",
+   "stations": [
+    "Champs-Élysées - Clemenceau"
+   ],
+   "content": "Version PDF illustrée de la référence chantier de Colas Génie Civil et Sika détaillant le phasage d'excavation, le blindage et l'étanchéité du nouveau couloir de 50 mètres reliant les niveaux R-3 et R-1 à la sortie Grand Palais.",
+   "values": [
+    "Longueur du nouveau couloir souterrain : 50 m",
+    "Niveaux souterrains reliés : R-3 et R-1"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.jonroma.net/media/signaling/articles/rgcf/Revue%20ge%CC%81ne%CC%81rale%20des%20chemins%20de%20fer.%20Chemin%20de%20fer%20me%CC%81tropolitain%20de%20Paris.%20L%27e%CC%81quipement%20de%20la%20ligne%20n%C2%B0%2011%20de%20la%20Place%20du%20Cha%CC%82telet%20a%CC%80%20la%20Porte%20des%20Lilas.%20FAUCONNIER.%201935-05.pdf",
+   "title": "Chemin de fer métropolitain de Paris : l'équipement de la ligne n° 11 de la Place du Châtelet à la Porte des Lilas",
+   "publisher": "Revue générale des chemins de fer (M. Fauconnier, mai 1935)",
+   "year": "1935",
+   "type": "section",
+   "stations": [
+    "Hôtel de Ville"
+   ],
+   "content": "Article technique original de la Revue générale des chemins de fer décrivant la construction, le profil en long, les ouvrages souterrains et les aménagements de correspondance de la ligne 11 mise en service en 1935, incluant son croisement avec la ligne 1 à la station Hôtel de Ville.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/008881-01_avis-delibere_ae_cle12f781.pdf",
+   "title": "Avis délibéré de l'Autorité environnementale n° 2013-22 sur le prolongement de la ligne 11 du métro (Mairie des Lilas - Rosny-Bois-Perrier) et l'adaptation des stations existantes",
+   "publisher": "CGEDD / IGEDD (Autorité environnementale)",
+   "year": "2013",
+   "type": "text",
+   "stations": [
+    "Hôtel de Ville"
+   ],
+   "content": "Avis officiel évaluant le prolongement de la ligne 11 et les travaux de mise aux normes d'évacuation, d'adaptation des quais (passage aux rames à 5 voitures) et d'amélioration des flux et accès dans les stations historiques, dont explicitement la station Hôtel de Ville.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/210519_prolongement_l1_metro_93_94_delibere_cle0d175d.pdf",
+   "title": "Avis délibéré de l'Autorité environnementale n° 2021-24 sur le prolongement de la ligne 1 du métro parisien jusqu'à Val-de-Fontenay (93-94)",
+   "publisher": "CGEDD / IGEDD (Autorité environnementale)",
+   "year": "2021",
+   "type": "text",
+   "stations": [
+    "Château de Vincennes"
+   ],
+   "content": "Avis environnemental délibéré le 19 mai 2021 analysant l'insertion souterraine du prolongement de la ligne 1 à partir de l'arrière-gare de Château de Vincennes, les impacts géotechniques et hydrogéologiques sous le bois de Vincennes et les variantes de tracé et de profondeur.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/ba5e79b0-5c19-4091-aff2-d0d3ef54bf71_Rapport-Enqu%C3%AAte-ligne-1-du-m%C3%A9tro-au-6-avril-2022.pdf",
+   "title": "Rapport de la commission d'enquête publique — Prolongement de la ligne 1 du métro de Château de Vincennes à Val de Fontenay",
+   "publisher": "Commission d'enquête / Île-de-France Mobilités",
+   "year": "2022",
+   "type": "text",
+   "stations": [
+    "Château de Vincennes"
+   ],
+   "content": "Rapport complet de l'enquête publique d'avril 2022 détaillant les caractéristiques techniques des ouvrages de raccordement en aval de Château de Vincennes, les impacts en surface et en souterrain en lisière du bois de Vincennes et les réserves formulées sur le profil et les tranchées couvertes.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/6/3/e/63eee70aca240c382e8d482963840ec66bd240df7141cd875c3d2b161829960c/FRAHRATP_PER004_1992_T1_n1.pdf",
+   "title": "Périodique RATP — 1er trimestre 1992 (n° 1) : Prolongement de la ligne 1 à La Défense",
+   "publisher": "Archives historiques du Groupe RATP (Histolab)",
+   "year": "1992",
+   "type": "text",
+   "stations": [
+    "Esplanade de La Défense"
+   ],
+   "content": "Numéro d'archive numérisé de la RATP publié au 1er trimestre 1992 lors de l'achèvement du prolongement de la ligne 1 du Pont de Neuilly à La Défense, documentant les ouvrages de génie civil, l'insertion sous la dalle et l'aménagement de la station Esplanade de La Défense.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://amtuir.org/04_htu_metro_paris/cmp_1900_1903/images/1902_bastille_ratp_2.htm",
+   "title": "Paris — Métro — Bastille — 1901 (passage en viaduc au-dessus du bassin de l'Arsenal)",
+   "publisher": "AMTUIR (Musée des Transports Urbains, Interurbains et Ruraux)",
+   "year": "1901",
+   "type": "photo",
+   "stations": [
+    "Bastille"
+   ],
+   "content": "Notice technique et photographie historique (fonds RATP) documentant la géométrie du viaduc métallique de la ligne 1 au-dessus du canal Saint-Martin / bassin de l'Arsenal, le profil en rampe de la station, la galerie de passage supérieure et l'ancien édicule Guimard dit « Pagode ».",
+   "values": [
+    "Longueur de l'ouvrage aérien de la station Bastille (M1) : 83 m",
+    "Rayon de courbe côté rue de Lyon : 50 m",
+    "Courbe et contre-courbe vers la rue Saint-Antoine : rayons de 50 m et 36 m en rampe de 40 mm/m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://archive.org/details/lemtropolitaind00bietgoog",
+   "title": "Le métropolitain de Paris",
+   "publisher": "Librairie polytechnique Ch. Béranger / Louis Biette (numérisé sur Internet Archive)",
+   "year": "1906",
+   "type": "text",
+   "stations": [
+    "Bastille",
+    "Hôtel de Ville",
+    "Concorde",
+    "Champs-Élysées - Clemenceau",
+    "Franklin D. Roosevelt",
+    "George V",
+    "Argentine"
+   ],
+   "content": "Ouvrage de l'ingénieur en chef Louis Biette exposant les principes de tracé à faible profondeur du métropolitain parisien, le gabarit des tunnels et stations, la nature géologique des terrains rencontrés sous la ligne 1 et les tracés des lignes 5, 8 et Nord-Sud (future ligne 12) aux nœuds de Bastille et Concorde.",
+   "values": [
+    "Épaisseur des remblais rencontrés à la place de la Bastille : 10 m"
+   ],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "open"
+  },
+  {
+   "url": "https://cnum.cnam.fr/pgi/fpage.php?8LE416/56/90/70/0019/0062",
+   "title": "Le métropolitain de Paris — exemplaire numérisé avec planches et gabarits (cote 8LE416)",
+   "publisher": "CNUM (Conservatoire numérique des arts et métiers) / Louis Biette",
+   "year": "1906",
+   "type": "plan",
+   "stations": [
+    "Bastille",
+    "Hôtel de Ville",
+    "Concorde",
+    "Champs-Élysées - Clemenceau",
+    "Franklin D. Roosevelt",
+    "George V",
+    "Argentine"
+   ],
+   "content": "Version numérisée haute résolution de l'ouvrage de Louis Biette au CNAM donnant accès en mode image et texte aux plans du réseau, gabarits de tunnels et sections types des premières lignes et de leurs croisements.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "open"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6474493c/f1.vertical.r=",
+   "title": "Le Génie civil (tome XXXVII, n° 12, 21 juillet 1900) : Le métropolitain de Paris — Situation des nouvelles lignes projetées et état des travaux des lignes en cours d'exécution",
+   "publisher": "Le Génie civil (A. Dumas) / BnF Gallica",
+   "year": "1900",
+   "type": "plan",
+   "stations": [
+    "Bastille",
+    "Hôtel de Ville",
+    "Concorde",
+    "Champs-Élysées - Clemenceau",
+    "Franklin D. Roosevelt",
+    "George V",
+    "Argentine"
+   ],
+   "content": "Article de référence d'Albin Dumas paru deux jours après l'inauguration de la ligne 1, accompagné de plans, schémas techniques et photographies des ouvrages et stations de la première ligne de la Porte de Vincennes à la Porte Maillot.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k614214f",
+   "title": "Le Génie civil (tome CV, n° 7, 18 août 1934, p. 145-150) : L'état actuel du réseau métropolitain de Paris et les travaux récemment exécutés",
+   "publisher": "Le Génie civil (L. Stahl) / BnF Gallica",
+   "year": "1934",
+   "type": "text",
+   "stations": [
+    "Bérault",
+    "Château de Vincennes"
+   ],
+   "content": "Étude technique de l'ingénieur L. Stahl dressant le bilan des prolongements en banlieue achevés au printemps 1934, en particulier l'extension de la ligne 1 de la Porte de Vincennes jusqu'au Château de Vincennes via Saint-Mandé et Bérault.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://ratpgroup.com/api/media/PL11_DOSSIER-DE-PRESSE_INAUG_VDEF-2.pdf",
+   "title": "Dossier de presse — Inauguration du prolongement et de la modernisation de la ligne 11 du métro",
+   "publisher": "Groupe RATP / Île-de-France Mobilités",
+   "year": "2024",
+   "type": "text",
+   "stations": [
+    "Hôtel de Ville"
+   ],
+   "content": "Dossier de presse officiel retraçant l'ensemble du projet de prolongement à l'est et de modernisation du tronc central de la ligne 11, incluant les aménagements d'adaptation des stations historiques (accès, quais et flux) dont la correspondance M1/M11 à Hôtel de Ville.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.institutparisregion.fr/fileadmin/DataStorage/SavoirFaire/NosTravaux/Mobilite_et_transports/TC/ligne11/contrat_L11.pdf",
+   "title": "Prolongement de la ligne 11 du métro à l'est — Dossier et programme d'aménagement",
+   "publisher": "L'Institut Paris Region (ex-IAU Île-de-France)",
+   "year": "2015",
+   "type": "text",
+   "stations": [
+    "Hôtel de Ville"
+   ],
+   "content": "Document d'étude et de cadrage présentant les opérations de prolongement de la ligne 11 et les interventions prévues sur les stations existantes du tronçon Châtelet – Mairie des Lilas, notamment l'adaptation des accès et cheminements à Hôtel de Ville.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://actu.fr/ile-de-france/paris_75056/metro-a-paris-un-nouvel-acces-pour-la-station-hotel-de-ville_38064580.html",
+   "title": "Métro à Paris : un nouvel accès pour la station Hôtel de Ville",
+   "publisher": "Actu Paris (Actu.fr)",
+   "year": "2020",
+   "type": "text",
+   "stations": [
+    "Hôtel de Ville"
+   ],
+   "content": "Article de presse documentant l'ouverture le 11 décembre 2020 du nouvel accès équipé d'un escalier mécanique en sortie à la station Hôtel de Ville, réalisé par la RATP en anticipation de la hausse de fréquentation et de la fluidification des correspondances M1/M11 liées au prolongement de la ligne 11.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.defense-92.fr/retrospective/il-y-a-trente-ans-la-ligne-1-du-metro-atteignait-la-defense-72424",
+   "title": "Il y a trente ans, la ligne 1 du métro atteignait La Défense",
+   "publisher": "Defense-92.fr (avec archives photographiques RATP)",
+   "year": "2022",
+   "type": "photo",
+   "stations": [
+    "Esplanade de La Défense"
+   ],
+   "content": "Rétrospective historique et technique du prolongement de la ligne 1 inauguré le 1er avril 1992, illustrée par des photographies d'archives RATP du gros œuvre et des voies de la station Esplanade de La Défense en janvier et avril 1991, décrivant l'élargissement du pont de Neuilly et l'empiètement sur le tunnel de l'autoroute A14.",
+   "values": [
+    "Longueur du prolongement Pont de Neuilly – La Défense : 2,4 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.defense-92.fr/transports/le-futur-nouveau-siege-de-total-fait-craindre-une-saturation-de-la-station-de-metro-esplanade-de-la-defense-59666",
+   "title": "Le futur nouveau siège de Total fait craindre une saturation de la station de métro Esplanade de La Défense",
+   "publisher": "Defense-92.fr",
+   "year": "2019",
+   "type": "text",
+   "stations": [
+    "Esplanade de La Défense"
+   ],
+   "content": "Synthèse d'éléments issus du dossier d'enquête publique de la tour The Link soulignant la géométrie contrainte du quai central unique d'Esplanade de La Défense et sa capacité d'absorption limitée face à une fréquentation quotidienne très élevée.",
+   "values": [
+    "Fréquentation quotidienne citée à Esplanade de La Défense : 40 000 voyageurs/jour (52 % des salariés du secteur)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://theses.hal.science/tel-02135552v1",
+   "title": "Mettre l'espace en commun : recherche sur la coprésence dans les lieux-mouvement du métro — Le complexe d'échanges de la Défense",
+   "publisher": "Université de Pau et des Pays de l'Adour / HAL TEL (Théo Fort-Jacques)",
+   "year": "2010",
+   "type": "text",
+   "stations": [
+    "Esplanade de La Défense"
+   ],
+   "content": "Thèse de doctorat en urbanisme et aménagement analysant l'organisation spatiale, les niveaux, les salles d'échanges et les flux souterrains sous la dalle de La Défense en lien avec la desserte de la ligne 1 du métro.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://archive.apci-design.fr/realisation/584.html",
+   "title": "Observeur du design 2012 — Nouvelle station Franklin D. Roosevelt, réaménagement de la station de métro",
+   "publisher": "APCI (Agence pour la promotion de la création industrielle) / RATP",
+   "year": "2012",
+   "type": "text",
+   "stations": [
+    "Franklin D. Roosevelt"
+   ],
+   "content": "Fiche de réalisation décrivant la rénovation complète de la station Franklin D. Roosevelt conçue en octobre 2009 et inaugurée en juillet 2011 par les équipes internes de la RATP, incluant la refonte des quais, de la salle des billets et la mise en valeur patrimoniale des gemmaux de 1957.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.ace-fr.org/membres/concepteur/projets-concepteurs/projet-marc-speeg-2/",
+   "title": "Station de métro Franklin D. Roosevelt / Paris — Conception lumière et réaménagement intérieur",
+   "publisher": "ACE (Association des Concepteurs Lumière et Éclairagistes)",
+   "year": "2011",
+   "type": "text",
+   "stations": [
+    "Franklin D. Roosevelt"
+   ],
+   "content": "Présentation du projet de réaménagement architectural et lumineux des espaces intérieurs (quais, salle d'échanges et couloirs) de la station Franklin D. Roosevelt en 2011, détaillant la maîtrise d'ouvrage RATP et l'équipe d'architectes et concepteurs lumière (Marion Le Gaudu, Françoise Perfettini, Marc Speeg).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://pastel.hal.science/pastel-00973861v1",
+   "title": "Modélisation hydrogéologique des aquifères de Paris et impacts des aménagements du sous-sol sur les écoulements souterrains",
+   "publisher": "École nationale supérieure des mines de Paris / HAL PASTEL (Aurélie Lamé)",
+   "year": "2013",
+   "type": "text",
+   "stations": [
+    "Bastille",
+    "Concorde",
+    "Hôtel de Ville",
+    "Champs-Élysées - Clemenceau",
+    "Franklin D. Roosevelt",
+    "George V",
+    "Argentine"
+   ],
+   "content": "Thèse de doctorat construisant un SIG 3D du sous-sol parisien intégrant les formations géologiques et les 197 km de galeries du métro souterrain, afin de caractériser les profondeurs d'enfouissement et les interactions entre les ouvrages du métro et les nappes phréatiques le long de la Seine (secteurs Bastille, Hôtel de Ville, Concorde, Champs-Élysées).",
+   "values": [
+    "Linéaire de galeries de métro souterrain intégré au modèle 3D de Paris : 197 km (et 46 km de RER)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.ifsttar.fr/collections/ActesInteractifs/AII3/pdfs/165412.pdf",
+   "title": "Méthodologies de construction du métro parisien de sa création à nos jours",
+   "publisher": "IFSTTAR (Université Gustave Eiffel)",
+   "year": "2018",
+   "type": "section",
+   "stations": [
+    "Bastille",
+    "Hôtel de Ville",
+    "Concorde",
+    "Champs-Élysées - Clemenceau",
+    "Franklin D. Roosevelt",
+    "George V",
+    "Argentine"
+   ],
+   "content": "Article de synthèse géotechnique comparant les méthodes constructives des premières lignes du métro de Paris (tranchées couvertes à faible profondeur, galeries boisées, boucliers, passages sous nappe et sous collecteurs) aux techniques souterraines profondes contemporaines.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/acces/information/",
+   "title": "Référentiel des arrêts : Accès (jeu de données géolocalisées des entrées et sorties)",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": "2026",
+   "type": "data",
+   "stations": [
+    "Argentine",
+    "Bastille",
+    "Bérault",
+    "Champs-Élysées - Clemenceau",
+    "Château de Vincennes",
+    "Concorde",
+    "Esplanade de La Défense",
+    "Franklin D. Roosevelt",
+    "George V",
+    "Hôtel de Ville"
+   ],
+   "content": "Base de données publiques géolocalisées recensant l'ensemble des accès physiques (numéros de sortie, libellés, coordonnées Lambert-93 / WGS84, statut entrée/sortie) de toutes les stations de métro RATP d'Île-de-France, librement exportable et interrogeable par API.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte / Open Licence 2.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086576",
+   "title": "Métropolitain, station Bastille (notice monument historique PA00086576)",
+   "publisher": "Ministère de la Culture — POP (Plateforme Ouverte du Patrimoine, base Mérimée)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Bastille"
+   ],
+   "content": "Notice patrimoniale officielle de la base Mérimée recensant la protection au titre des monuments historiques et l'historique architectural des accès et entourages Guimard associés à la station Bastille.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte / Open Licence 2.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Construction_de_la_gare_de_la_Bastille,_4%C3%A8me,_11%C3%A8me_et_12%C3%A8me_arrondissements,_Paris._26_mai_1900._PH26162.jpg",
+   "title": "Construction de la gare de la Bastille, 4e, 11e et 12e arrondissements, Paris (26 mai 1900, PH26162)",
+   "publisher": "Musée Carnavalet (Paris Musées) / Wikimedia Commons",
+   "year": "1900",
+   "type": "photo",
+   "stations": [
+    "Bastille"
+   ],
+   "content": "Photographie d'archive prise le 26 mai 1900 montrant la structure à ciel ouvert de la station Bastille (ligne 1), son pont métallique au-dessus du canal Saint-Martin et l'aménagement des quais en cours d'achèvement.",
+   "values": [],
+   "access": "free",
+   "license": "CC0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Station_Champs-Elys%C3%A9es._Construction_des_acc%C3%A8s_(c%C3%B4t%C3%A9_Concorde)._Pose_des_planches_m%C3%A9talliques,_8%C3%A8me_arrondissement,_Pari,_PH26187.jpg",
+   "title": "Station Champs-Élysées : construction des accès (côté Concorde) et pose du tablier métallique (20 novembre 1899, PH26187)",
+   "publisher": "Musée Carnavalet (Paris Musées) / Wikimedia Commons",
+   "year": "1899",
+   "type": "photo",
+   "stations": [
+    "Champs-Élysées - Clemenceau"
+   ],
+   "content": "Photographie de chantier du 20 novembre 1899 documentant la faible profondeur de la station Champs-Élysées - Clemenceau (ligne 1), la pose des poutres du tablier métallique à ciel ouvert et la trémie d'accès côté Concorde.",
+   "values": [],
+   "access": "free",
+   "license": "CC0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_Paris_-_Ligne_1_-_Berault_-_Installation_facades_de_quai_(1).jpg",
+   "title": "Façades de quai en cours d'installation à la station Bérault de la ligne 1 du métro de Paris (7 février 2009)",
+   "publisher": "Wikimedia Commons",
+   "year": "2009",
+   "type": "photo",
+   "stations": [
+    "Bérault"
+   ],
+   "content": "Photographie documentant l'aménagement intérieur des quais de la station Bérault lors de la pose des premières portes palières définitives de la ligne 1 en février 2009 dans le cadre de son automatisation intégrale.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 3.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Plan_g%C3%A9n%C3%A9ral_de_la_partie_du_m%C3%A9tro_de_Paris_mise_en_service_en_1900.jpg",
+   "title": "Plan général de la partie du métro de Paris mise en service en 1900",
+   "publisher": "Wikimedia Commons (d'après Le Génie civil, 21 juillet 1900)",
+   "year": "1900",
+   "type": "plan",
+   "stations": [
+    "Bastille",
+    "Hôtel de Ville",
+    "Concorde",
+    "Champs-Élysées - Clemenceau",
+    "Franklin D. Roosevelt",
+    "George V",
+    "Argentine"
+   ],
+   "content": "Plan historique en haute définition montrant le tracé en plan et l'implantation des stations de la première ligne ouverte en 1900 entre Porte de Vincennes et Porte Maillot.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "open"
+  },
+  {
+   "url": "https://www.leparisien.fr/paris-75/paris-75016/la-station-argentine-fait-peau-neuve-16-06-2011-1495120.php",
+   "title": "La station Argentine fait peau neuve",
+   "publisher": "Le Parisien",
+   "year": "2011",
+   "type": "text",
+   "stations": [
+    "Argentine"
+   ],
+   "content": "Article rendant compte du réaménagement intérieur complet des quais de la station Argentine (ligne 1) inauguré en juin 2011 par la RATP en partenariat avec l'ambassade d'Argentine, dans le cadre de la modernisation de la ligne.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.valdemarne.fr/le-conseil-departemental/cadre-de-vie/ameliorer-les-deplacements/metro-ligne-1-prolongement-chateau-de-vincennes-val-de-fontenay",
+   "title": "Métro ligne 1 : prolongement Château de Vincennes > Val de Fontenay",
+   "publisher": "Conseil départemental du Val-de-Marne",
+   "year": "2022",
+   "type": "plan",
+   "stations": [
+    "Château de Vincennes"
+   ],
+   "content": "Page institutionnelle accompagnée du plan de tracé officiel d'Île-de-France Mobilités récapitulant les caractéristiques générales, le calendrier d'études et les enjeux du prolongement à l'est au départ du terminus actuel de Château de Vincennes.",
+   "values": [
+    "Longueur des nouvelles voies depuis Château de Vincennes : environ 5 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 1316
+}

@@ -1,0 +1,135 @@
+# Propositions pour le Modeleur, pôle montparnasse_bienvenue (lot documentaliste « équipements », 2026-12-13).
+# Une entrée par salle ou liaison décrite par des TEXTES. Pour chacune : ce qui est ÉCRIT (avec ses faits) et ce qui reste
+# SUPPOSÉ. Les désaccords sont gardés, pas tranchés. Faits : data/interim/documentalist/montparnasse_bienvenue_equipements_faits.jsonl
+# (mpb_eq_*) et faits déjà au dépôt (hl_046, hl_055, campagne_m4_045 à 050, m6_074, m6_079, gc06_m4_041/042).
+# Aucune valeur mesurée sur un dessin. Les plans des bulletins RATP n'ont servi qu'à lire des cotes ÉCRITES (légendes).
+#
+# Ce qu'OpenStreetMap semble déjà décrire (data/raw/osm/poles_montparnasse_bienvenue.json, reports/hub_interiors.md) :
+# - 193 objets exportés (79 couloirs, 53 escaliers, 17 escaliers mécaniques, 8 ascenseurs, 36 salles), une composante de
+#   295 nœuds qui relie les quais M4, M6, M12, M13 ; levels -4 à 4.
+# - un couloir (indoor=corridor, level -3, way 679262559, polygone de 344 m de périmètre) et un trottoir roulant
+#   (highway=footway, conveying=yes, level -3, way 679474667) : très probablement la galerie à trottoirs roulants.
+#   À vérifier avant de tracer quoi que ce soit : ne pas doubler.
+# - une aire « Métro » (indoor=area, level -1) côté gare, une aire « Quai Transversal » (level 2), un niveau « Entresol »
+#   (level 1), et de nombreux escaliers mécaniques entre les levels -1.5 / -1 / 0 / 1 / 2 côté gare : la numérotation OSM
+#   des niveaux de la gare (-1 métro, 0 rue, 1 entresol/mezzanine, 2 quais) concorde avec celle du jeu SNCF (mpb_eq_058 à 060).
+# - un trottoir roulant au level 2 (way 403886713) : celui du quai 24 de la gare (jeu SNCF « Trottoir roul - Maine »),
+#   sans rapport avec le couloir du métro.
+
+propositions:
+
+- id: mpb_prop_couloir_trottoirs_roulants
+  nature: correspondance (mise à jour de l'entrée existante montparnasse_nord_sud de correspondances_documentees.yaml)
+  from: {station: montparnasse_bienvenue, lines: [M4, M12], extremity: "groupe Nord, place du 18-Juin-1940"}
+  to: {station: montparnasse_bienvenue, lines: [M6, M13], extremity: "groupe Sud, place Bienvenüe ; salle de contrôle devant la gare"}
+  written:
+    - "couloir voûté de 210 m, large de 10 à 11 m, le long de la rue de l'Arrivée, en grande partie à ciel ouvert (hl_055, mpb_eq_009) ; « sous la rue de l'Arrivée » en 1967 (mpb_eq_021)"
+    - "inauguré le 25 juillet 1968 (hl_055 ; mpb_eq_014) ; « 27 juillet 1968 » dans le rapport annuel 1968 (mpb_eq_019)"
+    - "1968 : 3 trottoirs roulants réversibles (mpb_eq_001), bande de 1,12 m (mpb_eq_002), 50 m/min (mpb_eq_003)"
+    - "longueur des trottoirs 1968 : 185 m (hl_055, hl_046 ; Apur campagne_m4_045 « couloir long de 185 m ») contre 183 m (légende du plan 1968 mpb_eq_010 ; rapport 1968 mpb_eq_019 ; bulletin mars 1969 mpb_eq_014)"
+    - "2002 : un des trois trottoirs remplacé par le trottoir roulant rapide (mpb_eq_045), 11 km/h puis 9 km/h (mpb_eq_046) ; longueur « 180 m environ » (mpb_eq_050), 606 pieds (mpb_eq_052), 185 m (Wikipédia station)"
+    - "démontage du trottoir rapide : mars 2011 (mpb_eq_047) contre septembre 2009, remplacement par un tapis classique en mars 2011 (mpb_eq_051)"
+    - "2018-2019 : marché « remplacer 2 trottoirs roulants de 180 m chacun par 4 trottoirs de 90 m/unité » (mpb_eq_039, mpb_eq_040), conclu avec Kone le 17/06/2019 (mpb_eq_042) ; « projet de désaturation » (mpb_eq_041) ; remplacement 2019-2021, deux par sens (campagne_m4_050)"
+    - "2022 : appareils de la station T1, T3, T4, T5 (Kone, 448 palettes chacun) et T2 (Thyssen, 909 palettes) (mpb_eq_043, mpb_eq_044)"
+  assumed:
+    - "que les 5 appareils T1 à T5 sont tous dans le grand couloir (non écrit) ; que T2 est le trottoir central classique de 2011 (909 palettes, environ deux fois 448)"
+    - "disposition actuelle : deux files de deux trottoirs de 90 m bout à bout (une par sens) de part et d'autre du trottoir central d'environ 180 m (lecture probable des avis TED, non écrite)"
+    - "niveau du couloir : aucun niveau écrit ; OSM le place au level -3 (à vérifier)"
+    - "tracé : le long de la rue de l'Arrivée (écrit), chemin exact supposé"
+  length:
+    written_corridor_m: [210]
+    other_values: ["185 m (Apur 2005, « couloir long de 185 m », sans doute la longueur des trottoirs)", "près de 200 m (Paris Zigzag, vulgarisation, mpb_eq_053)"]
+    equipment_low_bound_m: {written_values: [185, 183, 180], median: 183, deviation: "180-185"}
+  written_width_m: [10, 11]
+  disagreements:
+    - "longueur des trottoirs de 1968 : 185 m (texte 1968, 1970, 1973, 1975, 1977) contre 183 m (plan 1968, rapport 1968, bulletin 1969) contre 180 m (avis de marché 2018)"
+    - "date de mise en service : 25 contre 27 juillet 1968"
+    - "date de construction des trottoirs anciens : « installés en 1960 » (Wikipédia, mpb_eq_048) contre 1968 (bulletins RATP)"
+    - "date du couloir : « fin des années 30 » (Apur, mpb_eq_031 ; Wikipédia) : il s'agit du couloir primitif sous l'ancienne gare (mpb_eq_007), remplacé en 1968"
+    - "démontage du trottoir rapide : septembre 2009 ou mars 2011"
+  osm: "semble décrit (corridor level -3 et footway conveying=yes) : ne pas doubler ; annoter seulement"
+  facts: [hl_055, hl_046, campagne_m4_045, campagne_m4_050, mpb_eq_001, mpb_eq_002, mpb_eq_003, mpb_eq_009, mpb_eq_010, mpb_eq_014, mpb_eq_019, mpb_eq_021, mpb_eq_039, mpb_eq_040, mpb_eq_041, mpb_eq_042, mpb_eq_043, mpb_eq_044, mpb_eq_045, mpb_eq_046, mpb_eq_047, mpb_eq_048, mpb_eq_050, mpb_eq_051, mpb_eq_052, mpb_eq_053]
+
+- id: mpb_prop_salle_controle_gare
+  nature: salle (salles_documentees.yaml)
+  display_name: "salle de contrôle (salle de recettes) devant la gare, dite aujourd'hui salle d'échange métro - gare"
+  station: montparnasse_bienvenue
+  written:
+    - "salle mise en service le 5 mars 1969, implantée devant la façade de la nouvelle gare (mpb_eq_014, mpb_eq_006)"
+    - "ligne de contrôle de dix points de passage et vingt-cinq portillons de sortie ; quatre boutiques et une bibliothèque (mpb_eq_018)"
+    - "un premier couloir la relie aux stations M6 et M14 (aujourd'hui M13) (mpb_eq_016)"
+    - "un deuxième couloir aboutit par trois escaliers mécaniques parallèles à la galerie des trottoirs roulants vers M4 et M12 (mpb_eq_015, mpb_eq_020, mpb_eq_013)"
+    - "communication directe avec le rez-de-chaussée de la gare par des escaliers, dont un escalier mécanique (mpb_eq_017)"
+    - "2005 : quatrième entrée de la station, la plus fréquentée, « salle d'échange entre les stations de métro et la gare » (mpb_eq_035)"
+    - "1973 : couloir large de 5 m prévu au-dessus du passage routier, de cette salle vers la tour (mpb_eq_024)"
+    - "2017 : projet SNCF d'« une vraie salle d'échange entre les espaces RATP et SNCF » avec rampe, au niveau Y « métro » (mpb_eq_056, mpb_eq_054)"
+  assumed:
+    - "que la salle de 1969, la « salle d'échange » de 2005 et le niveau Y / -1 « Métro » de la gare désignent le même espace (vraisemblable, non écrit)"
+    - "position : devant la façade de la gare (écrit), entre la gare et la place Raoul-Dautry ; emprise non écrite"
+    - "niveau : niveau métro de la gare (-1 selon le jeu SNCF) ; aucun écart de hauteur écrit avec la rue sinon les escaliers ci-dessous"
+  equipment_to_gallery:
+    count: 3
+    written_height_m: ["4,50 (légende du plan, 1968, ouvrage alors en construction, mpb_eq_011)", "« de 1,50 m » (texte de mars 1969, grandeur non dite, mpb_eq_015)"]
+    disagreement: "4,50 m contre 1,50 m ; la photo de 1969 montre des appareils longs, ce qui s'accorde mal avec 1,50 m de hauteur ; non tranché"
+    sens: "la galerie des trottoirs roulants est plus basse que la salle (on y descend), sens écrit en mots par « aboutit … à la galerie »"
+  equipment_to_rail_station:
+    written: ["« des escaliers — dont un escalier mécanique » vers le rez-de-chaussée de la gare (1969, mpb_eq_017)", "« 2 Escaliers mécaniques Hauteur 3,35 » (légende du plan 1968, lecture incertaine 3,35 ou 3,54, mpb_eq_012)"]
+    today_today: "11 escaliers mécaniques MA 01 à MA 11 entre « Métro niveau -1 » et le niveau 0 (porte Océane, hall 4) ; 1 escalier GC AC du niveau métro au niveau +2 (voie 24) ; 2 ascenseurs panoramiques -1 / 0 / 2 (jeu SNCF ODbL, mpb_eq_058 à 060 ; décompte par le projet)"
+  osm: "aire « Métro » (indoor=area, level -1) et escaliers mécaniques -1 / 0 : l'espace et ses liaisons vers la gare semblent décrits ; ajouter seulement le nom et les annotations"
+  facts: [mpb_eq_006, mpb_eq_011, mpb_eq_012, mpb_eq_013, mpb_eq_014, mpb_eq_015, mpb_eq_016, mpb_eq_017, mpb_eq_018, mpb_eq_020, mpb_eq_024, mpb_eq_035, mpb_eq_054, mpb_eq_056, mpb_eq_058, mpb_eq_059, mpb_eq_060]
+
+- id: mpb_prop_salle_bienvenue
+  nature: salle (salles_documentees.yaml)
+  display_name: "salle de recettes (salle des billets) Bienvenüe, lignes 6 et 13"
+  station: montparnasse_bienvenue
+  written:
+    - "salle de recettes des lignes 6 et 14 sous la petite place Bienvenüe, à l'angle nord-ouest du boulevard de Vaugirard et de l'avenue du Maine ; couverture sous la chaussée de l'avenue du Maine depuis 1972 (mpb_eq_025)"
+    - "nouveau débouché vers l'angle avenue du Maine / rue de l'Arrivée : escalier fixe de 22 marches (3,50 m) et escalier mécanique (projet 1973, mpb_eq_022, mpb_eq_023)"
+    - "avril 1974 : couloir de sortie passant sous la trémie, escalier doublé d'un escalier mécanique montant vers la rue de l'Arrivée (mpb_eq_026)"
+    - "salle des billets M6 placée latéralement (m6_074, m6_079 ; escalier d'accès de 3,70 m de large, 1906)"
+    - "2005 : entrée « place Bienvenue » desservant directement M6 et M13 ; accès rue de l'Arrivée par la galerie Raoul-Dautry vers la « salle d'échange Bienvenue » (mpb_eq_038)"
+  assumed:
+    - "niveau : 3,50 m sous la chaussée basse de la rue de l'Arrivée pour le débouché (écrit pour l'escalier, pas pour la salle elle-même) ; plancher de la salle non écrit"
+    - "position : sous la place Bienvenüe (écrit), emprise non écrite"
+  osm: "à vérifier : aucune salle nommée côté M6/M13 dans l'extraction ; ne pas doubler un indoor=room/area sans nom au même endroit"
+  facts: [mpb_eq_022, mpb_eq_023, mpb_eq_025, mpb_eq_026, mpb_eq_038, m6_074, m6_079]
+
+- id: mpb_prop_salle_18_juin
+  nature: salle (salles_documentees.yaml)
+  display_name: "salle d'accueil sous la place du 18-Juin-1940 (lignes 4 et 12)"
+  station: montparnasse_bienvenue
+  written:
+    - "salle de dimension modeste sous la place du 18-Juin-1940, desservant directement les quais M4 et M12 ; quatre trémies : deux avenue du Montparnasse, une au bas de la rue d'Odessa (escalator en sortie), une vers le centre commercial (mpb_eq_033)"
+    - "escalier mécanique ajouté le 3 juillet 1975 dans le débouché de la ligne 4 à l'angle du boulevard du Montparnasse et de la rue d'Odessa (mpb_eq_027)"
+    - "les lignes 4 et 12 se croisent sous la place du 18-Juin-1940 (campagne_m4_046) ; quais M12 plus profonds que M4 (campagne_m4_048)"
+  assumed: ["emprise et niveau : non écrits"]
+  osm: "à vérifier dans les salles OSM du groupe Nord (level -1 ou -1.5)"
+  facts: [mpb_eq_027, mpb_eq_033, campagne_m4_046, campagne_m4_048]
+
+- id: mpb_prop_galerie_raoul_dautry
+  nature: espace (annotation seulement, tracer false)
+  display_name: "galerie piétonne sous la place Raoul-Dautry (désaffectée)"
+  written:
+    - "galerie piétonne sous la place Raoul-Dautry, parallèle à la voirie souterraine de l'avenue du Maine, sous-utilisée, sert de dépôt (2005) ; entrée rue de l'Arrivée (voie basse) qui servait d'accès à la salle Bienvenue ; accès rue du Départ muré (mpb_eq_037, mpb_eq_038)"
+    - "à rapprocher du « passage public pour piétons » le long du passage routier vers les sous-sols de la tour (1974, mpb_eq_026)"
+  assumed: ["identité entre la galerie de 2005 et le passage de 1974 : probable, non écrite"]
+  draw: false
+  facts: [mpb_eq_026, mpb_eq_037, mpb_eq_038]
+
+- id: mpb_prop_niveaux_gare
+  nature: niveaux nommés de la gare (annotation)
+  written:
+    - "hall Maine : niveau Y « métro », A « parvis », B « mezzanine », C « quais », D et E bureaux, Z (mpb_eq_054)"
+    - "porte Océane : quatre niveaux publics, accès métro sous la place, accès piétons, mezzanine, quais (mpb_eq_032)"
+    - "jeu SNCF : Métro niveau -1, niveau 0 (sortie tour, porte Océane), mezzanine niveau 1, hall 1 niveau 2 (quais) (mpb_eq_058 à 060)"
+  names_connection: {Y: "-1 (métro)", A: "0 (rue, parvis)", B: "1 (mezzanine)", C: "2 (quais)"}
+  assumed: ["aucune hauteur d'étage écrite ; correspondance Y=-1, A=0, B=1, C=2 tirée des deux libellés, non écrite telle quelle"]
+  facts: [mpb_eq_032, mpb_eq_054, mpb_eq_058, mpb_eq_059, mpb_eq_060]
+
+- id: mpb_prop_cheminement_m4_m6
+  nature: annotation de rapport (jamais imposée au tracé)
+  written:
+    - "quai M4 vers Porte de Clignancourt - quai M6 vers Étoile : plus de 500 m de couloirs (campagne_m4_047) et plus de 120 marches, « soit plus de 7 étages » (mpb_eq_029)"
+    - "temps de correspondance jusqu'à 9 minutes entre les lignes 4 et 6 (mpb_eq_030)"
+  assumed: ["120 marches est un total de montées et descentes, pas une dénivelée nette"]
+  facts: [campagne_m4_047, mpb_eq_029, mpb_eq_030]

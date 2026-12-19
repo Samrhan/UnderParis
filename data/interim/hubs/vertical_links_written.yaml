@@ -1,0 +1,172 @@
+# Liaisons verticales ÉCRITES absentes d'OpenStreetMap : ascenseurs et escaliers mécaniques qu'un document nomme.
+# Lue par pipeline/export/hub_interiors.py (liaisons_verticales) ; contrôlée par tests/test_contributions_opus_hubs.py.
+#
+# Règles :
+# - L'existence est écrite (`faits`, `ecrit`). La position est CHOISIE et dite : au milieu du quai cité (`quai_milieu`),
+#   ou au droit de l'accès OSM nommé (`acces` : le plus proche du bas parmi les accès de ce nom). Rien n'est mesuré sur un
+#   plan ni copié d'une axonométrie.
+# - La dénivelée est prise au MODÈLE (haut moins bas), jamais écrite ici : `haut` {sol_au_point} = relief IGN au point ;
+#   `bas` {quai_id} | {quai, station} | {osm} | {level, station} (palier supposé au level de l'échelle des niveaux).
+# - Dessin pâle (suppose: true, méthode heuristique), sans nœud ni arc : le graphe piéton ne change pas.
+# - Refus (motif dit) : bas sur un quai supposé (D-029.3), position non écrite, accès ou bout absent, dénivelée nulle ;
+#   `refus` écrit d'avance quand la table sait déjà pourquoi (position non écrite, doublon possible d'un objet OSM).
+# - Les faits lus par Antigravity (agy_ap_*) ou Opus (opus_*) doivent être retenus par le Vérificateur (D-031).
+
+links:
+
+# ------------------------------------------------------------------ lot 1 : liaisons écrites restées manquantes
+- id: sl_m14_ascenseur_quai_1
+  hub: saint_lazare_auber_opera
+  station: saint_lazare
+  type: elevator
+  display_name: "ascenseur quai M14 - salle - Cour de Rome (supposé)"
+  position: {platform_middle: "osm:way:680572853"}
+  bottom: {platform_id: "osm:way:680572853"}
+  top: {ground_at_point: true}
+  written_stops: "niveau -5 (milieu du quai), niveau -4 (salle, devant l'horloge au sol), niveau 0 (Cour de Rome)"
+  facts: [agy_ap_0226, agy_ap_0227, agy_ap_0221, agy_ap_0223, agy_ap_0225]
+  source_ids: [apport_ratp_etat_ascenseurs_saint_lazare_m14]
+  written: "ascenseurs du milieu des quais de la ligne 14 (niveau -5) à la salle (niveau -4) et à la Cour de Rome (niveau 0)"
+  text: "Ascenseur de la ligne 14 : milieu du quai, salle de l'horloge, Cour de Rome (fiche d'ascenseurs RATP)"
+  note: "deux ascenseurs écrits, un par direction ; la direction servie par chaque quai OSM n'est pas attribuée"
+- id: sl_m14_ascenseur_quai_2
+  hub: saint_lazare_auber_opera
+  station: saint_lazare
+  type: elevator
+  display_name: "ascenseur quai M14 - salle - Cour de Rome (supposé)"
+  position: {platform_middle: "osm:way:680572855"}
+  bottom: {platform_id: "osm:way:680572855"}
+  top: {ground_at_point: true}
+  written_stops: "niveau -5 (milieu du quai), niveau -4 (salle, devant l'horloge au sol), niveau 0 (Cour de Rome)"
+  facts: [agy_ap_0226, agy_ap_0227, agy_ap_0221, agy_ap_0223, agy_ap_0225]
+  source_ids: [apport_ratp_etat_ascenseurs_saint_lazare_m14]
+  written: "ascenseurs du milieu des quais de la ligne 14 (niveau -5) à la salle (niveau -4) et à la Cour de Rome (niveau 0)"
+  text: "Ascenseur de la ligne 14 : milieu du quai, salle de l'horloge, Cour de Rome (fiche d'ascenseurs RATP)"
+  note: "deux ascenseurs écrits, un par direction ; la direction servie par chaque quai OSM n'est pas attribuée"
+- id: den_ascenseur_quai_nord_sortie_4
+  hub: denfert_rochereau
+  station: denfert_rochereau
+  type: elevator
+  display_name: "ascenseur quai RER B direction Nord - sortie 4 (supposé)"
+  position: {access: {display_name: "Boulevard Saint-Jacques", number: 4}}
+  bottom: {platform: "RER B", station: denfert_rochereau}
+  top: {ground_at_point: true}
+  facts: [agy_ap_0240]
+  source_ids: [apport_ratp_etat_equipements_rerb]
+  written: "ascenseur du quai RER B direction CDG / Mitry-Claye vers la sortie 4 (boulevard Saint-Jacques)"
+  text: "Ascenseur du quai RER B direction Nord vers la sortie 4, boulevard Saint-Jacques (état des équipements RER B, RATP)"
+  note: "« étage 0 » d'une fiche d'ascenseur n'est pas un niveau absolu : rien n'en est tiré ; les quais RER B du modèle ont la même altitude"
+- id: nat_escalier_mecanique_sortie_4
+  hub: nation
+  station: nation
+  type: escalator
+  display_name: "escalier mécanique de la sortie 4, boulevard Voltaire (supposé)"
+  position: {access: {display_name: "Boulevard Voltaire", number: 4}}
+  bottom: {level: -1, station: nation}
+  top: {ground_at_point: true}
+  facts: [agy_ap_0198]
+  source_ids: [apport_ratp_bonjour_plan_nation]
+  written: "pictogramme d'escalier mécanique associé à la sortie 4 (4 bd Voltaire)"
+  text: "Escalier mécanique de la sortie 4, 4 boulevard Voltaire (plan de quartier RATP)"
+  note: "niveau d'arrivée non écrit : palier supposé au level -1 de l'échelle des niveaux de Nation (salle sous la place)"
+- id: pso_escalier_mecanique_quai_saint_denis_sortie_3
+  hub: porte_de_saint_ouen
+  station: porte_de_saint_ouen
+  type: escalator
+  display_name: "escalier mécanique du quai M13 direction Saint-Denis vers la sortie 3"
+  position: {access: {display_name: "Leibniz", number: 3}}
+  bottom: {platform: M13, station: porte_de_saint_ouen}
+  top: {ground_at_point: true}
+  facts: [agy_ap_0407]
+  source_ids: [apport_stations_metro_porte_de_saint_ouen_acces_plan_pdf_8b951ff107]
+  written: "sortie 3 (rue Leibniz) munie d'un escalier mécanique, accessible depuis le quai M13 direction Saint-Denis"
+  text: "Escalier mécanique du quai M13 direction Saint-Denis vers la sortie 3, rue Leibniz (plan de quartier RATP)"
+
+# ------------------------------------------------------------------ lot Opus (D-031)
+- id: vla_ascenseurs_salle_quais
+  hub: villejuif_louis_aragon
+  station: villejuif_louis_aragon
+  type: elevator
+  position: {platform_middle: "suppose:quai:villejuif_louis_aragon:M7:0"}
+  bottom: {platform: M7, station: villejuif_louis_aragon}
+  top: {osm: "osm:node:13312268651"}
+  facts: [opus_projets_correspondances_071, opus_projets_correspondances_067]
+  source_ids: [apport_stif_256_l15s_del_avp_ratp]
+  written: "2 ascenseurs salle/quais (état 2014 de la station existante)"
+  text: "Deux ascenseurs salle des billets - quais de la ligne 7 (délibération STIF 256, AVP L15 Sud)"
+- id: vla_escalier_mecanique_quai_salle
+  hub: villejuif_louis_aragon
+  station: villejuif_louis_aragon
+  type: escalator
+  position: {platform_middle: "suppose:quai:villejuif_louis_aragon:M7:0"}
+  bottom: {platform: M7, station: villejuif_louis_aragon}
+  top: {osm: "osm:node:13312268651"}
+  facts: [opus_projets_correspondances_072]
+  source_ids: [apport_stif_256_l15s_del_avp_ratp]
+  written: "1 escalier mécanique (montée) quai d'arrivée - salle"
+  text: "Escalier mécanique montant du quai d'arrivée à la salle (délibération STIF 256, AVP L15 Sud)"
+- id: pds_escaliers_mecaniques
+  hub: pont_de_sevres
+  station: pont_de_sevres
+  type: escalator
+  refusal: "position non écrite (ni accès nommé ni extrémité de quai) : « 1 à la montée quai / salle d'accueil » et « salle d'accueil / gare routière » ; rien dessiné"
+  facts: [opus_projets_correspondances_035, opus_projets_correspondances_036]
+  source_ids: [apport_stif_256_l15s_del_avp_ratp]
+  written: "un escalier mécanique montant quai - salle d'accueil, un salle d'accueil - gare routière (état 2014, aucun ascenseur)"
+  text: "Escaliers mécaniques de Pont de Sèvres (délibération STIF 256, AVP L15 Sud)"
+- id: opera_acces_mecanise_quai_m7
+  hub: saint_lazare_auber_opera
+  station: opera
+  type: escalator
+  refusal: "position non écrite (« accès mécanisé de sortie du quai Mairie d'Ivry-Villejuif », 1988) ; OSM décrit déjà 18 escaliers mécaniques à Opéra, dont peut-être celui-ci : rien ajouté (pas de doublon)"
+  facts: [opus_anciens_b_019]
+  source_ids: [apport_frahratp_per003_198901]
+  written: "création d'un accès mécanisé de sortie du quai M7 direction Mairie d'Ivry - Villejuif (travaux de 1988)"
+  text: "Accès mécanisé de sortie du quai M7 à Opéra (revue RATP, 1988)"
+- id: mag_ascenseur_acces_aqueduc
+  hub: gare_du_nord
+  station: magenta
+  type: elevator
+  refusal: "niveau d'arrivée non écrit (l'accès rue de l'Aqueduc double son escalier d'un ascenseur, sans dire où il descend) et accès « Aqueduc » non nommé dans OSM à Magenta : rien dessiné"
+  facts: [opus_projets_correspondances_011]
+  source_ids: [apport_idfm_docp_lgne_2015]
+  written: "l'accès rue de l'Aqueduc dispose d'un ascenseur en plus de l'escalier"
+  text: "Ascenseur de l'accès rue de l'Aqueduc, Magenta (dossier d'objectifs EOLE)"
+
+# ------------------------------------------------------------------ lot Claude (API) (D-031) : rien n'y donne position ET niveaux
+- id: smn_rer_c_ascenseur_ajoute
+  hub: saint_michel_notre_dame
+  station: saint_michel_notre_dame
+  type: elevator
+  refusal: "niveaux reliés et position non écrits (« l'ajout d'un ascenseur ») ; OSM décrit déjà 2 ascenseurs au pôle, dont peut-être celui-ci : rien ajouté (pas de doublon)"
+  facts: [cl_ap_0158, cl_ap_0160]
+  source_ids: [apport_idfm_renovation_gare_saint_michel_notre_dame]
+  written: "rénovation de la gare RER C : ajout d'un ascenseur ; quai du RER C en rive de Seine"
+  text: "Ascenseur ajouté à la gare RER C de Saint-Michel Notre-Dame (IDFM, rénovation)"
+- id: smn_rer_c_escaliers_mecaniques_ajoutes
+  hub: saint_michel_notre_dame
+  station: saint_michel_notre_dame
+  type: escalator
+  refusal: "niveaux reliés, dénivelée et position non écrits (« deux nouveaux escaliers mécaniques ») ; OSM décrit déjà 21 escaliers mécaniques au pôle : rien ajouté (pas de doublon)"
+  facts: [cl_ap_0158, cl_ap_0159]
+  source_ids: [apport_idfm_renovation_gare_saint_michel_notre_dame]
+  written: "rénovation de la gare RER C : deux nouveaux escaliers mécaniques"
+  text: "Deux escaliers mécaniques ajoutés à la gare RER C de Saint-Michel Notre-Dame (IDFM, rénovation)"
+- id: den_ascenseur_quai_sud
+  hub: denfert_rochereau
+  station: denfert_rochereau
+  type: elevator
+  refusal: "seul le bas est écrit (« Étage 0 : quai RER B direction Robinson/Antony/St-Rémy ») ; l'autre extrémité ne l'est pas, et « étage 0 » n'est pas un niveau absolu : rien dessiné"
+  facts: [cl_ap_0204]
+  source_ids: [apport_ratp_etat_equipements_rerb]
+  written: "ascenseur au quai RER B direction Robinson / Antony / Saint-Rémy-lès-Chevreuse (quai Sud)"
+  text: "Ascenseur du quai RER B direction Sud, Denfert-Rochereau (état des équipements RER B, RATP)"
+- id: mdl_ascenseur_m11
+  hub: mairie_des_lilas
+  station: mairie_des_lilas
+  type: elevator
+  refusal: "niveaux desservis et position non écrits (pictogramme « Ascenseur » d'un livret par station) ; OSM n'en décrit aucun au pôle : liaison manquante, non inventée"
+  facts: [cl_ap_0327]
+  source_ids: [apport_site_l11_livretparstationdb]
+  written: "ascenseur à la station Mairie des Lilas (ligne 11)"
+  text: "Ascenseur de Mairie des Lilas, ligne 11 (livret par station)"

@@ -1,0 +1,201 @@
+# Propositions pour le Modeleur : pôle madeleine (Madeleine M8, M12, M14). Documentaliste, 2026-12-14.
+# Lot commun avec Concorde : data/interim/documentalist/concorde_madeleine_equipements_faits.jsonl (cma_eq_001 à
+# cma_eq_052 ; ici les faits station_id = madeleine). Faits plus anciens cités par leur identifiant : m8_068 à m8_076
+# (campagne_m8), cp_m10m14_055 (chasseur m10_m14), v4_f020 (chasseur v4_m08_m10), v4_f_036 (chasseur v4_rer_bd_m7_m12).
+# Une entrée par salle ou liaison : ce qui est ÉCRIT (avec les faits), ce qui est DÉDUIT, ce qui reste SUPPOSÉ, les
+# désaccords (gardés), et ce qu'OSM décrit. Aucune valeur mesurée sur un dessin (D-015) ; le plan du bulletin de 1971 a
+# été lu pour comprendre (côté des escaliers), rien n'en est tracé.
+#
+# Repère des cotes : aucun document de ce lot n'écrit de cote d'altitude pour Madeleine. Les profondeurs sont écrites
+# « sous le sol » ou « sous la chaussée » (11 m, 3 m, 26 m). Rien à convertir.
+#
+# Ce qu'OpenStreetMap décrit (data/interim/hubs/hubs.json, reports/hub_interiors.md) : qualité « fragments ».
+# 6 objets OSM au level -1 (couloirs de 96, 50, 23, 9, 7 et 3 m ; un escalier de 9 m), plus 7 objets supposés par la
+# règle générale (couloirs et escaliers M8 - M14 et M12 - M14/M8, 286 m). Une composante isolée au nord-ouest porte un
+# ascenseur et les noms « Place de la Madeleine », « Rue Tronchet », « Rue de Sèze » (sans quai). Aucune salle, aucun
+# escalier mécanique, aucune mezzanine. Liaisons refusées : M12 - M8, M12 - M12, M8 - M8, M14 - M14 (couperaient une
+# voie à niveau).
+#
+# DÉSACCORD MAJEUR AVEC LE MODÈLE : poles.json dédouble le level -2 en mettant les quais M12 à 22,4 m (sigma 3,8) et les
+# quais M8 à 16,6 m (sigma 1,8), donc la M12 AU-DESSUS de la M8. Quatre textes écrivent l'inverse : la ligne 12 passe
+# sous la ligne 8 (cma_eq_011 en 1971, cma_eq_018 en 1969, cma_eq_038 en 1905, v4_f020 Wikipédia). Quais M12 à 11 m sous
+# le sol (cma_eq_001). Si le sol est vers 32 m (terrain naturel « à environ 32 m », notice ADLFI, repère non écrit),
+# les quais M12 seraient vers 21 m et les quais M8 plus haut. À vérifier par le Modeleur avant toute intégration.
+
+propositions:
+
+- id: mad_ordre_vertical
+  link_kind: annotation
+  station: madeleine
+  display_name: ordre vertical des trois stations
+  written:
+    - "ligne 12 sous la ligne 8 (cma_eq_011, cma_eq_018, cma_eq_038 ; v4_f020)"
+    - "ligne 12 au-dessus du tunnel de la ligne 14 (v4_f_036)"
+    - "quais M12 à 11 m sous le sol en 1971 (cma_eq_001) ; quais M14 à 26 m sous la chaussée (cp_m10m14_055)"
+    - "M8 sous le boulevard de la Madeleine, M12 sous la chaussée est de la place (cma_eq_002) ; M14 au nord-est, axe de la rue de Sèze (cma_eq_034)"
+  inferred: "de haut en bas : M8, puis M12 (quais à 11 m), puis M14 (quais à 26 m) ; écart M12 - M14 de 15 m environ entre deux profondeurs écrites par deux documents différents (valeurs rondes, repères « sol » et « chaussée »)"
+  assumed: "profondeur des quais M8 (non écrite ; la M8 est « au-dessus » de la M12, donc à moins de 11 m environ)"
+  disagreements:
+    - "modèle (poles.json) : M12 à 22,4 m, M8 à 16,6 m, soit M12 au-dessus de M8, contre quatre textes"
+  osm: "OSM n'a pas de quai souterrain relié pour ces niveaux (quais au level -2 seulement)."
+  action: corriger l'ordre des sous-niveaux du level -2 (M8 au-dessus de M12), par exemple en ajoutant Madeleine (M12 sous M8) à ORDRES_CONNUS de pipeline/export/hub_interiors.py ; annoter les profondeurs écrites
+
+- id: mad_salle_billets_m12
+  link_kind: hall
+  station: madeleine
+  display_name: salle des billets de la ligne 12 (réaménagée en 1969-1971)
+  written:
+    - "salle des billets propre à la station M12 (cma_eq_003), réaménagée avec recette-contrôle et boutiques (b7104 p. 25)"
+    - "les escaliers mécaniques de sortie M12 aboutissent « au niveau de la salle des billets » (cma_eq_013)"
+    - "projet 1969 : ces escaliers aboutissent à 3 m sous la chaussée (cma_eq_020)"
+    - "accès par le couloir élargi et approfondi depuis l'escalier de l'angle place - boulevard (cma_eq_017), débouché commun avec la M8 (cma_eq_021)"
+  inferred: "niveau de la salle vers 3 m sous la chaussée : 3 m (projet 1969) + 7,55 ou 7,95 m d'escalier mécanique (cma_eq_014, cma_eq_015) = 10,55 à 10,95 m, cohérent avec les quais M12 à 11 m (cma_eq_001)"
+  assumed: "position exacte (près de l'angle de la place et du boulevard, au-dessus de l'extrémité sud de la station M12) ; dimensions ; usage actuel (salle des billets de 1971, peut-être réaménagée depuis)"
+  disagreements: []
+  osm: "Aucune salle OSM. Le couloir OSM de 50 m au level -1 (way 309593918) pourrait en partir ; à apparier, pas à doubler."
+  action: "ajouter (salle supposée, niveau écrit relatif à la chaussée : 3 m)"
+
+- id: mad_escaliers_sortie_m12
+  link_kind: link
+  station: madeleine
+  display_name: deux couloirs de sortie des quais M12 à escaliers mécaniques (1971)
+  written:
+    - "deux couloirs réservés à la sortie, larges de 2,50 m (cma_eq_012), un par quai"
+    - "escaliers mécaniques de 7,55 m et 7,95 m d'élévation (cma_eq_014, cma_eq_015), montant au niveau de la salle des billets M12 (cma_eq_013)"
+    - "sur le plan de 1971 : 7,55 m côté ouest (église), 7,95 m côté est (cma_eq_016, lecture en mots)"
+    - "mis en service en février-mars 1971 (cma_eq_006) ; projet 1969 : 7 à 8 m (cma_eq_019)"
+  inferred: null
+  assumed: "tracé des couloirs ; point de départ le long des quais ; l'écart de 0,40 m entre les deux appareils n'est pas expliqué (quais ou paliers à des niveaux différents)"
+  disagreements: []
+  osm: "OSM ne décrit aucun escalier mécanique ici."
+  action: "ajouter : deux escaliers mécaniques (escaliers_extremite, dénivelées écrites 7,55 et 7,95 m) entre chaque quai M12 et le niveau de la salle des billets M12"
+
+- id: mad_salle_billets_m8
+  link_kind: hall
+  station: madeleine
+  display_name: salle des billets de la ligne 8 (agrandie en 1969-1971)
+  written:
+    - "salle des billets propre à la station M8 (cma_eq_003), agrandie dans les volumes libres du gros oeuvre (cma_eq_007)"
+    - "escaliers anciens salle - quais affectés à l'entrée (cma_eq_010)"
+  inferred: null
+  assumed: "position (probablement au bout ouest de la station M8, côté place) ; niveau ; dimensions"
+  disagreements: []
+  osm: "Aucune salle OSM."
+  action: ajouter seulement si le Modeleur accepte une salle sans niveau écrit (sinon annoter le rapport)
+
+- id: mad_couloirs_sortie_m8
+  link_kind: link
+  station: madeleine
+  display_name: deux couloirs de sortie des quais M8 (1971)
+  written:
+    - "larges de 3 m (cma_eq_008), un par quai"
+    - "débouchent sur chaque quai à 25 m de son extrémité (cma_eq_009)"
+  inferred: null
+  assumed: "laquelle des extrémités (probablement côté place) ; tracé ; longueur"
+  disagreements: []
+  osm: "Non décrits."
+  action: annoter (largeur, position le long du quai) ; tracé supposé
+
+- id: mad_salle_controle_tronchet
+  link_kind: hall
+  station: madeleine
+  display_name: salle de contrôle « Métro » côté rue Tronchet (centre commercial du parc de la Madeleine)
+  written:
+    - "8 m x 8 m (cma_eq_022), dans le volume du centre commercial au premier sous-sol du parc, au nord et à l'est de la place (cma_eq_023)"
+    - "ouverte le 22 octobre 1970 (cma_eq_026) ; remplace un accès « supplémentaire » contre l'église (cma_eq_027)"
+    - "donne sur un dégagement relié aux deux trottoirs de la rue Tronchet par une galerie de 5,5 m sous les chaussées (cma_eq_024) ; escalier mécanique de 4,40 m vers le trottoir côté pair (cma_eq_025)"
+  inferred: "niveau du dégagement et de la galerie : 4,40 m sous le trottoir côté pair de la rue Tronchet (dénivelée écrite de l'escalier mécanique)"
+  assumed: "position exacte ; lien avec les quais M12 (non décrit : le titre dit « accès côté rue Tronchet de la station Madeleine, ligne 12 ») ; existence actuelle (accès 5 « rue Tronchet » de Wikipédia ?)"
+  disagreements: []
+  osm: "La composante OSM isolée « Rue Tronchet / Rue de Sèze » (ascenseur, couloirs, layer -1) est peut-être ce secteur. À apparier."
+  action: ajouter (salle 8 x 8 m, niveau 4,40 m sous le trottoir)
+
+- id: mad_galerie_tronchet
+  link_kind: link
+  station: madeleine
+  display_name: galerie sous la rue Tronchet (dégagement du centre commercial - trottoirs)
+  written:
+    - "galerie de 5,5 m de large passant sous les chaussées, vers les deux trottoirs de la rue Tronchet (cma_eq_024)"
+    - "côté pair : escalier fixe doublé d'un escalier mécanique de 4,40 m (cma_eq_025)"
+  inferred: null
+  assumed: "longueur (largeur de la rue Tronchet, non écrite) ; tracé"
+  disagreements: []
+  osm: "Probablement en partie dans la composante isolée « Rue Tronchet »."
+  action: annoter ou ajouter (largeur 5,5 m, escalier mécanique 4,40 m)
+
+- id: mad_mezzanine_m14
+  link_kind: hall
+  station: madeleine
+  display_name: mezzanine vitrée d'accès aux quais M14
+  written:
+    - "au bas des escaliers mécaniques, une mezzanine vitrée conduit aux quais M14 (m8_076)"
+    - "le couloir de correspondance avec la ligne 12 débouche sur la mezzanine (cma_eq_036)"
+    - "quais M14 à 26 m sous la chaussée, accessibles par un puits qui dessert les niveaux et la correspondance avec M8 et M12 (cp_m10m14_055, m8_075)"
+  inferred: null
+  assumed: "niveau (entre le couloir M12 et les quais M14) ; dimensions ; nombre et dénivelée des escaliers mécaniques du puits (non écrits)"
+  disagreements: []
+  osm: "Non décrite."
+  action: ajouter seulement avec un niveau supposé dit tel (aucune hauteur écrite)
+
+- id: mad_couloir_m12_m14
+  link_kind: link
+  station: madeleine
+  display_name: couloir de correspondance M12 - M14 (1998)
+  written:
+    - "existence (m8_074) ; débouche sur la mezzanine M14 (cma_eq_036)"
+  inferred: null
+  assumed: "longueur, tracé, niveau ; aucun équipement chiffré trouvé"
+  disagreements: []
+  osm: "Le modèle a déjà une liaison supposée M12 - M14/M8 (75 m) et M12/M14/M8 - M14 (74 m), par la règle générale."
+  action: étiqueter la liaison supposée existante « attestée » (bout M14 = mezzanine) ; pas de nouveau tracé
+
+- id: mad_couloirs_m8_m14
+  link_kind: link
+  station: madeleine
+  display_name: couloirs de correspondance M8 - M14
+  written:
+    - "les seuils des couloirs de correspondance avec la M14 débouchent sur les quais M8 (m8_073)"
+  inferred: null
+  assumed: "longueur, tracé, niveaux"
+  disagreements: []
+  osm: "Liaison supposée M8 - M14 déjà dans le modèle (72 m + escalier 13 m)."
+  action: étiqueter « attestée » ; pas de nouveau tracé
+
+- id: mad_puits_m14
+  link_kind: link
+  station: madeleine
+  display_name: puits de la station M14 (escaliers mécaniques et ascenseur de l'accès 1)
+  written:
+    - "puits desservant les différents niveaux et la correspondance avec M8 et M12 (m8_075)"
+    - "accès 1 « place de la Madeleine » avec un ascenseur donnant accès à la ligne 14, au droit du no 22 (m8_070)"
+  inferred: null
+  assumed: "nombre de niveaux, dénivelées ; position du puits (le puits de chantier de 1993 face au no 22, cma_eq_041, est un rapprochement non écrit)"
+  disagreements: []
+  osm: "Un ascenseur OSM dans la composante isolée « Place de la Madeleine »."
+  action: annoter seulement
+
+- id: mad_acces_duphot
+  link_kind: link
+  station: madeleine
+  display_name: sortie « rue Duphot » (escalier mécanique depuis la salle des billets, 1976)
+  written:
+    - "escalier mécanique compact salle des billets - extérieur, sortie rue Duphot, 5 avril 1976 (cma_eq_028)"
+    - "accès 3 « rue Duphot » : escalier fixe et escalier mécanique montant dos à dos, au no 23 du boulevard (cma_eq_037)"
+  inferred: null
+  assumed: "dénivelée non écrite ; salle d'origine (M8 ou M12) non dite"
+  disagreements:
+    - "le bulletin écrit « lignes 8 et 13 » (sic) ; la ligne 12 dessert Madeleine"
+  osm: "Accès OSM probablement présent (sorties du modèle)."
+  action: annoter l'accès
+
+- id: mad_zone_hors_sinistre_m14
+  link_kind: hall
+  station: madeleine
+  display_name: zone hors sinistre et issue de secours de la station M14 (projet 2013-2017)
+  written:
+    - "issue de secours à créer à Madeleine (cma_eq_043) ; zone hors sinistre avec deux issues vers l'extérieur, travaux dès janvier 2017 (cma_eq_044)"
+  inferred: null
+  assumed: "tout (position, niveau, réalisation)"
+  disagreements: []
+  osm: "Non décrite."
+  action: rapport seulement (rien à tracer)

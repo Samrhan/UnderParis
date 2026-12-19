@@ -10,7 +10,7 @@ Files of data/canonical/:
   sources.parquet         copy of SOURCES.yaml
 """
 EPSG = 2154
-LAYERS = ["metro", "rer", "pedestrian", "quarries", "sewers"]
+LAYERS = ["metro", "rer", "pedestrian", "quarries", "sewers", "catacombs"]   # catacombs: public route only
 TYPES = ["track", "switch", "platform", "corridor", "stair", "escalator",
          "elevator", "hall", "access", "tunnel", "zone"]
 METHODS = ["cited", "elevation_document", "floor_level_converted", "interpolated", "heuristic"]

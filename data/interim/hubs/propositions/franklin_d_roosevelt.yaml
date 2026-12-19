@@ -1,0 +1,63 @@
+# Propositions pour le Modeleur : pôle franklin_d_roosevelt (Franklin D. Roosevelt, lignes 1 et 9).
+# Documentaliste, lot deux_lignes_b, 2026-12-14. Une entrée par salle ou liaison que les faits permettent de décrire :
+# ce qui est ÉCRIT (avec les faits), ce qui reste SUPPOSÉ, les désaccords (gardés), ce qu'OpenStreetMap décrit déjà.
+# Faits : data/interim/documentalist/deux_lignes_b_equipements_faits.jsonl (dlb_eq_022 à dlb_eq_027) et faits déjà au
+# dépôt : campagne_m1_074 à campagne_m1_077, campagne_m1_012, campagne_m1_045, hgc1900_m1_014, hgc1900_m1_074,
+# andd_gc1921_009, etm05_011 (voir doute ci-dessous). Aucune valeur mesurée sur un dessin.
+#
+# Qui passe au-dessus de qui (écrit) : la ligne 9 passe sous la ligne 1 au rond-point des Champs-Élysées :
+#   « Au passage sous la ligne n° 1, au rond-point des Champs-Elysées » (Génie civil 1921, p. PDF 4, dlb_eq_022) ;
+#   Wikipédia (page de la ligne 1) : « en passant au-dessus des lignes 9 et 13 » (campagne_m1_077).
+#   Attention : c'est l'ordre AU CROISEMENT des tunnels (rond-point), pas une cote des deux stations, distantes d'environ
+#   200 m (campagne_m1_074 : L1 sous les Champs-Élysées au niveau de la rue Marbeuf ; L9 sous l'avenue Montaigne).
+# Hauteur entre les deux lignes : INTROUVABLE (aucune cote, aucune dénivelée d'escalier écrite entre L1 et L9).
+# Couloir de correspondance (mis en service le 6 octobre 1942, campagne_m1_075) : longueur, largeur, dénivelée
+#   INTROUVABLES dans les sources ouvertes. Seule la distance d'environ 200 m entre les points d'arrêt est écrite
+#   (campagne_m1_074) : borne indicative, pas une longueur de couloir.
+# OSM (poles.json) : qualité « fragments », 6 objets souterrains (7 couloirs, 1 escalier), 4 composantes isolées (couloirs
+#   « Rond-Point », « Avenue Franklin D. Roosevelt (Palais de la Découverte) », « Champs-Élysées / Rue de Marignan ») ;
+#   liaison supposée M1_M9 de 192,8 m en plan, dénivelé 1,6 m (règle générique).
+# Doute sur un fait du dépôt : etm05_011 (« La station Marbeuf, comme celle de l'Alma, est voûtée », Mémoires 1905) est
+#   rattaché à george_v ; la station Marbeuf est l'actuelle Franklin D. Roosevelt (ligne 1). À rattacher aussi à
+#   franklin_d_roosevelt (ne pas modifier ici ; signalé dans le rapport).
+
+propositions:
+
+- id: fdr_couloir_correspondance_l1_l9
+  link_kind: link
+  station: franklin_d_roosevelt
+  display_name: couloir de correspondance lignes 1 et 9 (1942), entre les anciennes stations Marbeuf et Rond-Point des Champs-Élysées
+  written:
+    - "couloir édifié et mis en service le 6 octobre 1942 (campagne_m1_075)"
+    - "points d'arrêt distants d'environ 200 m (campagne_m1_074)"
+    - "L9 sous L1 au croisement du rond-point (dlb_eq_022, campagne_m1_077) : la correspondance descend de L1 vers L9 au moins en partie (déduction, non écrite pour les stations)"
+  assumed: "tracé, longueur réelle, largeur, dénivelée, nombre de marches"
+  osm: "Liaison supposée M1_M9 déjà tracée (192,8 m, dénivelé 1,6 m) ; 7 couloirs OSM en fragments. Ne rien doubler : tout au plus annoter la liaison supposée avec la date et l'ordre au croisement."
+  action: annoter
+  disagreements:
+    - "Le dénivelé supposé par le modèle (1,6 m) n'a pas d'appui écrit ; l'ordre écrit (L9 sous L1 au croisement) suggère L9 plus bas, sans valeur. Gardé tel quel, signalé."
+
+- id: fdr_salle_billets_l1
+  link_kind: hall
+  station: franklin_d_roosevelt
+  display_name: salle des billets desservant le quai L1 direction Neuilly
+  written:
+    - "escalier mécanique compact entre le quai L1 direction Neuilly et la salle des billets, 9 janvier 1976 (dlb_eq_023) ; tableau 1975 : un compact en décembre 1975 (dlb_eq_026)"
+    - "escalier mécanique compact salle des billets -> extérieur, nouveau débouché côté pair de l'avenue des Champs-Élysées, 25 juin 1976 (dlb_eq_024, dlb_eq_025, dlb_eq_027)"
+    - "les accès 1 et 2 ne desservent que les quais de la ligne 1 (campagne_m1_076)"
+  assumed: "position (côté pair = côté sud de l'avenue ; accès 1 « Champs-Élysées » ou 2 « Rue de Marignan » : non dit), dimensions, niveau ; élévations des deux appareils (non écrites)"
+  osm: "Composante OSM « Champs-Élysées / Rue de Marignan » (12 objets, couloirs à layer -1, gardée sans quai) : probablement les accès de cette salle ; rapprocher avant d'ajouter."
+  action: annoter_si_rapproche
+  disagreements:
+    - "Mise en service de l'appareil quai Neuilly -> salle : 9 janvier 1976 (texte du bulletin 1976-01) contre décembre 1975 (tableau du même numéro). Gardés."
+
+- id: fdr_croisement_l1_l9
+  link_kind: annotation
+  station: franklin_d_roosevelt
+  display_name: croisement des tunnels L1 (dessus) et L9 (dessous) sous le rond-point des Champs-Élysées
+  written:
+    - "Génie civil 1921 : souterrain L9 « percé dans les sables et graviers », reposant sur le calcaire grossier moyen, au passage sous la ligne 1 (dlb_eq_022)"
+  assumed: "écart vertical entre les deux tunnels"
+  osm: "Sans objet (voies du modèle)."
+  action: annoter
+  disagreements: []

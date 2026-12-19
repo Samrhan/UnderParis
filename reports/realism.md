@@ -14,6 +14,7 @@ Produit par `uv run python -m pipeline.checks`.
 | couloirs_et_temps | Longueurs de cheminement compatibles avec les temps de correspondance publiés (0,4 à 1,8 m/s). | 0 |
 | dimensions | Dimensions des objets dans les fourchettes des gabarits. | 0 |
 | etiquettes | Aucune valeur déduite ne passe pour une mesure : toute altitude a une méthode, un sigma, une source ou règle. | 0 |
+| catacombes_hors_ouvrages | Le parcours des catacombes ne coupe en volume ni voie, ni quai, ni couloir, ni salle du réseau. | 0 |
 
-Ordres verticaux d'OSM abandonnés car intenables (exceptions listées) : 4.
+Ordres verticaux d'OSM abandonnés car intenables (exceptions listées) : 2.
 

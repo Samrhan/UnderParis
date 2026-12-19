@@ -1,0 +1,175 @@
+# Propositions pour le Modeleur : pôle gare_d_austerlitz (Gare d'Austerlitz M5 et M10, Paris-Austerlitz RER C, gare de
+# surface). Documentaliste, 2026-12-14.
+# Une entrée par salle ou liaison que les faits permettent de décrire : ce qui est ÉCRIT (avec les faits), ce qui est
+# DÉDUIT (différence de deux cotes d'une même figure), ce qui reste SUPPOSÉ, les désaccords (gardés), et ce qu'OSM décrit.
+# Faits : data/interim/documentalist/gare_d_austerlitz_equipements_faits.jsonl (aus_eq_001 à aus_eq_047) et faits plus
+# anciens cités par leur identifiant (campagne_m5_*, gc06_m4_*, gc98_rerc_*, rer_c_c_*, navp_*). Aucune valeur mesurée sur
+# un dessin (D-015) ; le croquis de 1977 a été lu pour l'ordre des espaces et ses cotes écrites, rien n'en est tracé.
+#
+# Niveaux nommés par les textes (bulletin RATP de 1969, aus_eq_001 à aus_eq_008), référence 0 = quais SNCF de surface :
+#   + 2 quais de la ligne 5 (viaduc dans la halle) ; + 1 salle des billets de la ligne 5 (mezzanine dans les bâtiments
+#   de la gare) ; 0 quais grandes lignes ; - 1 voies et quais de la gare souterraine (RER C) et couloir du passage ;
+#   - 2 salle des billets SNCF (salle d'échanges du RER C), SOUS les voies. La ligne 10 n'est pas placée sur cette échelle
+#   par le bulletin.
+# Cotes : le croquis de 1977 (aus_eq_012 à aus_eq_019) ne nomme pas son repère. Ses cotes de rue (34.47, 34.27) sont du
+# même ordre que le sol NGF de 2020 (34 m, aus_eq_044) mais rien n'est converti ; seules ses différences internes entrent.
+# Les cotes de 1906 (Génie civil, Biette) sont dans un autre repère, jamais comparées à celles de 1977.
+#
+# Ce qu'OpenStreetMap décrit (data/interim/hubs/hubs.json, qualité « complet ») : 67 objets modélisés (44 couloirs,
+# 8 escaliers, 6 escaliers mécaniques, 6 ascenseurs, 3 salles), presque tous au level -2 (24 couloirs, 3 salles, les
+# 6 escaliers mécaniques et les 6 ascenseurs), 13 couloirs au level -1, 5 au level 0. Deux liaisons SUPPOSÉES par le
+# modèle : M5 - M10 (76,6 m, dénivelée 13,6 m, regle:correspondance_supposee) et RER C - M10/M5 (156,8 m, Apur).
+# Deux composantes « Entresol » (level -1) écartées faute de tag de transport. Les escaliers OSM portent 31 marches (5)
+# et 83 marches (1) : donnée OSM, aucun texte ne les confirme. Le pôle est déjà bien décrit en sous-sol : la plupart des
+# entrées ci-dessous sont des ANNOTATIONS. Le niveau + 1 (mezzanine M5) et le viaduc ne sont pas des objets souterrains
+# d'OSM : à voir si le module les accepte.
+
+propositions:
+
+- id: aus_salle_distribution_m10
+  link_kind: hall
+  station: gare_d_austerlitz
+  display_name: salle de distribution des billets de la ligne 10 (sous l'ancienne cour d'arrivée, actuelle cour Muséum)
+  written:
+    - "salle des billets située sous la cour « Arrivée » de la gare (aus_eq_010) ; nommée « Salle de Distribution » sur le croquis de 1977"
+    - "niveau coté (28.55) pour la salle et les couloirs, (28.57) en tête de l'escalier du quai 2 (aus_eq_014, aus_eq_015)"
+    - "mezzanine de la ligne 10 entre la rue et les quais (Wikipédia EN, ordre seulement : aus_eq_047)"
+  inferred:
+    - "6,85 m au-dessus du quai 1 de la ligne 10 : 28.55 - 21.70 (aus_eq_020)"
+    - "5,72 à 5,92 m sous les têtes des escaliers du boulevard de l'Hôpital : 34.27 et 34.47 - 28.55 (aus_eq_021)"
+  assumed: "forme, surface et position exacte (le croquis montre la salle à l'ouest des quais, côté boulevard, mais rien n'est mesuré) ; état après les travaux 2022-2027"
+  disagreements: []
+  osm: "Une des trois salles OSM au level -2 (relations 6113098, 10103138, chemin 1382969047) ou un couloir large : à apparier. Le level -1 « Entresol » écarté pourrait être ce niveau."
+  action: "annoter (niveau relatif : quai M10 + 6,85 m ; rue - 5,8 m) sur l'objet OSM apparié ; ne rien ajouter si aucun appariement sûr"
+
+- id: aus_quais_m10
+  link_kind: annotation
+  station: gare_d_austerlitz
+  display_name: quais de la ligne 10 (terminus, quai 1 « Arrivée », quai 2 « Porte d'Auteuil »)
+  written:
+    - "cote du quai 1 (21.70) ; pied d'escalier voisin (21.75) (aus_eq_012, aus_eq_013)"
+    - "station souterraine parallèle aux voies SNCF (aus_eq_009)"
+  inferred:
+    - "profondeur sous les têtes d'escalier du boulevard de l'Hôpital : 12,57 à 12,77 m, médiane 12,67 m (aus_eq_022)"
+  assumed: "profondeur sous la rue au droit même des quais (les escaliers débouchent à l'ouest de la station) ; cote du rail (quai - 1 m environ, non écrit)"
+  disagreements:
+    - "piste non lue (page RATP refusée au client) : correspondance « à 10 m de profondeur » ; à lire avant tout usage (ratp_un_jour_une_station_austerlitz_viaduc)"
+  osm: "quais OSM existants ; aucun ajout."
+  action: "ancrage possible pour les altitudes (profondeur de quai DÉDUITE de deux cotes d'une même figure, cote_document) : à soumettre au Vérificateur"
+
+- id: aus_couloir_m10_rer_c
+  link_kind: link
+  station: gare_d_austerlitz
+  display_name: couloirs ligne 10 - gare souterraine SNCF (RER C), dont le « nouveau couloir » de 1976
+  written:
+    - "communication directe entre deux couloirs parallèles, mise en service le 22 décembre 1976, gain d'environ 40 m de cheminement (aus_eq_011)"
+    - "le couloir vers la gare SNCF porte la cote (30.89) (aus_eq_016)"
+  inferred:
+    - "montée de 2,34 m depuis le niveau des couloirs (28.55) jusqu'au point coté (30.89) (aus_eq_023)"
+  assumed: "longueur totale du couloir ; cote de son arrivée dans la gare souterraine (non écrite) ; tracé actuel"
+  disagreements: []
+  osm: "Le modèle a une liaison SUPPOSÉE RER C - M10/M5 de 156,8 m (Apur). Les couloirs OSM du level -2 et -1 décrivent probablement ce cheminement : vérifier avant de garder la liaison supposée."
+  action: annoter les couloirs OSM appariés (montée de 2,34 m vers la gare SNCF) ; la liaison supposée peut être remplacée si OSM relie déjà les deux composantes
+
+- id: aus_couloir_m10_m5
+  link_kind: link
+  station: gare_d_austerlitz
+  display_name: correspondance ligne 10 - ligne 5
+  written:
+    - "1977 : escalier partant du couloir de la ligne 10 « Vers LIGNE n° 5 », palier coté (31.11) (aus_eq_017)"
+    - "23 juillet 2026 : nouvelle correspondance M5 - M10, deux escaliers mécaniques et un escalier fixe (navp_013) ; escaliers mécaniques posés en avril 2026, dénivelé d'environ 5 m chacun (navp_012)"
+  inferred:
+    - "montée de 2,56 m du couloir (28.55) au palier (31.11) (aus_eq_023)"
+  assumed: "niveaux reliés par les escaliers mécaniques de 2026 (navp_012 ne dit pas lesquels) ; longueur ; hauteur totale ligne 10 - ligne 5 : elle passe par la rue (+ 5,8 m) puis par la mezzanine M5 (au-dessus du sol) : de l'ordre de 20 m, non écrit"
+  disagreements:
+    - "piste non lue : « dénivelé de 30 mètres entre les deux quais » (page RATP refusée) ; les cotes de 1906 et 1977 ne sont pas dans le même repère et ne permettent pas de le vérifier"
+  osm: "Liaison SUPPOSÉE M5 - M10 du modèle (76,6 m, dénivelée 13,6 m) : la dénivelée réelle est sans doute plus grande (quais M5 au-dessus du sol, quais M10 à 12,7 m sous la rue). À signaler, pas à corriger sans texte chiffré."
+  action: "garder la liaison supposée ; annoter : 2 escaliers mécaniques + 1 escalier fixe (2026), dénivelé écrit d'environ 5 m par escalier mécanique"
+
+- id: aus_salles_billets_m5
+  link_kind: hall
+  station: gare_d_austerlitz
+  display_name: salles des billets (mezzanines) de la ligne 5, côté cour d'arrivée (Muséum) et côté cour du départ (Seine)
+  written:
+    - "deux accès, un à chaque extrémité de la station, dans les bâtiments d'arrivée et de départ (aus_eq_024)"
+    - "1906 : vestibule de plain-pied avec le trottoir, deux escaliers de 2,75 m, salle de 13,50 x 8,97 m, 2,50 m de haut, à mi-hauteur entre le vestibule et les quais ; de la salle, un escalier de deux volées vers chaque quai (aus_eq_025 à aus_eq_030)"
+    - "1969 : salle des billets au niveau + 1 dans les bâtiments bordant la cour de départ, agrandie et modernisée (aus_eq_002)"
+    - "2024 : salle d'échanges côté cour Muséum rénovée (navp_016) ; salles d'échanges historiques rénovées (navp_017)"
+  inferred:
+    - "quais M5 environ 8,7 m au-dessus du sol : rail 41.35 et sol 33.49 sur le même profil en long de 1906 (gc06_m4_086, gc06_m4_087 : 7,86 m), plus quai - rail 0,85 m sur les figures 2 et 3 (campagne_m5_006, campagne_m5_007). Combinaison de deux figures d'une même planche : à confirmer par le Vérificateur. La salle serait vers 4 m au-dessus du sol (« à peu près à mi-hauteur »), non chiffré par le texte"
+  assumed: "dimensions actuelles ; position de la salle côté Seine (cour du départ) par rapport à celle du côté Muséum"
+  disagreements: []
+  osm: "Hors sous-sol (au-dessus du sol) : OSM ne la décrit pas dans le modèle des intérieurs souterrains."
+  action: "salle documentée possible au-dessus du sol si le module l'admet (niveau relatif écrit : entre rue et quais) ; sinon annotation sur l'accès"
+
+- id: aus_viaduc_m5
+  link_kind: annotation
+  station: gare_d_austerlitz
+  display_name: station de la ligne 5 sur le pont qui traverse la Grande Halle
+  written:
+    - "deux ponts accolés, quais de 4,30 m (campagne_m5_001, campagne_m5_002) ; longueur de station 80 m (campagne_m5_008)"
+    - "quais au niveau + 2 par rapport aux quais SNCF (aus_eq_001)"
+    - "dessous des poutres : cote 39,52 (campagne_m5_003) ou 40,30 (aus_eq_031) ; hauteur libre 5,45 m (campagne_m5_004) ou 5,75 m (aus_eq_032)"
+    - "portée 50 m (campagne_m5_005) ou 52,55 m entre axes des appuis (aus_eq_033)"
+    - "fin 2027 : quatre escaliers mécaniques de la Grande Halle au viaduc (navp_014) et front de vente sous le viaduc (navp_015) ; projet de 2020 : mécanisation des accès au viaduc (aus_eq_040)"
+  inferred: []
+  assumed: "niveau d'arrivée des quatre escaliers mécaniques de 2027 (directement les quais, ou un palier sous le viaduc : un dénivelé d'environ 5 m par appareil, navp_012, est inférieur à la hauteur des quais au-dessus du sol, environ 8,7 m)"
+  disagreements:
+    - "dessous des poutres 39,52 (Génie civil 1905) contre 40,30 (Biette 1906) ; hauteur libre 5,45 contre 5,75 m ; portée 50 contre 52,55 m : gardés, médianes 39,91 / 5,60 / 51,3 si un chiffre est requis"
+  osm: "viaduc et quais hors du modèle des intérieurs souterrains."
+  action: annoter la station M5 (pas d'objet à ajouter)
+
+- id: aus_passage_rer_c_m5_1969
+  link_kind: link
+  station: paris_austerlitz_rer
+  display_name: grand passage de 1969 entre la salle des billets SNCF (niveau - 2) et la salle des billets de la ligne 5 (niveau + 1)
+  written:
+    - "longueur 120 m (aus_eq_005)"
+    - "escaliers mécaniques du niveau - 2 au niveau - 1 (aus_eq_006), couloir de 5 m de large au niveau - 1 (aus_eq_007), puis deux escaliers mécaniques jusqu'à la salle du métro au niveau + 1 (aus_eq_008)"
+  inferred: []
+  assumed: "hauteurs des niveaux en mètres (aucune écrite) ; tracé ; état actuel (les travaux de 2022-2027 refont les correspondances par la Grande Halle)"
+  disagreements: []
+  osm: "Les 13 couloirs OSM du level -1 pourraient être ce couloir de 5 m : à apparier avant tout ajout."
+  action: annoter le couloir OSM apparié (largeur 5 m ; longueur du passage 120 m) ; ne pas créer d'objet sans appariement
+
+- id: aus_salle_echanges_rer_c
+  link_kind: hall
+  station: paris_austerlitz_rer
+  display_name: salle d'échanges (salle des billets SNCF) de la gare souterraine du RER C, sous les voies
+  written:
+    - "niveau - 2, sous les voies du niveau - 1 ; quais desservis par de vastes couloirs longitudinaux (aus_eq_004) ; confirmé par une observation de 2020 (aus_eq_042)"
+    - "2026 : escalier mécanique EM n°1 vers le quai A (voies 2 et 4), EM n°7 et n°8 vers le quai B (voies 1 et 3), un ascenseur par quai (4522, 4523) (aus_eq_034, aus_eq_035, aus_eq_037)"
+    - "2026 : trois escaliers mécaniques « Accès RER / Accès grandes lignes » (EM n°2, 3, 4) et l'ascenseur « Prince » grandes lignes - gare souterraine (aus_eq_036, aus_eq_038)"
+  inferred: []
+  assumed: "écart de hauteur salle - quais et salle - surface (aucun chiffre écrit) ; surface de la salle"
+  disagreements:
+    - "altitudes d'infobox Wikipédia (grandes lignes 33 m, banlieue 28 m) : déjà retirées comme appui (D-022, CONTREDITS)"
+  osm: "Probablement décrite : 3 salles, 6 escaliers mécaniques et 6 ascenseurs au level -2. Le décompte SNCF (6 escaliers mécaniques, 3 ascenseurs) concorde pour les escaliers mécaniques."
+  action: "annoter : salle sous les voies (pas au-dessus) ; liste des appareils SNCF et de ce qu'ils relient"
+
+- id: aus_tremie_rer_c_grande_halle
+  link_kind: link
+  station: paris_austerlitz_rer
+  display_name: trémie salle d'échanges du RER C - Grande Halle Voyageurs (projet)
+  written:
+    - "schéma de principe de 2020 : sortie de la salle d'échanges souterraine directement dans la Grande Halle par ascenseur ou escalier mécanique (aus_eq_039)"
+    - "2023 : première étape avant 2024 pour mieux relier la gare souterraine et la gare de surface (aus_eq_046)"
+    - "2026 : études d'avant-projet, quatre trémies, deux escaliers mécaniques, deux escaliers fixes, ascenseur prolongé entre quais souterrains et quais de surface (rer_c_c_031)"
+  inferred: []
+  assumed: "réalisé ou non à ce jour ; emplacement ; peut-être déjà les EM n°2-4 du relevé SNCF (aus_eq_036)"
+  disagreements: []
+  osm: "rien à apparier de sûr"
+  action: ne rien ajouter (état projeté) ; garder en note du pôle
+
+- id: aus_grande_halle
+  link_kind: annotation
+  station: paris_austerlitz_rer
+  display_name: Grande Halle Voyageurs (niveau des quais grandes lignes)
+  written:
+    - "280 m de long, 15 000 m2 de verrière (aus_eq_045)"
+    - "tranche inondable du rez-de-chaussée de 34,15 à 34,70 m NGF ; un sous-sol GHV existe (aus_eq_043)"
+  inferred: []
+  assumed: "sol du rez-de-chaussée vers 34,15 m NGF (lecture d'un tableau de volumes de crue, pas une cote de sol)"
+  disagreements: []
+  osm: "gare de surface, hors intérieurs souterrains"
+  action: aucune (repère pour situer le niveau 0 du bulletin de 1969)

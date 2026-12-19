@@ -1,789 +1,1494 @@
 {
- "n_anchors": 129,
- "hash_anchors": "f3118ea3969ae104",
- "median_error_naive": 3.314727910099819,
- "median_error_fitted": 2.262250118858308,
- "mean_error_naive": 4.759072953030278,
- "mean_error_fitted": 3.0179846646329325,
- "naive_bias": 0.6951171341082575,
- "fitted_bias": 0.07381560077784764,
- "deviation_type_score_z": 1.798905815745398,
+ "n_anchors": 184,
+ "hash_anchors": "a94c68801b762bcb",
+ "s_curvature": 0.006,
+ "linked_tracks": 55,
+ "multiplicity": true,
+ "n_deviations": 16,
+ "deviations_trial": false,
+ "deviations_non_places": [],
+ "deviations": [
+  {
+   "id": "ec_001",
+   "written": 16.205,
+   "model": 15.896568381614795,
+   "sigma": 0.5,
+   "n_equations": 1,
+   "deviation_in_sigma": -0.6168632367704063
+  },
+  {
+   "id": "ec_002",
+   "written": 16.19,
+   "model": 16.28265346262668,
+   "sigma": 0.5,
+   "n_equations": 1,
+   "deviation_in_sigma": 0.18530692525335724
+  },
+  {
+   "id": "ec_003",
+   "written": 9.7,
+   "model": 9.932860049951481,
+   "sigma": 0.61,
+   "n_equations": 4,
+   "deviation_in_sigma": 0.3817377868057077
+  },
+  {
+   "id": "ec_004",
+   "written": 16.6,
+   "model": 16.70978692094133,
+   "sigma": 1.187,
+   "n_equations": 1,
+   "deviation_in_sigma": 0.09249108756640964
+  },
+  {
+   "id": "ec_005",
+   "written": 19.49,
+   "model": 19.422430244660227,
+   "sigma": 0.5,
+   "n_equations": 1,
+   "deviation_in_sigma": -0.13513951067954366
+  },
+  {
+   "id": "ec_006",
+   "written": 4.5,
+   "model": 3.295605144230299,
+   "sigma": 1.049,
+   "n_equations": 4,
+   "deviation_in_sigma": -1.1481361828119172
+  },
+  {
+   "id": "ec_007",
+   "written": 10.0,
+   "model": 11.263910501434157,
+   "sigma": 1.01,
+   "n_equations": 1,
+   "deviation_in_sigma": 1.2513965360734232
+  },
+  {
+   "id": "ec_008",
+   "written": 9.234,
+   "model": 9.45467049218809,
+   "sigma": 1.53,
+   "n_equations": 4,
+   "deviation_in_sigma": 0.14422907986149644
+  },
+  {
+   "id": "ec_009",
+   "written": 6.0,
+   "model": 5.658444368134219,
+   "sigma": 1.005,
+   "n_equations": 1,
+   "deviation_in_sigma": -0.33985635011520465
+  },
+  {
+   "id": "ec_010",
+   "written": 6.0,
+   "model": 4.49000541275236,
+   "sigma": 1.005,
+   "n_equations": 1,
+   "deviation_in_sigma": -1.5024821763658107
+  },
+  {
+   "id": "ec_011",
+   "written": 6.38,
+   "model": 7.145705053748989,
+   "sigma": 0.66,
+   "n_equations": 1,
+   "deviation_in_sigma": 1.1601591723469529
+  },
+  {
+   "id": "ec_012",
+   "written": 5.96,
+   "model": 5.772411032611668,
+   "sigma": 0.595,
+   "n_equations": 1,
+   "deviation_in_sigma": -0.3152755754425748
+  },
+  {
+   "id": "ec_013",
+   "written": 4.83,
+   "model": 4.164915476490187,
+   "sigma": 0.8,
+   "n_equations": 1,
+   "deviation_in_sigma": -0.8313556543872669
+  },
+  {
+   "id": "opus_anciens_a_025",
+   "written": 5.22,
+   "model": 5.251006667404191,
+   "sigma": 0.5,
+   "n_equations": 1,
+   "deviation_in_sigma": 0.062013334808382226
+  },
+  {
+   "id": "opus_anciens_a_026",
+   "written": 4.51,
+   "model": 4.413284034307037,
+   "sigma": 0.5,
+   "n_equations": 1,
+   "deviation_in_sigma": -0.19343193138592518
+  },
+  {
+   "id": "opus_m1_val_de_fontenay_014",
+   "written": 6.68,
+   "model": 6.50735220579169,
+   "sigma": 0.3317,
+   "n_equations": 1,
+   "deviation_in_sigma": -0.5204938022559823
+  }
+ ],
+ "reduced_guards": [
+  {
+   "crossing": 429,
+   "deviation": "ec_003",
+   "guard_type": 8.5,
+   "guard": 8.479999999999999
+  },
+  {
+   "crossing": 430,
+   "deviation": "ec_003",
+   "guard_type": 8.5,
+   "guard": 8.479999999999999
+  },
+  {
+   "crossing": 704,
+   "deviation": "ec_003",
+   "guard_type": 8.5,
+   "guard": 8.479999999999999
+  },
+  {
+   "crossing": 705,
+   "deviation": "ec_003",
+   "guard_type": 8.5,
+   "guard": 8.479999999999999
+  },
+  {
+   "crossing": 502,
+   "deviation": "ec_006",
+   "guard_type": 5.75,
+   "guard": 2.402
+  },
+  {
+   "crossing": 503,
+   "deviation": "ec_006",
+   "guard_type": 5.75,
+   "guard": 2.402
+  },
+  {
+   "crossing": 520,
+   "deviation": "ec_006",
+   "guard_type": 5.75,
+   "guard": 2.402
+  },
+  {
+   "crossing": 521,
+   "deviation": "ec_006",
+   "guard_type": 5.75,
+   "guard": 2.402
+  },
+  {
+   "crossing": 240,
+   "deviation": "ec_008",
+   "guard_type": 8.5,
+   "guard": 6.1739999999999995
+  },
+  {
+   "crossing": 241,
+   "deviation": "ec_008",
+   "guard_type": 8.5,
+   "guard": 6.1739999999999995
+  },
+  {
+   "crossing": 650,
+   "deviation": "ec_008",
+   "guard_type": 8.5,
+   "guard": 6.1739999999999995
+  },
+  {
+   "crossing": 651,
+   "deviation": "ec_008",
+   "guard_type": 8.5,
+   "guard": 6.1739999999999995
+  },
+  {
+   "crossing": 300,
+   "deviation": "ec_009",
+   "guard_type": 5.75,
+   "guard": 3.99
+  },
+  {
+   "crossing": 301,
+   "deviation": "ec_009",
+   "guard_type": 5.75,
+   "guard": 3.99
+  },
+  {
+   "crossing": 302,
+   "deviation": "ec_009",
+   "guard_type": 5.75,
+   "guard": 3.99
+  },
+  {
+   "crossing": 348,
+   "deviation": "ec_009",
+   "guard_type": 5.75,
+   "guard": 3.99
+  },
+  {
+   "crossing": 402,
+   "deviation": "ec_009",
+   "guard_type": 5.75,
+   "guard": 3.99
+  },
+  {
+   "crossing": 303,
+   "deviation": "ec_010",
+   "guard_type": 5.75,
+   "guard": 3.99
+  },
+  {
+   "crossing": 304,
+   "deviation": "ec_010",
+   "guard_type": 5.75,
+   "guard": 3.99
+  },
+  {
+   "crossing": 349,
+   "deviation": "ec_010",
+   "guard_type": 5.75,
+   "guard": 3.99
+  },
+  {
+   "crossing": 403,
+   "deviation": "ec_010",
+   "guard_type": 5.75,
+   "guard": 3.99
+  },
+  {
+   "crossing": 742,
+   "deviation": "ec_011",
+   "guard_type": 8.5,
+   "guard": 5.06
+  },
+  {
+   "crossing": 750,
+   "deviation": "ec_011",
+   "guard_type": 8.5,
+   "guard": 5.06
+  },
+  {
+   "crossing": 751,
+   "deviation": "ec_011",
+   "guard_type": 8.5,
+   "guard": 5.06
+  },
+  {
+   "crossing": 752,
+   "deviation": "ec_011",
+   "guard_type": 8.5,
+   "guard": 5.06
+  },
+  {
+   "crossing": 753,
+   "deviation": "ec_011",
+   "guard_type": 8.5,
+   "guard": 5.06
+  },
+  {
+   "crossing": 787,
+   "deviation": "ec_011",
+   "guard_type": 8.5,
+   "guard": 5.06
+  },
+  {
+   "crossing": 26,
+   "deviation": "ec_012",
+   "guard_type": 5.75,
+   "guard": 4.77
+  },
+  {
+   "crossing": 83,
+   "deviation": "ec_012",
+   "guard_type": 5.75,
+   "guard": 4.77
+  },
+  {
+   "crossing": 90,
+   "deviation": "opus_anciens_a_025",
+   "guard_type": 5.75,
+   "guard": 4.22
+  },
+  {
+   "crossing": 91,
+   "deviation": "opus_anciens_a_026",
+   "guard_type": 5.75,
+   "guard": 3.51
+  }
+ ],
+ "ordres_ecrits": [
+  "or_001",
+  "or_002",
+  "or_004",
+  "or_007",
+  "or_009",
+  "or_012",
+  "or_014",
+  "or_017",
+  "or_021",
+  "or_022",
+  "or_027",
+  "or_032",
+  "or_037",
+  "or_040",
+  "or_041",
+  "or_042",
+  "or_047",
+  "or_048",
+  "or_052",
+  "or_056",
+  "or_057",
+  "or_058",
+  "or_059",
+  "or_060",
+  "or_061",
+  "or_062"
+ ],
+ "orders_trial": false,
+ "suspended_orders": [
+  {
+   "order": "or_055",
+   "crossings": [
+    237,
+    238,
+    648,
+    649
+   ],
+   "n_computed_sigma": 4.149939906740068,
+   "rationale": "phrase de Wikipédia sans appel de note (ligne 14 « sous les tunnels de la ligne A du RER ») contredite par les cotes écrites : ligne 14 vers 12,7 ± 2,4 m (Saint-Lazare, Madeleine), RER A vers 5,9 ± 1,8 m (Saint-Augustin par ec_004, Auber) ; il faudrait 5,75 m de garde sous le RER A ; 4,15 sigmas par le garde-fou (5,3 par le contrôle du Vérificateur, garde physique de 7,4 m)",
+   "decision": "D-028.1 ; dossier reports/modelisateur/croisement_rer_a_m14.md ; contrôle reports/verification/ancrages_ordres_ecrits_nuit.md"
+  }
+ ],
+ "lifted_orders": [
+  "rer_a_m14_saint_lazare"
+ ],
+ "n_lifted_crossings": 4,
+ "median_error_naive": 2.9127949839130043,
+ "median_error_fitted": 1.9174109521887708,
+ "mean_error_naive": 4.088319983049109,
+ "mean_error_fitted": 2.7304351011359267,
+ "naive_bias": -0.10567231673675055,
+ "fitted_bias": 0.1724082389107694,
+ "deviation_type_score_z": 1.4150280523709224,
  "method": "une station retirée à la fois (tous ses ancrages), réajustement complet, écart à la valeur publiée",
  "detail": [
   {
    "station": "abbesses",
    "line": "M12",
-   "naive": 16.536842235491214,
-   "fitted": 2.6702753090691402
+   "naive": 13.036842235491214,
+   "fitted": -1.3435406346018581
   },
   {
    "station": "aime_cesaire",
    "line": "M12",
    "naive": 4.1096837290168935,
-   "fitted": -0.7662391479514561
+   "fitted": -0.667011035540952
+  },
+  {
+   "station": "alesia",
+   "line": "M4",
+   "naive": 0.6397855194684752,
+   "fitted": 2.5075761873572873
   },
   {
    "station": "anvers",
    "line": "M2",
    "naive": -3.943836295060663,
-   "fitted": 2.787990640262329
+   "fitted": 2.8043215585348378
   },
   {
    "station": "arts_et_metiers",
    "line": "M11",
    "naive": -16.712023948139187,
-   "fitted": -9.471143223397826
+   "fitted": -5.375496903679274
   },
   {
    "station": "arts_et_metiers",
    "line": "M3",
    "naive": -7.593075706217888,
-   "fitted": -2.7943231951198513
+   "fitted": -0.6997595208157001
   },
   {
    "station": "auber",
    "line": "RER A",
-   "naive": 5.949175694130416,
-   "fitted": 4.361917720541216
+   "naive": 6.649175694130415,
+   "fitted": 4.406040159802627
   },
   {
    "station": "avenue_du_president_kennedy_maison_de_radio_france",
    "line": "RER C",
    "naive": -8.573418688605607,
-   "fitted": -2.6407284611452724
+   "fitted": -2.6407360349946387
   },
   {
    "station": "avenue_foch",
    "line": "RER C",
    "naive": 4.192363250785142,
-   "fitted": 1.8487573653055946
+   "fitted": 2.0242312879507693
   },
   {
    "station": "avenue_henri_martin",
    "line": "RER C",
    "naive": 2.1237243707724858,
-   "fitted": -2.866623738367551
+   "fitted": -2.6616576578683677
   },
   {
    "station": "bagneux_lucie_aubrac",
    "line": "M4",
    "naive": -0.49469905711768547,
-   "fitted": -5.7827501606689395
+   "fitted": -6.351220704966622
   },
   {
    "station": "barbara",
    "line": "M4",
    "naive": 16.970532997545128,
-   "fitted": 10.729999999999329
+   "fitted": 10.73000025397014
+  },
+  {
+   "station": "barbes_rochechouart",
+   "line": "M4",
+   "naive": -1.5011691285594964,
+   "fitted": 0.6543273279532968
   },
   {
    "station": "belleville",
    "line": "M11",
    "naive": -8.386606324473092,
-   "fitted": 1.1200437467808086
+   "fitted": 1.292267593367228
   },
   {
    "station": "belleville",
    "line": "M2",
    "naive": -7.74522236238807,
-   "fitted": 1.9532843566509186
+   "fitted": 2.133685222969717
   },
   {
    "station": "bir_hakeim",
    "line": "M6",
    "naive": -2.929794173180724,
-   "fitted": -2.903038738924799
+   "fitted": -2.657197548848174
   },
   {
    "station": "blanche",
    "line": "M2",
    "naive": -3.7123564611018622,
-   "fitted": -5.376173430011377
+   "fitted": -0.46876502985993085
+  },
+  {
+   "station": "bobigny_pablo_picasso",
+   "line": "M5",
+   "naive": -0.2896023965511816,
+   "fitted": 3.6174186131503987
   },
   {
    "station": "boissiere",
    "line": "M6",
    "naive": -3.5511388390824052,
-   "fitted": -1.0065758254145152
+   "fitted": -0.8722033832325948
   },
   {
    "station": "boulainvilliers",
    "line": "RER C",
-   "naive": 8.66352630184597,
-   "fitted": 0.35444068405686835
+   "naive": 7.437899818501563,
+   "fitted": -0.2321018079025876
   },
   {
    "station": "bourse",
    "line": "M3",
    "naive": -2.493218145037133,
-   "fitted": -0.5259223837219764
+   "fitted": -0.5096293537737289
+  },
+  {
+   "station": "breguet_sabin",
+   "line": "M5",
+   "naive": -2.5922481066741945,
+   "fitted": -2.010192784355983
   },
   {
    "station": "buttes_chaumont",
    "line": "M7bis",
    "naive": 19.579450343099886,
-   "fitted": 1.7248083827992744
+   "fitted": 1.6940935859327553
   },
   {
    "station": "cambronne",
    "line": "M6",
    "naive": -0.8233906773560875,
-   "fitted": -1.7174331133276013
+   "fitted": -0.8585977543983319
   },
   {
    "station": "campo_formio",
    "line": "M5",
    "naive": -0.35920154136539395,
-   "fitted": -0.41709709252560856
+   "fitted": -1.255542859165196
   },
   {
    "station": "champ_de_mars_tour_eiffel",
    "line": "RER C",
    "naive": 1.9513213247213805,
-   "fitted": 2.370311468514405
+   "fitted": 2.256057065591097
+  },
+  {
+   "station": "champs_elysees_clemenceau",
+   "line": "M13",
+   "naive": -0.8669417798589016,
+   "fitted": -3.0010239316251237
+  },
+  {
+   "station": "charles_de_gaulle_etoile",
+   "line": "M1",
+   "naive": -0.2269912130040197,
+   "fitted": -1.872171480364237
   },
   {
    "station": "charles_de_gaulle_etoile",
    "line": "M2",
    "naive": 1.7215779327975227,
-   "fitted": -1.7110946154694417
+   "fitted": -1.5457572565172697
+  },
+  {
+   "station": "charles_de_gaulle_etoile",
+   "line": "M6",
+   "naive": -1.8700730429360206,
+   "fitted": -0.01994371419393559
+  },
+  {
+   "station": "charles_de_gaulle_etoile",
+   "line": "RER A",
+   "naive": -1.2668671739509776,
+   "fitted": -4.1907371560723945
+  },
+  {
+   "station": "chateau_d_eau",
+   "line": "M4",
+   "naive": -5.3617071585939655,
+   "fitted": 1.2663339977701433
+  },
+  {
+   "station": "chateau_rouge",
+   "line": "M4",
+   "naive": -2.0406526447654514,
+   "fitted": -4.481057677481026
   },
   {
    "station": "chatelet",
    "line": "M1",
    "naive": -3.6194759121120157,
-   "fitted": -2.5135492617956032
+   "fitted": -2.635451188412471
   },
   {
    "station": "chatelet",
    "line": "M11",
    "naive": 1.7228292630065951,
-   "fitted": 0.816810204495404
+   "fitted": 0.8532781342116493
+  },
+  {
+   "station": "chatelet",
+   "line": "M4",
+   "naive": -1.7097258140459815,
+   "fitted": -1.84383016508081
   },
   {
    "station": "chatelet_les_halles",
    "line": "RER A",
    "naive": -0.8153788663059078,
-   "fitted": -1.9065897871126314
+   "fitted": -1.8804056545810806
   },
   {
    "station": "chatelet_les_halles",
    "line": "RER B",
    "naive": -0.8153788663059078,
-   "fitted": -1.9065897871126314
+   "fitted": -1.8804056545810806
   },
   {
    "station": "chatelet_les_halles",
    "line": "RER D",
    "naive": -0.9953788663059076,
-   "fitted": -2.086589787112631
+   "fitted": -2.0604056545810803
   },
   {
    "station": "chevilly_larue",
    "line": "M14",
    "naive": -0.2315693425148453,
-   "fitted": -1.84034330536403
+   "fitted": -2.0012368455392675
   },
   {
    "station": "cite",
    "line": "M4",
    "naive": 10.827434199000118,
-   "fitted": 0.8950815406367116
+   "fitted": 0.801548548551219
+  },
+  {
+   "station": "cluny_la_sorbonne",
+   "line": "M10",
+   "naive": -3.232551133524332,
+   "fitted": -0.5367249746721079
   },
   {
    "station": "concorde",
    "line": "M1",
    "naive": -3.626123119560056,
-   "fitted": -2.7104476519410916
+   "fitted": -1.5663288407247897
   },
   {
    "station": "corvisart",
    "line": "M6",
    "naive": -1.698578217564176,
-   "fitted": -2.0267983239547576
+   "fitted": -0.7770099909780797
   },
   {
    "station": "couronnes",
    "line": "M2",
    "naive": -6.228052337127714,
-   "fitted": 0.15132447387716752
+   "fitted": 0.012444505902102776
+  },
+  {
+   "station": "creteil_l_echat",
+   "line": "M8",
+   "naive": -0.2593535960448108,
+   "fitted": -0.2799565850423136
+  },
+  {
+   "station": "denfert_rochereau",
+   "line": "M4",
+   "naive": -2.227555473390204,
+   "fitted": 0.5965760420733162
   },
   {
    "station": "denfert_rochereau",
    "line": "M6",
    "naive": 3.238667765020466,
-   "fitted": 2.000273169938623
+   "fitted": 1.9343143061183241
   },
   {
    "station": "dupleix",
    "line": "M6",
    "naive": -1.0944875503114204,
-   "fitted": 1.2868003131187464
+   "fitted": 1.6800058544972103
   },
   {
    "station": "edgar_quinet",
    "line": "M6",
    "naive": -3.376411254153936,
-   "fitted": -2.558228362184863
+   "fitted": -1.6156362954421013
   },
   {
    "station": "eglise_de_pantin",
    "line": "M5",
    "naive": 3.1284612788893185,
-   "fitted": 1.67782605246677
+   "fitted": 1.8798123355573608
+  },
+  {
+   "station": "etienne_marcel",
+   "line": "M4",
+   "naive": -1.7357686639107932,
+   "fitted": -1.9008086344375137
   },
   {
    "station": "europe",
    "line": "M3",
    "naive": -4.129904514905846,
-   "fitted": -3.2002583807419853
+   "fitted": -4.140901597385806
   },
   {
    "station": "franklin_d_roosevelt",
    "line": "M1",
-   "naive": -3.1176922128868583,
-   "fitted": 0.9740719051435249
+   "naive": -3.11769384488575,
+   "fitted": 2.469995549747331
   },
   {
    "station": "front_populaire",
    "line": "M12",
    "naive": 2.2608733095967253,
-   "fitted": 0.9804379328856498
+   "fitted": 0.9618928692651103
+  },
+  {
+   "station": "gabriel_peri",
+   "line": "M13",
+   "naive": -1.1099033104938272,
+   "fitted": 1.2810868967675084
   },
   {
    "station": "gambetta",
    "line": "M3bis",
    "naive": 0.8257060558550222,
-   "fitted": 2.0755214331747567
+   "fitted": 1.921227575947725
+  },
+  {
+   "station": "gare_d_austerlitz",
+   "line": "M10",
+   "naive": -0.13659249813827046,
+   "fitted": 1.0755428616420062
+  },
+  {
+   "station": "gare_d_austerlitz",
+   "line": "M5",
+   "naive": -0.8726235649615148,
+   "fitted": -7.846623721755115
+  },
+  {
+   "station": "gare_de_l_est",
+   "line": "M4",
+   "naive": -1.2921700302106238,
+   "fitted": 1.0957379414157309
+  },
+  {
+   "station": "gare_de_lyon",
+   "line": "M1",
+   "naive": -2.834206387598652,
+   "fitted": -2.075884446778403
+  },
+  {
+   "station": "gare_de_lyon",
+   "line": "RER A",
+   "naive": 3.414009401116978,
+   "fitted": 1.210757999302361
+  },
+  {
+   "station": "gare_de_lyon",
+   "line": "RER D",
+   "naive": 3.0000811172801463,
+   "fitted": 5.421813101266647
+  },
+  {
+   "station": "gare_du_nord",
+   "line": "M4",
+   "naive": -0.9686491872586487,
+   "fitted": 3.0072539832783463
   },
   {
    "station": "gare_du_nord",
    "line": "M5",
    "naive": 4.4839706268386195,
-   "fitted": 2.584962317826033
+   "fitted": 2.760997095868184
   },
   {
    "station": "george_v",
    "line": "M1",
    "naive": -2.987534049426273,
-   "fitted": -0.6285597194387051
+   "fitted": 0.12948582553136845
   },
   {
    "station": "glaciere",
    "line": "M6",
    "naive": -0.5074378608215326,
-   "fitted": -6.187305982674161
+   "fitted": -5.425398348972024
   },
   {
    "station": "goncourt",
    "line": "M11",
    "naive": 1.00496970321133,
-   "fitted": 4.319392824420348
+   "fitted": 3.6881567553030905
   },
   {
    "station": "haussmann_saint_lazare",
    "line": "RER E",
    "naive": -3.2823876911104097,
-   "fitted": -3.9098558482970547
+   "fitted": 2.0263000763008305
   },
   {
    "station": "havre_caumartin",
    "line": "M3",
    "naive": -4.97973043367357,
-   "fitted": 1.6650325500448453
+   "fitted": -0.009253298179547897
   },
   {
    "station": "hopital_bicetre",
    "line": "M14",
    "naive": 4.859158091479024,
-   "fitted": 3.145128693344013
+   "fitted": 2.4067510551509983
   },
   {
    "station": "hotel_de_ville",
    "line": "M1",
    "naive": -4.645176972635351,
-   "fitted": -0.7628152690267633
+   "fitted": -0.31461161820742234
   },
   {
    "station": "hotel_de_ville",
    "line": "M11",
    "naive": -2.8957957946452844,
-   "fitted": -1.8854887356667263
+   "fitted": -1.5235296324853813
   },
   {
    "station": "invalides",
    "line": "RER C",
    "naive": 2.2885092179503346,
-   "fitted": 1.3223551748374938
+   "fitted": 1.21995063745468
   },
   {
    "station": "javel_andre_citroen",
    "line": "M10",
    "naive": -7.394816601112748,
-   "fitted": -8.887785963520418
+   "fitted": -8.936662700900193
   },
   {
    "station": "jourdain",
    "line": "M11",
    "naive": 6.002147297727902,
-   "fitted": -3.3327127744893232
+   "fitted": -3.2636653699707807
   },
   {
    "station": "kleber",
    "line": "M6",
    "naive": -1.1699491790746563,
-   "fitted": -0.6867977718434304
+   "fitted": -0.6265142059889826
+  },
+  {
+   "station": "la_defense_grande_arche",
+   "line": "RER A",
+   "naive": 6.3169025074512675,
+   "fitted": -1.9135943284298165
   },
   {
    "station": "la_defense_grande_arche",
    "line": "RER E",
-   "naive": 4.543710050888336,
-   "fitted": 7.550000000000328
+   "naive": -4.393090757587245,
+   "fitted": 10.354500000890752
   },
   {
    "station": "la_dhuys",
    "line": "M11",
    "naive": 16.178937608692706,
-   "fitted": 2.2332602193679065
+   "fitted": 2.618616734998227
   },
   {
    "station": "la_motte_picquet_grenelle",
    "line": "M6",
    "naive": -0.7003784639772306,
-   "fitted": -0.14081076931901748
+   "fitted": 0.34531663199012996
   },
   {
    "station": "la_motte_picquet_grenelle",
    "line": "M8",
    "naive": -14.144692927600683,
-   "fitted": -9.801165474788728
+   "fitted": -10.698299785479538
   },
   {
    "station": "lamarck_caulaincourt",
    "line": "M12",
    "naive": 9.93265283236979,
-   "fitted": -5.523608378767342
+   "fitted": -8.236093072214494
+  },
+  {
+   "station": "mabillon",
+   "line": "M10",
+   "naive": -2.2692281904968397,
+   "fitted": 0.6495803804609572
   },
   {
    "station": "madeleine",
    "line": "M14",
    "naive": 1.8502958456108782,
-   "fitted": -0.11742089388317023
+   "fitted": 2.0251242447581994
   },
   {
    "station": "magenta",
    "line": "RER E",
    "naive": -5.6864761512048645,
-   "fitted": 1.0568582712740842
+   "fitted": -0.1577506005439986
   },
   {
    "station": "mairie_d_aubervilliers",
    "line": "M12",
    "naive": 8.96385864618293,
-   "fitted": 6.964489105665132
+   "fitted": 7.043834113224163
+  },
+  {
+   "station": "mairie_de_clichy",
+   "line": "M13",
+   "naive": -0.45394436041641484,
+   "fitted": 3.0065853971461713
   },
   {
    "station": "mairie_de_saint_ouen",
    "line": "M14",
    "naive": 0.6720189079737207,
-   "fitted": -1.079708982247098
+   "fitted": -1.5724365996685528
   },
   {
    "station": "maison_blanche",
    "line": "M14",
    "naive": 1.2695753363259215,
-   "fitted": 14.18656154483265
+   "fitted": 16.82466315549739
   },
   {
    "station": "maison_blanche",
    "line": "M7",
    "naive": 0.6347156583711495,
-   "fitted": 1.4104525436513882
+   "fitted": 4.001583760980672
   },
   {
    "station": "montparnasse_bienvenue",
    "line": "M6",
-   "naive": -3.0330307040159923,
-   "fitted": -4.044290740896258
+   "naive": -3.0334896023603974,
+   "fitted": 0.5714195914380724
   },
   {
    "station": "montreuil_hopital",
    "line": "M11",
-   "naive": 10.308302175029027,
-   "fitted": -0.782493982689914
+   "naive": 10.01330217502904,
+   "fitted": -0.6339023483572532
+  },
+  {
+   "station": "musee_d_orsay",
+   "line": "RER C",
+   "naive": 1.030350129222029,
+   "fitted": 0.2652828202802233
+  },
+  {
+   "station": "nation",
+   "line": "M2",
+   "naive": -5.332284169766176,
+   "fitted": -3.3040472897419306
   },
   {
    "station": "nation",
    "line": "RER A",
-   "naive": -9.661457321013216,
-   "fitted": -4.229871296936
+   "naive": -10.161457321013216,
+   "fitted": -3.8577027610652586
+  },
+  {
+   "station": "nationale",
+   "line": "M6",
+   "naive": 0.19580869543501933,
+   "fitted": -6.300663627436258
   },
   {
    "station": "neuilly_porte_maillot",
    "line": "RER C",
    "naive": 2.4381565481781067,
-   "fitted": 1.098360372377634
+   "fitted": 1.3401541828509238
+  },
+  {
+   "station": "oberkampf",
+   "line": "M5",
+   "naive": -0.476551493668957,
+   "fitted": 4.805893738481128
+  },
+  {
+   "station": "odeon",
+   "line": "M4",
+   "naive": 3.313391162918961,
+   "fitted": -2.815780433072657
   },
   {
    "station": "opera",
    "line": "M3",
    "naive": -3.314727910099819,
-   "fitted": 1.6794851146318273
+   "fitted": 1.194894071921695
   },
   {
    "station": "opera",
    "line": "M7",
    "naive": -2.622106579553666,
-   "fitted": 0.7998190671979373
+   "fitted": 0.5245049654901521
   },
   {
    "station": "opera",
    "line": "M8",
    "naive": -9.519691796251443,
-   "fitted": -0.7940515994897694
-  },
-  {
-   "station": "paris_austerlitz_rer",
-   "line": "RER C",
-   "naive": 2.1209245204218092,
-   "fitted": -2.2983338735638768
+   "fitted": -0.6881141909955666
   },
   {
    "station": "parmentier",
    "line": "M3",
    "naive": 3.434042599515397,
-   "fitted": 0.6226257050428359
+   "fitted": 0.5882886758867905
   },
   {
    "station": "passy",
    "line": "M6",
    "naive": -1.0791239197987466,
-   "fitted": -1.4229381148452802
+   "fitted": -0.2402209906182975
   },
   {
    "station": "pasteur",
    "line": "M6",
    "naive": -3.5039060215916393,
-   "fitted": 3.8085559147581947
+   "fitted": 5.279505928832748
   },
   {
    "station": "pelleport",
    "line": "M3bis",
    "naive": 12.867609131425041,
-   "fitted": 5.697623878564713
+   "fitted": 5.6504530652947835
   },
   {
    "station": "pere_lachaise",
    "line": "M2",
    "naive": -1.0530402843093825,
-   "fitted": 1.3065618893065007
+   "fitted": 1.138960369569439
   },
   {
    "station": "pere_lachaise",
    "line": "M3",
    "naive": -4.935025687344968,
-   "fitted": -0.6133811776388143
+   "fitted": -0.9372735632074907
   },
   {
    "station": "pigalle",
    "line": "M12",
    "naive": -6.596093606919993,
-   "fitted": -6.155285165530358
+   "fitted": -5.921032085770044
   },
   {
    "station": "pigalle",
    "line": "M2",
    "naive": -3.713082698391929,
-   "fitted": -0.9363603180591582
+   "fitted": 0.14346382540245628
   },
   {
    "station": "place_d_italie",
    "line": "M5",
    "naive": 1.3504861178075132,
-   "fitted": 3.051504514096237
+   "fitted": 3.166459734411184
   },
   {
    "station": "place_d_italie",
    "line": "M6",
    "naive": 0.6449265329797029,
-   "fitted": 3.903142874318334
+   "fitted": 3.9031504514594033
   },
   {
    "station": "place_des_fetes",
    "line": "M11",
    "naive": 11.101508987517875,
-   "fitted": -1.0738306311901624
+   "fitted": -1.0145669540249287
   },
   {
    "station": "pont_cardinet",
    "line": "M14",
    "naive": -0.17886562677765916,
-   "fitted": -5.060280910979159
+   "fitted": -4.67995231177737
   },
   {
    "station": "pont_de_l_alma",
    "line": "RER C",
    "naive": 1.4568704891787476,
-   "fitted": 1.2761181786212958
+   "fitted": 1.113437971736932
+  },
+  {
+   "station": "pont_de_sevres",
+   "line": "M9",
+   "naive": -3.7901801272085223,
+   "fitted": -1.2118184117378625
   },
   {
    "station": "pont_du_garigliano",
    "line": "RER C",
    "naive": -1.413120678503681,
-   "fitted": -0.8132584981979463
+   "fitted": -0.6235219191015773
+  },
+  {
+   "station": "porte_d_orleans",
+   "line": "M4",
+   "naive": -3.951895459367634,
+   "fitted": -6.465976132630701
   },
   {
    "station": "porte_de_clichy",
    "line": "M14",
    "naive": 6.247815098694447,
-   "fitted": 7.4295124877885
+   "fitted": 7.747543961986878
+  },
+  {
+   "station": "porte_de_clignancourt",
+   "line": "M4",
+   "naive": -0.6027726691612258,
+   "fitted": 5.764318105493572
+  },
+  {
+   "station": "porte_de_saint_cloud",
+   "line": "M9",
+   "naive": -5.943708693189002,
+   "fitted": -3.5717382722733504
+  },
+  {
+   "station": "porte_de_vanves",
+   "line": "M13",
+   "naive": 0.9245241283726244,
+   "fitted": 3.4871205371196226
   },
   {
    "station": "porte_de_vincennes",
    "line": "M1",
    "naive": -1.5409932375269193,
-   "fitted": -2.615252179679487
+   "fitted": -2.541325136087977
   },
   {
    "station": "porte_des_lilas",
    "line": "M11",
    "naive": 6.126458705094535,
-   "fitted": -0.6739898722801172
+   "fitted": -0.8202671181579007
   },
   {
    "station": "porte_des_lilas",
    "line": "M3bis",
    "naive": 11.864070252501932,
-   "fitted": -1.667622183578601
+   "fitted": -1.9306910498750511
+  },
+  {
+   "station": "porte_maillot",
+   "line": "M1",
+   "naive": -0.8104888234920509,
+   "fitted": 0.2670779795754221
   },
   {
    "station": "porte_maillot",
    "line": "RER E",
-   "naive": 1.4534035481751086,
-   "fitted": 1.1295110076321517
+   "naive": -0.5163671126280871,
+   "fitted": 0.14929105876220738
   },
   {
    "station": "pyrenees",
    "line": "M11",
    "naive": 3.607319787787972,
-   "fitted": -1.9871092749963637
+   "fitted": -0.2638155970363272
   },
   {
    "station": "quai_de_la_rapee",
    "line": "M5",
    "naive": -0.6159348118985974,
-   "fitted": -1.8271203808302872
+   "fitted": -2.0207365814351093
   },
   {
    "station": "quatre_septembre",
    "line": "M3",
    "naive": -1.1765561263919935,
-   "fitted": 1.2167758548838243
+   "fitted": 1.2107358570933044
   },
   {
    "station": "rambuteau",
    "line": "M11",
    "naive": -4.651541395852931,
-   "fitted": -2.6710791185413854
+   "fitted": -3.891986502097751
+  },
+  {
+   "station": "raspail",
+   "line": "M4",
+   "naive": -1.2300035690351265,
+   "fitted": -0.7799793075099615
   },
   {
    "station": "raspail",
    "line": "M6",
    "naive": -3.6439782511463434,
-   "fitted": -2.491760475994738
+   "fitted": -2.361638783708102
   },
   {
    "station": "reaumur_sebastopol",
    "line": "M3",
    "naive": 0.7378031784536851,
-   "fitted": 0.1355041470432674
+   "fitted": 0.7613471265389258
+  },
+  {
+   "station": "reaumur_sebastopol",
+   "line": "M4",
+   "naive": -6.721933479999759,
+   "fitted": 2.52742110843009
   },
   {
    "station": "republique",
    "line": "M11",
    "naive": -13.40841656836816,
-   "fitted": -1.6482612162410106
+   "fitted": -1.2361721883168286
   },
   {
    "station": "republique",
    "line": "M3",
    "naive": -1.2628053194682742,
-   "fitted": -2.3634508078221295
+   "fitted": -0.7446923640509375
+  },
+  {
+   "station": "richelieu_drouot",
+   "line": "M8",
+   "naive": 0.4194213628477357,
+   "fitted": -0.27036017691104774
+  },
+  {
+   "station": "richelieu_drouot",
+   "line": "M9",
+   "naive": -3.461892217623415,
+   "fitted": -5.295074309127145
   },
   {
    "station": "romainville_carnot",
    "line": "M11",
-   "naive": 15.384850139090958,
-   "fitted": 9.393660985921969
+   "naive": 15.744850139090957,
+   "fitted": 8.241632298912378
+  },
+  {
+   "station": "rosny_bois_perrier",
+   "line": "M11",
+   "naive": 4.095934253836397,
+   "fitted": 6.129393522708824
   },
   {
    "station": "rue_saint_maur",
    "line": "M3",
    "naive": -1.1678864096693928,
-   "fitted": -3.319928956506608
+   "fitted": -3.402689470719551
+  },
+  {
+   "station": "saint_augustin",
+   "line": "M9",
+   "naive": -5.649186685051177,
+   "fitted": -1.6524781669054
   },
   {
    "station": "saint_denis_pleyel",
    "line": "M14",
-   "naive": 5.529682464104244,
-   "fitted": 5.449165461208269
+   "naive": 6.110754479039491,
+   "fitted": 5.83478216624211
   },
   {
    "station": "saint_fargeau",
    "line": "M3bis",
    "naive": 11.056922012885266,
-   "fitted": -0.6870107415703188
+   "fitted": -1.0348907920863013
   },
   {
    "station": "saint_jacques",
    "line": "M6",
    "naive": 0.7850702280941348,
-   "fitted": 0.4164408329644331
+   "fitted": 0.5246680155521943
+  },
+  {
+   "station": "saint_lazare",
+   "line": "M13",
+   "naive": -2.7806737304736977,
+   "fitted": 0.6690306698287962
+  },
+  {
+   "station": "saint_lazare",
+   "line": "M14",
+   "naive": -6.400947566452103,
+   "fitted": -4.172524771785296
   },
   {
    "station": "saint_lazare",
    "line": "M3",
    "naive": -4.2006976723033205,
-   "fitted": 1.8279225460273238
+   "fitted": 1.4310998099988694
   },
   {
    "station": "saint_marcel",
    "line": "M5",
    "naive": 0.41094358784808094,
-   "fitted": 4.060586377278625
+   "fitted": 4.255569787921601
   },
   {
    "station": "saint_maur_creteil",
    "line": "RER A",
    "naive": -0.9000751863318897,
-   "fitted": -2.780160404578268
+   "fitted": -1.6493583016325246
   },
   {
    "station": "saint_michel",
    "line": "M4",
    "naive": 7.036143514948019,
-   "fitted": -0.7072024747119023
+   "fitted": -0.7150828515781882
+  },
+  {
+   "station": "saint_michel_notre_dame",
+   "line": "RER B",
+   "naive": -4.506266409141155,
+   "fitted": 0.112536984725355
+  },
+  {
+   "station": "saint_michel_notre_dame",
+   "line": "RER C",
+   "naive": -2.0804729210008723,
+   "fitted": -0.9705414646896351
   },
   {
    "station": "saint_ouen",
    "line": "M14",
    "naive": -0.9535449539277412,
-   "fitted": -2.7386336028966696
+   "fitted": -2.729203877515234
   },
   {
    "station": "saint_ouen",
    "line": "RER C",
    "naive": 2.604032815711971,
-   "fitted": 6.462954054555478
+   "fitted": 5.9515369660411785
   },
   {
    "station": "saint_paul",
    "line": "M1",
    "naive": -2.783775566168835,
-   "fitted": 2.4539895357379216
+   "fitted": 2.4181814768107905
+  },
+  {
+   "station": "saint_placide",
+   "line": "M4",
+   "naive": -0.5989468294868807,
+   "fitted": 1.8676731625627596
+  },
+  {
+   "station": "saint_sulpice",
+   "line": "M4",
+   "naive": -0.7842032635561687,
+   "fitted": -0.6875815017448694
   },
   {
    "station": "sentier",
    "line": "M3",
    "naive": -7.179961355911853,
-   "fitted": -4.057507714601034
+   "fitted": -2.2347871427720563
   },
   {
    "station": "serge_gainsbourg",
    "line": "M11",
-   "naive": 10.47440943489896,
-   "fitted": 2.5361874743443877
+   "naive": 10.234409434898964,
+   "fitted": 2.0117961167177043
+  },
+  {
+   "station": "sevran_beaudottes",
+   "line": "RER B",
+   "naive": 2.001897650082121,
+   "fitted": 1.2816701464777722
   },
   {
    "station": "sevres_lecourbe",
    "line": "M6",
    "naive": -1.531738719618886,
-   "fitted": -5.207841046956759
+   "fitted": -3.745241116912389
   },
   {
    "station": "telegraphe",
    "line": "M11",
    "naive": 14.56486562960255,
-   "fitted": -3.5631044832140475
+   "fitted": -1.763464693019884
   },
   {
    "station": "temple",
    "line": "M3",
    "naive": -7.787771560013098,
-   "fitted": -2.262250118858308
+   "fitted": -2.202726870224179
   },
   {
    "station": "thiais_orly",
    "line": "M14",
    "naive": 5.755623791740199,
-   "fitted": 5.601320696624754
+   "fitted": 5.489917745778783
   },
   {
    "station": "trocadero",
    "line": "M6",
    "naive": -3.0787283740484384,
-   "fitted": -1.8780082668941702
+   "fitted": -2.264435287397518
+  },
+  {
+   "station": "val_de_fontenay_rer_a",
+   "line": "RER A",
+   "naive": -17.70349647195291,
+   "fitted": 1.4423677268910566
+  },
+  {
+   "station": "vavin",
+   "line": "M4",
+   "naive": 0.9588113401640754,
+   "fitted": 1.2245830607776114
   },
   {
    "station": "villejuif_gustave_roussy",
    "line": "M14",
-   "naive": 19.984968910945696,
-   "fitted": 16.53953639281417
+   "naive": 20.019968910945693,
+   "fitted": 16.213150163073806
+  },
+  {
+   "station": "villejuif_louis_aragon",
+   "line": "M7",
+   "naive": -1.823220495940049,
+   "fitted": -4.33475880316621
   },
   {
    "station": "villiers",
    "line": "M3",
    "naive": -0.8369428792636384,
-   "fitted": -3.473485621482773
+   "fitted": -2.6088749059373484
   },
   {
    "station": "point:Boulevard de Sébastopol",
    "line": "M1",
    "naive": 2.3803676527091078,
-   "fitted": 6.271500143680004
+   "fitted": 6.320626468637688
   },
   {
    "station": "point:Avenue Ledru-Rollin",
    "line": "M1",
    "naive": 0.6071436969979409,
-   "fitted": 4.385044562809014
+   "fitted": 4.646056076320772
   },
   {
    "station": "point:Rue Crozatier",
    "line": "M1",
    "naive": 0.8479889440285113,
-   "fitted": 3.0716163001993735
+   "fitted": 3.33623602322357
   },
   {
    "station": "point:depuis:assemblee_nationale:concorde:60",
    "line": "M12",
    "naive": -4.240153869268546,
-   "fitted": -5.88239669957121
+   "fitted": -6.759836684620533
   },
   {
    "station": "point:seine:assemblee_nationale:concorde",
    "line": "M12",
    "naive": 1.2610101945945242,
-   "fitted": 3.4129213546417354
+   "fitted": 3.2742484180714087
   },
   {
    "station": "point:depuis:assemblee_nationale:concorde:600",
    "line": "M12",
    "naive": -5.07958582425637,
-   "fitted": -5.428337115811349
+   "fitted": -8.17669029659959
   },
   {
    "station": "point:Canal Saint-Martin",
    "line": "M3",
    "naive": 7.895047065357545,
-   "fitted": 7.164699448943143
+   "fitted": 8.819106265559896
   },
   {
    "station": "point:seine:chatelet:cite",
    "line": "M4",
    "naive": 2.969802988920037,
-   "fitted": -0.07044121369034961
+   "fitted": -0.3395894639870338
+  },
+  {
+   "station": "point:bd_haussmann_1921_fig18",
+   "line": "M3",
+   "naive": -4.314403253190484,
+   "fitted": 1.8829240653899113
+  },
+  {
+   "station": "point:bd_haussmann_1921_fig18",
+   "line": "M9",
+   "naive": -2.63844260709061,
+   "fitted": 1.3909877925651806
+  },
+  {
+   "station": "point:bd_haussmann_1921_fig18",
+   "line": "M12",
+   "naive": -1.5917270680369988,
+   "fitted": -0.03690041400536259
   }
  ],
- "factor_sigma": 1.803589400498508
+ "factor_sigma": 1.415062648779433,
+ "stations_sigma_gate_to_deviation": 106,
+ "withdrawals": 2,
+ "written_orders_non_held": [],
+ "violation_lasts_max": 7.802678669843743e-08
 }

@@ -1,0 +1,112 @@
+# Sources nouvelles déclarées par le documentaliste, lot « deux_lignes_a_equipements ». Consultation : 2026-12-14.
+# Question : qui passe au-dessus de qui, hauteur entre les deux lignes, couloirs, escaliers mécaniques, salles, aux pôles
+# à deux lignes Pigalle (M2, M12), Jussieu (M7, M10), Sèvres - Babylone (M10, M12) et Miromesnil (M9, M13).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+#
+# Aucun document nouveau n'a été téléchargé : les 50 faits du lot (data/interim/documentalist/
+# deux_lignes_a_equipements_faits.jsonl, dla_eq_001 à dla_eq_050) viennent de documents déjà en cache.
+# Déjà au registre, non redéclarés : histolab_ratp_per001_197305, _197309, _197411, _197604, _197709 ;
+# archiveorg_la-revue-electrique-vol-16, archiveorg_geniecivil4819unse, archiveorg_mmoires92frangoog ; wikipedia_fr et
+# wikipedia_de (pages en cache dans data/raw/wikipedia/ : « Pigalle », « Jussieu », « Sèvres - Babylone », « Miromesnil »
+# (fr et de), « Ligne 7 », « Ligne 10 », « Ligne 12 du métro de Paris » (fr)).
+# Déclarés par d'autres lots en attente de fusion (boulevards_equipements, denfert_rochereau_equipements), non redéclarés :
+# histolab_ratp_per001_196309, histolab_ratp_per001_196311 (fichiers présents dans data/raw/ avec leur SHA-256).
+# Hôtes déjà notés fermés, non interrogés : www.ratp.fr (403 au client du projet), structurae.net (robots.txt),
+# gallica.bnf.fr (robots.txt en 403 / Cloudflare), res.cloudinary.com/ratp-smart-systems (401).
+# Requêtes faites : moteur de recherche (5), archive.org advancedsearch (3 : collections « Génie civil » et notices
+# géologiques de R. Soyer) ; aucun volume nouveau utile (Génie civil 1910-1931 absent d'archive.org).
+#
+# Pages utiles des documents connus, pour ce lot (lecture ciblée faite ici) :
+#   histolab_ratp_per001_196309 p. 5 : nouveaux accès de Miromesnil (1963), salle des recettes en mezzanine 19,20 x 10,30 m.
+#   histolab_ratp_per001_196311 p. 7 : escalier mécanique de Jussieu (1963, cellule photo-électrique).
+#   histolab_ratp_per001_197305 p. 9-11 : prolongement de la M13 à Miromesnil ; planche plan et coupes cotées p. 10
+#     (cotes entre parenthèses, repère non écrit ; lecture seule, aucune image reprise) ; description des salles p. 11.
+#   histolab_ratp_per001_197309 p. 7-9 : inauguration de Miromesnil, trois niveaux, six escaliers mécaniques.
+#   histolab_ratp_per001_197411 p. 38 : accès de Miromesnil « reconstruits en 1958 et 1960 » (désaccord avec 1963).
+#   histolab_ratp_per001_197604 p. 32 : escalier mécanique remplacé à Jussieu (1976).
+#   histolab_ratp_per001_197709 p. 47 : ascenseurs hydrauliques de Sèvres-Babylone (1927), escalier mécanique (1948).
+#   archiveorg_la-revue-electrique-vol-16 p. 82 : Pigalle, quais à 13 m desservis par un escalier mécanique (1911).
+#   archiveorg_geniecivil4819unse p. 445-446 : Nord-Sud, ascenseurs au-delà de 12 m ; enfoncement place Pigalle sous la M2.
+#   archiveorg_mmoires92frangoog p. 905-906 : le Nord-Sud passe sous les lignes municipales, dont la M2 place Pigalle.
+sources:
+- id: ratp_histoire_station_sevres_babylone
+  title: RATP, « Histoire de la station Sèvres - Babylone » (page patrimoine)
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-sevres-babylone
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (hôte www.ratp.fr noté fermé au client du projet, 403 ; non interrogé)
+  file: null
+  layer: pedestrian
+  note: Adresse trouvée par un moteur de recherche. Pourrait dire quelle ligne desservaient les ascenseurs de 1927 et où est
+    l'escalier mécanique de 1948. Ajoutée à data/interim/document_campaign/a_telecharger_deux_lignes_a.jsonl.
+  expected_contribution: texte descriptif (ascenseurs, couloirs, ordre des deux stations)
+  useful_pages: []
+- id: ratp_un_jour_une_station_sevres_babylone
+  title: 'RATP, « Un jour, une station : Sèvres - Babylone, l''apogée du style Nord-Sud » (page coulisses)'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-sevres-babylone-lapogee-du-style-nord-sud
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (hôte www.ratp.fr noté fermé ; non interrogé)
+  file: null
+  layer: pedestrian
+  note: 'Adresse trouvée par un moteur de recherche (une variante courte existe : https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-sevres-babylone).'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: structurae_sevres_babylone
+  title: Structurae, fiche « Sèvres-Babylone Metro Station »
+  url: https://structurae.net/en/structures/sevres-babylone-metro-station
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (robots.txt de structurae.net refuse les agents d'IA ; noté par d'autres lots ; non interrogé)
+  file: null
+  layer: metro
+  note: Bibliographie technique possible.
+  expected_contribution: références bibliographiques
+  useful_pages: []
+- id: soyer_1933_profil_geologique_ligne_10_mabillon_jussieu
+  title: R. Soyer, « Profil en long géologique de la ligne du chemin de fer métropolitain n° 10, de la rue Mabillon à la Place
+    Jussieu », Bulletin du Muséum, 1933
+  url: null
+  format: inconnu
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: not_found
+  access_state: introuvable (cité dans une bibliographie, data/raw/archiveorg_v3_criblage/biostor-270168_djvu.txt ; aucune notice
+    biostor ni copie archive.org trouvée par la recherche archive.org sur l'auteur)
+  file: null
+  layer: metro
+  note: Un profil en long de la ligne 10 jusqu'à Jussieu donnerait les cotes de rail M10 à la station et au croisement avec
+    la M7 (hauteur entre les deux lignes hors station).
+  expected_contribution: profils en long (cotes de rail)
+  useful_pages: []
+- id: tricoire_1999_siecle_de_metro
+  title: 'J. Tricoire, Un siècle de métro en 14 lignes, La Vie du Rail, éd. 1999 (p. 233 : ligne 7 à Jussieu ; p. 302 : Pigalle)'
+  url: null
+  format: livre
+  license: droits réservés
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: not_found
+  access_state: introuvable (ouvrage sous droits, pas de copie en ligne)
+  file: null
+  layer: metro
+  note: Référence des phrases de Wikipédia « Ligne 7 » (M7 sous la M10 avant Jussieu) et « Ligne 12 » (Pigalle sous la M2).
+    La phrase « Ligne 12 » sur Sèvres - Babylone n'a pas d'appel de note.
+  expected_contribution: texte descriptif (ordre vertical)
+  useful_pages: []

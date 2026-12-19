@@ -733,6 +733,30 @@
   note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
     des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
     OSM et des quais du modèle (jamais mesurées).
+- id: osm_poles_lot_11
+  title: 'OSM : intérieurs des stations du lot lot_11 (Champs-Élysées - Clemenceau, Franklin D. Roosevelt, Kléber, Miromesnil,
+    Pont de l''Alma)'
+  url: https://overpass-api.de/api/interpreter
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-12T21:56:00.738976+00:00'
+  sha256: 1148479c16680d7eae69007733062ee73d896faf9cf5dc5a37265eb924c4079f
+  access: ok
+  access_state: ok
+  state_osm: '2026-12-12T21:53:50Z'
+  file: data/raw/osm/poles_lot_11.json
+  query: data/raw/osm/poles_lot_11.overpassql
+  layer: pedestrian
+  hubs:
+  - champs_elysees_clemenceau
+  - franklin_d_roosevelt
+  - kleber
+  - miromesnil
+  - pont_de_l_alma
+  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
+    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
+    OSM et des quais du modèle (jamais mesurées).
 - id: osm_poles_lot_21
   title: 'OSM : intérieurs des stations du lot lot_21 (Charenton - Écoles, Choisy-le-Roi, École Vétérinaire de Maisons-Alfort,
     Liberté, Maisons-Alfort — Stade, Orly Ville, Villeneuve-le-Roi)'
@@ -826,8 +850,8 @@
     des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
     OSM et des quais du modèle (jamais mesurées).
 - id: osm_poles_lot_18
-  title: 'OSM : intérieurs des stations du lot lot_18 (Cour Saint-Émilion, Maison Blanche, Porte d''Ivry, Porte de Choisy,
-    Tolbiac)'
+  title: 'OSM : intérieurs des stations du lot lot_18 (Cour Saint-Émilion, Maison Blanche, Place d''Italie, Porte d''Ivry,
+    Porte de Choisy, Tolbiac)'
   url: https://overpass-api.de/api/interpreter
   format: Overpass JSON
   license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
@@ -843,6 +867,7 @@
   hubs:
   - cour_saint_emilion
   - maison_blanche
+  - place_d_italie
   - porte_d_ivry
   - porte_de_choisy
   - tolbiac
@@ -893,27 +918,6 @@
   - porte_de_champerret
   - porte_de_clichy
   - villiers
-  note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
-    des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
-    OSM et des quais du modèle (jamais mesurées).
-- id: osm_poles_lot_11
-  title: 'OSM : intérieurs des stations du lot lot_11 (Franklin D. Roosevelt, Kléber, Pont de l''Alma)'
-  url: https://overpass-api.de/api/interpreter
-  format: Overpass JSON
-  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
-  republishable: yes
-  date: '2026-12-12T21:56:00.738976+00:00'
-  sha256: 1148479c16680d7eae69007733062ee73d896faf9cf5dc5a37265eb924c4079f
-  access: ok
-  access_state: ok
-  state_osm: '2026-12-12T21:53:50Z'
-  file: data/raw/osm/poles_lot_11.json
-  query: data/raw/osm/poles_lot_11.overpassql
-  layer: pedestrian
-  hubs:
-  - franklin_d_roosevelt
-  - kleber
-  - pont_de_l_alma
   note: Brut extrait par pipeline.adapters.osm_hubs (une requête par lot de stations, cache), lu sans modification. Géométrie
     des salles, couloirs, escaliers et ascenseurs exportés par pipeline.export.hub_interiors ; altitudes déduites des level
     OSM et des quais du modèle (jamais mesurées).

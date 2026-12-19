@@ -1,0 +1,68 @@
+# Sources obtenues par l'agent principal dans le navigateur intégré, à la demande de l'utilisateur (D-025).
+# Consultation : 2026-12-13. Mêmes conventions que documentaliste_poles.yaml.
+# Ces sites refusent le client automatique du projet (403) ; les pages ont été ouvertes une à une dans le navigateur.
+sources:
+- id: navigateur_ratp_renouveau_etoile
+  title: 'RATP, « Le renouveau du RER A : Étoile entre dans une nouvelle ère » (page modifiée le 15 janvier 2026), avec un schéma de la gare'
+  url: https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/le-renouveau-du-rer-a-charles-de-gaulle-etoile
+  format: texte de page web + capture d'écran du schéma
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: e3ced97a51c77615ed1288181eadc09ff4697b516c2abb199fed6a56a56c6bb2
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_renouveau_etoile/page.txt
+  files_annexes:
+  - file: data/raw/navigateur_ratp_renouveau_etoile/image_146_capture_ecran.jpg
+    sha256: cb9954d2463e78854d769a1d020f39e29e5f3b0c5a27965b0144dceb28320ae9
+    note: capture d'écran du schéma de la gare affiché dans la page (image d'origine de 945 x 448 px, non déposée) ; schéma sans échelle
+  perimeter: Charles de Gaulle - Étoile, gare du RER A
+  expected_contribution: plans
+  interest: 'Schéma des trois salles (Carnot, Wagram, Friedland), de leurs liaisons aux deux quais du RER et aux quais de la ligne 2, et du couloir urbain ; calendrier des travaux 2019-2030 ; 15 500 m2 dédiés aux voyageurs.'
+  note: 'obtenu par le navigateur intégré, à la demande de l''utilisateur (D-025). Même adresse que ratp_fr_pages_rer_a, déclarée inaccessible aux automates.'
+- id: navigateur_ratp_ascenseurs_etoile
+  title: 'RATP, « État des ascenseurs du RER A à la station Charles de Gaulle – Étoile » (page consultée le 13 décembre 2026)'
+  url: https://www.ratp.fr/services/etat-equipement/rer/a/ITIV_IDFM_C01742_A_1666424813/ART_IDFM_58759
+  format: texte de page web
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7db4afacf1f1946defb8d7d3a14e2585a287db0909969969cb217206e4d68048
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_ascenseurs_etoile/page.txt
+  perimeter: Charles de Gaulle - Étoile, gare du RER A
+  expected_contribution: texte descriptif
+  interest: 'Quatre ascenseurs et leur emplacement écrit (quai direction est, salle d''échange entre les quais, sortie 5 avenue Carnot, quai direction ouest vers les lignes 1 et 6).'
+  note: 'obtenu par le navigateur intégré, à la demande de l''utilisateur (D-025).'
+- id: navigateur_bonjour_ratp_gare_etoile
+  title: 'Bonjour RATP, fiche « Gare RER Charles de Gaulle - Étoile » (page consultée le 13 décembre 2026)'
+  url: https://www.bonjour-ratp.fr/gares/charles-de-gaulle-etoile/
+  format: texte de page web (extrait)
+  license: non précisée (site bonjour-ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: af173d3c8739200941449ac1e9b26f3397100ab2298133c2fac489d34954d91b
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_bonjour_ratp_gare_etoile/page.txt
+  perimeter: Charles de Gaulle - Étoile, gare du RER A
+  expected_contribution: texte descriptif
+  interest: 'Neuf sorties numérotées et nommées ; emplacement de trois toilettes par rapport aux sorties et aux couloirs. Le plan lié est un plan de quartier, sans espace souterrain.'
+  note: 'obtenu par le navigateur intégré, à la demande de l''utilisateur (D-025) ; la page de vérification du site s''est levée sans action de l''agent. Remplace l''entrée bonjour_ratp_etoile, déclarée inaccessible.'
+- id: navigateur_ratp_travaux_austerlitz_l5
+  title: 'RATP, « Gare d''Austerlitz : restructuration du pôle d''échanges » (page modifiée le 30 juillet 2026)'
+  url: https://www.ratp.fr/travaux-gare-austerlitz-ligne-5
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9838886b520d7ea1d864cd854059e9061719400526c8567756e30e80264fd9ff
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_travaux_austerlitz_l5/page.txt
+  perimeter: Gare d'Austerlitz, lignes 5 et 10
+  expected_contribution: texte descriptif
+  interest: 'Correspondance lignes 5 - 10 ouverte le 23 juillet 2026 (deux escaliers mécaniques, un escalier fixe) ; quatre escaliers mécaniques de la Grande Halle au viaduc de la ligne 5, dénivelée d''environ 5 m.'
+  note: 'obtenu par le navigateur intégré, à la demande de l''utilisateur (D-025).'

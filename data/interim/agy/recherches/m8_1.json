@@ -1,0 +1,764 @@
+{
+ "date": "2026-12-13T01:24:16",
+ "batch": "m8_1",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 8), en Île-de-France : Balard (M8) ; Bonne Nouvelle (M8, M9) ; Boucicaut (M8) ; Charenton - Écoles (M8) ; Chemin Vert (M8) ; Commerce (M8) ; Créteil Université (M8) ; Créteil-L'Échat (M8) ; Créteil-Préfecture (M8) ; Faidherbe — Chaligny (M8). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://www.grandparisexpress.fr/sites/default/files/2023-01/Fiche%20gare_Cr%C3%A9teil%20l%27%C3%89chat.pdf",
+   "title": "Gare Créteil l'Échat - Une nouvelle place centrale dans votre ville (Fiche gare)",
+   "publisher": "Société du Grand Paris / Grand Paris Express",
+   "year": "2023",
+   "type": "plan",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Fiche officielle de présentation de la gare Créteil-L'Échat (interconnexion ligne 8 / ligne 15 Sud) décrivant l'implantation de la boîte gare sous la rue Gustave-Eiffel, le nombre de niveaux et l'insertion urbaine. Elle précise la profondeur des quais de la ligne 15, l'organisation sur trois niveaux et les aménagements de correspondance avec la station de la ligne 8.",
+   "values": [
+    "profondeur des quais ligne 15 : 21 m",
+    "nombre de niveaux de la boîte gare : 3 niveaux (2 niveaux voyageurs et 1 niveau technique)",
+    "longueur de la boîte gare : 111 à 117 m",
+    "largeur maximale de la boîte gare : 33 m (largeur intérieure : 22,30 m)",
+    "surface des parois moulées : 17 755 m²"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://anma.fr/projets/gare-de-creteil-lechat/",
+   "title": "Gare de Créteil-L'Échat",
+   "publisher": "ANMA (Agence Nicolas Michelin & Associés)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Fiche architecturale de l'agence conceptrice de la gare de Créteil-L'Échat présentant la conception spatiale sur trois niveaux, la toiture en béton plié et les puits de lumière descendant jusqu'aux quais. Elle fournit les principales dimensions de l'ouvrage et la profondeur des quais de la ligne 15 en correspondance avec la ligne 8.",
+   "values": [
+    "profondeur des quais ligne 15 : 21 m",
+    "nombre de niveaux : 3 niveaux",
+    "surface du site : 11 150 m²",
+    "surface SHON : 8 700 m²"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.grandparisexpress.fr/sites/default/files/2021-07/Depliantsect_Cr%C3%A9teil_A4_BD.pdf",
+   "title": "À la ligne 15 Sud - Créteil (Dépliant sectoriel)",
+   "publisher": "Société du Grand Paris / Grand Paris Express",
+   "year": "2021",
+   "type": "plan",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Dépliant sectoriel décrivant les travaux et les ouvrages de la ligne 15 Sud à Créteil ainsi que les aménagements de correspondance avec la station Créteil-L'Échat de la ligne 8. Il détaille l'avancement du génie civil, la boîte gare et les cheminements piétons vers le métro existant.",
+   "values": [
+    "profondeur des quais ligne 15 : 21 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.grandparisexpress.fr/gare/creteil-lechat",
+   "title": "Gare Créteil - L'Échat",
+   "publisher": "Société des grands projets / Grand Paris Express",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Page officielle de suivi de la gare Créteil-L'Échat décrivant ses caractéristiques architecturales, la profondeur des quais de la ligne 15, les parois moulées, le passage des tunneliers Marina et Camille et la correspondance directe avec la ligne 8. Elle documente également la rénovation de la station de la ligne 8 et le nouveau passage souterrain sous ses voies.",
+   "values": [
+    "profondeur des quais ligne 15 : 21 m",
+    "profondeur des parois moulées : 35 m",
+    "épaisseur des parois moulées : 120 cm",
+    "surface des parois moulées : 10 755 m²"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ville-creteil.fr/la-station-de-metro-creteil-l-echat-renovee",
+   "title": "La station de métro Créteil-L'Échat rénovée",
+   "publisher": "Ville de Créteil",
+   "year": "2021",
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Article municipal détaillant l'inauguration en février 2021 de la station Créteil-L'Échat (ligne 8) rénovée et agrandie pour l'interconnexion avec la ligne 15 Sud. Il décrit la création d'un second quai aérien pour séparer les deux sens, le réaménagement complet de la salle des billets et le nouveau passage souterrain creusé sous les voies de la ligne 8 vers la rue Albert-Einstein.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/150923-_Ligne_15_sud_-_actualisation_DLE_PC_Vitry_92-_93-94_-_delibere_cle05b543.pdf",
+   "title": "Avis délibéré n° 2015-54 et 2015-67 sur le tronçon Pont de Sèvres – Noisy-Champs (Ligne 15 Sud) – Actualisation de l'avis n° 2013-64",
+   "publisher": "Autorité environnementale (CGEDD / IGEDD)",
+   "year": "2015",
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Avis officiel actualisé de l'Autorité environnementale sur les dossiers d'autorisation loi sur l'eau et permis de construire des gares de la ligne 15 Sud dans le Val-de-Marne, dont Créteil-L'Échat. Il aborde l'insertion des ouvrages souterrains, la géologie, l'hydrogéologie, les niveaux de crues (PPRI) et l'interconnexion avec le réseau existant.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/avis_ligne15_sud_cle5188bf.pdf",
+   "title": "Avis délibéré n° 2013-64 sur le projet de ligne 15 Sud (Pont de Sèvres – Noisy-Champs) du Grand Paris Express",
+   "publisher": "Autorité environnementale (CGEDD / IGEDD)",
+   "year": "2013",
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Avis initial de l'Autorité environnementale sur l'étude d'impact du dossier d'enquête préalable à la déclaration d'utilité publique de la ligne 15 Sud. Il examine les ouvrages souterrains, les gares d'interconnexion dont Créteil-L'Échat (avec la ligne 8), ainsi que les contraintes géotechniques et hydrauliques du secteur.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.theses.fr/2020UPAE0062",
+   "title": "Évaluation des méthodes de calcul des écrans de soutènement à partir du retour d'expérience de grands travaux récents",
+   "publisher": "Université Paris-Est (thèse de Tomasz Daktera, theses.fr)",
+   "year": "2020",
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Notice et référence de la thèse CIFRE soutenue en décembre 2020 chez Soletanche Bachy International, exploitant l'auscultation de plusieurs boîtes gares en parois moulées multi-butonnées de la ligne 15 Sud, dont Créteil-L'Échat. Elle compare les déformations mesurées sur ouvrages réels aux modèles numériques et semi-empiriques.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.soletanche-bachy.com/actualites/itw-levaluation-des-methodes-de-calcul-des-ecrans-de-soutenement-une-these-de-trois-annees-de-recherches/",
+   "title": "[ITW] L'évaluation des méthodes de calcul des écrans de soutènement : une thèse de trois années de recherches",
+   "publisher": "Soletanche Bachy",
+   "year": "2021",
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Entretien technique présentant le retour d'expérience géotechnique sur les parois moulées profondes des gares de la ligne 15 Sud (dont Créteil-L'Échat) réalisées par Soletanche Bachy. Il synthétise les résultats du suivi instrumental des écrans de soutènement multi-butonnés dans les formations du Bassin parisien.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.geotechnique-journal.org/articles/geotech/full_html/2022/02/geotech210018/geotech210018.html",
+   "title": "Analyses et modélisations sur les argiles plastiques du Sparnacien du Bassin parisien",
+   "publisher": "Revue Française de Géotechnique (EDP Sciences)",
+   "year": "2022",
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Article scientifique en libre accès (Yi Zhang, Stéphane Commend, Marc Groslambert, Rev. Fr. Geotech. n° 171) analysant les retours d'expérience géotechniques et les mesures d'auscultation des ouvrages souterrains dans les argiles plastiques du Sparnacien. Il s'appuie explicitement sur les chantiers de la ligne 15 dans les secteurs de Saint-Maur et Créteil.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.apur.org/fr/nos-travaux/quartier-gare-creteil-lechat",
+   "title": "Quartier de gare de Créteil-L'Échat - Mutations récentes et perspectives",
+   "publisher": "Atelier parisien d'urbanisme (Apur)",
+   "year": "2026",
+   "type": "plan",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Monographie de l'Observatoire des quartiers de gare (Apur, Société des grands projets, DRIEAT) cartographiant et analysant le pôle d'échanges Créteil-L'Échat autour des lignes 8 et 15 Sud. Elle présente les emprises de la gare, les accès, l'intermodalité et l'évolution des aménagements urbains aux abords immédiats de la station.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/avis-sur-le-bilan-socio-economique-du-prolongement-a4287.html",
+   "title": "Avis sur le bilan socio-économique du prolongement de la ligne 8 à Créteil Pointe du Lac et du TCSP 393 (rapport n° 015448-01)",
+   "publisher": "Inspection générale de l'environnement et du développement durable (IGEDD)",
+   "year": "2025",
+   "type": "text",
+   "stations": [
+    "Créteil-Préfecture"
+   ],
+   "content": "Page officielle et rapport téléchargeable (1,6 Mio, rédigé par Gilles Croquette) évaluant le bilan ex post LOTI du prolongement de la ligne 8 au-delà de l'ancien terminus de Créteil-Préfecture jusqu'à Pointe du Lac (mis en service en 2011). Le document analyse les investissements, les infrastructures réalisées et l'évolution de la fréquentation sur la branche cristolienne.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://webissimo.developpement-durable.gouv.fr/IMG/pdf/formulaire-._atelier_maintenance_ligne_8_creteil_vanenton_cle199472.pdf",
+   "title": "Formulaire d'examen au cas par cas – Projet de création de l'atelier de maintenance des trains de la ligne 8 à Créteil et Valenton (94)",
+   "publisher": "Autorité environnementale (IGEDD / CGEDD)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Créteil-Préfecture"
+   ],
+   "content": "Dossier réglementaire d'évaluation environnementale relatif au nouvel atelier de maintenance des trains (AMT) de la ligne 8 lié à l'arrivée du matériel MF19, implanté dans le prolongement de la section cristolienne en surface après Créteil-Préfecture et Pointe du Lac. Il présente le faisceau de voies de maintenance, les bâtiments et les conditions d'insertion au sol.",
+   "values": [
+    "nombre de voies de maintenance de l'atelier : 5 voies"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.mrae.developpement-durable.gouv.fr/IMG/pdf/APPIF-2024-037.pdf",
+   "title": "Avis délibéré n° APJIF-2024-018 et APPIF-2024-037 sur le projet de construction d'un ensemble immobilier dans le quartier de l'Échat à Créteil (94) et la modification du PLU",
+   "publisher": "Mission régionale d'autorité environnementale (MRAe) Île-de-France",
+   "year": "2024",
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Avis délibéré d'avril 2024 portant sur un projet d'aménagement directement riverain de la ligne 8 dans le quartier de l'Échat à Créteil. Il documente les interactions environnementales, acoustiques, vibratoires et de sous-sol (deux niveaux enterrés) à proximité immédiate des voies de la ligne 8 et du pôle L'Échat.",
+   "values": [
+    "niveaux de sous-sol du projet riverain de la ligne 8 : 2 niveaux de sous-sols"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://cartometro.com/cartes/metro-paris/",
+   "title": "Carte détaillée du métro de Paris (plans de voies, quais et arrière-gares)",
+   "publisher": "Cartometro (Franklin Jarrier)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Balard",
+    "Bonne Nouvelle",
+    "Boucicaut",
+    "Charenton - Écoles",
+    "Chemin Vert",
+    "Commerce",
+    "Créteil Université",
+    "Créteil-L'Échat",
+    "Créteil-Préfecture",
+    "Faidherbe — Chaligny"
+   ],
+   "content": "Plan topographique et ferroviaire détaillé de l'ensemble du réseau métropolitain parisien représentant à l'échelle les voies, appareils de voie, quais, arrière-gares et niveaux relatifs. Il permet de lire précisément les configurations atypiques de la ligne 8 : trois voies et arrière-gare à Balard, quais décalés à Commerce, superposition M8/M9 à Bonne Nouvelle, sortie en viaduc après Charenton-Écoles et configurations de surface à Créteil.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/acces/",
+   "title": "Référentiel des arrêts : Accès",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Balard",
+    "Bonne Nouvelle",
+    "Boucicaut",
+    "Charenton - Écoles",
+    "Chemin Vert",
+    "Commerce",
+    "Créteil Université",
+    "Créteil-L'Échat",
+    "Créteil-Préfecture",
+    "Faidherbe — Chaligny"
+   ],
+   "content": "Jeu de données ouvert recensant l'ensemble des accès piétons (bouches, entrées, sorties, numéros et libellés de voirie) des gares et stations d'Île-de-France avec leurs coordonnées géographiques précises. Il couvre exhaustivement tous les accès des dix stations étudiées sur la ligne 8.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/gares-et-stations-du-reseau-ferre-dile-de-france-par-ligne/",
+   "title": "Gares et stations du réseau ferré d'Île-de-France (par ligne)",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Balard",
+    "Bonne Nouvelle",
+    "Boucicaut",
+    "Charenton - Écoles",
+    "Chemin Vert",
+    "Commerce",
+    "Créteil Université",
+    "Créteil-L'Échat",
+    "Créteil-Préfecture",
+    "Faidherbe — Chaligny"
+   ],
+   "content": "Jeu de données géographiques officiel répertoriant les positions, identifiants et correspondances de chaque station du réseau ferré francilien ligne par ligne. Il fournit les données de référence pour localiser l'ensemble des stations de la ligne 8 et leurs interconnexions (notamment M9 à Bonne Nouvelle et T3a à Balard).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/etat-des-ascenseurs/",
+   "title": "État des ascenseurs dans les gares et stations d'Île-de-France",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Balard",
+    "Bonne Nouvelle",
+    "Boucicaut",
+    "Charenton - Écoles",
+    "Chemin Vert",
+    "Commerce",
+    "Créteil Université",
+    "Créteil-L'Échat",
+    "Créteil-Préfecture",
+    "Faidherbe — Chaligny"
+   ],
+   "content": "Jeu de données ouvert recensant les ascenseurs équipant les stations et gares du réseau RATP et SNCF ainsi que leur disponibilité. Il permet d'identifier les stations de la ligne 8 pourvues ou non de liaisons verticales mécanisées entre voirie, salles d'échanges et quais.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/metro-modernisation-de-la-ligne-8",
+   "title": "La ligne 8 du métro francilien se modernise",
+   "publisher": "Île-de-France Mobilités",
+   "year": "2022",
+   "type": "text",
+   "stations": [
+    "Balard",
+    "Bonne Nouvelle",
+    "Boucicaut",
+    "Charenton - Écoles",
+    "Chemin Vert",
+    "Commerce",
+    "Créteil Université",
+    "Créteil-L'Échat",
+    "Créteil-Préfecture",
+    "Faidherbe — Chaligny"
+   ],
+   "content": "Dossier d'actualité institutionnel présentant le schéma directeur de modernisation de la ligne 8 voté le 7 décembre 2022 pour préparer l'arrivée du matériel MF19 à l'horizon 2030. Il mentionne les adaptations d'infrastructures, de quais et de voies sur toute la ligne ainsi que le nouvel atelier de maintenance à Créteil-Valenton.",
+   "values": [
+    "longueur totale de la ligne 8 : 23,4 km",
+    "nombre de stations de la ligne 8 : 38 stations"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratpgroup.com/fr/groupe-ratp/actualites/mf19-metro-nouvelle-generation",
+   "title": "MF19 : le métro nouvelle génération",
+   "publisher": "Groupe RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Balard",
+    "Bonne Nouvelle",
+    "Boucicaut",
+    "Charenton - Écoles",
+    "Chemin Vert",
+    "Commerce",
+    "Créteil Université",
+    "Créteil-L'Échat",
+    "Créteil-Préfecture",
+    "Faidherbe — Chaligny"
+   ],
+   "content": "Présentation officielle par l'exploitant du programme MF19 destiné à équiper plusieurs lignes ferrées dont la ligne 8. Le document évoque les travaux d'adaptation des infrastructures, quais, signalisation et ateliers nécessaires sur les lignes concernées.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.paris-unplugged.fr/paris-02-les-stations-jumelles-des-grands-boulevards/",
+   "title": "Les stations jumelles des Grands Boulevards",
+   "publisher": "Paris Unplugged (Nicolas Bonnell)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Bonne Nouvelle"
+   ],
+   "content": "Étude illustrée consacrée au génie civil du tronc commun superposé des lignes 8 et 9 sous les Grands Boulevards (entre Richelieu-Drouot et République), incluant Bonne Nouvelle. Elle explique l'implantation dans l'ancien bras mort de la Seine, la construction d'un ouvrage commun à deux niveaux (ligne 8 au-dessus, ligne 9 au-dessous) renforcé par un épais mur central porteur, ainsi que l'organisation des correspondances.",
+   "values": [
+    "nombre de niveaux ferroviaires superposés : 2 niveaux (ligne 8 au-dessus, ligne 9 au-dessous)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ville-creteil.fr/chronologie-transports-de-1845-a-2000",
+   "title": "Chronologie des transports de 1845 à 2000",
+   "publisher": "Ville de Créteil",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat",
+    "Créteil Université",
+    "Créteil-Préfecture"
+   ],
+   "content": "Page d'archives municipales retraçant les étapes de construction et de mise en service du prolongement de la ligne 8 sur le territoire de Créteil en 1973 (Créteil-L'Échat) et 1974 (Créteil-Université et Créteil-Préfecture). Elle situe l'insertion du métro de surface dans l'aménagement de la ville nouvelle et du secteur de la Préfecture.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://sudestavenir.fr/le-quartier-de-creteil-lechat-se-prepare-a-accueillir-la-ligne-15/",
+   "title": "Le quartier de Créteil-L'Échat se prépare à accueillir la ligne 15",
+   "publisher": "Établissement public territorial Grand Paris Sud Est Avenir (GPSEA)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Article institutionnel territorial présentant la transformation du pôle Créteil-L'Échat autour de la ligne 8 et de la gare de la ligne 15 Sud. Il mentionne la modernisation de la station existante de la ligne 8 (création d'un second quai, réaménagement de la salle des billets) et la réorganisation des accès piétons.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.systra.com/france/actualites/2021-fin-de-sortie-des-tunneliers-2022-de-nouveaux-defis/",
+   "title": "2021 : fin de sortie des tunneliers, 2022 : de nouveaux défis",
+   "publisher": "SYSTRA",
+   "year": "2021",
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Publication du groupement d'ingénierie SYSTRA retraçant le creusement des tunnels de la ligne 15 Sud et le passage des tunneliers dans les boîtes gares du secteur cristolien, dont Créteil-L'Échat. Elle documente l'avancement du gros œuvre souterrain et des interfaces avec les ouvrages existants.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.karodaxo.fr/ligne-8/",
+   "title": "La ligne 8 du métro de Paris",
+   "publisher": "Karodaxo",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Balard",
+    "Bonne Nouvelle",
+    "Charenton - Écoles",
+    "Commerce",
+    "Créteil Université",
+    "Créteil-L'Échat",
+    "Créteil-Préfecture"
+   ],
+   "content": "Monographie dédiée à l'histoire et aux infrastructures de la ligne 8 décrivant le remaniement de 1937 vers Balard, le prolongement de 1942 à Charenton-Écoles, le franchissement de la Marne en viaduc en 1970 et l'extension en surface à Créteil. Elle présente notamment les particularités de voies et de quais à Balard, Commerce, Bonne Nouvelle et Charenton.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ligne_8_du_m%C3%A9tro_de_Paris",
+   "title": "Ligne 8 du métro de Paris",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Balard",
+    "Bonne Nouvelle",
+    "Boucicaut",
+    "Charenton - Écoles",
+    "Chemin Vert",
+    "Commerce",
+    "Créteil Université",
+    "Créteil-L'Échat",
+    "Créteil-Préfecture",
+    "Faidherbe — Chaligny"
+   ],
+   "content": "Article encyclopédique de synthèse sur la ligne 8 regroupant la chronologie des prolongements (1931, 1937, 1942, 1970-1974, 2011), les caractéristiques des ouvrages d'art, les longueurs de quais et les configurations des stations. Il résume l'alternance entre sections souterraines dans Paris et à Charenton et sections aériennes ou en surface à Créteil.",
+   "values": [
+    "longueur totale de la ligne 8 : 23,3 à 23,4 km",
+    "longueur standard des quais de la ligne 8 : 105 m",
+    "longueur du viaduc franchissant la Marne après Charenton - Écoles : 199 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Viaduc-m%C3%A9tro_de_Charenton",
+   "title": "Viaduc-métro de Charenton",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Charenton - Écoles"
+   ],
+   "content": "Notice consacrée au pont-rail métallique sur piles en béton mis en service en 1970 immédiatement au sud-est de la station souterraine Charenton - Écoles. Elle détaille la sortie en rampe/pente continue permettant à la ligne 8 de quitter son tunnel pour franchir la Marne et l'autoroute A4 vers Maisons-Alfort.",
+   "values": [
+    "longueur totale du viaduc-métro de Charenton : 199 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Balard_(m%C3%A9tro_de_Paris)",
+   "title": "Balard (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Balard"
+   ],
+   "content": "Fiche détaillée du terminus occidental ouvert le 27 juillet 1937 sous l'avenue de la Porte-de-Sèvres, décrivant sa grande voûte souterraine abritant deux quais et trois voies (dont une voie centrale d'arrivée/départ). Elle précise la configuration des cinq accès, la correspondance avec le tramway T3a et l'arrière-gare à quatre voies de garage prolongée sous l'héliport de Paris.",
+   "values": [
+    "longueur des quais : 105 m",
+    "nombre de quais : 2 quais",
+    "nombre de voies à quai : 3 voies",
+    "nombre de voies de garage en arrière-gare : 4 voies",
+    "nombre d'accès : 5 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Bonne-Nouvelle_(m%C3%A9tro_de_Paris)",
+   "title": "Bonne-Nouvelle (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Bonne Nouvelle"
+   ],
+   "content": "Fiche de la station souterraine commune aux lignes 8 (ouverte en mai 1931) et 9 (ouverte en décembre 1933) sous les Grands Boulevards. Elle décrit l'ouvrage superposé à quatre voies et quatre quais, la présence du piédroit central maçonné entre voies, l'aménagement thématique sur le cinéma et les six accès en surface.",
+   "values": [
+    "nombre de quais : 4 quais (lignes 8 et 9)",
+    "nombre de voies : 4 voies",
+    "nombre d'accès : 6 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Commerce_(m%C3%A9tro_de_Paris)",
+   "title": "Commerce (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Commerce"
+   ],
+   "content": "Fiche décrivant l'architecture singulière de la station souterraine ouverte le 27 juillet 1937 sous l'étroite rue du Commerce. Elle explique la disposition en deux demi-stations à quais unilatéraux décalés (les rames s'arrêtant dans la seconde demi-station rencontrée, à l'inverse de Liège) ainsi que la distribution depuis ses deux accès.",
+   "values": [
+    "nombre de quais : 2 quais unilatéraux décalés",
+    "nombre d'accès : 2 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Boucicaut_(m%C3%A9tro_de_Paris)",
+   "title": "Boucicaut (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Boucicaut"
+   ],
+   "content": "Fiche de la station souterraine ouverte en juillet 1937 sous l'avenue Félix-Faure (15e arrondissement), présentant sa configuration classique sous voûte elliptique à deux voies et deux quais latéraux. Elle recense ses cinq accès, sa longueur de quais et ses aménagements intérieurs successifs.",
+   "values": [
+    "longueur des quais : 105 m",
+    "nombre de quais : 2 quais latéraux",
+    "nombre d'accès : 5 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Charenton_-_%C3%89coles_(m%C3%A9tro_de_Paris)",
+   "title": "Charenton - Écoles (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Charenton - Écoles"
+   ],
+   "content": "Fiche de la station souterraine ouverte en octobre 1942 sous la rue de Paris et la place Aristide-Briand à Charenton-le-Pont. Elle décrit son agencement à deux voies et deux quais latéraux, ses accès, son rôle d'ancien terminus jusqu'en 1970 et sa position topographique au nord de la Marne avant le débouché sur le viaduc.",
+   "values": [
+    "nombre de quais : 2 quais latéraux",
+    "nombre de voies : 2 voies",
+    "nombre d'accès : 2 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Chemin_Vert_(m%C3%A9tro_de_Paris)",
+   "title": "Chemin Vert (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Chemin Vert"
+   ],
+   "content": "Fiche de la station souterraine inaugurée en mai 1931 à la limite des 3e et 11e arrondissements. Elle documente sa voûte elliptique, ses deux quais latéraux longs de 105 mètres encadrant deux voies, ses deux accès et son habillage intérieur.",
+   "values": [
+    "longueur des quais : 105 m",
+    "nombre de quais : 2 quais latéraux",
+    "nombre d'accès : 2 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Faidherbe_-_Chaligny_(m%C3%A9tro_de_Paris)",
+   "title": "Faidherbe - Chaligny (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Faidherbe — Chaligny"
+   ],
+   "content": "Fiche de la station souterraine inaugurée en mai 1931 à la limite des 11e et 12e arrondissements au carrefour des rues Faidherbe et Chaligny. Elle présente sa configuration classique à deux voies et deux quais latéraux, ses trois accès sur voirie et ses rénovations intérieures.",
+   "values": [
+    "nombre de quais : 2 quais latéraux",
+    "nombre de voies : 2 voies",
+    "nombre d'accès : 3 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9teil_-_L%27%C3%89chat_(m%C3%A9tro_de_Paris)",
+   "title": "Créteil - L'Échat (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Créteil-L'Échat"
+   ],
+   "content": "Fiche de la station ouverte en 1973 à fleur de sol / à l'air libre à proximité du CHU Henri-Mondor, décrivant son évolution d'un quai central unique vers une configuration à deux quais suite aux travaux d'interconnexion avec la ligne 15 Sud. Elle renseigne les accès, les aménagements intérieurs et les travaux de correspondance.",
+   "values": [
+    "nombre de quais : 2 quais",
+    "nombre d'accès : 2 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9teil_-_Universit%C3%A9_(m%C3%A9tro_de_Paris)",
+   "title": "Créteil - Université (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Créteil Université"
+   ],
+   "content": "Fiche de la station de surface (« fleur de sol » / aérienne) inaugurée en 1974 dans l'axe de la RD 1 à Créteil. Elle décrit sa disposition à quai central unique encadré par deux voies, ses deux accès et sa liaison avec le pôle universitaire et le TVM.",
+   "values": [
+    "nombre de quais : 1 quai central",
+    "nombre de voies : 2 voies",
+    "nombre d'accès : 2 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9teil_-_Pr%C3%A9fecture_(m%C3%A9tro_de_Paris)",
+   "title": "Créteil - Préfecture (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Créteil-Préfecture"
+   ],
+   "content": "Fiche de la station extérieure à fleur de sol ouverte en 1974 comme terminus de la ligne 8 jusqu'au prolongement à Pointe du Lac en 2011. Elle documente sa configuration héritée de son ancien rôle de terminus : trois voies (dont une voie centrale) desservies par deux quais, accessibles par passerelles au-dessus de la RD 1.",
+   "values": [
+    "nombre de quais : 2 quais",
+    "nombre de voies : 3 voies (dont 1 voie centrale)",
+    "nombre d'accès : 2 accès"
+   ],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_Paris_M8-plan.svg",
+   "title": "File:Metro Paris M8-plan.svg",
+   "publisher": "Wikimedia Commons (auteur : M0tty)",
+   "year": "2008",
+   "type": "plan",
+   "stations": [
+    "Balard",
+    "Bonne Nouvelle",
+    "Boucicaut",
+    "Charenton - Écoles",
+    "Chemin Vert",
+    "Commerce",
+    "Créteil Université",
+    "Créteil-L'Échat",
+    "Créteil-Préfecture",
+    "Faidherbe — Chaligny"
+   ],
+   "content": "Plan schématique vectoriel libre de la ligne 8 du métro de Paris montrant l'enchaînement des stations et les correspondances le long du tracé de Balard à Créteil. Utile comme support cartographique de repérage global pour les dix stations étudiées.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 3.0 / GFDL",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Bonne-Nouvelle_(Paris_Metro)",
+   "title": "Category:Bonne-Nouvelle (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Bonne Nouvelle"
+   ],
+   "content": "Galerie photographique libre documentant l'intérieur de la station Bonne Nouvelle (lignes 8 et 9) : quais, piédroit central porteur séparant les voies, couloirs, salles d'échanges, signalétique cinéma et accès sur les Grands Boulevards.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Commerce_(Paris_Metro)",
+   "title": "Category:Commerce (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Commerce"
+   ],
+   "content": "Galerie photographique libre illustrant l'intérieur particulier de la station Commerce : les deux demi-stations souterraines à quais décalés sous la rue du Commerce, le mur face au quai unique de chaque sens, les couloirs de distribution et l'accès en surface.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 599
+}

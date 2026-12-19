@@ -1,0 +1,86 @@
+# Propositions pour le Modeleur : pôle reaumur_sebastopol (Réaumur - Sébastopol, lignes 3, 4). Documentaliste, 2026-12-14.
+# Faits : data/interim/documentalist/boulevards_equipements_faits.jsonl (bvd_eq_016 à bvd_eq_032) et faits plus anciens
+# cités par leur identifiant (gc03_m3m6_025 à 030, gc42_b_008, gc42_b_019, m01_m04_f095, m3_089 à m3_093, m3_134, ec_006,
+# or_024). Aucune valeur mesurée sur un dessin (la fig. 136 d'Hervieu, plan des accès, n'a pas été exploitée : cotes
+# illisibles).
+#
+# Ordre vertical écrit (de haut en bas) : chaussée de la rue Réaumur ; salle des billets ; souterrain L3 (bvd_eq_024).
+#   L4 au-dessus de L3 au croisement (bvd_eq_030, bvd_eq_031, m01_m04_f095). Phrase exacte : « Die höherliegende Station
+#   der Linie 4 » (Wikipédia de). Le couloir L3 Lilas - L4 Orléans passe SOUS la ligne 3 avant de monter (bvd_eq_019).
+# Écarts chiffrés écrits : 4,50 m entre les rails L4 (28,78) et L3 (24,28), écrit en toutes lettres par Hervieu p. 352
+#   (bvd_eq_030) et sur la figure du Génie civil 1903 (gc03_m3m6_026/027, ec_006). Repère de l'époque non converti.
+#   Escalier mécanique de correspondance : 6,15 m d'élévation (bvd_eq_017) pour 38 marches (bvd_eq_021) ; 4e escalier de
+#   15 marches non couvert ; descente initiale de deux volées (marches non écrites).
+#   Somme 6 + 16 + 16 + 15 = 53 marches montantes (calcul, non écrit). Avec ~0,16 m par marche (6,15 / 38, calcul),
+#   la montée totale serait de l'ordre de 8,6 m, moins la descente initiale : valeur DÉDUITE, à ne pas présenter comme écrite.
+# DÉSACCORD : poles.json suppose la liaison M3_M4 sur 39,4 m et 4,1 m de dénivelé ; l'écrit donne 4,50 m entre rails et une
+#   élévation mécanique de 6,15 m sur le seul couloir L3 Lilas - L4 Orléans (qui descend d'abord sous L3).
+
+propositions:
+
+- id: rs_salle_billets_1904
+  link_kind: hall
+  station: reaumur_sebastopol
+  display_name: salle de distribution des billets (1904), sous la chaussée de la rue Réaumur, au-dessus du souterrain L3
+  written:
+    - "17,20 m suivant l'axe sur 8 m, 2,20 m de haut (bvd_eq_022, bvd_eq_023 ; état de 1908)"
+    - "sous la chaussée de la rue Réaumur, au-dessus du souterrain (bvd_eq_024)"
+    - "entrée rue de Palestro : deux escaliers de 1,80 m, couloir commun de 3,30 m (bvd_eq_025)"
+    - "salle de distribution rénovée plus tard (m3_093)"
+  assumed: "position exacte le long de la rue Réaumur (côté Palestro) ; identité avec la salle actuelle ; level OSM -1"
+  osm: "OSM décrit 17 objets souterrains (6 salles, 1 couloir, 12 escaliers selon poles.json). Une salle level -1 près de la rue de Palestro serait à rapprocher : annoter (dimensions écrites de 1908) plutôt qu'ajouter."
+  action: annoter_ou_ajouter_apres_verification
+  disagreements: []
+
+- id: rs_couloir_transversal_quais_m3
+  link_kind: link
+  station: reaumur_sebastopol
+  display_name: escalier et couloir transversal de 4 m vers les quais L3 (et vers L4 par le quai direction Pont de Levallois)
+  written:
+    - "escalier de 4 m depuis le fond de la salle vers un couloir transversal de même largeur (bvd_eq_026)"
+    - "escalier de 4 m vers le quai direction Courcelles, servant aussi la correspondance vers les deux quais L4 (bvd_eq_027)"
+    - "escalier de 2 m vers le quai direction Ménilmontant, à doubler d'un couloir de 2 m vers L4 (bvd_eq_028, projet en 1908)"
+  assumed: "dénivelées et marches ; tracé exact"
+  osm: "Escaliers OSM présents (12) : rapprocher avant tout ajout."
+  action: annoter
+  disagreements: []
+
+- id: rs_couloir_m3_lilas_m4_orleans
+  link_kind: link
+  station: reaumur_sebastopol
+  display_name: couloir de correspondance quai L3 direction Gallieni (« Porte des Lilas ») - quai L4 direction Bagneux (« Porte d'Orléans ») avec escalier mécanique
+  written:
+    - "escalier mécanique de 6,15 m d'élévation en service le 25 août 1967, premier du réseau réservé à une correspondance (bvd_eq_016, bvd_eq_017, bvd_eq_018)"
+    - "parcours : descente de deux volées pour passer sous la ligne 3, puis quatre escaliers de 6, 16, 16 et 15 marches (bvd_eq_019, bvd_eq_020)"
+    - "l'escalier mécanique remplace les trois premiers escaliers fixes, 38 marches (bvd_eq_021)"
+  assumed: "longueur du couloir ; marches de la descente ; rapprochement avec le couloir de 2 m projeté en 1908 (bvd_eq_028, non écrit)"
+  osm: "poles.json : liaison supposée M3_M4 de 39,4 m, dénivelé 4,1 m. À remplacer pour ce sens par une liaison qui descend sous L3 puis monte (6,15 m mécaniques + 15 marches)."
+  action: corriger_liaison
+  disagreements:
+    - "Dénivelé du modèle (4,1 m) contre élévation mécanique écrite (6,15 m) sur une partie seulement du parcours."
+
+- id: rs_passerelle_sortie_courcelles
+  link_kind: link
+  station: reaumur_sebastopol
+  display_name: sorties de l'extrémité côté Pont de Levallois vers le terre-plein de la rue Réaumur
+  written:
+    - "passerelle de 1,50 m au-dessus du souterrain, couloir et escalier de 1,50 m (bvd_eq_029, état de 1908)"
+  assumed: "existence actuelle"
+  osm: "Sorties OSM présentes ; annoter seulement."
+  action: annoter
+  disagreements: []
+
+- id: rs_croisement_m3_m4
+  link_kind: link
+  station: reaumur_sebastopol
+  display_name: croisement des lignes 3 (dessous) et 4 (dessus)
+  written:
+    - "4,50 m entre les niveaux des rails (28,78 - 24,28), au minimum nécessaire, tablier métallique (bvd_eq_030, gc03_m3m6_026/027)"
+    - "L4 plus haute (bvd_eq_031, m01_m04_f095)"
+    - "niveau B1 « mezzanine de correspondance » (bvd_eq_032, tableau sans référence)"
+  assumed: "altitudes absolues"
+  osm: "Sans objet (ouvrage de voies)."
+  action: annoter
+  disagreements:
+    - "Génie civil 1903 fig. 17 : rail L3 24,08 contre 24,28 ailleurs (gc03_m3m6_025 à 030) ; Hervieu écrit 24,28."
+    - "Wikipédia en : tableau de niveaux listant L3 avant L4 sans étiquette : on n'en tire aucun ordre (contraire aux textes)."

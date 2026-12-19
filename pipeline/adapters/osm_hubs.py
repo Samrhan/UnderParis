@@ -633,21 +633,21 @@ def analyze(hub: str, o: gpd.GeoDataFrame, st_hub: pd.DataFrame, ql: dict,
     # ---- platforms per line
     platforms = o[o["nature"].isin(["platform_polygon", "platform_line", "platform_point"])].copy()
     att = [lines_platform(r, ql, expected_lines) for r in platforms.itertuples()]
-    platforms["lignes_q"] = [a[0] for a in att]
+    platforms["lines_q"] = [a[0] for a in att]
     platforms["methode_q"] = [a[1] for a in att]
     # assignment by nearest station if only one expected line within < 80 m
     tree_st = st_hub.reset_index(drop=True)
     for idx, r in platforms.iterrows():
-        if r["lignes_q"] or r.geometry is None:
+        if r["lines_q"] or r.geometry is None:
             continue
         d = tree_st.geometry.distance(r.geometry)
         close = tree_st[d < 40]
         if close["line"].nunique() == 1:
-            platforms.at[idx, "lignes_q"] = {close["line"].iloc[0]}
+            platforms.at[idx, "lines_q"] = {close["line"].iloc[0]}
             platforms.at[idx, "methode_q"] = "proximity"
     by_line = {}
     for li in expected_lines:
-        q = platforms[platforms["lignes_q"].map(lambda s: li in s).astype(bool)]
+        q = platforms[platforms["lines_q"].map(lambda s: li in s).astype(bool)]
         by_line[li] = {
             "polygons": int((q.nature == "platform_polygon").sum()),
             "lines": int((q.nature == "platform_line").sum()),
@@ -656,8 +656,8 @@ def analyze(hub: str, o: gpd.GeoDataFrame, st_hub: pd.DataFrame, ql: dict,
             "layers": sorted({str(x) for x in q["layer"].dropna()}),
         }
     res["quais_par_ligne"] = by_line
-    res["quais_sans_ligne"] = int((platforms["lignes_q"].map(len) == 0).sum())
-    res["quais_methodes"] = platforms.loc[platforms["lignes_q"].map(len) > 0, "methode_q"].value_counts().to_dict()
+    res["quais_sans_ligne"] = int((platforms["lines_q"].map(len) == 0).sum())
+    res["quais_methodes"] = platforms.loc[platforms["lines_q"].map(len) > 0, "methode_q"].value_counts().to_dict()
     res["quais_agent"] = [f"{t}/{i} -> {', '.join(sorted(ATTRIBUTIONS_AGENT[(t, i)][0]))} "
                           f"({ATTRIBUTIONS_AGENT[(t, i)][1]})"
                           for t, i in zip(platforms.osm_type, platforms.osm_id) if (t, int(i)) in ATTRIBUTIONS_AGENT]
@@ -694,7 +694,7 @@ def analyze(hub: str, o: gpd.GeoDataFrame, st_hub: pd.DataFrame, ql: dict,
             pass
         G.r(("n", int(r.osm_id)))
     comp_q = {li: {G.r(("q", r.osm_type, int(r.osm_id)))
-                   for r in platforms[platforms["lignes_q"].map(lambda s: li in s).astype(bool)].itertuples()}
+                   for r in platforms[platforms["lines_q"].map(lambda s: li in s).astype(bool)].itertuples()}
               for li in expected_lines}
     access = o[(o.osm_type == "node") & (o.nature == "access")]
     comp_access = {G.r(("n", int(r.osm_id))) for r in access.itertuples()
@@ -795,7 +795,7 @@ def scale(o, platforms, st_hub) -> dict:
     out = {}
     for (sid, li), g in st_hub.groupby(["station_id", "line"]):
         pt = g.geometry.iloc[0]
-        q = platforms[platforms["lignes_q"].map(lambda s: li in s).astype(bool) & platforms.lvl.notna().astype(bool)]
+        q = platforms[platforms["lines_q"].map(lambda s: li in s).astype(bool) & platforms.lvl.notna().astype(bool)]
         zl = z[(z["line_dom"] == li) & (z.geometry.distance(pt) < 120)]
         zm = float(zl["z"].median()) if len(zl) else None
         depth = float((zl["ground"] - zl["z"]).median()) if len(zl) else None

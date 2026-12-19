@@ -1,0 +1,34 @@
+# Lecteur de documents, lot genie_civil_1898_rer_c (2026-12-13).
+# Aucune source nouvelle : deux sources déjà déclarées par le documentaliste (documentaliste_campagne_rer_c.yaml).
+# Seize images de pages ajoutées dans data/raw/ (outil pipeline.adapters.download : robots.txt d'archive.org
+# lu, une requête à la fois, délai de 3 s, SHA-256). Vue N = image BookReader page=nN = feuillet archive.org N+1.
+# Images de 3174 à 3479 px de large pour une page de revue d'environ 28 cm : environ 290 à 315 dpi.
+sources:
+- id: archiveorg_geniecivil3318unse
+  date: '2026-12-13'
+  license: 'domaine public probable (revue de 1898) ; aucune licence déclarée sur archive.org : traitée comme inconnue'
+  republishable: non
+  access_state: ok
+  files_added_annexes:
+  - {file: data/raw/archiveorg_geniecivil3318unse/vue8.jpg, sha256: 347d00110fd5bd3f87df039ec57e8b350232abd0a5ce59a3400b1005506b6901, nature: 'p. 1 (feuillet 9)'}
+  - {file: data/raw/archiveorg_geniecivil3318unse/vue9.jpg, sha256: 87a565b37946dc101630c53adc03fa594da3ce272868508b97c16ad107b3bbd5, nature: 'p. 2 (feuillet 10)'}
+  - {file: data/raw/archiveorg_geniecivil3318unse/vue10.jpg, sha256: 7f692ac932a522115f43273a2bce8c6470c547e78d95ba24d7bb1cd93d361d85, nature: 'p. 3 (feuillet 11)'}
+  - {file: data/raw/archiveorg_geniecivil3318unse/vue13.jpg, sha256: 50f94565f0e90123206eb1298e938220760eb9ef28ab8de127b472fc6e54ea9e, nature: 'p. 6 (feuillet 14)'}
+  - {file: data/raw/archiveorg_geniecivil3318unse/vue18.jpg, sha256: 9d8e334f369dc3961fcd8198a21016bdb34c04083afd000bb7ab54b8f64c85eb, nature: 'feuillet 19, verso blanc avant la planche I'}
+  - {file: data/raw/archiveorg_geniecivil3318unse/vue19.jpg, sha256: 822218ef3e9ac8f0338d44d3aae33068981a6a486dddc7455cfdacc63f44808f, nature: 'planche I, moitié gauche (feuillet 20) : profil en long fig. 1, profils en travers fig. 3, 4, 6, 7, 8, coupe fig. 10'}
+  - {file: data/raw/archiveorg_geniecivil3318unse/vue20.jpg, sha256: b73ab11ab0502da00dc1ad64b86ab7ab12f5ab6dee8a79772574e20513bce9f6, nature: 'planche I, moitié droite (feuillet 21) : fig. 1 (suite), 2, 5, 7, 9, 11'}
+  - {file: data/raw/archiveorg_geniecivil3318unse/vue21.jpg, sha256: a49b5203f2c6c8ddc3a5f2e124c024cefd59323f27f204ac6b793f35c7bfd9a0, nature: 'feuillet 22, verso blanc après la planche I'}
+- id: archiveorg_geniecivil3418unse
+  date: '2026-12-13'
+  license: 'domaine public probable (revue de 1898-1899) ; aucune licence déclarée sur archive.org : traitée comme inconnue'
+  republishable: non
+  access_state: ok
+  files_added_annexes:
+  - {file: data/raw/archiveorg_geniecivil3418unse/vue47.jpg, sha256: 7418fe66c68bbb20e80d71abe16f2e242d86f219b46d4178cc4fb9d365efd850, nature: 'p. 34 (feuillet 48) : fig. 2 plan du sous-sol d''Orsay, fig. 3 et 4 coupes'}
+  - {file: data/raw/archiveorg_geniecivil3418unse/vue48.jpg, sha256: 53428ba65c32cc4c0b7d24d1a312503d0bf56e4525a2c758b31633df706813d3, nature: 'p. 35 (feuillet 49)'}
+  - {file: data/raw/archiveorg_geniecivil3418unse/vue49.jpg, sha256: 3a848111981e088b16063310e36558281cf16c24617b880defec7637f84687a1, nature: 'p. 36 (feuillet 50)'}
+  - {file: data/raw/archiveorg_geniecivil3418unse/vue184.jpg, sha256: 7c3b05b10ff0bfe0e6d55e2bac365bd25a1c357c167d9d63f53e7fe6cf4a0800, nature: 'p. 145 (feuillet 185)'}
+  - {file: data/raw/archiveorg_geniecivil3418unse/vue185.jpg, sha256: 03ff6a34026908682c76e6f14bc856a8107e6d3dd5302a1ade82bc8584ee4aa7, nature: 'p. 146 (feuillet 186) : fig. 2 à 5, place Walhubert'}
+  - {file: data/raw/archiveorg_geniecivil3418unse/vue186.jpg, sha256: b03bb77f956ca3ebbd951135e558ad94b4199d7f8b438e2016bd4c17ccea8639, nature: 'p. 147 (feuillet 187)'}
+  - {file: data/raw/archiveorg_geniecivil3418unse/vue203.jpg, sha256: d2b1748dbb8a39d578b986887cb547d08b91e0cbb011a5ae6d08658346bf2b34, nature: 'p. 162 (feuillet 204) : fig. 2, bas-quai Saint-Bernard'}
+  - {file: data/raw/archiveorg_geniecivil3418unse/vue205.jpg, sha256: b8ad35dfc669725f2a19412bccc310f48633b9ad9ca14702c213e28fa3a26f28, nature: 'p. 164 (feuillet 206) : fig. 7 gare Saint-Michel, fig. 8 place Saint-Michel, fig. 9 quai des Grands-Augustins'}

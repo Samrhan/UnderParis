@@ -1,0 +1,735 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit, lot « m1 » (m1_1 et m1_2, stations de la ligne 1). Consultation : 2026-12-13.
+# acces : ok / inaccessible (robots.txt, 401/403/429) / introuvable (404, hôte injoignable).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre et réutilisés sans redéclaration : archiveorg_lechemindefermt01biengoog (Hervieu 1903), archiveorg_le-genie-civil-vol-37 (déclaré par le lot etoile_interieur),
+# jonroma_rgcf_1935_m11 (RGCF 1935, ligne 11 ; une seconde copie identique, même SHA-256, a été téléchargée par inadvertance dans data/raw/docs/jonroma_rgcf_1935_l11/), igedd_ae_008881.
+sources:
+- id: drieat_m1_dossier_info_2022
+  title: IDFM / RATP, prolongement du Métro 1 à Val de Fontenay, dossier d'information de l'enquête publique (31/01-02/03/2022), hébergé par la DRIEAT
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/m1_dossier-info_vdef.pdf
+  format: PDF (12 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/docs/drieat_m1_dossier_info/dossier_info.pdf
+  layer: pedestrian
+  note: Arrière-gare de Château de Vincennes « à faible profondeur » (p. 9) ; quais projetés à 27, 29 et 30 m (p. 6). Projet en reprise d'études (concertation 2026).
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 6
+    nature: stations projetées
+  - page_pdf: 9
+    nature: arrière-gare Château de Vincennes, plan des emprises
+  date: '2026-12-13'
+  sha256: 275d7a046e3f3a33c8ede9a308c061627ac81f7acb5cc388b0a7f5108784bf23
+- id: igedd_ae_m1_vdf_2021
+  title: Autorité environnementale, avis délibéré n°2021-24 du 5 mai 2021, prolongement de la ligne 1 du métro (93-94)
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/210519_prolongement_l1_metro_93_94_delibere_cle0d175d.pdf
+  format: PDF (27 p.)
+  license: document administratif public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_m1_vdf_2021/avis.pdf
+  layer: pedestrian
+  note: Raccordement à l'arrière-gare de Château de Vincennes en deux tunnels à une voie (p. 6) ; quais projetés à environ -30 m sous le TN, longs de 95 m ; tunnel à 10-30 m (p. 5).
+    Piste Antigravity vérifiée.
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 5
+    nature: tunnel
+  - page_pdf: 6
+    nature: raccordement, stations
+  - page_pdf: 7
+    nature: arrière-gare
+  date: '2026-12-13'
+  sha256: 6caef02a72fd8fbe19d6a36ac747abc2f8d40433db16e4edbaf4818c4fddb6cf
+- id: paris_concorde_expertise_patrimoniale_2024
+  title: Ville de Paris (DHAAP), fiche d'expertise patrimoniale de la place de la Concorde, mars 2024
+  url: https://cdn.paris.fr/paris/2024/04/08/expertise-patrimoniale-place-de-la-concorde_mars-2024-vf-K6Nx.pdf
+  format: PDF (37 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_concorde_expertise_patrimoniale_2024/expertise.pdf
+  layer: pedestrian
+  note: Historique des sous-sols (métro 1899-1908, parc de stationnement 1970-1972, trémies 1967) ; reproduit une carte BnF de 1908 des sous-sols avec les trois lignes (p. 24, non exploitée).
+    Un seul fait.
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 20
+    nature: métro sous la place
+  - page_pdf: 24
+    nature: carte des sous-sols 1908 (image)
+  date: '2026-12-13'
+  sha256: 48a29c14e0fece44fa76dfea13d4270e4d4416fc1fafc49d683263b953e8e5d4
+- id: mrae_avis_concorde_hors_sujet
+  title: MRAe, fichier « 6963_avis_2_prjt_concorde_mel » (avis sur un projet de la Métropole européenne de Lille)
+  url: https://www.mrae.developpement-durable.gouv.fr/IMG/pdf/6963_avis_2_prjt_concorde_mel.odt.pdf
+  format: PDF (10 p.)
+  license: document administratif public
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/docs/mrae_avis_concorde/avis.pdf
+  note: 'Hors sujet : le nom « concorde » désigne un projet lillois. Téléchargé par erreur de piste, aucun fait.'
+  expected_contribution: aucun
+  date: '2026-12-13'
+  sha256: fa7773f34e7e7b1323ed4fe0fb8e6d76bff6a64f9c05acd554d9fa0c9e18df5c
+- id: sika_sortie_metro_champs_elysees
+  title: Sika at Work, « Sortie du métro Champs-Élysées - Clemenceau » (fiche chantier, RATP / Colas Génie Civil, 2017-2019)
+  url: https://fra.sika.com/dam/dms/fr01/v/fr-saw-sortie-metro-champs-elysees.pdf
+  format: PDF (4 p.) + page HTML
+  license: document commercial, droits réservés
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/docs/sika_sortie_metro_champs_elysees/fiche.pdf
+  files_annexes:
+  - file: data/raw/docs/sika_sortie_metro_champs_elysees/page.html
+    sha256: 7916473bdf4f591dbbac21dd3c78fd98a6bf6ac984d24aa3d5cccd81181e957d
+    url: https://fra.sika.com/fr/documents-outils/references-chantiers/sortie-metro-champs-elysees-paris.html
+  layer: pedestrian
+  note: Couloir de 50 m reliant les niveaux R-3 et R-1 à la nouvelle sortie Grand Palais (accès 2, 2019). Piste Antigravity vérifiée.
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 2
+    nature: description
+  date: '2026-12-13'
+  sha256: 74a615a55863bee03f41a538cd4d7f5a2f04428b5b1b9c12c7bf5c185e357edd
+- id: amtuir_bastille_1901
+  title: AMTUIR, notice de photographie « Paris - Métro - Bastille - 1901 »
+  url: https://amtuir.org/04_htu_metro_paris/cmp_1900_1903/images/1902_bastille_ratp_2.htm
+  format: HTML
+  license: inconnue
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/docs/amtuir_bastille_1901/page.htm
+  note: Ouvrage aérien de 83 m ; courbes de 50 et 36 m en rampe de 40 mm/m ; galerie de passage au-dessus de la station. Piste Antigravity vérifiée.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 7cff839920a4c565d01b0bc46a7c83c42d4cc5a210a8f686ba082a5b44c9cf45
+- id: ratp_dp_pl11_2024
+  title: RATP, dossier de presse « Inauguration du prolongement de la ligne 11 » (2024)
+  url: https://ratpgroup.com/api/media/PL11_DOSSIER-DE-PRESSE_INAUG_VDEF-2.pdf
+  format: PDF (24 p.)
+  license: dossier de presse, droits réservés
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/docs/ratp_dp_pl11_2024/dossier_presse.pdf
+  note: 'Schéma p. 14 : nouvel accès et escalier mécanique à Hôtel de Ville. Utile au lot m11 (adaptations de 10 stations). Piste Antigravity vérifiée.'
+  expected_contribution: plans schématiques
+  useful_pages:
+  - page_pdf: 14
+    nature: schéma des adaptations de stations
+  date: '2026-12-13'
+  sha256: 1d7ec5633222c3395793127c15cacfe49391909c8f21febae154f0c3a8242969
+- id: structurae:bastille-metro-station
+  title: 'Structurae : fiche « bastille-metro-station »'
+  url: https://structurae.net/en/structures/bastille-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/bastille-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: c2ec6dde389df5a6119c7c6382e96485c2ebfb25198d3a931a24c7984ab80632
+- id: structurae:concorde-metro-station
+  title: 'Structurae : fiche « concorde-metro-station »'
+  url: https://structurae.net/en/structures/concorde-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/concorde-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: b7c6dc9a13c90fef7c78d4eeba1dbb33a70daceda52b7a49dfc74f89c6bc7412
+- id: structurae:hotel-de-ville-metro-station
+  title: 'Structurae : fiche « hotel-de-ville-metro-station »'
+  url: https://structurae.net/en/structures/hotel-de-ville-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/hotel-de-ville-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: c44ccdfc8508ee5ceb016c741fd24eb3e843526d7898932139430859d166e586
+- id: structurae:louvre-rivoli-metro-station
+  title: 'Structurae : fiche « louvre-rivoli-metro-station »'
+  url: https://structurae.net/en/structures/louvre-rivoli-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/louvre-rivoli-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: 944741a7f052b36bd6d05322180f16c012b510a53100f7f1e0973032ad690cb1
+- id: structurae:palais-royal-musee-du-louvre-metro-station
+  title: 'Structurae : fiche « palais-royal-musee-du-louvre-metro-station »'
+  url: https://structurae.net/en/structures/palais-royal-musee-du-louvre-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/palais-royal-musee-du-louvre-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: dd208c6a03e8b2077983af0de2e3e920b529baba938e4bc5278dd0bc9f09b55d
+- id: structurae:esplanade-de-la-defense-metro-station
+  title: 'Structurae : fiche « esplanade-de-la-defense-metro-station »'
+  url: https://structurae.net/en/structures/esplanade-de-la-defense-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/esplanade-de-la-defense-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: ef714c2fc98eba5c4e6c5f6200a334ffbba42f570a77fc9ecbe43a30f2e6a6dd
+- id: structurae:champs-elysees-clemenceau-metro-station
+  title: 'Structurae : fiche « champs-elysees-clemenceau-metro-station »'
+  url: https://structurae.net/en/structures/champs-elysees-clemenceau-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/champs-elysees-clemenceau-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: 320b9081b308e006a3892fc3f919a22cb1a4aa2f11549f9c5105b4b5a838cdaf
+- id: structurae:franklin-d-roosevelt-metro-station
+  title: 'Structurae : fiche « franklin-d-roosevelt-metro-station »'
+  url: https://structurae.net/en/structures/franklin-d-roosevelt-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/franklin-d-roosevelt-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: 56611dcfb277001a5928646bfbd1f1e5d779841ef55551f6d69ce6d0d9641e10
+- id: structurae:chateau-de-vincennes-metro-station
+  title: 'Structurae : fiche « chateau-de-vincennes-metro-station »'
+  url: https://structurae.net/en/structures/chateau-de-vincennes-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/chateau-de-vincennes-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: 7ab206b53ee58b4e60fdd1e1bd58222de76194535864362601becb243410c710
+- id: structurae:pont-de-neuilly-metro-station
+  title: 'Structurae : fiche « pont-de-neuilly-metro-station »'
+  url: https://structurae.net/en/structures/pont-de-neuilly-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/pont-de-neuilly-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: ffa42fc5d8edc559c1b67c2fee3a694f09dd7ca096f5646103d7dc1cc5deba04
+- id: structurae:nation-metro-station
+  title: 'Structurae : fiche « nation-metro-station »'
+  url: https://structurae.net/en/structures/nation-metro-station
+  format: HTML
+  license: Inconnue (base Structurae)
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/structurae/nation-metro-station.html
+  expected_contribution: aucun
+  note: Fiche sans données techniques (écartement des rails, date, extrait de Wikipédia EN). Aucun fait.
+  date: '2026-12-13'
+  sha256: 91df7f5d64e83626cff98b2c5d9cbe4247fd4d1857cf95c44c9056b1dde976cf
+- id: wikipedia_fr:Argentine (métro de Paris)
+  title: 'Wikipédia FR : Argentine (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Argentine_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Argentine (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 957ce73e8b8b9fa28da383eae70a88ea3047b51c26318879402770ee096f7962
+- id: wikipedia_fr:Bastille (métro de Paris)
+  title: 'Wikipédia FR : Bastille (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Bastille_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Bastille (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: fab53facde85a52560156be5719e59ae0c7a3b6ca6a092f23d12a73dc254164d
+- id: wikipedia_fr:Bérault (métro de Paris)
+  title: 'Wikipédia FR : Bérault (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Bérault_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Bérault (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: ded01e002253c284a093e5a09e673d28c90e9cdb9fa4de3fa73afc751b4e7284
+- id: wikipedia_fr:Champs-Élysées - Clemenceau (métro de Paris)
+  title: 'Wikipédia FR : Champs-Élysées - Clemenceau (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Champs-Élysées_-_Clemenceau_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Champs-Élysées - Clemenceau (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 82bf93838cee1d6947ee172db287d92778b3759209339b176942f7bb617a8829
+- id: wikipedia_fr:Château de Vincennes (métro de Paris)
+  title: 'Wikipédia FR : Château de Vincennes (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Château_de_Vincennes_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Château de Vincennes (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 4b5db765360c4b481e86a56a9e7f26ebae7873edcea4f3320bd1ae1d28735dff
+- id: wikipedia_fr:Concorde (métro de Paris)
+  title: 'Wikipédia FR : Concorde (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Concorde_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Concorde (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: b5ac8e1afe9211caabf3af40982d6851f22539923ff59e96915c326909b0a2ac
+- id: wikipedia_fr:Esplanade de la Défense (métro de Paris)
+  title: 'Wikipédia FR : Esplanade de la Défense (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Esplanade_de_la_Défense_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Esplanade de la Défense (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: cee6f8e80a96edbe1af999815115381c5481c7d607cfcba2cfb6beca3f8f15b1
+- id: wikipedia_fr:Franklin D. Roosevelt (métro de Paris)
+  title: 'Wikipédia FR : Franklin D. Roosevelt (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Franklin_D._Roosevelt_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Franklin D. Roosevelt (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 10939a43df84501a81f0e85b8959874ded7e2cb2ebb2a643bcb3bb230992ba95
+- id: wikipedia_fr:George V (métro de Paris)
+  title: 'Wikipédia FR : George V (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/George_V_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/George V (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 2e6c3ac53805223a2c8834940995999245fb244e5008823f13073056f6111f5f
+- id: wikipedia_fr:Hôtel de Ville (métro de Paris)
+  title: 'Wikipédia FR : Hôtel de Ville (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Hôtel_de_Ville_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Hôtel de Ville (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: ed2d279bb6fb5d482593727bb4d23836dfc3a34328317e23ed1cf570e26198ae
+- id: wikipedia_fr:Les Sablons (métro de Paris)
+  title: 'Wikipédia FR : Les Sablons (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Les_Sablons_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Les Sablons (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 3cd5e829ca05f8683d42fee77a4142eba25023f76a6e7cc011f8ad7f3ea02530
+- id: wikipedia_fr:Louvre - Rivoli (métro de Paris)
+  title: 'Wikipédia FR : Louvre - Rivoli (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Louvre_-_Rivoli_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Louvre - Rivoli (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 2726b68ead4a1273f22f0994aaaa899e3f394c7ef04d9a5c7c6fea6946e295d7
+- id: wikipedia_fr:Palais-Royal - Musée du Louvre (métro de Paris)
+  title: 'Wikipédia FR : Palais-Royal - Musée du Louvre (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Palais-Royal_-_Musée_du_Louvre_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Palais-Royal - Musée du Louvre (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 54896ff99892d95bf147d524fbcf747def613625b8ce6364b6ccaa98ba0dc6bd
+- id: wikipedia_fr:Pont de Neuilly (métro de Paris)
+  title: 'Wikipédia FR : Pont de Neuilly (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Pont_de_Neuilly_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Pont de Neuilly (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 40621b724404b2c95099f4e255873fc9ecfbb73a9e5cf93d5ee56557ca010376
+- id: wikipedia_fr:Porte de Vincennes (métro de Paris)
+  title: 'Wikipédia FR : Porte de Vincennes (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Porte_de_Vincennes_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Porte de Vincennes (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: e04b86f510ae4cf543f6e0cff730daa749d1ecfe8932a77252ce47d67f512a81
+- id: wikipedia_fr:Reuilly - Diderot (métro de Paris)
+  title: 'Wikipédia FR : Reuilly - Diderot (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Reuilly_-_Diderot_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Reuilly - Diderot (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 5ba8cce5dcca2fa9419b1225496cf2d7546aee8e1919ee6f14226e786b119912
+- id: wikipedia_fr:Saint-Mandé (métro de Paris)
+  title: 'Wikipédia FR : Saint-Mandé (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Saint-Mandé_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Saint-Mandé (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: 0792f6b3dc0f9894b735c322921884df519a3e55cb72c9acfde77d6ff1136e1b
+- id: wikipedia_fr:Saint-Paul (métro de Paris)
+  title: 'Wikipédia FR : Saint-Paul (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Saint-Paul_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Saint-Paul (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: a0b64191e4629bdf71a6085eccb47e54be32929b705e6b1bff94131ea91dce25
+- id: wikipedia_fr:Tuileries (métro de Paris)
+  title: 'Wikipédia FR : Tuileries (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Tuileries_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Tuileries (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: f3b8b5b7a3ea2673988aae357476c16790ac7be19c271a4da962d3d156b92580
+- id: wikipedia_fr:Nation (métro de Paris)
+  title: 'Wikipédia FR : Nation (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Nation_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Nation (métro de Paris).html
+  date_cache: antérieur à la campagne
+  note: Relu pour l'intérieur (accès, quais, cryptes, niveaux relatifs, couloirs). Faits dans data/interim/documentalist/campagne_m1_faits.jsonl.
+  expected_contribution: texte descriptif
+  date: '2026-12-13'
+  sha256: c499929133f06dbb891e7aa303ef372ea4c699273b0fdcf7865b21e1466e0804
+- id: ratp_page_prolongement_m1_vdf
+  title: RATP, page « Prolongement de la ligne 1 à Val de Fontenay »
+  url: https://www.ratp.fr/groupe-ratp/metro-ferre/prolongement-de-la-ligne-1-a-val-de-fontenay
+  access: inaccessible
+  note: HTTP 403 (robots.txt autorise).
+  date: '2026-12-13'
+  format: HTML
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: idfm_m1vdf_piece_e_ch3
+  title: IDFM, enquête publique M1 Val de Fontenay, pièce E, étude d'impact, chapitre 3 « Description du projet »
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/98cf0463-d778-4b06-942a-f36362a78fc2_M1-VDF_Piece_E_Chapitre-3-Description-projet.pdf
+  access: inaccessible
+  note: robots.txt de www.iledefrance-mobilites.fr en 403. Ajouté à a_telecharger.jsonl.
+  date: '2026-12-13'
+  format: PDF
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: idfm_m1vdf_schema_principe_2019
+  title: IDFM, schéma de principe du prolongement de la ligne 1 (2019)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/249c13b4-7b6d-4ca0-8e48-36ccd6639e00_ScheCC81ma-de-Principe-PL1-site.pdf
+  access: inaccessible
+  note: robots.txt en 403. Ajouté à a_telecharger.jsonl.
+  date: '2026-12-13'
+  format: PDF
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: idfm_m1vdf_piece_i_annexes1
+  title: IDFM, enquête publique M1 Val de Fontenay, pièce I, annexes (tome 1)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/171a8e41-5e88-4618-9a5b-b139007e1839_M1-VDF_Piece_I_Annexes-1.pdf
+  access: inaccessible
+  note: robots.txt en 403. Ajouté à a_telecharger.jsonl.
+  date: '2026-12-13'
+  format: PDF
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: idfm_m1vdf_rapport_commission_2022
+  title: Rapport de la commission d'enquête, prolongement de la ligne 1 (avril 2022)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/ba5e79b0-5c19-4091-aff2-d0d3ef54bf71_Rapport-Enqu%C3%AAte-ligne-1-du-m%C3%A9tro-au-6-avril-2022.pdf
+  access: inaccessible
+  note: robots.txt en 403. Ajouté à a_telecharger.jsonl.
+  date: '2026-12-13'
+  format: PDF
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: idfm_m1_concertation_2026_dossier
+  title: IDFM, prolongement M1, dossier de concertation préalable 2026 (version complète)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/O6P9CnRMeKrHxOfi_ProlongementM1-DossierConcertation-Complet.pdf
+  access: inaccessible
+  note: robots.txt en 403. Ajouté à a_telecharger.jsonl.
+  date: '2026-12-13'
+  format: PDF
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: cpdp_rn13_dossier_mo
+  title: CPDP RN13 (débat public 2006, enfouissement de la RN13 à Neuilly), dossier du maître d'ouvrage, chapitre 2 et annexes
+  url: https://cpdp.debatpublic.fr/cpdp-rn13/docs/pdf/dossier-mo/chapitre2.pdf
+  access: not_found
+  note: Hôte injoignable (délai de connexion, robots.txt compris). Pourrait décrire la ligne 1 sous l'avenue Charles-de-Gaulle (Les Sablons, Pont de Neuilly).
+  date: '2026-12-13'
+  format: PDF
+  license: inconnue
+  republishable: non
+  access_state: not_found
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: puteaux_requalification_pont_de_neuilly
+  title: Ville de Puteaux, requalification du pont de Neuilly (2026)
+  url: https://www.puteaux.fr/wp-content/uploads/2026/01/requalification_pontdeneuilly.pdf
+  access: inaccessible
+  note: robots.txt en 403.
+  date: '2026-12-13'
+  format: PDF
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: ratp_bonjour_champs_elysees_clemenceau
+  title: RATP (Bonjour RATP), PDF de la station Champs-Élysées - Clemenceau
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1669201275/bonjour-web/champs-elysees-clemenceau.pdf
+  access: inaccessible
+  note: HTTP 401.
+  date: '2026-12-13'
+  format: PDF
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: commons_plan_porte_de_vincennes_1900
+  title: Wikimedia Commons, « Plan de la station terminus de la Porte de Vincennes » (Génie civil 1900, fig. 18)
+  url: https://commons.wikimedia.org/wiki/File:Plan_de_la_station_terminus_de_la_Porte_de_Vincennes.jpg
+  access: inaccessible
+  note: 'upload.wikimedia.org : HTTP 429 (deux essais). Même figure dans le Génie civil t. XXXVII p. 206 (archive.org, en cache).'
+  date: '2026-12-13'
+  format: HTML
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: commons_wuhrer_abords_concorde_1910
+  title: Wikimedia Commons / BnF, « Abords de la station Place de la Concorde » (Wuhrer, 1910, 1:2000)
+  url: https://commons.wikimedia.org/wiki/File:Abords_de_la_station_%22Place_de_la_Concorde%22_-_btv1b53063312j.jpg
+  access: inaccessible
+  note: 'upload.wikimedia.org : HTTP 429. Domaine public ; plan des abords et peut-être des emprises des stations. Ajouté à a_telecharger.jsonl.'
+  date: '2026-12-13'
+  format: HTML
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: gallica_genie_civil_1934_stahl
+  title: Le Génie civil, t. CV, 18 août 1934, L. Stahl, état du réseau et prolongements (dont ligne 1 à Château de Vincennes)
+  url: https://gallica.bnf.fr/ark:/12148/bpt6k614214f
+  access: inaccessible
+  note: 'Gallica : robots.txt en 403. Piste Antigravity. Ajouté à a_telecharger.jsonl.'
+  date: '2026-12-13'
+  format: HTML
+  license: inconnue
+  republishable: non
+  access_state: inaccessible
+  sha256: null
+  file: null
+  expected_contribution: texte descriptif
+- id: hp12_ligne1_125ans
+  title: Histoire et patrimoine du 12e, « Les 125 ans de la ligne 1 dans le 12e »
+  url: https://www.histoireetpatrimoinedu12.fr/les-125-ans-de-la-ligne-1-dans-le-12e
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 299fe6f58c40804b2cd1d6f6f3b1331c0025181848db398fd28ec6ee347715cc
+  access: ok
+  access_state: ok
+  file: data/raw/hp12_ligne1_125ans/page.html
+  expected_contribution: aucun
+  note: Piste Antigravity m1_2. Page sans texte d'article (menu du site seulement, contenu chargé par script). Aucun fait.
+- id: valdemarne_gouv_rapport_commission_m1
+  title: Préfecture du Val-de-Marne, publication du rapport de la commission d'enquête, prolongement de la ligne 1
+  url: https://www.val-de-marne.gouv.fr/Actions-de-l-Etat/Environnement-et-prevention-des-risques/Enquetes-publiques-et-concertations
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  expected_contribution: texte descriptif
+  note: Piste Antigravity m1_2 ; hôte injoignable (erreur de connexion sur robots.txt).

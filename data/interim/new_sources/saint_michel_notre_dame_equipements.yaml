@@ -1,0 +1,80 @@
+# Sources nouvelles déclarées par le documentaliste, lot « saint_michel_notre_dame_equipements ». Consultation : 2026-12-13/14.
+# Question : équipements chiffrés (escaliers mécaniques, trottoir roulant, gaines, couloirs) et salles du pôle
+# Saint-Michel - Notre-Dame (RER B, RER C, M4 Saint-Michel, M10 Cluny - La Sorbonne, Odéon).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre ou déclarées par d'autres lots, non redéclarées ici (relues pour ce lot) :
+#   histolab_ratp_per001_198210, _197606, _197504, _197709, _197401 (lot campagne_histolab) ;
+#   archiveorg_geniecivil4819unse (p. 68-69 du t. XLVIII relues sur les images page_n89.jpg et page_n90.jpg déjà en cache) ;
+#   wikipedia_fr:Saint-Michel (métro de Paris), wikipedia_fr:Odéon (métro de Paris), wikipedia_fr:Gare de Saint-Michel - Notre-Dame,
+#   wikipedia_en, wikipedia_de, structurae:saint-michel-notre-dame-station, apport_garesetconnexions_cp_saint_michel_2022.
+# Portail Histolab : robots.txt sans règle active ; aucune licence de réutilisation affichée -> droits réservés, non republiable.
+# Notices trouvées par la recherche du portail (« "Saint-Michel" PER003 », 3 résultats) : 1987, 1988, 1989.
+sources:
+- id: histolab_ratp_per003_198701
+  title: 'RATP, revue « Études-Projets », 1er trimestre 1987, cote FRAHRATP_PER003_198701 : C. Selosse, « Les travaux de construction de la gare « Saint-Michel » sur la ligne B du RER » (revue p. 17-41)'
+  url: https://ratp.histolab.fr/uploads/r/null/7/c/9/7c97f51f20e8f5ab9d3d995d998439338e2b5a138e2e0e15a3d0fcd0d130ee6c/FRAHRATP_PER003_198701.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars
+  format: PDF (60 p., couche texte OCR)
+  license: droits réservés (aucune licence affichée sur le portail)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 7c97f51f20e8f5ab9d3d995d998439338e2b5a138e2e0e15a3d0fcd0d130ee6c
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per003_198701/FRAHRATP_PER003_198701.pdf
+  layer: pedestrian
+  note: 'Source principale du lot (61 faits, smn_eq_001 à smn_eq_061). Description complète des ouvrages de la gare B et de ses
+    correspondances : salle des échanges 22 × 10 m sous la gare C, gaines B de 12,50 m, gaines C de 6,70 et 6,60 m, accès sud
+    (gaines 9 et 11,30 m, palier 22 m, couloir rue de la Harpe à trottoir roulant, salle des billets Cluny 18,80 × 8,50 m),
+    ouvrages nord (couloir de 50 m), accès est Petit Pont (salle 10,50 × 9,70 m). Les figures 11, 12, 13, 42, 44 et 46 portent
+    des cotes ; l''article écrit NGF pour ses cotes de texte (étiage 26,50 NGF). Plans et coupes en lecture seule : aucun tracé
+    repris, aucune mesure sur dessin, aucune image dans le dépôt. Le SHA-256 calculé est celui de l''adresse.'
+  expected_contribution: 'coupes cotées (profil en long hydrogéologique, coupes des ouvrages) ; texte descriptif coté (dimensions et dénivelées de chaque gaine)'
+  useful_pages:
+  - page_pdf: 20
+    nature: 'texte : neuf passages transversaux de 3,50 m, salle de correspondance, trois accès ; figure 4 (plan général et profil en long)'
+  - page_pdf: 21
+    nature: 'texte : accès nord (issue de secours), accès sud vers Cluny, accès est Petit Pont, accès handicapés, puits de décompression'
+  - page_pdf: 24
+    nature: 'texte : description des ouvrages d''intercommunication ; figures 11 (profil en long hydrogéologique coté) et 12 (coupe cotée)'
+  - page_pdf: 25
+    nature: 'texte : ouvrages techniques nord, accès Petit Pont, accès sud ; figures 13 (coupe cotée) et 14 (plan et coupe de l''accès sud)'
+  - page_pdf: 26
+    nature: 'texte : couloir rue de la Harpe (ouvrage cadre 6,10 m, trottoir roulant), salle des billets Cluny ; puits de 32 m'
+  - page_pdf: 30
+    nature: 'texte : gaine sous la Seine (couverture 2,50 m, congélation, cotes 18,50 et 9,00)'
+  - page_pdf: 38
+    nature: 'figure 42 : coupe longitudinale cotée de l''accès Petit Pont (quai C, rail, salle des billets, sol)'
+  - page_pdf: 39
+    nature: 'figure 44 : coupes cotées du couloir rue de la Harpe'
+  - page_pdf: 40
+    nature: 'figure 46 : plan et coupe cotés de la salle des billets Cluny ; hauteur de la salle 2,70 / 2,10 m'
+- id: histolab_ratp_per003_198801
+  title: 'RATP, revue « Études-Projets », 1er trimestre 1988, cote FRAHRATP_PER003_198801 : « Inauguration de la gare « Saint-Michel/Notre-Dame » » et « Les nouvelles installations de Saint-Michel/Cluny » (revue p. 5-10)'
+  url: https://ratp.histolab.fr/uploads/r/null/5/4/2/5429b029878064f367a4d41227cc0b501106ef5ac25366fc75518b6b973e6cca/FRAHRATP_PER003_198801.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1988
+  format: PDF (64 p., couche texte OCR)
+  license: droits réservés (aucune licence affichée sur le portail)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 5429b029878064f367a4d41227cc0b501106ef5ac25366fc75518b6b973e6cca
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per003_198801/FRAHRATP_PER003_198801.pdf
+  layer: pedestrian
+  note: 'État à la mise en service (17 février 1988) : demi-quais B 3,20 × 225 m, neuf passages de 3,50 m, profondeur 26 m ;
+    salle d''échanges à 13 m environ, plus de 200 m² ; escaliers mécaniques de 12,50 m ; gaines C de 6,70 m ; couloir rue de la
+    Harpe d''environ 100 m sur 6,10 m avec trottoir roulant ; dénivelées 9,10 et 11,40 m ; accès nord ouvert en septembre 1988 ;
+    ascenseur quai Saint-Michel - quai central B. 16 faits (smn_eq_062 à smn_eq_077). Le bilan « La RATP en 1987 » (PDF p. 14)
+    résume les travaux 1987 sans chiffre utile.'
+  expected_contribution: 'texte descriptif coté'
+  useful_pages:
+  - page_pdf: 8
+    nature: 'texte : quais, passages, profondeur 26 m ; mise en service'
+  - page_pdf: 9
+    nature: 'texte : salle d''échanges, escaliers mécaniques, gaines C, accès sud et couloir rue de la Harpe, accès nord'
+  - page_pdf: 10
+    nature: 'texte : ascenseur handicapés, désenfumage, puits pompiers ; mosaïque du couloir (620 m²)'
+  - page_pdf: 11
+    nature: 'texte : mosaïque de la voûte de Cluny (75 × 18 m)'

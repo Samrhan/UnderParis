@@ -1,0 +1,645 @@
+{
+ "date": "2026-12-13T01:13:18",
+ "batch": "essai_chatelet_nation",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur de la station Nation (Paris, métro lignes 1, 2, 6, 9 et gare du RER A) : plans, coupes, axonométries, profondeur des quais, altitudes NGF, salles d'échanges, mezzanines, couloirs de correspondance entre les lignes, travaux de rénovation. Sources possibles : enquêtes publiques, études d'impact, dossiers de presse de la RATP, d'Île-de-France Mobilités, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine, sites de villes.",
+ "documents": [
+  {
+   "url": "https://www.apur.org/sites/default/files/documents/place_nation.pdf",
+   "title": "Approche tridimensionnelle d'une grande place – pôle d'échanges : Place de la Nation",
+   "publisher": "Atelier parisien d'urbanisme (Apur)",
+   "year": "2008",
+   "type": "section",
+   "stations": [
+    "Nation (métro lignes 1, 2, 6, 9)",
+    "Nation (RER A)"
+   ],
+   "content": "Étude tridimensionnelle menée avec la RATP intégrant coupes transversales, plans superposés et axonométries éclatées du sous-sol de la place de la Nation (niveaux -1 à -4 et au-delà). Elle détaille les salles d'accueil des lignes 1-2-6 et 9, les salles d'échanges supérieure et inférieure du RER A, les cheminements de correspondance et des repères altimétriques NGF.",
+   "values": [
+    "niveau de la chaussée place de la Nation : ~50,70 m NGF (moyenne 50 à 51 m NGF)",
+    "sols de couloirs souterrains : ~47,80 m NGF",
+    "cote rail dans des zones d'ouvrages associés : 43,59 m NGF",
+    "profondeur totale des infrastructures souterraines : 20 à plus de 30 m",
+    "emprise de la place de la Nation : 5 ha"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://journals.openedition.org/craup/3334",
+   "title": "La Station Nation du RER A. Un patrimoine souterrain",
+   "publisher": "Les Cahiers de la recherche architecturale, urbaine et paysagère (OpenEdition Journals)",
+   "year": "2020",
+   "type": "text",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Article de Raphaël Labrunye et Raphaël Lescure analysant la conception de la gare RER A de Nation par Alain Bourbonnais (1969), ses quais dissymétriques, sa voûte cathédrale, ses salles d'échanges et ses correspondances avec les lignes de métro 1, 2, 6 et 9. Il reproduit et commente des coupes perspectives schématiques (Cabinet Trouvin), des coupes techniques de ventilation et des axonométries de circulation.",
+   "values": [
+    "dénivelé entre la rue et les quais du RER A : 26 m",
+    "longueur des quais du RER A : 225 m",
+    "largeur du quai de départ (direction Vincennes) : 11 m",
+    "largeur du quai opposé (direction Paris) : 7 m",
+    "surface de la voûte cathédrale : 5 600 m²"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://hal.science/halshs-02557524v1",
+   "title": "La station Nation du RER A. Un patrimoine souterrain",
+   "publisher": "HAL (CCSD)",
+   "year": "2020",
+   "type": "text",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Dépôt en archive ouverte HAL de l'article de Raphaël Labrunye et Raphaël Lescure consacré à l'architecture souterraine, aux volumes de la voûte et à l'organisation spatiale des circulations de la gare RER A de Nation.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k133122g",
+   "title": "Le chemin de fer métropolitain municipal de Paris",
+   "publisher": "Librairie polytechnique Ch. Béranger / BnF Gallica",
+   "year": "1903",
+   "type": "profile",
+   "stations": [
+    "Nation (métro ligne 1)",
+    "Nation (métro ligne 2)"
+   ],
+   "content": "Ouvrage technique de référence de Jules Hervieu présentant les tracés, profils en long et en travers, coupes d'ouvrages, raccordements et boucles de retournement des premières lignes du métropolitain parisien, incluant les lignes 1 et 2 à Nation.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k132876m",
+   "title": "Le chemin de fer métropolitain municipal de Paris. Ligne circulaire n° 2 (rive gauche), ligne n° 3 du boulevard de Courcelles à Ménilmontant, résultats de l'exploitation...",
+   "publisher": "Librairie polytechnique Ch. Béranger / BnF Gallica",
+   "year": "1908",
+   "type": "profile",
+   "stations": [
+    "Nation (métro ligne 6)"
+   ],
+   "content": "Monographie technique de Jules Hervieu (préface de Fulgence Bienvenüe) comprenant plans, coupes, profils en long et en travers et données altimétriques relatifs aux lignes circulaires et aux terminus en boucle (notamment la ligne circulaire sud, future ligne 6).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://cnum.cnam.fr/CGI/fpage.cgi?8LE417/189/100/204/0/0",
+   "title": "Le Chemin de fer métropolitain de Paris : Description du réseau projeté, lignes actuellement exécutées, infrastructure, superstructure, stations, matériel roulant, usine électrique",
+   "publisher": "Le Génie civil / Ch. Béranger (numérisé par le CNUM – CNAM)",
+   "year": "1901",
+   "type": "profile",
+   "stations": [
+    "Nation (métro ligne 1)"
+   ],
+   "content": "Ouvrage technique d'Albin Dumas rassemblant plans, profils en long et en travers et descriptions des stations et infrastructures exécutées et projetées, dont la section Porte de Vincennes – Nation – Bastille de la ligne 1.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b104841843",
+   "title": "Chemin de fer métropolitain municipal de Paris. Ligne circulaire nord 1900-1903. I",
+   "publisher": "BnF Gallica",
+   "year": "1901",
+   "type": "photo",
+   "stations": [
+    "Nation (métro ligne 2)"
+   ],
+   "content": "Premier recueil photographique de chantier documentant les terrassements, tunnels et stations de la ligne circulaire nord (actuelle ligne 2, aboutissant à la boucle de Nation).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b104842223",
+   "title": "Construction du chemin de fer métropolitain municipal de Paris. Ligne circulaire nord 1900-1903. II",
+   "publisher": "BnF Gallica",
+   "year": "1900-1903",
+   "type": "photo",
+   "stations": [
+    "Nation (métro ligne 2)"
+   ],
+   "content": "Deuxième volume d'archives photographiques et planches de chantier consacrées à l'infrastructure et aux stations de la ligne circulaire nord du métropolitain parisien.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b104842564",
+   "title": "Construction du chemin de fer métropolitain municipal de Paris. Ligne circulaire nord 1900-1903. Tome III",
+   "publisher": "Union photographique française / BnF Gallica",
+   "year": "1900-1903",
+   "type": "photo",
+   "stations": [
+    "Nation (métro ligne 2)"
+   ],
+   "content": "Troisième recueil iconographique documentant l'achèvement des travaux de la ligne circulaire nord (ligne 2) jusqu'à son terminus oriental.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/cb328322634/date",
+   "title": "Revue générale des chemins de fer et des tramways (1898-1924)",
+   "publisher": "Dunod / BnF Gallica",
+   "year": "1898-1924",
+   "type": "text",
+   "stations": [
+    "Nation (métro lignes 1, 2, 6)"
+   ],
+   "content": "Collection numérisée librement consultable regroupant les mémoires d'ingénieurs, plans et coupes publiés lors de la construction des premières lignes du métro parisien desservant Nation (lignes 1, 2 et 6).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/cb344385315/date",
+   "title": "Revue générale des chemins de fer (1924-1955)",
+   "publisher": "Dunod / BnF Gallica",
+   "year": "1924-1955",
+   "type": "text",
+   "stations": [
+    "Nation (métro ligne 9)"
+   ],
+   "content": "Collection numérisée couvrant la période 1924-1955, incluant les comptes rendus techniques sur les prolongements du métropolitain parisien des années 1930 dont la ligne 9 à Nation.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "http://journals.openedition.org/rhcf/1967",
+   "title": "L'interconnexion des réseaux RATP et SNCF : problème de normalisation ou de culture ?",
+   "publisher": "Revue d'histoire des chemins de fer (OpenEdition Journals)",
+   "year": "2011",
+   "type": "text",
+   "stations": [
+    "Nation (RER A)"
+   ],
+   "content": "Article de Philippe Essig retraçant l'histoire technique de la réalisation du tronçon central Auber – Nation du RER A et les choix d'infrastructure liés à l'interconnexion RATP/SNCF.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://cartometro.com/cartes/metro-paris/",
+   "title": "CartoMetro – Plan détaillé des voies du métro de Paris",
+   "publisher": "CartoMetro (Franklin Jarrier)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Plan schématique détaillé des voies, quais, appareils de voie et raccordements du métro parisien, représentant les boucles de retournement des lignes 2 et 6, les voies de garage et la disposition des stations des lignes 1 et 9 à Nation.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://cartometro.com/cartes/rer-idf/",
+   "title": "CartoMetro – Plan détaillé des voies du RER d'Île-de-France",
+   "publisher": "CartoMetro (Franklin Jarrier)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Nation (RER A)"
+   ],
+   "content": "Plan détaillé des voies et quais du RER francilien indiquant la configuration ferroviaire souterraine de la gare de Nation sur le tronçon central du RER A et ses accès vers Vincennes et Gare de Lyon.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.malignea.fr/nation-une-oeuvre-d-art-au-service-des-voyageurs-du-rer-a/",
+   "title": "Nation : une œuvre d'art au service des voyageurs du RER A",
+   "publisher": "RATP / SNCF (MaLigneA)",
+   "year": "2024",
+   "type": "text",
+   "stations": [
+    "Nation (RER A)"
+   ],
+   "content": "Article institutionnel décrivant l'architecture souterraine conçue par Alain Bourbonnais à Nation (mezzanines, salles d'échanges, séparation des circuits d'entrée et de sortie et parements en émaux de Briare).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://malignea.fr/travaux/point-sur-les-travaux-printemps-ete-2026/",
+   "title": "Point sur les travaux Printemps/Été 2026",
+   "publisher": "RATP / SNCF (MaLigneA)",
+   "year": "2025",
+   "type": "text",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Annonce officielle des travaux d'étanchéité de la voûte et de réaménagement des quais du RER A à Nation, impliquant la non-desserte des quais RER A du 29 juin au 30 août 2026 tout en maintenant l'accès aux lignes de métro 1, 2, 6 et 9.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/des-investissements-importants-pour-des-travaux-dampleur-dans-les-gares-et-stations-franciliennes",
+   "title": "Des investissements importants pour des travaux d'ampleur dans les gares et stations franciliennes",
+   "publisher": "Île-de-France Mobilités",
+   "year": "2026",
+   "type": "text",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Communiqué présentant le programme pluriannuel 2025-2029 de rénovation lourde, de modernisation et de désaturation des gares et stations RATP, qui inclut le pôle de Nation (rénovation des quais et de la voûte du RER A, puis phase d'étude pour les couloirs et salles d'échanges).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/2026/travaux-ete-2026-fin-derniers-chantiers-22-30-aout",
+   "title": "Travaux d'été 2026 : fin des derniers chantiers (22-30 août)",
+   "publisher": "Île-de-France Mobilités",
+   "year": "2026",
+   "type": "text",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Bilan de fin d'été détaillant l'achèvement de la fermeture estivale de la gare RER A de Nation (29 juin – 30 août 2026) dédiée à l'étanchéité et au réaménagement des quais, première étape d'une rénovation globale programmée jusqu'en 2030.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://laclepublique.fr/articles/paris-rer-a-nation-reouverture-chantier-voute/",
+   "title": "Nation : le RER A rouvre, le chantier continue au-dessus des voies",
+   "publisher": "La Clé Publique",
+   "year": "2026",
+   "type": "text",
+   "stations": [
+    "Nation (RER A)"
+   ],
+   "content": "Article technique sur la réouverture de la gare RER A de Nation le 31 août 2026 après la mise en place d'un plancher métallique de travail suspendu sous la voûte (d'environ 400 tonnes sur plusieurs milliers de mètres carrés) permettant de traiter les infiltrations d'eau au-dessus des voies en exploitation pendant deux ans.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/stations/rer+a/nation",
+   "title": "Station Nation - Paris",
+   "publisher": "RATP",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Fiche officielle listant l'ensemble des correspondances (RER A, métro 1, 2, 6, 9 et bus) et les six accès numérotés de la station avec leurs adresses exactes autour de la place de la Nation.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/plans-de-quartier",
+   "title": "Plans de quartier - RATP",
+   "publisher": "RATP",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Portail cartographique interactif de la RATP permettant d'afficher le plan de quartier de la station Nation avec la localisation précise des sorties numérotées et des correspondances en surface.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://mairie12.paris.fr/donnees/pdf/2019_07_07_-_Nation_passe_au_Vert_-_Plan.pdf",
+   "title": "Nation passe au Vert – Plan",
+   "publisher": "Mairie du 12e arrondissement de Paris",
+   "year": "2019",
+   "type": "plan",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Plan publié lors de l'inauguration du réaménagement de la place de la Nation (7 juillet 2019), situant les accès de surface aux lignes de métro et au RER par rapport aux voies convergentes et aux espaces piétons.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/acces/",
+   "title": "Accès (Référentiel des arrêts)",
+   "publisher": "Île-de-France Mobilités",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Jeu de données ouvert géolocalisant les entrées et sorties des gares et stations d'Île-de-France, incluant les différents accès du pôle souterrain de Nation.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/zones-de-correspondance/",
+   "title": "Zones de correspondance (Référentiel des arrêts)",
+   "publisher": "Île-de-France Mobilités",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Jeu de données ouvert décrivant les pôles d'échanges et périmètres de correspondance entre lignes de métro et RER en Île-de-France, dont Nation.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/etat-des-ascenseurs/",
+   "title": "État des ascenseurs",
+   "publisher": "Île-de-France Mobilités",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Jeu de données ouvert recensant les ascenseurs des gares et stations franciliennes (notamment les liaisons verticales desservant la gare RER A de Nation) et leur état de fonctionnement.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "result"
+  },
+  {
+   "url": "https://openlevelup.net",
+   "title": "OpenLevelUp! (cartographie intérieure OpenStreetMap)",
+   "publisher": "Contributeurs OpenStreetMap / OpenLevelUp",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Outil de visualisation par niveau des données intérieures OpenStreetMap permettant de consulter les couloirs de correspondance, escaliers, mezzanines et quais souterrains cartographiés des stations parisiennes dont Nation.",
+   "values": [],
+   "access": "free",
+   "license": "ODbL",
+   "seen": "result"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086579",
+   "title": "Entrée de station de métro Nation (Hector Guimard)",
+   "publisher": "Ministère de la Culture (POP – Base Mérimée)",
+   "year": "1978",
+   "type": "text",
+   "stations": [
+    "Nation (métro ligne 2)"
+   ],
+   "content": "Notice patrimoniale relative à l'accès d'origine conçu par Hector Guimard (1900) côté boulevard Diderot pour la station Nation (ligne 2), inscrit au titre des Monuments historiques par arrêté du 29 mai 1978.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://amtuir.org/04_htu_metro_paris/cmp_1930_1939/images/2112_1934_cmp_nation_9_edicule_ratp.jpg",
+   "title": "CMP – Station Nation ligne 9, édicule d'accès (1934)",
+   "publisher": "AMTUIR (Musée des Transports Urbains, Interurbains et Ruraux)",
+   "year": "1934",
+   "type": "photo",
+   "stations": [
+    "Nation (métro ligne 9)"
+   ],
+   "content": "Photographie d'archives documentant l'édicule d'accès de la station Nation sur la ligne 9 peu après l'ouverture de son prolongement par la CMP.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gare_de_Nation",
+   "title": "Gare de Nation",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Nation (RER A)"
+   ],
+   "content": "Article de synthèse documentant l'ouverture en 1969, la conception souterraine par Alain Bourbonnais, la configuration asymétrique des deux quais latéraux et les correspondances de la gare RER A de Nation.",
+   "values": [
+    "largeur du quai direction Vincennes : ~11 m",
+    "largeur du quai direction Gare de Lyon : ~7 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Nation_(m%C3%A9tro_de_Paris)",
+   "title": "Nation (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Article décrivant l'implantation et la géométrie des quatre stations de métro de Nation (six quais au total, stations passantes des lignes 1 et 9, terminus en boucle à quai central en courbe et raccordements des lignes 2 et 6).",
+   "values": [
+    "longueur des quais métro lignes 1 et 9 : 105 m",
+    "longueur des quais métro lignes 2 et 6 : 75 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://transports.urbains.free.fr/blog/la-correspondance-a-nation/",
+   "title": "J'ai essayé pour vous : la correspondance à Nation",
+   "publisher": "Transports Urbains",
+   "year": "2013",
+   "type": "text",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Analyse détaillée des cheminements souterrains, des changements de niveaux, des galeries transversales et de la lisibilité des correspondances entre les lignes de métro 1, 2, 6 et 9 et les quais profonds du RER A à Nation.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Gare_de_Nation",
+   "title": "Category:Gare de Nation",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Nation (RER A)"
+   ],
+   "content": "Catégorie rassemblant des photographies libres de l'intérieur de la gare RER A de Nation (grande voûte, quais, salle d'échanges, couloirs d'accès et parements en émaux de Briare).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Nation_(Paris_Metro)",
+   "title": "Category:Nation (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Catégorie regroupant des photographies libres des quais, couloirs, aménagements intérieurs et accès des lignes 1, 2, 6 et 9 de la station de métro Nation.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Hall_%C3%89changes_Gare_Nation_-_Paris_XII_(FR75)_-_2021-12-29_-_3.jpg",
+   "title": "Hall Échanges Gare Nation - Paris XII (FR75) - 2021-12-29 - 3.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": "2021",
+   "type": "photo",
+   "stations": [
+    "Nation (RER A)"
+   ],
+   "content": "Vue intérieure de la salle d'échanges de la gare RER A de Nation montrant ses volumes, sa signalétique et ses circulations vers les correspondances.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Couloir_Acc%C3%A8s_Gare_Nation_-_Paris_XI_(FR75)_-_2024-07-27_-_1.jpg",
+   "title": "Couloir Accès Gare Nation - Paris XI (FR75) - 2024-07-27 - 1.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": "2024",
+   "type": "photo",
+   "stations": [
+    "Nation (RER A)",
+    "Nation (métro lignes 1, 2, 6, 9)"
+   ],
+   "content": "Photographie d'un couloir d'accès et de correspondance de la gare de Nation montrant le gabarit, les revêtements et la signalétique directionnelle.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Gare_Nation_RER_A_-_IMG_1441.jpg",
+   "title": "Gare Nation RER A - IMG 1441.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Nation (RER A)"
+   ],
+   "content": "Photographie intérieure des quais et de la grande voûte de la gare RER A de Nation illustrant ses parements et sa géométrie avant les travaux de 2026.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Station_Nation_M%C3%A9tro_Paris_Ligne_1_-_Paris_XII_(FR75)_-_2022-06-28_-_3.jpg",
+   "title": "Station Nation Métro Paris Ligne 1 - Paris XII (FR75) - 2022-06-28 - 3.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": "2022",
+   "type": "photo",
+   "stations": [
+    "Nation (métro ligne 1)"
+   ],
+   "content": "Vue intérieure des quais de la ligne 1 à Nation après automatisation, montrant les façades de quai, la voûte et les accès.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_Paris_-_Ligne_2_-_Station_Nation.jpg",
+   "title": "Metro Paris - Ligne 2 - Station Nation.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Nation (métro ligne 2)"
+   ],
+   "content": "Vue intérieure du quai central en courbe situé sur la boucle de retournement du terminus de la ligne 2 à Nation.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_de_Paris_-_Ligne_6_-_Nation_-_Motte_seats.jpg",
+   "title": "Metro de Paris - Ligne 6 - Nation - Motte seats.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Nation (métro ligne 6)"
+   ],
+   "content": "Photographie intérieure de la station en boucle de la ligne 6 à Nation, montrant le quai central et son aménagement de style Motte.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 3.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Nation_9_(m%C3%A9tro_Paris)_MF67_%C3%A0_quai_par_Cramos.JPG",
+   "title": "Nation 9 (métro Paris) MF67 à quai par Cramos.JPG",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Nation (métro ligne 9)"
+   ],
+   "content": "Vue intérieure des quais latéraux et de la voûte de la station Nation sur la ligne 9 du métro.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 647
+}

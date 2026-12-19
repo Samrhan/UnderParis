@@ -1,0 +1,528 @@
+# Sources nouvelles déclarées par le documentaliste, lot « auber_couloirs ». Consultation : 2026-12-13.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+sources:
+- id: hal_03864184_gare_auber
+  title: Thomas Gallichio, « La Gare d'Auber à Paris », Transversale n° 4, déc. 2019, p. 102-107 (HAL hal-03864184)
+  url: https://hal.science/hal-03864184/document
+  format: PDF (12 p.)
+  license: 'autorisation de dépôt HAL (pas de licence libre) ; figures : archives RATP 6D53 et photothèque RATP'
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3574990fe589ec541c67102566f9c33ada076e1fcb0492b93592e56c7d2ffc5a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/hal_03864184_gare_auber/document.pdf
+  layer: pedestrian
+  note: Seule source trouvée montrant un PLAN de la salle d'échanges (1966) et un PROFIL EN TRAVERS coté (1963), reproduits d'après les archives
+    RATP. Images de faible définition (900 px). Lecture seule, aucun tracé repris.
+  expected_contribution: 'plans (plan des flux 1966 : extrémités vers Havre-Caumartin et Opéra) ; coupe cotée (profil 1963)'
+  useful_pages:
+  - page_pdf: 8
+    nature: fig. 2 plan de répartition des flux de la salle d'échanges (1966) ; fig. 3 profil en travers coté (1963) ; fig. 4 photo 1972
+  - page_pdf: 6
+    nature: 'texte : maîtrise d''œuvre RATP, séparation des flux entrants et sortants'
+  - page_pdf: 7
+    nature: 'texte : rénovation décidée en 2012 par le STIF, projet de la cellule architecture RATP (G. Ernst)'
+- id: hal_craup_3334
+  title: R. Labrunye, R. Lescure, « La station Nation du RER A. Un patrimoine souterrain », Cahiers de la recherche architecturale urbaine et
+    paysagère (HAL halshs-02557524)
+  url: https://halshs.archives-ouvertes.fr/halshs-02557524v1/file/craup-3334.pdf
+  format: PDF (27 p.)
+  license: 'CC BY-NC-ND 3.0 (article) ; fig. 2 : archives Dufau (IFA), droits de tiers'
+  republishable: non (pas de modification ni d'usage commercial ; figure de tiers)
+  date: '2026-12-13'
+  sha256: b6195982892de5cf8ae1f30fbf2b427545cfb7bd83856c2e3e4edb7a8603bd91
+  access: ok
+  access_state: ok
+  file: data/raw/docs/hal_craup_3334/craup-3334.pdf
+  layer: pedestrian
+  note: 'Article consacré à Nation. Auber : quelques phrases (flux séparés, démolition d''un immeuble, architecte Wogenscky) et une coupe perspective
+    schématique (fig. 2, vignette « AUBER »), non cotée. Aucun plan des couloirs d''Auber.'
+  expected_contribution: coupe schématique (topologie seulement)
+  useful_pages:
+  - page_pdf: 6
+    nature: fig. 2 coupes perspectives schématiques Défense, Étoile, Auber, Nation
+  - page_pdf: 5
+    nature: 'texte : circuits séparés entrée / sortie à Auber'
+  - page_pdf: 22
+    nature: 'bibliographie : livret RATP 1996 « Auber » (inédit), archives Wogenscky 168 IFA 232/2'
+- id: airparif_auber_2009
+  title: Airparif / RATP, « Campagne de mesure à la gare de RER Auber » (mesures du 10/11 au 08/12/2009, rapport sept. 2010)
+  url: https://www.airparif.fr/sites/default/files/document_publication/Rauber_1009.pdf
+  format: PDF (66 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 15b5381ccbd49d118cd4f937e56222e276ca413bd164cd4602a87c42a934a891
+  access: ok
+  access_state: ok
+  file: data/raw/docs/airparif_auber_2009/Rauber_1009.pdf
+  layer: pedestrian
+  note: Schéma en quatre niveaux (rue, mezzanine, salle d'échange, quai RER A) avec emplacements des points de mesure, ascenseurs et escaliers
+    mécaniques ; non coté, non orienté.
+  expected_contribution: texte descriptif ; schéma de niveaux
+  useful_pages:
+  - page_pdf: 7
+    nature: 'texte : nombreux niveaux souterrains, salle d''échange'
+  - page_pdf: 11
+    nature: fig. 5 schéma des niveaux, texte sur les escaliers mécaniques
+  - page_pdf: 13
+    nature: 'photos : rue, salle d''échange, quai'
+- id: malignea_auber_diapason
+  title: Blog officiel du RER A (RATP), « Auber se met au diapason », 05/12/2017
+  url: https://malignea.fr/auber-se-met-diapason/
+  format: HTML
+  license: non précisée (blog d'exploitant)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 2fb4a2cca9a2fe3734a8f21c5494675b5756f4ce6ebc07b67a9a402d9f53af5b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/malignea_auber_diapason/page.html
+  layer: pedestrian
+  note: 20 000 m² d'espaces voyageurs, plus de 30 m sous terre, code couleur des émaux, couloir Havre-Caumartin rénové en juillet 2017, budget
+    > 100 M€, 180 000 voyageurs par jour.
+  expected_contribution: texte descriptif
+- id: malignea_fermeture_couloir_auber_opera_2019
+  title: Blog officiel du RER A, « Fermeture du couloir de correspondance entre Auber et Opéra à partir du 15 avril », 29/03/2019, et réponses
+    RATP en commentaires
+  url: https://malignea.fr/fermeture-du-couloir-de-correspondance-entre-auber-et-opera-a-partir-du-15-avril/
+  format: HTML + schéma PNG
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 909c47a6637c6fb4da563792c7af64cb3395e53b9dfc10a7af1a840e001373dc
+  access: ok
+  access_state: ok
+  file: data/raw/docs/malignea_fermeture_couloir_auber_opera_2019/
+  layer: pedestrian
+  note: Extrémités du couloir (lignes 7 et 8), ascenseur rue Scribe débouchant dans le couloir, puits Mathurins, distance d'environ 50 m entre
+    les ascenseurs Scribe et Mathurins. Le schéma (schema.png) est un schéma de lignes sans géométrie.
+  expected_contribution: texte descriptif
+  files:
+  - display_name: page.html
+    sha256: 909c47a6637c6fb4da563792c7af64cb3395e53b9dfc10a7af1a840e001373dc
+  - display_name: schema.png
+    sha256: 94fc737eb67522074406b27e20768230ac2993faa96cc8f951d686a8f4102805
+- id: malignea_reouverture_couloir_auber_opera_2021
+  title: 'Blog officiel du RER A, « Réouverture du couloir Auber - Opéra : c''est pour bientôt ! », 31/03/2021, et commentaires'
+  url: https://malignea.fr/reouverture-du-couloir-auber-opera-cest-pour-bientot/
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: c0a49994cb1e53d67a7c3a2cb4ff8827f286898cefc1ece9b6e234453b6cf411
+  access: ok
+  access_state: ok
+  file: data/raw/docs/malignea_reouverture_couloir_auber_opera_2021/page.html
+  layer: pedestrian
+  note: 7 escaliers mécaniques et 4 trottoirs roulants de 75 m remplacés ; planning de fin de travaux (février 2022) ; échange de déc. 2021 sur
+    la traversée de la zone métro de Havre-Caumartin pour aller au RER E.
+  expected_contribution: texte descriptif (dimensions d'équipements)
+- id: malignea_ouverture_du_couloir_auber_opera_pourquo
+  title: 'Blog officiel du RER A, « Ouverture du couloir Auber-Opéra : pourquoi les annonces sonores disent-elles qu''il est encore fermé ? »,
+    09/04/2021'
+  url: https://malignea.fr/ouverture-du-couloir-auber-opera-pourquoi-les-annonces-sonores-disent-elles-quil-est-encore-ferme/
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 97a4747abd893d8606e9c78ad9b38da6e2bf31b076df28b954e3e6100ade9654
+  access: ok
+  access_state: ok
+  file: data/raw/docs/malignea_ouverture_du_couloir_auber_opera_pourquo/page.html
+  layer: pedestrian
+  note: 'Date effective de réouverture : jeudi 8 avril 2021.'
+  expected_contribution: date
+- id: malignea_gare_auber_entre_modernite_et_patrimoine
+  title: 'Blog officiel du RER A, « Auber : entre modernité et patrimoine artistique », 23/01/2025'
+  url: https://malignea.fr/gare-auber-entre-modernite-et-patrimoine-artistique/
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 2ed55a194cb9cca2053afcbe7f26aea4643d01f940b3fd04e576cbe333161a9a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/malignea_gare_auber_entre_modernite_et_patrimoine/page.html
+  layer: pedestrian
+  note: Texte général (plusieurs niveaux, salle des pas perdus, passage vers Saint-Lazare). Aucun fait géométrique nouveau.
+  expected_contribution: texte descriptif
+- id: pariszigzag_couloir_auber_opera
+  title: 'Paris Zigzag, « Street-art à Paris : 8 superbes fresques ... le long du nouveau couloir reliant Auber et Opéra », avril 2021'
+  url: https://www.pariszigzag.fr/sortir-paris/tendances-culture/street-art-a-paris-8-superbes-fresques-sont-a-decouvrir-le-long-du-nouveau-couloir-reliant-auber-et-opera/
+  format: HTML
+  license: droits réservés (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 827a85e36a2a34d8db94ab633feaed442afaa794e899f50ce0782e8a258e1cfe
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pariszigzag_couloir_auber_opera/page.html
+  layer: pedestrian
+  note: 'Confirme : réouverture le 8 avril 2021 après deux ans, couloir reliant les lignes 7 et 8 au RER A, 9 millions de pastilles, 8 œuvres
+    d''environ 15 m² chacune.'
+  expected_contribution: texte
+- id: lebonbon_street_art_auber_opera
+  title: Le Bonbon, « Une magnifique expo street art dans les couloirs Auber-Opéra du RER A », avril 2021
+  url: https://www.lebonbon.fr/paris/pop-culture/street-art-rer-auber-opera-reouverture/
+  format: HTML
+  license: droits réservés (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6e8620dcf91bdc5d9365602ad6512bf9ea2b64161bc8fa98e34e3e3b3ad68ec2
+  access: ok
+  access_state: ok
+  file: data/raw/docs/lebonbon_street_art_auber_opera/page.html
+  layer: pedestrian
+  note: Dates de fermeture (15/04/2019) et de réouverture. Rien sur la géométrie.
+  expected_contribution: texte
+- id: timeout_havre_caumartin_2029
+  title: 'Time Out Paris, « Métro parisien : la station Havre-Caumartin va fermer totalement jusqu''en 2029 », nov. 2026'
+  url: https://www.timeout.fr/paris/actualites/metro-parisien-la-station-havre-caumartin-va-fermer-totalement-jusquen-2029-112626
+  format: HTML
+  license: droits réservés (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0807b6b5a64a30c0596051e0cfb7d0993a257403f87842bcd7be93659a63d08f
+  access: ok
+  access_state: ok
+  file: data/raw/docs/timeout_havre_caumartin_2029/page.html
+  layer: pedestrian
+  note: Fermeture fin mars 2027 pour deux ans, correspondances RER A et E fermées en souterrain, 35 M€.
+  expected_contribution: texte
+- id: commons_cat_gare_auber
+  title: Wikimedia Commons, catégories « Gare d'Auber » et « Signs in Gare d'Auber »
+  url: https://commons.wikimedia.org/wiki/Category:Gare_d%27Auber
+  format: HTML (listes de fichiers)
+  license: fichiers sous licences libres variables (CC BY-SA en général), à vérifier fichier par fichier
+  republishable: oui pour la liste ; à vérifier par photo
+  date: '2026-12-13'
+  sha256: 3f962cdcac1a717c33e72bc92bf5abf2a146a5cf1dbd76129ee835674ff4238f
+  access: ok
+  access_state: ok
+  file: data/raw/docs/commons_cat_gare_auber/
+  layer: pedestrian
+  note: 'Environ 80 photos dont une vingtaine de couloirs (« Couloir Accès Station Opéra ... », « Couloir Accès Station Métro Havre Caumartin
+    ... », série « Couloir Gare Auber 2026-03-10 » 1 à 19) et des panneaux directionnels. Aucun plan. Les vignettes n''ont pas pu être téléchargées
+    (HTTP 429 trois fois : tâche « bloque »).'
+  expected_contribution: photos légendées (observation de la signalétique)
+  files:
+  - display_name: category.html
+    sha256: 3f962cdcac1a717c33e72bc92bf5abf2a146a5cf1dbd76129ee835674ff4238f
+  - display_name: signs.html
+    sha256: d47dfc58f6513ad6dfdc11772be3c0b9051a381a3373427372a3eff5820757ec
+- id: tf_eole_hsl_western_chamber
+  title: 'Zampieri, Bertrand, « EOLE - Construction in a complex environment: Haussmann-Saint-Lazare western chamber » (Taylor & Francis, chapitre
+    en accès ouvert)'
+  url: https://www.taylorfrancis.com/chapters/oa-edit/10.1201/9781003559047-313/eole-construction-complex-environment-haussmann-saint-lazare-western-chamber-zampieri-bertrand
+  format: HTML (résumé seulement)
+  license: accès ouvert, licence non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 261286e4d3119163bd43a6af4804315fc6f8e966a3a46c8f17e5e932b294f326
+  access: ok
+  access_state: ok
+  file: data/raw/docs/tf_eole_hsl_western_chamber/page.html
+  layer: rer
+  note: 'Résumé : chambre ouest d''Haussmann-Saint-Lazare (180 m, 2019-2021), ouvrage de raccordement du tunnelier. Ne traite pas des couloirs
+    voyageurs. PDF du chapitre non cherché plus avant.'
+  expected_contribution: texte (hors sujet pour les couloirs)
+- id: ratp_auber_renovation_direct
+  title: RATP, « En direct de la rénovation de la gare d'Auber »
+  url: https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/en-direct-de-la-renovation-de-la-gare-dauber
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'robots.txt autorise, mais le serveur répond 403 aux automates (2 essais le 2026-12-13). Non contourné. Une copie web.archive.org existe
+    (2024-10-15) : non lue, car D-010 ne vise que les sites disparus ; à décider par l''utilisateur.'
+- id: ratp_auber_couloir_opera_2021
+  title: RATP, « Réouverture de la correspondance entre Auber et Opéra le 8 avril 2021 » (FR/EN)
+  url: https://www.ratp.fr/en/discover/coulisses/network-modernisation/reopening-connection-corridor-between-auber-and-opera-8
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 403 aux automates (2 essais). Copie web.archive.org du 2021-07-29 non lue (même raison). Contenu connu par le blog RER A qui reprend le
+    texte.
+- id: ratp_etat_ascenseurs_rer_a_auber
+  title: RATP, « État des ascenseurs du RER A à la station Auber » (fiches par appareil)
+  url: https://www.ratp.fr/services/etat-equipement/rer/a/ITIV_IDFM_C01742_R_899235723/ART_IDFM_45873
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Même site (403 aux automates) : non téléchargé. Libellés de situation lus seulement dans les extraits du moteur de recherche (faits auber_c_039
+    à 041, non vérifiés). Pas de copie archivée.'
+- id: region_idf_renovation_auber
+  title: 'Région Île-de-France, fiches « RER A : rénovation / réaménagement de la gare d''Auber » (n° 134930, 162893, 198008)'
+  url: https://www.iledefrance.fr/tous-les-services/ma-region-pres-de-chez-moi/transport-et-mobilite/transports-en-commun/198008-rer-renovation-de-la-gare-dauber
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 403 aux automates sur les trois pages. Non contourné.
+- id: transilien_fermeture_couloir_auber_opera_2019
+  title: Transilien, avis « Fermeture du couloir de correspondance entre Auber et Opéra » (PDF)
+  url: http://documents.transilien.com/1593077610719.pdf
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'robots.txt de l''hôte en 403 : hôte considéré fermé.'
+- id: bonjour_ratp_gare_auber
+  title: Bonjour RATP, page de la gare d'Auber (plan de quartier)
+  url: https://www.bonjour-ratp.fr/gares/auber/
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'robots.txt en 403 : hôte fermé.'
+- id: idfm_accessibilite_en_gare_datagouv
+  title: IDFM, « Accessibilité en gare » (fiche data.gouv.fr 65e699687162b3a88b7ba548, Licence Mobilités)
+  url: https://www.data.gouv.fr/datasets/accessibilites-en-gare
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'La fiche data.gouv.fr n''est pas un miroir : ses ressources pointent vers l''API Opendatasoft de data.iledefrance-mobilites.fr (/api/explore/...),
+    interdite par robots.txt (D-005). Contenu selon la description : un niveau d''accessibilité par gare ou zone d''arrêt, pas de cheminements
+    ni de niveaux.'
+- id: region_equipements_accessibilite_datagouv
+  title: Région IDF, « Équipements d'accessibilité en gare » (fiche data.gouv.fr 66fa988e00b441ae85436d86, ODbL)
+  url: https://www.data.gouv.fr/datasets/equipements-daccessibilite-en-gare-1
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Ressources hébergées sur l''API de data.iledefrance.fr, interdite par robots.txt. D''après la description : équipements des gares SNCF
+    (pas la RATP).'
+- id: idfm_gtfs_pathways
+  title: IDFM, GTFS (horaires) via transport.data.gouv.fr
+  url: https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Le lien data.gouv.fr redirige vers eu.ftp.opendatasoft.com, dont robots.txt interdit tout (Disallow: /). Variantes : GTFS modifié Google
+    (URL avec clé d''API : refusé), GTFS ITO World (403), NeTEx via proxy.transport.data.gouv.fr (robots.txt en 500 : hôte fermé ; 225 Mo). Présence
+    de pathways.txt pour Auber non vérifiable.'
+- id: cpdp_rer_e_fonctionnalites_gares
+  title: CPDP prolongement RER E (2010), « Fonctionnalités des gares » (étude complémentaire)
+  url: https://cpdp.debatpublic.fr/cpdp-rer-e/DOCS/ETUDES_COMPLEMENTAIRES/FONCTIONNALITES_DES_GARES___ETU.PDF
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: Hôte injoignable (délai de connexion, statut en cache depuis le 2026-12-12, nouvel essai le 2026-12-13). Aucune copie web.archive.org.
+- id: cgedd_avis_004956
+  title: CGEDD, avis délibéré et rapport 004956-01 (Eole)
+  url: https://cgedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0004635/004956-01_avis-delibere_et_rapport.pdf
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: Hôte injoignable (délai de connexion). Aucune copie archivée.
+- id: lebonbon_plus_long_changement
+  title: Le Bonbon, « le plus long changement de métro de Paris »
+  url: https://www.lebonbon.fr/paris/societe/metro-plus-long-changement-paris/
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: HTTP 500 (2 essais). Copie web.archive.org de 2026-09 non lue.
+- id: gallica_auber
+  title: Gallica / BnF (revues techniques 1968-1973)
+  url: https://gallica.bnf.fr/
+  format: HTML/PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'robots.txt en 403 : hôte fermé (statut en cache depuis le 2026-12-12).'
+- id: commons_images_auber
+  title: Wikimedia Commons, vignettes des photos de couloirs et de panneaux d'Auber
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/
+  format: JPEG
+  license: CC BY-SA en général (par fichier)
+  republishable: à vérifier
+  date: '2026-12-13'
+  sha256: null
+  access: blocked
+  access_state: blocked
+  file: null
+  layer: pedestrian
+  note: 'HTTP 429 (trop de requêtes) sur 5 essais en 3 tentatives, avec l''agent générique du projet (la politique de Wikimedia demande un contact
+    dans l''agent, que le projet ne donne pas). Trois échecs : bloqué.'
+- id: travaux_1970_429_auber
+  title: Boutitié, Denis, Navarro, « Accès et intercommunications de la station Auber (phase 1) », Travaux n° 429, déc. 1970, p. 9
+  url: null
+  format: imprimé / archive
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Référence Structurae. Article le plus prometteur pour les couloirs (intercommunications). Aucune copie en ligne trouvée (archive.org,
+    HAL).
+- id: travaux_1972_453_auber
+  title: « Accès et intercommunications de la station Auber, phase V » (injection de gel de silice), Travaux n° 453, déc. 1972, p. 9
+  url: null
+  format: imprimé / archive
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Référence Structurae. Non en ligne.
+- id: travaux_1971_441_auber
+  title: « Présentation à la presse du tronçon Étoile - Charles-de-Gaulle - Auber et de la station Auber », Travaux n° 441, déc. 1971, p. 60
+  url: null
+  format: imprimé / archive
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Référence Structurae. Non en ligne.
+- id: afpc_1970_auber
+  title: « Paris - La station Auber du RER A », Bulletin annuel AFPC 1969-1970, p. 129-132
+  url: null
+  format: imprimé / archive
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Référence Structurae. Non en ligne.
+- id: ratp_livret_1996_auber
+  title: Kletsmen, Siano, « Les aménagements des gares centrales du RER A », livret « Auber », RATP Département des projets, juillet 1996
+  url: null
+  format: imprimé / archive
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Cité par Labrunye et Lescure comme inédit.
+- id: archives_ratp_6D53
+  title: Archives de la RATP, cote 6D53 (plan des flux 1966, profil en travers 1963 de la station Auber)
+  url: null
+  format: imprimé / archive
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Source des figures du HAL Gallichio. Consultation sur place seulement.
+- id: archives_wogenscky_168_IFA_232
+  title: Archives André Wogenscky, Centre d'archives d'architecture contemporaine (IFA), 168 IFA 232/2 (« Idées directrices », station Auber)
+  url: null
+  format: imprimé / archive
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Consultation sur place.
+- id: gallichio_memoire_2019
+  title: T. Gallichio, « La Gare d'Auber à Paris, un défi technique, une esthétique nouvelle, de 1961 à nos jours », mémoire de master, ENSA Paris-La
+    Villette, mars 2019
+  url: null
+  format: imprimé / archive
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Non trouvé en ligne (HAL, DUMAS).

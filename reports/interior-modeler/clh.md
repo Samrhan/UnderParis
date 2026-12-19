@@ -1,16 +1,16 @@
 # Modeleur d'intérieurs : pôle Châtelet-Les Halles (lot clh)
 
-Produit par `uv run python -m pipeline.export.pilot_interior` (rejouable ; aucune valeur d'altitude de quai n'est figée : elles sont relues dans `data/canonical/features.parquet`). À cette exécution : quais RER à 12.50 m (cite), soit 5.1 m sous le plancher de la salle d'échanges ; l'avis de l'Ae donne +12,50 NGF (5,1 m).
+Produit par `uv run python -m pipeline.export.pilot_interior` (rejouable ; aucune valeur d'altitude de quai n'est figée : elles sont relues dans `data/canonical/features.parquet`). À cette exécution : quais RER à 12.41 m (cite), soit 5.2 m sous le plancher de la salle d'échanges ; l'avis de l'Ae donne +12,50 NGF (5,1 m).
 
 ## 1. Ce qui est produit
 
 | Type | Objets | Longueur réelle (m) | dont supposés (objets) | dont supposés (m) |
 |---|---|---|---|---|
-| couloir | 43 | 412 | 2 | 128 |
-| escalier | 112 | 1281 | 4 | 68 |
-| escalier_mecanique | 93 | 992 | 0 | 0 |
+| couloir | 43 | 411 | 2 | 127 |
+| escalier | 112 | 1285 | 4 | 69 |
+| escalier_mecanique | 93 | 993 | 0 | 0 |
 | ascenseur | 11 | 125 | 0 | 0 |
-| ensemble des liaisons | 259 | 2810 | 6 | 196 |
+| ensemble des liaisons | 259 | 2814 | 6 | 197 |
 
 Part de supposé parmi les liaisons dessinées : 2.3% en nombre, 7.0% en longueur. Espaces (`hall`, Polygon Z au plancher) : 89, 41369 m², tous issus de polygones OSM (aucun espace supposé).
 
@@ -23,9 +23,9 @@ Graphe piéton : acces 14, jonction 540, palier 92, quai_metro 12, quai_rer 4, s
 | ascenseur | attesté par un objet OSM | 21 | 125 |
 | couloir | attesté par un objet OSM | 468 | 11451 |
 | couloir | déduit de la contiguïté de deux espaces OSM | 162 | 3489 |
-| couloir | supposé | 2 | 128 |
-| escalier | attesté par un objet OSM | 108 | 1213 |
-| escalier | supposé | 4 | 68 |
+| couloir | supposé | 2 | 127 |
+| escalier | attesté par un objet OSM | 108 | 1215 |
+| escalier | supposé | 4 | 69 |
 | escalier_mecanique | attesté par un objet OSM | 93 | 1194 |
 
 Part de supposé dans le graphe : 0.7% des arcs, 1.1% de la longueur ; passages déduits de la contiguïté : 18.9% des arcs. Un arc « couloir » attesté par OSM est, pour l'essentiel, un cheminement entre le centre d'un espace OSM et l'un de ses seuils (bout d'escalier, ascenseur) : l'espace est attesté, le trajet en ligne droite à l'intérieur est une abstraction (`feature_id` = l'espace).
@@ -47,7 +47,7 @@ Longueurs de cheminement (plus court chemin dans le graphe) :
 - salle d'échanges (centre) → quai M14 (osm:way:567437776) : 254 m
 - salle d'échanges (centre) → quai M4 (osm:way:330978940) : 195 m
 - salle d'échanges (centre) → quai M7 (osm:way:330993920) : 658 m
-- quais de Les Halles (ligne 4) → quais de Châtelet (ligne 7) : 785 m, à comparer à « environ 800 m » (clh_concertation2007_p1_5) et « plus de 700 mètres » (web_archive_polerer_le_lieu_33_web_10). Ce n'est pas un calage : aucune longueur n'a été ajustée sur ces valeurs.
+- quais de Les Halles (ligne 4) → quais de Châtelet (ligne 7) : 786 m, à comparer à « environ 800 m » (clh_concertation2007_p1_5) et « plus de 700 mètres » (web_archive_polerer_le_lieu_33_web_10). Ce n'est pas un calage : aucune longueur n'a été ajustée sur ces valeurs.
 - trottoirs roulants OSM vers Châtelet (osm:way:567389721, osm:way:567389722) : 167 m bout à bout, pour « 153 m » et « plus de 150 mètres » (web_wikipedia_fr_gare_clh_web_9 et _8).
 
 Aucune contrainte `temps_parcours` : les six documents ne publient aucun temps de correspondance vérifié (les « 7 min » de clh_8e95 p. 15 viennent d'une signalétique d'image de synthèse).
@@ -61,40 +61,40 @@ Aucune contrainte `temps_parcours` : les six documents ne publient aucun temps d
 | -2 (S2) | 27 | niveau_converti ; cote_document pour la salle d'échanges et l'accès Marguerite de Navarre | 0.8 (Forum), 1.5 (Châtelet) ; 0.5 en cote_document | clh_3e0e_p27_3 |
 | -3 (S3) | 21.5 | niveau_converti ; cote_document pour la salle d'échanges et l'accès Marguerite de Navarre | 0.8 (Forum), 1.5 (Châtelet) ; 0.5 en cote_document | clh_3e0e_p27_4 |
 | -4 (S4) | 17.6 | niveau_converti ; cote_document pour la salle d'échanges et l'accès Marguerite de Navarre | 0.8 (Forum), 1.5 (Châtelet) ; 0.5 en cote_document | clh_3e0e_p27_5 |
-| -5 | 12.50 (relu du modèle, chaque quai garde la sienne) | cite | 0.6 | quais du modèle ; +12,50 NGF selon igedd_ae_clh_2011_p4_2 |
+| -5 | 12.41 (relu du modèle, chaque quai garde la sienne) | cite | 0.6 | quais du modèle ; +12,50 NGF selon igedd_ae_clh_2011_p4_2 |
 | fractionnaire (-0,5 ; -0,75 ; -2,5 ; -3,5…) | interpolation linéaire entre les deux niveaux entiers | interpole | 1,0 à 1,5 | - |
 
 `elevation_document` n'est porté que par ce que la coupe montre : le plancher de la salle d'échanges (S4 = 17,6) et les paliers de l'accès Marguerite de Navarre (rayon de 30 m autour de ses entrées). Ailleurs, la même cote est étendue par le `level` OSM : `floor_level_converted`, sigma élargi. Le référentiel NGF n'est pas écrit sur la coupe : sigma 0,5 m et non 0,2 m.
 
-Altitudes par méthode (lignes de `z_pilot`) : cite 146, cote_document 90, heuristique 12, interpole 52, niveau_converti 328. Objets par méthode : cite 22, cote_document 63, heuristique 6, interpole 36, niveau_converti 221.
+Altitudes par méthode (lignes de `z_pilot`) : cite 146, cote_document 102, heuristique 12, interpole 52, niveau_converti 316. Objets par méthode : cite 22, cote_document 69, heuristique 6, interpole 36, niveau_converti 215.
 
 Planchers de plain-pied avec un quai de métro au sud de la zone du Forum : ils prennent l'altitude du quai du modèle (consigne : les quais donnent l'altitude des extrémités basses des liaisons), pas celle de la table.
 
 | Niveau OSM | Quais | Altitude du quai (m) | Table (m) | Écart (m) |
 |---|---|---|---|---|
-| -5 | osm:way:567437776 | 13.67 | 12.50 | +1.18 |
-| -5 | osm:way:567437777 | 13.67 | 12.50 | +1.18 |
-| -3.5 | osm:way:330978940 | 21.93 | 19.55 | +2.38 |
-| -3.5 | osm:way:330978941 | 21.93 | 19.55 | +2.38 |
-| -2 | osm:way:394652572 | 29.38 | 27.00 | +2.38 |
-| -2 | osm:way:591790618 | 29.38 | 27.00 | +2.38 |
+| -5 | osm:way:567437776 | 13.54 | 12.41 | +1.13 |
+| -5 | osm:way:567437777 | 13.54 | 12.41 | +1.13 |
+| -3.5 | osm:way:330978940 | 22.05 | 19.55 | +2.50 |
+| -3.5 | osm:way:330978941 | 22.06 | 19.55 | +2.51 |
+| -2 | osm:way:394652572 | 29.43 | 27.00 | +2.43 |
+| -2 | osm:way:591790618 | 29.43 | 27.00 | +2.43 |
 
 Quais de métro dans la zone du Forum : le plancher voisin garde la table documentée, le quai garde son altitude du modèle, l'écart est écrit dans `data/interim/constraints.parquet` (`same_floor_level`) pour l'ajustement :
 
-- osm:way:331602720 (M4, level -2) : quai à 24.48 m (sigma 5.1), plancher de même niveau à 27.0 m ; écart -2.5 m.
-- osm:way:331602721 (M4, level -2) : quai à 24.48 m (sigma 3.8), plancher de même niveau à 27.0 m ; écart -2.5 m.
+- osm:way:331602720 (M4, level -2) : quai à 24.48 m (sigma 2.3), plancher de même niveau à 27.0 m ; écart -2.5 m.
+- osm:way:331602721 (M4, level -2) : quai à 24.48 m (sigma 2.5), plancher de même niveau à 27.0 m ; écart -2.5 m.
 
 Conséquence visible : osm:way:508164293 passe à 3.0 m sous osm:way:331602721; osm:way:508164293 passe à 3.0 m sous osm:way:331602720; osm:way:508183386 passe à 3.0 m sous osm:way:331602720; osm:way:605684534 passe à 3.0 m sous osm:way:331602721; osm:way:605684534 passe à 3.0 m sous osm:way:331602720. La hauteur de ces espaces n'a pas été rabotée pour autant (le quai n'appartient pas à cette partie).
 
 ## 3. Volées et hauteurs
 
 - Escaliers mécaniques : 93 ; tracé OSM gardé tel quel 24, partie inclinée à 30° centrée sur un tracé trop long 47, tracé allongé autour de son milieu pour tenir 35° 22 ; angle final de 27.6° à 35.0° ; dénivelé de 3.90 à 13.78 m.
-- Escaliers fixes : 112 ; tracé OSM gardé tel quel 73, partie inclinée à 30° centrée sur un tracé trop long 0, tracé allongé autour de son milieu pour tenir 35° 39 ; angle final de 4.2° à 35.0° ; dénivelé de 0.43 à 13.79 m.
-- Marches : 3491 au total, hauteur de 14.4 à 16.6 cm ; `step_count` d'OSM repris pour 7 escaliers, nombre calculé pour les autres (dénivelé / 16 cm).
-- Les 61 tracés allongés viennent surtout des volées salle-quais : avec des quais relus à 12.50 m le dénivelé est de 5.1 m, trop pour la longueur des ways OSM ; à +12,50 NGF (5,1 m) la plupart tiennent sans retouche.
+- Escaliers fixes : 112 ; tracé OSM gardé tel quel 72, partie inclinée à 30° centrée sur un tracé trop long 0, tracé allongé autour de son milieu pour tenir 35° 40 ; angle final de 5.5° à 35.0° ; dénivelé de 0.55 à 13.79 m.
+- Marches : 3507 au total, hauteur de 13.9 à 16.7 cm ; `step_count` d'OSM repris pour 7 escaliers, nombre calculé pour les autres (dénivelé / 16 cm).
+- Les 62 tracés allongés viennent surtout des volées salle-quais : avec des quais relus à 12.41 m le dénivelé est de 5.2 m, trop pour la longueur des ways OSM ; à +12,50 NGF (5,1 m) la plupart tiennent sans retouche.
 - 5 volées de moins de 1,5 m de dénivelé (osm:way:1200675634, osm:way:562724406, osm:way:591562330, osm:way:591562335, osm:way:591569661) : elles relient un plancher calé sur un quai de métro et un plancher de la table ; leur faible hauteur trahit l'écart entre les deux, pas un ouvrage réel.
 - Hauteurs des espaces : S4 du Forum 3,1 m (faits, voir 4) ; S3 et niveaux profonds du Forum : gabarit `pieton_grand_pole_hauteur_sous_plafond` borné par le plancher du dessus moins une dalle de 0,4 m ; ailleurs gabarit `pieton_salle_billets_hauteur_sous_plafond` ; toujours bornées par le relief moins 1 m et par le plancher de tout espace de cette partie situé au-dessus.
-- Espaces dont la borne tombait sous 2,5 m (hauteur ramenée à 2,5 m, à revoir) : osm:way:330978940 (1.92 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par plancher de osm:way:579232951); osm:way:330978941 (1.92 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par plancher de osm:way:579232951); osm:way:568968546 (2.24 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par relief moins 1 m de couverture); osm:way:591790619 (2.42 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par plancher de osm:way:569330359); osm:way:593124394 (2.42 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par plancher de osm:way:569330359).
+- Espaces dont la borne tombait sous 2,5 m (hauteur ramenée à 2,5 m, à revoir) : osm:way:330978940 (1.8 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par plancher de osm:way:579232951); osm:way:330978941 (1.79 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par plancher de osm:way:579232951); osm:way:568968546 (2.24 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par relief moins 1 m de couverture); osm:way:591790619 (2.37 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par plancher de osm:way:569330359); osm:way:593124394 (2.37 m, gabarit pieton_salle_billets_hauteur_sous_plafond, borné par plancher de osm:way:569330359).
 - Largeurs : `width` d'OSM s'il est dans la plage du type, sinon gabarit (couloir 3,0 m ; escalier 2,75 m ; escalier mécanique 1,0 m, valeur d'usage hors table ; ascenseur : gaine de 2,0 m). Aucune largeur n'est mesurée.
 
 ## 4. Désaccords tranchés (section 5 : garder les deux, médiane, sigma élargi à l'écart)
@@ -104,22 +104,23 @@ Conséquence visible : osm:way:508164293 passe à 3.0 m sous osm:way:331602721; 
 - S3 : 21,5 (coupe) et 21,40 NGF (clh_patrimoine_2004_souterrain_p13_14) ; S2 : 27,0 et 27,20 NGF (p13_15). Écarts de 0,1 et 0,2 m, sous le sigma de 0,5 m : valeurs de la coupe gardées (consigne du pilote), les deux en contraintes.
 - Surface : 35,5 (coupe), +35 NGF (igedd_ae_clh_2011_p4_1), relief IGN 35,1 à 36,1 aux accès. Les bouts hauts des liaisons prennent le relief au point (comme les accès déjà dans le modèle).
 - Plancher de la salle : 17,6 (coupe) ; « à 17,5 m de profondeur » (deux sources) donne 17,5 à 18,0 selon le zéro : cohérent, 17,6 gardé.
-- Quais RER : +12,50 NGF (Ae), 22,5 m sous le sol (deux sources) ; le modèle donne 12.50 m à cette exécution. Cette partie suit le modèle ; la contrainte est écrite pour l'ajustement.
+- Quais RER : +12,50 NGF (Ae), 22,5 m sous le sol (deux sources) ; le modèle donne 12.41 m à cette exécution. Cette partie suit le modèle ; la contrainte est écrite pour l'ajustement.
 - Appareils de l'accès Marguerite de Navarre (désaccord V3 : 4 escaliers mécaniques au total ou 4 par volée) : OSM en dessine 4 sur la volée S4-S3 et 4 sur la volée S3-surface, avec 2 ascenseurs, comme le plan de 2011 et le site du projet ; c'est ce qui est modélisé.
 - Prolongements Berger et Rambuteau S3-S4 (désaccord V4) : OSM donne 2 escaliers mécaniques et 1 escalier fixe à chaque accès, comme clh_3e0e et clh_276c.
 - Numéro de la Porte Berger (5 selon la signalétique de projet, 2 dans OSM) : non tranché ; les accès gardent leurs identifiants OSM.
-- Faits du pôle écartés : clh_276c_p1_13, clh_38cb_p23_5, clh_3e0e_p27_6, clh_3e0e_p27_7, clh_3e0e_p27_8, clh_8e95_p15_5, clh_8e95_p15_6, clh_8e95_p15_7, clh_8e95_p15_8, clh_concertation2007_p1_18, clh_concertation2007_p2_2 (désaccord du Vérificateur ou signalétique fictive) ; 56 autres faits en désaccord, hors pôle, ne sont pas utilisés non plus.
+- Faits du pôle écartés : clh_276c_p1_13, clh_38cb_p23_5, clh_3e0e_p27_6, clh_3e0e_p27_7, clh_3e0e_p27_8, clh_8e95_p15_5, clh_8e95_p15_6, clh_8e95_p15_7, clh_8e95_p15_8, clh_concertation2007_p1_18, clh_concertation2007_p2_2 (désaccord du Vérificateur ou signalétique fictive) ; 79 autres faits en désaccord, hors pôle, ne sont pas utilisés non plus.
 
 ## 5. Ce qui est supposé
 
 - Quais M11 (osm:way:566440014, osm:way:566440015) : hors de l'extraction OSM fine du pôle. Liaison connue par clh_3e0e_p9_5, clh_concertation2007_p1_20 ; tracé supposé depuis osm:way:558799202 (level -1), rectiligne sous l'espace public (par les axes de rues : 97 m pour 46 m en ligne droite) ; 3 objets, 66 m ; `assumed` vrai, méthode heuristique, sigma 2 m au moins. Le tracé peut passer sous du bâti : non vérifié.
-- Quais M7 (osm:way:330993920, osm:way:330993922) : hors de l'extraction OSM fine du pôle. Liaison connue par clh_3e0e_p9_5, clh_concertation2007_p1_20 ; tracé supposé depuis osm:way:558799202 (level -1), rectiligne sous l'espace public (par les axes de rues : 216 m pour 106 m en ligne droite) ; 3 objets, 130 m ; `assumed` vrai, méthode heuristique, sigma 2 m au moins. Le tracé peut passer sous du bâti : non vérifié.
+- Quais M7 (osm:way:330993920, osm:way:330993922) : hors de l'extraction OSM fine du pôle. Liaison connue par clh_3e0e_p9_5, clh_concertation2007_p1_20 ; tracé supposé depuis osm:way:558799202 (level -1), rectiligne sous l'espace public (par les axes de rues : 216 m pour 106 m en ligne droite) ; 3 objets, 131 m ; `assumed` vrai, méthode heuristique, sigma 2 m au moins. Le tracé peut passer sous du bâti : non vérifié.
 - Sens de montée de quelques escaliers sans `inclined` et sans rattachement net : 3 cas (512295058, 630886110, 630886112) ; `inclined` contredit par les rattachements : 1.
 - Niveaux déduits pour 3 escaliers sans `level` (trémie englobante ou espaces aux deux bouts) ; 56 volées tracées sur le grand axe d'un polygone d'escalier OSM sans way `steps`.
 
 ## 6. Contrôles internes à cette partie
 
-- niveaux_qui_se_recouvrent : 1 ((-3.5, -3.0, 21.93, 21.5))
+- marche_hors_14_18_cm : 1 (('osm:way:591562330', 0.139))
+- niveaux_qui_se_recouvrent : 1 ((-3.5, -3.0, 22.06, 21.5))
 - Les contrôles du projet se lancent ensuite : `uv run python -m pipeline.export.canonical`, `uv run python -m pipeline.checks`, `uv run pytest tests/acceptance/test_v0.py -k "c1 or c2 or c6" -q`.
 
 ## 7. Ce qui manque, doutes, choix d'ambiguïté

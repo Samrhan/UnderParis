@@ -197,8 +197,11 @@ export class SchemaTracks {
       const p: string[] = [];
       for (let k = 0; k < a.length; k += 3) p.push(screen(a[k], a[k + 1]).map(x => x.toFixed(1)).join(','));
       const el = o.g === 'P' ? svg('polygon', {points: p.join(' ')}) : svg('polyline', {points: p.join(' '), class: 'quai-ligne'});
+      if (o.sup) el.classList.add('suppose');
       const t = svg('title');
-      t.textContent = `Platform${o.rv ? ' voie ' + o.rv : ''}${o.li ? ' · ' + o.li : ''}`;
+      t.textContent = o.sup
+        ? `Assumed platform${o.li ? ' · ' + o.li : ''} — typical platform, assumed position and layout`
+        : `Platform${o.rv ? ' voie ' + o.rv : ''}${o.li ? ' · ' + o.li : ''}`;
       el.append(t);
       gPlatforms.append(el);
     }
@@ -558,6 +561,7 @@ function legendSchema(): HTMLElement {
   line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3" stroke-dasharray="0.1 5" stroke-linecap="round"/>', 'heuristic');
   line('<path d="M2 7H28" stroke="#e6ebf1" stroke-width="3" opacity="0.4"/>', 'assumed track (pale)');
   line('<rect x="2" y="3" width="26" height="8" fill="#2a3442" stroke="#4a5a70"/>', 'platform');
+  line('<rect x="2" y="3" width="26" height="8" fill="#2a3442" stroke="#4a5a70" stroke-dasharray="3 2" opacity="0.55"/>', 'assumed platform (typical platform)');
   return of;
 }
 

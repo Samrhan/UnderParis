@@ -1,0 +1,66 @@
+# Propositions pour le Modeleur : pôle arts_et_metiers (Arts et Métiers, lignes 3, 11). Documentaliste, 2026-12-14.
+# Faits : data/interim/documentalist/boulevards_equipements_faits.jsonl (bvd_eq_033 à bvd_eq_041) et faits plus anciens
+# cités par leur identifiant (gc42_b_009, cp_m10m14_004, cp_m10m14_f014, f052, f053, f074, campagne_m10_m11_011, m3_016,
+# m3_052, m3_053, m3_054, m3_098, m3_107, m3_123). Aucune valeur mesurée sur un dessin.
+#
+# Ordre vertical écrit (de haut en bas) : B1 mezzanine ; quais L3 (B2) ; L11 (B3) (bvd_eq_036, tableau sans référence).
+#   À l'ouest de la station : quais L3, puis le raccordement de service, puis la ligne 11 (bvd_eq_033, bvd_eq_034,
+#   bvd_eq_035, m3_052, m3_107). Phrase exacte : « passe au-dessus du coude de cette ligne à l'ouest de la station »
+#   (Wikipédia fr). M3 > raccordement > M11 est une composition de deux relations écrites, pas une phrase unique.
+# Écarts chiffrés écrits : AUCUNE cote L3 et L11 sur une même figure. Rail L3 27,40 (profil L3 du Génie civil 1902-1903,
+#   gc42_b_009) et rail L11 22,50 sous terrain 33,81-33,82 (profil RGCF 1935, cp_m10m14_004, f052, f053) : figures et
+#   repères différents, on ne les soustrait pas. Le profil RGCF ne dessine pas la ligne 3 à cet endroit (bvd_eq_040).
+#   Seul indice qualitatif : voûte L3 bâtie à ciel ouvert « en raison de leur peu de profondeur » (bvd_eq_038) ; raccordement
+#   « pénètre profondément » dans les Sables de Beauchamp (bvd_eq_041). Le conflit garde type / cotes écrites reste ouvert.
+# Escalier mécanique L11 : 4,40 m d'élévation (cp_m10m14_f074, tableau RGCF 1935), sans cellule en 1935, équipé en 1963
+#   (bvd_eq_037 ; même appareil supposé).
+
+propositions:
+
+- id: aem_escalier_mecanique_l11
+  link_kind: link
+  station: arts_et_metiers
+  display_name: escalier mécanique de la ligne 11 (1935)
+  written:
+    - "élévation 4,40 m (cp_m10m14_f074)"
+    - "équipé de cellules en 1963 (bvd_eq_037)"
+  assumed: "départ et arrivée (quai L11 vers couloir ou salle) ; s'il relie L11 au niveau de L3 ou à la mezzanine"
+  osm: "poles.json : 3 escaliers et 2 couloirs souterrains, composante isolée (rue Beaubourg, rue de Turbigo, level -1). Rapprocher avant ajout."
+  action: annoter_si_rapproche
+  disagreements: []
+
+- id: aem_liaison_m3_m11
+  link_kind: link
+  station: arts_et_metiers
+  display_name: correspondance quais L3 - quais L11
+  written:
+    - "L11 sous L3 (bvd_eq_036 ; m3_052, m3_107 ; bvd_eq_033 à bvd_eq_035 pour le raccordement intercalé à l'ouest)"
+    - "escalier mécanique L11 de 4,40 m (cp_m10m14_f074)"
+  assumed: "dénivelé total (aucune cote écrite commune) ; longueur ; tracé"
+  osm: "poles.json : liaison supposée M3_M11 de 33 m et 10,2 m de dénivelé (valeur du modèle, non écrite)."
+  action: garder_supposee
+  disagreements:
+    - "Garde type du modèle contre cotes écrites sur deux figures de repères différents (27,40 et 22,50) : non comparables, conflit non tranché."
+
+- id: aem_mezzanine
+  link_kind: hall
+  station: arts_et_metiers
+  display_name: mezzanine (B1) vers les sorties
+  written:
+    - "niveau B1 au-dessus des quais L3 (bvd_eq_036)"
+    - "accès supplémentaire prévu en 1935 pour la ligne 11 (campagne_m10_m11_011) ; 5 accès dont une sortie seule depuis les quais L11, rue des Vertus (m3_053)"
+  assumed: "dimensions ; position"
+  osm: "Aucune salle OSM ; couloirs level -1 rue Beaubourg / rue de Turbigo."
+  action: ajouter_supposee
+  disagreements: []
+
+- id: aem_garage_m3
+  link_kind: hall
+  station: arts_et_metiers
+  display_name: voie de garage de la ligne 3 vers Temple (à ne pas confondre avec un couloir)
+  written:
+    - "galerie à voie unique de 75 m, à environ 23 m de la station côté Temple (bvd_eq_039)"
+  assumed: "existence actuelle"
+  osm: "Sans objet pour le piéton."
+  action: aucune
+  disagreements: []

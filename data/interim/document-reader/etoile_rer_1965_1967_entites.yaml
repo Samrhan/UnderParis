@@ -1,0 +1,113 @@
+# Entités du lot etoile_rer_1965_1967 (lecteur de documents, 2026-12-13).
+# Sources : notices RATP « Les travaux du Réseau Express Régional (branche ouest) », supplément mai-juin 1965, et
+# notice IT 112-66, 2e édition, janvier 1967 (portail ratp.histolab.fr, droits réservés, republiable: non).
+# ENTITES.yaml ne couvre que le pôle Châtelet-Les Halles : `entites` est vide dans le .jsonl, `entites_proposees`
+# porte les identifiants ci-dessous, `station_id` suit la convention des lots documentaliste. ENTITES.yaml n'est pas
+# modifié. Les identifiants déjà employés par d'autres lots sont repris tels quels (champ `deja_employe_par`).
+sources:
+- histolab_ratp_per001_196505_supplement
+- histolab_ratp_per001_196701_supplement1
+station_ids_used: [charles_de_gaulle_etoile, la_defense, auber, saint_augustin, nation, nanterre_station_m,
+  hors_station_avenue_de_neuilly, hors_station_seine_neuilly, hors_station_friedland, hors_station_haussmann,
+  hors_station_courteline, hors_station_nanterre, hors_station_la_defense_ouest]
+entities_reused:
+- {id: etoile_pole, already_used_by: etoile_cotes_faits / etoile_interieur_faits}
+- {id: etoile_gare_rer_a, already_used_by: etoile_cotes_faits, added_alias: ["station \"ETOILE\" (Doc. 133)", "STATION « PLACE DE L'ETOILE » (ligne régionale Est-Ouest)"]}
+- {id: etoile_quais_m1, already_used_by: etoile_cotes_faits, added_alias: ["ligne n°1 station \"ETOILE\""]}
+- {id: etoile_quais_m6, already_used_by: etoile_cotes_faits, added_alias: ["ligne n°6 station \"ETOILE\""]}
+- {id: etoile_tunnel_m2_traversee, already_used_by: etoile_cotes_faits, added_alias: ["ligne n°2 (Doc. 133)", "tunnel de la ligne n° 2"]}
+- {id: m1_tunnel_avenue_de_neuilly, already_used_by: etoile_cotes_faits, added_alias: ["Ligne N°1 (coupe sous l'avenue de Neuilly)"]}
+- {id: auber_quais_rer_a, already_used_by: apport_gares_poles, added_alias: ["STATION AUBER", "station « Auber »"]}
+- {id: auber_salle_echanges, already_used_by: apport_gares_poles, added_alias: ["Salle des Echanges (Doc. 260)"]}
+- {id: auber_mezzanines, already_used_by: histolab_rer_a_coupes, added_alias: ["Mezzanines (Doc. 260)"]}
+proposed_entities:
+- id: etoile_passage_voitures_projete
+  display_name: Étoile, passage souterrain pour voitures projeté (est des stations M1-M6)
+  type: tunnel
+  alias: ["passage souterrain pour voitures (Doc. 258)", "ouvrage en tiretés coté [50 83] (Doc. 133)"]
+  station: charles_de_gaulle_etoile
+  note: rapprochement Doc. 133 / Doc. 258 par position (observation), pas par légende commune
+- id: ladefense_gare_rer_a
+  display_name: La Défense, gare RER (station à quatre voies sous le parvis)
+  type: zone
+  alias: ["STATION « LA DÉFENSE »", "station La Défense"]
+  station: la_defense
+- id: auber_m3_tunnel_rue_auber
+  display_name: Tunnel de la ligne 3 sous la rue Auber, au-dessus de la station RER
+  type: tunnel
+  alias: ["ligne n° 3 (Doc. 138)", "LIGNE N°3 (Doc. 260)"]
+  station: auber
+  line: M3
+- id: auber_garage_est
+  display_name: Souterrain de garage à l'est d'Auber (place de l'Opéra - rue du Quatre-Septembre)
+  type: tunnel
+  alias: [souterrain de garage]
+  station: auber
+- id: saint_augustin_quais_m9
+  display_name: Saint-Augustin, station de la ligne 9
+  type: platform
+  alias: ["ligne n° 9 station \"St AUGUSTIN\""]
+  station: saint_augustin
+  line: M9
+- id: nation_quais_rer_a
+  display_name: Nation, station RER
+  type: platform
+  alias: ["STATION « NATION »"]
+  station: nation
+- id: nation_quais_m2
+  display_name: Nation, station de la ligne 2 (au-dessus du RER)
+  type: platform
+  alias: ["Ligne n°2 (Doc. 266)"]
+  station: nation
+  line: M2
+  note: raccordements de service lignes 1-2 et 2-9 déjà proposés par histolab_rer_a_coupes (nation_raccordement_1_2, nation_raccordement_2_9)
+- id: nation_garage_ouest
+  display_name: Souterrains de garage à une voie à l'ouest de Nation (Faubourg-Saint-Antoine)
+  type: tunnel
+  alias: ["SOUTERRAIN DE GARAGE (Doc. 268)", "deux souterrains courants à une voie de 6,10 m qui forment cul-de-sac"]
+  station: nation
+- id: nanterre_station_m
+  display_name: Station « M » de la section Nanterre - La Défense (deux niveaux superposés)
+  type: zone
+  alias: ["STATION \"M\""]
+  note: nom actuel non écrit dans la notice ; non identifié ici
+- id: rer_a_tronc_central
+  display_name: RER A, tunnel du centre de Paris (implantation profonde)
+  type: tunnel
+  alias: []
+- id: rer_a_tunnel_avenue_de_neuilly
+  display_name: RER A, tunnel sous la ligne 1, avenue de Neuilly
+  type: tunnel
+  alias: ["R.E.R. (Doc. 256)"]
+- id: rer_a_traversee_seine
+  display_name: RER A, traversée sous-fluviale du grand bras de la Seine (caissons foncés)
+  type: tunnel
+  alias: [traversée sous-fluviale]
+- id: rer_a_tunnel_friedland
+  display_name: RER A, tunnel sous l'avenue de Friedland
+  type: tunnel
+  alias: []
+- id: rer_a_tunnel_parking_haussmann
+  display_name: RER A, tunnel-boîte sous le parking Haussmann
+  type: tunnel
+  alias: [PARKING-HAUSSMANN]
+- id: rer_a_tunnel_saint_augustin
+  display_name: RER A, tunnel sous la station Saint-Augustin
+  type: tunnel
+  alias: []
+- id: rer_a_tunnel_courteline
+  display_name: RER A, tunnel sous l'avenue Courteline
+  type: tunnel
+  alias: []
+- id: rer_a_tunnel_nanterre
+  display_name: RER A, souterrain à ciel ouvert de la section Nanterre - La Défense (emplacements non écrits)
+  type: tunnel
+  alias: []
+- id: rer_a_tunnel_sous_sncf_versailles
+  display_name: RER A, souterrains sous la ligne SNCF Paris-Versailles RD (voies I, II et garage)
+  type: tunnel
+  alias: []
+- id: sncf_paris_versailles_rd
+  display_name: Ligne SNCF Paris - Versailles rive droite (au droit du RER, ouest de La Défense)
+  type: track
+  alias: ["S.N.C.F. PARIS VERSAILLES R.D."]

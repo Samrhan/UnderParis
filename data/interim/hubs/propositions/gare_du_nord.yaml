@@ -1,0 +1,175 @@
+# Propositions pour le Modeleur : pôle gare_du_nord (Gare du Nord - Magenta - La Chapelle). Documentaliste, 2026-12-13.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/gare_du_nord_equipements_faits.jsonl (gdn_eq_001 à gdn_eq_075) et faits plus anciens
+# cités par leur identifiant. Aucune valeur mesurée sur un dessin. Cotes de 1976 : repère non écrit, jamais converties ;
+# seules leurs différences (même texte) sont données.
+#
+# Correspondance des niveaux (lecture du Documentaliste, à confirmer par le Modeleur) :
+#   S03 = quais RER B et D = level OSM -3 (gdn_eq_042, gdn_eq_045) ; S02 = mezzanine RER, dite aussi salle d'échanges RER
+#   = level OSM -2 (gdn_eq_044) ; S01 = level OSM -1 ; N00 = quais de surface = level 0 ; N01 = gare routière, Transmanche
+#   = level 1 (gdn_eq_043). Les trois sous-sols S01, S02, S03 sont écrits (gdn_eq_045). Les métros 2, 4 et 5 sont dits
+#   « aux niveaux -1 et -2 » (gdn_eq_041) ; le quai M5 est au level OSM -3 dans OpenStreetMap.
+#
+# Échelle des cotes de l'avant-projet de 1976 (bulletin RATP, même texte ; différences seules utilisables) :
+#   rail 39,46 ; quais 40,46 (hl_096) ; mezzanine et salle des échanges 45,46 (hl_097, gdn_eq_013) ; salle des billets 49,10
+#   (gdn_eq_012) ; dalle 51,50 (gdn_eq_011) ; quais de surface banlieue 51,51 (gdn_eq_014).
+#   Écarts : quais -> mezzanine 5,00 m ; mezzanine -> salle des billets 3,64 m ; salle des billets -> quais de surface 2,41 m ;
+#   mezzanine -> quais de surface 6,05 m ; quais -> dalle 11,04 m (le bulletin de 1982 dit les quais « à 13 m de
+#   profondeur », gdn_eq_029, objet non précisé).
+
+propositions:
+
+- id: gdn_mezzanine_rer
+  link_kind: hall
+  station: paris_gare_du_nord
+  display_name: mezzanine RER (salle d'échanges RER, S02)
+  written:
+    - "niveau S02, dit « niveau -2 » (gdn_eq_044, gdn_eq_045) ; cote (45,46) en 1976 (hl_097)"
+    - "longueur environ 320 m (gdn_eq_001, projet 1976 ; gare de 320 m en 1982, gdn_eq_031)"
+    - "largeur variable de l'ordre de 50 m (gdn_eq_002)"
+    - "hauteur 4,10 m sous dalle, 3,80 m sous poutre (gdn_eq_003, gdn_eq_004 ; projet 1976)"
+    - "5,00 m au-dessus des quais (différence hl_096 / hl_097)"
+    - "commerces : environ 3 000 m² (gdn_eq_051)"
+    - "accès : 181 rue du Faubourg-Saint-Denis par ascenseurs (gdn_eq_067, gdn_eq_046) ; souterrain Maubeuge à l'ouest (gdn_eq_047, gdn_eq_020) ; hall Demarquay de Magenta (apport_divers_022)"
+  assumed: "forme exacte (rectangle des quais ?), position des trémies d'escaliers"
+  disagreements:
+    - "surface commerciale : 3 000 m² (gdn_eq_051), 3 500 m² (Wikipédia, commerces 2002), 4 000 m² de galerie marchande (andd_gdn_007) ; objets voisins, pas identiques"
+  osm: "Décrite : salles et aires de level -2 de paris_gare_du_nord (Hall 4, Hall 5, Pôle Saint-Denis, nombreuses boutiques). NE PAS DOUBLER : annoter seulement (hauteur sous dalle, dimensions écrites)."
+  action: annoter
+
+- id: gdn_salles_acces_sud
+  link_kind: hall
+  station: paris_gare_du_nord
+  display_name: accès sud - salle des échanges (bas) et salle des billets (haut), superposées
+  written:
+    - "deux salles superposées de 70 m x 24 m (gdn_eq_022, gdn_eq_023 en 1981 ; gdn_eq_032 en 1982)"
+    - "au-dessus de l'extrémité nord des tunnels du RER, donc au sud de la gare souterraine (gdn_eq_022, note)"
+    - "salle des échanges à (45,46), de plain-pied avec la mezzanine, sous contrôle (gdn_eq_013)"
+    - "salle des billets à (49,10), hors contrôle, 3,64 m plus haut (gdn_eq_012)"
+    - "vers les lignes 4 et 5 et les voies de surface par couloirs et gaines mécanisés (gdn_eq_024)"
+    - "salle des billets -> mezzanine : deux escaliers fixes à la descente, remontée mécanisée (gdn_eq_015) ; quais de surface (51,51) -> salle des billets : un escalier fixe (gdn_eq_014)"
+  assumed: "orientation (dans l'axe de la gare ?), emprise exacte, nombre d'escaliers mécaniques de remontée"
+  osm: "Probablement décrites par des salles sans nom de levels -1 et -2 (stations gare_du_nord et paris_gare_du_nord) et par « Gare du Nord (Métro ligne 4) » (level -2). À vérifier avant tout ajout ; si une salle OSM de cette taille existe à cet endroit, annoter seulement (nom, dimensions écrites)."
+  action: annoter_ou_ajouter_apres_verification
+
+- id: gdn_trottoirs_mezzanine
+  link_kind: link
+  station: paris_gare_du_nord
+  display_name: deux batteries de deux trottoirs mécaniques le long de la paroi est de la mezzanine
+  written:
+    - "74 m puis 80 m, successives, pour répartir les voyageurs des accès sud vers les escaliers des quais (gdn_eq_005, gdn_eq_006)"
+  assumed: "existence actuelle ; position exacte le long de la paroi est"
+  state: projete (avant-projet 1976 ; aucune source de 1981-2020 ne les mentionne)
+  osm: "Aucun trottoir roulant (highway=footway + conveying) au level -2 dans l'extrait OSM du pôle. Peut-être jamais posés ou déposés."
+  action: ne_pas_tracer (annotation et rapport seulement)
+
+- id: gdn_escaliers_mezzanine_quais
+  link_kind: link
+  station: paris_gare_du_nord
+  display_name: escaliers entre la mezzanine (S02) et les quais RER (S03)
+  written:
+    - "12 escaliers mécaniques et 7 escaliers fixes vers chacun des deux quais (gdn_eq_007, gdn_eq_008 ; projet 1976)"
+    - "dénivelée 5,00 m (hl_096, hl_097)"
+    - "liaisons S2-S3 remises à niveau en 2015 ; accès « vers le Nord » sous-utilisés (gdn_eq_065)"
+  disagreements:
+    - "FNAUT : pas d'accès au nord des quais, accès sud saturés (gdn_eq_063) ; maître d'ouvrage : accès nord existants mais sous-utilisés (gdn_eq_065)"
+  osm: "28 escaliers mécaniques -3 ; -2 dans l'extrait du pôle (dont ceux du M5, aussi au level -3). Ordre de grandeur compatible avec 2 x 12. Rien à ajouter ; la dénivelée écrite peut contrôler l'écart -3 / -2 de l'échelle du pôle."
+  action: controle (dénivelée écrite)
+
+- id: gdn_escaliers_mezzanine_surface
+  link_kind: link
+  station: paris_gare_du_nord
+  display_name: liaisons verticales entre les niveaux S02, S01, N00, N01 (état 2019)
+  written:
+    - "décompte « Avant » (StatioNord, 2019) : N00-S01 7 EM et 3 EF (gdn_eq_054, gdn_eq_055) ; N00-S02 9 EM et 12 EF (gdn_eq_057, gdn_eq_058) ; S01-S02 2 EM et 3 EF (gdn_eq_059, gdn_eq_060) ; S02-N01 3 EM et 3 EF (gdn_eq_056) ; N00-N01 1 EM et 1 EF (gdn_eq_061) ; S01-N01 aucun ; total 22 EM, 22 EF (gdn_eq_062)"
+    - "projet 1976 : mezzanine -> quais de surface 10 EM et 9 EF (gdn_eq_009, gdn_eq_010), dénivelée 6,05 m"
+    - "escalier fixe de 4 m de large entre N0 et S01 (gdn_eq_048)"
+    - "3 ascenseurs depuis le passage couvert (rue du Faubourg-Saint-Denis) vers la salle d'échange RER, Magenta et le hall Transilien (gdn_eq_046)"
+  disagreements:
+    - "N00-S02 : 10 EM et 9 EF (1976) contre 9 EM et 12 EF (2019) ; évolution probable entre 1981 et 2019, pas une contradiction"
+    - "desserte de N01 : 4 EM, 4 EF, 4 ascenseurs selon une affirmation non confirmée (gdn_eq_064) contre 1 EM N00-N01 dans le tableau"
+  osm: "Extrait du pôle (tous exploitants) : -2 ; 0 : 13 escaliers mécaniques ; -1 ; 0 : 10 ; -2 ; -1 : 11 ; 0 ; 1 : 2. Écarts avec le tableau de 2019, causes possibles : ways découpés, escaliers RATP hors du décompte de StatioNord. Rien à ajouter ; annotation."
+  action: annoter
+  projects_non_built: "projet Gare du Nord 2024 abandonné en septembre 2021 : 39 EM après projet, escaliers express S02-N01 (gdn_eq_069), 4 EM S02-N00 (gdn_eq_070). Mass Transit, en études en 2020 : 4 EM et 1 EF mezzanine-Transilien (gdn_eq_052). Réalisation non vérifiée : ne rien tracer."
+
+- id: gare_du_nord_la_chapelle
+  link_kind: liaison (mise à jour de l'entrée existante de correspondances_documentees.yaml)
+  from: {station: paris_gare_du_nord, extremity: "extrémité nord-est de la mezzanine (hl_098)"}
+  to: {station: la_chapelle, extremity: "salle des billets au niveau du sol, sous la station (gdn_eq_027)"}
+  written_new:
+    - "tunnel de 170 m, ouvert en 1981 (gdn_eq_033, bulletin 1982), confirme hl_098"
+    - "partie principale en souterrain : 120 m de long, 6,25 m d'ouverture (gdn_eq_025, gdn_eq_026)"
+    - "débouché à La Chapelle par une batterie d'escaliers mécaniques et un escalier fixe (gdn_eq_027) ; escaliers mécaniques « existant déjà dans le couloir de liaison » en 1981 (gdn_eq_035)"
+    - "couloir « pouvant être ultérieurement mécanisé » (gdn_eq_028) : pas de trottoir roulant en 1981"
+    - "8 portes de contrôle dans le couloir en 2019 (gdn_eq_066) ; contrôle prévu dans la station La Chapelle en 1976"
+    - "La Chapelle : 2 escaliers mécaniques salle des billets -> quais depuis 1981 (gdn_eq_034)"
+  disagreements:
+    - "longueur : 170 m (1976, 1982) contre 140 m (2020, m2_109) ; 120 m pour la seule partie souterraine (1981). La médiane 155 m de la table reste défendable ; ajouter la valeur 120 m en note"
+    - "largeur : 3,50 m de passage (1976) ; 6,25 m d'ouverture de génie civil (1981) ; 6 m (2020). Objets différents (passage contre ouvrage)"
+    - "date : ouvert en 1981 (gdn_eq_033) contre « depuis 1993 » (m2_055) et « depuis les années 1990 » (Wikipédia)"
+  written_height_differences_m: "7 m à la ligne de contrôle et 3,5 m non mécanisés côté station (m2_112, m2_113, étude 2020) ; aucune dénivelée d'escalier mécanique écrite"
+  osm: "Tracé supposé déjà en place (doc_id gare_du_nord_la_chapelle) ; écart de longueur signalé par le modèle (61 m de plan contre 155 m écrits)."
+  action: mettre_a_jour_entree (faits gdn_eq_025 à 028, 033 à 035, 066)
+
+- id: gdn_couloir_ouest_maubeuge
+  link_kind: link
+  station: paris_gare_du_nord
+  display_name: accès ouest et souterrain Maubeuge
+  written:
+    - "couloir de 77 m de la mezzanine aux voies de surface, raccordé au couloir de la rue de Maubeuge ouvert début 1976 (gdn_eq_020)"
+    - "souterrain Maubeuge, rénové en 2017, accès à la gare RER depuis l'ouest, au niveau S02 (gdn_eq_047) ; galerie en peigne sous les quais de surface (andd_gdn_004)"
+  assumed: "tracé ; liaisons vers chaque quai (deux escaliers par quai de banlieue en 1976)"
+  osm: "À vérifier : couloirs de level -2 vers la rue de Maubeuge. S'ils existent, annoter (longueur 77 m écrite)."
+  action: annoter
+
+- id: gdn_liaisons_m4_m5
+  link_kind: link
+  station: gare_du_nord
+  display_name: accès aux lignes 4 et 5
+  written:
+    - "M4 : accès est par la trémie de l'angle sud-est (gdn_eq_068) et accès ouest (même page) ; accès aux quais M4 côtés nord et sud depuis S01 et S02 (gdn_eq_050) ; couloir S02 vers le quai sud du M4 (gdn_eq_049)"
+    - "M4 et M5 depuis les salles des accès sud par couloirs et gaines mécanisés (gdn_eq_024)"
+    - "escaliers N00 - S01 orientés vers l'entrée des M4 et M5 (avis MRAe 2021, texte du projet)"
+  assumed: "longueurs des couloirs, nombre d'escaliers mécaniques vers les quais M4 et M5"
+  osm: "Décrit (salles « Gare du Nord (Métro ligne 4) » level -2, « (Métro ligne 5) » level -3, couloirs). Rien à ajouter."
+  action: aucune
+
+- id: magenta_gare_du_nord
+  link_kind: link
+  from: {station: magenta, extremity: "hall Demarquay, au-dessus des trois voûtes (apport_divers_021)"}
+  to: {station: paris_gare_du_nord, extremity: "mezzanine RER, sous la rue du Faubourg-Saint-Denis (apport_divers_022)"}
+  written:
+    - "correspondance directe hall Demarquay - mezzanine RER (apport_divers_022)"
+    - "un accès vers les RER B et D, un autre vers la gare grandes lignes (gdn_eq_038)"
+    - "3 ascenseurs communs à la salle d'échange RER et à Magenta depuis le passage couvert (gdn_eq_046)"
+    - "niveau intermédiaire côté pôle Saint-Denis à Magenta (apport_eole_eia_2018_107)"
+  not_found: "longueur du couloir, dénivelée et nombre des escaliers mécaniques entre Magenta et la mezzanine : aucun texte trouvé"
+  osm: "Décrit : aire « Pôle Saint-Denis » (level -2), escaliers mécaniques de Magenta de -7 vers -5, -4, -3 et -2. Ne pas doubler."
+  action: annoter
+
+- id: magenta_salle_et_niveaux
+  link_kind: hall
+  station: magenta
+  written:
+    - "gare de 228 m x 50 m x 15 m (gdn_eq_040 ; Structurae : 55 m de large)"
+    - "neuf niveaux de sous-sol et un rez-de-chaussée, le neuvième « utilisé par la SNCF » (gdn_eq_039, Wikipédia, sans référence)"
+    - "niveau N-2 à +43,83 NGF (eole_coupes_046) ; quais à 27,47, repère non écrit (apport_eole_eia_2018_106)"
+    - "voûte ogivale de 13 m à la clé traversée par les escaliers mécaniques ; galerie de 10 m ; « chapelles » de 6 m (apport_divers_023, _026, _027)"
+  disagreements: ["largeur 50 m (Construction moderne 2000) contre 55 m (Structurae)"]
+  osm: "Décrit : levels 1 à -7. L'échelle du pôle met le quai RER E au level -7 (26,9 m). Rien à ajouter."
+  action: annoter
+
+- id: magenta_gare_de_l_est
+  link_kind: link
+  from: {station: magenta, extremity: "niveau -2 (N-2, +43,83 NGF) (gdn_eq_073, eole_coupes_046)"}
+  to: {station: gare_de_l_est, extremity: "bâtiment du 50 rue d'Alsace"}
+  written:
+    - "tunnel piéton sous la rue La Fayette, mise en service annoncée en mars 2027 (gdn_eq_071)"
+    - "pente 3,95 % descendant vers Magenta ; fond +43,77 côté Magenta, +45,66 NGF côté 50 rue d'Alsace (apport_gares_poles_bip_005, eole_coupes_047, eole_coupes_048)"
+  disagreements:
+    - "longueur : 45 m (apport_gares_poles_bip_001), 50 m (rer_de_033, gdn_eq_075), 56 m (gdn_eq_071), 65 m restant à percer (m7_016)"
+    - "largeur : 5,7 m intérieur, 4,98 m libre (apport_gares_poles_bip_006, apport_gares_poles_bip_007) contre 5,5 m (gdn_eq_072)"
+  state: projected
+  osm: "Rien (ouvrage en travaux)."
+  action: ne_pas_tracer_avant_ouverture (ou tracer en « projeté » si la table le permet)

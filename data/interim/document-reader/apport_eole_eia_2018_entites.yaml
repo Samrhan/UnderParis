@@ -1,0 +1,166 @@
+# Entités proposées par le lecteur de documents, lot apport_eole_eia_2018
+# (étude d'impact actualisée d'Eole, 2018 : chapitre 2 « Présentation du projet » et chapitre 3, résumé non technique).
+# ENTITES.yaml ne couvre aucune de ces gares : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous OU des identifiants déjà proposés par le lot eole_coupes
+# (data/interim/document-reader/eole_coupes_entites.yaml), réutilisés sans redéfinition :
+#   ldga_quais_eole, ldga_corps_principal, ldga_mezzanine_eole, ldga_avant_gare_est, ldga_avant_gare_ouest,
+#   ldga_puits_piliers, ldga_dalle_transfert, eole_tunnel_est_exaltis, pm_hall_eole, pm_quais_eole,
+#   pm_parois_moulees_eole, pm_parking_palais_congres.
+# `station` = identifiant de data/interim/document_campaign/etat.json.
+sources:
+- apport_eole_eia_2018_chap2
+- apport_eole_eia_2018_chap3_rnt
+proposed_entities:
+# ---- La Défense - Grande Arche ----
+- id: ldga_parvis_malraux
+  display_name: Place André Malraux (parvis, niveau 0 du CNIT)
+  type: zone
+  alias: [Niv 0, place Malraux, parvis du CNIT]
+  station: la_defense_grande_arche
+  note: +62.48 IGN 69 (p. 58, fig. 94)
+- id: ldga_cnit_niveau_a
+  display_name: Niveau A du CNIT (commerces, cour anglaise sud)
+  type: hall
+  alias: [Niv A, niveau A, cour anglaise]
+  station: la_defense_grande_arche
+  note: 57,74 IGN 69 (fig. 94) ou 57,47 NGF (texte p. 50)
+- id: ldga_cnit_niveau_c
+  display_name: Niveau C du CNIT (mail commercial, espace d'échanges, arrivée de la Faille)
+  type: hall
+  alias: [Niv C, niveau C, mail commercial, espace d'échange du niveau C]
+  station: la_defense_grande_arche
+- id: ldga_faille
+  display_name: La Faille (émergence CNIT), trémie de la mezzanine J au niveau C
+  type: escalator
+  alias: [émergence CNIT, Faille]
+  station: la_defense_grande_arche
+  line: RER E
+- id: ldga_emergence_grande_arche
+  display_name: Émergence Grande Arche (mezzanine J vers niveau A, cour anglaise)
+  type: escalator
+  alias: [sortie Grande Arche, émergence sud-ouest]
+  station: la_defense_grande_arche
+  line: RER E
+- id: ldga_emergence_gambetta
+  display_name: Émergence Gambetta (couloir d'environ 130 m depuis la culée creuse est du quai vers l'avenue Albert Gleizes)
+  type: corridor
+  alias: [sortie Gambetta, émergence est]
+  station: la_defense_grande_arche
+  line: RER E
+- id: ldga_corr_rer_a
+  display_name: Couloir de correspondance RER A (sud-est de la mezzanine vers les quais du RER A)
+  type: corridor
+  alias: [correspondance RER A, correspondance M1 RER A]
+  station: la_defense_grande_arche
+  line: RER E
+- id: ldga_quai_rer_a
+  display_name: Quais du RER A à La Défense (Cœur Transport)
+  type: platform
+  alias: [quai RER A]
+  station: la_defense_grande_arche
+  line: RER A
+  note: +38.01 m NGF niveau fini (p. 48)
+- id: ldga_corr_transilien_t2
+  display_name: Couloir de correspondance ouest Transilien / T2 (9 m de large)
+  type: corridor
+  alias: [correspondance ouest, correspondance Transilien/T2]
+  station: la_defense_grande_arche
+  line: RER E
+- id: ldga_couloir_sous_voies_transilien
+  display_name: Couloirs souterrains existants sous les voies de la gare Transilien La Défense
+  type: corridor
+  alias: [couloir sous V3-V4, couloir sous les quais V2-V4, couloir sous V1-T2]
+  station: la_defense_grande_arche
+  note: 50.70 m NGF (p. 46)
+- id: ldga_quai_t2
+  display_name: Quai non exploité du tramway T2 à La Défense
+  type: platform
+  station: la_defense_grande_arche
+  line: T2
+  note: 55.70 m NGF (p. 46)
+- id: ldga_puits_ventilation_se
+  display_name: Puits et usine de ventilation sud-est de la gare Eole
+  type: zone
+  station: la_defense_grande_arche
+- id: ldga_sortie_secours_leclerc
+  display_name: Sortie de secours Leclerc (est)
+  type: stair
+  station: la_defense_grande_arche
+- id: ldga_issue_demi_lune
+  display_name: Issue de secours Demi-Lune (rue de la Demi-Lune)
+  type: stair
+  station: la_defense_grande_arche
+# ---- Porte Maillot ----
+- id: pm_voies_eole
+  display_name: Voies du RER E à Porte Maillot
+  type: track
+  station: porte_maillot
+  line: RER E
+  note: Z rail +10.85 (p. 29, fig. 52)
+- id: pm_coursives
+  display_name: Coursives nord et sud et passerelles du niveau -2 de la gare Porte Maillot
+  type: corridor
+  alias: [coursive, niveau -2, passerelles]
+  station: porte_maillot
+  line: RER E
+  note: sol fini +29.803 (fig. 52)
+- id: pm_hall_pereire
+  display_name: Hall Pereire, salle d'échanges (niveaux -1 et -2) au niveau des quais de la ligne 1
+  type: hall
+  alias: [salle d'échanges, hall est, ouvrage de correspondance]
+  station: porte_maillot
+- id: pm_quai_m1
+  display_name: Quais de la station Porte Maillot de la ligne 1
+  type: platform
+  alias: [Quai Métro, quai direction La Défense, quai direction Château de Vincennes]
+  station: porte_maillot
+  line: M1
+  note: +28.130 (fig. 52) ; même station que pm_m1_double_voute (lot eole_coupes), qui désigne l'ouvrage, pas le quai
+- id: pm_acces_est_2
+  display_name: Accès est 2 (couloir de 6 m vers l'émergence de la ligne 1, nord de l'avenue de la Grande Armée)
+  type: corridor
+  station: porte_maillot
+# ---- Haussmann - Saint-Lazare, Saint-Lazare ----
+- id: hsl_entonnement
+  display_name: Entonnement ouest d'Haussmann-Saint-Lazare (chambres A à E, chambre sous ligne 14, chambre de démontage)
+  type: tunnel
+  alias: [entonnement HSL, arrière-gare HSL]
+  station: haussmann_saint_lazare
+  line: RER E
+- id: hsl_quais
+  display_name: Quais d'Haussmann-Saint-Lazare (deux quais centraux, quatre voies)
+  type: platform
+  station: haussmann_saint_lazare
+  line: RER E
+- id: sl_m14_station
+  display_name: Station Saint-Lazare de la ligne 14 (vue sur la coupe de la chambre sous ligne 14)
+  type: platform
+  station: saint_lazare
+  line: M14
+- id: sl_m13_station
+  display_name: Station Saint-Lazare de la ligne 13 (vue sur les coupes des chambres B, C, D)
+  type: hall
+  station: saint_lazare
+  line: M13
+# ---- Magenta ----
+- id: mag_quais
+  display_name: Quais de la gare Magenta (deux quais centraux, quatre voies)
+  type: platform
+  station: magenta
+  line: RER E
+- id: mag_niveau_intermediaire
+  display_name: Niveau intermédiaire de Magenta côté pôle Saint-Denis (gare du Nord)
+  type: hall
+  station: magenta
+  line: RER E
+# ---- Pages 89 à 144 du chapitre 2 (suite) ----
+- id: eole_tunnel_section_neutre
+  display_name: Section neutre de la caténaire dans le tunnel, 600 m environ à l'ouest de Porte Maillot (armoires et guérite, 50 m² environ)
+  type: local_technique
+  station: null
+  line: RER E
+- id: nlf_liaisons_souterraines_ht
+  display_name: Liaisons souterraines 25 kV La Morue – Les Carpeaux (câbles en caniveaux ou fourreaux, secteur Nanterre La Folie)
+  type: network_enterre
+  station: nanterre_la_folie
+  line: RER E

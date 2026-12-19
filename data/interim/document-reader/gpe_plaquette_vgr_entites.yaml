@@ -1,0 +1,61 @@
+# Entités proposées par le lecteur de documents, lot gpe_plaquette_vgr
+# (plaquette de la gare Villejuif - Institut Gustave Roussy, Société du Grand Paris, janvier 2020, 2 pages).
+# ENTITES.yaml ne contient que des entités du pôle Châtelet-Les Halles : aucune ne convient. ENTITES.yaml n'est pas modifié.
+# Dans gpe_plaquette_vgr.jsonl, `entites` est vide et la note porte « entite_proposee=<id> » et
+# « station_id=villejuif_gustave_roussy » (identifiant de data/interim/station_join.parquet).
+source_id: apport_sgp_plaquette_villejuif_gustave_roussy_2020
+proposed_entities:
+- id: vgr_gare
+  display_name: Gare Villejuif - Gustave Roussy (lignes 14 et 15 Sud)
+  type: hub
+  alias:
+  - Villejuif Institut Gustave Roussy
+  - Villejuif Institut G. Roussy
+  - Villejuif Institut Gustave-Roussy
+  - Villejuif - Institut Gustave Roussy
+  - Villejuif – Institut Gustave-Roussy
+  station: villejuif_gustave_roussy
+  see_also: [l15s_gare_villejuif_igr, ex_villejuif_gustave_roussy_m14]
+  note: >-
+    le lot gpe_avp_l15sud_livret1, écrit en parallèle, propose l15s_gare_villejuif_igr (gare L15) et
+    ex_villejuif_gustave_roussy_m14 (station L14) ; vgr_quais_m15 et vgr_quais_m14 en sont des parties, à fusionner
+    par le greffier des entités
+- id: vgr_quais_m14
+  display_name: Quais de la ligne 14 à Villejuif - Gustave Roussy (niveau -7)
+  type: platform
+  alias: [quais ligne 14, QUAIS LIGNE 14]
+  station: villejuif_gustave_roussy
+  line: M14
+- id: vgr_quais_m15
+  display_name: Quais de la ligne 15 Sud à Villejuif - Gustave Roussy (niveau -9)
+  type: platform
+  alias: [quais ligne 15 Sud, QUAIS LIGNE 15 SUD]
+  station: villejuif_gustave_roussy
+  line: M15
+  note: ligne hors du modèle actuel
+- id: vgr_pont_cadre
+  display_name: Pont-cadre de la ligne 14 au centre de la gare
+  type: structure
+  alias: [pont-cadre, pont cadre, pont de la ligne 14 Sud]
+  station: villejuif_gustave_roussy
+- id: vgr_puits_central
+  display_name: Puits central de la gare (vide sur toute la hauteur, escaliers mécaniques)
+  type: space
+  alias: [puits central, puits]
+  station: villejuif_gustave_roussy
+- id: vgr_boite_gare
+  display_name: Boîte gare (parois moulées, radier)
+  type: structure
+  alias: [« boîte » gare, boîte gare, partie souterraine de la gare]
+  station: villejuif_gustave_roussy
+- id: vgr_batiment_gare
+  display_name: Bâtiment gare en surface (toiture auvent circulaire)
+  type: building
+  alias: [Bâtiment gare Grand Paris Express, toiture auvent]
+  station: villejuif_gustave_roussy
+- id: vgr_acces
+  display_name: Accès de la gare Villejuif - Gustave Roussy (6)
+  type: access
+  alias: [ACCÈS, accès sur l'extérieur]
+  station: villejuif_gustave_roussy
+  note: six accès non nommés ni numérotés dans le document ; une entité par accès sera à créer quand une source les nomme

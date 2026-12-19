@@ -1,0 +1,2970 @@
+# Fichiers déposés dans data/raw/apport_utilisateur/ (hors dépôt) par l'utilisateur, d'après le journal
+# telechargements.jsonl de son outil outils/telecharger_apports.py (D-020, D-022). Produit par
+# pipeline.inference.contributions ; ne pas éditer à la main.
+sources:
+- id: apport_paris_plan-de-voirie-acces-pietons-metro-et-parkings
+  title: Plan de voirie - Accès piétons Métro et Parkings
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-acces-pietons-metro-et-parkings/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: de67d7079312f0dda83434ff0c4058cb4bb3e9507bf114e33302d05886afa5b3
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plan-de-voirie-acces-pietons-metro-et-parkings.geojson
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plan-de-voirie-acces-pietons-metro-et-parkings notée inaccessible aux robots.
+- id: apport_paris_plan-de-voirie-points-de-nivellement-etiquettes
+  title: Plan de voirie - Points de nivellement - Etiquettes
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-points-de-nivellement-etiquettes/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 838bc9b38cc62da6fa0f9ea4df7d333d0ff058a7b3a13734504091de4e314ef5
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plan-de-voirie-points-de-nivellement-etiquettes.geojson
+  layer: terrain
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plan-de-voirie-points-de-nivellement-etiquettes notée inaccessible aux robots.
+- id: apport_paris_plan-de-voirie-points-de-nivellement-reperes
+  title: Plan de voirie - Points de nivellement - Repères
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-points-de-nivellement-reperes/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 04072767a13aefbe9a46b3887a958e44f67d67c020c4d685bf34be3d41fe2f1d
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plan-de-voirie-points-de-nivellement-reperes.geojson
+  layer: terrain
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plan-de-voirie-points-de-nivellement-reperes notée inaccessible aux robots.
+- id: apport_paris_plan-de-voirie-repere-de-nivellement
+  title: Plan de voirie - Repère de nivellement
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-repere-de-nivellement/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: d1bda73bd3ddc191601af8519c5e85d50831c0e594f3710e402c5c1cc54a3377
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plan-de-voirie-repere-de-nivellement.geojson
+  layer: terrain
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plan-de-voirie-repere-de-nivellement notée inaccessible aux robots.
+- id: apport_sncfgc_gdl_concertation_2023
+  title: SNCF Gares & Connexions, dossier de concertation « Gare de Lyon côté Seine » (mai 2023)
+  url: https://garesetconnexions.sncf/sites/default/files/2023-05/sncf-gdl-dossierconcertation-230512-sp-web-pages.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: c9a778529be3006d9a936c2665a3207a74d7d883cffbc15b8910e89332187e70
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/sncf-gdl-dossierconcertation-230512-sp-web-pages.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncfgc_gdl_concertation_2023 notée inaccessible aux robots.
+- id: apport_eole_eia_2018_chap2
+  title: 'SNCF Réseau : étude d''impact actualisée d''Eole (2018), chapitre 2 « Présentation du projet »'
+  url: https://s3-eu-west-3.amazonaws.com/rer-eole-fr-uploads/app/uploads/2018/09/04150455/EOLE-EIA-Chapitre2.pdf
+  format: application/pdf
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6f36528e6975396902402939194f040cd666d759716123a4e4bf1529441a7732
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée eole_eia_2018_chap2 notée inaccessible aux robots.
+- id: apport_tf_bipole_gde_gdn_2025
+  title: 'Rich, Lahmadi, Benziane et al., « Bipôle Gare de l''Est - Gare du Nord: excavation of a shallow underground connection in a constrained urban environment » (CRC Press, chapitre en accès ouvert)'
+  url: https://www.taylorfrancis.com/chapters/oa-edit/10.1201/9781042001064-422/bip%C3%B4le-gare-de-est-gare-du-nord-excavation-shallow-underground-connection-constrained-urban-environment-rich-lahmadi-benziane-martin-marir-mazuy
+  format: text/html; charset=UTF-8
+  license: accès ouvert (licence non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 41d2c80a46f43574fec74619d06d8733ebe41e0b1f48955cf408b08b17cba3f2
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.taylorfrancis.com__chapters_oa_edit_10_1201_9781042001064_422_bip_le_gare_de_est_gare_du_nord_excavation_shallow_underground_connection_con.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée tf_bipole_gde_gdn_2025 notée inaccessible aux robots.
+- id: apport_10_1201_9781003559047_313_chapterpdf
+  title: Zampieri et Bertrand (2025), EOLE - Haussmann-Saint-Lazare western chamber (chapitre CRC Press en accès ouvert)
+  url: https://api.taylorfrancis.com/content/chapters/oa-edit/download?identifierName=doi&identifierValue=10.1201/9781003559047-313&type=chapterpdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: acd903737ddcec1b8ddb32ee70787a18e9e6f77ef904a41399b059bedbab280f
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/10.1201_9781003559047-313_chapterpdf.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13).
+- id: apport_10_1201_9781042001064_422_chapterpdf
+  title: Rich, Lahmadi, Benziane et al., Bipôle Gare de l'Est - Gare du Nord, shallow underground connection (chapitre CRC Press en accès ouvert)
+  url: https://api.taylorfrancis.com/content/chapters/oa-edit/download?identifierName=doi&identifierValue=10.1201/9781042001064-422&type=chapterpdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 78916092fb4574bd88e3a0fa637acb31508a282eb07a0961029fe9c8e678d5fc
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/10.1201_9781042001064-422_chapterpdf.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13).
+- id: apport_idfm_acces
+  title: 'Référentiel des arrêts : Accès'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/acces/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 0ff3506b0101dd3d0f9948278d1f7549294bf2274d1614fd4fce335e765c082b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__acces.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_acces notée inaccessible aux robots.
+- id: apport_idfm_accessibilite-en-gare
+  title: Accessibilité en gare
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/accessibilite-en-gare/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 64baa90ce0538f52f20d8da61d29130bedb91ec3135080961ed8f3dc96418272
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__accessibilite-en-gare.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_accessibilite-en-gare notée inaccessible aux robots.
+- id: apport_idfm_arrets-lignes
+  title: Arrêts et lignes associées
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes/export/
+  format: application/json; charset=utf-8
+  license: Licence ODbL Version Française
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 39abbcf29a4bae10d44b0f69a4ed0a6cae925f10a43ac90bc56f97780b89b0f2
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__arrets-lignes.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_arrets-lignes notée inaccessible aux robots.
+- id: apport_idfm_arrets-transporteur
+  title: 'Référentiel des arrêts : Arrêts transporteur'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/arrets-transporteur/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: f6b07a0e508d1166798dc4a373b7e9fb6691850a603a13be3cbdf98c02fb3e0a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__arrets-transporteur.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_arrets-transporteur notée inaccessible aux robots.
+- id: apport_idfm_arrets
+  title: 'Référentiel des arrêts : Arrêts'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/arrets/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: e43b4d872c40200b3623ad1241b99e12abdbe5e394d3e64d09287d982c904ab6
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__arrets.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_arrets notée inaccessible aux robots.
+- id: apport_idfm_ecarts-arrets-referentiel-et-openstreetmap
+  title: Écarts arrêts Transporteurs (référentiel arrêts) et arrêts OpenStreetMap
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/ecarts-arrets-referentiel-et-openstreetmap/export/
+  format: application/json; charset=utf-8
+  license: Licence ODbL Version Française
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 20982c395b6ae8c84865defd656261809d0f60d3c96f19b6935bc9db26e3af05
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__ecarts-arrets-referentiel-et-openstreetmap.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_ecarts-arrets-referentiel-et-openstreetmap notée inaccessible aux robots.
+- id: apport_idfm_emplacement-des-gares-idf-data-generalisee
+  title: Gares et stations du réseau ferré d'Île-de-France (donnée généralisée)
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/emplacement-des-gares-idf-data-generalisee/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 7960823d875db3bf18b22a672707d71125d40d2b0636d5d2ae70c5094d0774a1
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__emplacement-des-gares-idf-data-generalisee.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_emplacement-des-gares-idf-data-generalisee notée inaccessible aux robots.
+- id: apport_idfm_emplacement-des-gares-idf
+  title: Gares et stations du réseau ferré d'Île-de-France (par ligne)
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/emplacement-des-gares-idf/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: f99ef83036d98bd886d54cbc87c7e25d698ce03330acc8772c23c8f8d273e16b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__emplacement-des-gares-idf.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_emplacement-des-gares-idf notée inaccessible aux robots.
+- id: apport_idfm_referentiel-arret-tc-idf
+  title: 'Référentiel des arrêts : fichiers SIG'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/referentiel-arret-tc-idf/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 849e1c57766ff8a1f3e5277079089adfe9f306845a00283e59eb69485a415683
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__referentiel-arret-tc-idf.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_referentiel-arret-tc-idf notée inaccessible aux robots.
+- id: apport_idfm_referentiel-des-lignes
+  title: Référentiel des lignes de transport en commun d’île-de-France - lignes actives et prochainement actives
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/referentiel-des-lignes/export/
+  format: application/json; charset=utf-8
+  license: Licence ODbL Version Française
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 10f492b16e6f612930a85dbde75509c07e662d903e205fc276a728c222782938
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__referentiel-des-lignes.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_referentiel-des-lignes notée inaccessible aux robots.
+- id: apport_idfm_relations-acces
+  title: 'Référentiel des arrêts : Relations accès'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/relations-acces/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 4508a0f61944327e982d21cb3dcd8c6d0e29d6d44251b1ffac952b281af853d6
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__relations-acces.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_relations-acces notée inaccessible aux robots.
+- id: apport_idfm_relations
+  title: 'Référentiel des arrêts : Relations'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/relations/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: d51b8270c60282ab8eea8f01b8af0afee31c2874696a08267a9df36ddcdc2235
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__relations.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_relations notée inaccessible aux robots.
+- id: apport_idfm_schema_gares-gf
+  title: Gares et stations du réseau ferré schématique d'Île-de-France (grand format)
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/schema_gares-gf/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 56c0269a0d65bbc0b31189ed6f5bdbfba1fa012efae65e0af0df8415fae7169b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__schema_gares-gf.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_schema_gares-gf notée inaccessible aux robots.
+- id: apport_idfm_traces-des-lignes-de-transport-en-commun-idfm
+  title: Tracés des lignes de transport en commun d'Île-de-France (source GTFS)
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/traces-des-lignes-de-transport-en-commun-idfm/export/
+  format: application/json; charset=utf-8
+  license: Licence ODbL Version Française
+  republishable: yes
+  date: '2026-12-13'
+  sha256: d7f573b22b3dc7215142ba523505ae4224bcc08582fdd4b1bf1bddff2ec857df
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__traces-des-lignes-de-transport-en-commun-idfm.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_traces-des-lignes-de-transport-en-commun-idfm notée inaccessible aux robots.
+- id: apport_idfm_traces-du-reseau-ferre-idf
+  title: Tracés du réseau de transport ferré d'Ile-de-France
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/traces-du-reseau-ferre-idf/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 9739991d79ab40ebc9e822eeeabe9586e26ffe34cd9a3598d771a88fd359a89b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__traces-du-reseau-ferre-idf.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_traces-du-reseau-ferre-idf notée inaccessible aux robots.
+- id: apport_idfm_zones-d-arrets
+  title: 'Référentiel des arrêts : Zones d''arrêts'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/zones-d-arrets/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 34ac256d273b4abe909beb5bdaf014b3ae1801b1ade5481d92d4ef588cad56d8
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__zones-d-arrets.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_zones-d-arrets notée inaccessible aux robots.
+- id: apport_idfm_zones-de-correspondance
+  title: 'Référentiel des arrêts : Zones de correspondance'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/zones-de-correspondance/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: c34473f3608a41701efb3347481a31beb0240257dda6ba6be63c688e177f3193
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__zones-de-correspondance.geojson
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_zones-de-correspondance notée inaccessible aux robots.
+- id: apport_paris_plan-de-voirie-chaussees
+  title: Plan de voirie - Chaussées
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-chaussees/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 6514e8a9d67a5b9c7c24e57b96d09ccfb8209bba2f4de670f1d016ab44535bba
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plan-de-voirie-chaussees.geojson
+  layer: roads
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plan-de-voirie-chaussees notée inaccessible aux robots.
+- id: apport_paris_plan-de-voirie-emprises-ferroviaires
+  title: Plan de voirie - Emprises Ferroviaires
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-emprises-ferroviaires/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: c981be9f6eaaf0980331c4469b1e375e414e0872f8922f1c839a68c363f9a4b6
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plan-de-voirie-emprises-ferroviaires.geojson
+  layer: roads
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plan-de-voirie-emprises-ferroviaires notée inaccessible aux robots.
+- id: apport_paris_plan-de-voirie-rampes-de-souterrains
+  title: Plan de voirie - Rampes de souterrains
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-rampes-de-souterrains/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 593c45fa75717b19874588b24ef64931caa75b9c79b077bef7de60cad4c0892a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plan-de-voirie-rampes-de-souterrains.geojson
+  layer: roads
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plan-de-voirie-rampes-de-souterrains notée inaccessible aux robots.
+- id: apport_paris_plan-de-voirie-voies-deau
+  title: Plan de voirie - Voies d'eau
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-voies-deau/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: d77d39300c01a7edb842d01451ae3cb9d4b1ad430a16c6fc743869084184cf7b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plan-de-voirie-voies-deau.geojson
+  layer: roads
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plan-de-voirie-voies-deau notée inaccessible aux robots.
+- id: apport_paris_plub_carriere
+  title: PLU bioclimatique - Secteurs de risque - Carrières
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plub_carriere/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: baaee29544c1253796124418fc01880b3dc2d0cbd4995da2a9e3a4ab7f44ae6d
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plub_carriere.geojson
+  layer: quarries
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plub_carriere notée inaccessible aux robots.
+- id: apport_paris_plub_gypse
+  title: PLU bioclimatique - Secteurs de risque - Gypse
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plub_gypse/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: a2a33b65d22d6a646b202d131c2c971eb4f11b27bc2b5cb000d9c3737c86e6c3
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plub_gypse.geojson
+  layer: quarries
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plub_gypse notée inaccessible aux robots.
+- id: apport_paris_plub_pprizone
+  title: PLU bioclimatique - Secteurs de risque - Inondations
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plub_pprizone/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: d040bb179a1ec010b9c7fac0fa6fa7b0c8889be43c44e7297217a8a5e097a34d
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plub_pprizone.geojson
+  layer: risks
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_plub_pprizone notée inaccessible aux robots.
+- id: apport_paris_troncon_voie
+  title: Tronçons de Voies
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/troncon_voie/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 0e94111e9cd98047e1b2c2f0a08fd5bc39ad17bb8ff2587f5bcbcb5aee6dabe9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__troncon_voie.geojson
+  layer: roads
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_troncon_voie notée inaccessible aux robots.
+- id: apport_paris_voie
+  title: Filaire de voies
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: bb2d28afd5ad88f01672a15f17eb880d8a5437e9ea4660dd6339f54b81d66b3b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__voie.geojson
+  layer: roads
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_voie notée inaccessible aux robots.
+- id: apport_paris_zonage-pluvial
+  title: Zonage pluvial
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/zonage-pluvial/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 60cdcf006b782ac0eb987559a355b90416ec14115d8cb820ba9e86d32d2dc019
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__zonage-pluvial.geojson
+  layer: sewers
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_zonage-pluvial notée inaccessible aux robots.
+- id: apport_paris_zones-de-caves-inondees-1910
+  title: Zones des caves inondées - 1910
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/zones-de-caves-inondees-1910/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: ff6b6219ef7b0ece64dda645d08a6b8eb6a049627b766e70e0c75c0c1e2feef3
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__zones-de-caves-inondees-1910.geojson
+  layer: sewers
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée paris_zones-de-caves-inondees-1910 notée inaccessible aux robots.
+- id: apport_sncf_accessibilite_gares
+  title: Accessibilité des gares
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/accessibilite_gares/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Data Commons Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 7f26372e9a37b4d50474d0695733c30f629d9736434ab16d6e59571aabbc2879
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__accessibilite_gares.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_accessibilite_gares notée inaccessible aux robots.
+- id: apport_sncf_caracteristique-des-voies-et-declivite
+  title: Caractéristique des voies et déclivité
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/caracteristique-des-voies-et-declivite/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: eec0edcec690ad539e5a59134b6851b1873bdf9ab118f504c56ed21d3399ed36
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__caracteristique-des-voies-et-declivite.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_caracteristique-des-voies-et-declivite notée inaccessible aux robots.
+- id: apport_sncf_equipements-accessibilite-en-gare
+  title: Equipements d’accessibilité en gare
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/equipements-accessibilite-en-gare/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Data Commons Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 755c8c565f4ef9e02c44c816455b72c68243705435f5fecd81082e6ec1b794a6
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__equipements-accessibilite-en-gare.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_equipements-accessibilite-en-gare notée inaccessible aux robots.
+- id: apport_sncf_etat-fonctionnement-elevatique-gare
+  title: Etat de fonctionnement des équipements d'élévatique en gare
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/etat-fonctionnement-elevatique-gare/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Data Commons Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 38215b8f393462cc4f8bc3937a1149187f23e34d9cac200dc9d71c99b269a9af
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__etat-fonctionnement-elevatique-gare.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_etat-fonctionnement-elevatique-gare notée inaccessible aux robots.
+- id: apport_sncf_fichier-de-formes-des-voies-du-reseau-ferre-national
+  title: Fichier de formes des voies du Réseau Ferré National
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/fichier-de-formes-des-voies-du-reseau-ferre-national/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: f6c7aa225384ecd1e63329581a757ff663f4d1730075cb5425f298bb949ed42e
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__fichier-de-formes-des-voies-du-reseau-ferre-national.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_fichier-de-formes-des-voies-du-reseau-ferre-national notée inaccessible aux robots.
+- id: apport_sncf_formes-des-lignes-du-rfn
+  title: Fichier de formes des lignes du Réseau Ferré National
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/formes-des-lignes-du-rfn/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 872afbb93b45de996b9515a1275a34834a58b05b516df1234d5c9f3e700a2a20
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__formes-des-lignes-du-rfn.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_formes-des-lignes-du-rfn notée inaccessible aux robots.
+- id: apport_sncf_gares-de-voyageurs
+  title: Gares de voyageurs
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/gares-de-voyageurs/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Data Commons Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 15865ff59e5fb655f7235aca884fe478455c99e4c5c9f57581741387c2510f6c
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__gares-de-voyageurs.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_gares-de-voyageurs notée inaccessible aux robots.
+- id: apport_sncf_lignes-par-type
+  title: Lignes par type
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/lignes-par-type/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 4108e37e45051c8924b7613d56b10b793e3b3cb619375b0be5c7cfe00faa8adc
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__lignes-par-type.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_lignes-par-type notée inaccessible aux robots.
+- id: apport_sncf_liste-des-gares
+  title: Liste des gares
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/liste-des-gares/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: fc584b7d888b4660649503eb3d358638eb37d6ccb09528f3046ec70af3c16272
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__liste-des-gares.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_liste-des-gares notée inaccessible aux robots.
+- id: apport_sncf_particularite-dexploitation-des-voies
+  title: Particularité d'exploitation des voies
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/particularite-dexploitation-des-voies/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: ffedea76b0875243d443288b1ee6978acc85bf53a8853db5e92d8de437fdc7ef
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__particularite-dexploitation-des-voies.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_particularite-dexploitation-des-voies notée inaccessible aux robots.
+- id: apport_sncf_vitesse-maximale-nominale-sur-ligne
+  title: Vitesse maximale nominale sur ligne
+  url: https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/vitesse-maximale-nominale-sur-ligne/exports/geojson
+  format: application/json; charset=utf-8
+  license: Open Database License (ODbL)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: b16d339e1e39f801aadaeda68cb15d2ffecfba30f6b513a3f47e29b335936c0b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ressources.data.sncf.com__vitesse-maximale-nominale-sur-ligne.geojson
+  layer: rer
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sncf_vitesse-maximale-nominale-sur-ligne notée inaccessible aux robots.
+- id: apport_wikidata_sparql_officiel
+  title: Wikidata Query Service (point SPARQL officiel)
+  url: https://query.wikidata.org/sparql
+  format: application/rdf+xml
+  license: CC0 1.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 3338ab318e06bcaaf055bd8d439ca5027ec0e856f3c3bd6c10944d011f96cd16
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/query.wikidata.org__sparql.html
+  layer: metro
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée wikidata_sparql_officiel notée inaccessible aux robots.
+- id: apport_idfm_gtfs
+  title: 'IDFM : offre théorique GTFS (stops, pathways, shapes, accès StopPlaceEntrance)'
+  url: https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip
+  format: application/zip
+  license: Licence Mobilité
+  republishable: yes
+  date: '2026-12-13'
+  sha256: e1f1e85e4540f9e06db1981de60201f8dd26240898e161bc90842cd1c9e6a9ab
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/IDFM-gtfs.zip
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_gtfs notée inaccessible aux robots.
+- id: apport_datagouv_cheminement_assainissement
+  title: Cheminement d'assainissement (Ville de Paris, 2013-2014)
+  url: https://www.data.gouv.fr/fr/datasets/cheminement-d-assainissement-prs/
+  format: text/html;charset=utf-8
+  license: ODbL (fiche prs) ; non spécifiée (fiche ods)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 9ef492f9581878eef607a71f87af85923e618d9d4755b1ab6ad62f420bc2e794
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.data.gouv.fr__fr_datasets_cheminement_d_assainissement_prs.html
+  layer: sewers
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée datagouv_cheminement_assainissement notée inaccessible aux robots.
+- id: apport_pantin_parcours_eole
+  title: 'Ville de Pantin : brochure « Parcours d''architecture Eole »'
+  url: https://pantin.fr/fileadmin/Brochures_Parcours_d_architecture/eole.pdf
+  format: application/pdf
+  license: Inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: e6d46fe7b4f06a30b179d29bd600cadcfcae09e5d3c7174802744031f1bcbf74
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/eole.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée pantin_parcours_eole notée inaccessible aux robots.
+- id: apport_archiveorg_pret_controle
+  title: 'Ouvrages sous droits vus en recherche plein texte : Le patrimoine de la RATP (1996), Paris Metro Handbook (1993), Du Madeleine-Bastille à Météor (1991)'
+  url: https://archive.org/details/lepatrimoinedela0000unse_g7n7
+  format: text/html; charset=UTF-8
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4da5fde5410f57dbb32b9adb21eeaef5d52889ded6a7ee379dd2b9e92379d638
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/archive.org__details_lepatrimoinedela0000unse_g7n7.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée archiveorg_pret_controle notée inaccessible aux robots.
+- id: apport_transilien_fermeture_couloir_auber_opera_2019
+  title: Transilien, avis « Fermeture du couloir de correspondance entre Auber et Opéra » (PDF)
+  url: http://documents.transilien.com/1593077610719.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 49c30b7199f4cc7691996ba9a075a90df5e1205362f2cda6c2f92ca5e9116bd1
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/1593077610719.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée transilien_fermeture_couloir_auber_opera_2019 notée inaccessible aux robots.
+- id: apport_idfm_accessibilite_en_gare_datagouv
+  title: IDFM, « Accessibilité en gare » (fiche data.gouv.fr 65e699687162b3a88b7ba548, Licence Mobilités)
+  url: https://www.data.gouv.fr/datasets/accessibilites-en-gare
+  format: text/html;charset=utf-8
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4f9ab7ded686fe1563d7a187b78da6933c99511511935b078f245722f4873506
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.data.gouv.fr__datasets_accessibilites_en_gare.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_accessibilite_en_gare_datagouv notée inaccessible aux robots.
+- id: apport_region_equipements_accessibilite_datagouv
+  title: Région IDF, « Équipements d'accessibilité en gare » (fiche data.gouv.fr 66fa988e00b441ae85436d86, ODbL)
+  url: https://www.data.gouv.fr/datasets/equipements-daccessibilite-en-gare-1
+  format: text/html;charset=utf-8
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: b3d9f4432e6159f23d41c6cb5e55103a5af06b0c84bd73b6ccb9e985f203e106
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.data.gouv.fr__datasets_equipements_daccessibilite_en_gare_1.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée region_equipements_accessibilite_datagouv notée inaccessible aux robots.
+- id: apport_puteaux_requalification_pont_de_neuilly
+  title: Ville de Puteaux, requalification du pont de Neuilly (2026)
+  url: https://www.puteaux.fr/wp-content/uploads/2026/01/requalification_pontdeneuilly.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: fde5e2051377dceba613ae94be7a3beddd25ed7e33e0c5c18ed9118d3c12b356
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/requalification_pontdeneuilly.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée puteaux_requalification_pont_de_neuilly notée inaccessible aux robots.
+- id: apport_commons_plan_porte_de_vincennes_1900
+  title: Wikimedia Commons, « Plan de la station terminus de la Porte de Vincennes » (Génie civil 1900, fig. 18)
+  url: https://commons.wikimedia.org/wiki/File:Plan_de_la_station_terminus_de_la_Porte_de_Vincennes.jpg
+  format: image/jpeg
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: c4c8a45a4161a0ff763f24aec76a82479d366815eb392ad7778cfefd25065f72
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Plan_de_la_station_terminus_de_la_Porte_de_Vincennes.jpg
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée commons_plan_porte_de_vincennes_1900 notée inaccessible aux robots.
+- id: apport_commons_wuhrer_abords_concorde_1910
+  title: Wikimedia Commons / BnF, « Abords de la station Place de la Concorde » (Wuhrer, 1910, 1:2000)
+  url: https://commons.wikimedia.org/wiki/File:Abords_de_la_station_%22Place_de_la_Concorde%22_-_btv1b53063312j.jpg
+  format: image/jpeg
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 58106eb2fd63361c0c415a974237440650539f8675e38d65ab8097625c868a97
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Abords_de_la_station_"Place_de_la_Concorde"_-_btv1b53063312j.jpg
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée commons_wuhrer_abords_concorde_1910 notée inaccessible aux robots.
+- id: apport_garesetconnexions_cp_saint_michel_2022
+  title: 'SNCF Gares & Connexions : communiqué de presse « Rénovation de la gare de Saint-Michel Notre-Dame » (août 2022)'
+  url: https://www.garesetconnexions.sncf/sites/default/files/2022-08/COMMUNIQUE_DE_PRESSE_RENOVATION_DE_LA_GARE_DE_SAINT_MICHEL_NOTRE_DAME.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: f6be31aac3ab664613bd0300fe9aa8618e15562b203053d790063e8bfb9697b9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/COMMUNIQUE_DE_PRESSE_RENOVATION_DE_LA_GARE_DE_SAINT_MICHEL_NOTRE_DAME.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée garesetconnexions_cp_saint_michel_2022 notée inaccessible aux robots.
+- id: apport_gpe_pm_arcueil_cachan_2022
+  title: 'Société du Grand Paris : fiches gares (pm_1_127_127269, pm_1_104_104726, pm_1_141_141874), dont Arcueil - Cachan (dénivelé RER B - L15 de 30 m annoncé)'
+  url: https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_127_127269-pk6d48r8sl-75.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 857c54506edbdc486d652df5edce4d3cc389b034f8cead54376fc7b49e409295
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/pm_1_127_127269-pk6d48r8sl-75.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée gpe_pm_arcueil_cachan_2022 notée inaccessible aux robots.
+- id: apport_sceaux_expo_ligne_de_sceaux_2011
+  title: 'Ville de Sceaux : exposition « Ligne de Sceaux » (2011)'
+  url: https://tourisme.sceaux.fr/sites/default/files/publications/Expo ligne de sceaux 2011.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4b53ef25d293463a6a02867eadaef0871052301c5c5e0fac19ca63264c9c8fc2
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Expo ligne de sceaux 2011.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée sceaux_expo_ligne_de_sceaux_2011 notée inaccessible aux robots.
+- id: apport_eole_eia_2018_chap3_rnt
+  title: 'SNCF Réseau : étude d''impact actualisée d''Eole (2018), chapitre 3, résumé non technique'
+  url: https://s3-eu-west-3.amazonaws.com/rer-eole-fr-uploads/app/uploads/2018/09/04150456/EOLE-EIA-Chapitre3_Rsum-non-technique.pdf
+  format: application/pdf
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: c04414ca7ced1b13fa6214136ddd99e4ff6c90de37cd5be3d82636bf99041c2a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/EOLE-EIA-Chapitre3_Rsum-non-technique.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée eole_eia_2018_chap3_rnt notée inaccessible aux robots.
+- id: apport_datagouv_accessibilite_etoile
+  title: 'data.gouv.fr : fiches (API) des jeux « Accessibilité en gare » et « État des ascenseurs » (IDFM), « Accessibilité des gares » et « Équipements d''élévatique en gare » (SNCF)'
+  url: https://www.data.gouv.fr/api/1/datasets/accessibilites-en-gare/
+  format: application/json
+  license: 'métadonnées data.gouv.fr ; jeux : IDFM « Accessibilité en gare » Licence Mobilités (lov2), IDFM « État des ascenseurs » non précisée, SNCF ODbL'
+  republishable: non
+  date: '2026-12-13'
+  sha256: 434ae2b3c6b799a127140313cf9c44f86386adbd5f1a7e4bdd4f847e93a8ad8e
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.data.gouv.fr__api_1_datasets_accessibilites_en_gare.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée datagouv_accessibilite_etoile notée inaccessible aux robots.
+- id: apport_parisselectbook_208656
+  title: 'Paris Select Book : « RER A: Charles de Gaulle-Étoile undergoing work, several platform accesses closed »'
+  url: https://www.parisselectbook.com/en/?p=208656
+  format: text/html; charset=UTF-8
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 76581439297ee69005751343cb6ec6850ba8ae9b414ec99953fc83074bfa879a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.parisselectbook.com__en_p_208656.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée parisselectbook_208656 notée inaccessible aux robots.
+- id: apport_gpsea_fiches_echat
+  title: 'Grand Paris Sud Est Avenir : fiches « Créteil Échat synthèse » (2019) et « GPSEA Créteil » (2021)'
+  url: https://sudestavenir.fr/wp-content/uploads/2019/02/GPSEA-Fiche-Echat-synthese-Hdef.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 21982c3fd8d0ee584b5ad14c5775d4463b7bebd53d805f39a022b6b89b5af13b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/GPSEA-Fiche-Echat-synthese-Hdef.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée gpsea_fiches_echat notée inaccessible aux robots.
+- id: apport_openedition_psorbonne_2415
+  title: OpenEdition Books, Éditions de la Sorbonne, chapitre sur l'extension du métropolitain en banlieue (selon Antigravity)
+  url: https://books.openedition.org/psorbonne/2415
+  format: text/html; charset=UTF-8
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7f3d1ab79b17c9351f7b14e0109190b64f27a1d9ddc265b56058293a3c77a57e
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/books.openedition.org__psorbonne_2415.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée openedition_psorbonne_2415 notée inaccessible aux robots.
+- id: apport_www_systra_com_france_project_metro_gran_ment_de_la_ligne_14
+  title: 'SYSTRA : fiche projet désaturation de la ligne 13 par le prolongement de la ligne 14'
+  url: https://www.systra.com/france/project/metro-grand-paris-express-desaturation-de-la-ligne-13-par-le-prolongement-de-la-ligne-14/
+  format: text/html; charset=UTF-8
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: ece53dc73797bf1555dad98b4df4728dac2e330a886863ccc45e136a0852a6b7
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.systra.com__france_project_metro_grand_paris_express_desaturation_de_la_ligne_13_par_le_prolongement_de_la_ligne_14.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13).
+- id: apport_world_architects_com_en_projects_view_4_tations_for_line_14
+  title: 'World-Architects : « 4 new Metro Stations for Line 14 » (AZC)'
+  url: https://world-architects.com/en/projects/view/4-new-metro-stations-for-line-14
+  format: text/html; charset=UTF-8
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: a5c6e64fce3c443d7c0fcd77e087f5995fb88180780d446d963a5ad0e31790da
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/world-architects.com__en_projects_view_4_new_metro_stations_for_line_14.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13).
+- id: apport_cp03082022_gentilly_le_kremlin_bicetre_ligne_14
+  title: 'Ville du Kremlin-Bicêtre : communiqué de presse ligne 14 (3 août 2022)'
+  url: https://www.kremlinbicetre.fr/app/uploads/2022/08/CP03082022-Gentilly-Le-Kremlin-Bicetre-Ligne-14.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7e18a3c3ef4469ab40d0312ea663e7f76008ae261bb3cd55686852d4044b0536
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/CP03082022-Gentilly-Le-Kremlin-Bicetre-Ligne-14.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13).
+- id: apport_idfm_etat-des-ascenseurs
+  title: État des ascenseurs
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/etat-des-ascenseurs/export/
+  format: text/csv; charset=utf-8
+  license: Licence Mobilité
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 83cc4830c416b899a98093560437c2c2e65ef704e6eccca3e7a68df2c507e39b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__etat-des-ascenseurs.csv
+  layer: reference
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée idfm_etat-des-ascenseurs notée inaccessible aux robots.
+- id: apport_160412_avp_moa_l15s_ch_4_1_2_a_4_1_9_livret_2
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0d32c72e9d73e567b68f099b7436c2f2b7a5dc8fb12d67d46c31edc65d2b46b5
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/160412_AVP_MOA_L15S_CH_4_1_2_a_4_1_9_Livret_2.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_170616_avp_du_maitre_d_ouvrage_lignes_14_sud_livret_2_1_194
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: b73f5e847945ad2bbdae15307d0768d2cffb2ab081c50f96b434b3a401fb47b0
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/170616_AVP_du_maitre_d'ouvrage_Lignes_14_Nord__16__17_Sud_-_Livret_2-1-194.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_garesetconnexions_gdn_dp_2015
+  title: SNCF Gares & Connexions, dossier de presse « Gare du Nord, les transformations », juin 2015
+  url: https://www.garesetconnexions.sncf/sites/default/files/field_files/2015-06/gc_dp_gdn-transformations_juin2015_exe_bd.pdf
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: c4f112931ab8b1518413b7c255254076b1d307c42be32ca53a977169694b23f9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/gc_dp_gdn-transformations_juin2015_exe_bd.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Remplace, pour ce fichier, l'entrée garesetconnexions_gdn_dp_2015 notée inaccessible aux robots.
+- id: apport_annales_des_ponts_et_chauss_es_bpt6k1342375c_115
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7b8a64e6b56a69746ae0c74c2bef5da09f74aac0073e17a6d08a0b0696dba15e
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Annales_des_ponts_et_chaussées_[...]_bpt6k1342375c_115.jpeg
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_le_g_nie_civil_revue_bpt6k64898517_1
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: f08aef57eec60a37d8ff98d98301d498aea1e5faef7e6aba06f62ed16b7d8b10
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Le_Génie_civil___revue_[...]_bpt6k64898517_1.jpeg
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_le_g_nie_civil_revue_bpt6k64900724
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4dfce75e525d479b06d11d932240ba6462e15ac325096c18c122e8fd15c0e675
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Le_Génie_civil___revue_[...]_bpt6k64900724.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_le_g_nie_civil_revue_bpt6k64900724_1
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: a8827e721debbac284035b3824da62be95259762806c82b671e7795ec2a30400
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Le_Génie_civil___revue_[...]_bpt6k64900724_1.jpeg
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_le_g_nie_civil_revue_bpt6k6490073j_3
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: cc8589f0a9133a7fce42c8caee71677fdc4746dd408466668d2d8379f1af9307
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Le_Génie_civil___revue_[...]_bpt6k6490073j_3.jpeg
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_h_ark_73873_pf0000856049_0020_3394336a0c_c1036bd608cd8436bd4
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 957dba6629bf65e742bebbf4d237ab52d23d36785537c6bf05f6b41c1ee9f61a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/h__ark__73873_pf0000856049_0020_3394336A0CDE0C1036BD608CD8436BD4.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_170616_avp_du_maitre_d_ouvrage_lignes_14_ud_livret_2_195_388
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 8ce65eb62b7254ccbd56cdc486f34f9dc4e8c7d53155da61f201713f3c7bd6e1
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/170616_AVP_du_maitre_d'ouvrage_Lignes_14_Nord__16__17_Sud_-_Livret_2-195-388.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_170616_avp_du_maitre_d_ouvrage_lignes_14_16_17_sud_livret_3
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 755906c76b3d924742d10cebfdbb2a192b20d385f4efa4d6dce66acf3fc01007
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/170616_AVP_du_maitre_d'ouvrage_Lignes_14_Nord__16__17_Sud_-_Livret_3.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_export486697650010111207
+  title: ''
+  url: null
+  format: null
+  license: Non lue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 8b314e0edb6c3dbebb2f6d759d3992dbed9cfb25d908fd627c5e9512783130e3
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/export486697650010111207.xml
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-13). Adresse d'origine pas encore rattachée dans le journal de l'utilisateur.
+- id: apport_lebonbon_plus_long_changement
+  title: Le Bonbon, « le plus long changement de métro de Paris »
+  url: https://www.lebonbon.fr/paris/societe/metro-plus-long-changement-paris/
+  format: text/html; charset=utf-8
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 2bb7bd89c67335cacb4a65ce2ecb8503872d4a726145c5349ddd2d671f4e6725
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.lebonbon.fr__paris_societe_metro_plus_long_changement_paris.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-13). Remplace, pour ce fichier, l'entrée lebonbon_plus_long_changement notée inaccessible aux robots.
+- id: apport_frahratp_per003_198901
+  title: RATP, « Études-Projets », 1er trimestre 1989 (« La RATP en 1988 »), cote FRAHRATP_PER003_198901
+  url: https://ratp.histolab.fr/uploads/r/null/8/e/1/8e14a5c93c4adc58d2fee53f6b77572b9b57c998d4d37b09645a4e61ff5f075c/FRAHRATP_PER003_198901.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 8e14a5c93c4adc58d2fee53f6b77572b9b57c998d4d37b09645a4e61ff5f075c
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/FRAHRATP_PER003_198901.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14).
+- id: apport_ratp_histolab_fr_index_php_a_p_d_pour_la_station_madeleine
+  title: Archives RATP, cote 4N5 « Avant projet détaillé » de la station Madeleine (Météor), 1992-1996
+  url: https://ratp.histolab.fr/index.php/a-p-d-pour-la-station-madeleine
+  format: text/html; charset=utf-8
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 147bde1d6ad5a72c8eb83af468144d047ed47485551e0dbf46a4be52e43e8124
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ratp.histolab.fr__index_php_a_p_d_pour_la_station_madeleine.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14).
+- id: apport_ratp_histolab_fr_index_php_station_madeleine_4
+  title: Archives RATP, cote 1F268 « Station Madeleine », 1962-1977
+  url: https://ratp.histolab.fr/index.php/station-madeleine-4
+  format: text/html; charset=utf-8
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 19d6232e4ad34b9c1f0783d2360f7e0d477b1cecaff3102e1e470256d366552a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ratp.histolab.fr__index_php_station_madeleine_4.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14).
+- id: apport_histolab_notice_station_pyramides_apd
+  title: 'Archives RATP (Histolab), notice du sous-groupe d''articles 4N8-4N11 « Sation Pyramides » : avant-projet détaillé de l''aménagement des zones publiques de la station Pyramides (ligne 14)'
+  url: https://ratp.histolab.fr/index.php/sation-pyramides
+  format: text/html; charset=utf-8
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 3f40b8a54b566b48f5a9d28584c94c49eea10b6e550bd31bf256f9aa8a273809
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ratp.histolab.fr__index_php_sation_pyramides.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée histolab_notice_station_pyramides_apd notée inaccessible aux robots.
+- id: apport_2026_ojs135_00492229_fr
+  title: RATP, avis TED 492229-2026 (révision générale de 4 trottoirs Thyssen Orinoco FS 985)
+  url: https://ted.europa.eu/fr/notice/492229-2026/pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: b62708e8f569a7d51613e1a988288d14d00b7098b5279bae730171ee605f08aa
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/2026-OJS135-00492229-fr.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14).
+- id: apport_sncfgc_affiche_gares_voisines
+  title: SNCF Gares & Connexions, affiche « gares voisines » (temps de marche entre gares parisiennes)
+  url: https://www.garesetconnexions.sncf/sites/default/files/migrate/station/affiche-gares-voisines.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 5e957f85c5af98fa6b55192713222cb7986be49bf715682ccc84e0cd595f70f8
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/affiche-gares-voisines.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée sncfgc_affiche_gares_voisines notée inaccessible aux robots.
+- id: apport_2026_arp_w_pn_car_pro_pq_ind_final
+  title: SNCF Gares & Connexions, document 2026 « ARP W PN » (Paris-Nord, contenu non vu)
+  url: https://www.garesetconnexions.sncf/sites/default/files/2026-02/2026_ARP_W_PN_CAR_PRO_PQ_IND-FINAL.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 253fdfe1d48587ddb8036f4fd5fd96eb6b5f5b6e6ae3a7da3c5ffcf8520d6589
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/2026_ARP_W_PN_CAR_PRO_PQ_IND-FINAL.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14).
+- id: apport_drieat_scdd_2024_181
+  title: DRIEAT Île-de-France, décision drieat-scdd-2024-181 (objet non vérifié, sortie dans une recherche sur la salle d'échanges)
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/drieat-scdd-2024-181.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 6c15e21f2b7f6e2a328e7804ec2865b50f466e3a25e7e7dcc482ffe805ed550e
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/drieat-scdd-2024-181.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée drieat_scdd_2024_181 notée inaccessible aux robots.
+- id: apport_actu_tunnel_gde_gdn_2025
+  title: Actu.fr, 17 décembre 2025, « À Paris, le tunnel pour relier en quelques minutes à pied les gares de l'Est et du Nord avance bon train »
+  url: https://actu.fr/ile-de-france/paris_75056/a-paris-le-tunnel-pour-relier-en-quelques-minutes-a-pied-les-gares-de-l-est-et-du-nord-avance-bon-train_63585667.html
+  format: text/html; charset=UTF-8
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 0571042214e8ce1ffd70fc96be5ffd1a6451b7bbb9aaedfe98837e05d7e02e29
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/actu.fr__ile_de_france_paris_75056_a_paris_le_tunnel_pour_relier_en_quelques_minutes_a_pied_les_gares_de_l_est_et_du_nord_avance_.html
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée actu_tunnel_gde_gdn_2025 notée inaccessible aux robots.
+- id: apport_bulletindumuseu8muse
+  title: 'Bulletin du Muséum, 2e série, t. 8 (1936), volume complet : planche du profil géologique de la ligne 11 peut-être présente'
+  url: https://archive.org/details/bulletindumuseu8muse
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: de453fee4c620b161a22d4e61f0333a0783e902a50cad9574784ed4b95f38109
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/bulletindumuseu8muse.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14).
+- id: apport_commons_cmp_prospectus_l14_1936
+  title: Prospectus CMP 1936, ouverture de la ligne 14 Porte de Vanves - Bienvenüe (Commons)
+  url: https://upload.wikimedia.org/wikipedia/commons/4/42/Ligne_14_-_Porte_de_Vanves_-_Bienvenue_-_1936.jpg
+  format: image/jpeg
+  license: domaine public (indiqué sur la page Commons)
+  republishable: yes
+  date: '2026-12-14'
+  sha256: 190a52b2e689e627cd6b7715643e08d49ee0714dd5c6519a17d9663eb3a50a9c
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Ligne_14_-_Porte_de_Vanves_-_Bienvenue_-_1936.jpg
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée commons_cmp_prospectus_l14_1936 notée inaccessible aux robots.
+- id: apport_commons_clh_track_map
+  title: Plan des voies du RER à Châtelet - Les Halles (Commons, Matsukaze)
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a5/Gare_de_Chatelet_Les_Halles_track_map.svg
+  format: image/svg+xml
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 74daac2553b65323275c324c4374ec2232101bb54f07e4c6f056eb9ecb1de045
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Gare_de_Chatelet_Les_Halles_track_map.svg
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée commons_clh_track_map notée inaccessible aux robots.
+- id: apport_commons_complexe_souterrain_chatelet
+  title: Plan du complexe souterrain Métro/RER de Châtelet (Commons, 2007)
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f2/Complexe_souterrain_Ch%C3%A2telet.svg
+  format: image/svg+xml
+  license: Non précisée (document public)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 2b95bef42a77d4582a272b318bdabc8773066486bb9d96cf29efa6b485cc2e0b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Complexe_souterrain_Châtelet.svg
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée commons_complexe_souterrain_chatelet notée inaccessible aux robots.
+- id: apport_ratp_livret_accessibilite_l6
+  title: 'RATP, « L6 - livret par station » (accessibilité : cheminements, escaliers, ascenseurs)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1692617312/bonjour-web/Site-L6-LivretParStationDb.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 21a2243118a8b288a5eefc241764ca1312ead2299660feef2aff003c4531b9d7
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Site-L6-LivretParStationDb.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_livret_accessibilite_l6 notée inaccessible aux robots.
+- id: apport_ratp_bonjour_plan_nation
+  title: RATP (Bonjour RATP), PDF de la gare Nation
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1669200942/bonjour-web/nation.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 6b23d2321b70b69ca5d070f34e4a226b8996b1b125bb4e618b261a914ee699f3
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/nation.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_bonjour_plan_nation notée inaccessible aux robots.
+- id: apport_ratp_livret_rer_b_par_station
+  title: 'RATP : « Site RER B, livret par station » (accessibilité, plans de gares probables)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1692617322/bonjour-web/Site-RER-B-LivretParStationDb.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 03b03f44e6eac5a1c874263f0509cf62a60bac5cee521cf1851a36c00df200d0
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Site-RER-B-LivretParStationDb.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_livret_rer_b_par_station notée inaccessible aux robots.
+- id: apport_ratp_livret_accessibilite_l8
+  title: 'RATP, mission accessibilité : « L8 - livret par station » (circulations, ascenseurs, escaliers de chaque station de la ligne 8)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1686302016/bonjour-web/L8-LivretParStationDb.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: cca032f1e1a8e1d4f6ca1e966745252bb9b30a8882f05a798701aa6094c98563
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/L8-LivretParStationDb.pdf
+  layer: interiors
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_livret_accessibilite_l8 notée inaccessible aux robots.
+- id: apport_site_l5_livretparstationdb
+  title: 'RATP, « L5 - livret par station » (accessibilité : cheminements, escaliers, ascenseurs)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1692617310/bonjour-web/Site-L5-LivretParStationDb.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: acb4a5e1fa17b001feda99f5c3910f57b1eecb21490e77aa829c2530ee8e9890
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Site-L5-LivretParStationDb.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14).
+- id: apport_site_l7_livretparstationdb
+  title: 'RATP, « L7 - livret par station » (accessibilité : cheminements, escaliers, ascenseurs)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1692617314/bonjour-web/Site-L7-LivretParStationDb.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 7970685d023d708ee7fe98a6452f77f4aaeffb5e6d1e2a9679305b13d79107f6
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Site-L7-LivretParStationDb.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14).
+- id: apport_site_l11_livretparstationdb
+  title: 'RATP, « L11 - livret par station » (accessibilité : cheminements, escaliers, ascenseurs)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1692617296/bonjour-web/Site-L11-LivretParStationDb.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 21e8ed4296f9ae0001af1bee69e58d2f5550b954713931ad9815c7568943f88f
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Site-L11-LivretParStationDb.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14).
+- id: apport_ratp_livrets_accessibilite_l4_l5_l7_l11_l12_l13
+  title: RATP (Bonjour RATP), livrets d'accessibilité « par station » des lignes 4, 5, 7, 11, 12 et 13 (stations de correspondance de la ligne 2)
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1692617298/bonjour-web/Site-L12-LivretParStationDb.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: a191e37ad1f3eff0d33d8c629479141d25df97d89749d8c6bf9f0f0ccf8e3f59
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Site-L12-LivretParStationDb.pdf
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_livrets_accessibilite_l4_l5_l7_l11_l12_l13 notée inaccessible aux robots.
+- id: apport_stif_256_l15s_del_avp_ratp
+  title: 'STIF : délibération n° 256 (avant-projet RATP des adaptations de stations en correspondance avec la ligne 15 Sud, dont Créteil - L''Échat)'
+  url: http://www.stif.org/IMG/pdf/256-l15s-del-avp-ratp.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: d877ce52193a3928ccdfbf45b71ac4084ba922b7931f925f5567f078d84ad09b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/256-l15s-del-avp-ratp.pdf
+  layer: interiors
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée stif_256_l15s_del_avp_ratp notée inaccessible aux robots.
+- id: apport_cpdp_eole_configuration_tunnel
+  title: 'CPDP débat public Eole 2010 : configuration du tunnel, fonctionnalités des gares, dossier du maître d''ouvrage'
+  url: https://cpdp.debatpublic.fr/cpdp-rer-e/DOCS/ETUDES_COMPLEMENTAIRES/CONFIGURATION_TUNNEL.PDF
+  format: application/pdf
+  license: Inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 5d8dc993f735e9457425065b0a287dd2b01fdc1bc1f6849c0ce54ccf47799070
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/CONFIGURATION_TUNNEL.PDF
+  layer: null
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée cpdp_eole_configuration_tunnel notée inaccessible aux robots.
+- id: apport_cpdp_grandparis_doc_cb59
+  title: CPDP Grand Paris (2010), document NTSP_DOCUMENT_FILE_DOWNLOADCB59
+  url: https://cpdp.debatpublic.fr/cpdp-grandparis/site/DEBATPUBLIC_GRANDPARIS_ORG/_SCRIPT/NTSP_DOCUMENT_FILE_DOWNLOADCB59.PDF
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 2e612faded43e8c8e89ec1992353b835f29d0c696990909e8cbec8aca543a414
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/NTSP_DOCUMENT_FILE_DOWNLOADCB59.PDF
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée cpdp_grandparis_doc_cb59 notée inaccessible aux robots.
+- id: apport_trid_gare_de_lyon_project
+  title: TRB TRID, notice « Gare de Lyon project, France » (notice bibliographique n° 168528)
+  url: https://trid.trb.org/view/168528
+  format: text/html; charset=utf-8
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 55a792254bb066bce2548d88c93b363822656ebd081d71d9d28cf90787734af5
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/trid.trb.org__view_168528.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (par son outil de téléchargement, 2026-12-14). Remplace, pour ce fichier, l'entrée trid_gare_de_lyon_project notée inaccessible aux robots.
+- id: apport_627c6201_55e6_4bf1_8d88_72231df2f798_160_2_a_5_2_2_livret_4
+  title: Ligne 15 Sud, avant-projet du maître d'ouvrage, livret 4 (chapitres 4.2 à 5.2.2, 182 pages)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/627c6201-55e6-4bf1-8d88-72231df2f798_160412_AVP_MOA_L15S_CH_4_2_a_5_2_2_Livret_4.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 0051ba0453151faa056c80080d2080d71123ea14471fefbeba38711f806ebe80
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/627c6201-55e6-4bf1-8d88-72231df2f798_160412_AVP_MOA_L15S_CH_4_2_a_5_2_2_Livret_4.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_le_genie_civil_t78_n13_1921_bpt6k6490073j
+  title: L. Biette, même article (2e partie), Le Génie civil, t. LXXVIII, n° 13, 1921, p. 267-271, avec planche II
+  url: https://gallica.bnf.fr/ark:/12148/bpt6k6490073j
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4a2463a42c5ba812f6ee46312cb77cfb249907912ac51f1a128f4e650121293c
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Le_Genie_civil_t78_n13_1921_bpt6k6490073j.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_le_genie_civil_t62_n02_1912_bpt6k64898517
+  title: 'Le Génie civil, t. LXII, n° 2 (9 novembre 1912) : piste Antigravity, non vérifiée (ligne 7, Porte de la Villette / Riquet ?)'
+  url: https://gallica.bnf.fr/ark:/12148/bpt6k64898517
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 8419afcf9329791adf37e4460e5097ba36bac3acd5049c86fad88ee06148ee35
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Le_Genie_civil_t62_n02_1912_bpt6k64898517.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_gallica_annales_ponts_1934_bardout_pont_de_sevres
+  title: G. Bardout, note sur l'exécution de la station Pont de Sèvres, Annales des Ponts et Chaussées, 1934 (selon Antigravity)
+  url: https://gallica.bnf.fr/ark:/12148/bpt6k1342375c/f115
+  format: application/pdf
+  license: domaine public probable (conditions Gallica)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 84f428f69f2fbf9d9fce6029c40cd7db404777098304c150582ef0d259a5aad0
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Annales_Ponts_Chaussees_1934_bpt6k1342375c.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée gallica_annales_ponts_1934_bardout_pont_de_sevres notée inaccessible aux robots.
+- id: apport_gallica_plaquette_gare_est_1931
+  title: Compagnie des chemins de fer de l'Est, « La gare de l'Est » (plaquette), Paris, Dewambez, 1931 (Gallica)
+  url: https://gallica.bnf.fr/ark:/12148/bpt6k5759348q
+  format: application/pdf
+  license: inconnue (domaine public probable)
+  republishable: non
+  date: '2026-12-14'
+  sha256: c2107a4fd06e57b1f9bbff16a713daaa778514e01b237443aa85dffdd64ac2af
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/La_gare_de_l_Est_1931_bpt6k5759348q.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée gallica_plaquette_gare_est_1931 notée inaccessible aux robots.
+- id: apport_revue_generale_chemins_de_fer_1937_bpt6k6471719x
+  title: 'Revue générale des chemins de fer, 1er avril 1937 (piste Antigravity : mise en service de l''ancienne ligne 14 Porte de Vanves - Bienvenüe)'
+  url: https://gallica.bnf.fr/ark:/12148/bpt6k6471719x/f9
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 137ce713b51d1458ed0ead22d2a7e0fc122b922b445bdc2c7af694a06411f1b9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Revue_generale_chemins_de_fer_1937_bpt6k6471719x.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_m1vdf_piece_i_annexes1
+  title: IDFM, enquête publique M1 Val de Fontenay, pièce I, annexes (tome 1)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/171a8e41-5e88-4618-9a5b-b139007e1839_M1-VDF_Piece_I_Annexes-1.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 20551047dd6feffbf70862a2e9f624ac49286f7c1c62a8995944294ee6b29f68
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/171a8e41-5e88-4618-9a5b-b139007e1839_M1-VDF_Piece_I_Annexes-1.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_m1vdf_piece_i_annexes1 notée inaccessible aux robots.
+- id: apport_idfm_ce_conclusions_vdf
+  title: Commission d'enquête, conclusions et avis motivé, pôle gare Val de Fontenay (2021)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/23d74177-fa9f-448b-bb66-fb006598a0da_CE-conclusions-avis-motive.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 8613f4bca9c64a575249a377a7df0986bddcbe6bf10baabbe551ec64c7839297
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/23d74177-fa9f-448b-bb66-fb006598a0da_CE-conclusions-avis-motive.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_ce_conclusions_vdf notée inaccessible aux robots.
+- id: apport_idfm_m1vdf_schema_principe_2019
+  title: IDFM, schéma de principe du prolongement de la ligne 1 (2019)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/249c13b4-7b6d-4ca0-8e48-36ccd6639e00_ScheCC81ma-de-Principe-PL1-site.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 46ae63acce1f890b7f79a3997dbcd990b39f81438a86216733d40931a8a28de1
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/249c13b4-7b6d-4ca0-8e48-36ccd6639e00_ScheCC81ma-de-Principe-PL1-site.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_m1vdf_schema_principe_2019 notée inaccessible aux robots.
+- id: apport_idfm_lettre_info_vdf
+  title: IDFM, lettre d'information pôle gare Val de Fontenay
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/461930ce-2f29-487c-b0d3-bdbbc62ba33e_IDFM-Lettre-info-VDF-VF.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: bd0223a2361e7f02075e0a7d0ba7594be517912eb8b7685104520c56c0585ba9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/461930ce-2f29-487c-b0d3-bdbbc62ba33e_IDFM-Lettre-info-VDF-VF.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_lettre_info_vdf notée inaccessible aux robots.
+- id: apport_6de98565_b3eb_4252_b8e6_5739ed8186a8_fiche_metro14_sud
+  title: IDFM, fiche projet « métro 14 sud »
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/6de98565-b3eb-4252-b8e6-5739ed8186a8_fiche-metro14-sud.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 64edc3c222430a8072c4660c5e4a649966c0c8135cfd8f83398d942c35f06ea9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/6de98565-b3eb-4252-b8e6-5739ed8186a8_fiche-metro14-sud.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_docp_lgne_2015
+  title: STIF, Dossier d'objectifs et de caractéristiques principales « Liaison Gare du Nord - Gare de l'Est », octobre 2015
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/7e4068d5-cf50-4386-975a-d673cd41cf08_DOCP-LGNE-STIF-2015.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: a67935707212ca53ecf7610a51876de1ebaef2e5d2d0e4d7e6fc6637814a893a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/7e4068d5-cf50-4386-975a-d673cd41cf08_DOCP-LGNE-STIF-2015.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_docp_lgne_2015 notée inaccessible aux robots.
+- id: apport_idfm_m1vdf_piece_e_ch3
+  title: IDFM, enquête publique M1 Val de Fontenay, pièce E, étude d'impact, chapitre 3 « Description du projet »
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/98cf0463-d778-4b06-942a-f36362a78fc2_M1-VDF_Piece_E_Chapitre-3-Description-projet.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 9ece82fb4fd72464a78d56e6f8a5824d9bc8042eee227ca209e52e9b018447b7
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/98cf0463-d778-4b06-942a-f36362a78fc2_M1-VDF_Piece_E_Chapitre-3-Description-projet.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_m1vdf_piece_e_ch3 notée inaccessible aux robots.
+- id: apport_idfm_m1_concertation_2026_dossier
+  title: IDFM, prolongement M1, dossier de concertation préalable 2026 (version complète)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/O6P9CnRMeKrHxOfi_ProlongementM1-DossierConcertation-Complet.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 185ff118fe32bfdc458c098bc1ce29a8b92598c5ab35e7bd014043c886a9e54e
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/O6P9CnRMeKrHxOfi_ProlongementM1-DossierConcertation-Complet.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_m1_concertation_2026_dossier notée inaccessible aux robots.
+- id: apport_zp5f5b5lenntxxgd_cde1a899_7161_484b_9be3_ntattendu2cestouver
+  title: 'Dossier de presse : prolongement de la ligne 14 entre Saint-Lazare et Mairie de Saint-Ouen (2020)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/Zp5f5B5LeNNTxXGd_cde1a899-7161-484b-9be3-21bdad74fb8d_Leprolongementdelaligne14entrelesstationsSaint-LazareetMairiedeSaint-OuenE28093RC3A9gionC38Ele-de-France_tantattendu2Cestouvert21.pdf
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 164ed54a2766badccab92fd1afd49a7a89452915d748a880c38b14d0d895debf
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Zp5f5B5LeNNTxXGd_cde1a899-7161-484b-9be3-21bdad74fb8d_Leprolongementdelaligne14entrelesstationsSaint-LazareetMairiedeSaint-OuenE28093RC3A9gionC38Ele-de-France_tantattendu2Cestouver
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_zx9yuk8jqartz32u_2024_10_7_t8s_rapport_comenquete_red
+  title: 'Prolongement du T8 au sud : rapport de la commission d''enquête (2024)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/Zx9YuK8jQArTz32U_2024-10-7_T8S_Rapport_ComEnquete-RED.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 490058f2f897a10265232c173c2fe2287d9f6f1c376b7a1773230d91c6e50358
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Zx9YuK8jQArTz32U_2024-10-7_T8S_Rapport_ComEnquete-RED.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_m1vdf_rapport_commission_2022
+  title: Rapport de la commission d'enquête, prolongement de la ligne 1 (avril 2022)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/ba5e79b0-5c19-4091-aff2-d0d3ef54bf71_Rapport-Enqu%C3%AAte-ligne-1-du-m%C3%A9tro-au-6-avril-2022.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 95dde12ff9c1432c53403bab0d2e7237a34f0b5b537ff0599bab7837c95798dc
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ba5e79b0-5c19-4091-aff2-d0d3ef54bf71_Rapport-Enquête-ligne-1-du-métro-au-6-avril-2022.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_m1vdf_rapport_commission_2022 notée inaccessible aux robots.
+- id: apport_d94c9cee_e54c_47ed_bd78_5badd25029a1_fiche_metro14_nord
+  title: IDFM, fiche projet « métro 14 nord »
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/d94c9cee-e54c-47ed-bd78-5badd25029a1_fiche-metro14-nord.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: f6eb518ff3046fd2f28d2df1d1a446849a84fd2771691f4cc098e4b7664ff61a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/d94c9cee-e54c-47ed-bd78-5badd25029a1_fiche-metro14-nord.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_depliant_concertation_tripole
+  title: IDFM, dépliant de concertation « Tripôle Gare de Lyon - Bercy - Austerlitz » (2018)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/0c4eb228-dd7d-463d-b9e8-30c27e0b251c_depliant-concertation-tripole.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 40cb81c1ac7da6cbf316fd33d2efbc89101d584e45a32a0185c03ef1d4c79176
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/0c4eb228-dd7d-463d-b9e8-30c27e0b251c_depliant-concertation-tripole.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_depliant_concertation_tripole notée inaccessible aux robots.
+- id: apport_idfm_comite_ligne_rer_b_2017
+  title: 'IDFM : comité de ligne RER B du 28/06/2017, synthèse (étude de correspondance RER B - M4 à Saint-Michel possible)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/0fb9b52a-5fef-41c4-920b-64b2f6423756_STIF_Comit%C3%A9+de+ligne_RER+B_280617_Synth%C3%A8se.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: a1817fc0036d7f82e6747491991b1055da02da5306cbd8fe1cdf44abfb101893
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/0fb9b52a-5fef-41c4-920b-64b2f6423756_STIF_Comité+de+ligne_RER+B_280617_Synthèse.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_comite_ligne_rer_b_2017 notée inaccessible aux robots.
+- id: apport_109c3052_4400_4c65_b2dd_e839d35e8578_fp_etro_14_st_ouen_mel
+  title: IDFM, fiche projet 2018 « Métro 14 Saint-Ouen »
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/109c3052-4400-4c65-b2dd-e839d35e8578_FP-2018_Metro-14-St-Ouen_MEL.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 56df6cd3af2feab66812c0ace7669a2ee25feeb21cd4f4dbec7a74b0f1803cc9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/109c3052-4400-4c65-b2dd-e839d35e8578_FP-2018_Metro-14-St-Ouen_MEL.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_179b9682_c0dd_4d1a_8b77_e934647d5aaa_fp_2018_metro_4_mel
+  title: Île-de-France Mobilités, fiche projet 2018 « Métro 4 » (prolongement Montrouge - Bagneux)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/179b9682-c0dd-4d1a-8b77-e934647d5aaa_FP-2018_Metro-4_MEL.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 0d727ddec80ff26ce953b5dd489117a1895057ab49be59ee725a645739d8d22b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/179b9682-c0dd-4d1a-8b77-e934647d5aaa_FP-2018_Metro-4_MEL.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_5960492d_c1fa_4b80_9ea5_6646ffecfe0a_sd_ne_15_mai_2012_v3_d
+  title: STIF, schéma directeur du RER A, comité de ligne du 15 mai 2012
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/5960492d-c1fa-4b80-9ea5-6646ffecfe0a_SD+RER+A+Comit%C3%A9+Ligne+15+mai+2012+v3+d.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: fb61d269e4fbfa2f461161a931c2e4288b234b0f92f5b44394529ff0a6c0d797
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/5960492d-c1fa-4b80-9ea5-6646ffecfe0a_SD+RER+A+Comité+Ligne+15+mai+2012+v3+d.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_6478990d_ae12_4a2a_9caf_63067dc9c76f_le_s_et_100_accessible
+  title: 'IDFM, « gare de l''Est - gare du Nord : une correspondance en moins de 6 minutes et 100 % accessible »'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/6478990d-ae12-4a2a-9caf-63067dc9c76f_%C3%8Ele-de-France-Mobilit%C3%A9s-gare-de-LEst-gare-du-Nord-une-correspondance-en-moins-de-6-minutes-et-100-accessible.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: b9d962769b71a45b427b14dca9fff9b7035a66805b9f42754004fd800d24a3d5
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/6478990d-ae12-4a2a-9caf-63067dc9c76f_Île-de-France-Mobilités-gare-de-LEst-gare-du-Nord-une-correspondance-en-moins-de-6-minutes-et-100-accessible.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_comites_travaux_rer_c
+  title: 'Île-de-France Mobilités : comités de ligne / travaux du RER C (20/06/2019 ; grands travaux été 2021-2022 ; 07/05/2026 lignes C et V)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/8aee9a20-81ae-4d3d-ad92-7928c0a7c7c5_Comit%C3%A9+de+ligne+Travaux+RER+C+20062019-+VF.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: f36d4e1331737a00ab138d7d96f793037fad6eb65c0592e1f631a0fafe0547b5
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/8aee9a20-81ae-4d3d-ad92-7928c0a7c7c5_Comité+de+ligne+Travaux+RER+C+20062019-+VF.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_comites_travaux_rer_c notée inaccessible aux robots.
+- id: apport_idfm_comite_travaux_rer_a_oct2026
+  title: IDFM/RATP, comité travaux RER A, octobre 2026 (nouvel accès tête quai 2 à Nation, échafaudages)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/GtO6Kjkt_uYapO0B_Comit%C3%A9sTravaux_Octobre2026_RATP_RERA-1.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 1b2c69c0ae3bfc19ba2e755f91604dc0124f93c35d4ff4f759af975def72899c
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/GtO6Kjkt_uYapO0B_ComitésTravaux_Octobre2026_RATP_RERA-1.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_comite_travaux_rer_a_oct2026 notée inaccessible aux robots.
+- id: apport_idfm_comite_ligne_rer_e_2026_06
+  title: Île-de-France Mobilités, comité de ligne RER E du 24/06/2026 (présentation)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/H-oaVhdINw8A5S0B_Comit%C3%A9ligneRERE24_06_2026.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: e5e1addb6443e1a434da354f312826b6ce8c00c6397369cd54de200bc1879ab3
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/H-oaVhdINw8A5S0B_ComitéligneRERE24_06_2026.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_comite_ligne_rer_e_2026_06 notée inaccessible aux robots.
+- id: apport_hdfrzr1l4ev8w8lg_pr_stravauxs1et_2026m_t_amwayassos_260414_1
+  title: 'IDFM / RATP : présentation des travaux S1 / été 2026 métro et tramway aux associations'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/HDfRzR1l4EV8W8lG_Pr%C3%A9sTravauxS1Et%C3%A92026M%C3%A9troTramwayAssos_260414-1.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: ae78d78ee3200f8c6c2921fe4aae02a4c29d607d440894d7e1389ec0c8fcd6f9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/HDfRzR1l4EV8W8lG_PrésTravauxS1Eté2026MétroTramwayAssos_260414-1.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_dpi_2017_rer_e_prolongement
+  title: Île-de-France Mobilités, dossier de presse / DPI 2017 « Train E prolongement »
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/a08e3ef8-7498-4fe6-9db2-c043f38e1ec9_DPI+2017+TRAIN-E-Prolongement.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: e3c350c7bdaade6a69ba4cffe6d49c878398db896f299214776122b176e1b88f
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/a08e3ef8-7498-4fe6-9db2-c043f38e1ec9_DPI+2017+TRAIN-E-Prolongement.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_dpi_2017_rer_e_prolongement notée inaccessible aux robots.
+- id: apport_f5f965d3_50e4_4fa0_8c42_a8c91cf939d7_cdl_2021_2022_vf_idfm_1
+  title: IDFM, comité de ligne grands travaux RER C (été 2021, 2022...)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/f5f965d3-50e4-4fa0-8c42-a8c91cf939d7_CDL+Grands+Travaux+RER+C+%28%C3%A9t%C3%A9+2021+2022..%29+VF_IDFM-1.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4d3eba6a6c9f270d30781590bdb638d1ae77b8e2579d6716e593a4be72a9ffb7
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/f5f965d3-50e4-4fa0-8c42-a8c91cf939d7_CDL+Grands+Travaux+RER+C+(été+2021+2022..)+VF_IDFM-1.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_pole_gdn_gde_fiche_2018
+  title: Île-de-France Mobilités, fiche projet 2018 « Pôle Gare du Nord - Gare de l'Est » et note « gare de l'Est - gare du Nord, une correspondance en moins de 6 minutes et 100 % accessible »
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/f8b37e18-319d-47e6-ab43-3e7170466a3d_FP-2018_Pole-GDN-GDE_MEL.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: e9e6fcdf683dd23018940d0f4ceec4f9ff98abce27dca39e3ca68a8b0dffc786
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/f8b37e18-319d-47e6-ab43-3e7170466a3d_FP-2018_Pole-GDN-GDE_MEL.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_pole_gdn_gde_fiche_2018 notée inaccessible aux robots.
+- id: apport_lemis54htqnyjqsu_260507comit_txidfmlignescetv_1
+  title: IDFM, comité travaux lignes C et V du 07/05/2026
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/lEMIs54htqnYjQsU_260507Comit%C3%A9TxIDFMLignesCetV-1.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: dd51b0d9e8c3b44bdf8d36184ca0a90987d52bb35bf2319d698d1b243d116c98
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/lEMIs54htqnYjQsU_260507ComitéTxIDFMLignesCetV-1.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_comite_travaux_rer_a_20260518_cr
+  title: IDFM, compte rendu du comité travaux RER A et P du 18 mai 2026
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/oLqjOGrfhkiKiXrC_CRComit%C3%A9travauxAEetPdu18052026.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 04f4668191f5274ade0c967b0cc800527ee30c0dc4e14a5dc8cc1bb3a9e13999
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/oLqjOGrfhkiKiXrC_CRComitétravauxAEetPdu18052026.pdf
+  layer: rer
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_comite_travaux_rer_a_20260518_cr notée inaccessible aux robots.
+- id: apport_v7fltyxreacwq0vp_261020comit_txidfmlignec
+  title: IDFM, comité travaux ligne C (20 octobre 2026)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/v7FltYxReACwQ0VP_261020Comit%C3%A9TxIDFMLigneC.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 7a95299b6b7a10ab6c89d193ffbbc5587eaf11be034a87529048300d8228c47f
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/v7FltYxReACwQ0VP_261020ComitéTxIDFMLigneC.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_comite_travaux_rer_a_20260518_presentation
+  title: IDFM / RATP, présentation du comité travaux RER A du 18 mai 2026 (v2)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/ylVObRSILSTmNsMQ_RERA_Comit%C3%A9travauxdu180526_IDFM_v2-1.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 8f2759a9f2e44876568db981bfb43ce761841eb17ec9ef7e16e3cedec49b7e06
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/ylVObRSILSTmNsMQ_RERA_Comitétravauxdu180526_IDFM_v2-1.pdf
+  layer: rer
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_comite_travaux_rer_a_20260518_presentation notée inaccessible aux robots.
+- id: apport_idfm_concertation_rer_a_vdf_2018
+  title: IDFM, bilan de la concertation « nouvelle sortie et passage souterrain allée des Sablons », Val de Fontenay (juin 2018)
+  url: https://iledefrance-mobilites.fr/medias/portail-idfm-projets/c5d7726f-45c4-44fc-8290-5cfc05b267c2_Concertation_RER-A_Val_de_Fontenay_01-06-18-BD.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 84835c9b014e30728cc41af6de943f7ed0c01dbe103af3d50d09e65384d58f0c
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/c5d7726f-45c4-44fc-8290-5cfc05b267c2_Concertation_RER-A_Val_de_Fontenay_01-06-18-BD.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_concertation_rer_a_vdf_2018 notée inaccessible aux robots.
+- id: apport_idfm_c1_info_riverains_pdl_2023
+  title: 'Île-de-France Mobilités, Câble C1 : information riverains Créteil - Pointe du Lac (août 2023 ; accès au quai M8 par la mezzanine du bâtiment voyageurs, passerelle sur la voie)'
+  url: https://iledefrance-mobilites.fr/medias/portail-idfm-projets/fb1543ca-a8f4-435e-9722-a6e4de835fa3_IDFM_C1_230822_IR+Cr%C3%A9teil-PDL_A5+EXE+BD+PAP.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4684c9fade742d7aab41b5d050310fa238dfdf5d8f5d054c59a20f9604d3dacf
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/fb1543ca-a8f4-435e-9722-a6e4de835fa3_IDFM_C1_230822_IR+Créteil-PDL_A5+EXE+BD+PAP.pdf
+  layer: interiors
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_c1_info_riverains_pdl_2023 notée inaccessible aux robots.
+- id: apport_idfm_renovation_gare_saint_michel_notre_dame
+  title: IDFM, actualité « La gare Saint-Michel Notre-Dame rouvre ses portes » (2023)
+  url: https://www.iledefrance-mobilites.fr/actualites/renovation-gare-saint-michel-notre-dame
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 72ddedf4b5473f59c4713a8b67f6d3849d498bb8500f88d3aee4de1df908dfbe
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/idfm_renovation-gare-saint-michel-notre-dame.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_idfm_montparnasse_accessible_ligne4
+  title: Île-de-France Mobilités, « Montparnasse de nouveau accessible pour la ligne 4 » (actualité)
+  url: https://www.iledefrance-mobilites.fr/en/actualites/montparnasse-de-nouveau-accessible-ligne-4
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 075c7fe0f8d3457dede6dc5ae7befec24458ae1f1ff2a8eb46e36ecfb52d5681
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/idfm_montparnasse-de-nouveau-accessible-ligne-4.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée idfm_montparnasse_accessible_ligne4 notée inaccessible aux robots.
+- id: apport_ratp_un_jour_une_station_bastille
+  title: 'RATP, « Un jour, une station : Bastille »'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-bastille
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: ba58bc2e9562bf2f6eaf4492b4a49ee94502fa22f3fbcbcaf3f683b6df5678c9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_coulisses_au_quotidien_un_jour_une_station_bastille.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_un_jour_une_station_bastille notée inaccessible aux robots.
+- id: apport_www_ratp_fr_decouvrir_coulisses_au_quoti_n_cluny_la_sorbonne
+  title: 'RATP, « Un jour, une station : Cluny - La Sorbonne »'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-cluny-la-sorbonne
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 323ac02eb32719785c6284ca4b3505016e73bb251199ce0d4b438d55a6604139
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_coulisses_au_quotidien_un_jour_une_station_cluny_la_sorbonne.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_ratp_un_jour_une_station_austerlitz_viaduc
+  title: 'RATP, « Un jour, une station : Gare d''Austerlitz, la station au viaduc »'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-gare-dausterlitz-la-station-au-viaduc
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 0a1811cffc09859fcf599688295d8090a7d50d26a3868cb7ae4159935ff5a439
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_coulisses_au_quotidien_un_jour_une_station_gare_dausterlitz_la_station_au_viaduc.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_un_jour_une_station_austerlitz_viaduc notée inaccessible aux robots.
+- id: apport_ratp_un_jour_une_station_sevres_babylone
+  title: 'RATP, « Un jour, une station : Sèvres - Babylone, l''apogée du style Nord-Sud » (page coulisses)'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-sevres-babylone-lapogee-du-style-nord-sud
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 86aa830c1ef20f7fd7380c88a4fc4a9b07f530fdb7f8527c449aa268421cae9a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_coulisses_au_quotidien_un_jour_une_station_sevres_babylone_lapogee_du_style_nord_sud.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_un_jour_une_station_sevres_babylone notée inaccessible aux robots.
+- id: apport_ratp_un_jour_une_station_stalingrad
+  title: 'RATP, « Un jour, une station : Stalingrad » (page coulisses)'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-stalingrad
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 2557a6c0cd337994b982cb2ede6235b775de89d070082c3a9ab0ad3f1beb9884
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_coulisses_au_quotidien_un_jour_une_station_stalingrad.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_un_jour_une_station_stalingrad notée inaccessible aux robots.
+- id: apport_www_ratp_fr_decouvrir_patrimoine_histoire_metro_ligne_10
+  title: RATP, « Histoire de la ligne 10 » (page patrimoine)
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-metro-ligne-10
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 77b04e88cbcfdb98aa3bf7d0e828ee4b24a32f4c2d4c150c43ea4a36114f2e1d
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_metro_ligne_10.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_ratp_patrimoine_m13
+  title: 'RATP, « Une ligne, une histoire : ligne 13 » et page La Fourche'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-metro-ligne-13
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 302aa7d79a1accc2903eac624e0ed541024dbab8c1624178b790e8bec46ca5fe
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_metro_ligne_13.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_patrimoine_m13 notée inaccessible aux robots.
+- id: apport_ratp_patrimoine_lignes
+  title: 'ratp.fr : pages « histoire de la ligne » 10 à 14 et état des équipements'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-metro-ligne-14
+  format: text/html
+  license: Inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 73a3780f0051849b21fc2bd427deb1a441a0c81b1e9892fb767713a7127090d1
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_metro_ligne_14.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_patrimoine_lignes notée inaccessible aux robots.
+- id: apport_ratp_patrimoine_histoire_bastille
+  title: RATP, « Histoire de la station Bastille » (page patrimoine)
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-bastille
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 0a03a72fd547b1c1b3a5c17c1b2eda2780aa365ca546d88fcde10a3744c81013
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_station_bastille.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_patrimoine_histoire_bastille notée inaccessible aux robots.
+- id: apport_www_ratp_fr_decouvrir_patrimoine_histoir_n_cluny_la_sorbonne
+  title: RATP, page patrimoine « Histoire de la station Cluny - La Sorbonne »
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-cluny-la-sorbonne
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 323ac02eb32719785c6284ca4b3505016e73bb251199ce0d4b438d55a6604139
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_station_cluny_la_sorbonne.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_ratp_histoire_station_gare_austerlitz
+  title: 'RATP, « Patrimoine : histoire de la station Gare d''Austerlitz » (lignes 5 et 10)'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-gare-austerlitz
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 0a1811cffc09859fcf599688295d8090a7d50d26a3868cb7ae4159935ff5a439
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_station_gare_austerlitz.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_histoire_station_gare_austerlitz notée inaccessible aux robots.
+- id: apport_ratp_histoire_station_gdl
+  title: RATP, page « Histoire de la station Gare de Lyon »
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-gare-de-lyon
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 16d222dc967a767a35beae1f07c97bdaf7224bffd8603e9131a6d602e1b4ffad
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_station_gare_de_lyon.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_histoire_station_gdl notée inaccessible aux robots.
+- id: apport_ratp_histoire_station_montparnasse_bienvenue
+  title: RATP, « Histoire de la station Montparnasse-Bienvenüe » (page patrimoine)
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-montparnasse-bienvenue
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: ccf4ba150f0609ea92bfd0114dc84ba2d877f7ed3399089764902c547a9cacea
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_station_montparnasse_bienvenue.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_histoire_station_montparnasse_bienvenue notée inaccessible aux robots.
+- id: apport_ratp_histoire_station_sevres_babylone
+  title: RATP, « Histoire de la station Sèvres - Babylone » (page patrimoine)
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-sevres-babylone
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 6cba1659c0f935298b81e5672a552c250cb364c6b1efb9a916581d1ffb97a499
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_station_sevres_babylone.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_histoire_station_sevres_babylone notée inaccessible aux robots.
+- id: apport_ratp_histoire_station_stalingrad
+  title: RATP, « Histoire de la station Stalingrad » (page patrimoine)
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-stalingrad
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 3a1e8b414d6df4ef9373d6992d46f7aee9796dd326b07c3e588a8b8818215482
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_histoire_station_stalingrad.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_histoire_station_stalingrad notée inaccessible aux robots.
+- id: apport_www_ratp_fr_decouvrir_patrimoine_lavatories_trocadero
+  title: RATP, page patrimoine « Lavatories Trocadéro »
+  url: https://www.ratp.fr/decouvrir/patrimoine/lavatories-trocadero
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 860a7ba4299ca1c8693f7d2d1ff12296dbc26bd52f3073d39c28e3f4bce33936
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__decouvrir_patrimoine_lavatories_trocadero.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_ratp_un_jour_une_station_montparnasse
+  title: 'RATP, « Un jour, une station : Montparnasse-Bienvenüe, hommage au père du métro »'
+  url: https://www.ratp.fr/en/decouvrir/coulisses/au-quotidien/un-jour-une-station-montparnasse-bienvenue-hommage-au-pere-du
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 27aad3da720ab5dad53fb724a8a9e45cf8f0d91b5d882c0d251d387dcfd4a3a9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__en_decouvrir_coulisses_au_quotidien_un_jour_une_station_montparnasse_bienvenue_hommage_au_pere_du.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_un_jour_une_station_montparnasse notée inaccessible aux robots.
+- id: apport_ratp_page_prolongement_m1_vdf
+  title: RATP, page « Prolongement de la ligne 1 à Val de Fontenay »
+  url: https://www.ratp.fr/groupe-ratp/metro-ferre/prolongement-de-la-ligne-1-a-val-de-fontenay
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: dc8507da2bde5a22cb47b47cb0ce6602a87ff81da8dad6930592a4c675a4c573
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__groupe_ratp_metro_ferre_prolongement_de_la_ligne_1_a_val_de_fontenay.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_page_prolongement_m1_vdf notée inaccessible aux robots.
+- id: apport_www_ratp_fr_services_etat_equipement_met_579_art_idfm_470548
+  title: RATP, état des ascenseurs du métro 1 à La Défense
+  url: https://www.ratp.fr/services/etat-equipement/metro/1/ITIV_IDFM_C01371_R_-711163579/ART_IDFM_470548
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4d7696ad0981d5c03a0d85a26cc5104616421fe641caa0b8a7086d01ef06208e
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_1_ITIV_IDFM_C01371_R_711163579_ART_IDFM_470548.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_ratp_etat_equipements_m14
+  title: 'RATP, « État des équipements » ligne 14 (pages par ascenseur : niveaux desservis à Porte de Clichy)'
+  url: https://www.ratp.fr/services/etat-equipement/metro/14
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 3e3330ee67207026b8c2f299bdbd2a80e96d8bca3ebb97d66b545ad11225568b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_14.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_etat_equipements_m14 notée inaccessible aux robots.
+- id: apport_www_ratp_fr_services_etat_equipement_met_c01384_a_1213415320
+  title: RATP, état des équipements M14 Gare de Lyon (itinéraire)
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_A_-1213415320
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 2e7a32d8e20afd4a12ad7f6c919dcf229b0e6e46dc832e571a3edaa6c06cdc6b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_14_ITIV_IDFM_C01384_A_1213415320.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_ratp_etat_equipement_m14_gdl
+  title: RATP, pages « État des ascenseurs du Métro 14 à la station Gare de Lyon » (ITIV_IDFM_C01384_A_1745407019, _R_2070939383, _A_-1213415320)
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_A_1745407019/ART_IDFM_43153
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 52e2944c5096b384e4d76dd837ddfdd4b5dc5e670d442dfbe38c7c838ab19897
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_14_ITIV_IDFM_C01384_A_1745407019_ART_IDFM_43153.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_etat_equipement_m14_gdl notée inaccessible aux robots.
+- id: apport_www_ratp_fr_services_etat_equipement_met_7019_art_idfm_43898
+  title: RATP, état des ascenseurs de la ligne 14 à la station Madeleine (page de service)
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_A_1745407019/ART_IDFM_43898
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: d69e36fecf54ad4b756872bd7c7542ee53f1769878a93f75c6a2deb1c25f7bb7
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_14_ITIV_IDFM_C01384_A_1745407019_ART_IDFM_43898.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_ratp_fr_services_etat_equipement_met_7019_art_idfm_44579
+  title: RATP, état des ascenseurs de la ligne 14 à Pyramides (pages d'équipement, plusieurs adresses ITIV_IDFM_C01384_*)
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_A_1745407019/ART_IDFM_44579
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 8d70e708ca4a3d40e94bce6c104e22e2964a3ea796adda5c3f42b393d1216e8f
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_14_ITIV_IDFM_C01384_A_1745407019_ART_IDFM_44579.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_ratp_fr_services_etat_equipement_met_019_art_idfm_462374
+  title: RATP, état des ascenseurs de la ligne 14 à Saint-Lazare (autre sens)
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_A_1745407019/ART_IDFM_462374
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: ab0efa51159e5f3d881994a01b242e7336f9512f0206cb3904717e2524736fed
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_14_ITIV_IDFM_C01384_A_1745407019_ART_IDFM_462374.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_ratp_fr_services_etat_equipement_met_019_art_idfm_480287
+  title: RATP, « État des ascenseurs du Métro 14 à la station Pont Cardinet »
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_A_1745407019/ART_IDFM_480287
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 123fcfa66a3a94b9220831d8bb460c72acbd3aa0a0868bf0fa99c1bfdac4a334
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_14_ITIV_IDFM_C01384_A_1745407019_ART_IDFM_480287.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_ratp_fr_services_etat_equipement_met_9383_art_idfm_43153
+  title: RATP, état des ascenseurs M14 Gare de Lyon (variante voies 2 et 4)
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_R_2070939383/ART_IDFM_43153
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 39a0765aa1487cddb341cdec85229a30d3bf890156c5073d0864f043b219d003
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_14_ITIV_IDFM_C01384_R_2070939383_ART_IDFM_43153.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_ratp_etat_ascenseurs_saint_lazare_m14
+  title: 'RATP : page « État des ascenseurs du Métro 14 à la station Saint-Lazare »'
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_R_2070939383/ART_IDFM_462374
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: cb8973595fe0f77f5d7128975a68b582b189d1216a9e804ac34d0547d1685aad
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_14_ITIV_IDFM_C01384_R_2070939383_ART_IDFM_462374.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_etat_ascenseurs_saint_lazare_m14 notée inaccessible aux robots.
+- id: apport_ratp_etat_equipements_m4
+  title: 'RATP : état des équipements, ligne 4'
+  url: https://www.ratp.fr/services/etat-equipement/metro/4
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: e5f52f02e3dc978924acd37791d4959a5d1dc4cdd47836b53cd3b9b744c8012a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_4.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_etat_equipements_m4 notée inaccessible aux robots.
+- id: apport_ratp_etat_equipements_m6
+  title: 'RATP : état des équipements, ligne 6'
+  url: https://www.ratp.fr/services/etat-equipement/metro/6
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: defecc8fb07e47eb257027158a836d2d1cbe50a649ec50429705f15904d852b8
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_metro_6.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_etat_equipements_m6 notée inaccessible aux robots.
+- id: apport_ratp_etat_equipement_ldf
+  title: RATP, pages « État des ascenseurs » du RER A et du métro 1 à La Défense
+  url: https://www.ratp.fr/services/etat-equipement/rer/a/ITIV_IDFM_C01742_A_1851459148/ART_IDFM_470549
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: a39c052e730c655ab544c2301f4a8612e59396ecbd0ebac3b1e5be33362a1be7
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_rer_a_ITIV_IDFM_C01742_A_1851459148_ART_IDFM_470549.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_etat_equipement_ldf notée inaccessible aux robots.
+- id: apport_ratp_etat_ascenseurs_clh
+  title: 'ratp.fr : état des ascenseurs, RER A, Châtelet - Les Halles'
+  url: https://www.ratp.fr/services/etat-equipement/rer/a/ITIV_IDFM_C01742_R_1312109356/ART_IDFM_45102
+  format: text/html
+  license: Inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: e727011e9e64361506f39c64f36f495df2681934c3ebb75d706611cbe89a3198
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_rer_a_ITIV_IDFM_C01742_R_1312109356_ART_IDFM_45102.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_etat_ascenseurs_clh notée inaccessible aux robots.
+- id: apport_ratp_etat_ascenseurs_rer_a_auber
+  title: RATP, « État des ascenseurs du RER A à la station Auber » (fiches par appareil)
+  url: https://www.ratp.fr/services/etat-equipement/rer/a/ITIV_IDFM_C01742_R_899235723/ART_IDFM_45873
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 2939bcd3b0a8816d7e720f40e29ac810811797ca71ae2a2d7aa66df5be909cf6
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_rer_a_ITIV_IDFM_C01742_R_899235723_ART_IDFM_45873.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_etat_ascenseurs_rer_a_auber notée inaccessible aux robots.
+- id: apport_ratp_etat_equipements_rerb
+  title: 'RATP : état des ascenseurs du RER B (pages par station)'
+  url: https://www.ratp.fr/services/etat-equipement/rer/b
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 73a116a23f7d8051725b696169fdc5e5b6cbe6c4bb3c89beb2147e1505ad8802
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.ratp.fr__services_etat_equipement_rer_b.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée ratp_etat_equipements_rerb notée inaccessible aux robots.
+- id: apport_stations_metro_porte_de_saint_ouen_acces_plan_pdf_8b951ff107
+  title: 'RATP : plan des accès de la station Porte de Saint-Ouen'
+  url: https://assets-web.bonjour-ratp.fr/stations_metro_porte_de_saint_ouen_access_Plan_Pdf_8b951ff107.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 1ad06998ff3b21ee4050f2046f6f0aa52887eb7d16e35cebc65a5f3f3c6b754d
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/stations_metro_porte_de_saint_ouen_access_Plan_Pdf_8b951ff107.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_bonjour_ratp_fr_en_stations_metro_la_te_picquet_grenelle
+  title: Bonjour RATP, fiche station La Motte-Picquet - Grenelle
+  url: https://www.bonjour-ratp.fr/en/stations-metro/la-motte-picquet-grenelle/
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 1a6a4cfb184c4bc0af38db16c4ad6bd667efbebc87ad1fd5d4df69757c5fa2e7
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__en_stations_metro_la_motte_picquet_grenelle.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_bonjour_ratp_gare_gdl
+  title: Bonjour RATP, fiche « Gare RER et Transilien Gare de Lyon »
+  url: https://www.bonjour-ratp.fr/fr/gares/gare-de-lyon/
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 1d55efd5091f2a5819b8e72a88fae6b1093c3e8b4abdc9632e6508408df9a66b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__fr_gares_gare_de_lyon.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée bonjour_ratp_gare_gdl notée inaccessible aux robots.
+- id: apport_bonjour_ratp_gare_auber
+  title: Bonjour RATP, page de la gare d'Auber (plan de quartier)
+  url: https://www.bonjour-ratp.fr/gares/auber/
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 25c0f55b82de84023f2de89035a60bf4a21742bb36c7cd6a7ac30f3e1b5d56c6
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__gares_auber.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée bonjour_ratp_gare_auber notée inaccessible aux robots.
+- id: apport_www_bonjour_ratp_fr_gares_denfert_rochereau
+  title: Bonjour RATP, fiche gare RER Denfert-Rochereau
+  url: https://www.bonjour-ratp.fr/gares/denfert-rochereau/
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: c13bc2c0842f7b6737b55564e222106fe5f7256ce84d73ed4653cf6c0bd4ab92
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__gares_denfert_rochereau.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_bonjour_ratp_fr_gares_neuilly_porte_maillot
+  title: Bonjour RATP, fiche de la gare Neuilly - Porte Maillot
+  url: https://www.bonjour-ratp.fr/gares/neuilly-porte-maillot/
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 0e54c25939a10545bedbba1cb804a37f08bfcf6f7b968ce069d383d923609d47
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__gares_neuilly_porte_maillot.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_bonjour_ratp_fr_stations_metro_arts_et_metiers
+  title: Bonjour RATP, fiches des trois stations
+  url: https://www.bonjour-ratp.fr/stations-metro/arts-et-metiers/
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 3e19c4c8081352d74beab6fa42103b8f42780bcfee020d8f60aebb72db5de35e
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__stations_metro_arts_et_metiers.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_bonjour_ratp_station_bastille
+  title: Bonjour RATP, fiche de la station Bastille
+  url: https://www.bonjour-ratp.fr/stations-metro/bastille/
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: a282cd1ecbdbecf032f8b277a74f60be858e61658fea505d7aa68e59949183df
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__stations_metro_bastille.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée bonjour_ratp_station_bastille notée inaccessible aux robots.
+- id: apport_www_bonjour_ratp_fr_stations_metro_concorde
+  title: Bonjour RATP, fiche de la station Concorde (plan de station, équipements)
+  url: https://www.bonjour-ratp.fr/stations-metro/concorde/
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 12c375db08e4ca62331eee8545adc1272e393bd8c3cd2f6eb1a1400b0690e0b2
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__stations_metro_concorde.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_bonjour_ratp_denfert
+  title: 'Bonjour RATP : fiches station et gare Denfert-Rochereau'
+  url: https://www.bonjour-ratp.fr/stations-metro/denfert-rochereau/
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: b8f599bbeb07721ec84c5d5e257315e7ad7e27e829fed5e17659cd2210559d34
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__stations_metro_denfert_rochereau.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée bonjour_ratp_denfert notée inaccessible aux robots.
+- id: apport_www_bonjour_ratp_fr_stations_metro_madeleine
+  title: Bonjour RATP, fiche de la station Madeleine (plan de station, équipements)
+  url: https://www.bonjour-ratp.fr/stations-metro/madeleine/
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 574c8b2bf1a9b868590dd7b9d6b7bcb88431170eced3e41c14671e1cedf05fca
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__stations_metro_madeleine.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_bonjour_ratp_fr_stations_metro_place_d_italie
+  title: Bonjour RATP, fiche de la station Place d'Italie (équipements, sorties, escaliers mécaniques, accessibilité)
+  url: https://www.bonjour-ratp.fr/stations-metro/place-d-italie/
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 972f1115c44b58ce1f59226d32360c825da06a58d264de7f1a12ae4aa6880fb8
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__stations_metro_place_d_italie.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_bonjour_ratp_fr_stations_metro_porte_de_clichy
+  title: Bonjour RATP, fiche de la station Porte de Clichy
+  url: https://www.bonjour-ratp.fr/stations-metro/porte-de-clichy/
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 6a3a5e135402c6bdd2eea557aff10154e8397bb5fb62e9770cbfd0e21d0ac8e1
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__stations_metro_porte_de_clichy.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_bonjour_ratp_station_republique
+  title: Bonjour RATP, fiche de la station République (accès, équipements)
+  url: https://www.bonjour-ratp.fr/stations-metro/republique/
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4845653ee1e2b342645426cd3ebcac6c26ff386a8f2e101762d73355c0d71eba
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__stations_metro_republique.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée bonjour_ratp_station_republique notée inaccessible aux robots.
+- id: apport_www_bonjour_ratp_fr_stations_metro_trocadero
+  title: Bonjour RATP, fiche station Trocadéro
+  url: https://www.bonjour-ratp.fr/stations-metro/trocadero/
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 068c5b09dd038aa890a91627502624780140948f5e36f9d067fe9f2d43ca45d3
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bonjour-ratp.fr__stations_metro_trocadero.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_sncf_gc_book_press_austerlitz_2024
+  title: SNCF Gares & Connexions, dossier de presse « book press v11 » (février 2024, rénovation de la gare d'Austerlitz, probablement)
+  url: https://garesetconnexions.sncf/sites/default/files/2024-02/book-press-v11.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: bd0d3cf2f156c900d86da2ba8b97ac78292ec980c4db49b60d2e5818afaf4f4b
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/book-press-v11.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée sncf_gc_book_press_austerlitz_2024 notée inaccessible aux robots.
+- id: apport_decision_approbation_du_bilan_de_concert_03_2_gare_de_lyon_2
+  title: SNCF Gares & Connexions, décision d'approbation du bilan de concertation (17 oct. 2023)
+  url: https://garesetconnexions.sncf/sites/default/files/2024-02/decision-approbation-du-bilan-de-concertation-l103-2-gare-de-lyon-2.pdf
+  format: application/pdf
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: d04fdabce5ca92bb4402177303a58925faac1666cd3f45a518a6fe1fec62b82e
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/decision-approbation-du-bilan-de-concertation-l103-2-gare-de-lyon-2.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_sncfgc_cp_gdl_cote_seine_2025
+  title: SNCF Gares & Connexions, même communiqué sur son propre site, et « book press v11 » (2024-02)
+  url: https://garesetconnexions.sncf/sites/default/files/2025-12/Communique-de-presse-SNCF-Gares---Connexions_Gare-de-Lyon-se-metamorphose-cote-Seine_27.11.pdf
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 2ad6cef929090ce2b8b26f55ff43831782ebf6a35b4d21a829ab4bc1b37a26be
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Communique-de-presse-SNCF-Gares---Connexions_Gare-de-Lyon-se-metamorphose-cote-Seine_27.11.pdf
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée sncfgc_cp_gdl_cote_seine_2025 notée inaccessible aux robots.
+- id: apport_www_garesetconnexions_sncf_es_estaciones_estado_equipamiento
+  title: SNCF Gares & Connexions, état des équipements Paris Gare de Lyon
+  url: https://www.garesetconnexions.sncf/es/estaciones-servicios/paris-gare-lyon/estado-equipamiento
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 8d273b5f26a8a181e4760006ec004381a8f8c699f4d629e24f563de692ad32a3
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.garesetconnexions.sncf__es_estaciones_servicios_paris_gare_lyon_estado_equipamiento.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_sncfgc_haussmann_saint_lazare
+  title: SNCF Gares & Connexions, page de la gare Haussmann Saint-Lazare
+  url: https://www.garesetconnexions.sncf/fr/gares-services/haussmann-saint-lazare
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: f15d76fbb26b6eea3cdfde381bf8e992caa6085cc5041ee28c228d07a1d81350
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.garesetconnexions.sncf__fr_gares_services_haussmann_saint_lazare.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée sncfgc_haussmann_saint_lazare notée inaccessible aux robots.
+- id: apport_garesetconnexions_magenta_etat_equipements
+  title: SNCF Gares & Connexions, pages « état des équipements » et « infos pratiques » des gares Magenta et Paris-Nord
+  url: https://www.garesetconnexions.sncf/fr/gares-services/magenta/etat-equipements
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 848be5a93bb3b89e783129b6222b6fb33a16b6f8d8f31e61c99467a8189956ba
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.garesetconnexions.sncf__fr_gares_services_magenta_etat_equipements.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée garesetconnexions_magenta_etat_equipements notée inaccessible aux robots.
+- id: apport_www_garesetconnexions_sncf_fr_gares_serv_r_e_infos_pratiques
+  title: SNCF Gares & Connexions, Neuilly Porte Maillot RER E, infos pratiques (ascenseurs et escaliers mécaniques)
+  url: https://www.garesetconnexions.sncf/fr/gares-services/neuilly-porte-maillot-rer-e/infos-pratiques
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: de9ae7e18e2e0accaec56bf2b3bc4d26b90de00ce5c37422a46c2a8cdd122565
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.garesetconnexions.sncf__fr_gares_services_neuilly_porte_maillot_rer_e_infos_pratiques.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_garesetconnexions_sncf_fr_gares_serv_tz_etat_equipements
+  title: SNCF Gares & Connexions, état des équipements de Paris-Austerlitz (localisation en clair des appareils)
+  url: https://www.garesetconnexions.sncf/fr/gares-services/paris-austerlitz/etat-equipements
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 199fd4278c7f1dfaf9539c925ca5758c77e81a3bf559b780e4b624d898090d04
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.garesetconnexions.sncf__fr_gares_services_paris_austerlitz_etat_equipements.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_garesetconnexions_sncf_fr_gares_serv_st_etat_equipements
+  title: SNCF Gares & Connexions, Paris-Est, état des ascenseurs et escaliers mécaniques
+  url: https://www.garesetconnexions.sncf/fr/gares-services/paris-est/etat-equipements
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: e4703d83cdbafa2c570c383fb2b8ed3c1c454b09bd48d0a13b3de99f3eea8411
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.garesetconnexions.sncf__fr_gares_services_paris_est_etat_equipements.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_www_garesetconnexions_sncf_fr_gares_serv_yon_infos_pratiques
+  title: SNCF Gares & Connexions, infos pratiques Paris Gare de Lyon (plans par niveau, « niveau -2, Gare RER »)
+  url: https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-lyon/infos-pratiques
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: b6ac5e40a07a6d8758b5d6a56e98f51146990865ecfdaa9d948020f6d7ca72cd
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.garesetconnexions.sncf__fr_gares_services_paris_gare_lyon_infos_pratiques.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_structurae_net_en_literature_conference_s_et_des_ouvrages_d
+  title: 'C. Selosse, « La gare Saint-Michel du RER à Paris : la construction de ses accès et des ouvrages de correspondance entre les lignes B & C », AFTES, Journées techniques de Lyon, 27-29 nov. 1984,
+    actes « Le creusement des tunnels en terrains meubles et aquifères », p. 143-150'
+  url: https://structurae.net/en/literature/conference-paper/gare-saint-michel-du-rer-a-paris-la-construction-de-ses-acces-et-des-ouvrages-de-correspondance-entre-les-lignes-b-c
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: e5d805e1fe4dc1f60b221fb824f10040a3179a33fc48c730ceb48c237702c459
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/structurae.net__en_literature_conference_paper_gare_saint_michel_du_rer_a_paris_la_construction_de_ses_acces_et_des_ouvrages_d.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_structurae_net_en_literature_journal_art_le_operation_meteor
+  title: « L'opération Météor I - Le tronçon Bastille-Madeleine », revue Travaux, n° 720, 1996, p. 42-49
+  url: https://structurae.net/en/literature/journal-article/operation-meteor
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 20a5cb2eef67944fc6b288c9173b9cb58d45b0c3c00be9614557139e44963773
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/structurae.net__en_literature_journal_article_operation_meteor.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_structurae_net_en_literature_journal_art_ent_de_saint_lazare
+  title: '« RATP, ligne Météor : le prolongement de Saint-Lazare », Travaux n° 783 (notice Structurae)'
+  url: https://structurae.net/en/literature/journal-article/ratp-ligne-meteor-le-prolongement-de-saint-lazare
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: be7767916ad21f7758732b4b7a8beab13fde4e4c39969e0cdd1be28596e6ac01
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/structurae.net__en_literature_journal_article_ratp_ligne_meteor_le_prolongement_de_saint_lazare.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_structurae_net_en_literature_periodicals_terrains_888_1999_7
+  title: H. Vergnaux, « Météor à Saint-Lazare », Tunnels et Ouvrages Souterrains n° 153 (mai-juin 1999), p. 191-197
+  url: https://structurae.net/en/literature/periodicals/tunnels-et-ouvrages-souterrains/888-1999-7
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: fd381b7ec874a0445af056be7d8fbf63af7a37de7115db67cc28695e7ff9d5bb
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/structurae.net__en_literature_periodicals_tunnels_et_ouvrages_souterrains_888_1999_7.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_structurae_net_en_structures_la_motte_pi_station_1913_paris
+  title: Structurae, fiche « La Motte-Picquet Grenelle Metro Station (1913) »
+  url: https://structurae.net/en/structures/la-motte-picquet-grenelle-metro-station-1913-paris
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: ddf0f01ff0500f7f0e347373813fd3df52be9b5ff67ad329033ce46913b8a136
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/structurae.net__en_structures_la_motte_picquet_grenelle_metro_station_1913_paris.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_web_structurae_montparnasse_bienvenue
+  title: Structurae, « Montparnasse-Bienvenüe Metro Station »
+  url: https://structurae.net/en/structures/montparnasse-bienvenue-metro-station
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: b380150ee8eee8159cdbbe4e14381b45543bd851e40c938823c78dd4f1558633
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/structurae.net__en_structures_montparnasse_bienvenue_metro_station.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée web_structurae_montparnasse_bienvenue notée inaccessible aux robots.
+- id: apport_structurae_net_en_structures_saint_michel_notre_dame_station
+  title: M. Barbier, J. Taralon (attribution selon Structurae), article sur la création de la gare Saint-Michel de la ligne B et ses correspondances avec la ligne C et la ligne 10, revue « Travaux », n°
+    613, septembre 1986, p. 28-33
+  url: https://structurae.net/en/structures/saint-michel-notre-dame-station
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 9b17929cd7384cea946f5cefeb853fa1af12f907e93e3c05bb9c32092b978fdb
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/structurae.net__en_structures_saint_michel_notre_dame_station.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_structurae_sevres_babylone
+  title: Structurae, fiche « Sèvres-Babylone Metro Station »
+  url: https://structurae.net/en/structures/sevres-babylone-metro-station
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 28aab9ffc908b9e4c9de49fdbe92d2b73a57752c79dd31e2da89da66312353cd
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/structurae.net__en_structures_sevres_babylone_metro_station.html
+  layer: metro
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée structurae_sevres_babylone notée inaccessible aux robots.
+- id: apport_structurae_net_structures_trocadero_metro_station
+  title: Structurae, fiche « Trocadéro Metro Station »
+  url: https://structurae.net/structures/trocadero-metro-station
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 338bed6cb94aa53efe4cf54d820cace2801d6da17d39f4e2f70034c60091d597
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/structurae.net__structures_trocadero_metro_station.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_cnum_4KY28_90
+  title: 'Cnum : La Nature, 1916, 1er semestre (article « Récents travaux du métropolitain »)'
+  url: https://cnum.cnam.fr/redir?4KY28.90
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4d6a36e90b0ec36229eb700b79a70c472812098bf9d85354e28c36969ed59e53
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/cnum.cnam.fr__redir_4KY28_90.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée cnum_4KY28_90 notée inaccessible aux robots.
+- id: apport_cnum_8LE416
+  title: 'Cnum : L. Biette, Le métropolitain de Paris (Eyrolles, 1922)'
+  url: https://cnum.cnam.fr/redir?8LE416
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 20ca3db893d3dc52b1ba5c4e1b7a594482eb89a7aaacda6e802571097a06390a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/cnum.cnam.fr__redir_8LE416.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée cnum_8LE416 notée inaccessible aux robots.
+- id: apport_bouygues_eole
+  title: 'Bouygues Construction : page de référence Eole (tunnel de 6,1 km, profondeur jusqu''à 43 m selon le moteur de recherche)'
+  url: https://www.bouygues-construction.com/activites/mobilite/metros/eole
+  format: text/html
+  license: non précisée
+  republishable: non
+  date: '2026-12-14'
+  sha256: bc3d15bc7bd0fb3e279e1c9a187b2d4d5d15866979181c12d3326f2a18bdc8ed
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.bouygues-construction.com__activites_mobilite_metros_eole.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée bouygues_eole notée inaccessible aux robots.
+- id: apport_groupe_sncf_eole_defi_technique
+  title: 'Groupe SNCF : page « EOLE: how SNCF rose to this technical challenge »'
+  url: https://www.groupe-sncf.com/en/group/about-us/companies/sncf-reseau/eole-technical-challenge
+  format: text/html
+  license: non précisée
+  republishable: non
+  date: '2026-12-14'
+  sha256: 920b1e048e03257a1e821d4bc7b9495b823bb3488977a3d6b70a7caf22f29d3c
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.groupe-sncf.com__en_group_about_us_companies_sncf_reseau_eole_technical_challenge.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée groupe_sncf_eole_defi_technique notée inaccessible aux robots.
+- id: apport_region_idf_renovation_auber
+  title: 'Région Île-de-France, fiches « RER A : rénovation / réaménagement de la gare d''Auber » (n° 134930, 162893, 198008)'
+  url: https://www.iledefrance.fr/tous-les-services/ma-region-pres-de-chez-moi/transport-et-mobilite/transports-en-commun/198008-rer-renovation-de-la-gare-dauber
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4cd459159877d848273f99f0a8ecf3aa457549c08257cb8318ab3be31dcfc6a9
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.iledefrance.fr__tous_les_services_ma_region_pres_de_chez_moi_transport_et_mobilite_transports_en_commun_198008_rer_renovation_.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée region_idf_renovation_auber notée inaccessible aux robots.
+- id: apport_pref_ep_austerlitz_2020
+  title: 'Préfecture d''Île-de-France : rapport de la commission d''enquête, modernisation de la gare d''Austerlitz et ensemble A7A8 (enquête du 29/06 au 31/07/2020)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/Documents-publications/Consultations/Enquetes-publiques/Rapport-de-la-commission-d-enquete-projet-Austerlitz
+  format: text/html
+  license: non précisée
+  republishable: non
+  date: '2026-12-14'
+  sha256: 9c0ddf64cb0d4c44c562758eecd2243ac42f4a87a3388bbf390fb229297eff44
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.prefectures-regions.gouv.fr__ile_de_france_Documents_publications_Consultations_Enquetes_publiques_Rapport_de_la_commission_d_enquete_proje.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée pref_ep_austerlitz_2020 notée inaccessible aux robots.
+- id: apport_www_prefectures_regions_gouv_fr_ile_de_f_de_la_gare_du_nord
+  title: 'Préfecture IdF, dossier d''enquête publique « Transformation de la Gare du Nord » : étude d''impact (2019) et étude d''impact actualisée PC11 (2021, pièce B2 de la PPVE)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/Documents-publications/Consultations/Enquetes-publiques/Transformation-de-la-Gare-du-Nord
+  format: text/html
+  license: Non lue
+  republishable: non
+  date: '2026-12-14'
+  sha256: ace153cab09559d938f873f8a719ae7c1a9db2854cc9afb1308209a7880f68b3
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/www.prefectures-regions.gouv.fr__ile_de_france_Documents_publications_Consultations_Enquetes_publiques_Transformation_de_la_Gare_du_Nord.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14).
+- id: apport_informesdelaconstruccion_csic_3284
+  title: Informes de la Construcción (CSIC), article 3284
+  url: https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3284/3698/4627
+  format: application/pdf
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: a30caf3c24b4b8bebd655956f382873ce3705539ecf1f7d3cf88839b07ae5469
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/administrador_INFORMESDELACONSTRUCCION_1972_24_237_07_RM.pdf
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée informesdelaconstruccion_csic_3284 notée inaccessible aux robots.
+- id: apport_archello_ldf_grande_arche
+  title: Archello, « La Défense Grande Arche station » (fiche de projet)
+  url: https://archello.com/project/la-defense-grande-arche-station
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 72c8d9819d260a77366ebf88f889838ee321c2c5b4b01b0fff636c5ef7ee0423
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/archello.com__project_la_defense_grande_arche_station.html
+  layer: rer
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée archello_ldf_grande_arche notée inaccessible aux robots.
+- id: apport_architizer_ldf_grande_arche
+  title: Architizer, « La Défense Grande Arche station » (fiche de projet)
+  url: https://architizer.com/projects/la-defense-grande-arche-station/
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: f7a42f991ce939d27d980a6ea394afea317b9ffcfb218b54769376e249e3e14f
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/architizer.com__projects_la_defense_grande_arche_station.html
+  layer: rer
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée architizer_ldf_grande_arche notée inaccessible aux robots.
+- id: apport_everything_explained_today
+  title: everything.explained.today (miroir Wikipédia)
+  url: https://everything.explained.today/Auber_station/
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 67efd77a9544ce7365f563af91e2f5740651f963207a63502bf75f48e251e613
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/everything.explained.today__Auber_station.html
+  layer: null
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée everything_explained_today notée inaccessible aux robots.
+- id: apport_mesinfos_travaux_republique_2034
+  title: 'mesinfos.fr, « Travaux à métro République : le calendrier complet des fermetures jusqu''en 2034 »'
+  url: https://mesinfos.fr/75000-paris/travaux-a-metro-republique-le-calendrier-complet-des-fermetures-jusqu-en-2034-244702.html
+  format: text/html
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 8c111bf5e58c373a72f600fa8049b2aad15c59904e6fe2c0bd28759c7c60816a
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/mesinfos.fr__75000_paris_travaux_a_metro_republique_le_calendrier_complet_des_fermetures_jusqu_en_2034_244702_html.html
+  layer: pedestrian
+  note: Fourni par l'utilisateur (dans son navigateur, 2026-12-14). Remplace, pour ce fichier, l'entrée mesinfos_travaux_republique_2034 notée inaccessible aux robots.

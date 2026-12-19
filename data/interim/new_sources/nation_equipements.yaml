@@ -1,0 +1,90 @@
+# Sources nouvelles déclarées par le documentaliste, lot « nation_equipements ». Consultation : 2026-12-13.
+# Question : salles, liaisons et équipements (escaliers mécaniques, couloirs, accès) du pôle Nation (M1, M2, M6, M9, RER A).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, non redéclarées (lues pour ce lot) : histolab_ratp_per001_196601_supplement2, _196701_supplement1,
+# _196803, _196911, _197001, _197111_brochure, _197301, _197501, _197507, _197709 ; hal_craup_3334 ;
+# wikipedia_fr:Nation (métro de Paris) ; wikipedia_fr:Gare de Nation ; archiveorg_geniecivil4219unse ;
+# archiveorg_geniecivil4819unse ; ted_443636_2025_nation_etancheite.
+sources:
+- id: informesdelaconstruccion_csic_3284
+  title: 'G. Vié, « Nuevas técnicas de construcción del metropolitano de París », Informes de la Construcción, vol. 24, n° 237, janv.-févr. 1972, p. 63-70'
+  url: https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3284/3698/4627
+  format: PDF (8 p., numérisation)
+  license: CC BY-NC 3.0 Espagne (mention en pied de page)
+  republishable: non
+  date: '2026-12-13'
+  sha256: a30caf3c24b4b8bebd655956f382873ce3705539ecf1f7d3cf88839b07ae5469
+  access: ok
+  access_state: ok
+  file: data/raw/informesdelaconstruccion_csic_3284/vie_1972_informes_237.pdf
+  layer: rer
+  note: 'Mise à jour de l''entrée du registre (2026-12-12 : « inaccessible », robots.txt illisible par le module). Ce jour,
+    robots.txt lu (seul /cache/ interdit) ; PDF obtenu avec l''identifiant générique du projet. Licence NC : non republiable
+    (usage commercial exclu). Une seule valeur sur Nation (légende « longitud 225 m ») ; texte général sur la voûte en
+    voussoirs (Étoile, Nation) et le revêtement de résine de la voûte de Nation.'
+  expected_contribution: texte descriptif (une légende cotée)
+  useful_pages:
+  - page_pdf: 1
+    nature: 'légende de photo : station Nation, longueur 225 m'
+  - page_pdf: 7
+    nature: 'texte : voûte en anneaux de 0,80 m (Étoile, Nation), revêtement de résine de la voûte de Nation'
+- id: idfm_comite_travaux_rer_a_20260518_cr
+  title: 'IDFM, compte rendu du comité travaux RER A et P du 18 mai 2026'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/oLqjOGrfhkiKiXrC_CRComit%C3%A9travauxAEetPdu18052026.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: rer
+  note: 'Hôte fermé aux automates (Cloudflare dès robots.txt), non contourné. Signalé par un moteur de recherche : travaux de
+    l''été 2026 à Nation (dépose des équipements à quai, échafaudages pour l''étanchéité de la voûte). Inscrit sur
+    data/interim/document_campaign/a_telecharger_nation.jsonl.'
+  expected_contribution: texte descriptif (phasage des travaux, accès fermés)
+- id: idfm_comite_travaux_rer_a_20260518_presentation
+  title: 'IDFM / RATP, présentation du comité travaux RER A du 18 mai 2026 (v2)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/ylVObRSILSTmNsMQ_RERA_Comit%C3%A9travauxdu180526_IDFM_v2-1.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: rer
+  note: 'Même hôte, même refus. Peut contenir un plan des accès de la gare pendant les travaux.'
+  expected_contribution: plans (accès et cheminements pendant les travaux)
+- id: histolab_ratp_archives_6d54_6d56
+  title: 'Archives RATP (Histolab), dossiers 6D54 « Section Auber-Nation » (1964-1970) et 6D56 « Section Auber-Nation, projet d''ensemble et station Châtelet » (1966-1978)'
+  url: https://ratp.histolab.fr/index.php/section-auber-nation
+  format: notice d'archive (dossiers papier non numérisés)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: rer
+  note: 'Notices de catalogue seulement (recherche Histolab « station Nation RER »), aucun fichier en ligne. Consultation en
+    salle : hors champ (aucune demande).'
+  expected_contribution: plans et profils (non en ligne)
+- id: clement_blanchet_nation_station
+  title: 'Clément Blanchet Architecture, « Nation station » (concours RATP 2018, rénovation des quais RER)'
+  url: https://clementblanchetarchitecture.squarespace.com/nation-station
+  format: page web
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: null
+  layer: rer
+  note: 'Page lue, non enregistrée : aucune dimension, aucun niveau, aucun équipement chiffré. Aucun fait.'
+  expected_contribution: aucun (texte d'intention)

@@ -1,0 +1,96 @@
+# Entités proposées par le lecteur de documents, lot hervieu_genie_civil_1900_m1
+# (Bienvenüe et Hervieu 1903, t. I, p. 32-51, 104, 173-174, 204 et planches IV, V, VI, XIX ;
+#  Le Génie civil t. XXXVII, 1900, p. 203-208).
+# ENTITES.yaml ne contient que des entités du pôle Châtelet-Les Halles : aucune ne convient. ENTITES.yaml n'est pas modifié.
+# Dans hervieu_genie_civil_1900_m1.jsonl, `entites` est vide et `station_id` porte l'identifiant de
+# data/interim/document_campaign/etat.json ; pour Châtelet et Charles de Gaulle - Étoile, absents de etat.json
+# (pôles pilotes), on reprend les identifiants des lots voisins (relecture_hervieu : chatelet ;
+# etoile_interieur_faits : charles_de_gaulle_etoile).
+# Toutes ces entités décrivent l'état de 1900. Le type d'ouvrage (voûtée / plancher métallique / ciel ouvert) est un
+# attribut de la station de 1900, qui est le volume de la station actuelle de la ligne 1 (sauf allongements des années
+# 1930-1960 et reprises de Bastille et de Porte de Vincennes).
+sources:
+- archiveorg_lechemindefermt01biengoog
+- archiveorg_le-genie-civil-vol-37
+proposed_entities:
+- id: m1_station_1900_voutee
+  display_name: Station voûtée type de 1900 (voûte elliptique de 14,14 m, hauteur intérieure 5,70 m, radier à 0,70 m sous le rail)
+  type: gauge
+  alias: [Stations voûtées, station voûtée, Voûtée]
+  stations: [porte_de_vincennes, nation, reuilly_diderot, saint_paul, chatelet, franklin_d_roosevelt, george_v,
+             charles_de_gaulle_etoile, argentine, porte_maillot, victor_hugo, porte_dauphine, kleber, boissiere, trocadero]
+- id: m1_station_1900_plancher_metallique
+  display_name: Station à plancher métallique type de 1900 (13,50 m entre piédroits, rail à 4,70 m sous les poutres de 1,02 m)
+  type: gauge
+  alias: [Stations à plancher métallique, Plancher métallique, station à tablier métallique]
+  stations: [gare_de_lyon, hotel_de_ville, louvre_rivoli, palais_royal_musee_du_louvre, tuileries, concorde, champs_elysees_clemenceau]
+- id: m1_bastille_station_1900
+  display_name: Station à ciel ouvert de la Bastille, au-dessus du canal Saint-Martin
+  type: platform
+  alias: [Place de la Bastille, A ciel ouvert, station de la Bastille]
+  station: bastille
+- id: m1_gare_de_lyon_station_double_1900
+  display_name: Station double de la Gare de Lyon (quatre voies, deux quais centraux de 6,00 m, 23,90 m entre piédroits, 100 m)
+  type: platform
+  alias: [Station de la gare de Lyon, station double de la Gare de Lyon, Gare de Lyon (c)]
+  station: gare_de_lyon
+- id: m1_rue_marbeuf_station_1900
+  display_name: Station « Rue Marbeuf » (aujourd'hui Franklin D. Roosevelt, quais de la ligne 1)
+  type: platform
+  alias: [Rue Marbeuf, station de la rue Marbeuf]
+  station: franklin_d_roosevelt
+- id: m1_avenue_alma_station_1900
+  display_name: Station « Avenue de l'Alma » (aujourd'hui George V)
+  type: platform
+  alias: [Avenue de l'Alma, station de l'avenue de l'Alma]
+  station: george_v
+- id: m1_rue_obligado_station_1900
+  display_name: Station « Rue d'Obligado » (aujourd'hui Argentine)
+  type: platform
+  alias: [Rue d'Obligado, station de la rue d'Obligado]
+  station: argentine
+- id: m1_etoile_station_superieure_1900
+  display_name: Station double de l'Étoile (ligne Vincennes - Maillot et embranchement Trocadéro juxtaposés)
+  type: platform
+  alias: [Place de l'Étoile (d), Place de l'Étoile (g), stations supérieures de l'Étoile]
+  station: charles_de_gaulle_etoile
+- id: m2_etoile_station_inferieure_1900
+  display_name: Station inférieure de l'Étoile (embranchement Dauphine, entrée de l'avenue de Wagram)
+  type: platform
+  alias: [Place de l'Étoile (e), station inférieure (Étoile-Porte Dauphine)]
+  station: charles_de_gaulle_etoile
+- id: m1_terminus_raquette_porte_de_vincennes_1900
+  display_name: Terminus en raquette de la Porte de Vincennes (deux demi-stations voûtées et boucle de 30 m)
+  type: platform
+  alias: [Porte de Vincennes (a), station terminus en raquette]
+  station: porte_de_vincennes
+- id: m1_terminus_raquette_porte_maillot_1900
+  display_name: Terminus en raquette de la Porte Maillot
+  type: platform
+  alias: [Porte Maillot, Porte-Maillot]
+  station: porte_maillot
+- id: m2_terminus_raquette_porte_dauphine_1900
+  display_name: Terminus en raquette de la Porte Dauphine
+  type: platform
+  alias: [Porte Dauphine (f), Porte-Dauphine]
+  station: porte_dauphine
+- id: m6_trocadero_terminus_provisoire_1900
+  display_name: Station de la place du Trocadéro, terminus provisoire de l'embranchement Étoile - Trocadéro
+  type: platform
+  alias: [Place du Trocadéro (h)]
+  station: trocadero
+- id: m6_avenue_kleber_station_1900
+  display_name: Station « Avenue Kléber »
+  type: platform
+  alias: [Avenue Kléber]
+  station: kleber
+- id: m6_rue_boissiere_station_1900
+  display_name: Station « Rue Boissière »
+  type: platform
+  alias: [Rue Boissière, RueBoissière]
+  station: boissiere
+- id: m2_place_victor_hugo_station_1900
+  display_name: Station « Place Victor-Hugo »
+  type: platform
+  alias: [Place Victor-Hugo]
+  station: victor_hugo

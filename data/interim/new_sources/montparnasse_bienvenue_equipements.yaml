@@ -1,0 +1,276 @@
+# Sources nouvelles déclarées par le documentaliste, lot « montparnasse_bienvenue_equipements ». Consultation : 2026-12-13.
+# Question : équipements chiffrés du pôle Montparnasse-Bienvenüe (couloir à trottoirs roulants entre M4-M12 et M6-M13,
+# salles aux deux bouts, liaisons vers la gare SNCF, escaliers mécaniques, marches, niveaux nommés).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, relus et non redéclarés : histolab_ratp_per001_196710, _196809, _196903, _196909, _197301, _197406,
+# _197507, _197606, _197709 ; apur_quartier_montparnasse_2005 ; wikipedia_fr:Montparnasse - Bienvenüe (métro de Paris) ;
+# apport_sncf_etat-fonctionnement-elevatique-gare (jeu ODbL déposé par l'utilisateur) ;
+# ratp_livrets_accessibilite_l4_l5_l7_l11_l12_l13 et ratp_livret_accessibilite_l6 (toujours inaccessibles : HTTP 401 sur
+# le livret L4, essayé une fois ce jour).
+sources:
+- id: ted_455518_2018
+  title: 'RATP, avis de marché « Fourniture et pose de 4 trottoirs roulants en station de Montparnasse » (DHA_2018GDI13613), JO S 200/2018 du 17/10/2018, TED 455518-2018'
+  url: https://ted.europa.eu/fr/notice/455518-2018/pdf
+  format: PDF (6 p.)
+  license: 'inconnue (avis publié au Journal officiel de l''UE ; réutilisation des avis TED en principe libre, non vérifiée ici)'
+  republishable: non
+  date: '2026-12-13'
+  sha256: f5e667e65d50d9afc59bcade6c57d130fb0d1bf952cd3d922029f9a25503e929
+  access: ok
+  access_state: ok
+  file: data/raw/ted_455518-2018/notice_455518-2018.pdf
+  layer: pedestrian
+  note: 'Trouvé par l''interface de recherche publique de TED (api.ted.europa.eu, sans clé ; robots.txt de ted.europa.eu autorise /*/notice/*/pdf). Remplacement de 2 trottoirs de 180 m par 4 trottoirs de 90 m.'
+  expected_contribution: texte descriptif coté (longueurs des trottoirs roulants)
+  useful_pages:
+  - page_pdf: 2
+    nature: 'II.2.4 : 2 trottoirs de 180 m remplacés par 4 trottoirs de 90 m/unité'
+- id: ted_325417_2019
+  title: 'RATP, avis d''attribution du marché DHA_2018GDI13613 (4 trottoirs roulants, Montparnasse), JO S 132/2019 du 11/07/2019, TED 325417-2019'
+  url: https://ted.europa.eu/fr/notice/325417-2019/pdf
+  format: PDF (3 p.)
+  license: inconnue (avis publié au Journal officiel de l'UE)
+  republishable: non
+  date: '2026-12-13'
+  sha256: f8cd98642e6aa9f4497d9caa9f807ceee4bd9671c6eb289d5c69dd45fa35d02b
+  access: ok
+  access_state: ok
+  file: data/raw/ted_325417-2019/notice_325417-2019.pdf
+  layer: pedestrian
+  note: Même description que l'avis de marché ; conclusion du marché le 17/06/2019 ; titulaire Kone.
+  expected_contribution: texte descriptif coté
+  useful_pages:
+  - page_pdf: 2
+    nature: 'II.2.4 : même description (180 m -> 4 x 90 m)'
+  - page_pdf: 3
+    nature: 'V.2 : date de conclusion 17/06/2019, titulaire Kone'
+- id: ted_101772_2018
+  title: 'RATP, avis de marché « Fourniture et pose de trottoirs roulants » (DHA_2018GDI12420), JO S 46/2018 du 07/03/2018, TED 101772-2018'
+  url: https://ted.europa.eu/fr/notice/101772-2018/pdf
+  format: PDF (7 p.)
+  license: inconnue (avis publié au Journal officiel de l'UE)
+  republishable: non
+  date: '2026-12-13'
+  sha256: b8ab8fbcd89cd25af093308bcf44102d0ad785cac51af06f945238556b2b699c
+  access: ok
+  access_state: ok
+  file: data/raw/ted_101772-2018/notice_101772-2018.pdf
+  layer: pedestrian
+  note: 'Accord-cadre groupé : 4 trottoirs à Auber, 2 à Saint-Germain-en-Laye, 4 « pour le projet de désaturation de la station Montparnasse-Bienvenüe ». L''avis d''attribution correspondant (TED 348424-2019, sha256 4b35ccc0c4e88a8fa1d59d312b4235b90175b37cad8321c0502b63208e030674, data/raw/ted_348424-2019/) a aussi été téléchargé : même texte, aucun fait propre.'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 2
+    nature: 'II.1.4 et II.2.4 : 4 trottoirs roulants pour la désaturation de Montparnasse-Bienvenüe'
+- id: ted_53327_2022
+  title: 'RATP, avis de marché « Maintenance préventive et corrective de 17 trottoirs roulants de marque OTIS, KONE et THYSSEN » (DHA_2022M2E17672), TED 53327-2022'
+  url: https://ted.europa.eu/fr/notice/53327-2022/pdf
+  format: PDF (10 p.)
+  license: inconnue (avis publié au Journal officiel de l'UE)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0f0a2fe46746d63011c64a88436d604a13224914646f68bb3000335454b54f26
+  access: ok
+  access_state: ok
+  file: data/raw/ted_53327-2022/notice_53327-2022.pdf
+  layer: pedestrian
+  note: 'Liste nominative des trottoirs roulants du réseau avec leur nombre de palettes. Montparnasse-Bienvenüe : T1, T3, T4, T5 (KONE, 448 palettes chacun) ; T2 (THYSSEN, 909 palettes). Aussi Châtelet, Saint-Michel, Invalides, Auber (utile à d''autres lots).'
+  expected_contribution: texte descriptif (inventaire des appareils)
+  useful_pages:
+  - page_pdf: 4
+    nature: 'lot 2 : 4 trottoirs KONE de Montparnasse-Bienvenüe, 448 palettes'
+  - page_pdf: 6
+    nature: 'lot 3 : trottoir THYSSEN T2 de Montparnasse-Bienvenüe, 909 palettes'
+- id: paris_gare_montparnasse_modernisation_2017
+  title: 'SNCF Gares & Connexions, « Gare de Paris Montparnasse, projet de modernisation », présentation du 19/02/2017 (maîtrise d''œuvre AREP / Jouin-Manku / SLA / NOX), publiée sur cdn.paris.fr'
+  url: https://cdn.paris.fr/paris/2020/09/30/6f132dbb22fc4699492e8319e57f5bd7.pdf
+  format: PDF (29 p., paysage)
+  license: inconnue (document SNCF diffusé par la Ville de Paris)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 91b110a0a07852df431ac13d720dfa332421f2ffe3fe326139abb46934d94403
+  access: ok
+  access_state: ok
+  file: data/raw/paris_gare_montparnasse_modernisation_2017/gare_montparnasse_projet_modernisation_2017.pdf
+  layer: pedestrian
+  note: 'Niveaux nommés du hall Maine (Y métro, A parvis, B mezzanine, C quais, D et E bureaux), salle d''échange RATP-SNCF projetée, 2 ascenseurs panoramiques métro-parvis-quais, escaliers mécaniques A-B. Plans de niveaux A, B, C (lecture seule, rien repris). Aucune cote.'
+  expected_contribution: plans (niveaux de la gare) ; texte descriptif
+  useful_pages:
+  - page_pdf: 4
+    nature: 'coupe schématique légendée : niveaux Z, Y, A, B, C, D, E'
+  - page_pdf: 6
+    nature: 'liste des circulations verticales nouvelles'
+  - page_pdf: 10
+    nature: 'plan du niveau A (rue)'
+  - page_pdf: 12
+    nature: 'plan du niveau B (mezzanine)'
+  - page_pdf: 15
+    nature: 'plan du niveau C (quais)'
+- id: wikipedia_fr_trottoir_roulant_rapide
+  title: 'Wikipédia FR : Trottoir roulant rapide'
+  url: https://fr.wikipedia.org/wiki/Trottoir_roulant_rapide
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: ba79e43ea11de8703cbfc01d2a5803c47144a6fe1cf74361cd78802accd5c872
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_fr_trottoir_roulant_rapide/page.html
+  layer: pedestrian
+  note: 'Longueur « 180 mètres environ », inauguration 2 juillet 2002, démontage septembre 2009, remplacement mars 2011. Références non obtenues : RGCF 16/10/2002 p. 40-42 (D. Brun), L''Express 27/05/2009, Ville Rail & Transports 16/06/2009, CNIM rapport annuel 2004.'
+  expected_contribution: texte descriptif
+- id: wikipedia_fr_gare_de_paris_montparnasse
+  title: 'Wikipédia FR : Gare de Paris-Montparnasse'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Paris-Montparnasse
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 1ba03feebd199e7a48b9a591e7831407cbff40d1699ab2daef140ae98992abe1
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_fr_gare_de_paris_montparnasse/page.html
+  layer: pedestrian
+  note: 'Lue pour les liaisons métro-gare : accès au métro par le rez-de-chaussée du grand hall ; aucun chiffre utile. Aucun fait tiré.'
+  expected_contribution: texte descriptif
+- id: progressiverailroading_montparnasse_walkway_2002
+  title: 'Progressive Railroading, « Paris subway station adds ''rapid-moving'' walkway », 18/12/2002'
+  url: https://www.progressiverailroading.com/passenger_rail/news/Paris-subway-station-adds-rapid-moving-walkway--10262
+  format: HTML
+  license: inconnue (presse professionnelle)
+  republishable: non
+  date: '2026-12-13'
+  sha256: b4d3af987b0cee6cee34ecd7890266f9148e2ab0e5492f3f1b214ea9fae85850
+  access: ok
+  access_state: ok
+  file: data/raw/progressiverailroading_montparnasse_walkway_2002/page.html
+  layer: pedestrian
+  note: Trottoir roulant rapide de 606 pieds reliant la gare SNCF aux lignes 4, 6, 12 et 13.
+  expected_contribution: texte descriptif
+- id: pariszigzag_trottoir_roulant_montparnasse
+  title: 'Paris Zigzag, « L''incroyable histoire du trottoir roulant de Montparnasse » (J. Rondet, modifié le 30/06/2026)'
+  url: https://www.pariszigzag.fr/insolite/secrets-metro/trottoir-roulant-montparnasse/
+  format: HTML
+  license: inconnue (presse en ligne)
+  republishable: non
+  date: '2026-12-13'
+  sha256: a2f7fd96ead199d2c3e76eb6bd2d56a1a4291490a6ce1bb1c6d84caa737d0b1e
+  access: ok
+  access_state: ok
+  file: data/raw/pariszigzag_trottoir_roulant_montparnasse/page.html
+  layer: pedestrian
+  note: 'Vulgarisation : couloir de « près de 200 mètres », prototype inauguré le 2 juillet 2002, 3 m/s, abandon annoncé en mai 2010 (contre mai 2009 chez Wikipédia), tapis classique en 2011. Faible confiance.'
+  expected_contribution: texte descriptif
+- id: ratp_histoire_station_montparnasse_bienvenue
+  title: 'RATP, « Histoire de la station Montparnasse-Bienvenüe » (page patrimoine)'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-montparnasse-bienvenue
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: 'inaccessible (HTTP 403 au client automatique ; robots.txt n''interdit pas la page)'
+  file: null
+  layer: pedestrian
+  note: 'Selon un extrait de moteur de recherche : couloir de 10 m de large, trois trottoirs roulants de 185 m (non vérifié, aucun fait tiré). Pas de nouvel essai par un autre moyen. Inscrite à a_telecharger_montparnasse_bienvenue.jsonl.'
+  expected_contribution: texte descriptif
+- id: ratp_un_jour_une_station_montparnasse
+  title: 'RATP, « Un jour, une station : Montparnasse-Bienvenüe, hommage au père du métro »'
+  url: https://www.ratp.fr/en/decouvrir/coulisses/au-quotidien/un-jour-une-station-montparnasse-bienvenue-hommage-au-pere-du
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (HTTP 403 au client automatique)
+  file: null
+  layer: pedestrian
+  note: Contenu inconnu. Inscrite à a_telecharger_montparnasse_bienvenue.jsonl.
+  expected_contribution: texte descriptif
+- id: idfm_montparnasse_accessible_ligne4
+  title: 'Île-de-France Mobilités, « Montparnasse de nouveau accessible pour la ligne 4 » (actualité)'
+  url: https://www.iledefrance-mobilites.fr/en/actualites/montparnasse-de-nouveau-accessible-ligne-4
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (HTTP 403 au client automatique)
+  file: null
+  layer: pedestrian
+  note: 'Ascenseurs de la ligne 4 (nombre, niveaux desservis) attendus. Inscrite à a_telecharger_montparnasse_bienvenue.jsonl.'
+  expected_contribution: texte descriptif
+- id: leparisien_tapis_roulants_montparnasse_2019
+  title: 'Le Parisien (T. Burban), « Paris : deux ans de travaux pour changer les tapis roulants du grand couloir de Montparnasse », 15/10/2019'
+  url: null
+  format: HTML
+  license: inconnue (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: 'inaccessible (robots.txt de www.leparisien.fr : « Disallow: / » pour ClaudeBot, Claude-web, anthropic-ai)'
+  file: null
+  layer: pedestrian
+  note: 'Référence de Wikipédia FR. Adresse exacte non relevée (non inventée) ; aucune requête envoyée au site.'
+  expected_contribution: texte descriptif
+- id: lexpress_clap_de_fin_trottoir_rapide_2009
+  title: 'AFP, « Clap de fin pour le tapis roulant rapide de Montparnasse », L''Express, 27/05/2009'
+  url: null
+  format: HTML
+  license: inconnue (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: 'inaccessible (robots.txt de www.lexpress.fr : « Disallow: / » pour anthropic-ai)'
+  file: null
+  layer: pedestrian
+  note: Référence de Wikipédia FR (Trottoir roulant rapide). Aucune requête envoyée au site.
+  expected_contribution: texte descriptif
+- id: rue89_piteuse_histoire_trottoir_rapide_2008
+  title: 'Q. Girard, « La piteuse histoire du trottoir roulant rapide de Montparnasse », Rue89 (nouvelobs.com), 15/08/2008'
+  url: null
+  format: HTML
+  license: inconnue (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: 'inaccessible (robots.txt de www.nouvelobs.com : « Disallow: / » pour ClaudeBot, Claude-Web, anthropic-ai)'
+  file: null
+  layer: pedestrian
+  note: Référence de Wikipédia FR. Aucune requête envoyée au site.
+  expected_contribution: texte descriptif
+- id: web_structurae_montparnasse_bienvenue
+  title: 'Structurae, « Montparnasse-Bienvenüe Metro Station »'
+  url: https://structurae.net/en/structures/montparnasse-bienvenue-metro-station
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: 'inaccessible (robots.txt de structurae.net : « Disallow: / » pour ClaudeBot et anthropic-ai)'
+  file: null
+  layer: pedestrian
+  note: Fiche et bibliographie attendues. Aucune requête envoyée à la page.
+  expected_contribution: texte descriptif (bibliographie)
+- id: rgcf_brun_trottoir_rapide_2002
+  title: 'D. Brun, « Présentation du trottoir roulant rapide du couloir de la station du métro Montparnasse Bienvenüe », Revue générale des chemins de fer, 16/10/2002, p. 40-42'
+  url: null
+  format: article de revue
+  license: inconnue (revue sous droits)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: introuvable (aucune copie en ligne repérée)
+  file: null
+  layer: pedestrian
+  note: 'Référence de Wikipédia FR. Description technique probable (longueurs des parties accélérateur, transporteur, décélérateur).'
+  expected_contribution: texte descriptif coté

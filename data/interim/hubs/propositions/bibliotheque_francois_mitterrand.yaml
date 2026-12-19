@@ -1,0 +1,121 @@
+# Propositions pour le Modeleur : pôle bibliotheque_francois_mitterrand (M14 (1998), RER C (2000)).
+# Documentaliste, lot ligne14_poles_equipements, 2026-12-14.
+# Une entrée par salle ou liaison : ce qui est ÉCRIT (avec les faits), ce qui reste SUPPOSÉ, les désaccords (gardés),
+# et ce qu'OpenStreetMap décrit déjà. Faits : data/interim/documentalist/ligne14_poles_equipements_faits.jsonl
+# (l14_eq_*) et faits plus anciens cités par leur identifiant. Aucune valeur mesurée sur un dessin.
+propositions:
+- id: bfm_ordre_vertical
+  link_kind: floor_level
+  station: bibliotheque_francois_mitterrand
+  display_name: 'ordre vertical du pôle : avenue de France (dalle) > gare RER C > salle d''échanges > quais M14'
+  written:
+  - la station M14 est située sous les voies ferrées du RER C (l14_eq_001, Wikipédia, non référencé)
+  - l'avenue de France est portée par une dalle de couverture des voies ferrées (l14_eq_019)
+  - gare RER C établie en souterrain à environ 35 m d'altitude (chasseur_rer_a21, Wikipédia)
+  - le tunnel M14 remonte de la Seine vers la station par une rampe de 40 ‰ (l14_eq_002)
+  assumed: profondeur ou altitude des quais M14 (AUCUNE valeur écrite trouvée) ; position exacte de la salle d'échanges entre
+    les deux
+  disagreements:
+  - 'Wikipédia EN ne montre que deux niveaux sous la rue pour la M14 (mezzanine B1, quais B2 : l14_eq_010), sans source ;
+    OSM en a six (-0.5 à -3)'
+  osm: 'Extrait data/raw/osm/poles_bibliotheque_francois_mitterrand.json : quais RER C A/B, C/D, E/F au level -1 (layer -1)
+    ; quais M14 (ways 319644590, 319644591) au level -3 (layer -2) ; « Hall liaison métro ligne 14 » (relation 5601319) au
+    level -2 ; « Hémicycle » au level -2.5. OSM place donc déjà la M14 SOUS le RER C, comme le texte et comme le modèle (level
+    -1 = 38,0 m, level -3 = 24,3 m, reports/hub_interiors.md). L''inversion annoncée dans la mission (M14 au level -2,
+    RER C au level -3) ne se retrouve pas dans l''extrait en cache.'
+  action: annoter l'ordre vertical comme écrit (l14_eq_001, _019) ; ne rien déplacer
+- id: bfm_salle_echanges
+  link_kind: hall
+  station: bibliotheque_francois_mitterrand
+  display_name: salle d'échanges métro - RER C (hall de liaison, gradins en hémicycle)
+  written:
+  - construite à ciel ouvert (« construite et non creusée »), d'où son volume (l14_eq_005)
+  - hall d'échange qui relie la ligne 14 au RER C (l14_eq_014, l14_eq_015)
+  - escalier en arc de cercle de 19 marches (l14_eq_006, l14_eq_013)
+  - escaliers formant un hémicycle de 70 m de diamètre (l14_eq_004)
+  - piliers monumentaux de 15 m de hauteur (l14_eq_003 ; position non dite)
+  - accès 1 à 4 menant à la salle d'échanges par ascenseur et escaliers mécaniques (l14_eq_007)
+  assumed: 'emprise ; altitude du sol ; hauteur libre (15 m n''est qu''un ordre de grandeur, piliers non localisés) ; dénivelée
+    des gradins : 19 marches x 15 à 17 cm = 2,9 à 3,2 m, DÉDUCTION non écrite'
+  disagreements:
+  - '70 m de diamètre pour l''hémicycle paraît grand au regard des emprises OSM : à comparer à l''aire « Hémicycle » avant
+    tout usage ; valeur gardée'
+  osm: 'Décrite : relation 5601319 « Hall liaison métro ligne 14 » (level -2, « Espace de correspondance vers les quais RER
+    C ») ; aire « Hémicycle » (way 319644593, level -2.5, « Liaison Métro 14 et RER C ») ; une dizaine d''aires « -2.5;-2
+    » (gradins probables) ; escaliers mécaniques « -2;-2.5 » (4) et « -2.5;-3 » (5). Ne pas doubler.'
+  action: annoter (nom, construction à ciel ouvert, 19 marches) ; contrôler que l'écart entre levels -2 et -2.5 reste compatible
+    avec environ 3 m (contrôle, pas une cote)
+- id: bfm_salle_echanges_sncf
+  link_kind: hall
+  station: bibliotheque_francois_mitterrand
+  display_name: salle d'échanges côté SNCF (gare RER C), distincte de celle de la RATP
+  written:
+  - 'trois maîtres d''ouvrage : RATP pour Météor et « la salle d''échanges correspondante », SNCF pour la gare RER et « la
+    salle d''échanges correspondante », SEMAPA pour la dalle (l14_eq_018)'
+  assumed: emprise et niveau ; rapprochement avec les pièces commerciales SNCF d'OSM
+  disagreements: []
+  osm: 'Pièces OSM au level -2 nommées « Boutique Grandes Lignes », « Agence Transilien », « Relay », « Hubiz » (ways 337013801
+    à 337013804) : probablement la salle d''échanges SNCF (supposé). Aire « Espace de cheminement côté métro M14 au niveau
+    N-2 » (way 375655150).'
+  action: annoter (deux salles d'échanges, deux exploitants) ; ne pas ajouter de volume
+- id: bfm_escalier_hemicycle
+  link_kind: link
+  station: bibliotheque_francois_mitterrand
+  display_name: escalier monumental en arc de cercle (L'Escalier des signes et des nombres)
+  written:
+  - 19 marches (l14_eq_013)
+  - dans la salle d'échange qui relie la ligne 14 au RER C (l14_eq_014)
+  - hémicycle de 70 m de diamètre (l14_eq_004)
+  assumed: 'dénivelée (environ 3 m par une hauteur de marche type : déduction) ; quels niveaux exactement (OSM : -2 et -2.5,
+    supposé)'
+  disagreements: []
+  osm: Probablement l'aire « Hémicycle » et les aires « -2.5;-2 ». Ne pas doubler.
+  action: annoter le nombre de marches
+- id: bfm_passerelles
+  link_kind: hall
+  station: bibliotheque_francois_mitterrand
+  display_name: deux passerelles piétonnes au-dessus des voies M14 (une petite en inox, une grande en fonte et béton)
+  written:
+  - petite passerelle piétonne entièrement en inox (l14_eq_016)
+  - réplique d'une plus grande en fonte d'acier et béton qui domine le quai opposé (l14_eq_017)
+  assumed: 'positions, longueurs, niveau (au-dessus des quais M14, entre levels -2 et -3 : supposé)'
+  disagreements: []
+  osm: 'Un couloir OSM au level -2 porte la description « Couloir passerelle de liaison entre les sorties et vers les ascenseurs
+    PMR » (way 375212735) : peut-être l''une des deux passerelles (supposé). L''autre n''est pas identifiée.'
+  action: ne pas ajouter de volume sans emprise ; signaler au Modeleur
+- id: bfm_quais_m14
+  link_kind: hall
+  station: bibliotheque_francois_mitterrand
+  display_name: quais de la ligne 14
+  written:
+  - deux quais latéraux (l14_eq_009)
+  - station sous les voies du RER C (l14_eq_001)
+  assumed: profondeur (aucune valeur écrite trouvée)
+  disagreements:
+  - 'Wikipédia EN : quais au niveau B2, mezzanine en B1 (l14_eq_010)'
+  osm: Décrits (level -3).
+  action: aucune
+- id: bfm_quais_rer_c
+  link_kind: hall
+  station: bibliotheque_francois_mitterrand
+  display_name: quais de la gare RER C (2000)
+  written:
+  - trois quais centraux et six voies (l14_eq_011)
+  - environ 35 m d'altitude (chasseur_rer_a21)
+  assumed: niveau de la salle d'échanges SNCF par rapport aux quais
+  disagreements: []
+  osm: 'Décrits : quais A/B, C/D, E/F (relations 5601287, 5601285, 5601286) au level -1 ; ascenseurs « Quais A B », « Quais
+    C D », « Quais E F » en « -1;-2 ».'
+  action: aucune
+- id: bfm_acces
+  link_kind: link
+  station: bibliotheque_francois_mitterrand
+  display_name: accès de la station et de la gare
+  written:
+  - accès 1 à 4 vers la salle d'échanges, par ascenseur et escaliers mécaniques (l14_eq_007)
+  - accès 5 Grands-Moulins par la gare RER (l14_eq_008)
+  - accès sous l'avenue de France ouverts en 2007 (l14_eq_012)
+  assumed: dénivelées des escaliers mécaniques (non écrites)
+  disagreements: []
+  osm: Escaliers mécaniques « 0;-2 » (2), « -0.5;-2 » (2), « 0;-0.5 » (2) ; ascenseurs « 0;-2 », « -2;0;1 », « -2;-1;0;1 ».
+  action: annoter les noms d'accès

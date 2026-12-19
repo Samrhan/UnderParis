@@ -1,0 +1,248 @@
+# Sources nouvelles déclarées par le documentaliste, lot « maillot_clichy_equipements » (pôles porte_maillot et
+# porte_de_clichy). Consultation : 2026-12-14.
+# Question : équipements chiffrés (escaliers mécaniques, ascenseurs, dénivelées, longueurs de couloirs), salles et niveaux
+# nommés des deux pôles.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Téléchargements : script du lot (robots.txt lu par pipeline.adapters.download, User-Agent générique du projet),
+# une requête à la fois ; contrôle du contenu avant écriture (aucune page de refus écrite dans data/raw).
+# Déjà au registre, relus et cités, non redéclarés : histolab_ratp_per001_197106, _197301, _197401, _197409, _197609,
+# _197704, _197911, _198004, histolab_ratp_per003_198701, _198801 (et les 107 numéros en cache, relus en entier pour
+# « Maillot », « Porte de Clichy », « Palais des Congrès », « VMI ») ; afgc_porte_maillot_2020 (aucun fait n'en était tiré) ;
+# icop_travaux_2015_pcy (aucun fait n'en était tiré : le lot RER C l'avait écarté) ; apport_eole_eia_2018_chap2 (fourni
+# par l'utilisateur, lecture seule, deux faits ajoutés p. 29 et 31) ; web_chroniques_azc_l14, web_metalocus_l14_mso,
+# web_azc_ml14 ; wikipedia_fr:Gare de Neuilly - Porte Maillot ; wikipedia_fr:Gare de la Porte de Clichy ;
+# igedd_ae_008037 et igedd_ae_009322 (relus : rien de chiffré sur Porte de Clichy) ; iesf_eole_2020 (porte sur La Défense) ;
+# direct_archive_clichy_batignolles_parisetmetropole_amenagement_fr_fiches_transport (rien de chiffré).
+# Doublon évité : le PDF icop_travaux_2015_pcy a été retéléchargé par erreur sous un autre identifiant puis supprimé
+# aussitôt (même empreinte 8838a59d…) ; seul le fichier du registre est cité.
+sources:
+- id: web_parisfr_l14_prolongement_mso
+  title: 'Ville de Paris, « Ligne 14 : ouverture de la station Porte de Clichy » (page d''actualité, 2021)'
+  url: https://www.paris.fr/pages/la-ligne-14-joue-les-prolongations-jusqu-a-la-mairie-de-saint-ouen-16127
+  format: HTML
+  license: inconnue (site de la Ville de Paris ; pas de licence ouverte affichée sur le texte)
+  republishable: non
+  date: '2026-12-14'
+  sha256: f06a237dd882138da0cbb809ef004cedabb313d51b2cd22f71648e130f652e11
+  access: ok
+  access_state: ok
+  file: data/raw/web_parisfr_l14_prolongement_mso/page.html
+  layer: pedestrian
+  note: 21 escaliers mécaniques et 11 ascenseurs pour la station Porte de Clichy ; 57 escaliers mécaniques et 30 ascenseurs
+    pour le prolongement.
+  expected_contribution: texte descriptif (équipements chiffrés)
+  useful_pages:
+  - page_pdf: null
+    nature: 'texte : « Elle est dotée de 21 escaliers mécaniques et de 11 ascenseurs »'
+- id: wikipedia_fr_porte_de_clichy_metro
+  title: 'Wikipédia FR, « Porte de Clichy (métro de Paris) »'
+  url: https://fr.wikipedia.org/wiki/Porte_de_Clichy_(m%C3%A9tro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (CC BY-SA, attribution)
+  date: '2026-12-14'
+  sha256: 8c25c06a6df795924eeec3d83cb40228a5e357e03e09952444ec10697fbe0847
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_fr_porte_de_clichy_metro/page.html
+  layer: pedestrian
+  note: 'Demi-stations M13 de 75 m sur la boucle ; station M14 sur sept niveaux, 120,5 x 20,65 m, quais à 26 m (référence :
+    dossier d''information RATP 2014, p. 8, non obtenu) ; salle d''échange au-dessus des quais M14 ; huit accès.'
+  expected_contribution: texte descriptif
+- id: wikipedia_en_porte_de_clichy_station
+  title: 'Wikipédia EN, « Porte de Clichy station »'
+  url: https://en.wikipedia.org/wiki/Porte_de_Clichy_station
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (CC BY-SA, attribution)
+  date: '2026-12-14'
+  sha256: 693e013025af2eca14c67e2bf2e71e617f41e2e7b6a1999a019729dac750ff38
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_en_porte_de_clichy_station/page.html
+  layer: pedestrian
+  note: Traduction de la page française (mêmes valeurs, sept accès décrits avec leurs équipements). Aucun fait propre retenu.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr_porte_maillot_metro
+  title: 'Wikipédia FR, « Porte Maillot (métro de Paris) »'
+  url: https://fr.wikipedia.org/wiki/Porte_Maillot_(m%C3%A9tro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (CC BY-SA, attribution)
+  date: '2026-12-14'
+  sha256: 53c92bf26df8a345f65b3714e6d8e47597a66d24d5cafc5e10e1791b8ee99365
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_fr_porte_maillot_metro/page.html
+  layer: pedestrian
+  note: Ancienne station en boucle (1900) une centaine de mètres à l'est ; station de 1937 en deux stations parallèles à
+    deux voies ; boucle reconvertie en atelier ; Palais des Congrès au-dessus, accès depuis les couloirs de correspondance.
+  expected_contribution: texte descriptif
+- id: wikipedia_en_porte_maillot_station
+  title: 'Wikipédia EN, « Porte Maillot station »'
+  url: https://en.wikipedia.org/wiki/Porte_Maillot_station
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (CC BY-SA, attribution)
+  date: '2026-12-14'
+  sha256: 7ff4c483c636082804242470e6caf6c3e93905192468e529b31a4d69b54f56d0
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_en_porte_maillot_station/page.html
+  layer: pedestrian
+  note: Ordre des correspondances M1 → RER E → RER C par deux couloirs successifs.
+  expected_contribution: texte descriptif
+- id: rer_eole_actu_travaux_porte_maillot_2022
+  title: 'Projet Eole (SNCF Réseau), « Les travaux Eole dans ma gare de Porte Maillot », 29 septembre 2022'
+  url: https://www.rer-eole.fr/actualite/les-travaux-eole-dans-ma-gare-de-porte-maillot/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: a24dcc4551be7f3abb45efcebf7db51d5b7be87f7f72965965efb41bd6257984
+  access: ok
+  access_state: ok
+  file: data/raw/rer_eole_actu_travaux_porte_maillot_2022/page.html
+  layer: pedestrian
+  note: Trois chantiers (ciel ouvert, souterrain traditionnel pour les accès, tunnelier pour les quais) ; hall Pereire ;
+    puits Carnot (secours) ; 32 000 voyageurs par jour.
+  expected_contribution: texte descriptif
+- id: parisfr_eole_point_travaux_maillot_2019
+  title: 'Projet Eole, lettre aux riverains « Point travaux de la future gare Porte Maillot », juillet 2019 (copie mairie du 17e)'
+  url: https://www.api-site.paris.fr/mairies/public/assets/2019%2F6%2F20190715%20Point%20travaux%20Et%20evolution%20emprise.pdf
+  format: PDF (2 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 07393ee8bd66abbbd00bcfb6db42ed156cf28d2fce1f9e859b1ff540e5b801db
+  access: ok
+  access_state: ok
+  file: data/raw/parisfr_eole_point_travaux_maillot_2019/20190715_Point_travaux_Et_evolution_emprise.pdf
+  layer: pedestrian
+  note: Couloir de correspondance RER E - M1 ouvert en première étape le 1er juillet 2019 ; galeries des escaliers d'accès
+    aux quais.
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 1
+    nature: 'texte : puits travaux, galeries des escaliers d''accès aux quais'
+  - page_pdf: 2
+    nature: 'texte : couloir de correspondance RER E - ligne 1'
+- id: parisfr_porte_maillot_2019_07_46ac2811
+  title: 'Ville de Paris, dossier de la concertation « La nouvelle Porte Maillot » (16 janvier - 3 mars 2017)'
+  url: https://cdn.paris.fr/paris/2019/07/24/46ac28114ac89f1800b89ca7e5c3f95f.pdf
+  format: PDF (12 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: f908cfb74eb681960a4fdd2ee6969366c3d474110b8a68b933baa4958810d3d7
+  access: ok
+  access_state: ok
+  file: data/raw/parisfr_porte_maillot_2019_07_46ac2811/46ac28114ac89f1800b89ca7e5c3f95f.pdf
+  layer: null
+  note: « plus de 30 mètres sous terre » (p. 6). Rien d'autre de chiffré sur les espaces souterrains.
+  expected_contribution: texte descriptif
+- id: parisfr_porte_maillot_2019_07_1f835f15
+  title: 'Ville de Paris, panneaux de la concertation sur la Porte Maillot (2017, mis en ligne en 2019)'
+  url: https://cdn.paris.fr/paris/2019/07/24/1f835f15ec574890c43bce7cf794fc8b.pdf
+  format: PDF (4 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: becefbcfc587c4781ea28d4855eb4fe6fc4a39b41fa517c7ffc6c2df3b94e07e
+  access: ok
+  access_state: ok
+  file: data/raw/parisfr_porte_maillot_2019_07_1f835f15/1f835f15ec574890c43bce7cf794fc8b.pdf
+  layer: null
+  note: Texte d'aménagement de surface ; aucun fait retenu.
+  expected_contribution: texte descriptif (urbanisme de surface)
+- id: parisfr_porte_maillot_2021_11_f1a60ab4
+  title: 'Ville de Paris, « Ça bouge à Maillot : la Porte Maillot se transforme en place » (novembre 2021)'
+  url: https://cdn.paris.fr/paris/2021/11/02/f1a60ab4e4a468de2a5e04a7a3dbeaa8.pdf
+  format: PDF (3 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 688a57329ea8230d46c7f2c5cd8f79ba7d5ef2aba0ea54e32700890c565ecf1d
+  access: ok
+  access_state: ok
+  file: data/raw/parisfr_porte_maillot_2021_11_f1a60ab4/f1a60ab4e4a468de2a5e04a7a3dbeaa8.pdf
+  layer: null
+  note: Aménagement de la place et du parvis ; aucun fait retenu sur les espaces souterrains.
+  expected_contribution: texte descriptif (urbanisme de surface)
+- id: parisfr_porte_maillot_2021_02_81b4f1e2
+  title: 'Projet Eole, lettre « Emprise chantier Projet Eole Porte Maillot de février à novembre 2021 »'
+  url: https://cdn.paris.fr/paris/2021/02/02/81b4f1e27633220f63b24bb68640cf6b.pdf
+  format: PDF (2 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: d2aa7863a12b365398395d54c13cd1b0bd127981e07741ef10c0b9c157c2fd88
+  access: ok
+  access_state: ok
+  file: data/raw/parisfr_porte_maillot_2021_02_81b4f1e2/81b4f1e27633220f63b24bb68640cf6b.pdf
+  layer: null
+  note: Emprises de chantier ; aucun fait retenu.
+  expected_contribution: aucun
+- id: structurae_porte_de_clichy_l14
+  title: 'Structurae, « Porte de Clichy Metro Station (Line 14) »'
+  url: https://structurae.net/structures/porte-de-clichy-metro-station-line-14
+  format: HTML
+  license: inconnue (droits réservés)
+  republishable: non
+  date: '2026-12-14'
+  sha256: daf3ab053091987df41e276b32119f7a7109c77699d553db069dccf9e1cf5694
+  access: ok
+  access_state: ok
+  file: data/raw/structurae_porte_de_clichy_l14/page.html
+  layer: null
+  note: Mêmes valeurs que Wikipédia (20,65 x 120,5 m, 8 954 m², profondeur 26 m) ; copie probable, pas une confirmation
+    indépendante. Aucun fait propre retenu.
+  expected_contribution: texte descriptif
+- id: ratp_prolongement_l14_mso_dossier_information_2014
+  title: 'RATP / STIF, « Dossier d''information sur le prolongement de la ligne 14 », juin 2014 (source de Wikipédia pour les
+    sept niveaux, 120,5 x 20,65 m et les quais à 26 m de Porte de Clichy, p. 8)'
+  url: http://www.prolongerligne14-mairie-saint-ouen.fr/download/L14_MSO_Dossier-dinformation.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: HTTP 403 au client du projet (le site répond 403 aussi à sa page d'accueil) ; site vivant, donc pas de lecture par
+    web.archive.org (D-010) ; aucune copie archivée de ce PDF d'ailleurs. Non contourné.
+  expected_contribution: 'texte descriptif coté (niveaux, dimensions, profondeur des quais de Porte de Clichy)'
+- id: desaturerlaligne13_plaquette_information
+  title: 'RATP / STIF, « Plaquette d''information » du prolongement de la ligne 14 (site desaturerlaligne13.com, vers 2011-2013)'
+  url: http://www.desaturerlaligne13.com/IMG/pdf/plaquette_d_information.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Redirection vers https puis HTTP 403 au client du projet. Une copie existe sur web.archive.org (2013-11-10) mais le
+    domaine répond encore, donc pas de lecture archivée (D-010). Non contourné.'
+  expected_contribution: texte descriptif (stations du prolongement)
+- id: ratp_etat_equipements_m14
+  title: 'RATP, « État des équipements » ligne 14 (pages par ascenseur : niveaux desservis à Porte de Clichy)'
+  url: https://www.ratp.fr/services/etat-equipement/metro/14
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: robots.txt autorise le chemin, mais HTTP 403 au client du projet. Non contourné. D'après le résumé d'un moteur de
+    recherche (non vérifié, aucun fait tiré) les pages placeraient le quai M14 au niveau -5 et un ascenseur de
+    correspondance M13 / RER C au niveau -3.
+  expected_contribution: niveaux desservis par chaque ascenseur

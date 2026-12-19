@@ -1,0 +1,142 @@
+# Entités proposées par le lecteur de documents, lot eole_coupes
+# (avis Ae 2015 sur le prolongement d'Eole, p. 8, 10, 11, 16 ; présentation IESF 2020, diapositives 6, 15, 18, 21, 28 ;
+#  JNGG 2026, passage souterrain Magenta - gare de l'Est, p. 3 et 8).
+# ENTITES.yaml ne couvre aucune de ces gares : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous ; `station` = identifiant de
+# data/interim/document_campaign/etat.json (la_defense_grande_arche, porte_maillot, magenta ; neuilly_porte_maillot
+# pour le RER C n'apparaît sur aucune des coupes lues).
+sources:
+- igedd_ae_eole_defense_2015
+- iesf_eole_2020
+- jngg2026_paso_magenta
+proposed_entities:
+# ---- La Défense - Grande Arche (gare Eole sous le CNIT) ----
+- id: ldga_quais_eole
+  display_name: Quai central du RER E à La Défense (niveau L)
+  type: platform
+  alias: [Niveau L, quai Eole, quai central, quais Eole La Défense]
+  station: la_defense_grande_arche
+  line: RER E
+  note: dessus de dalle +25,460 (coupe A) et +25,401 (coupe B) dans l'avant-gare Est (IESF 2020, diapositive 21)
+- id: ldga_corps_principal
+  display_name: Corps principal de la gare Eole sous le CNIT (125 m, en sous-œuvre du parking)
+  type: hall
+  alias: [corps de gare, partie centrale, Corps principal, grand volume sous le CNIT]
+  station: la_defense_grande_arche
+  line: RER E
+- id: ldga_mezzanine_eole
+  display_name: Mezzanine du corps principal (salle d'échanges au-dessus du quai)
+  type: hall
+  alias: [mezzanine, salle d'échanges Eole]
+  station: la_defense_grande_arche
+  line: RER E
+- id: ldga_avant_gare_est
+  display_name: Avant-gare Est (50 m, deux voûtes et galerie centrale, méthode conventionnelle)
+  type: hall
+  alias: [Avant-gare Est, partie souterraine est, espaces voûtés]
+  station: la_defense_grande_arche
+  line: RER E
+- id: ldga_avant_gare_ouest
+  display_name: Avant-gare Ouest (50 m)
+  type: hall
+  alias: [Avant-gare Ouest, partie souterraine ouest]
+  station: la_defense_grande_arche
+  line: RER E
+- id: ldga_puits_piliers
+  display_name: Puits et piliers de reprise en sous-œuvre du CNIT (61 puits)
+  type: structure
+  alias: [puits de piliers, piliers de la gare]
+  station: la_defense_grande_arche
+- id: ldga_dalle_transfert
+  display_name: Dalle de transfert sous le dernier niveau du parking du CNIT
+  type: structure
+  alias: [dalle de transfert]
+  station: la_defense_grande_arche
+- id: eole_tunnel_est_exaltis
+  display_name: Tunnels Eole de l'entonnement Est, passage sous la tour Exaltis (PK 9+031)
+  type: tunnel
+  alias: [Entonnement Est, passage sous la tour Exaltis, COUPE 03]
+  station: la_defense_grande_arche
+  line: RER E
+# ---- Porte Maillot ----
+- id: pm_terrain_naturel
+  display_name: Terrain au droit de la gare Eole Porte Maillot
+  type: zone
+  alias: [sol, terrain naturel]
+  station: porte_maillot
+- id: pm_hall_eole
+  display_name: Hall à ciel ouvert de la gare Eole Porte Maillot (6 niveaux entre parois moulées)
+  type: hall
+  alias: [hall à ciel ouvert, gare Eole Porte Maillot]
+  station: porte_maillot
+  line: RER E
+- id: pm_quais_eole
+  display_name: Quais latéraux du RER E à Porte Maillot
+  type: platform
+  alias: [deux quais latéraux, quais Eole Porte Maillot]
+  station: porte_maillot
+  line: RER E
+  note: aucune cote écrite ; environ 11,6 m NGF mesuré sur la coupe Ae fig. 4
+- id: pm_parois_moulees_eole
+  display_name: Parois moulées du hall Eole Porte Maillot
+  type: structure
+  alias: [parois moulées]
+  station: porte_maillot
+  line: RER E
+- id: pm_m1_double_voute
+  display_name: Ouvrage à double voûte peu profond attribué à la station Porte Maillot de la ligne 1
+  type: hall
+  alias: [station M1 Porte Maillot, double voûte]
+  station: porte_maillot
+  line: M1
+  note: non nommé sur la coupe ; niveau de voie « 27.04 IGN 69 »
+- id: pm_tunnel_rer_a
+  display_name: Tunnel du RER A au droit de Porte Maillot (Étoile - La Défense)
+  type: tunnel
+  alias: [RER A]
+  station: porte_maillot
+  line: RER A
+  note: station_id porte_maillot faute de station RER A à cet endroit ; dessiné sans cote
+- id: pm_parking_palais_congres
+  display_name: Parking du Palais des congrès (6 niveaux), ouvrage voisin de la gare Eole
+  type: structure
+  alias: [PARKING DU PALAIS DES CONGRES, Parking N-1, Parking N-6]
+  station: porte_maillot
+# ---- Magenta ----
+- id: mag_emergence_aqueduc
+  display_name: Émergence voyageurs de Magenta, rue de l'Aqueduc
+  type: access
+  alias: [EMERGENCE VOYAGEURS, Entrée rue de l'Aqueduc]
+  station: magenta
+- id: mag_niveau_n1
+  display_name: Niveau N-1 de la gare Magenta
+  type: hall
+  alias: [N-1]
+  station: magenta
+- id: mag_niveau_n2
+  display_name: Niveau N-2 de la gare Magenta (départ du passage vers la gare de l'Est)
+  type: hall
+  alias: [N-2, niveau -2]
+  station: magenta
+  note: plancher +43,83 NGF (JNGG 2026, fig. 2 et 8)
+- id: mag_niveau_n3
+  display_name: Niveau N-3 de la gare Magenta
+  type: hall
+  alias: [N-3]
+  station: magenta
+- id: mag_voute_rer_e
+  display_name: Voûte de la gare RER E de Magenta
+  type: hall
+  alias: [RER E, voûte RER E, tunnels du RER E]
+  station: magenta
+  line: RER E
+- id: mag_paso
+  display_name: Passage souterrain projeté Magenta - gare de l'Est (50 rue d'Alsace)
+  type: corridor
+  alias: [PaSo, PASO, passage souterrain]
+  station: magenta
+- id: puits_saint_vincent
+  display_name: Puits de reconnaissance Saint-Vincent (Eole, 1990) et ses galeries haute et basse
+  type: structure
+  alias: [Puits St Vincent, Puits Saint Vincent, galerie haute, galerie basse]
+  station: magenta

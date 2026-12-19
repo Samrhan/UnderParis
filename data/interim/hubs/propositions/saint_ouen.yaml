@@ -1,0 +1,100 @@
+# Propositions pour le Modeleur : pôle saint_ouen (M14 (2020), RER C (1988)).
+# Documentaliste, lot ligne14_poles_equipements, 2026-12-14.
+# Une entrée par salle ou liaison : ce qui est ÉCRIT (avec les faits), ce qui reste SUPPOSÉ, les désaccords (gardés),
+# et ce qu'OpenStreetMap décrit déjà. Faits : data/interim/documentalist/ligne14_poles_equipements_faits.jsonl
+# (l14_eq_*) et faits plus anciens cités par leur identifiant. Aucune valeur mesurée sur un dessin.
+propositions:
+- id: so_niveaux
+  link_kind: floor_level
+  station: saint_ouen
+  display_name: niveaux de la station M14
+  written:
+  - 'cinq niveaux du génie civil : radier, quai, mezzanine, accueil, dalle de couverture (l14_eq_034)'
+  - 'quatre niveaux voyageurs : voirie, 1er sous-sol (halls d''accueil), 2e sous-sol (mezzanines), quais (m121314_058)'
+  - 'Wikipédia EN : rue, B1 « mezzanine » (contrôles), quais (l14_eq_054)'
+  assumed: altitudes des niveaux (aucune cote) ; rapprochement avec les levels OSM
+  disagreements:
+  - les deux listes (5 et 4) sont compatibles (radier et dalle de couverture ne sont pas des niveaux voyageurs) ; « mezzanine
+    » désigne le niveau des contrôles chez Wikipédia EN et le niveau sous l'accueil chez AZC
+  osm: 'OSM (data/raw/osm/poles_lot_16.json) : quais M14 au level -4 ; pièces aux levels -1 et -2 ; ascenseurs « -2;-4 » (4),
+    « 0;-2 » (2), « -1;-2 », « 0;-1;-2 ». Le level -2 serait le 1er sous-sol d''accueil d''AZC (supposé) : l''échelle OSM
+    ne compte pas comme les textes, ne pas convertir.'
+  action: annoter la séquence écrite ; ne rien convertir
+- id: so_halls_accueil
+  link_kind: hall
+  station: saint_ouen
+  display_name: deux halls d'accueil au 1er sous-sol, reliés par des couloirs
+  written:
+  - deux halls d'accueil au 1er sous-sol, reliés par des couloirs (l14_eq_042)
+  - espace de connexion avec la gare RER et salle d'accueil (l14_eq_052)
+  assumed: emprises ; longueur des couloirs (non écrite)
+  disagreements: []
+  osm: Pièces OSM aux levels -1, -2 et « 0;-1;-2 » (ways 411278054, 411278059, 411278060, 885880370, 1056910540, 1057021055).
+  action: annoter (deux halls) ; ne pas doubler
+- id: so_ascenseurs_quais
+  link_kind: link
+  station: saint_ouen
+  display_name: ascenseurs de la salle principale vers chaque quai
+  written:
+  - ascenseurs desservant directement chaque quai depuis la salle d'accueil principale (l14_eq_043)
+  assumed: nombre (OSM en a quatre) ; dénivelée
+  disagreements: []
+  osm: Ascenseurs « -2;-4 » (nodes 10753521255, 10753521258, 10753562418, 10753562419) et cabines « -2;-3;-4 ».
+  action: annoter
+- id: so_correspondance_rer_c
+  link_kind: link
+  station: saint_ouen
+  display_name: correspondance M14 - RER C par l'accès principal (est) et le bâtiment voyageurs partagé
+  written:
+  - l'accès principal, à l'est, assure l'interconnexion avec le RER C (l14_eq_032 ; idem fpa)
+  - 1 escalier fixe, 2 escaliers mécaniques et une batterie d'ascenseurs permettant la correspondance (l14_eq_044)
+  - 'bâtiment voyageurs partagé ; quai RER : escalier fixe et escalier mécanique montant vers ce bâtiment (l14_eq_053)'
+  - accès 6 et 7 débouchant des quais du RER C (l14_eq_051)
+  assumed: trajet exact (par la surface du bâtiment voyageurs ou par un passage souterrain) ; dénivelées ; la gare RER est
+    en tranchée couverte de 12 m (chasseur_rer_a12)
+  disagreements:
+  - Wikipédia FR décrit un « tunnel de correspondance » de 26 m creusé sous congélation (l14_eq_050) ; les articles techniques
+    donnent ce tunnel de 26 m comme l'ouvrage cadre de la LIGNE sous le RER C, jonction station - puits BAM (l14_eq_027 à
+    _031, _038, _040). Gardé, non tranché ; l'objet de Wikipédia est probablement mal nommé.
+  osm: Ascenseurs « 0;-2 » (2) et escaliers mécaniques « 0;-2 », « 0;-1 » ; quai RER C non relevé dans l'extrait.
+  action: annoter ; NE PAS tracer de couloir souterrain de 26 m sur la foi de Wikipédia
+- id: so_mezzanines
+  link_kind: hall
+  station: saint_ouen
+  display_name: mezzanines aux deux extrémités des quais, hors du volume principal
+  written:
+  - mezzanines aux extrémités de chaque quai, hors du volume principal (l14_eq_045)
+  - 'chacune : 1 escalier fixe + 1 escalier mécanique montant vers le quai (l14_eq_046)'
+  assumed: 'emprise, niveau (entre level -2 et -4 d''OSM : -3 supposé)'
+  disagreements: []
+  osm: 'Cabines d''ascenseur « -2;-3;-4 » : un niveau -3 existe dans OSM.'
+  action: annoter ; ne pas ajouter de salle sans emprise
+- id: so_quais
+  link_kind: hall
+  station: saint_ouen
+  display_name: quais de la ligne 14
+  written:
+  - profondeur des quais 18,3 m (l14_eq_048)
+  - longueur 120 m (l14_eq_047) ; largeurs 2,50 et 3,00 m (m121314_059)
+  assumed: 'altitude : le terrain naturel est à +31 m NGF au droit de l''ouvrage cadre (l14_eq_020) ; 31 - 18,3 donnerait
+    environ 12,7 m NGF, DÉDUCTION à ne pas présenter comme écrite'
+  disagreements:
+  - 'boîte de 20 m de profondeur (l14_eq_025, _029) et station « creusée à 25 m » (l14_eq_039) : objets différents probables
+    (quai, fond de fouille)'
+  osm: Décrits (level -4, ways 1156340164, 1156340166).
+  action: proposer 18,3 m comme profondeur citée du quai (Wikipédia) ; contrôle par les cotes NGF de l'ouvrage cadre
+- id: so_ouvrage_cadre
+  link_kind: structure
+  station: saint_ouen
+  display_name: 'ouvrage cadre : tunnel de la ligne 14 sous la gare RER C (jonction station - puits BAM)'
+  written:
+  - excavation entre +6 et +16 m NGF, terrain naturel +31 m NGF, nappe 26 m NGF (l14_eq_020 à _023)
+  - croisement de 26 m sous la gare RER C, angle 26° (l14_eq_027)
+  - radier du RER C à quelques mètres au-dessus (l14_eq_040)
+  assumed: altitude du rail (au-dessus de +6 m NGF, épaisseur du radier non écrite)
+  disagreements:
+  - 'dimensions : 26 x 14 x 11 m (l14_eq_028), 26 x 13 x 8 m (l14_eq_031), 26 x 12 x 8 m (l14_eq_038), gabarit libre 9 x 4
+    m (l14_eq_030), piédroits de 8 m (l14_eq_041)'
+  osm: 'Ouvrage ferroviaire, pas voyageurs : rien dans les intérieurs OSM.'
+  action: 'transmettre au Modélisateur : cotes NGF écrites pour l''excavation de la ligne au croisement du RER C (borne pour
+    le rail M14 et pour le dessous de la gare RER C)'

@@ -1,0 +1,331 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit, lot « m5 » (m5_1 et m5_2). Consultation : 2026-12-13.
+# acces : ok / inaccessible (robots.txt, 401/403) / introuvable (404).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+sources:
+- id: archiveorg_geniecivil4819unse_l5_p419_423
+  title: Le Génie civil, t. XLVIII, n° 25 (21 avril 1906), « Le Métropolitain de Paris », partie « Ligne n° 5, de la gare du Nord à la place d'Italie
+    », p. 418-423 et pl. XXVII (profil en long ligne 5, traversée de la gare d'Austerlitz)
+  url: https://archive.org/details/geniecivil4819unse/page/n499
+  format: JPEG (images de pages archive.org, BookReader) + texte OCR djvu déjà en cache
+  license: domaine public (1906) ; numérisation University of Illinois / Internet Archive, sans restriction connue
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 3d1875ecfdfbff595c896f55dddfe36b1fb9c2912b61ad9e7b162426c6b3f166
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4819unse/page_n499.jpg
+  files:
+  - display_name: page_n498.jpg
+    page: '419'
+    sha256: 77e562ec0631272755f05e88bc217e19ca1679df9a8307b43b92e391360552e8
+    content: 'texte : tracé, raccordements, fig. 18 plan du croisement M1/M5 à Bastille'
+  - display_name: page_n499.jpg
+    page: '420'
+    sha256: 3d1875ecfdfbff595c896f55dddfe36b1fb9c2912b61ad9e7b162426c6b3f166
+    content: 'texte : canal Saint-Martin (cote 34,72), viaduc d''accès, station Gare d''Orléans (quais 4,30, poutres 39,52, hauteur libre 5,45),
+      liste des stations, Mazas à l''air libre, Richard-Lenoir et Saint-Sabin à plancher métallique, correspondances République et Bastille'
+  - display_name: page_n500.jpg
+    page: '421'
+    sha256: bd363d1ef6ec4c726fddcd489663f17c598ac809bd5de7e8265895f8e5821ae1
+    content: 'texte : prix et lots'
+  - display_name: page_n501.jpg
+    page: '422'
+    sha256: c70c0d75ae0bdb8b2b4b4c002959b0d46c845f953de036b55171163ff490efbb
+    content: 'texte : coûts ; début ligne n° 6'
+  - display_name: page_n502.jpg
+    page: '423'
+    sha256: 83358d729b1c186c7c6e802b014d59d677bc8748e5ea6e7880dee4e4c0aceea4
+    content: fig. 23 plan des abords de la station Place Mazas ; fig. 24 à 31 coupes cotées AB à OP (rails 35,83 / 35,62 / 35,53 / 32,28 / 32,24
+      ; raccordement M1 29,81)
+  - display_name: page_n513.jpg
+    page: pl. XXVII (moitié gauche)
+    sha256: b7ba9b82c6521436c8b39948b6974be69e544426d52161fa9ebaa03e12ddb08c
+    content: 'profil en long ligne n° 5 : abords Gare du Nord / Gare de l''Est, puis Place Mazas - Place d''Italie ; ordonnées du terrain et du
+      rail (petits chiffres, lecture complète à faire)'
+  - display_name: page_n514.jpg
+    page: pl. XXVII (moitié droite)
+    sha256: ae572faff4c8b5448b3a706e83fa54620ab440b21aea5923c5c3137f807a554d
+    content: profil en long République - Arsenal ; fig. 2 et 3 traversée de la gare d'Austerlitz (Rail 41.39, Quai 42.24, longueur 80 m)
+  note: Sous-partie du volume déjà au registre (archiveorg_geniecivil4819unse) ; les faits portent ce source_id-là. Les p. 415-417 (Gare du Nord,
+    Gare de l'Est) ont été lues par le lot m4 ; ici p. 418-423 et la planche XXVII, jamais relues jusqu'ici. Page n = feuillet archive.org (p.
+    415 = n494, p. 420 = n499, p. 423 = n502). Republiable porte sur le document ancien ; licence de la numérisation à confirmer.
+  expected_contribution: coupes cotées > profil en long
+  useful_pages:
+  - page: '419'
+    image: n498
+    nature: 'texte : tracé, raccordements, fig. 18 plan du croisement M1/M5 à Bastille'
+  - page: '420'
+    image: n499
+    nature: 'texte : canal Saint-Martin (cote 34,72), viaduc d''accès, station Gare d''Orléans (quais 4,30, poutres 39,52, hauteur libre 5,45),
+      liste des stations, Mazas à l''air libre, Richard-Lenoir et Saint-Sabin à plancher métallique, correspondances République et Bastille'
+  - page: '423'
+    image: n502
+    nature: fig. 23 plan des abords de la station Place Mazas ; fig. 24 à 31 coupes cotées AB à OP (rails 35,83 / 35,62 / 35,53 / 32,28 / 32,24
+      ; raccordement M1 29,81)
+  - page: pl. XXVII (moitié gauche)
+    image: n513
+    nature: 'profil en long ligne n° 5 : abords Gare du Nord / Gare de l''Est, puis Place Mazas - Place d''Italie ; ordonnées du terrain et du
+      rail (petits chiffres, lecture complète à faire)'
+  - page: pl. XXVII (moitié droite)
+    image: n514
+    nature: profil en long République - Arsenal ; fig. 2 et 3 traversée de la gare d'Austerlitz (Rail 41.39, Quai 42.24, longueur 80 m)
+- id: wikipedia_fr:Bobigny - Pablo Picasso (métro de Paris)
+  title: 'Wikipédia FR : Bobigny - Pablo Picasso (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Bobigny_-_Pablo_Picasso_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 8ed0e32dd29704b63749272c24ff544f2a45615584528494707855bc3318a3ae
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Bobigny - Pablo Picasso (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Bobigny - Pantin - Raymond Queneau (métro de Paris)
+  title: 'Wikipédia FR : Bobigny - Pantin - Raymond Queneau (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Bobigny_-_Pantin_-_Raymond_Queneau_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 6bf18d8fe30bf9e12583396dc20aed7f20ed6b6d99a4720caad50967c60922d5
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Bobigny - Pantin - Raymond Queneau (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Bréguet - Sabin (métro de Paris)
+  title: 'Wikipédia FR : Bréguet - Sabin (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Bréguet_-_Sabin_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 6e31bafe09db8fefe1cac105e4fb3372c3c2914f7f2477d1dab4df7d33f2e5d4
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Bréguet - Sabin (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Campo-Formio (métro de Paris)
+  title: 'Wikipédia FR : Campo-Formio (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Campo-Formio_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 411723a925ad892e936403e92c06c3b75c6e33ee93eecd09fb82d972bd7783f3
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Campo-Formio (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Hoche (métro de Paris)
+  title: 'Wikipédia FR : Hoche (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Hoche_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: cf2eef6ca553d368ba721de675d8f791def137af5ec8de087356f3a859501096
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Hoche (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Jacques Bonsergent (métro de Paris)
+  title: 'Wikipédia FR : Jacques Bonsergent (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Jacques_Bonsergent_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 103cc165967a8dcab60bc597435a9e01b139ba4be7f2f1705b8e3dc8a59addbe
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Jacques Bonsergent (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Laumière (métro de Paris)
+  title: 'Wikipédia FR : Laumière (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Laumière_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: cccaabafcbadee7b6921e9018c154721c652f6f6e8e150f658ff17db6835faf5
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Laumière (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Oberkampf (métro de Paris)
+  title: 'Wikipédia FR : Oberkampf (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Oberkampf_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 00da2846a4b5009b7c500ae7a9bb1e2dd9d5e5f4f2d5113edbbea4ba21db9cff
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Oberkampf (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Ourcq (métro de Paris)
+  title: 'Wikipédia FR : Ourcq (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Ourcq_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: e49a3f8f344694c90eadd7c9015a883f0f59877a669cd982f892a04a905cea2d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Ourcq (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Place d'Italie (métro de Paris)
+  title: 'Wikipédia FR : Place d''Italie (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Place_d'Italie_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 06bf49b77253361a026a986ad356a901ee7703c03e6bac2869c94698cd2e2eaa
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Place d'Italie (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Porte de Pantin (métro de Paris)
+  title: 'Wikipédia FR : Porte de Pantin (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Porte_de_Pantin_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 6d5f9159d424dfa9e9be59eb1437eaa1de6c2bf2d461677c8db1545dd9b1cddd
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Porte de Pantin (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Quai de la Rapée (métro de Paris)
+  title: 'Wikipédia FR : Quai de la Rapée (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Quai_de_la_Rapée_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 9d10856caf0642098866441d1a1f1c13e342c9d91e30dc33bf8137d702ff4535
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Quai de la Rapée (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Richard-Lenoir (métro de Paris)
+  title: 'Wikipédia FR : Richard-Lenoir (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Richard-Lenoir_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: b938935dc6cf57273a8e77c278d81f1b5aa5be59bd900c89964b5bf0aad8718a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Richard-Lenoir (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Saint-Marcel (métro de Paris)
+  title: 'Wikipédia FR : Saint-Marcel (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Saint-Marcel_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 31e422673c0af0756e4d15f489d719c0316e5b367cd5e8f5904cd5f59f2741b3
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Saint-Marcel (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Église de Pantin (métro de Paris)
+  title: 'Wikipédia FR : Église de Pantin (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Église_de_Pantin_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: df207b0cf8ef443e4837f037e5599599e0a1faf2ef37dc4ff2ce91e0098d222e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Église de Pantin (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Gare d'Austerlitz (métro de Paris)
+  title: 'Wikipédia FR : Gare d''Austerlitz (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Gare_d'Austerlitz_(métro_de_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: fa5f453f3a612d8e30146a846e7471e86c8c8f0c7c81c5f02a05ad2607bd96a8
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare d'Austerlitz (métro de Paris).html
+  note: Relu pour l'intérieur (accès, salles, couloirs, quais).
+  expected_contribution: texte descriptif
+- id: wikipedia_de:Richard-Lenoir (Métro Paris)
+  title: 'Wikipédia DE : Richard-Lenoir (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Richard-Lenoir_(Métro_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 23351c74747d8466d734a4bc211988f9b28ba2e5eab87cd9f26eab57b4b44ad3
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Richard-Lenoir (Métro Paris).html
+  note: Mode de construction (fouille ouverte).
+  expected_contribution: texte descriptif
+- id: wikipedia_de:Bréguet – Sabin (Métro Paris)
+  title: 'Wikipédia DE : Bréguet – Sabin (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Bréguet_–_Sabin_(Métro_Paris)
+  format: HTML (cache existant, non retéléchargé)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 88f1b1fc3f74c8e714d7b263c793ea3efa5eb73f9baf0c98c634a7aef1712c4b
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/de/Bréguet – Sabin (Métro Paris).html
+  note: Mode de construction (fouille ouverte).
+  expected_contribution: texte descriptif
+- id: ratp_travaux_gare_austerlitz_ligne_5
+  title: 'RATP, page « Modernisation ligne 5 : travaux gare d''Austerlitz »'
+  url: https://www.ratp.fr/travaux-gare-austerlitz-ligne-5
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt autorise, mais HTTP 403 au robot : non téléchargé, ajouté à a_telecharger.jsonl.'
+  expected_contribution: texte descriptif (travaux 2024-2027 des correspondances à Austerlitz)
+- id: ratp_metro_ligne_5
+  title: RATP, page « Modernisation travaux ligne 5 »
+  url: https://www.ratp.fr/travaux/metro-ligne-5
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt autorise, mais HTTP 403 au robot : non téléchargé, ajouté à a_telecharger.jsonl.'
+  expected_contribution: texte descriptif (travaux 2024-2027 des correspondances à Austerlitz)

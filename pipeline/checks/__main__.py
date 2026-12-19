@@ -1,10 +1,5 @@
-import pandas as pd
+import sys
 
-from pipeline.checks import run_all
+from pipeline.checks import main
 
-v = run_all()
-print(len(v), "violations")
-if v:
-    d = pd.DataFrame(v)
-    print(d.groupby("rule").size().to_string())
-    print(d.groupby("rule").head(4).to_string())
+sys.exit(main())

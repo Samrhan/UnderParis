@@ -1,0 +1,82 @@
+# Sources nouvelles déclarées par le documentaliste, lot « invalides_stalingrad_equipements ». Consultation : 2026-12-14.
+# Question : équipements chiffrés (escaliers mécaniques, trottoirs roulants, couloirs, marches) et salles des pôles
+# Invalides (M8, M13, RER C) et Stalingrad (M2 aérienne, M5, M7).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+#
+# Aucun document nouveau n'a été téléchargé : les faits du lot (data/interim/documentalist/
+# invalides_stalingrad_equipements_faits.jsonl) viennent de documents déjà en cache.
+# Déjà au registre, non redéclarés : histolab_ratp_per001_196811, _196901, _197001, _197201, _197507, _197604, _197609,
+# _197701, _197707, histolab_ratp_per003_198801, archiveorg_lechemindefermt01biengoog, wikipedia_fr (pages
+# « Stalingrad (métro de Paris) », « Invalides (métro de Paris) », « Gare des Invalides », « Ligne 2 du métro de Paris »).
+# Déclarés par le lot denfert_rochereau_equipements (en attente de fusion), non redéclarés : histolab_ratp_per001_197904,
+# histolab_ratp_per001_197906, histolab_ratp_per001_198001 (fichiers présents dans data/raw/ avec leur SHA-256).
+# Livrets d'accessibilité RATP L5, L7, L8 (res.cloudinary.com) : déjà au registre ou sur a_telecharger.jsonl ; l'hôte
+# répond 401 (compte d'hébergement fermé). Deux requêtes de contrôle (L5, L7) ont été refaites ce jour par erreur, sans
+# rien obtenir ; rien n'a été écrit dans data/raw/.
+#
+# Pages utiles des documents connus, pour ce lot (lecture ciblée faite ici) :
+#   histolab_ratp_per001_196811 p. 23 : projet Stalingrad 1968, couloir sous la station M7, escalier mécanique 5,30 m.
+#   histolab_ratp_per001_196901 p. 13 : quais M8 d'Invalides 75 m et 105 m, avant-projet d'allongement.
+#   histolab_ratp_per001_197001 p. 23 : Stalingrad M7, salles des billets sud (origine) et nord (1970), escalier 5,27 m.
+#   histolab_ratp_per001_197201 p. 14 : Stalingrad M7, couloir de 60 m x 3 m sous la ligne, escalier 5,30 m, couloir 5,50 m.
+#   histolab_ratp_per001_197507 p. 12-15 : transformation de la station Invalides (demi-stations, salle des billets 1975,
+#     escaliers mécaniques 5,37 m et 4,74 m, quais M13 allongés à 105 m) ; schémas p. 13 et plan p. 15 (lecture seule).
+#   histolab_ratp_per001_197604 p. 31 : mise en service (mars 1976) de l'escalier mécanique quai M8 dir. Balard.
+#   histolab_ratp_per001_197609 p. 8, 10, 15, 16 : jonction 13-14, culotte 129,22 m, tunnel M13 sous la gare SNCF
+#     (radiers à 4,60 puis 1,20 m de la clé), puits Invalides 13,50 m ; coupes géologiques (cotes de terrain seulement).
+#   histolab_ratp_per001_197701 p. 39 : avant-projet de la correspondance métro - SNCF (14 janvier 1977).
+#   histolab_ratp_per001_197707 p. 30-32 : description de la correspondance (galerie, gaine, couloir 15 m x 4,50 m,
+#     3 escaliers mécaniques à 30°, trottoirs, TRAX, nappe à 25,00 NGF) ; coupe, plan et profil en long p. 31 (lecture seule).
+#   histolab_ratp_per001_197904 p. 32, _197906 p. 39 : TRAX (additif, marché 175 m).
+#   histolab_ratp_per001_198001 p. 30 : couloir mis en service en septembre 1979, longueur voisine de 200 m, un trottoir.
+#   histolab_ratp_per003_198801 p. 24 : abandon du TRAX à Invalides.
+#   archiveorg_lechemindefermt01biengoog p. 168 (hauteur minimale du viaduc, 6,36 m sous rail) et p. 181 (marches 0,16 m).
+sources:
+- id: ratp_histoire_station_stalingrad
+  title: 'RATP, « Histoire de la station Stalingrad » (page patrimoine)'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-stalingrad
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (HTTP 403 au client du projet ; robots.txt n'interdit pas le chemin)
+  file: null
+  layer: pedestrian
+  note: Résumé du moteur de recherche (non lu) - viaduc à plus de 5 m, couloir de correspondance créé en 1942. Rien n'en
+    est repris. Ajouté à data/interim/document_campaign/a_telecharger_invalides_stalingrad.jsonl.
+  expected_contribution: texte descriptif (historique des couloirs, hauteur du viaduc)
+  useful_pages: []
+- id: ratp_un_jour_une_station_stalingrad
+  title: 'RATP, « Un jour, une station : Stalingrad » (page coulisses)'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-stalingrad
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: non tenté (même hôte, refus 403 à la requête précédente)
+  file: null
+  layer: pedestrian
+  note: Ajouté à a_telecharger_invalides_stalingrad.jsonl.
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: chantiers_de_france_78_80_1975
+  title: 'Chantiers de France, n° 78 (mars 1975) et n° 80 (mai 1975) : jonction sous la Seine des lignes 13 et 14 et
+    transformation de la station Invalides (cités par le bulletin RATP de sept.-oct. 1976, p. 8)'
+  url: null
+  format: revue imprimée
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: not_found
+  access_state: introuvable (aucune copie en ligne trouvée par deux recherches)
+  file: null
+  layer: pedestrian
+  note: Articles « très détaillés » selon la RATP ; probablement les coupes cotées de la station transformée.
+  expected_contribution: coupes cotées, plans
+  useful_pages: []

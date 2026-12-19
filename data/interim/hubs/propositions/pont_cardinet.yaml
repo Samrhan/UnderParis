@@ -1,0 +1,94 @@
+# Propositions pour le Modeleur : pôle pont_cardinet (M14 (2020) ; gare SNCF de surface (Transilien L)).
+# Documentaliste, lot ligne14_poles_equipements, 2026-12-14.
+# Une entrée par salle ou liaison : ce qui est ÉCRIT (avec les faits), ce qui reste SUPPOSÉ, les désaccords (gardés),
+# et ce qu'OpenStreetMap décrit déjà. Faits : data/interim/documentalist/ligne14_poles_equipements_faits.jsonl
+# (l14_eq_*) et faits plus anciens cités par leur identifiant. Aucune valeur mesurée sur un dessin.
+propositions:
+- id: pc_niveaux
+  link_kind: floor_level
+  station: pont_cardinet
+  display_name: 'niveaux de la station : rue, 1er sous-sol (salles d''accueil), 2e sous-sol (mezzanines), quais'
+  written:
+  - quatre niveaux (m121314_029, _030, _031)
+  assumed: altitudes (aucune cote NGF trouvée)
+  disagreements: []
+  osm: 'OSM (data/raw/osm/poles_lot_33.json) : ascenseurs « 0;-1 » (4) et « -1;-2 » (2) ; aucun quai M14 relevé dans l''emprise
+    ; trois salles exportées.'
+  action: annoter la séquence ; pas de conversion
+- id: pc_salle_accueil_principale
+  link_kind: hall
+  station: pont_cardinet
+  display_name: salle principale d'accueil (1er sous-sol)
+  written:
+  - 'accès principal : 1 escalier fixe, 2 escaliers mécaniques, 2 ascenseurs menant à la salle principale (l14_eq_062, l14_eq_057)'
+  - seule salle pourvue d'ascenseurs desservant chaque bout de quai (m121314_034)
+  assumed: emprise
+  disagreements: []
+  osm: Probablement une des trois salles exportées (level -1).
+  action: annoter
+- id: pc_salle_accueil_secondaire
+  link_kind: hall
+  station: pont_cardinet
+  display_name: salle d'accueil secondaire (1er sous-sol), accès rue Mstislav-Rostropovitch
+  written:
+  - 'accès secondaire : 1 escalier fixe et 2 escaliers mécaniques (l14_eq_059)'
+  assumed: emprise
+  disagreements:
+  - 'Wikipédia (liste des accès) : accès 2 équipé d''un escalator seulement'
+  osm: À rapprocher des salles exportées.
+  action: annoter
+- id: pc_liaison_accueil_mezzanines
+  link_kind: link
+  station: pont_cardinet
+  display_name: liaison 1er sous-sol - mezzanines
+  written:
+  - 1 escalier fixe et 2 escaliers mécaniques (l14_eq_060)
+  assumed: dénivelée (non écrite)
+  disagreements: []
+  osm: 'Escaliers mécaniques OSM : 11 exportés au total.'
+  action: annoter
+- id: pc_mezzanines_quais
+  link_kind: link
+  station: pont_cardinet
+  display_name: deux mezzanines (2e sous-sol) vers les quais
+  written:
+  - deux mezzanines, chacune avec 1 escalier fixe + 1 escalier mécanique montant vers son quai (l14_eq_061, m121314_031)
+  assumed: emprises ; dénivelée
+  disagreements: []
+  osm: Level -2 d'OSM probablement (ascenseurs « -1;-2 ») ; quais non décrits.
+  action: annoter ; ne pas ajouter de salle sans emprise
+- id: pc_quais
+  link_kind: hall
+  station: pont_cardinet
+  display_name: quais de la ligne 14
+  written:
+  - quais à 20 m de profondeur (l14_eq_055)
+  - 4,30 m x 120 m (m121314_032, _033)
+  - boîte étanche de 21 m de profondeur (l14_eq_064)
+  - station 120,5 x 20,65 m (l14_eq_056) ; volume 120 x 20 m (l14_eq_063)
+  assumed: altitude (aucune cote NGF)
+  disagreements:
+  - surface 4 290 m² (Wikipédia) contre 4 000 m² (AZC, m121314_035) ; parois de 40 m (l14_eq_065), 39,60 m (l14_eq_068), 42
+    m prévus (l14_eq_069)
+  osm: Quais non relevés dans l'extrait OSM.
+  action: proposer 20 m comme profondeur citée du quai
+- id: pc_correspondance_gare
+  link_kind: link
+  station: pont_cardinet
+  display_name: correspondance avec la gare SNCF de Pont-Cardinet
+  written:
+  - par la voirie, aucun passage souterrain (l14_eq_058)
+  assumed: rien
+  disagreements: []
+  osm: Rien à ajouter.
+  action: ne pas tracer de liaison souterraine
+- id: pc_ascenseurs_trottoir
+  link_kind: link
+  station: pont_cardinet
+  display_name: deux ascenseurs sur trottoir près du Pavillon de l'horloge (projet 2018)
+  written:
+  - deux ascenseurs sur trottoir et deux accès sous les immeubles de la ZAC (l14_eq_070, état projeté)
+  assumed: réalisation non vérifiée
+  disagreements: []
+  osm: 'Ascenseurs « 0;-1 » (4) dans OSM : peut-être eux.'
+  action: annoter comme projet seulement

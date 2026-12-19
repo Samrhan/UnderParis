@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ap_001",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle (fig. 52, page PDF 29, image matricielle zoomée à 400 dpi) : « +10.85 Z Rail » sous la voûte de la gare Eole de Porte Maillot ; « +11.770 Sol fini » au niveau du quai (0,92 m au-dessus : cohérent), « +13.010 Axe tunnelier », « Quais à -29.23 environ du TN < 30m ». Objet rail, station et ligne justes. Repère : le mot NGF est écrit sur la figure (« SELON GC NGF + 20.00 » au pied du parking du Palais des Congrès), pas sur la cote du rail elle-même ; le système est le même partout sur le dessin, et la même mention « NGF + 20.00 » figure au même endroit sur la coupe de l'Ae 2015, qui est en IGN 69. De plus, le quai de la ligne 1 (28,13) de cette coupe est 1,09 m au-dessus de la voie à 27,04 IGN 69 de l'Ae 2015 : les deux figures sont dans le même repère. La règle « altitude » est donc tenable. État projet (étude d'impact actualisée de 2018) : sigma 1,0 m tenable. Avis : la cote écrite doit passer avant les profondeurs rondes (30, 30, 35 m), qui deviennent des recoupements. La mention « Quais à -29.23 environ du TN < 30m » de la même figure montre que les « 30 m » publiés sont cette même profondeur arrondie, et donc que le 35 m est l'aberrant.",
+    "value_reread": 10.85,
+    "source_consulted": "data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 29 (fig. 52) ; recoupement data/raw/docs/igedd_ae_eole_defense_2015/150527_eole_loi_sur_l_eau_gare_la_defense.pdf p. 8 (fig. 4)"
+  },
+  {
+    "id": "ap_002",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle (même coupe) : « +28.130 Quai Métro » dans la voûte elliptique voisine de la gare Eole. La ligne n'est pas écrite sur le dessin. Elle est donnée par le texte de la même page : la salle d'échanges est « située au niveau des quais de la ligne M1 », et la correspondance se fait « à niveau avec le quai direction La Défense ». L'attribution à M1 est donc juste (texte de la page, pas étiquette du dessin). Objet quai, niveau fini ; ouvrage existant. Repère : comme ap_001. Sigma 0,5 tenable. Remarque : la conversion par gabarit (quai métro − 0,85) donne un rail à 27,28, alors que la hauteur quai-voie documentée ici est de 1,09 m (voie à 27,04, ap_003). Puisque ap_003 donne la voie directement, ap_002 pourrait n'être qu'un recoupement ; garder les deux ne déplace l'appui que de 0,1 à 0,2 m.",
+    "value_reread": 28.13,
+    "source_consulted": "data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 29 (fig. 52 et texte de la page)"
+  },
+  {
+    "id": "ap_003",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle (Ae 2015, page PDF 8, figure vectorielle nette) : « 27.04 IGN 69 », écrit sous le trait du fond de la voûte gauche de l'ouvrage à double voûte, entre les appuis des deux dalles de quai. Repère écrit sur la cote même. Attention, le titre de la figure 4 est « Coupe en phase finale des travaux de la Porte Maillot », et non La Défense : le rattachement à porte_maillot du candidat est juste. L'ouvrage n'est pas nommé sur la figure. Il est attribué à la station de la ligne 1 par la coupe d'Eole 2018 (« Quai Métro » à 28,13, 1,09 m au-dessus, et texte de la p. 29 sur M1) : deux documents concordent, l'attribution est sûre. Objet : trait de voie (rail ou plateforme, non dit), pas le quai. Le sigma de 2 m reflétait une attribution douteuse ; elle ne l'est plus. Il ne reste que l'objet exact (≈ 0,3 m) et un dessin de dossier réglementaire : sigma 1,0 suffit. Fichier : `data/raw/igedd_ae_eole_ladefense_2015/avis.pdf` a le même SHA-256 que le fichier du registre (`data/raw/docs/igedd_ae_eole_defense_2015/…`) ; c'est une copie, sans conséquence.",
+    "value_reread": 27.04,
+    "source_consulted": "data/raw/docs/igedd_ae_eole_defense_2015/150527_eole_loi_sur_l_eau_gare_la_defense.pdf p. 8 (fig. 4)",
+    "correction": {"sigma": 1.0}
+  },
+  {
+    "id": "ap_004",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle (fig. 94, page PDF 58, étiquettes nettes) : « Niv L > QUAI EOLE (- 2.62m) +25.92 IGN 69 ». Repère écrit sur la ligne même. Objet : niveau du quai (pas le rail). État : projet (schéma Unibail-Rodamco, 2018). Le schéma n'est pas d'une précision décimétrique : la mezzanine y est à 32,59, contre 32,34 « niveau fini » dans le texte de la p. 48 du même document (0,25 m d'écart), en plus des deux erreurs internes relevées par le Modélisateur. Sigma 1,5 tenable. Avis : garder les deux valeurs (règle des sources en désaccord, section 5). L'écart de 0,5 m avec la coupe IESF 2020 tient dans les deux sigmas, et un projet de 2018 n'est pas réfuté par une coupe de 2020 du même projet. La médiane déplace l'appui de 0,25 m.",
+    "value_reread": 25.92,
+    "source_consulted": "data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 58 (fig. 94) et p. 48 (texte)"
+  },
+  {
+    "id": "ap_005",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle (page PDF 48, couche texte) : « La galerie souterraine permet de relier le niveau +32.34 m NGF (niveau fini) de la gare de La Défense - CNIT au niveau du quai du RER A (+38.01 m NGF – niveau fini) », suivi de « en accédant à l'un des deux quais du RER A ». La cote est bien celle du quai du RER A (niveau fini), pas celle de la galerie : la galerie monte de 32,34 à 38,01. Repère NGF écrit, preuve « texte » juste, ouvrage existant. Sigma 0,5 tenable sur la cote. Le rail implicite dépend de la hauteur de quai par gabarit (− 1,10), non documentée ici. Le modèle actuel (34,5) est interpolé, sans appui : c'est lui qui est faux.",
+    "value_reread": 38.01,
+    "source_consulted": "data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 48"
+  },
+  {
+    "id": "ap_006",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle (fig. 47, page PDF 25, image matricielle floue zoomée à 450-900 dpi), coupe « Chambre sous ligne 14 » (coupe 5-5, longitudinale le long de la ligne 14) : « +12,66env » (12,66, éventuellement 12,68), flèche vers le tireté de voie, dans le volume étiqueté « Station Saint Lazare » ; « Quai+13,62env » à droite (0,96 m au-dessus : cohérent). La cote est dans la station, pas dans le tunnel « Vers Madeleine ». Repère non écrit sur la figure (seulement « +0.00 ») : la règle « différence » s'impose. Seule réserve : le terrain retenu (« +31,84 env ») est celui de la coupe de la chambre D. La coupe même de la ligne 14 porte « T.N. +31,83 env » (place Gabriel-Péri), puis « +32,85 env » plus à l'est. La règle est respectée au niveau de la figure, mais il faut prendre le terrain de la même coupe : 31,83 − 12,66 = 19,17 m. Correction de 0,01 m, sans effet. Plausibilité forte : sur la même coupe, la ligne 14 est posée sur la chambre Eole avec 0,30 m d'intervalle (cotes 9,61 / 0,30 / 6,13 depuis le zéro). Cela concorde avec « au contact au-dessus » (apport_gares_poles_hsl_012) et impose un rail de la ligne 14 vers 11-13 dans ce repère. Le modèle actuel (5,6) mettrait la ligne 14 dans la chambre Eole. 12,7 est encadré par Madeleine (8,0) et Pont Cardinet (16,0). Indice supplémentaire que le repère est le NGF : l'article apport_gares_poles_hsl_016 porte « ZTN +32.27 NGF » au même endroit et un « Z rail +19,? NGF » de la ligne 13, égal aux 19,13-19,16 de cette figure. Sigma 2 tenable (« env », lecture floue, terrain variable de 31,8 à 32,9 le long de la coupe). Si le Vérificateur suivant admet le NGF, l'altitude 12,66 directe serait plus juste que la différence appliquée au sol du modèle (rail implicite 13,8, soit 1,1 m de plus).",
+    "value_reread": 12.66,
+    "source_consulted": "data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 25 (fig. 47, coupes 5-5 et D) ; data/interim/lecteur-documents/apport_gares_poles.jsonl (hsl_012, hsl_016)",
+    "correction": {"depth_m": 19.17}
+  },
+  {
+    "id": "ap_007",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle (fig. 47, page PDF 25) : « +21,04 env » sur les coupes C et D, flèche vers un tireté au bas intérieur de la voûte « METRO LIGNE 13 STATION SAINT-LAZARE » ; TN « +31,84 env » (rue Saint-Lazare, coupe D) et « +31,92 env » (coupe C). La valeur, la station et la ligne sont justes. Objet : non écrit. « Inconnu » est la bonne étiquette, et un appui à objet inconnu peut entrer : l'ambiguïté rail ou quai (≈ 0,9 m) est inférieure au sigma de 2 m, et la station x ligne n'a aucun appui. Indice que le tireté est le rail : la série des cotes de la ligne 13 sur la figure (19,13 ; 19,16 ; 19,72 ; 20,47 ; 21,04, montant d'ouest en est) correspond au « Z rail +19,? NGF » de la ligne 13 lu dans l'article (apport_gares_poles_hsl_016). C'est une déduction tirée d'un autre document : elle ne change pas l'étiquette. L'autre coupe dans la station (chambre B : 20,47 env, TN 31,72 env) donne 11,25 m. L'écart avec 10,80 s'explique par la pente de la ligne dans la station plutôt que par un désaccord, et reste dans le sigma. Note de lecture : sur la coupe 5-5, la cote de la ligne 13 se lit à l'œil « 13,16 », mais le dessin (ligne 13 au-dessus de la boîte de la ligne 14) et la série imposent 19,16 ; elle n'est pas utilisée par le candidat.",
+    "value_reread": 21.04,
+    "source_consulted": "data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 25 (fig. 47, coupes B, C, D, 5-5, 6-6, 4-4) ; data/interim/lecteur-documents/apport_gares_poles.jsonl (hsl_016)"
+  }
+]

@@ -1,0 +1,740 @@
+{
+ "date": "2026-12-13T01:36:49",
+ "batch": "m8_2",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 8), en Île-de-France : Filles du Calvaire (M8) ; Félix Faure (M8) ; Grands Boulevards (M8, M9) ; La Tour Maubourg (M8) ; Ledru-Rollin (M8) ; Liberté (M8) ; Lourmel (M8) ; Madeleine (M8, M12, M14) ; Maisons-Alfort — Les Juilliottes (M8) ; Maisons-Alfort — Stade (M8). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/ACR0000727",
+   "title": "Station Madeleine de la ligne 14 du métropolitain (ligne Météor)",
+   "publisher": "Ministère de la Culture — Plateforme Ouverte du Patrimoine (POP, base Mérimée / Architecture contemporaine remarquable)",
+   "year": "2020 (m.à.j. 2026)",
+   "type": "text",
+   "stations": [
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Notice patrimoniale officielle décrivant la conception architecturale de Bernard Kohn et Jean-Pierre Vaysse pour la station Madeleine (ligne 14), articulée autour de sept espaces souterrains et d'un grand puits central à parois en pavés de verre rétroéclairés desservant les différents niveaux, la mezzanine vitrée et les correspondances avec les lignes 8 et 12.",
+   "values": [
+    "profondeur des quais de la ligne 14 sous la chaussée : 26 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://bernardkohn.org/metro-line-14-meteor/",
+   "title": "Metro Line 14 (Météor)",
+   "publisher": "Bernard Kohn Architecte",
+   "year": "1998",
+   "type": "text",
+   "stations": [
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Page officielle de l'architecte concepteur de la ligne 14 et de la station Madeleine présentant la volumétrie souterraine, l'organisation des mezzanines d'accès transparentes donnant vue sur les quais et les matériaux employés, avec la Charte Architecturale téléchargeable en PDF.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://journals.openedition.org/adlfi/169535",
+   "title": "Paris (8e) – Place de la Madeleine",
+   "publisher": "ADLFI. Archéologie de la France – Informations (OpenEdition Journals / Ministère de la Culture / CNRS)",
+   "year": "2024 (opération de 1993)",
+   "type": "text",
+   "stations": [
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Notice archéologique de Laurent Guyard (AFAN) relative à la surveillance des terrassements et puits de travail lors de la construction d'un local souterrain de l'opération Météor (phase 1, station Madeleine), documentant la stratigraphie et les exhaussements du sous-sol de la place.",
+   "values": [
+    "exhaussement historique du niveau du sol de la place de la Madeleine (début XIXe siècle) : ~2 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/coulisses/une-ligne-une-histoire/une-ligne-une-histoire-la-ligne-14-du-metro",
+   "title": "Une ligne, une histoire : la ligne 14 du métro",
+   "publisher": "RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Dossier institutionnel retraçant la construction du tronçon initial Météor ouvert en 1998, incluant le creusement par le tunnelier Sandrine à partir de l'arrière-gare de Madeleine, la grande profondeur des ouvrages sous la nappe phréatique et l'aménagement en mezzanines de la station.",
+   "values": [
+    "profondeur des quais de la ligne 14 à Madeleine : ~20 à 26 m",
+    "longueur du tunnel creusé par le tunnelier Sandrine entre l'arrière-gare de Madeleine et le port de l'Arsenal : ~4,5 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://cartometro.com/cartes/metro-paris/",
+   "title": "Carte détaillée du métro de Paris",
+   "publisher": "CartoMétro (Franklin Jarrier)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Plan topographique ferroviaire détaillé et zoomable de l'ensemble du réseau parisien montrant l'implantation réelle sous voirie des quais, les 3 voies de Lourmel et le raccordement aux ateliers de Javel, les 3 voies et l'arrière-gare de Maisons-Alfort — Les Juilliottes, la superposition de Grands Boulevards (M8/M9) et l'imbrication multi-niveaux de Madeleine (M8/M12/M14).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/travaux-ete-2026-ligne-8",
+   "title": "Travaux été 2026 sur la ligne 8",
+   "publisher": "Île-de-France Mobilités",
+   "year": "2026",
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Présentation officielle des chantiers de modernisation de la ligne 8 pour l'arrivée du matériel MF19, incluant la mise au gabarit des voies et quais sur le tronçon Balard–Concorde (interruption du 20 au 27 août 2026) et la modification de la Voie 3 à la station Lourmel en vue de la création d'un accès supplémentaire (ERP).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/decouvrir/projets/metro-modernisation-ligne-8",
+   "title": "Métro : modernisation de la ligne 8",
+   "publisher": "Île-de-France Mobilités",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Fiche projet officielle détaillant le programme global de modernisation de la ligne 8, la rénovation des infrastructures et stations ainsi que les adaptations de voies, quais et ateliers nécessaires au déploiement des rames MF19 à l'horizon 2029.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/la-ligne-8-du-metro-francilien-se-modernise",
+   "title": "La ligne 8 du métro francilien se modernise",
+   "publisher": "Île-de-France Mobilités",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Communiqué institutionnel précisant les investissements engagés, le calendrier prévisionnel des travaux d'infrastructure et les opérations d'adaptation des stations et des systèmes en vue de l'introduction du matériel MF19 sur la ligne 8.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/travaux-et-projets/travaux-en-cours-et-venir/modernisation-travaux-ligne-8",
+   "title": "Métro ligne 8 : travaux et fermetures à venir",
+   "publisher": "RATP",
+   "year": "2026",
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Page de suivi opérationnel de l'exploitant présentant les chantiers de modernisation, de régénération des voies et d'adaptation des quais et espaces voyageurs menés sur la ligne 8.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://maisons-alfort.fr/actualites/metro-8-des-progres-notables-qui-restent-a-amplifier/",
+   "title": "Métro 8 : des progrès notables qui restent à amplifier",
+   "publisher": "Ville de Maisons-Alfort",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Article municipal consacré au suivi de la modernisation de la ligne 8 desservant Maisons-Alfort, aux travaux de maintenance et d'infrastructure préparatoires et au calendrier d'arrivée du matériel MF19 prévu à l'horizon 2029.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://cnum.cnam.fr/redir?8LE416",
+   "title": "Le Métropolitain de Paris",
+   "publisher": "Léon Eyrolles / Conservatoire numérique des arts et métiers (CNUM — CNAM), auteur : Louis Biette",
+   "year": "1922",
+   "type": "section",
+   "stations": [
+    "La Tour Maubourg (M8)",
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Ouvrage d'ingénierie numérisé comportant figures et coupes (Fig. 15 cuvelage métallique, Fig. 16 bouclier, pp. 42–46) décrivant le percement de la ligne n° 8 (Auteuil–Opéra), la traversée sous-fluviale de la Seine depuis l'esplanade des Invalides vers Concorde et la superposition profonde des lignes 3, 7 et 8 à l'extrémité du tronçon Madeleine–Opéra.",
+   "values": [
+    "profondeur du rail de la ligne 7 au croisement superposé d'Opéra (au-dessus du rail encore plus profond de la ligne 8) : 11 m"
+   ],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://cnum.cnam.fr/redir?4KY28.90",
+   "title": "Récents travaux du métropolitain (La Nature, 44e année, 1er semestre, p. 311–317)",
+   "publisher": "Masson et Cie / Conservatoire numérique des arts et métiers (CNUM — CNAM), auteur : Lucien Fournier",
+   "year": "1916",
+   "type": "text",
+   "stations": [
+    "La Tour Maubourg (M8)",
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Article technique de la revue La Nature numérisé sur le CNUM documentant les travaux et tracés du métropolitain parisien, dont la section de la ligne 8 comprise entre les Invalides et l'Opéra.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_de_Paris_-_Traversee_sous-fluviale_ligne_8_-_Profil_en_plan.jpg",
+   "title": "Metro de Paris — Traversée sous-fluviale ligne 8 — Profil en plan",
+   "publisher": "Wikimedia Commons",
+   "year": "c. 1905",
+   "type": "profile",
+   "stations": [
+    "La Tour Maubourg (M8)",
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Extrait d'un plan d'ingénierie historique figurant le profil en plan de la traversée sous-fluviale de la Seine par la ligne 8 sur la section encadrée par La Tour-Maubourg / Invalides et Concorde / Madeleine.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Paris_Metro_Modification_des_lignes_8,_10_et_14.svg",
+   "title": "Paris Metro — Modification des lignes 8, 10 et 14",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Félix Faure (M8)",
+    "La Tour Maubourg (M8)",
+    "Lourmel (M8)"
+   ],
+   "content": "Schéma explicatif du remaniement ferroviaire de 1937 dans le sud-ouest parisien, illustrant le débranchement de l'ancienne branche d'Auteuil vers la ligne 10 et la création du prolongement de la ligne 8 vers Balard desservant Félix Faure et Lourmel.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://books.openedition.org/psorbonne/84223",
+   "title": "Agrandir Paris (1860-1970) — chapitre sur les transports métropolitains (Pascal Désabres)",
+   "publisher": "Éditions de la Sorbonne (OpenEdition Books)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Grands Boulevards (M8, M9)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)"
+   ],
+   "content": "Étude universitaire en libre accès sur l'extension du métropolitain vers l'est et la banlieue, s'appuyant sur l'article de référence de l'ingénieur Jean Ott paru dans Le Génie civil (tome XCIX, n° 6, 8 août 1931, pp. 129–156) consacré à la construction des lignes 8 et 9.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/cb34348662d/date",
+   "title": "Le Génie civil : revue générale des industries françaises et étrangères (collection numérisée)",
+   "publisher": "Bibliothèque nationale de France — Gallica",
+   "year": "1880–1940",
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Archive numérisée de la revue technique hebdomadaire qui publie les monographies d'ingénieurs (notamment tome XCIX n° 6 du 8 août 1931 par Jean Ott sur la construction des lignes 8 et 9 sous les Grands Boulevards et vers l'est, ainsi que les livraisons de 1913–1914 et 1937) avec coupes et descriptions d'ouvrages.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/essentiels/RATP/construction-metro",
+   "title": "La construction du métro — Parcours thématique Gallica / RATP",
+   "publisher": "Bibliothèque nationale de France — Gallica / RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Dossier numérique de référence regroupant les documents historiques et techniques de la BnF et de la RATP sur les chantiers, méthodes d'excavation, coupes d'ouvrages et architectures des stations du métro de Paris.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/patrimoine/une-ligne-une-histoire-la-ligne-8-du-metro",
+   "title": "Une ligne, une histoire : la ligne 8 du métro",
+   "publisher": "RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Notice historique institutionnelle résumant les phases successives de construction et de prolongement de la ligne 8 : 1913 (Opéra–Beaugrenelle et traversée de la Seine), 1931 (Grands Boulevards–Porte de Charenton), 1937 (remaniement vers Balard et ateliers de Javel), 1942 (Charenton) et 1970–1972 (Maisons-Alfort).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/acces/information/",
+   "title": "Référentiel des arrêts : Accès (entrées et sorties des stations)",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Jeu de données ouvert recensant et géolocalisant l'ensemble des bouches, entrées et sorties piétonnes de chaque station du métro francilien, permettant de dresser l'inventaire officiel des accès des dix stations étudiées.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://prim.iledefrance-mobilites.fr/fr/donnees-statiques/accessibilite-en-gare",
+   "title": "Accessibilité en gare (données statiques PRIM)",
+   "publisher": "Île-de-France Mobilités (PRIM)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Jeu de données institutionnel décrivant le niveau d'accessibilité et les équipements d'accès vertical (ascenseurs, cheminements) des gares et stations franciliennes, dont la station Madeleine (ligne 14 accessible) et les stations de la ligne 8.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/traces-des-lignes-de-transport-en-commun-idfm/",
+   "title": "Tracés des lignes de transport en commun d'Île-de-France",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Jeu de données géographiques ouvertes fournissant le tracé vectoriel officiel de la ligne 8 et des lignes en correspondance (lignes 9, 12 et 14) pour situer l'axe des tunnels et stations dans le tissu urbain.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://contents.bonjour-ratp.fr/synthese/plans/pdf/reseau/metro/ligne_8.pdf",
+   "title": "Plan officiel de la ligne 8 du métro (PDF)",
+   "publisher": "RATP / Bonjour RATP",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Plan schématique officiel PDF de la ligne 8 présentant l'enchaînement des stations et l'ensemble des pôles de correspondances métro et surface.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.karodaxo.fr/ligne-8/",
+   "title": "Ligne 8 du métro de Paris",
+   "publisher": "Karodaxo",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)",
+    "Félix Faure (M8)",
+    "Grands Boulevards (M8, M9)",
+    "La Tour Maubourg (M8)",
+    "Ledru-Rollin (M8)",
+    "Liberté (M8)",
+    "Lourmel (M8)",
+    "Madeleine (M8, M12, M14)",
+    "Maisons-Alfort — Les Juilliottes (M8)",
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Dossier documentaire détaillé sur l'histoire et la construction de la ligne 8, couvrant la section initiale de 1913, le tronçon des Grands Boulevards de 1931, la branche Balard de 1937 et les prolongements en banlieue sud-est vers Charenton (1942) et Maisons-Alfort (1970–1972).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Liste_des_stations_du_m%C3%A9tro_de_Paris_ayant_une_configuration_particuli%C3%A8re",
+   "title": "Liste des stations du métro de Paris ayant une configuration particulière",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Grands Boulevards (M8, M9)",
+    "Lourmel (M8)",
+    "Maisons-Alfort — Les Juilliottes (M8)"
+   ],
+   "content": "Synthèse technique recensant les ouvrages atypiques du réseau, notamment les stations des Grands Boulevards à piédroit central porteur imposé par la fragilité des terrains de l'ancien bras de la Seine ainsi que les stations à trois voies et deux quais.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Grands_Boulevards_(M%C3%A9tro_Paris)",
+   "title": "Grands Boulevards (Métro Paris)",
+   "publisher": "Wikipédia (édition allemande)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Grands Boulevards (M8, M9)"
+   ],
+   "content": "Notice descriptive détaillant la structure à deux niveaux superposés de la station (ligne 8 au niveau supérieur, ligne 9 au niveau inférieur), les murs de soutènement massifs (piédroits centraux) divisant l'ouvrage en quatre demi-stations à quais latéraux et la longueur initiale des quais.",
+   "values": [
+    "longueur des quais (lignes 8 et 9) : 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Grands_Boulevards_(m%C3%A9tro_de_Paris)",
+   "title": "Grands Boulevards (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Grands Boulevards (M8, M9)"
+   ],
+   "content": "Article détaillant l'implantation de la station sous l'extrémité ouest du boulevard Poissonnière, l'ouvrage souterrain commun à deux niveaux superposés (4 voies et 4 quais, ouverts en 1931 pour la M8 et 1933 pour la M9), le piédroit central et les 6 accès de surface.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Madeleine_(m%C3%A9tro_de_Paris)",
+   "title": "Madeleine (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Notice synthétisant l'organisation spatiale des trois stations superposées et croisées (M8 sous le boulevard de la Madeleine, M12 en courbe sous la rue Tronchet, M14 profonde accessible par ascenseurs), les 5 accès numérotés et les aménagements des correspondances.",
+   "values": [
+    "profondeur des quais de la ligne 14 : ~26 m",
+    "longueur des quais de la ligne 14 : 120 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Lourmel_(m%C3%A9tro_de_Paris)",
+   "title": "Lourmel (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Lourmel (M8)"
+   ],
+   "content": "Notice décrivant la station ouverte le 27 juillet 1937 sous l'avenue Félix-Faure, ses 2 accès et sa configuration ferroviaire particulière à 3 voies et 2 quais (un quai latéral et un quai en îlot) incluant une voie en impasse de rebroussement vers les ateliers de maintenance de Javel.",
+   "values": [
+    "longueur des quais : 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Maisons-Alfort_-_Les_Juilliottes_(m%C3%A9tro_de_Paris)",
+   "title": "Maisons-Alfort - Les Juilliottes (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Maisons-Alfort — Les Juilliottes (M8)"
+   ],
+   "content": "Notice documentant la station souterraine en tranchée couverte ouverte le 27 avril 1972 sous l'avenue du Général-Leclerc, conçue comme terminus provisoire avec 3 voies, 2 quais, 4 accès et un tunnel aval à trois voies dont la voie centrale est dotée d'un trottoir de manœuvre.",
+   "values": [
+    "longueur des quais : 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Maisons-Alfort_-_Stade_(m%C3%A9tro_de_Paris)",
+   "title": "Maisons-Alfort - Stade (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Maisons-Alfort — Stade (M8)"
+   ],
+   "content": "Notice décrivant la station-boîte en tranchée couverte inaugurée le 19 septembre 1970 (2 voies, 2 quais latéraux, 2 accès avenue du Général-Leclerc) et signalant la particularité intérieure d'un accès et d'une mezzanine nord-ouest abandonnés avant l'ouverture, dont les escaliers aboutissent contre un mur.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Filles_du_Calvaire_(m%C3%A9tro_de_Paris)",
+   "title": "Filles du Calvaire (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Filles du Calvaire (M8)"
+   ],
+   "content": "Notice présentant la station ouverte le 5 mai 1931 sous le boulevard du Temple / des Filles-du-Calvaire (2 voies, 2 accès, éclairage rénové de type « vagues ») et la présence d'un tunnel à 4 voies vers République dont les deux voies centrales servent de garage aux lignes 8 et 9.",
+   "values": [
+    "longueur des quais : 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ledru-Rollin_(m%C3%A9tro_de_Paris)",
+   "title": "Ledru-Rollin (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Ledru-Rollin (M8)"
+   ],
+   "content": "Notice décrivant la station ouverte le 5 mai 1931 sous la rue du Faubourg-Saint-Antoine (2 voies, 4 accès, quais bâtis dès l'origine pour des trains de sept voitures) et son rôle historique de station-prototype pour tester de nouveaux aménagements intérieurs.",
+   "values": [
+    "longueur des quais : 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/La-Tour-Maubourg_(m%C3%A9tro_de_Paris)",
+   "title": "La-Tour-Maubourg (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "La Tour Maubourg (M8)"
+   ],
+   "content": "Notice présentant la station du tronçon initial de 1913 (2 voies, 2 accès sous l'avenue de La Motte-Picquet / place Salvador-Allende, dont un escalier mécanique rue de Grenelle) ainsi que le raccordement de service embranché en talon vers la ligne 13 (boucle des anciens ateliers d'Invalides).",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Faure_(m%C3%A9tro_de_Paris)",
+   "title": "Félix Faure (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Félix Faure (M8)"
+   ],
+   "content": "Notice détaillant la station souterraine mise en service le 27 juillet 1937 lors du prolongement vers Balard, implantée sous l'avenue Félix-Faure avec 2 voies, 2 quais latéraux et 3 accès.",
+   "values": [
+    "longueur des quais : 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Libert%C3%A9_(m%C3%A9tro_de_Paris)",
+   "title": "Liberté (métro de Paris)",
+   "publisher": "Wikipédia",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Liberté (M8)"
+   ],
+   "content": "Notice documentant la station souterraine de Charenton-le-Pont ouverte le 5 octobre 1942 (2 voies, 4 bouches d'accès autour de la rue de Paris et de l'avenue de la Liberté) ainsi que ses rénovations intérieures successives en styles Mouton-Duvernet puis Motte.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:M%C3%A9tro_de_Paris_-_Ligne_14_-_Madeleine_01.jpg",
+   "title": "Métro de Paris — Ligne 14 — Madeleine 01",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Madeleine (M8, M12, M14)"
+   ],
+   "content": "Photographie intérieure de la station Madeleine (ligne 14) illustrant les grands volumes voûtés, les aménagements conçus par Bernard Kohn et les circulations menant aux mezzanines et aux quais.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Station_Grands_Boulevards_M%C3%A9tro_Paris_Ligne_8_-_Paris_IX_(FR75)_-_2022-07-02_-_2.jpg",
+   "title": "Station Grands Boulevards Métro Paris Ligne 8 — Paris IX (FR75) — 2022-07-02 — 2",
+   "publisher": "Wikimedia Commons",
+   "year": "2022",
+   "type": "photo",
+   "stations": [
+    "Grands Boulevards (M8, M9)"
+   ],
+   "content": "Vue intérieure des quais de la ligne 8 à Grands Boulevards montrant la configuration structurelle particulière à demi-station bordée par le piédroit central porteur propre à l'ouvrage superposé des Grands Boulevards.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_-_Paris_-_Ligne_8_-_Lourmel_-_MF_77.jpg",
+   "title": "Metro — Paris — Ligne 8 — Lourmel — MF 77",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Lourmel (M8)"
+   ],
+   "content": "Photographie intérieure de la station Lourmel illustrant la voûte élargie et la disposition atypique à trois voies et deux quais liée au raccordement des ateliers de Javel.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Station_m%C3%A9tro_Maisons-Alfort-Les_Juillottes_-_20130627_173150.jpg",
+   "title": "Station métro Maisons-Alfort-Les Juillottes — 20130627 173150",
+   "publisher": "Wikimedia Commons",
+   "year": "2013",
+   "type": "photo",
+   "stations": [
+    "Maisons-Alfort — Les Juilliottes (M8)"
+   ],
+   "content": "Photographie intérieure de la station Maisons-Alfort — Les Juilliottes montrant l'architecture rectangulaire en station-boîte construite en tranchée couverte et l'organisation des quais et voies.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 753
+}

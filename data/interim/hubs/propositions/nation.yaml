@@ -1,0 +1,145 @@
+# Propositions pour le Modeleur : pôle nation (Nation : M1, M2, M6, M9, RER A). Documentaliste, 2026-12-13.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/nation_equipements_faits.jsonl (nat_eq_001 à nat_eq_057) et faits plus anciens cités
+# par leur identifiant (hl_*, hlra_*, etrer_*, campagne_*, hal_craup_3334_rer_a_*). Aucune valeur mesurée sur un dessin.
+#
+# Ce qu'OpenStreetMap décrit (extrait data/raw/osm/poles_nation.json, 2026-12-12) : AUCUNE salle (pas d'indoor=room/area),
+# quais M1/M2/M6 au level -2, quais RER A au level -7, une voie au level -5 (M9 ?), 9 entrées (railway=subway_entrance),
+# des cheminements sans level pour la plupart. Le modèle exporte 19 objets (14 couloirs, 4 escaliers, 1 ascenseur).
+# Rien de ce qui suit ne double donc un objet OSM, sauf les accès (à apparier, pas à ajouter).
+#
+# Niveaux écrits : aucune cote ni profondeur écrite pour les deux salles du RER. Seuls repères écrits (même figure, 1971,
+# repère non écrit, différences seules) : chaussée de la place (49,38), rail M2 (43,58), quais RER (25,19), rail RER (24,09)
+# (hlra_001 à hlra_005) ; « 26 mètres de dénivelé » entre la rue et les quais RER (hal_craup_3334_rer_a_p11_1) ;
+# rail RER à 25 m sous la voie publique (hl_015).
+
+propositions:
+
+- id: nat_salle_entree_rer
+  link_kind: hall
+  station: nation
+  display_name: salle de contrôle d'entrée du RER A (salle supérieure, « aquarium »)
+  written:
+    - "deux salles de contrôle superposées, l'une pour l'entrée sur la ligne, l'autre pour la sortie (nat_eq_001, nat_eq_010, nat_eq_030, nat_eq_031)"
+    - "dimensions 36 x 43 m, communes aux deux salles (nat_eq_002, nat_eq_003, nat_eq_010) ; « de forme carrée » (nat_eq_030)"
+    - "25 ou 26 postes de contrôle d'entrée (nat_eq_012, nat_eq_004)"
+    - "reliée par des couloirs aux stations M1, M2, M6, M9 (nat_eq_011) ; circuit d'entrée distinct, avec ses escaliers mécaniques et ses couloirs (nat_eq_033)"
+    - "le poste de surveillance est visible de la salle d'entrée (nat_eq_008) ; le poste de contrôle est dans la salle supérieure (nat_eq_032)"
+  inferred: "salle d'entrée = salle supérieure (nat_eq_008 + nat_eq_032 ; cohérent avec campagne_rer_a_035, salle inférieure = sortie). Déduction de deux légendes, non écrite en une phrase."
+  assumed: "position en plan (sous la place, au droit de la gare ?), orientation des côtés 36 et 43 m, niveau (entre les quais M2 au level -2 et les quais RER au level -7), hauteur sous plafond"
+  disagreements:
+    - "postes d'entrée : 26 (1970, nat_eq_004) contre 25 (1971, nat_eq_012)"
+    - "« carrée » (nat_eq_030) contre 36 x 43 m (nat_eq_002, nat_eq_003)"
+  osm: "Non décrite (aucune salle dans l'extrait). Ajout possible comme salle documentée de dimensions écrites, position et niveau supposés."
+  action: ajouter (salle documentée ; dimensions écrites ; position et niveau supposés)
+
+- id: nat_salle_sortie_rer
+  link_kind: hall
+  station: nation
+  display_name: salle de contrôle de sortie et de correspondance du RER A (salle inférieure)
+  written:
+    - "salle de sortie de la ligne, y compris correspondances (nat_eq_001, nat_eq_009) ; « salle de sortie et de correspondance de la ligne régionale vers le métro » (nat_eq_016)"
+    - "36 x 43 m (nat_eq_002, nat_eq_003, nat_eq_010)"
+    - "36 ou 37 postes de sortie (nat_eq_004, nat_eq_012)"
+    - "superposée à la salle d'entrée (nat_eq_001, nat_eq_030)"
+    - "Wikipédia : « salle d'échanges inférieure, servant à la sortie du RER » (campagne_rer_a_035)"
+  assumed: "même emprise en plan que la salle d'entrée (superposée : supposé exactement au-dessous), niveau, hauteur"
+  disagreements:
+    - "postes de sortie : 36 (nat_eq_004) contre 37 (nat_eq_012)"
+  osm: "Non décrite. Ajout possible, juste sous nat_salle_entree_rer."
+  action: ajouter (salle documentée ; dimensions écrites ; position et niveau supposés)
+
+- id: nat_circuits_rer
+  link_kind: link
+  station: nation
+  display_name: circuits séparés d'entrée et de sortie entre le RER A, les deux salles et les quatre lignes de métro
+  written:
+    - "deux circuits distincts (entrée, sortie), chacun avec escaliers mécaniques et couloirs (nat_eq_033)"
+    - "28 escaliers mécaniques montants ou descendants (nat_eq_006, nat_eq_013, nat_eq_034)"
+    - "longueur cumulée des couloirs d'accès et de correspondance : 2 900 m (nat_eq_005, nat_eq_011)"
+    - "« distance parfois importante » entre la gare RER et les stations de métro (nat_eq_035)"
+    - "écart rue - quais RER : 26 m (hal_craup_3334_rer_a_p11_1) ; quais RER (25,19) sous rail M2 (43,58) : 18,39 m (hlra_002, hlra_005, même figure)"
+  assumed: "tracé et longueur de chaque couloir, nombre d'escaliers mécaniques par volée et leurs dénivelées (aucune n'est écrite), niveau des paliers"
+  disagreements:
+    - "28 escaliers mécaniques (1969, 1971, 2020) contre 27 « intérieur » + 1 « air libre » dans le tableau de 1977 (hlra_065) : même total 28 si l'appareil à l'air libre est compté"
+  osm: "Fragments seulement (14 couloirs, 4 escaliers) ; correspondances non tracées (reports/hub_interiors.md). Ne pas inventer de couloir : les 2 900 m sont un cumul, pas une longueur à imposer."
+  action: annoter (rapport et contrôle ; rien à tracer sans longueur par couloir)
+
+- id: nat_quai_m2_escaliers
+  link_kind: link
+  station: nation
+  display_name: escaliers du quai central du terminus M2 (correspondances M1, M6, M9 et RER au milieu ; accès aux extrémités)
+  written:
+    - "quai central entre deux voies ; largeur initiale 6 m (nat_eq_017)"
+    - "entrée et sortie par des escaliers aux extrémités du quai (nat_eq_019)"
+    - "au milieu du quai, trois trémies d'escaliers de correspondance vers M1, M6 et M9, larges de 1,50 m, élargis de 1 m en 1968 (nat_eq_018, nat_eq_020, nat_eq_024)"
+    - "un nouvel escalier de 3 m au milieu du quai pour la correspondance avec le RER (nat_eq_025)"
+    - "quai allongé de 28 m, élargi de 2,50 à 3 m sur les deux tiers de sa longueur ; partie de 9 m pour les trains de 75 m (nat_eq_021, nat_eq_022, nat_eq_023)"
+    - "stations M2 et M1 accolées au même niveau (nat_eq_044) ; quai mort M2 utilisé comme passage vers le quai M1 dir. La Défense (campagne_m1_110)"
+  assumed: "position exacte des trémies sur le quai OSM, sens (montant ou descendant) de chaque escalier, état actuel"
+  osm: "Quai M2 décrit (level -2). Les escaliers de correspondance ne sont pas dans l'export. Ajout possible de 4 escaliers au milieu du quai (3 vers M1/M6/M9, 1 vers le RER), largeurs écrites, destinations supposées."
+  action: ajouter_apres_verification (escaliers de largeur écrite ; position supposée au milieu du quai)
+
+- id: nat_couloir_m9_m2
+  link_kind: link
+  station: nation
+  display_name: couloirs de correspondance M9 - M1/M2/M6 (primitif et second couloir de 1969)
+  written:
+    - "couloir primitif d'une centaine de mètres, large de 4 m (hl_057)"
+    - "second couloir parallèle, large de 3 m, mis en service le 25 septembre 1969 (hl_056, nat_eq_026)"
+    - "le second couloir aboutit à des escaliers existants du quai central M2 et du quai M9 direction Montreuil, et à un nouvel escalier vers le quai M9 direction Sèvres (nat_eq_027, nat_eq_028)"
+    - "sens unique : ligne 9 vers ligne 2 seulement ; le primitif sert les autres correspondances (nat_eq_029)"
+    - "escaliers mécaniques compacts dans les escaliers de quai M9 : quai dir. Montreuil vers M1 et M6 (24 décembre 1974, nat_eq_038) ; « quai 1 » vers M1, M2, M6 (25 avril 1975, nat_eq_039)"
+  assumed: "tracé des deux couloirs, côté de départ, dénivelée (M9 plus basse que les autres lignes, campagne_m1_111 ; aucune valeur écrite)"
+  osm: "Entrée déjà présente : nation_m9_m1_m2_m6 dans correspondances_documentees.yaml (faits hl_056, hl_057), refusée au tracé (elle couperait une voie M2 à niveau, poles.json). Proposition : ajouter nat_eq_026 à 029 aux faits de cette entrée (largeur 3 m écrite du second couloir, sens unique, escaliers d'extrémité) ; ne pas créer d'entrée doublon."
+  action: annoter (entrée existante)
+
+- id: nat_sortie_m9
+  link_kind: access
+  station: nation
+  display_name: sortie de la ligne 9 sur un terre-plein de la place (escaliers mécaniques)
+  written:
+    - "deux escaliers mécaniques parallèles de sortie de la M9 sous un édicule en béton ; édicule supprimé, appareils remplacés, en service le 15 décembre 1972 (nat_eq_036)"
+    - "un escalier fixe du RER est au voisinage immédiat de cette sortie (nat_eq_037)"
+    - "photo de 1966 : débouché d'escalier mécanique dans un édicule à Nation (nat_eq_040, rapprochement supposé)"
+  assumed: "terre-plein exact (non nommé) ; nombre actuel d'escaliers mécaniques"
+  osm: "À apparier avec les 9 entrées OSM et les accès d'IDFM (acces_apports.parquet) ; probablement l'accès 4 « Boulevard Voltaire » (escaliers mécaniques réservés à la sortie, nat_eq_046) : rapprochement non écrit."
+  action: annoter (accès existant)
+
+- id: nat_acces_rer
+  link_kind: access
+  station: nation
+  display_name: accès de surface communs au métro et au RER
+  written:
+    - "accès 4 Boulevard Voltaire : escaliers mécaniques de sortie et deux escaliers fixes, accès direct au RER (nat_eq_046)"
+    - "accès 5 Avenue de Taillebourg : escaliers mécaniques et fixes, accès direct au RER (nat_eq_047)"
+    - "accès 6 Avenue du Bel-Air : ascenseur, vers le RER seulement (nat_eq_048)"
+    - "accès 1, 2, 3 : un escalier fixe chacun ; édicules Guimard aux accès 2 et 3 (nat_eq_049 à nat_eq_051)"
+    - "six accès (campagne_m1_112) ; débouchés du RER à l'air libre avec escaliers fixes et un escalier mécanique (1972, nat_eq_037)"
+  assumed: "à quelle salle ou quel couloir mène chaque accès (non écrit)"
+  osm: "9 entrées OSM. Annoter (nom, équipement écrit) après appariement, pas d'ajout."
+  action: annoter
+
+- id: nat_disposition_stations
+  link_kind: check
+  station: nation
+  display_name: disposition des stations autour de la place
+  written:
+    - "M1 en courbe sous la partie sud de la place, entre les boucles des lignes 2 et 6 (nat_eq_052) ; station en courbe de 200 m de rayon (campagne_m1_049)"
+    - "M2 au sud-ouest de sa boucle, quai central (nat_eq_053) ; à fleur de sol, sous tablier métallique (nat_eq_054) ; accolée au même niveau à la M1 (nat_eq_044)"
+    - "M6 : quai en îlot, seule station non en courbe (nat_eq_055) ; quai central de 6 m en 1906 (nat_eq_045)"
+    - "M9 plus basse que les autres (campagne_m1_111)"
+    - "RER A sous deux lignes de métro en exploitation (nat_eq_042) ; ligne 2 et raccordements de service au-dessus de la voûte (hlra_012)"
+  osm: "Contrôle de l'ordre vertical : quais M1/M2/M6 au level -2, voie au level -5, RER au level -7 dans OSM ; concorde."
+  action: controle
+
+- id: nat_salles_metro_legendes
+  link_kind: hall
+  station: nation
+  display_name: salles d'échanges du métro (près des quais M9 ; au niveau de l'accès 1)
+  written:
+    - "légendes de photos seulement (nat_eq_056, nat_eq_057)"
+  assumed: "tout (position, taille, niveau)"
+  osm: "Non décrites."
+  action: ne_pas_tracer (trop peu écrit)

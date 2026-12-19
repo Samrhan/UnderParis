@@ -1,0 +1,111 @@
+# Lot etoile_cotes (Documentaliste, 2026-12-13). Sources nouvelles, non encore au registre.
+# Consultation : 2026-12-13. Agent HTTP générique, robots.txt contrôlé hôte par hôte, une requête à la fois, délai 6 s.
+- id: histolab_ratp_per001_196701_supplement2
+  title: "L. Lupiac, « Ligne régionale Est-Ouest. Construction de la station Étoile », Annales de l'ITBTP n° 226, oct. 1966 (série Travaux publics 109), tiré à part encarté au Bulletin d'information et de documentation RATP, janvier 1967 (supplément 2), notice IT-228-67"
+  url: https://ratp.histolab.fr/uploads/r/null/c/a/2/ca2bbf8b33d2e8c18efec65b11734a9c4c08e672463b0b6f9c5af8c20a545141/FRAHRATP_PER001_196701_suppl__ment-2.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-1967-supplement-2
+  format: PDF (36 pages, texte OCR ; figures cotées)
+  license: droits réservés (© 1966 S.D.T.B.T.P. ; archives RATP, licence de réutilisation non affichée)
+  republishable: 'non'
+  date: '1966-10'
+  date_consultation: '2026-12-13'
+  sha256: ca2bbf8b33d2e8c18efec65b11734a9c4c08e672463b0b6f9c5af8c20a545141
+  access_state: 'ok'
+  file: data/raw/histolab_ratp_per001_196701_supplement2/FRAHRATP_PER001_196701_suppl__ment-2.pdf
+  reading: 'texte lu ; figures 2, 5, 11, 22, 38, 39 regardées sur l''image (scratchpad) pour les cotes'
+  num_facts: 23
+  expected_contribution: 'coupes cotées et profil en long coté (cotes absolues du rail RER A, des quais, du radier, du rail M2, des tunnels M1 et M6, du sol) ; texte descriptif des pénétrations de couloirs'
+  useful_pages:
+  - 'PDF p. 4 (résumé : 25 m environ, voûte calée sous le radier M2)'
+  - 'PDF p. 7 (fig. 2, coupe transversale Étoile pivotée : rails M1, M6, M2, RER, sol (57,42), passage voitures projeté)'
+  - 'PDF p. 8 (texte : implantation, 17 m, collecteur à 28 m)'
+  - 'PDF p. 9 (fig. 4 coupe schématique ; fig. 5 profil en long coté)'
+  - 'PDF p. 10 (texte : quais 33,14, rail 32,08, radier 31,39 ; fig. 7)'
+  - 'PDF p. 11 et 12 (partie ouest sous M1 et M6 ; fig. 8)'
+  - 'PDF p. 14 (fig. 11, puits principal, sol (55,80))'
+  - 'PDF p. 17 (M6 à 6 m au-dessus de la voûte)'
+  - 'PDF p. 19 (pénétrations de 3,20 m, gaine d''escalier mécanique)'
+  - 'PDF p. 23 (fig. 22, puits Friedland, sol (56,66))'
+  - 'PDF p. 27 à 30 (passage sous M2, fig. 33, 34, 38 : rail M2 (41,78) ; fig. 39 : quai (33,18), gaine d''escalier mécanique)'
+  - 'PDF p. 31 et 32 (pénétrations, couloir d''intercommunication fig. 41, accès)'
+- id: histolab_ratp_per001_196701_supplement1
+  title: "R. Guitonneau, « Les travaux du Réseau Express Régional », notice RATP IT 112-66, 2e édition, janvier 1967 (supplément 1 au Bulletin d'information et de documentation)"
+  url: https://ratp.histolab.fr/uploads/r/null/6/d/b/6dbf77186b368d1ad892155c3e01d9c3f0a974b607f12e9f17f51a31342471d2/FRAHRATP_PER001_196701_suppl__ment-1.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-1967-supplement-1
+  format: PDF (32 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: 'non'
+  date: '1967-01'
+  date_consultation: '2026-12-13'
+  sha256: 6dbf77186b368d1ad892155c3e01d9c3f0a974b607f12e9f17f51a31342471d2
+  access_state: 'ok'
+  file: data/raw/histolab_ratp_per001_196701_supplement1/FRAHRATP_PER001_196701_suppl__ment-1.pdf
+  reading: 'passé au crible (mots-clés) ; p. 18 regardée sur l''image'
+  num_facts: 1
+  expected_contribution: 'coupes transversales cotées du tunnel RER A (avenue de Neuilly sous la ligne 1, avenue de Friedland, Saint-Augustin, Auber, Nation avec rails M2) ; reprend pour Étoile la coupe de la notice ITBTP'
+  useful_pages:
+  - 'PDF p. 18 (Doc. 256 : avenue de Neuilly, rail M1 (22,62), rail RER (12,08), sol (34,23))'
+  - 'PDF p. 19 (Doc. 258-259 : coupe schématique de l''Étoile, identique à la fig. 4 de la notice ITBTP)'
+  - 'PDF p. 21 et 22 (section Étoile-Auber : coupes cotées, avenue de Friedland, nappe)'
+  - 'PDF p. 26 (place de la Nation : rails M2 (43,58), (43,05), (42,89), hors lot)'
+- id: histolab_ratp_per001_196505_supplement
+  title: "« Les travaux du Réseau Express Régional. Branche ouest », supplément au Bulletin d'information et de documentation RATP, mai-juin 1965"
+  url: https://ratp.histolab.fr/uploads/r/null/4/5/5/4553e455932a89f38a614926bfa7ee76a64cfe03aca4f919a3a423f2ddb3a7ca/FRAHRATP_PER001_196505_suppl__ment.pdf
+  page_notice: https://ratp.histolab.fr/index.php/mai-juin-1965-supplement
+  format: PDF (20 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: 'non'
+  date: '1965-05'
+  date_consultation: '2026-12-13'
+  sha256: 4553e455932a89f38a614926bfa7ee76a64cfe03aca4f919a3a423f2ddb3a7ca
+  access_state: 'ok'
+  file: data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf
+  reading: 'passé au crible ; p. 13 regardée sur l''image'
+  num_facts: 1
+  expected_contribution: 'coupe transversale cotée de la station Étoile (Doc. 133) avec « Rail » écrit pour M1, M6, M2 et RER ; c''est la seule figure où l''objet « Rail » est écrit pour M1 et M6'
+  useful_pages:
+  - 'PDF p. 13 (Doc. 133 : rails M1 [48,29], M6 [48,29], M2 [41,78], RER [32,08], sol [57,42] env. ; dernier chiffre de M1 et M6 flou)'
+  - 'PDF p. 10 à 12 (tunnel Seine-Étoile, cotes de la traversée de la Seine)'
+  - 'PDF p. 14 à 16 (section Étoile-Auber, coupes)'
+- id: histolab_ratp_per001_196601_supplement2
+  title: "« L'aménagement des stations du réseau métropolitain de Paris », supplément 2 au Bulletin d'information et de documentation RATP, janvier-février 1966"
+  url: https://ratp.histolab.fr/uploads/r/null/6/3/0/630f0f6dffd8e1a049a5ba9f8e67a04d8aa889e4f7d15a462fa9f6ba07e4b0f5/FRAHRATP_PER001_196601_suppl__ment-2.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-1966-supplement-2
+  format: PDF (24 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: 'non'
+  date: '1966-01'
+  date_consultation: '2026-12-13'
+  sha256: 630f0f6dffd8e1a049a5ba9f8e67a04d8aa889e4f7d15a462fa9f6ba07e4b0f5
+  access_state: 'ok'
+  file: data/raw/histolab_ratp_per001_196601_supplement2/FRAHRATP_PER001_196601_suppl__ment-2.pdf
+  reading: 'passé au crible (mots-clés)'
+  num_facts: 0
+  expected_contribution: 'aucun pour Étoile (le mot n''apparaît pas dans la couche texte) ; types d''aménagement des stations (carrossage, éclairage), utile peut-être à l''Estimateur'
+  useful_pages: []
+- id: archiveorg_gallica_photos_ligne_courcelles_menilmontant_1902_1905
+  title: "Chemin de fer métropolitain municipal de Paris. Ligne du boulevard de Courcelles à Ménilmontant 1902-1904, vol. I et II : photographies isolées (copies archive.org de Gallica btv1b104843xx), 8 notices"
+  url: https://archive.org/details/chemin-de-fer-metropolitain-municipal-de-paris.-ligne-du-boulevard-de-courcelles
+  format: JPEG (une photographie par notice)
+  license: Public Domain Mark 1.0 (déclarée sur archive.org)
+  republishable: 'oui (licence déclarée ; images non copiées dans le dépôt)'
+  date: '1902-1905'
+  date_consultation: '2026-12-13'
+  sha256: null
+  access_state: 'ok (métadonnées lues, images non téléchargées)'
+  file: null
+  expected_contribution: 'photographies de chantier de la ligne 2 Nord ; aucune cote attendue. Identifiants voisins `..._202603`, `..._20260320_2007`, `_2055`, `_2132`, `_2147`, `_2238`, `_2256`'
+  useful_pages: []
+- id: web_defense92_etoile_defense_1970
+  title: "« Il y a cinquante ans la RATP mettait la Défense à quatre minutes de l'Étoile », defense-92.fr, 21 février 2020"
+  url: https://www.defense-92.fr/?p=63804
+  format: HTML
+  license: inconnue (presse locale)
+  republishable: 'non'
+  date: '2020-02-21'
+  date_consultation: '2026-12-13'
+  sha256: null
+  access_state: 'ok (robots.txt sans interdiction ; lu par résumé, non téléchargé)'
+  file: null
+  expected_contribution: 'texte descriptif sans cote (225 m, quais de 7 m, 33 escaliers mécaniques) ; aucun fait relevé'
+  useful_pages: []

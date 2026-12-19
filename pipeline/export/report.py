@@ -139,6 +139,10 @@ def write():
     if fp.exists():
         w(f"- {len(pd.read_parquet(fp))} point anchors on open line (rail elevation given by a text at a street, "
           "a canal or the Seine), placed at the intersection of the route with that axis.")
+    fpd = ROOT / "data/interim/anchors_points_documents.parquet"
+    if fpd.exists():
+        w(f"- {len(pd.read_parquet(fpd))} point anchors taken from the submitted documents (D-032: depths of the rail under "
+          "boulevard Haussmann, difference of two elevations from the same 1921 figure), at the crossing of the two lines.")
     fm = ROOT / "data/interim/anchors_detail.parquet"
     if fm.exists():
         dm = pd.read_parquet(fm)

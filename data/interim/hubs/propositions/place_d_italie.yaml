@@ -1,0 +1,154 @@
+# Propositions pour le Modeleur, pôle place_d_italie (lot documentaliste « équipements », 2026-12-13).
+# Une entrée par salle ou liaison décrite par des TEXTES. Pour chacune : ce qui est ÉCRIT (avec ses faits) et ce qui reste
+# SUPPOSÉ. Les désaccords sont gardés, pas tranchés. Faits : data/interim/documentalist/place_d_italie_equipements_faits.jsonl
+# (pit_eq_*) et faits déjà au dépôt (campagne_m5_021, campagne_m5_054 à 057, m6_057 à 059, m6_093 à 097, m6_119, m6_120,
+# gc42_a_017, gc42_a_018 de data/interim/depth-hunter/gc42_m6_m5.jsonl).
+# Aucune valeur mesurée sur un dessin. Les légendes de dénivelée du comité des transports sont du texte incrusté dans une
+# image : lues, pas mesurées.
+#
+# Place d'Italie n'est PAS un pôle de data/interim/hubs/hubs.json : reports/hub_interiors.md le range parmi les
+# « pôles extraits sans intérieur exporté » (place_d_italie (2)). Ce qu'OpenStreetMap décrit (data/raw/osm/poles_lot_18.json) :
+# - 5 quais (railway=platform, indoor=yes) : deux à layer -3 (ways 1123450006, 1123450007), trois à layer -1 (ways
+#   1123450010, 1123450011, 1123450012). Lecture probable, non vérifiée sur la géométrie : layer -3 = quais latéraux M7,
+#   layer -1 = quai central M5 et deux quais latéraux M6. Ni couloir, ni salle, ni escalier intérieur.
+# - un escalier mécanique « escalateur de sortie » (way 1327071343, level -1;0, montant) à 64 m du centre, près de l'accès 1
+#   Boulevard Auguste Blanqui : très probablement l'escalier haut du projet de mécanisation (pit_eq_015, 016, 034).
+# - accès : 1 Boulevard Auguste Blanqui (deux nœuds), 2 Centre Commercial Italie 2, 3 Boulevard Vincent Auriol (level -1),
+#   4 Mairie du 13e. Le centre commercial Italie Deux est décrit en intérieur (boutiques level -1 à 1, ascenseurs) sans
+#   lien avec le métro.
+# Rien de ce qui suit ne double donc un objet OSM, sauf l'escalier de sortie de l'accès 1 (annoter, ne pas redessiner).
+#
+# Repères : seules les altitudes de la fiche Tekla sont NGF écrites. Les cotes du Génie civil (rail 52,28 M5 et M6, terrain
+# 60,80 et 61,75 : gc42_a_017/018) sont dans le nivellement de l'époque : jamais converties, jamais mêlées aux valeurs NGF.
+
+propositions:
+
+- id: pit_prop_couloir_correspondance
+  nature: correspondance (correspondances_documentees.yaml), couloir M7 - M6 - salle L5
+  display_name: "couloir de correspondance L7/L6 (CR 218)"
+  from: {station: place_d_italie, lines: [M7], extremity: "côté accès Blanqui (sud-ouest), où part l'escalier montant vers la salle des billets L5", elevation: south-west}
+  to: {station: place_d_italie, lines: [M6], extremity: "sous les quais M6, boulevard Vincent-Auriol : deux escaliers mécaniques en descendent", elevation: east}
+  written:
+    - "altitude du couloir CR 218 : +47,85 NGF (pit_eq_002)"
+    - "le couloir de correspondance est SOUS les quais M6 : les escaliers mécaniques Auriol vont « à la descente depuis le quai L6 … vers le couloir de correspondance » (pit_eq_009, pit_eq_011), dénivelée 5 m chacun (pit_eq_010, pit_eq_012)"
+    - "il est nommé « couloir de correspondance L7/L6 » ; un escalier mécanique en monte vers la salle des billets L5 (pit_eq_013), 9 m (pit_eq_014), 8,92 m d'après les altitudes NGF (pit_eq_001, pit_eq_002)"
+    - "un escalier mécanique existait déjà entre CR 218 et la salle SA 220 (pit_eq_005)"
+    - "1966 : « remaniements importants d'accès et de couloirs de correspondance » (pit_eq_021)"
+  assumed:
+    - "que CR 218 est bien le couloir de correspondance L7/L6 (rapprochement de deux documents, non écrit)"
+    - "que ce couloir va d'est en ouest sous la place, des quais M6 jusqu'au côté des quais M7 ; son tracé, sa longueur, sa largeur ne sont écrits nulle part"
+    - "le niveau des quais M7 par rapport au couloir : non écrit (couloir au niveau des quais M7, ou au-dessus : inconnu)"
+    - "niveau des quais M6 : environ 52,85 NGF si l'on ajoute 5 m au couloir (déduction, à ne pas présenter comme écrite)"
+  written_floor_level: {text: "+47,85 NGF (CR 218)", application: null}
+  length: {written_corridor_m: null, equipment_low_bound_m: null}
+  written_width_m: null
+  written_height_differences_m:
+    - {value: 5, object: "escalier mécanique quai M6 direction Étoile -> couloir", facts: [pit_eq_010]}
+    - {value: 5, object: "escalier mécanique quai M6 direction Nation -> couloir", facts: [pit_eq_012]}
+    - {value: 9, object: "escalier mécanique couloir -> salle des billets L5", facts: [pit_eq_014]}
+    - {value: 8.92, object: "différence des altitudes NGF écrites SA 220 - CR 218 (calculée)", facts: [pit_eq_001, pit_eq_002]}
+  disagreements: ["9 m (légende arrondie) contre 8,92 m (différence de deux altitudes écrites) : accord à l'arrondi près"]
+  state: existant (escaliers mécaniques Auriol projetés en 2021-2023)
+  osm: "absent d'OSM"
+  facts: [pit_eq_001, pit_eq_002, pit_eq_005, pit_eq_009, pit_eq_010, pit_eq_011, pit_eq_012, pit_eq_013, pit_eq_014, pit_eq_021]
+
+- id: pit_prop_salle_billets_sa220
+  nature: salle (salles_documentees.yaml)
+  display_name: "salle des billets L5 (SA 220), accès Blanqui"
+  station: place_d_italie
+  written:
+    - "altitude +56,77 NGF (pit_eq_001) ; voirie au débouché +60,20 NGF (pit_eq_003) : 3,43 m sous la voirie (différence calculée)"
+    - "escalier mécanique montant vers la voirie, dénivelée 4 m, « nouveau débouché en voirie » (pit_eq_015, pit_eq_016) ; escalier de sortie à l'accès 1 depuis 2023 selon Wikipédia (pit_eq_034)"
+    - "réaménagée par le projet : démolition d'un local commercial, déplacement de la ligne de contrôle (texte Tekla, pit_eq_001)"
+    - "reliée au couloir de correspondance par un escalier mécanique existant et un nouveau (pit_eq_005, pit_eq_013)"
+  assumed:
+    - "position : près de l'accès 1 (boulevard Auguste-Blanqui, au droit du n° 2 rue Bobillot), au sud-ouest de la place ; dimensions non écrites"
+    - "lien avec la salle de distribution de 1906 (pit_prop_salle_distribution_1906) : non écrit. Celle de 1906 était du côté de l'avenue de Choisy, au-dessus du souterrain qui suit la station à quai central ; « salle des billets L5 » pourrait être la même salle remaniée, ou une autre. Non tranché."
+  written_floor_level: {text: "+56,77 NGF", application: null}
+  disagreements: ["dénivelée salle - voirie : 4 m (légende) contre 3,43 m (altitudes) ; date de mise en service de l'escalier haut : « depuis 2023 » (Wikipédia) contre « début 2024 » prévu (comité, pit_eq_018)"]
+  osm: "absente d'OSM (seul l'escalier de sortie way 1327071343 y figure)"
+  facts: [pit_eq_001, pit_eq_003, pit_eq_005, pit_eq_013, pit_eq_015, pit_eq_016, pit_eq_018, pit_eq_034]
+
+- id: pit_prop_escaliers_auriol
+  nature: liaisons verticales (escaliers_extremite du couloir de correspondance)
+  station: place_d_italie
+  written:
+    - "deux escaliers mécaniques, chacun d'un quai M6 (quai 1 direction Charles de Gaulle - Étoile ; quai 2 direction Nation) vers le couloir de correspondance, à la descente (pit_eq_006, pit_eq_007, pit_eq_009, pit_eq_011)"
+    - "dénivelée 5 m chacun (pit_eq_010, pit_eq_012) ; pas de débouché en voirie, deux puits d'approvisionnement fermés par trappes (pit_eq_008)"
+    - "travaux d'août 2021 à octobre 2023, mise en service prévue début 2024 (pit_eq_018)"
+  assumed:
+    - "position : de part et d'autre des quais M6, sous le boulevard Vincent-Auriol, côté place (trémies dessinées sur la vue aérienne, pit_eq_017 ; aucune position reprise)"
+    - "mise en service effective : non trouvée (l'avertir comme « prévue début 2024 »)"
+  state: projete (2021-2023)
+  osm: "absents d'OSM"
+  facts: [pit_eq_006, pit_eq_007, pit_eq_008, pit_eq_009, pit_eq_010, pit_eq_011, pit_eq_012, pit_eq_017, pit_eq_018]
+
+- id: pit_prop_escaliers_blanqui
+  nature: liaisons verticales (enchaînement couloir -> salle -> voirie)
+  station: place_d_italie
+  written:
+    - "deux escaliers mécaniques montants « en enfilade » : couloir de correspondance L7/L6 -> salle des billets L5 (9 m), puis salle des billets L5 -> voirie (4 m) (pit_eq_013 à 016)"
+    - "mêmes escaliers dans la fiche Tekla, avec altitudes 47,85 -> 56,77 -> 60,20 NGF (pit_eq_001 à 004)"
+    - "un escalier mécanique existant relie déjà CR 218 et SA 220 (pit_eq_005)"
+    - "écart total couloir de correspondance - voirie : 12,35 m (différence de deux altitudes écrites) ; 13 m en ajoutant les légendes arrondies"
+  assumed:
+    - "sens de l'escalier existant : non écrit"
+    - "doute de sens : la légende du 9 m parle du « flux : ensemble des entrant vers L6 et L7 » alors que le texte dit « à la montée » (pit_eq_014) ; non tranché"
+  osm: "l'escalier haut semble décrit (way 1327071343, level -1;0, « escalateur de sortie ») : annoter, ne pas doubler"
+  facts: [pit_eq_001, pit_eq_002, pit_eq_003, pit_eq_004, pit_eq_005, pit_eq_013, pit_eq_014, pit_eq_015, pit_eq_016, pit_eq_034]
+
+- id: pit_prop_salle_distribution_1906
+  nature: salle et passerelles (état 1906-1908 ; existence actuelle inconnue)
+  display_name: "salle de distribution des billets commune aux deux stations de 1906 (M5 et M6), avec deux passerelles"
+  station: place_d_italie
+  written:
+    - "accès commun aux deux stations ; escalier d'accès de 5 m de large depuis le terre-plein prolongeant le boulevard de la Gare, côté avenue de Choisy (m6_093, m6_094)"
+    - "salle 17,90 x 10,30 m, hauteur 2,35 m, partie sous le terre-plein, partie sous la chaussée, au-dessus du souterrain qui suit la station à quai central (m6_094)"
+    - "vers le quai central (M5) : deux volées (3 m puis 4,50 m de large) séparées par un palier de 5,19 m (m6_096)"
+    - "vers la station à quais latéraux (M6) : une passerelle au-dessus du souterrain, en avant de la station, d'où partent deux escaliers de 2,75 m vers les quais (m6_095)"
+    - "seconde passerelle de 5 m au-dessus du palier de l'escalier du quai central, reliée à la première par un escalier de 1,50 m et au fond de la salle par un couloir de 2 m ; escalier de 3 m entre la première passerelle et le palier (m6_097)"
+  assumed:
+    - "existence actuelle : non écrite. Les accès ont été remaniés en 1966 (pit_eq_021), la station M6 rénovée en 1975 (pit_eq_020)"
+    - "hauteurs des volées et des passerelles : non écrites"
+  disagreements: ["OCR « 3 mètres » contre image « 5 mètres » pour l'escalier d'accès et pour la seconde passerelle : l'image (Hervieu p. 78 et 80, relue ce jour) dit 5 ; les faits m6_094 et m6_097 le notent déjà"]
+  osm: "absent d'OSM"
+  facts: [m6_093, m6_094, m6_095, m6_096, m6_097, pit_eq_020, pit_eq_021]
+
+- id: pit_prop_quai_m5
+  nature: annotation de quai (pas de tracé)
+  station: place_d_italie
+  written:
+    - "station voûtée à quai central au sommet de la boucle, entre la rue Bobillot et l'avenue de Choisy (pit_eq_023 ; campagne_m5_054, 055)"
+    - "quai central : 6,03 m (pit_eq_028) contre 6 m (m6_119 ; fig. 16 du Génie civil)"
+    - "voûte de 12,50 m de large intérieur (cote de la fig. 16, projet 1903, pit_eq_031)"
+    - "station accolée à un souterrain (piédroit commun) (pit_eq_029, pit_eq_032)"
+    - "sous le quai : resserres, ateliers, latrines ; fosses de visite de part et d'autre (pit_eq_027) ; cheminée d'aération sur le terre-plein entre rue Bobillot et avenue d'Italie (pit_eq_030)"
+    - "rail M5 et M6 à 52,28 (nivellement 1903, non converti), environ 8,5 à 9,5 m sous le terrain (gc42_a_017, gc42_a_018)"
+  assumed: ["position fine du quai : OSM (layer -1) et la vue aérienne du comité (pit_eq_017) la placent au sud de la place"]
+  disagreements: ["largeur du quai central : 6,03 m (Hervieu 1908) contre 6 m (Génie civil 1903)"]
+  osm: "quai probablement décrit (une des ways layer -1)"
+  facts: [pit_eq_023, pit_eq_027, pit_eq_028, pit_eq_029, pit_eq_030, pit_eq_031, pit_eq_032, m6_119, campagne_m5_054, campagne_m5_055, gc42_a_018]
+
+- id: pit_prop_acces
+  nature: accès (annotation des sorties existantes du modèle)
+  station: place_d_italie
+  written:
+    - "accès 1 Boulevard Auguste-Blanqui : escalier fixe, escalier mécanique de sortie depuis 2023 (pit_eq_034)"
+    - "accès 2 Centre commercial Italie 2 : escalier fixe au sud de la place (pit_eq_035) ; aucun couloir direct vers le centre commercial n'est écrit"
+    - "accès 3 Boulevard Vincent-Auriol : escalier fixe doublé d'un escalier mécanique montant (campagne_m5_057), sans doute celui du 25 novembre 1975, de type compact, entre salle des billets et extérieur, « boulevard de la Gare » (pit_eq_019)"
+    - "accès 4 Mairie du 13e : escalier fixe (pit_eq_036)"
+    - "quatre accès en tout (m6_058)"
+  assumed: ["quelle salle dessert l'accès 3 : non écrit"]
+  osm: "les quatre accès sont dans OSM (railway=subway_entrance, ref 1 à 4)"
+  facts: [pit_eq_019, pit_eq_034, pit_eq_035, pit_eq_036, campagne_m5_057, m6_058]
+
+- id: pit_prop_quais_m7
+  nature: lacune signalée (rien à tracer)
+  station: place_d_italie
+  written:
+    - "quais M7 orientés nord-sud à l'entrée de l'avenue d'Italie (m6_057, campagne_m5_054) ; sous la moitié ouest de la place sur la vue aérienne du comité (pit_eq_017)"
+    - "M6 passe au-dessus du tunnel M7 avant Place d'Italie (m6_059)"
+  assumed:
+    - "profondeur des quais M7 : aucune valeur écrite trouvée ; OSM les met à layer -3, plus bas que M5 et M6 (layer -1), ce qui est une indication de contributeur, pas une mesure"
+    - "liaison quais M7 - couloir de correspondance : existence écrite (« couloir de correspondance L7/L6 »), escaliers et dénivelée non écrits"
+  facts: [m6_057, m6_059, campagne_m5_054, pit_eq_017]

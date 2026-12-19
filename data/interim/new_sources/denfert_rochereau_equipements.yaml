@@ -1,0 +1,689 @@
+# Sources nouvelles déclarées par le documentaliste, lot « denfert_rochereau_equipements ». Consultation : 2026-12-14.
+# Question : salles, couloirs, escaliers et niveaux du pôle Denfert-Rochereau (M4, M6, RER B).
+# acces : ok / inaccessible (robots.txt, défi anti-robot ou refus du serveur) / introuvable.
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, non redéclarées (faits de ce lot tirés de ces sources) : histolab_ratp_per001_196903, _197501,
+# _197509, _197604, _197606, _197709, _197909, _197111_brochure, archiveorg_lechemindefermt00biengoog,
+# archiveorg_lemtropolitaind00bietgoog, archiveorg_mmoires92frangoog, archiveorg_geniecivil4819unse, jonroma_rgcf_1938_sceaux,
+# wikipedia_fr:Gare de Denfert-Rochereau, wikipedia_de:Bahnhof Denfert-Rochereau, cgedd_bo_denfert_quai3_2013 (toujours injoignable).
+sources:
+- id: histolab_ratp_per001_196301
+  title: 'RATP, Bulletin d''information et de documentation, janvier fevrier 1963 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/a/d/b/adb5b18e1fcdb05dd025cd6aed7011296036438bc652683bb10aefc28d4b9499/FRAHRATP_PER001_196301.pdf
+  notice: https://ratp.histolab.fr/index.php/janvier-fevrier-1963
+  format: PDF (44 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: adb5b18e1fcdb05dd025cd6aed7011296036438bc652683bb10aefc28d4b9499
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196301/FRAHRATP_PER001_196301.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196303
+  title: 'RATP, Bulletin d''information et de documentation, mars avril 1963 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/a/b/a/aba24c0ae08cb753821f19ed9dc73c67db3cea93b736398d426ee2d1d326c573/FRAHRATP_PER001_196303.pdf
+  notice: https://ratp.histolab.fr/index.php/mars-avril-1963
+  format: PDF (40 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: aba24c0ae08cb753821f19ed9dc73c67db3cea93b736398d426ee2d1d326c573
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196303/FRAHRATP_PER001_196303.pdf
+  layer: pedestrian
+  note: 'Bulletin mars-avril 1963, p. 5 (PDF p. 7) : amélioration des accès de correspondance de la gare Denfert-Rochereau (nouveau couloir, débouché de 5 m, couloir allongé, projet de quai à 10 m). Faits den_eq_012, den_eq_013.'
+  expected_contribution: texte descriptif coté
+  useful_pages:
+  - page_pdf: 7
+    nature: 'texte : accès de correspondance de la gare Denfert-Rochereau (ligne de Sceaux)'
+- id: histolab_ratp_per001_196305
+  title: 'RATP, Bulletin d''information et de documentation, mai juin 1963 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/0/e/e/0eee55c922e227084ee17996f58497c758b4b7b9248ab3cd57e6dcdd3a1bc35d/FRAHRATP_PER001_196305.pdf
+  notice: https://ratp.histolab.fr/index.php/mai-juin-1963
+  format: PDF (40 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 0eee55c922e227084ee17996f58497c758b4b7b9248ab3cd57e6dcdd3a1bc35d
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196305/FRAHRATP_PER001_196305.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196307
+  title: 'RATP, Bulletin d''information et de documentation, juillet aout 1963 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/2/4/5/245c5bb70d92701ba2faf099e5a89cd87de216003b1406316caed2864ef3456c/FRAHRATP_PER001_196307.pdf
+  notice: https://ratp.histolab.fr/index.php/juillet-aout-1963
+  format: PDF (36 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 245c5bb70d92701ba2faf099e5a89cd87de216003b1406316caed2864ef3456c
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196307/FRAHRATP_PER001_196307.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196309
+  title: 'RATP, Bulletin d''information et de documentation, septembre octobre 1963 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/9/3/d/93d2a4f0bbc45797dc4e1c4f1dc03b6883292eab798e2798b4912dcf8b05cffa/FRAHRATP_PER001_196309.pdf
+  notice: https://ratp.histolab.fr/index.php/septembre-octobre-1963
+  format: PDF (36 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 93d2a4f0bbc45797dc4e1c4f1dc03b6883292eab798e2798b4912dcf8b05cffa
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196309/FRAHRATP_PER001_196309.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196311
+  title: 'RATP, Bulletin d''information et de documentation, novembre decembre 1963 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/3/d/e/3de9a9bccee282ede731684842ca0b41832874b0fa839b4d852c3ebcc1eb431c/FRAHRATP_PER001_196311.pdf
+  notice: https://ratp.histolab.fr/index.php/novembre-decembre-1963
+  format: PDF (40 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 3de9a9bccee282ede731684842ca0b41832874b0fa839b4d852c3ebcc1eb431c
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196311/FRAHRATP_PER001_196311.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196401
+  title: 'RATP, Bulletin d''information et de documentation, janvier fevrier 1964 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/1/8/8/1885fc65ab06ccd1a19bd7dcdf17da594cc66232435cf78c45f7c1c65bf683c6/FRAHRATP_PER001_196401.pdf
+  notice: https://ratp.histolab.fr/index.php/janvier-fevrier-1964
+  format: PDF (40 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 1885fc65ab06ccd1a19bd7dcdf17da594cc66232435cf78c45f7c1c65bf683c6
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196401/FRAHRATP_PER001_196401.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196403
+  title: 'RATP, Bulletin d''information et de documentation, mars avril 1964 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/8/1/8/818b3957218acc0c2e2fde97e76ef8e26a0b8b30bff0faf3ffc5c181cea9da04/FRAHRATP_PER001_196403.pdf
+  notice: https://ratp.histolab.fr/index.php/mars-avril-1964
+  format: PDF (40 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 818b3957218acc0c2e2fde97e76ef8e26a0b8b30bff0faf3ffc5c181cea9da04
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196403/FRAHRATP_PER001_196403.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196405
+  title: 'RATP, Bulletin d''information et de documentation, mai juin 1964 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/8/f/7/8f7572009898988a33f4f082aa61d5f5335bcb061ebf9fd2b96292ca7b553256/FRAHRATP_PER001_196405.pdf
+  notice: https://ratp.histolab.fr/index.php/mai-juin-1964
+  format: PDF (36 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 8f7572009898988a33f4f082aa61d5f5335bcb061ebf9fd2b96292ca7b553256
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196405/FRAHRATP_PER001_196405.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196407
+  title: 'RATP, Bulletin d''information et de documentation, juillet aout 1964 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/3/4/9/34973739c22ad55e716e41c32c6da119ca86d6869c38babae7855066dcfb69f4/FRAHRATP_PER001_196407.pdf
+  notice: https://ratp.histolab.fr/index.php/juillet-aout-1964
+  format: PDF (32 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 34973739c22ad55e716e41c32c6da119ca86d6869c38babae7855066dcfb69f4
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196407/FRAHRATP_PER001_196407.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196409
+  title: 'RATP, Bulletin d''information et de documentation, septembre octobre 1964 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/6/4/b/64b2a219352a205111c23d738400b1aca052d00ef9483be25392692aa6c3fa7c/FRAHRATP_PER001_196409.pdf
+  notice: https://ratp.histolab.fr/index.php/septembre-octobre-1964
+  format: PDF (32 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 64b2a219352a205111c23d738400b1aca052d00ef9483be25392692aa6c3fa7c
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196409/FRAHRATP_PER001_196409.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196411
+  title: 'RATP, Bulletin d''information et de documentation, novembre decembre 1964 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/b/b/4/bb48db62379196f23e650e09be80c37a21109d7c27dd39626517cc91798226ba/FRAHRATP_PER001_196411.pdf
+  notice: https://ratp.histolab.fr/index.php/novembre-decembre-1964
+  format: PDF (40 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: bb48db62379196f23e650e09be80c37a21109d7c27dd39626517cc91798226ba
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196411/FRAHRATP_PER001_196411.pdf
+  layer: pedestrian
+  note: 'Bulletin novembre-décembre 1964, rapport d''activité 1963, PDF p. 7 : trois couloirs desservent le quai direction banlieue. Fait den_eq_014.'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 7
+    nature: 'texte : bilan 1963, ligne de Sceaux, Denfert-Rochereau'
+- id: histolab_ratp_per001_196601
+  title: 'RATP, Bulletin d''information et de documentation, janvier fevrier 1966 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/0/2/3/023e1047811cdb59085a87ad75450637c3ac45989cd4c2e2c99f8c20a0639d26/FRAHRATP_PER001_196601.pdf
+  notice: https://ratp.histolab.fr/index.php/janvier-fevrier-1966
+  format: PDF (40 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 023e1047811cdb59085a87ad75450637c3ac45989cd4c2e2c99f8c20a0639d26
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196601/FRAHRATP_PER001_196601.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196603
+  title: 'RATP, Bulletin d''information et de documentation, mars avril 1966 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/a/d/e/adefe61f13df76eec3257861d31657d72ec1590a3a31cf0cd92868a1301c7bcb/FRAHRATP_PER001_196603.pdf
+  notice: https://ratp.histolab.fr/index.php/mars-avril-1966
+  format: PDF (36 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: adefe61f13df76eec3257861d31657d72ec1590a3a31cf0cd92868a1301c7bcb
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196603/FRAHRATP_PER001_196603.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196605
+  title: 'RATP, Bulletin d''information et de documentation, mai juin 1966 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/4/1/7/4176c719d327273cb8a5567f0722f5bcc0ad1ee6b65bd7a2f4d2517b43b034da/FRAHRATP_PER001_196605.pdf
+  notice: https://ratp.histolab.fr/index.php/mai-juin-1966
+  format: PDF (36 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4176c719d327273cb8a5567f0722f5bcc0ad1ee6b65bd7a2f4d2517b43b034da
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196605/FRAHRATP_PER001_196605.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196607
+  title: 'RATP, Bulletin d''information et de documentation, juillet aout 1966 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/b/1/a/b1acac095768a6212c55747202b28349d67d4f678a77dca7f7c0dc8d46552770/FRAHRATP_PER001_196607.pdf
+  notice: https://ratp.histolab.fr/index.php/juillet-aout-1966
+  format: PDF (36 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: b1acac095768a6212c55747202b28349d67d4f678a77dca7f7c0dc8d46552770
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196607/FRAHRATP_PER001_196607.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196609
+  title: 'RATP, Bulletin d''information et de documentation, septembre octobre 1966 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/8/8/b/88b65816e693449b69f7765520ba783722db8a1de83922fb5a8bd0a61cb3558d/FRAHRATP_PER001_196609.pdf
+  notice: https://ratp.histolab.fr/index.php/septembre-octobre-1966
+  format: PDF (52 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 88b65816e693449b69f7765520ba783722db8a1de83922fb5a8bd0a61cb3558d
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196609/FRAHRATP_PER001_196609.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_196611
+  title: 'RATP, Bulletin d''information et de documentation, novembre decembre 1966 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/7/0/e/70e3224bcddee5e8ba6d91fb10bdf674bd13aafa39909bbbed4c20da4701fc7b/FRAHRATP_PER001_196611.pdf
+  notice: https://ratp.histolab.fr/index.php/novembre-decembre-1966
+  format: PDF (40 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 70e3224bcddee5e8ba6d91fb10bdf674bd13aafa39909bbbed4c20da4701fc7b
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196611/FRAHRATP_PER001_196611.pdf
+  layer: pedestrian
+  note: 'Denfert-Rochereau n''apparaît que dans le nom de la ligne 6 (terminus Étoile). Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197804
+  title: 'RATP, Bulletin d''information et de documentation, avril mai 1978 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/7/4/a/74a9f05ccc440f7361c5f7d4582351c35839708b3ac2b18aad3c55e4e4d942ba/FRAHRATP_PER001_197804.pdf
+  notice: https://ratp.histolab.fr/index.php/avril-mai-1978
+  format: PDF (52 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 74a9f05ccc440f7361c5f7d4582351c35839708b3ac2b18aad3c55e4e4d942ba
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197804/FRAHRATP_PER001_197804.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197806
+  title: 'RATP, Bulletin d''information et de documentation, juin juillet aout 1978 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/c/0/e/c0e5912916aa6b31ad50e33398c7bc1c0590bbb7b211b40ccea510fe758eb5bc/FRAHRATP_PER001_197806.pdf
+  notice: https://ratp.histolab.fr/index.php/juin-juillet-aout-1978
+  format: PDF (60 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: c0e5912916aa6b31ad50e33398c7bc1c0590bbb7b211b40ccea510fe758eb5bc
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197806/FRAHRATP_PER001_197806.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197806_sp__cial_1
+  title: 'RATP, Bulletin d''information et de documentation, juin juillet aout 1978 special 1 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/f/2/f/f2f123026f02ba5d0c32c09bc19d76e5f8ebcc4fea81a318d50e73c158c19e7b/FRAHRATP_PER001_197806_sp__cial_1.pdf
+  notice: https://ratp.histolab.fr/index.php/juin-juillet-aout-1978-special-1
+  format: PDF (28 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: f2f123026f02ba5d0c32c09bc19d76e5f8ebcc4fea81a318d50e73c158c19e7b
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197806_sp__cial_1/FRAHRATP_PER001_197806_sp__cial_1.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197806_sp__cial_2
+  title: 'RATP, Bulletin d''information et de documentation, juin juillet aout 1978 special 2 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/9/0/2/902761a3fe5ef6b95b8296d6621da9410dff0b152f7e101e6942af21a179cef8/FRAHRATP_PER001_197806_sp__cial_2.pdf
+  notice: https://ratp.histolab.fr/index.php/juin-juillet-aout-1978-special-2
+  format: PDF (28 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 902761a3fe5ef6b95b8296d6621da9410dff0b152f7e101e6942af21a179cef8
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197806_sp__cial_2/FRAHRATP_PER001_197806_sp__cial_2.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197809
+  title: 'RATP, Bulletin d''information et de documentation, septembre octobre 1978 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/5/a/e/5ae4930ad015ee66820fa19446ea2906e19d1d104f001d0e9573ad41d71861da/FRAHRATP_PER001_197809.pdf
+  notice: https://ratp.histolab.fr/index.php/septembre-octobre-1978
+  format: PDF (76 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 5ae4930ad015ee66820fa19446ea2906e19d1d104f001d0e9573ad41d71861da
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197809/FRAHRATP_PER001_197809.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197811
+  title: 'RATP, Bulletin d''information et de documentation, novembre decembre 1978 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/5/2/9/529e4d6da80c10913cca899e7c00f7d3b52f349737cf130fca4c335761b6e0f3/FRAHRATP_PER001_197811.pdf
+  notice: https://ratp.histolab.fr/index.php/novembre-decembre-1978
+  format: PDF (44 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 529e4d6da80c10913cca899e7c00f7d3b52f349737cf130fca4c335761b6e0f3
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197811/FRAHRATP_PER001_197811.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197901
+  title: 'RATP, Bulletin d''information et de documentation, janvier fevrier mars 1979 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/a/f/a/afa9dfba4003ce0002933fe45a68547a8ea94ecd15e781faecec41edbbe8779f/FRAHRATP_PER001_197901.pdf
+  notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1979
+  format: PDF (52 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: afa9dfba4003ce0002933fe45a68547a8ea94ecd15e781faecec41edbbe8779f
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197901/FRAHRATP_PER001_197901.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197904
+  title: 'RATP, Bulletin d''information et de documentation, avril mai 1979 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/3/a/9/3a97f19b05fffe4b4840b737a123f01c44a292f59a8aa16996e971bcedd56fc0/FRAHRATP_PER001_197904.pdf
+  notice: https://ratp.histolab.fr/index.php/avril-mai-1979
+  format: PDF (52 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 3a97f19b05fffe4b4840b737a123f01c44a292f59a8aa16996e971bcedd56fc0
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197904/FRAHRATP_PER001_197904.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197906
+  title: 'RATP, Bulletin d''information et de documentation, juin juillet aout 1979 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/b/4/7/b47235f9a09cce1b1294abc67f5c72b7d7f93422ac8e28bdfca5edca8711a033/FRAHRATP_PER001_197906.pdf
+  notice: https://ratp.histolab.fr/index.php/juin-juillet-aout-1979
+  format: PDF (56 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: b47235f9a09cce1b1294abc67f5c72b7d7f93422ac8e28bdfca5edca8711a033
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197906/FRAHRATP_PER001_197906.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197909
+  title: 'RATP, Bulletin d''information et de documentation, septembre octobre 1979 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/b/7/f/b7f9576124d300cc1d97f5068d04bb518f07b5706e4382746b204cbfb781e763/FRAHRATP_PER001_197909.pdf
+  notice: https://ratp.histolab.fr/index.php/septembre-octobre-1979
+  format: PDF (52 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: b7f9576124d300cc1d97f5068d04bb518f07b5706e4382746b204cbfb781e763
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197909/FRAHRATP_PER001_197909.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_197911
+  title: 'RATP, Bulletin d''information et de documentation, novembre decembre 1979 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/c/d/d/cdd1d526322ddc6921ab622634d337618c3a4256998af032f07b6a2d34cdc4f2/FRAHRATP_PER001_197911.pdf
+  notice: https://ratp.histolab.fr/index.php/novembre-decembre-1979
+  format: PDF (60 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: cdd1d526322ddc6921ab622634d337618c3a4256998af032f07b6a2d34cdc4f2
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197911/FRAHRATP_PER001_197911.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_198001
+  title: 'RATP, Bulletin d''information et de documentation, janvier fevrier mars 1980 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/d/b/e/dbe175dbc7e7154a2f0aa0ed11003b901dc1634e3de27a3ac213d8cd56e50613/FRAHRATP_PER001_198001.pdf
+  notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1980
+  format: PDF (64 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: dbe175dbc7e7154a2f0aa0ed11003b901dc1634e3de27a3ac213d8cd56e50613
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_198001/FRAHRATP_PER001_198001.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: histolab_ratp_per001_198004
+  title: 'RATP, Bulletin d''information et de documentation, avril mai juin 1980 (PER001, Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/d/d/3/dd3758a9070ada59e8af30a47a01cf4507abb34ef2ff9121ed5a1c3418b3c872/FRAHRATP_PER001_198004.pdf
+  notice: https://ratp.histolab.fr/index.php/avril-mai-juin-1980
+  format: PDF (64 p.)
+  license: inconnue (périodique RATP ; archives Histolab)
+  republishable: non
+  date: '2026-12-14'
+  sha256: dd3758a9070ada59e8af30a47a01cf4507abb34ef2ff9121ed5a1c3418b3c872
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_198004/FRAHRATP_PER001_198004.pdf
+  layer: pedestrian
+  note: 'Dépouillé (texte) pour Denfert-Rochereau : aucune description des salles, couloirs ou escaliers du pôle. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: paris_cdn_2022_06_f1062d26
+  title: 'Ville de Paris : place Denfert-Rochereau, bilan de la concertation (décembre 2021 - janvier 2022)'
+  url: https://cdn.paris.fr/paris/2022/06/28/f1062d26a3fa65c524bf6c0e14c8e615.pdf
+  format: PDF (35 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-14'
+  sha256: 1270bf2095105ef2cd960fa30ddcbb97ce766c54185552813def83b5954b7c2b
+  access: ok
+  access_state: ok
+  file: data/raw/paris_cdn_2022_06_f1062d26/doc.pdf
+  layer: pedestrian
+  note: 'Aménagement de surface. Ne décrit ni salle ni couloir souterrain ; cite seulement un escalier de surface entre le parvis du RER et le boulevard Saint-Jacques. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: paris_mairie14_reunion_2015_02_12
+  title: 'Mairie du 14e : documents de la réunion du 12 février 2015 (place Denfert-Rochereau)'
+  url: https://www.api-site.paris.fr/mairies/public/assets/2017%2F6%2FDocuments%20R%C3%A9union%20du%2012%20f%C3%A9vrier%202015%20MD.pdf
+  format: PDF (22 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4c0d390295c18109d4133a4a930bb572acd3ccb4e1469e23c300cf8e87ac3482
+  access: ok
+  access_state: ok
+  file: data/raw/paris_mairie14_reunion_2015_02_12/doc.pdf
+  layer: pedestrian
+  note: 'Aménagement de surface de la place. Aucun fait sur les espaces souterrains.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: 'wikipedia_fr:Denfert-Rochereau (métro de Paris)'
+  title: 'Wikipédia FR : Denfert-Rochereau (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Denfert-Rochereau_(m%C3%A9tro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (texte, avec attribution)
+  date: '2026-12-12'
+  sha256: 75496c75ca7fa593b0609e1ac6557dcd195879dac85dc938314d705c1b13a94e
+  access: ok
+  access_state: ok
+  file: 'data/raw/wikipedia/fr/Denfert-Rochereau (métro de Paris).html'
+  layer: pedestrian
+  note: 'Quais M6 partiellement sous la ligne 4 ; quais M4 allongés à 90 m ; cinq accès, sept bouches. Faits den_eq_033 à den_eq_035. Fichier mis en cache par un autre agent (2026-12-12), page non déclarée sous son nom.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: 'wikipedia_de:Denfert-Rochereau (Métro Paris)'
+  title: 'Wikipédia DE : Denfert-Rochereau (Métro Paris)'
+  url: https://de.wikipedia.org/wiki/Denfert-Rochereau_(M%C3%A9tro_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (texte, avec attribution)
+  date: '2026-12-12'
+  sha256: 0774c90a8a419b011899211809b06f4773426281a20e0d81801511e604af3faa
+  access: ok
+  access_state: ok
+  file: 'data/raw/wikipedia/de/Denfert-Rochereau (Métro Paris).html'
+  layer: pedestrian
+  note: 'Station M6 plus profonde que M4, commence sous les voies M4 et passe sous le tunnel du RER B ; quais M6 de 75 m. Faits den_eq_036, den_eq_037.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: 'wikipedia_en:Denfert-Rochereau station (Paris Metro)'
+  title: 'Wikipédia EN : Denfert-Rochereau station (Paris Metro)'
+  url: https://en.wikipedia.org/wiki/Denfert-Rochereau_station_(Paris_Metro)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (texte, avec attribution)
+  date: '2026-12-12'
+  sha256: fa7056945d4055b89a419c919c69cb0d4e5e7788b541f8fbbbf53bf724cdc6e6
+  access: ok
+  access_state: ok
+  file: 'data/raw/wikipedia/en/Denfert-Rochereau station (Paris Metro).html'
+  layer: pedestrian
+  note: 'Tableau de disposition : rue, mezzanine, quais M4, quais M6 (non sourcé). Fait den_eq_038.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: ratp_etat_equipements_rerb
+  title: 'RATP : état des ascenseurs du RER B (pages par station)'
+  url: https://www.ratp.fr/services/etat-equipement/rer/b
+  format: inconnu
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Page servie derrière un défi anti-robot (« Just a moment... Enable JavaScript and cookies »). Non contourné.'
+  expected_contribution: inconnu
+  useful_pages: []
+- id: ratp_etat_equipements_m4
+  title: 'RATP : état des équipements, ligne 4'
+  url: https://www.ratp.fr/services/etat-equipement/metro/4
+  format: inconnu
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Même défi anti-robot.'
+  expected_contribution: inconnu
+  useful_pages: []
+- id: ratp_etat_equipements_m6
+  title: 'RATP : état des équipements, ligne 6'
+  url: https://www.ratp.fr/services/etat-equipement/metro/6
+  format: inconnu
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Même défi anti-robot.'
+  expected_contribution: inconnu
+  useful_pages: []
+- id: inventaire_idf_ivr1120157500222
+  title: 'Inventaire du patrimoine Île-de-France : dossier PDF ivr1120157500222 (piste « place Denfert-Rochereau »)'
+  url: https://inventaire.iledefrance.fr/illustration/pdf/e5c30fc4-7859-4311-b6ea-5ffd6204270f/ivr1120157500222nuc4a.pdf
+  format: inconnu
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Le serveur renvoie une page de défi anti-robot (« protégé par haphash ») au lieu du PDF. Fichier retiré de data/raw (pas un document).'
+  expected_contribution: inconnu
+  useful_pages: []
+- id: bonjour_ratp_denfert
+  title: 'Bonjour RATP : fiches station et gare Denfert-Rochereau'
+  url: https://www.bonjour-ratp.fr/stations-metro/denfert-rochereau/
+  format: inconnu
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'robots.txt en 403 (hôte considéré fermé, statut déjà au cache _robots).'
+  expected_contribution: inconnu
+  useful_pages: []
+- id: rerb_leblog_quai3_2014
+  title: 'Le site du RER B : « Quai n° 3 de Denfert-Rochereau, pour quelles utilisations ? » (17/12/2014), cité par Wikipédia'
+  url: https://www.rerb-leblog.fr/
+  format: inconnu
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Hôte injoignable (robots.txt : erreur de connexion). Adresse exacte de l''article non trouvée ; une lecture par web.archive.org (D-010) reste possible si l''adresse est retrouvée.'
+  expected_contribution: inconnu
+  useful_pages: []
+- id: stif_sd_rer_b_sud_2013
+  title: 'STIF : Schéma directeur du RER B Sud (avril 2013), p. 107, § 4.2.1 « Création d''un quai terminus à Denfert-Rochereau »'
+  url: null
+  format: inconnu
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: 'Cité par Wikipédia ; aucune copie en ligne trouvée.'
+  expected_contribution: inconnu
+  useful_pages: []

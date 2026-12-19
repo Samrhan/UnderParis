@@ -1,0 +1,442 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit, lot « rer_a » (rer_a_1 et rer_a_2). Consultation : 2026-12-13.
+# acces : ok / inaccessible (robots.txt, 401/403, défi anti-robots) / introuvable (404, hôte injoignable).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+sources:
+- id: igedd_ae_pole_vdf_2021
+  title: Autorité environnementale, avis délibéré n°2020-90 du 24/02/2021, pôle-gare de Val-de-Fontenay (94)
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/210224_pole_gare_val_fontenay_94_delibere_cle616ee5.pdf
+  format: PDF (22 p.)
+  license: document administratif public (pas de licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4d1cf111e99ab0427e91fd412759454c848696d06ec76cb988fa81d96c88baa7
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_pole_vdf_2021/avis.pdf
+  layer: pedestrian
+  note: Décrit le pôle existant (RER A souterrain, RER E aérien sur l'A86, superposés et sécants), largeurs de quais, passages souterrains projetés (point
+    bas 54 m NGF).
+  expected_contribution: texte descriptif + quelques cotes
+  useful_pages:
+  - page_pdf: 4
+    nature: pôle existant
+  - page_pdf: 15
+    nature: altitude des passages souterrains
+  - page_pdf: 17
+    nature: largeurs de quais
+  - page_pdf: 20
+    nature: variantes, liaison quai RER A - RER E
+- id: vdm_ep_pole_vdf_notice
+  title: 'RATP, enquête parcellaire simplifiée, pôle gare Val-de-Fontenay, accès Ouest : pièce n°1, notice explicative (2023)'
+  url: https://www.val-de-marne.gouv.fr/contenu/telechargement/23229/180245/file/Pi%C3%A8ce%20n%C2%B01%20-%20Notice%20explicative%20EP%20-%20P%C3%B4le%20gare%20VDF%20-%20Acc%C3%A8s%20Ouest.pdf
+  format: PDF (8 p.)
+  license: document administratif public (pas de licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: e1bab3f2c0ce06b43909f5e35ba1106cb8fce912b7658f91ddc11661a78915e0
+  access: ok
+  access_state: ok
+  file: data/raw/docs/vdm_ep_pole_vdf_notice/notice_explicative.pdf
+  layer: pedestrian
+  note: Maîtrises d'ouvrage, nouvel accès Ouest (liaison verticale voirie - quai 2 direction Paris), liste des plans dont un plan du tréfonds jusqu'au niveau
+    56.80 m.
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 4
+    nature: composantes RATP et SNCF
+  - page_pdf: 6
+    nature: accès Ouest
+  - page_pdf: 8
+    nature: liste des plans
+- id: vdm_ep_pole_vdf_plans_parcellaires
+  title: Géomètre-expert pour la RATP, plans pour l'enquête parcellaire, accès Ouest Val-de-Fontenay (pièce n°2, 05/01/2023)
+  url: https://www.val-de-marne.gouv.fr/contenu/telechargement/23230/180250/file/Pi%C3%A8ce%20n%C2%B02%20-%20Plans%20parcellaire.pdf
+  format: PDF (9 p., plans)
+  license: document administratif public (pas de licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 83d23fde8a4f2380d472d620a5f7409df569bba217eca348333a66e934ddba17
+  access: ok
+  access_state: ok
+  file: data/raw/docs/vdm_ep_pole_vdf_plans_parcellaires/plans_parcellaire.pdf
+  layer: pedestrian
+  note: Plans du tréfonds, des 2e et 1er sous-sols et coupe schématique A-A' (1/150) de l'immeuble 6-12 av. du Val de Fontenay ; le quai 2 RER A apparaît
+    sur le plan du 2e sous-sol. Altitudes en nivellement Lallemand ; aucune cote lisible en texte.
+  expected_contribution: coupe (schématique) + plans
+  useful_pages:
+  - page_pdf: 5
+    nature: plan du tréfonds (altitude Lallemand)
+  - page_pdf: 6
+    nature: plan du 2e sous-sol avec quai 2
+  - page_pdf: 9
+    nature: coupe schématique A-A'
+- id: fontenay_pem_vdf_plan_general_travaux
+  title: 'Dossier d''enquête publique du pôle gare de Val de Fontenay, pièce D : plan général des travaux (Egis, 2020)'
+  url: https://www.fontenay.fr/fileadmin/medias/Pdf/Urbanisme/Enquete-ligne-15/PEM-VDF-Piece_Plan_general_des_travaux_VF_HQ.pdf
+  format: PDF (8 p.)
+  license: document administratif public (pas de licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6f57dcd0738f0ad4459235afbbcde1db7dac7a1d205452a2412f7188740c05cc
+  access: ok
+  access_state: ok
+  file: data/raw/docs/fontenay_pem_vdf_plan_general_travaux/plan_general_travaux.pdf
+  layer: pedestrian
+  note: Plan à échelle graphique des quais RER A, du bâtiment voyageurs, des PASO Nord et nord-sud et des débouchés. Lecture seule.
+  expected_contribution: plans
+  useful_pages:
+  - page_pdf: 5
+    nature: périmètre ferroviaire
+  - page_pdf: 6
+    nature: périmètre intermodal
+- id: malignea_travaux_ete_2026
+  title: Blog officiel RER A (RATP/SNCF), « Point sur les travaux Printemps/Été 2026 »
+  url: https://malignea.fr/travaux/point-sur-les-travaux-printemps-ete-2026/
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6305d5bdba62eb1fc39ac8d6728646d4ee6cf93889df5e63674d960cede75d57
+  access: ok
+  access_state: ok
+  file: data/raw/docs/malignea_travaux_ete_2026/page.html
+  layer: pedestrian
+  note: Fermeture de Nation (29/06-30/08/2026, étanchéité et quais) ; passage souterrain posé sous les voies de Val de Fontenay. Les commentaires d'usagers
+    ne sont pas utilisés.
+  expected_contribution: texte descriptif
+- id: sncfgc_casparcas_aile_bercy_gdl_2023
+  title: SNCF Gares & Connexions (Systra, AREP), demande d'examen au cas par cas « Requalification de l'aile de Bercy de la gare de Lyon », 13/02/2023
+  url: https://webissimo.developpement-durable.gouv.fr/IMG/pdf/formulaire_cle7b13f7-50.pdf
+  format: PDF (37 p.)
+  license: document administratif public (pas de licence explicite) ; figures AREP
+  republishable: non
+  date: '2026-12-13'
+  sha256: f7313ff9f45420c921e1c5fdc2aeac57a73164402da8a6d132ad8b8d70607b8c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/webissimo_formulaire_cle7b13f7_50/formulaire.pdf
+  layer: pedestrian
+  note: Niveaux de l'ouvrage souterrain de l'aile Bercy (17, 21, 26, 30, 33, 38 ; salle d'échanges RATP au niveau 26) et coupe + axonométrie AREP montrant
+    salle d'échanges, RER D, RER A, ligne 14.
+  expected_contribution: coupe (non cotée, niveaux étiquetés) + texte
+  useful_pages:
+  - page_pdf: 2
+    nature: niveaux N38, N33, N30
+  - page_pdf: 5
+    nature: liste des niveaux, salle d'échanges N26
+  - page_pdf: 26
+    nature: 'figure 2 : coupe et axonométrie AREP'
+  - page_pdf: 27
+    nature: 'figure 3 : plans N38 et N33'
+- id: igedd_decision_requalif_gdl
+  title: Autorité environnementale, décision après examen au cas par cas, requalification de l'aile de Bercy, gare de Lyon (2023)
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/decision_requalification_gare_lyon_cle5656e4.pdf
+  format: PDF (4 p.)
+  license: document administratif public
+  republishable: non
+  date: '2026-12-13'
+  sha256: a867dafda2d3a1929527680b4c3cc83e5fcaf5ae629241f876a1f8c844baedf1
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_decision_requalif_gdl/decision.pdf
+  layer: pedestrian
+  note: 'Résumé du projet : trois des six niveaux de sous-sols concernés, deux escaliers salle d''échanges - gare.'
+  expected_contribution: texte descriptif
+- id: region_idf_gdl_salle_echanges
+  title: 'Région Île-de-France, fiche « Gare de Lyon : réaménagement de la salle d''échanges » (vote 2022)'
+  url: https://www.iledefrance.fr/tous-les-services/ma-region-pres-de-chez-moi/transport-et-mobilite/171899-gare-de-lyon-reamenagement-de-la-salle-dechanges
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: 1bad01de3c9e31f4cc8389a27087e37090d378c13cf37e24af25cf5e87f797a1
+  access: ok
+  access_state: ok
+  file: data/raw/docs/region_idf_gdl_salle_echanges/page.html
+  layer: pedestrian
+  note: Nouvelles trémies salle d'échanges - rue de Bercy (RATP, SNCF G&C). Fiche jumelle region_idf_gdl_salle_echanges_bercy, même contenu.
+  expected_contribution: texte descriptif
+- id: region_idf_gdl_salle_echanges_bercy
+  title: 'Région Île-de-France, fiche « Gare de Lyon : réaménagement de la salle d''échanges et accès rue de Bercy » (vote 2022)'
+  url: https://www.iledefrance.fr/tous-les-services/ma-region-pres-de-chez-moi/transport-et-mobilite/124628-gare-de-lyon-reamenagement-de-la-salle-dechanges-et-acces-rue-de-bercy
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: b6b8f85080466f5e60d0052e19c5e7ef6f1f0ef36cdf9169aa781910d8aa21d1
+  access: ok
+  access_state: ok
+  file: data/raw/docs/region_idf_gdl_salle_echanges_bercy/page.html
+  layer: pedestrian
+  note: Aucun fait propre (doublon de la fiche précédente).
+  expected_contribution: texte descriptif
+- id: ted_443636_2025_nation_etancheite
+  title: RATP, avis de marché « Travaux d'étanchéité de la voûte pour la gare RER de Nation », JOUE S 128/2025 (TED 443636-2025)
+  url: https://ted.europa.eu/fr/notice/443636-2025/html
+  format: HTML
+  license: réutilisation libre des avis TED (décision 2011/833/UE)
+  republishable: oui (texte de l'avis ; la page contient des coordonnées nominatives à ne pas reprendre)
+  date: '2026-12-13'
+  sha256: 7bce66585fc611677acc72921f7ad9542b6d1a8f453b7e0ec3c343fd01ec3e6a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/ted_443636_2025_nation_etancheite/page.html
+  layer: pedestrian
+  note: Coursives et porte-à-faux métalliques sur les quais ; étanchéité de la voûte, des tympans, des accès quais et des locaux sur quais.
+  expected_contribution: texte descriptif
+- id: malignea_vincennes_lettre1_2018
+  title: RATP, « Travaux en gare de Vincennes », lettre d'information n°1, novembre 2018
+  url: https://malignea.fr/wp-content/uploads/2018/11/SDLA_181120_Vincennes_LettreInfoN1_BD-vf.pdf
+  format: PDF (4 p.)
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: fde40e310bc98f30aa1f62791b78ea7100ed61a0a8ffab6c77c8f768f6afac67
+  access: ok
+  access_state: ok
+  file: data/raw/docs/malignea_vincennes_lettre1_2018/lettre1.pdf
+  layer: pedestrian
+  note: 'Programme de rénovation : salle d''échanges agrandie, nouveaux escaliers vers les quais, accès principal place Pierre Sémard ; perspectives.'
+  expected_contribution: texte descriptif + perspectives
+  useful_pages:
+  - page_pdf: 2
+    nature: aménagements, perspectives quais et salle d'échanges
+  - page_pdf: 3
+    nature: calendrier, bâtiment voyageurs
+- id: malignea_vincennes_lettre2_2019
+  title: RATP, « Travaux en gare de Vincennes », lettre d'information n°2, mai-juillet 2019
+  url: https://malignea.fr/wp-content/uploads/2019/07/SDLA_190502_Vincennes-Lettre-Info-N2_EXE_BD.pdf
+  format: PDF (4 p.)
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: 2ed5c182d56669d81873d1c061dfe449667e1e8b15347a3e3e3097d9397661dd
+  access: ok
+  access_state: ok
+  file: data/raw/docs/malignea_vincennes_lettre2_2019/lettre2.pdf
+  layer: pedestrian
+  note: Ouverture de l'accès place Pierre Sémard (12/06/2019), travaux des accès secondaires rue du Docteur Lebel et avenue de la République.
+  expected_contribution: texte descriptif
+- id: defense92_nanterre_pref_acces_2387
+  title: Defense-92.fr, « La gare de Nanterre Préfecture améliore ses accès », mai 2010
+  url: https://www.defense-92.fr/chantier/la-gare-de-nanterre-prefecture-ameliore-ses-acces-2387
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: 239b565b9f635c76a2f0473d101a00f0085a8076455aa4b5539f84182f52c385
+  access: ok
+  access_state: ok
+  file: data/raw/docs/defense92_nanterre_pref_acces_2387/page.html
+  layer: pedestrian
+  note: 'Programme 2009-2012 : trois accès, ascenseurs, escaliers mécaniques ; quais sur deux niveaux, A14.'
+  expected_contribution: texte descriptif
+- id: defense92_nanterre_pref_acces_3433
+  title: Defense-92.fr, « Un nouvel accès pour la gare de Nanterre-Préfecture », 16 mai 2011
+  url: https://www.defense-92.fr/transports/un-nouvel-acces-pour-la-gare-de-nanterre-prefecture-3433
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7f19bf324cac0d0da2c7df0c56117d169d69e9a4aaa245624aae0740415e20bb
+  access: ok
+  access_state: ok
+  file: data/raw/docs/defense92_nanterre_pref_acces_3433/page.html
+  layer: pedestrian
+  note: 'Accès « Préfecture » sous la Terrasse 13 : puits de 16 m vers les quais direction Paris et Saint-Germain ; accès Terrasses de l''Arche et boulevard
+    de Pesaro.'
+  expected_contribution: texte descriptif (une profondeur de puits)
+- id: batiweb_nanterre_pref_2011
+  title: Batiweb, « La gare de Nanterre-Préfecture en pleine rénovation », mai 2011
+  url: https://www.batiweb.com/actualites/vie-pratique/la-gare-de-nanterre-prefecture-en-pleine-renovation-18177
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: 8a831dcb4fbdaf5a89a677240483dead230ca182078b252204aa08740b484e8c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/batiweb_nanterre_pref_2011/page.html
+  layer: pedestrian
+  note: Équipements 2010-2012 (4 escaliers, 13 escaliers mécaniques, 4 ascenseurs), trois nouveaux accès, salle d'échanges.
+  expected_contribution: texte descriptif
+- id: idfm_concertation_rer_a_vdf_2018
+  title: IDFM, bilan de la concertation « nouvelle sortie et passage souterrain allée des Sablons », Val de Fontenay (juin 2018)
+  url: https://iledefrance-mobilites.fr/medias/portail-idfm-projets/c5d7726f-45c4-44fc-8290-5cfc05b267c2_Concertation_RER-A_Val_de_Fontenay_01-06-18-BD.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: site fermé aux robots (règle connue du projet)
+- id: idfm_lettre_info_vdf
+  title: IDFM, lettre d'information pôle gare Val de Fontenay
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/461930ce-2f29-487c-b0d3-bdbbc62ba33e_IDFM-Lettre-info-VDF-VF.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: site fermé aux robots
+- id: idfm_ce_conclusions_vdf
+  title: Commission d'enquête, conclusions et avis motivé, pôle gare Val de Fontenay (2021)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/23d74177-fa9f-448b-bb66-fb006598a0da_CE-conclusions-avis-motive.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: site fermé aux robots
+- id: cpdp_arcexpress_val_fontenay
+  title: Débat public Arc Express (2010), études d'insertion et de pôle à Val de Fontenay (AE-SE-DIA2-21, note d'insertion SETEC)
+  url: https://cpdp.debatpublic.fr/cpdp-arcexpress/docs/etudes/etudes-poles-echanges-sncf/insertion-stations-maillage/sud/AE-SE-DIA2-21_val-fontenay.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: 'hôte cpdp.debatpublic.fr : délai de connexion dépassé (deux essais)'
+- id: sncfgc_gdl_concertation_2023
+  title: SNCF Gares & Connexions, dossier de concertation « Gare de Lyon côté Seine » (mai 2023)
+  url: https://garesetconnexions.sncf/sites/default/files/2023-05/sncf-gdl-dossierconcertation-230512-sp-web-pages.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: robots.txt répond 403
+- id: ratp_modernisation_vdf
+  title: RATP, page « Modernisation de la gare RER A de Val de Fontenay »
+  url: https://www.ratp.fr/modernisation-du-reseau/modernisation-gare-rer-a-val-de-fontenay
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 403
+- id: ratp_neuilly_plaisance_transforme
+  title: RATP, « La gare de Neuilly-Plaisance se transforme »
+  url: https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/la-gare-de-neuilly-plaisance-se-transforme
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 403
+- id: ratp_bonjour_plan_nation
+  title: RATP (Bonjour RATP), PDF de la gare Nation
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1669200942/bonjour-web/nation.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 401
+- id: apur_place_nation_2008
+  title: 'Apur, « Approche tridimensionnelle d''une grande place - pôle d''échanges : place de la Nation » (piste Antigravity)'
+  url: https://www.apur.org/sites/default/files/documents/place_nation.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: HTTP 404 ; aucune autre adresse trouvée
+- id: transports_urbains_correspondance_nation
+  title: 'Transports Urbains, « J''ai essayé pour vous : la correspondance à Nation » (piste Antigravity)'
+  url: https://transports.urbains.free.fr/blog/la-correspondance-a-nation/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: https refusé, http 404
+- id: malignea_nation_oeuvre_art
+  title: 'MaLigneA, « Nation : une œuvre d''art au service des voyageurs du RER A » (piste Antigravity)'
+  url: https://www.malignea.fr/nation-une-oeuvre-d-art-au-service-des-voyageurs-du-rer-a/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: HTTP 404
+- id: laclepublique_nation_voute_2026
+  title: 'La Clé Publique, « Nation : le RER A rouvre, le chantier continue » (piste Antigravity)'
+  url: https://laclepublique.fr/articles/paris-rer-a-nation-reouverture-chantier-voute/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: HTTP 404 (piste peut-être fausse)
+- id: idfm_comite_travaux_rer_a_oct2026
+  title: IDFM/RATP, comité travaux RER A, octobre 2026 (nouvel accès tête quai 2 à Nation, échafaudages)
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/GtO6Kjkt_uYapO0B_Comit%C3%A9sTravaux_Octobre2026_RATP_RERA-1.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: site fermé aux robots
+- id: bo_ratp_mont_d_est_2005
+  title: Bulletin officiel, déclaration de projet RATP du 24/06/2005, pôle multimodal de Noisy-le-Grand - Mont d'Est
+  url: https://www.bulletin-officiel.developpement-durable.gouv.fr/documents/Bulletinofficiel-0017176/A0130051.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: délai de connexion dépassé
+- id: inventaire_idf_dalle_mont_d_est
+  title: Inventaire général Île-de-France, dossier « Dalle du Mont d'Est » (1975-1977)
+  url: https://inventaire.iledefrance.fr/illustration/pdf/5ec60265-bd9b-4120-ac01-c044dd6ec9a6/ivr1120159300081nuc4a.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: page anti-robots exigeant JavaScript (fichier reçu = page de défi, supprimé)

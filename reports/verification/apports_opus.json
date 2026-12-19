@@ -1,0 +1,3097 @@
+[
+ {
+  "id": "opus_anciens_a_001",
+  "verdict": "agreement",
+  "rationale": "Relu p. 81 (texte) : « la porte de Champerret de 4 galeries métropolitaines en exploitation » — valeur 4 galeries conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_002",
+  "verdict": "agreement",
+  "rationale": "Relu p. 81 (texte) : « le rail du métropolitain ait été abaissé de 20 cm » — valeur 0.2 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_003",
+  "verdict": "disagreement",
+  "rationale": "Ordre vertical déduit, pas écrit : la p. 82 (impr. 239) dit qu'on a abaissé le rail et relevé la chaussée pour obtenir 4 m de hauteur libre, mais ne dit pas que le métro est sous le souterrain routier (le lecteur l'a noté, confiance 0,6). La citation porte sur la hauteur libre, pas sur l'ordre.",
+  "correction": {
+   "status": "remove",
+   "evidence": "reader_deduction"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_004",
+  "verdict": "imprecise",
+  "rationale": "Citation exacte p. 78 (impr. 235), mais le texte ne nomme pas la ligne. M7 est déduit du lieu : seule ligne à la porte de la Villette en 1934.",
+  "correction": {
+   "note": "ligne non écrite ; M7 déduit du lieu"
+  },
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_005",
+  "verdict": "agreement",
+  "rationale": "Relu p. 78 (texte) : « à l'aide de planchers en béton armé écrêtant les voûtes » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_006",
+  "verdict": "agreement",
+  "rationale": "Relu p. 5 (texte) : « le rail se tient à plus de 2 mètres en contre-bas » — valeur 2 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_007",
+  "verdict": "agreement",
+  "rationale": "Relu p. 5 (texte) : « anse de panier de 12m 70 d'ouverture » — valeur 12.7 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_008",
+  "verdict": "agreement",
+  "rationale": "Relu p. 5 (texte) : « de 3m 40 de montée » — valeur 3.4 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_009",
+  "verdict": "imprecise",
+  "rationale": "Valeur juste (« 1m 20 » sur l'image, « lm20 » dans la couche texte), mais le texte dit « cette voûte à 1m20 en contre-haut de l'arc renversé » : il ne nomme pas les naissances.",
+  "correction": {
+   "quantity": "voûte de la station (point non précisé, probablement les naissances) au-dessus de l'arc renversé du radier"
+  },
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_010",
+  "verdict": "agreement",
+  "rationale": "Relu p. 6 (texte) : « force a été de passer par-dessous » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_011",
+  "verdict": "agreement",
+  "rationale": "Relu p. 6 (texte) : « la montée de la voûte fut portée de 2m07 à 2m 60 » — valeur 2.6 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_012",
+  "verdict": "agreement",
+  "rationale": "Relu p. 6 (texte) : « la ligne passe sous le collecteur d'Asnières » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_013",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 16 p. 7 : « (23,39) » au niveau des naissances, dans la maçonnerie maigre ; lisible, mais petit. Une cote isolée, inutilisable seule (aucune autre cote de la même figure, hormis 26,51 en haut).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_014",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « prolongement Trocadéro-Opéra passe sous la ligne n° 3 » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_015",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « et, quelques mètres plus loin, sur le Chemin de fer Nord-Sud » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_016",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « liaisonner la maçonnerie des voûtes de ces souterrains avec celle du radier » — valeur 2 souterrains conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_017",
+  "verdict": "agreement",
+  "rationale": "Relu sur la fig. 18 à 19 p. 8 (impr. 270), zoom 300 dpi : « Sol du Boul.d Haussmann (31,97) ». Repère non nommé, non converti.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_018",
+  "verdict": "agreement",
+  "rationale": "Relu sur la fig. 18 à 19 p. 8 (impr. 270), zoom 300 dpi : « Rail (25,33) » fig. 18, même cote fig. 19.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_019",
+  "verdict": "agreement",
+  "rationale": "Relu sur la fig. 18 à 19 p. 8 (impr. 270), zoom 300 dpi : « Rail (20,109) » sur la fig. 18 (le « 1 » est mal imprimé) et, net, sur la fig. 19 : trois décimales confirmées.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_020",
+  "verdict": "agreement",
+  "rationale": "Relu : « R.(15,60) » fig. 18 et « Rail (15m60) » fig. 20, p. 8.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_021",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 19 : « Cote probable de l'eau (21,35) ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_022",
+  "verdict": "agreement",
+  "rationale": "Différence de deux cotes de la fig. 18 : 31,97 − 25,33 = 6,64 m. Pas de conversion de repère. Sol coté en un seul point.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_023",
+  "verdict": "agreement",
+  "rationale": "Fig. 18 : 31,97 − 20,109 = 11,86 m.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_024",
+  "verdict": "agreement",
+  "rationale": "Fig. 18 : 31,97 − 15,60 = 16,37 m.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_025",
+  "verdict": "agreement",
+  "rationale": "Fig. 18 : 25,33 − 20,109 = 5,22 m.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_026",
+  "verdict": "agreement",
+  "rationale": "Fig. 18 : 20,109 − 15,60 = 4,51 m.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_027",
+  "verdict": "agreement",
+  "rationale": "Relu p. 8 (texte) : « point le plus bas se tient à 0m 80 en contre-haut » — valeur 0.8 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_028",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 21 : « Niveau du rail (18,69) ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_029",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 21 : « Naissances (20.92) ». Le désaccord interne (cote 2,43 contre 20,92 − 18,69 = 2,23) est bien visible sur la figure. Le fait le signale correctement.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_030",
+  "verdict": "agreement",
+  "rationale": "Relu p. 8 (texte) : « Trocadéro-Opéra passe sous la ligne n° 7, au carrefour du » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_031",
+  "verdict": "agreement",
+  "rationale": "Relu p. 8 (texte) : « 0m25 pour le rail le plus bas » — valeur 0.25 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_a_032",
+  "verdict": "agreement",
+  "rationale": "Plan Wuhrer relu (réduit à 1400 px) : la station Nord-Sud est un carré rouge au nord-est de la place, sur le tracé de Rivoli, à l'ouest de la station de la ligne 1. Observation sans valeur ; preuve « observation_image » juste.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "anciens_a"
+ },
+ {
+  "id": "opus_anciens_b_001",
+  "verdict": "agreement",
+  "rationale": "Relu p. 212 (texte) : « en traversant le boulevard de Sébastopol, où elle enjambe la ligne » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_002",
+  "verdict": "agreement",
+  "rationale": "Relu p. 213 (texte) : « le radier de la fosse de visite est situé à + 20.50 » — valeur 20.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_003",
+  "verdict": "agreement",
+  "rationale": "Relu p. 213 (texte) : « sous la ligne N° 1 abaisse le radier à la cote » — valeur 19.3 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_004",
+  "verdict": "agreement",
+  "rationale": "Relu p. 213 (texte) : « le passage sous la ligne N° 1 abaisse le radier » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_005",
+  "verdict": "agreement",
+  "rationale": "Relu p. 212 (texte) : « elle passe sous les quatre autres lignes souterraines » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_006",
+  "verdict": "agreement",
+  "rationale": "Relu p. 213 (texte) : « l’ouvrage passant sous toutes les lignes existantes est à la cote » — valeur 15.2 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_007",
+  "verdict": "imprecise",
+  "rationale": "La cote +22.00 env. est celle de la nappe, qui « se maintient au niveau de la voûte » (p. 226). Ce n'est pas une cote de voûte, et elle est approchée.",
+  "correction": {
+   "measured_object": "nappe des alluvions, dite au niveau de la voûte",
+   "sigma_min_m": 0.5
+  },
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_008",
+  "verdict": "agreement",
+  "rationale": "Relu p. 213 (texte) : « L’altitude maximum est atteinte au pignon du prolongement dans les Lilas » — valeur 103.2 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_009",
+  "verdict": "agreement",
+  "rationale": "Relu p. 213 (texte) : « La dénivellation verticale, qui atteint 88 mètres » — valeur 88 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_010",
+  "verdict": "agreement",
+  "rationale": "Relu p. 212 (texte) : « à une profondeur moyenne de 20 à 25 mètres sous la chaussée » — valeur 22.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_011",
+  "verdict": "agreement",
+  "rationale": "Relu p. 212 (texte) : « la pente maximum de 40 m/m par mètre » — valeur 40 mm/m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "slope",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_012",
+  "verdict": "agreement",
+  "rationale": "P. 30 : « deux escaliers mécaniques compacts de 8,67 m de dénivelée », un par quai, en service le 15 février 1989. C'est la dénivelée de l'escalier (rue → quai pour une station aérienne, objet non dit plus précisément).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_013",
+  "verdict": "agreement",
+  "rationale": "Relu p. 30 (texte) : « d'un escalier fixe supplémen- taire de 18 marches » — valeur 18 marches conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_015",
+  "verdict": "agreement",
+  "rationale": "Relu p. 10 (texte) : « installation d'un second trottoir roulant de 168 mètres de lon- gueur » — valeur 168 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_023",
+  "verdict": "agreement",
+  "rationale": "Relu p. 44 (texte) : « une vaste salle des pas perdus établie sous la salle des bagages » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_024",
+  "verdict": "agreement",
+  "rationale": "Relu p. 48 (texte) : « a une surface totale d'environ 2.250 mètres carrés » — valeur 2250 m2 conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_027",
+  "verdict": "agreement",
+  "rationale": "Relu p. 69 (scan bitonal, zoom 600 dpi) : « Vestibule (45.73) », confirmé par « (45.73) Quai de tête » p. 68.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_028",
+  "verdict": "agreement",
+  "rationale": "Relu p. 69 : « (42.13) Salle des Pas-Perdus ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_029",
+  "verdict": "agreement",
+  "rationale": "Même figure p. 69 : 45,73 − 42,13 = 3,60 m.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_030",
+  "verdict": "agreement",
+  "rationale": "Relu p. 69 : « Etage Buffet (53.92) ». La même figure porte aussi (52.18) et (44.47), non relevés.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_031",
+  "verdict": "agreement",
+  "rationale": "P. 69 : « sur 2 arcs ... au-dessus de la voûte du métropolitain, sans aucun contact » ; la vue perspective porte « Ligne 7 » et « METRO ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_032",
+  "verdict": "agreement",
+  "rationale": "Relu p. 68 : « Salle des bagages (38.65) ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_033",
+  "verdict": "agreement",
+  "rationale": "Relu p. 68 : « Cour ... inférieure (38.40) ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_034",
+  "verdict": "agreement",
+  "rationale": "Même figure p. 68 : 45,73 − 38,40 = 7,33 m.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_035",
+  "verdict": "agreement",
+  "rationale": "Relu p. 68 : « 5m74 » sur la coupe du couloir suspendu.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_036",
+  "verdict": "agreement",
+  "rationale": "Relu p. 64 : « (45.80) Trottoir. »",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_037",
+  "verdict": "agreement",
+  "rationale": "Relu p. 64 : « Salle des bagages (38.25) ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "elevation",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_038",
+  "verdict": "agreement",
+  "rationale": "Même figure p. 64 : 45,80 − 38,25 = 7,55 m.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_039",
+  "verdict": "agreement",
+  "rationale": "Relu p. 44 (texte) : « une cour à sens unique de 24 mètres de largeur » — valeur 24 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_040",
+  "verdict": "agreement",
+  "rationale": "Relu p. 44 (texte) : « Sous le quai de tête, une cour à sens unique » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_anciens_b_041",
+  "verdict": "agreement",
+  "rationale": "Relu p. 48 : coupe du quai X, GALERIE HAUTE au-dessus de GALERIE BASSE, puis ÉGOUT. Ordre dessiné et légendé.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "image",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_001",
+  "verdict": "agreement",
+  "rationale": "Relu p. 93 (texte) : « deux mètres entre la voûte des tunnels et la surface » — valeur 2 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_002",
+  "verdict": "agreement",
+  "rationale": "Relu p. 17 (texte) : « l’arrière-gare actuelle, qui est peu profonde (8 m) » — valeur 8 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_003",
+  "verdict": "agreement",
+  "rationale": "Relu p. 181 (texte) : « l’arrière gare existante (5 m de profondeur) » — valeur 5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_007",
+  "verdict": "agreement",
+  "rationale": "Relu p. 54 (texte) : « passer sous le tunnel existant menant à l’AMT » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_008",
+  "verdict": "agreement",
+  "rationale": "Relu dans la légende de la fig. 81 p. 93 : « Portion de raccordement réalisée par approfondissement du radier existant en arrière gare (230 m) ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "image",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_009",
+  "verdict": "agreement",
+  "rationale": "Relu p. 72 (image de 990 px, flou) : « 0+414.178 Fin CDV ». Lecture probable ; utilité faible.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "image",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_010",
+  "verdict": "agreement",
+  "rationale": "Relu p. 72 : « 0+528.528 Tunnel AMT ». Lecture probable, chiffres flous.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "image",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_011",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « La profondeur de cet ouvrage est de 26m par rapport au niveau » — valeur 26 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_012",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 65 p. 76 : « Quais RER E 64,4m ». « NGF » n'est pas écrit sur la fig. 65 ; la fig. 64 de la même page écrit « 23.60 ngf » pour le quai M1, que la fig. 65 met à 23,60 m. Le fait dit bien « repère non écrit » : accord.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "image",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_013",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 65 : « RER A quai 1 (dir. Banlieue) Environ 57,9m ». Repère non écrit (voir 012).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "image",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_014",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 65 : « Dh=6,5m » entre le quai 1 du RER A et les quais du RER E (64,4 − 57,9).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_015",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 65 : « Dh=5,7m » entre le quai 1 du RER A et le BV Ouest / extérieur (63,6 − 57,9).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_016",
+  "verdict": "agreement",
+  "rationale": "Relu p. 76 (texte) : « entre les quais du RER A et ceux du RER E aériens » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_018",
+  "verdict": "agreement",
+  "rationale": "Relu p. 49 (texte) : « La station Val de Fontenay se situe à 31,1 m en profondeur » — valeur 31.1 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_019",
+  "verdict": "agreement",
+  "rationale": "Fig. 64 : « 23.60 ngf » sur les deux quais de la ligne 1 projetée ; la fig. 65 dit « Métro 1 23,60 m ». NGF écrit (fig. 64).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "image",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_020",
+  "verdict": "agreement",
+  "rationale": "Relu p. 75 (texte) : « quais de la Ligne 15 Est sont situés environ 13 mètres au-dessus » — valeur 13 m conforme ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_021",
+  "verdict": "agreement",
+  "rationale": "Relu p. 63 (texte) : « les quais de la station se situeraient à une profondeur » — valeur 26 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_022",
+  "verdict": "agreement",
+  "rationale": "Relu p. 65 (texte) : « les quais se situeraient à une profondeur d’environ 28 m » — valeur 28 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_projets_correspondances_001",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « la Gare du Nord se compose de 5 niveaux » — valeur 5 niveaux conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_002",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « Niveau -1 : niveau de transition permettant de rejoindre d’une part » — valeur -1  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_003",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « Niveau -2 (CAB) : salle d’échanges du pôle régional RER » — valeur -2  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_005",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « Niveau -3 (CAB) : quais RER B / D, et quais ligne 5 » — valeur -3  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_006",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « Niveau -3 (CAB) : quais RER B / D, et quais ligne 5 » — valeur -3  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_008",
+  "verdict": "agreement",
+  "rationale": "Relu p. 88 (texte) : « composée de 4 niveaux (quais RER E au niveau -4) » — valeur -4  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_012",
+  "verdict": "agreement",
+  "rationale": "Fig. 77 p. 89 : flèche « Vers Gare du Nord Niveau -1 HORS CAB » au bout du niveau -1.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "link",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_013",
+  "verdict": "agreement",
+  "rationale": "Fig. 77 : deux flèches « Vers Gare du Nord Niveau -2 Salle RER CAB », une à chaque extrémité.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "link",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_014",
+  "verdict": "agreement",
+  "rationale": "P. 128 : « rejointe soit au niveau 48,00 (niveau -1 hors contrôle d'accès) ». Repère non écrit, mais la valeur concorde avec rer_de_036 (N-2 de Magenta, +43.83 NGF).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_015",
+  "verdict": "agreement",
+  "rationale": "P. 128 : « soit au niveau 43,50 (niveau -2 sous contrôle) ». Repère non écrit. Écart avec rer_de_036 (« +43.83 NGF », niveau N-2) : 0,33 m.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_016",
+  "verdict": "imprecise",
+  "rationale": "Lecture juste de la légende de la fig. 15 p. 25 (« 39.00 / 43.50: RER »), mais l'ouvrage n'est pas précisé. Le rattachement aux quais RER B/D de Gare du Nord est une hypothèse du lecteur (confiance 0,4).",
+  "correction": {
+   "station_id": null,
+   "line": null,
+   "measured_object": "ouvrage « RER » non précisé (légende AREP-APUR 2008)"
+  },
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_017",
+  "verdict": "imprecise",
+  "rationale": "Même légende que 016 : le rattachement à la salle RER de Gare du Nord est une hypothèse. 43.50 est aussi donné pour Eole (« 48.00 et/ou 43.50: Eole »).",
+  "correction": {
+   "station_id": null,
+   "line": null,
+   "measured_object": "ouvrage « RER » non précisé (légende AREP-APUR 2008)"
+  },
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_018",
+  "verdict": "agreement",
+  "rationale": "Relu p. 25 (texte) : « entre le souterrain Château-Landon (niveau 41,50) vers le Balcon Vert » — valeur 41.5 m (repère non écrit) conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_019",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 16 p. 25 : « SOUTERRAIN CHATEAU-LANDON niv. 41.30 ». Le texte de la même page dit 41,50 (fait 018) : garder les deux.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_020",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 16 : « Quais au niv. +45.60 ». Légende fig. 15 : « 45.60: Balcon vert, quai1 Gare de l'Est ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_021",
+  "verdict": "agreement",
+  "rationale": "Relu p. 25 (texte) : « entre le Balcon Vert et la rue de Dunkerque (niveau 54,00) » — valeur 54.0 m (repère non écrit) conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_022",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 13 p. 23 : « 45.70 » au niveau de la plateforme des voies, près du quai n°1 ; objet exact non dit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_023",
+  "verdict": "agreement",
+  "rationale": "Fig. 13 p. 23 : le tunnel « Métro L.4 » est dessiné sous le niveau technique du bâtiment. Ordre lu sur la coupe, pas écrit : preuve observation_image (dans = image), accord.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_024",
+  "verdict": "agreement",
+  "rationale": "Relu p. 22 (texte) : « escaliers de la rue d’Alsace de 52 marches » — valeur 52 marches conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_025",
+  "verdict": "agreement",
+  "rationale": "Relu p. 90 (texte) : « Niveau -1 : pôle métro permettant de rejoindre les quais » — valeur -1  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_026",
+  "verdict": "agreement",
+  "rationale": "Relu p. 90 (texte) : « Niveau -2 : quais des métros 5 et 7 » — valeur -2  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_027",
+  "verdict": "agreement",
+  "rationale": "Relu p. 90 (texte) : « Niveau -2 : quais des métros 5 et 7 » — valeur -2  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_028",
+  "verdict": "agreement",
+  "rationale": "Relu p. 90 (texte) : « Niveau -3 : quais du métro 4. » — valeur -3  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_030",
+  "verdict": "agreement",
+  "rationale": "Fig. 80 p. 92 : « Tunnel sur deux niveaux ». La vignette reprend la coupe du quai X de 1931 (galerie haute et galerie basse).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_031",
+  "verdict": "agreement",
+  "rationale": "Relu p. 126 (texte) : « Ces émergences sont situées à seulement 230 mètres du quai transversal » — valeur 230 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_032",
+  "verdict": "agreement",
+  "rationale": "Relu p. 37 (texte) : « Dénivelé voirie/quai : environ 7m » — valeur 7 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_034",
+  "verdict": "agreement",
+  "rationale": "Relu p. 37 (texte) : « Celle-ci est implantée sous une importante gare routière » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_037",
+  "verdict": "agreement",
+  "rationale": "Relu sur la figure : « 35 m de dénivelé » fig. 14 p. 38. Correspondance avec la L15 en projet (AVP 2015-2016).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_038",
+  "verdict": "agreement",
+  "rationale": "Relu sur la figure : « 200 m de couloir + cheminement dans la station GPE » fig. 14. Correspondance avec la L15 en projet (AVP 2015-2016).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_041",
+  "verdict": "agreement",
+  "rationale": "Relu p. 46 (texte) : « positionnée sous les voies, au niveau de la voirie » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_042",
+  "verdict": "agreement",
+  "rationale": "Relu p. 46 (texte) : « soit 80m de longueur par 5,40m de largeur » — valeur 80 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_043",
+  "verdict": "agreement",
+  "rationale": "Relu p. 46 (texte) : « soit 80m de longueur par 5,40m de largeur » — valeur 5.4 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_044",
+  "verdict": "agreement",
+  "rationale": "Relu p. 46 (texte) : « soit 78m de longueur par 3,40m de largeur » — valeur 78 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_045",
+  "verdict": "agreement",
+  "rationale": "Relu p. 46 (texte) : « soit 78m de longueur par 3,40m de largeur » — valeur 3.4 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_046",
+  "verdict": "agreement",
+  "rationale": "Relu p. 46 (texte) : « Dénivelé voirie/quai de l’ordre de 8,50m (Sortie 1) » — valeur 8.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_047",
+  "verdict": "agreement",
+  "rationale": "Relu p. 46 (texte) : « Dénivelé voirie/quai de l’ordre de 7m (Sortie 2) » — valeur 7 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_049",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 26 p. 48 (zoom 450 dpi) : « ~79.21 niv. sdb exist. ». Repère non écrit : non converti.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_050",
+  "verdict": "agreement",
+  "rationale": "Relu p. 47 (texte) : « Les voyageurs parcourront 40 m de dénivelé pour atteindre la gare GPE » — valeur 40 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_051",
+  "verdict": "agreement",
+  "rationale": "Relu p. 48 (texte) : « sera située 6m au-dessus des quais » — valeur 6 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_052",
+  "verdict": "agreement",
+  "rationale": "Relu p. 49 (texte) : « sa largeur minimale sera de 3,90m » — valeur 3.9 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_053",
+  "verdict": "agreement",
+  "rationale": "Relu p. 55 (texte) : « quais de la station vis-à-vis de la surface sera de 6 m » — valeur 6 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_055",
+  "verdict": "agreement",
+  "rationale": "Relu p. 55 (texte) : « l’un latéral de 4,75 m pour les arrivées » — valeur 4.75 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_056",
+  "verdict": "agreement",
+  "rationale": "Relu p. 55 (texte) : « l’autre central de 7,5 m de largeur pour les départs » — valeur 7.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_057",
+  "verdict": "agreement",
+  "rationale": "Relu sur la figure : « 30 m de dénivelé » fig. 35 p. 55. Correspondance avec la L15 en projet (AVP 2015-2016).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_058",
+  "verdict": "agreement",
+  "rationale": "Relu p. 56 (texte) : « L’ouvrage de correspondance, situé sous les voies M4 » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_060",
+  "verdict": "agreement",
+  "rationale": "Relu p. 58 (texte) : « soit 220m de longueur par 3m de largeur » — valeur 220 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_061",
+  "verdict": "agreement",
+  "rationale": "Relu p. 58 (texte) : « soit 220m de longueur par 3m de largeur » — valeur 3 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_062",
+  "verdict": "agreement",
+  "rationale": "Relu p. 58 (texte) : « Dénivelé voirie/quai : environ 7m (sorties 2, 3 et 4) » — valeur 7 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_063",
+  "verdict": "agreement",
+  "rationale": "Relu p. 58 (texte) : « Dénivelé voirie/quai : environ 1.50m (salle des billets) » — valeur 1.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_065",
+  "verdict": "agreement",
+  "rationale": "Relu p. 60 (texte) : « se situera sous les voies du RER, au même niveau » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_066",
+  "verdict": "agreement",
+  "rationale": "Relu sur la figure : « 32 m de dénivelé » fig. 39 p. 60. Correspondance avec la L15 en projet (AVP 2015-2016).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_067",
+  "verdict": "agreement",
+  "rationale": "Relu p. 69 (texte) : « 1 Salle des billets (niveau -1) » — valeur -1  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_068",
+  "verdict": "agreement",
+  "rationale": "Relu p. 69 (texte) : « 2 quais latéraux de 78m de longueur par 4m de largeur » — valeur 78 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_069",
+  "verdict": "agreement",
+  "rationale": "Relu p. 69 (texte) : « 2 quais latéraux de 78m de longueur par 4m de largeur » — valeur 4 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_070",
+  "verdict": "agreement",
+  "rationale": "Relu p. 69 (texte) : « Dénivelé voirie/quai de l’ordre de 8m » — valeur 8 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_073",
+  "verdict": "agreement",
+  "rationale": "Relu sur la figure : « 20 m de dénivelé » fig. 57 p. 70. Correspondance avec la L15 en projet (AVP 2015-2016).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_074",
+  "verdict": "agreement",
+  "rationale": "Relu p. 71 (texte) : « constitué d’un couloir cheminant sous les voies du métro » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_075",
+  "verdict": "agreement",
+  "rationale": "Relu p. 75 (texte) : « 1 Salle des billets (niveau -1) » — valeur -1  conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_076",
+  "verdict": "agreement",
+  "rationale": "Relu p. 75 (texte) : « soit 105m de longueur par 5m de largeur » — valeur 105 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_077",
+  "verdict": "agreement",
+  "rationale": "Relu p. 75 (texte) : « soit 105m de longueur par 5m de largeur » — valeur 5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_078",
+  "verdict": "imprecise",
+  "rationale": "2,40 m écrit p. 75 : la valeur est juste. Mais la note est fausse : sur la fig. 71 p. 80, quai 38,40 − rue Albert Einstein 34,24 = 4,16 m, ce qui n'est pas cohérent avec 2,40 m. La voirie de référence n'est pas la rue Einstein.",
+  "correction": {
+   "note": "voirie de référence non précisée ; la rue Albert Einstein est à 4,16 m sous le quai (fig. 71)"
+  },
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_079",
+  "verdict": "agreement",
+  "rationale": "Relu p. 76 (texte) : « salle d’accueil existante de la RATP qui se situe sous les voies » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_080",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 71 p. 80 (zoom 500 dpi) : « Quai +5.49 / NGF +38.40 ». NGF écrit, quai existant (quai 2 Balard).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_081",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 71 : « Salle de billet 0.00 / NGF +32.91 ». 38,40 − 32,91 = 5,49 : cohérent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_082",
+  "verdict": "agreement",
+  "rationale": "Relu fig. 71 : « R. Albert Einstein +1.33 / NGF +34.24 ». 34,24 − 32,91 = 1,33 : cohérent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_083",
+  "verdict": "imprecise",
+  "rationale": "La fig. 71 porte « Rail (37,48)env. » sous la voie 1 : lecture juste. Mais « NGF » n'est pas écrit à côté de cette cote, seulement à côté de celles du quai, de la salle et de la rue. L'unité « m NGF » est donc une déduction. Le lecteur a aussi omis la voie A : « Rail (37,53)env. ».",
+  "correction": {
+   "unit": "m (repère non écrit à côté de la cote ; même figure que des cotes NGF)",
+   "note": "voie A : Rail (37,53) env., non relevé"
+  },
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_084",
+  "verdict": "imprecise",
+  "rationale": "« Rail (37,50)env. » sous la voie 2 : lecture juste. « NGF » n'est pas écrit à côté de la cote.",
+  "correction": {
+   "unit": "m (repère non écrit à côté de la cote ; même figure que des cotes NGF)"
+  },
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_086",
+  "verdict": "agreement",
+  "rationale": "Relu sur la figure : « 24 m de dénivelé » fig. 66 p. 76. Correspondance avec la L15 en projet (AVP 2015-2016).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_087",
+  "verdict": "agreement",
+  "rationale": "Relu p. 78 (texte) : « Un couloir d’accès construit sous les voies de la ligne 8 » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_088",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « soit 225m de longueur par 4m de largeur » — valeur 225 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_089",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « soit 225m de longueur par 4m de largeur » — valeur 4 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_090",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « Dénivelé voirie/quai de l’ordre de 6.50m » — valeur 6.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_092",
+  "verdict": "agreement",
+  "rationale": "Relu p. 86 (texte) : « un couloir traversant existant en RDC sous les voies du RER A » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_093",
+  "verdict": "agreement",
+  "rationale": "Relu sur la figure : « 60 m de dénivelé » fig. 78 p. 86. Correspondance avec la L15 en projet (AVP 2015-2016).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_095",
+  "verdict": "agreement",
+  "rationale": "Relu p. 92 (texte) : « Dénivelé voirie/quai de l’ordre de 6 m » — valeur 6 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_096",
+  "verdict": "agreement",
+  "rationale": "Relu p. 93 (texte) : « seront créées sous les voies du RER » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_097",
+  "verdict": "agreement",
+  "rationale": "Relu sur la figure : « 8 m de dénivelé » fig. 88 p. 93. Correspondance avec la L15 en projet (AVP 2015-2016).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_098",
+  "verdict": "agreement",
+  "rationale": "Relu p. 9 (texte) : « Noisy-Champs 22 » — valeur 22 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_099",
+  "verdict": "agreement",
+  "rationale": "Relu p. 9 (texte) : « Saint-Maur Créteil 53 » — valeur 53 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_100",
+  "verdict": "agreement",
+  "rationale": "Relu p. 9 (texte) : « Créteil l’Echat 22 » — valeur 22 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_101",
+  "verdict": "agreement",
+  "rationale": "Relu p. 9 (texte) : « Vert de Maisons 38 » — valeur 38 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_102",
+  "verdict": "agreement",
+  "rationale": "Relu p. 9 (texte) : « Les Ardoines 30 » — valeur 30 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_103",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « Pont de Sèvres 29 » — valeur 29 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_104",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « Issy RER 22 » — valeur 22 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_105",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « Fort d’Issy - Vanves – Clamart 27 » — valeur 27 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_106",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « Châtillon – Montrouge 32 » — valeur 32 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_107",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « Bagneux 39 » — valeur 39 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_108",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « Arcueil Cachan 26 » — valeur 26 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_109",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « Villejuif IGR 50 » — valeur 50 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_110",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « Villejuif Louis Aragon 30 » — valeur 30 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_111",
+  "verdict": "agreement",
+  "rationale": "Relu p. 11 (texte) : « VLA zrail égal 69,10 NGF » — valeur 69.1 m NGF conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "altitude",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_112",
+  "verdict": "agreement",
+  "rationale": "Relu p. 13 (texte) : « le tunnel franchit les voies SNCF avec une couverture de 28m » — valeur 28 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_113",
+  "verdict": "agreement",
+  "rationale": "Relu p. 13 (texte) : « sous la ligne 8 du métro (ligne en aérien) » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_114",
+  "verdict": "agreement",
+  "rationale": "Relu p. 26 (texte) : « le tunnel passe en-dessous de la nouvelle gare de la ligne 4 » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_115",
+  "verdict": "agreement",
+  "rationale": "Relu p. 27 (texte) : « une zone pavillonnaire dense et les voies du RER B » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_116",
+  "verdict": "agreement",
+  "rationale": "Relu p. 25 (texte) : « le tunnel passe entre les culées du viaduc du RER C » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_118",
+  "verdict": "agreement",
+  "rationale": "Relu p. 148 (texte) : « Largeur utile : 10,1 m » — valeur 10.1 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_119",
+  "verdict": "agreement",
+  "rationale": "Relu p. 148 (texte) : « longueur : 18,86 m » — valeur 18.86 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_120",
+  "verdict": "agreement",
+  "rationale": "Relu p. 148 (texte) : « hauteur (hors équipements techniques) : 3,25 m mini » — valeur 3.25 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_122",
+  "verdict": "agreement",
+  "rationale": "Relu p. 159 (texte) : « Un passage souterrain de 3,50m de large traversant le plateau » — valeur 3.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_123",
+  "verdict": "agreement",
+  "rationale": "Relu p. 159 (texte) : « Un hall d’échange est réalisé par la SGP dans la boîte-gare » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_125",
+  "verdict": "agreement",
+  "rationale": "Relu p. 166 (texte) : « d’une longueur de 120m » — valeur 120 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_126",
+  "verdict": "agreement",
+  "rationale": "Relu p. 166 (texte) : « environ 40 m jusqu’aux quais » — valeur 40 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_127",
+  "verdict": "agreement",
+  "rationale": "Relu p. 4 (texte) : « La excavación realizada tiene 39 m de anchura, 19 m de altura » — valeur 39 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_128",
+  "verdict": "agreement",
+  "rationale": "Relu p. 4 (texte) : « La excavación realizada tiene 39 m de anchura, 19 m de altura » — valeur 19 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_129",
+  "verdict": "agreement",
+  "rationale": "Relu p. 4 (texte) : « 19 m de altura y 230 m de lon- gitud » — valeur 230 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_130",
+  "verdict": "agreement",
+  "rationale": "Relu p. 4 (texte) : « alcanzando una profundidad de 36 m bajo la calzada » — valeur 36 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_131",
+  "verdict": "agreement",
+  "rationale": "Relu p. 4 (texte) : « bajo la línea de Metro Pont de LevalIois-Bécon-Porte des Lilas » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_133",
+  "verdict": "agreement",
+  "rationale": "Relu p. 3 (texte) : « la longitud de las estaciones, de 75 m a 225 m » — valeur 225 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_134",
+  "verdict": "agreement",
+  "rationale": "Relu p. 3 (texte) : « los andenes de las estaciones, de 4 m a 7 m » — valeur 7 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_135",
+  "verdict": "agreement",
+  "rationale": "Relu p. 3 (texte) : « galerías ha pasado de 7,10 m a 8,70 m » — valeur 8.7 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_136",
+  "verdict": "agreement",
+  "rationale": "Relu p. 1 (texte) : « Estación NATION: longitud 225 m. » — valeur 225 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_137",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « la via férrea se encuentra a 20 m bajo la superficie » — valeur 20 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_138",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « Para construir la estación, de 228 x 28 m » — valeur 228 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_139",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_140",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_141",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_142",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_143",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_144",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_145",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_146",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_147",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_148",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_149",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_150",
+  "verdict": "agreement",
+  "rationale": "Relu sur l'encart chiffré de la fiche (pp. 6-8, rendu 70 dpi) : le nombre et la station correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "image",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_151",
+  "verdict": "agreement",
+  "rationale": "Relu p. 6 (texte) : « un vide central sur 3 niveaux avec un principe de mezzanine » — valeur 3 niveaux conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_153",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « Construits sur 7 niveaux » — valeur 7 niveaux conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_projets_correspondances_156",
+  "verdict": "agreement",
+  "rationale": "Relu p. 8 (texte) : « La station se développe sur cinq niveaux » — valeur 5 niveaux conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_006",
+  "verdict": "agreement",
+  "rationale": "Relu dans le cartouche « SORTIES » (p. 1, recadrage 200 dpi) : le numéro et le libellé correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_007",
+  "verdict": "agreement",
+  "rationale": "Relu dans le cartouche « SORTIES » (p. 1, recadrage 200 dpi) : le numéro et le libellé correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_008",
+  "verdict": "agreement",
+  "rationale": "Relu dans le cartouche « SORTIES » (p. 1, recadrage 200 dpi) : le numéro et le libellé correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_009",
+  "verdict": "agreement",
+  "rationale": "Relu dans le cartouche « SORTIES » (p. 1, recadrage 200 dpi) : le numéro et le libellé correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_010",
+  "verdict": "agreement",
+  "rationale": "Relu dans le cartouche « SORTIES » (p. 1, recadrage 200 dpi) : le numéro et le libellé correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_011",
+  "verdict": "agreement",
+  "rationale": "Relu dans le cartouche « SORTIES » (p. 1, recadrage 200 dpi) : le numéro et le libellé correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_012",
+  "verdict": "agreement",
+  "rationale": "Relu dans le cartouche « SORTIES » (p. 1, recadrage 200 dpi) : le numéro et le libellé correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_013",
+  "verdict": "agreement",
+  "rationale": "Relu dans le cartouche « SORTIES » (p. 1, recadrage 200 dpi) : le numéro et le libellé correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_014",
+  "verdict": "agreement",
+  "rationale": "Relu dans le cartouche « SORTIES » (p. 1, recadrage 200 dpi) : le numéro et le libellé correspondent.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_015",
+  "verdict": "agreement",
+  "rationale": "Relu : « Gare routière niv +1 ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_016",
+  "verdict": "agreement",
+  "rationale": "Relu p. 6 (texte) : « une portée libre de 52 mètres pour 280 mètres de long » — valeur 52 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_017",
+  "verdict": "agreement",
+  "rationale": "Relu p. 6 (texte) : « une portée libre de 52 mètres pour 280 mètres de long » — valeur 280 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_021",
+  "verdict": "agreement",
+  "rationale": "Relu p. 9 (texte) : « Plancher de 7000 m2 au-dessus des voies » — valeur 7000 m2 conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_024",
+  "verdict": "agreement",
+  "rationale": "Schéma relu : p. 60 : 2 voies, 2 quais latéraux (schéma non à l'échelle).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_025",
+  "verdict": "agreement",
+  "rationale": "Schéma relu : p. 59 : Voie 1, Voie A, Voie B, Voie 2 ; quais entre 1 et A, et entre B et 2.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_026",
+  "verdict": "agreement",
+  "rationale": "Schéma relu : p. 59 : « Trottoir de manoeuvre » côté Saint-Germain/Cergy, entre la voie 1 et la voie A.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_027",
+  "verdict": "agreement",
+  "rationale": "Schéma relu : p. 61 : 2 voies, 2 quais latéraux.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout",
+  "inside": "image",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_033",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « lien ville-ville sous  les voies RER E et l’A86 » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_036",
+  "verdict": "disagreement",
+  "rationale": "Le Raincy, p. 28 : infiltrations dans le hall et étanchéité « des voies et quais (ponts-rails) ». « Hall sous les voies » n'est écrit nulle part : c'est une déduction présentée comme un ordre vertical écrit.",
+  "correction": {
+   "status": "remove"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_038",
+  "verdict": "agreement",
+  "rationale": "Relu p. 10 (texte) : « Permet le passage du RER C sous les 13 voies » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_039",
+  "verdict": "agreement",
+  "rationale": "Relu p. 10 (texte) : « 80 mètres de longueur » — valeur 80 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_046",
+  "verdict": "agreement",
+  "rationale": "Relu p. 10 (texte) : « Création d’une dalle de pontage au-dessus du tunnel du RER C » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_047",
+  "verdict": "agreement",
+  "rationale": "Relu p. 12 (texte) : « le pont-rail qui permet au RER C de franchir l’avenue » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_049",
+  "verdict": "agreement",
+  "rationale": "Relu p. 62 (texte) : « Ripage de l’ouvrage d’art sous les voies du RER C » ; ordre écrit tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_054",
+  "verdict": "agreement",
+  "rationale": "Relu p. 15 (texte) : « Réfection des enduits sur l’interstation de 390 ml » — valeur 390 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_055",
+  "verdict": "agreement",
+  "rationale": "Relu p. 16 (texte) : « de chaque côté de la station (sur environ 15ml) » — valeur 15 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_057",
+  "verdict": "agreement",
+  "rationale": "Relu p. 18 (texte) : « aux niveaux -1 (SA200) et -2 (couloirs principalement) » — valeur -1 niveau conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_058",
+  "verdict": "agreement",
+  "rationale": "Relu p. 18 (texte) : « aux niveaux -1 (SA200) et -2 (couloirs principalement) » — valeur -2 niveau conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_095",
+  "verdict": "agreement",
+  "rationale": "Relu p. 14 (texte) : « Escaliers Station peu profonde » — valeur 6 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_114",
+  "verdict": "agreement",
+  "rationale": "Relu p. 20 (texte) : « Escaliers Station de moyenne profondeur » — valeur 6 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_115",
+  "verdict": "agreement",
+  "rationale": "Relu p. 20 (texte) : « Escaliers Station de moyenne profondeur » — valeur 7.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_124",
+  "verdict": "agreement",
+  "rationale": "Relu p. 24 (texte) : « Escaliers Station très profonde (équivalent 3 à 4 étages) » — valeur 7.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_132",
+  "verdict": "agreement",
+  "rationale": "Relu p. 27 (texte) : « Escaliers Station de moyenne profondeur » — valeur 6 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_133",
+  "verdict": "agreement",
+  "rationale": "Relu p. 27 (texte) : « Escaliers Station de moyenne profondeur » — valeur 7.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_136",
+  "verdict": "agreement",
+  "rationale": "Relu p. 28 (texte) : « Escaliers Station de moyenne profondeur » — valeur 6 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_137",
+  "verdict": "agreement",
+  "rationale": "Relu p. 28 (texte) : « Escaliers Station de moyenne profondeur » — valeur 7.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_140",
+  "verdict": "agreement",
+  "rationale": "Relu p. 29 (texte) : « Escaliers Station de moyenne profondeur » — valeur 6 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_141",
+  "verdict": "agreement",
+  "rationale": "Relu p. 29 (texte) : « Escaliers Station de moyenne profondeur » — valeur 7.5 m conforme ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_214",
+  "verdict": "agreement",
+  "rationale": "Relu p. 33 (texte) : « Accès de plain-pied au quai » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_265",
+  "verdict": "agreement",
+  "rationale": "Relu p. 50 (texte) : « Accès de plain-pied au quai » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_117",
+  "verdict": "agreement",
+  "rationale": "Relu p. 147 (texte) : « La gare comporte 2 passages souterrains » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_086",
+  "verdict": "agreement",
+  "rationale": "Relu p. 11 (texte) : « Quai en courbe » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_154",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « en correspondance directe avec les espaces de la ligne 13 » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_004",
+  "verdict": "agreement",
+  "rationale": "Relu p. 17 (texte) : « constituée d’un tunnel à 3 voies qui se sépare en » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_005",
+  "verdict": "agreement",
+  "rationale": "Relu p. 46 (texte) : « Au nord, un tunnel en cul-de-sac à trois voies » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_anciens_b_017",
+  "verdict": "agreement",
+  "rationale": "Relu p. 10 (texte) : « création d'un couloir et de trois accès directs à l'Opéra » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_projets_correspondances_132",
+  "verdict": "agreement",
+  "rationale": "Relu p. 4 (texte) : « Debe quedar unida a seis líneas de Metro y a la estación » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_053",
+  "verdict": "agreement",
+  "rationale": "Relu p. 18 (texte) : « construction de nouveaux escaliers et de doublement des escaliers mécaniques » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_233",
+  "verdict": "agreement",
+  "rationale": "Relu p. 39 (texte) : « Entrée rue Pierre Picard » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_002",
+  "verdict": "agreement",
+  "rationale": "Relu p. 2 (texte) : « Requalifier la rue et le tunnel Van Gogh » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_031",
+  "verdict": "agreement",
+  "rationale": "Relu p. 21 (texte) : « Mise en service des nouveaux quais prévue en aout 2026 » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_004",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « permettant d’accéder aux quais de la ligne 4 du métro » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_018",
+  "verdict": "agreement",
+  "rationale": "Relu p. 8 (texte) : « nouvelles circulations verticales (escaliers mécaniques et ascenseurs) » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_041",
+  "verdict": "agreement",
+  "rationale": "Relu p. 13 (texte) : « dans le tunnel entre Austerlitz banlieue et St Michel Notre Dame » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_044",
+  "verdict": "agreement",
+  "rationale": "Relu p. 9 (texte) : « sur la voie 3 bétonnée en gare d’Invalides » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_020",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « création du PASO pour la liaison des deux futurs bâtiments voyageurs » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_091",
+  "verdict": "agreement",
+  "rationale": "Relu p. 85 (texte) : « 2 ascenseurs voirie/quais » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_022",
+  "verdict": "agreement",
+  "rationale": "Relu p. 13 (texte) : « Traitement d’étanchéité de la voute » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_anciens_b_025",
+  "verdict": "agreement",
+  "rationale": "Relu p. 48 (texte) : « par un large passage souterrain dont la Ville » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_travaux_livrets_059",
+  "verdict": "agreement",
+  "rationale": "Relu p. 17 (texte) : « Modification de la Voie 3 de Lourmel » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_028",
+  "verdict": "agreement",
+  "rationale": "Relu p. 10 (texte) : « située à la jonction entre la partie RATP et la partie RFF/SNCF » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_124",
+  "verdict": "agreement",
+  "rationale": "Relu p. 165 (texte) : « les deux voies passant en partie sur un viaduc maçonné » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_078",
+  "verdict": "agreement",
+  "rationale": "Relu p. 8 (texte) : « Escaliers et escalators » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_155",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « L’accès principal débouche dans la gare RER C » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_017",
+  "verdict": "agreement",
+  "rationale": "Relu p. 67 (texte) : « Nord-sud sous les voies du RER A, il remplacera le souterrain actuel » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_anciens_b_018",
+  "verdict": "agreement",
+  "rationale": "Relu p. 10 (texte) : « création d'un couloir de liaison entre les lignes 3 et 13 » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_travaux_livrets_051",
+  "verdict": "agreement",
+  "rationale": "Relu p. 19 (texte) : « Ajout de deux ascenseurs et mise aux normes des escaliers » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_204",
+  "verdict": "agreement",
+  "rationale": "Relu p. 30 (texte) : « Escaliers et escalators » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_001",
+  "verdict": "agreement",
+  "rationale": "Relu p. 2 (texte) : « Réorganiser la salle d’échanges » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_035",
+  "verdict": "agreement",
+  "rationale": "Relu p. 20 (texte) : « Le Raincy : mise à disposition  des ascenseurs d’accès aux quais » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_029",
+  "verdict": "imprecise",
+  "rationale": "Liaison écrite p. 90, mais le texte dit « un débouché sur la rue Saint-Martin » et non rue du Faubourg-Saint-Martin.",
+  "correction": {
+   "quantity": "souterrain transversal en bout de quais côté Nord reliant le niveau -1 à la station Château-Landon (M7) et débouchant rue Saint-Martin (sic)"
+  },
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_040",
+  "verdict": "imprecise",
+  "rationale": "La p. 15 dit « de St Michel Notre Dame à St Ouen (13 gares + tunnel) ». « Souterrain » n'est pas écrit, et toutes ces gares ne sont pas souterraines.",
+  "correction": {
+   "quantity": "périmètre du pilotage incendie : de St-Michel Notre-Dame à St-Ouen, 13 gares et tunnel"
+  },
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_042",
+  "verdict": "agreement",
+  "rationale": "Relu p. 6 (texte) : « la tranchée St Bernard entre Austerlitz banlieue et St Michel Notre Dame » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_019",
+  "verdict": "agreement",
+  "rationale": "Relu p. 7 (texte) : « Nouvel accès tête quai 2, direction Paris MES le 24/08/26 » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_094",
+  "verdict": "agreement",
+  "rationale": "Relu p. 92 (texte) : « La voie ferrée Est-Ouest est en tranchée ouverte » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_023",
+  "verdict": "agreement",
+  "rationale": "Relu p. 15 (texte) : « création d’un passage sous voies pour permettre l’accès direct au RER E » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_anciens_b_022",
+  "verdict": "agreement",
+  "rationale": "Relu p. 44 (texte) : « escaliers à sens unique mettent le quai de tête en com- munication » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_travaux_livrets_061",
+  "verdict": "agreement",
+  "rationale": "Relu p. 21 (texte) : « Remplacement des 2 volées métalliques existantes par un escalier fixe » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_121",
+  "verdict": "agreement",
+  "rationale": "Relu p. 155 (texte) : « interconnexion des 2 quais avec le niveau -1 du BV imbriqué » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_088",
+  "verdict": "imprecise",
+  "rationale": "Abbesses : « Escaliers » sans escalator, c'est juste. Mais la page porte aussi l'icône « Ascenseur ». « Uniquement » est donc à retirer.",
+  "correction": {
+   "quantity": "cheminement rue-quai par escaliers fixes, sans escalier mécanique (ascenseur signalé)"
+  },
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_152",
+  "verdict": "agreement",
+  "rationale": "Relu p. 6 (texte) : « Il traverse le parking souterrain situé sous la nouvelle voie » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_m1_val_de_fontenay_006",
+  "verdict": "agreement",
+  "rationale": "Relu p. 46 (texte) : « jusqu’à déboucher en surface à l’entrée du site de l’atelier » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "m1_val_de_fontenay"
+ },
+ {
+  "id": "opus_anciens_b_020",
+  "verdict": "agreement",
+  "rationale": "Relu p. 10 (texte) : « cons- truction d'un accès mécanisé de sortie du quai Balard » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_travaux_livrets_050",
+  "verdict": "agreement",
+  "rationale": "Relu p. 19 (texte) : « Reprise du passage souterrain » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_211",
+  "verdict": "agreement",
+  "rationale": "Relu p. 32 (texte) : « Ascenseur personnes en fauteuil » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_003",
+  "verdict": "agreement",
+  "rationale": "Relu p. 2 (texte) : « Simplifier la correspondance entre le RER C et le métro » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_032",
+  "verdict": "agreement",
+  "rationale": "Relu p. 23 (texte) : « Création d’une salle d’échange souterraine et d’un accès » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_011",
+  "verdict": "agreement",
+  "rationale": "Relu p. 88 (texte) : « cet accès dispose également d’un ascenseur en plus de l’escalier » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_travaux_livrets_043",
+  "verdict": "agreement",
+  "rationale": "Relu p. 9 (texte) : « Tranchée couverte des Invalides / Alma » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_projets_correspondances_085",
+  "verdict": "imprecise",
+  "rationale": "La disposition est bien écrite p. 80 (2e quai central entre la voie 1 et la voie A). Mais l'état « projet » est périmé : le fait vérifié m8_034 (campagne_m8) dit que ce quai central supplémentaire a été « mis en service le 12 février 2021 ».",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "projets_correspondances"
+ },
+ {
+  "id": "opus_anciens_b_026",
+  "verdict": "disagreement",
+  "rationale": "Légende de photo p. 66 (« vue prise de la salle de distribution des billets du Métropolitain ») : la contiguïté est déduite de la vue, alors que la preuve est « texte ». Le texte p. 48 dit seulement que la salle est « en communication ... avec le Métropolitain » (déjà dans anciens_b_022 et 024).",
+  "correction": {
+   "status": "remove",
+   "evidence": "observation_image"
+  },
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "id": "opus_travaux_livrets_056",
+  "verdict": "agreement",
+  "rationale": "Relu p. 16 (texte) : « caissons métalliques des puits d’accès aux quais » ; objet, état et rattachement conformes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_travaux_livrets_068",
+  "verdict": "agreement",
+  "rationale": "Relu p. 5 (texte) : « Escaliers et escalators » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "travaux_livrets"
+ },
+ {
+  "id": "opus_anciens_b_019",
+  "verdict": "agreement",
+  "rationale": "Relu p. 10 (texte) : « création d'un accès mécanisé de sortie du quai « Mai- rie d'Ivry-Villejuif » » ; liaison écrite.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link",
+  "inside": "text",
+  "batch": "anciens_b"
+ },
+ {
+  "sample": {
+   "seed": 20261214,
+   "method": "faits liaison et disposition hors périmètre complet (267) ; tirage stratifié par document : random.Random(graine), documents mélangés, puis un fait par document à tour de rôle",
+   "n": 54,
+   "documents": 21,
+   "errors": 1,
+   "taux": 0.0185,
+   "imprecise": 4,
+   "taux_errors_and_imprecise": 0.0926
+  },
+  "perimeter_complete": {
+   "n": 250,
+   "criterion": "valeur non nulle, ou type ordre_vertical, niveau, cote ou altitude, ou dans = image"
+  },
+  "verifier": "Vérificateur (contexte neuf), 2026-12-14 ; sans accès réseau ; pages rendues avec pymupdf hors dépôt"
+ }
+]

@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "agy_ap_0001",
+  "verdict": "agreement",
+  "rationale": "« d’une distance de 500 mètres » p1 : distance entre les deux gares, parcours à pied ou en métro ; pas un ouvrage souterrain.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0002",
+  "verdict": "agreement",
+  "rationale": "Couloir projeté de 60 m (p1). Contredit la longueur de 50 m donnée par actu.fr (agy_ap_0007) : garder les deux.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0006",
+  "verdict": "agreement",
+  "rationale": "« deux nouveaux ensembles … au niveau de la rue d’Alsace pour descendre sur les quais » p2 : la rue d’Alsace est au-dessus des quais (écrit). Les équipements sont projetés.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0007",
+  "verdict": "agreement",
+  "rationale": "Tunnel piéton de 50 m en construction (actu.fr, déc. 2025), état projet juste. Écart avec les 60 m d’IDFM (agy_ap_0002).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0008",
+  "verdict": "agreement",
+  "rationale": "4 m de profondeur du tunnel piéton en construction, cité tel quel.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0009",
+  "verdict": "imprecise",
+  "rationale": "« plus de 10 mètres de large » : borne inférieure, pas une valeur.",
+  "correction": {
+   "bound": "minimum"
+  },
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0011",
+  "verdict": "imprecise",
+  "rationale": "Ordre écrit (« beneath the CNIT »), mais la gare RER E est ouverte depuis mai 2024 (la fiche architizer du même texte dit « Built 2024 »).",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0012",
+  "verdict": "imprecise",
+  "rationale": "« more than 36 metres below ground » : borne inférieure ; gare ouverte (2024). Objet : gare (niveau non précisé, pas forcément le quai).",
+  "correction": {
+   "bound": "minimum",
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0013",
+  "verdict": "imprecise",
+  "rationale": "Écrit tel quel ; gare ouverte en 2024.",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0014",
+  "verdict": "imprecise",
+  "rationale": "« beneath … the metro » : à La Défense le seul métro est M1, identification sûre ; gare ouverte en 2024.",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0015",
+  "verdict": "imprecise",
+  "rationale": "Écrit tel quel ; gare ouverte en 2024.",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0016",
+  "verdict": "imprecise",
+  "rationale": "Escalier mécanique de 25 m de dénivelée, écrit ; gare ouverte en 2024.",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0017",
+  "verdict": "imprecise",
+  "rationale": "« more than 36 metres » : borne inférieure. Doublon d’agy_ap_0012 (même texte AREP).",
+  "correction": {
+   "bound": "minimum"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0018",
+  "verdict": "agreement",
+  "rationale": "25 m de dénivelée d’escalier mécanique, écrit. Doublon d’agy_ap_0016.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0019",
+  "verdict": "agreement",
+  "rationale": "Écrit (« beneath the CNIT »). Doublon d’agy_ap_0011.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0020",
+  "verdict": "agreement",
+  "rationale": "Écrit tel quel ; le métro de La Défense est M1. Doublon d’agy_ap_0013 à 0015.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0037",
+  "verdict": "agreement",
+  "rationale": "« Les RER de la gare de Lyon se trouvent au sous-sol » (RER A et D).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0038",
+  "verdict": "agreement",
+  "rationale": "6 100 m de tunnel Eole Ouest, écrit (« 6,1 kilomètres » plus haut).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0039",
+  "verdict": "agreement",
+  "rationale": "« descendant jusqu’à 43 mètres » : profondeur maximale du tunnel, pas d’une gare.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0040",
+  "verdict": "agreement",
+  "rationale": "11 m : diamètre du tunnelier (excavation), pas le diamètre intérieur.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0041",
+  "verdict": "agreement",
+  "rationale": "Hall à ciel ouvert de 155 m de long (Porte Maillot, RER E).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0042",
+  "verdict": "agreement",
+  "rationale": "25 m de large, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0043",
+  "verdict": "agreement",
+  "rationale": "35 m de profondeur du hall à ciel ouvert (boîte de la gare), pas du rail.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0044",
+  "verdict": "agreement",
+  "rationale": "Partie souterraine de 70 m de long, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0045",
+  "verdict": "agreement",
+  "rationale": "15 m de large, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0046",
+  "verdict": "agreement",
+  "rationale": "14 m de haut, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height"
+ },
+ {
+  "id": "agy_ap_0049",
+  "verdict": "agreement",
+  "rationale": "Verrière de 110 m de long, en surface.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0050",
+  "verdict": "imprecise",
+  "rationale": "« plus de 50 m de profondeur » : borne inférieure. Gare commune L14 (ouverte en 2024) et L15 Sud (en travaux) : la ligne et l’état doivent être précisés, pas « projet » en bloc.",
+  "correction": {
+   "bound": "minimum",
+   "line": "M14|L15"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0051",
+  "verdict": "agreement",
+  "rationale": "Étude de variante de 2010 (« de l’ordre de 10.5 m ») : projet ; l’ouvrage construit a été creusé à 11 m (agy_ap_0040).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0052",
+  "verdict": "imprecise",
+  "rationale": "7,25 m en bitube : variante non retenue (Eole a été construit en monotube).",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0053",
+  "verdict": "imprecise",
+  "rationale": "La citation est bien p12 (coupure « nomi-/nale » en fin de ligne, d’où l’échec du contrôle). C’est une hauteur de couverture nominale au-dessus de la voûte (« de l’ordre de »), pas une profondeur de rail.",
+  "correction": {
+   "measured_object": "cover_above_vault",
+   "sigma": 5
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0054",
+  "verdict": "agreement",
+  "rationale": "10,40 m (tableau de comparaison des volumes), étude de 2010.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0055",
+  "verdict": "imprecise",
+  "rationale": "« 15ml » : hypothèse de chiffrage pour une galerie inter-tubes de la variante bitube non retenue ; ce n’est pas une dimension d’ouvrage.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0056",
+  "verdict": "imprecise",
+  "rationale": "« 10 à 15 m » : estimation pour la variante bitube non retenue.",
+  "correction": {
+   "state": "variante_kept_non",
+   "value_min": 10,
+   "value_max": 15
+  },
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0057",
+  "verdict": "imprecise",
+  "rationale": "« environ 300 m » : estimation pour la variante bitube non retenue.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0058",
+  "verdict": "imprecise",
+  "rationale": "Ø7,30 lu dans le tableau de comparaison (« Metro L 4 », sans préciser s’il s’agit du diamètre intérieur ou d’excavation). Le prolongement de M4 est en service depuis 2013 et 2022.",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0059",
+  "verdict": "imprecise",
+  "rationale": "« Extension 2.7 km » (tableau de comparaison) ; le prolongement de M4 est aujourd’hui en service.",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0060",
+  "verdict": "imprecise",
+  "rationale": "Ø8,80 lu dans le tableau de comparaison (« Metro L 12 ») ; le prolongement de M12 est en service (2012 et 2022) ; on ne sait pas si c’est le diamètre intérieur ou d’excavation.",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0061",
+  "verdict": "imprecise",
+  "rationale": "« Extension 3 km » ; prolongement de M12 en service.",
+  "correction": {
+   "state": "existing"
+  },
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0062",
+  "verdict": "agreement",
+  "rationale": "« RER D Chatelet Les Halles – Gare de Lyon … Bitube Ø7.05 » (tableau de comparaison, p23) : tunnel existant.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0063",
+  "verdict": "agreement",
+  "rationale": "« Longueur 2x1.6km » : 1,6 km par tube.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0064",
+  "verdict": "agreement",
+  "rationale": "« Méteor L14 … Monotube Ø8.60 » (tableau de comparaison).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0065",
+  "verdict": "agreement",
+  "rationale": "« Longueur 4.5km » : tronçon creusé au tunnelier, pas toute la ligne.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0066",
+  "verdict": "imprecise",
+  "rationale": "12 à 13 m : emprise (bande de terrain) nécessaire le long du tunnel dans l’étude de 2010, pas une largeur de tunnel.",
+  "correction": {
+   "measured_object": "footprint_necessaire",
+   "value_min": 12,
+   "value_max": 13
+  },
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0067",
+  "verdict": "imprecise",
+  "rationale": "30 à 32 m : emprise de la variante bitube non retenue, pas une largeur d’ouvrage.",
+  "correction": {
+   "measured_object": "footprint_necessaire",
+   "state": "variante_kept_non",
+   "value_min": 30,
+   "value_max": 32
+  },
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0071",
+  "verdict": "agreement",
+  "rationale": "« l’espace de circulation sous la dalle » : écrit. station_id manquant, proposé.",
+  "correction": {
+   "station_id": "la_defense_grande_arche"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0075",
+  "verdict": "imprecise",
+  "rationale": "Gare « Tour Phare » : un des 9 emplacements étudiés en 2010 pour le métro du Grand Paris, non retenu. Il s’agit d’une implantation sous une voie, pas d’un ordre vertical entre ouvrages.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0076",
+  "verdict": "imprecise",
+  "rationale": "Gare « Division Leclerc » : un des 9 emplacements étudiés en 2010 pour le métro du Grand Paris, non retenu. Il s’agit d’une implantation sous une voie, pas d’un ordre vertical entre ouvrages.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0077",
+  "verdict": "imprecise",
+  "rationale": "Gare « Gambetta » : un des 9 emplacements étudiés en 2010 pour le métro du Grand Paris, non retenu. Il s’agit d’une implantation sous une voie, pas d’un ordre vertical entre ouvrages.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0078",
+  "verdict": "imprecise",
+  "rationale": "Gare « Général de Gaulle » : un des 9 emplacements étudiés en 2010 pour le métro du Grand Paris, non retenu. Il s’agit d’une implantation sous une voie, pas d’un ordre vertical entre ouvrages.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0079",
+  "verdict": "imprecise",
+  "rationale": "Gare « Périphérique » : un des 9 emplacements étudiés en 2010 pour le métro du Grand Paris, non retenu. Il s’agit d’une implantation sous une voie, pas d’un ordre vertical entre ouvrages.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0080",
+  "verdict": "imprecise",
+  "rationale": "« à faible profondeur » : emplacement étudié en 2010 (« Carpeaux »), sans valeur chiffrée, non retenu.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0081",
+  "verdict": "imprecise",
+  "rationale": "Gare « CNIT » : un des 9 emplacements étudiés en 2010 (projet de l’époque, pas un ouvrage).",
+  "correction": {
+   "state": "variante_etudiee"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0082",
+  "verdict": "agreement",
+  "rationale": "« Il existe, sous le centre commercial des 4 temps, un volume … réservé pour la station de la ligne 1 » : écrit, existant.",
+  "correction": {
+   "station_id": "la_defense_grande_arche"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0083",
+  "verdict": "imprecise",
+  "rationale": "« un arrêt à la Défense sous le CNIT » : hypothèse de réseau de 2010 ; la gare est ouverte depuis 2024.",
+  "correction": {
+   "state": "existing",
+   "station_id": "la_defense_grande_arche"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0086",
+  "verdict": "imprecise",
+  "rationale": "« il serait possible d’envisager un couloir transversal passant sous les voies du RER A » : simple hypothèse d’étude, pas un projet.",
+  "correction": {
+   "state": "hypothese_etude",
+   "station_id": "la_defense_grande_arche"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0089",
+  "verdict": "agreement",
+  "rationale": "« main train hall with a superposed ticket hall » et « piggy-backing ticket hall » : salle des billets au-dessus de la salle des trains. Source tertiaire (miroir de Wikipédia).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0092",
+  "verdict": "agreement",
+  "rationale": "Sous la rue Auber, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0093",
+  "verdict": "agreement",
+  "rationale": "Salle des trains de 225 m de long (miroir de Wikipédia).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0094",
+  "verdict": "agreement",
+  "rationale": "24 m de large, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0095",
+  "verdict": "agreement",
+  "rationale": "Cavité de 40 m de large, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0096",
+  "verdict": "agreement",
+  "rationale": "20 m de haut, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height"
+ },
+ {
+  "id": "agy_ap_0097",
+  "verdict": "agreement",
+  "rationale": "250 m de long, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0098",
+  "verdict": "imprecise",
+  "rationale": "« this 30-metre underneath » : ordre de grandeur sans référence (voûte, rail ?) dans un miroir de Wikipédia ; ne pas en faire la profondeur du rail.",
+  "correction": {
+   "measured_object": "cavity_unknown_reference",
+   "sigma": 5
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0100",
+  "verdict": "agreement",
+  "rationale": "Culées de 7 m d’épaisseur qui contiennent les escaliers mécaniques, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0101",
+  "verdict": "agreement",
+  "rationale": "10 m de haut, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height"
+ },
+ {
+  "id": "agy_ap_0144",
+  "verdict": "imprecise",
+  "rationale": "« some 30 meters beneath the streets » : ordre de grandeur pour l’ensemble du chantier (le tunnel descend jusqu’à 43 m, agy_ap_0039) ; ce n’est pas une profondeur locale.",
+  "correction": {
+   "sigma": 10,
+   "measured_object": "order_of_quantity_worksite"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0145",
+  "verdict": "agreement",
+  "rationale": "Tunnel de 8 km entre les 3 nouvelles gares, écrit (Bouygues donne 6,1 km pour le tronçon au tunnelier, agy_ap_0038 : ce ne sont pas les mêmes tronçons).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0146",
+  "verdict": "agreement",
+  "rationale": "« build La Défense-Grande Arche station beneath the CNIT » : écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0147",
+  "verdict": "imprecise",
+  "rationale": "Erreur d’appariement du script, la lecture est juste : « more than 30 metres » est une borne inférieure ; neuilly_porte_maillot est la gare du RER C, la gare RER E est porte_maillot.",
+  "correction": {
+   "bound": "minimum",
+   "station_id": "porte_maillot"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0148",
+  "verdict": "imprecise",
+  "rationale": "Erreur d’appariement du script, la lecture est juste : les 225 m de quais sont exacts, mais neuilly_porte_maillot est la gare du RER C dans le modèle ; la gare RER E est porte_maillot.",
+  "correction": {
+   "station_id": "porte_maillot"
+  },
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0149",
+  "verdict": "imprecise",
+  "rationale": "Erreur d’appariement du script, la lecture est juste : la verrière de 120 m est exacte (Bouygues dit 110 m, agy_ap_0049 : garder les deux), mais la station est celle du RER C.",
+  "correction": {
+   "station_id": "porte_maillot"
+  },
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0150",
+  "verdict": "agreement",
+  "rationale": "Station du Câble C1 « en surplomb de la RD1 » : aérienne, projet, sans intérêt pour le sous-sol.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0151",
+  "verdict": "agreement",
+  "rationale": "Passerelle de 80 m, projet.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0155",
+  "verdict": "agreement",
+  "rationale": "« permettre le franchissement de la voie du métro » p2, et le schéma porte « surplombant les voies du » : passerelle au-dessus de M8 (en surface), projet.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0156",
+  "verdict": "agreement",
+  "rationale": "Page 2 rendue en image : le schéma montre le tablier sur des piliers qui enjambe les deux chaussées marquées RD1. Projet.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0164",
+  "verdict": "agreement",
+  "rationale": "« 3 bâtiments voyageurs … secteur Nord-Est » p8, projet.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0165",
+  "verdict": "agreement",
+  "rationale": "« création … de deux passages souterrains … franchissements des RER A et E » p8, projet.",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "perimeter": "complete",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0166",
+  "verdict": "agreement",
+  "rationale": "« Denfert, doté de trois quais » p9 (RER B).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0169",
+  "verdict": "imprecise",
+  "rationale": "Erreur d’appariement du script, la lecture est juste : passage souterrain sous le RER A, projet (mise en service mi-2029) ; val_de_fontenay n’a que le RER E dans le modèle.",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0172",
+  "verdict": "agreement",
+  "rationale": "Quai relevé à 55 cm au-dessus du rail (voies 16-17, Austerlitz surface) : hauteur de quai, pas une profondeur ; projet de 2019. station_id nul à garder (gare de surface, ce n’est pas paris_austerlitz_rer).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height"
+ },
+ {
+  "id": "agy_ap_0176",
+  "verdict": "agreement",
+  "rationale": "« Couverture des trémies d’escaliers (avec passerelles en bois au-dessus » p62 (BFM, RER C) : aménagement proposé.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0183",
+  "verdict": "disagreement",
+  "rationale": "« pourquoi pas un accès au parking (même niveau) » : question d’un participant à la concertation, pas un fait établi sur les niveaux.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0184",
+  "verdict": "agreement",
+  "rationale": "« Est-ouest sous les voies du RER E » p3, projet.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0187",
+  "verdict": "imprecise",
+  "rationale": "Erreur d’appariement du script, la lecture est juste : « Nord-sud sous les voies du RER A », projet ; il faut l’id portant le RER A.",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0189",
+  "verdict": "imprecise",
+  "rationale": "Erreur d’appariement du script, la lecture est juste : « il remplacera le souterrain actuel » : un passage sous le RER A existe aujourd’hui.",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0191",
+  "verdict": "agreement",
+  "rationale": "« 500 m entre les 2 gares » p1. Doublon d’agy_ap_0001.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0195",
+  "verdict": "agreement",
+  "rationale": "Page rendue : sortie 1 « av. du Trône », au sud-sud-est de la place, avec Services et Tickets.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0196",
+  "verdict": "agreement",
+  "rationale": "Page rendue : sortie 2 « av. Dorian », au sud-ouest.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0197",
+  "verdict": "agreement",
+  "rationale": "Page rendue : sortie 3 « bd Diderot », à l’ouest.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0198",
+  "verdict": "agreement",
+  "rationale": "Page rendue : sortie 4 « bd Voltaire », au nord-ouest, avec le pictogramme d’escalier mécanique dans la légende et sur le plan.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0199",
+  "verdict": "agreement",
+  "rationale": "Page rendue : sortie 5 « av. de Taillebourg », au nord-est.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0200",
+  "verdict": "agreement",
+  "rationale": "Page rendue : sortie 6 « av. du Bel Air », au sud, avec le pictogramme d’ascenseur (nat_eq_048 : ascenseur vers le RER seulement).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0212",
+  "verdict": "agreement",
+  "rationale": "« Ascenseur qui permet de descendre au RER A depuis le quai M3 direction Levallois » : le RER A est sous le quai M3 (Opéra).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0215",
+  "verdict": "imprecise",
+  "rationale": "Monte-charge : étage 0 dans la salle d’échange, étage 1 « Depuis \"Rue Auber\", à droite après les escaliers ». « Rue Auber » est un libellé de direction ; rien ne dit que l’étage 1 soit la chaussée (ce peut être un palier intermédiaire).",
+  "correction": {
+   "measured_object": "landing_said_street_auber"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0217",
+  "verdict": "agreement",
+  "rationale": "Ascenseur : étage 0 en queue de quai RER A, étage 1 dans la salle d’échange : le quai est sous la salle.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0221",
+  "verdict": "agreement",
+  "rationale": "« (Niveau -5 [quai]) Au milieu du quai de la ligne 14 » : numérotation de niveaux de la station.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0222",
+  "verdict": "agreement",
+  "rationale": "Même chose pour l’autre quai (niveau -5).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0223",
+  "verdict": "agreement",
+  "rationale": "« (Niveau -4) … dans la salle au-dessus des quais de la ligne 14 ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0224",
+  "verdict": "agreement",
+  "rationale": "« la salle au-dessus des quais de la ligne 14 » : écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0225",
+  "verdict": "agreement",
+  "rationale": "« (Niveau 0) Cour de Rome » : surface.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0241",
+  "verdict": "disagreement",
+  "rationale": "« Etage 0 : quai RER B » : c’est la numérotation propre à l’ascenseur (sur la même page, l’étage 0 d’un autre appareil est la salle d’échange d’Auber). Ce n’est pas un niveau 0 = rue : le quai de Denfert est en tranchée sous la rue.",
+  "correction": {
+   "value": null,
+   "type": "link"
+  },
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0242",
+  "verdict": "disagreement",
+  "rationale": "Même erreur qu’agy_ap_0241 : l’étage 0 de l’ascenseur n’est pas le niveau de la rue.",
+  "correction": {
+   "value": null,
+   "type": "link"
+  },
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0243",
+  "verdict": "agreement",
+  "rationale": "Viaduc d’Austerlitz : 140 m au-dessus de la Seine, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0244",
+  "verdict": "disagreement",
+  "rationale": "« à plus de vingt mètres de haut » : borne inférieure ; contredit l’ancrage vérifié de M5 à Gare d’Austerlitz (rail environ 7,9 m au-dessus du sol, cote du Génie civil, cn_063 « 41.35 / 33.49 ») : le rail ne peut pas être à plus de 20 m au-dessus des voies SNCF, qui sont au niveau du sol. Page de vulgarisation : formule exagérée ou mal comprise.",
+  "correction": {
+   "bound": "minimum"
+  },
+  "perimeter": "complete",
+  "type": "height"
+ },
+ {
+  "id": "agy_ap_0245",
+  "verdict": "agreement",
+  "rationale": "Deux viaducs métalliques de 50 m de portée, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0246",
+  "verdict": "agreement",
+  "rationale": "« la correspondance avec la ligne 10 se fait en souterrain à 10 mètres de profondeur » : écrit, mais la valeur vaut pour la correspondance et la station M10 sans préciser quai ou rail. Pas d’ancrage vérifié pour M10 ici (le modèle donne 9,6 m par heuristique).",
+  "correction": {
+   "sigma": 3
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0247",
+  "verdict": "disagreement",
+  "rationale": "« un dénivelé de 30 mètres » est écrit, mais c’est la somme des « plus de 20 m » et des 10 m, et c’est incompatible avec l’ancrage vérifié de M5 (rail environ 7,9 m au-dessus du sol) : avec M10 à environ 10 m de profondeur, l’écart est d’environ 18 m.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0248",
+  "verdict": "agreement",
+  "rationale": "M5 en hauteur, M10 en souterrain : écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0249",
+  "verdict": "agreement",
+  "rationale": "« située sous le boulevard Diderot » : écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0250",
+  "verdict": "agreement",
+  "rationale": "« creusement à fleur de sol », sous un tablier qui porte la rue : station juste sous la chaussée, sans valeur.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0251",
+  "verdict": "agreement",
+  "rationale": "Largeur de 23,90 m, écrite.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0258",
+  "verdict": "agreement",
+  "rationale": "Couloir de 10 m de large, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0259",
+  "verdict": "agreement",
+  "rationale": "Trois trottoirs roulants, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0260",
+  "verdict": "agreement",
+  "rationale": "Trottoirs roulants de 185 m. Le fait campagne_m4_045 donne 185 m pour le couloir : compatible.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0266",
+  "verdict": "agreement",
+  "rationale": "« Les quais de la ligne 2 sont aériens, implantés sur un viaduc ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0267",
+  "verdict": "imprecise",
+  "rationale": "« placé à plus de 5 mètres de hauteur » : borne inférieure (Antigravity le note). Le modèle met le rail de M2 à environ 3 m au-dessus du sol (heuristique) : trop bas.",
+  "correction": {
+   "bound": "minimum"
+  },
+  "perimeter": "complete",
+  "type": "height"
+ },
+ {
+  "id": "agy_ap_0268",
+  "verdict": "agreement",
+  "rationale": "M5 souterraine, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0269",
+  "verdict": "agreement",
+  "rationale": "M7 souterraine, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0273",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L6, légende p32). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Ancrage vérifié : rail à 8,2 m (quai à environ 7,2 m), compatible.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0274",
+  "verdict": "agreement",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L6, légende p32). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Ancrage vérifié : rail à 7,5 m (niveau_converti), soit un quai vers 6,5 m : léger écart, dans le sigma de 1 m.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0284",
+  "verdict": "agreement",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L6, légende p32). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Ancrage vérifié : rail M6 à 7,7 m, soit un quai vers 6,7 m : léger écart (0,7 m), dans le sigma.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0286",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L6, légende p32). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Ancrage vérifié : rail à 8,4 m, compatible.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0287",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L6, légende p32). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Ancrage vérifié : rail M6 à 7,0 m, compatible.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0290",
+  "verdict": "agreement",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L6, légende p32). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Ancrage vérifié : rail à 1,2 m, compatible.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0292",
+  "verdict": "imprecise",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L6, légende p32). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Corvisart est une station aérienne (ancrage vérifié : rail 2,1 m au-dessus du sol ; m6_019 « station aérienne en remblai ») : le dénivelé se monte, ce n’est pas une profondeur.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai, quai AU-DESSUS de la rue)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0301",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L6, légende p32). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 8,5 m (heuristique) : compatible.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0303",
+  "verdict": "agreement",
+  "rationale": "« Station très peu profonde » (aucun seuil dans la légende p32) : compatible avec m6_001 (« station aérienne, au niveau de la surface »). Le modèle met le rail à 10,1 m (heuristique) : à corriger.",
+  "correction": {
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "maximum"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0304",
+  "verdict": "agreement",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L6, légende p32). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 9,2 m (heuristique), ce qui est contredit.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0308",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L8, légende p41). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 14,5 m (interpolé), ce qui est contredit.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0310",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L8, légende p41). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 8,9 m (heuristique) : compatible.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0311",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L8, légende p41). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. station_id manquant, proposé.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range",
+   "station_id": "saint_sebastien_froissart"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0312",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L8, légende p41). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 12,1 m (heuristique), ce qui est contredit.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0314",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L8, légende p41). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 13,1 m (heuristique), ce qui est contredit.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0316",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L8, légende p41). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 18,6 m (heuristique), ce qui est fortement contredit.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0317",
+  "verdict": "agreement",
+  "rationale": "« Station très profonde » : selon la légende, dénivelé rue-quai > 7,5 m (livret L8, légende p41). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. « (équivalent à 4 étages) ». Le modèle met le rail à 13,0 m : compatible.",
+  "correction": {
+   "value_min": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "minimum"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0319",
+  "verdict": "agreement",
+  "rationale": "Tunnel de 7 km pour le prolongement de M1, projet.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0320",
+  "verdict": "agreement",
+  "rationale": "« dont deux [kilomètres] serviront au remisage » : 2 km d’arrière-gare, projet.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0324",
+  "verdict": "imprecise",
+  "rationale": "Légende de photo « Station au dessus du Pavillon de l’Arsenal » recopiée telle quelle. M1 franchit à Bastille le bassin (port) de l’Arsenal ; le Pavillon de l’Arsenal est un bâtiment du boulevard Morland, à environ 600 m. La légende se trompe vraisemblablement d’objet. Ligne : M1.",
+  "correction": {
+   "line": "M1",
+   "measured_object": "bassin_de_l_arsenal (à confirmer)"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0329",
+  "verdict": "agreement",
+  "rationale": "Tunnel de 4 550 m creusé au tunnelier (Madeleine à Arsenal).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0330",
+  "verdict": "imprecise",
+  "rationale": "« à plus de 20 mètres » : borne inférieure, valable pour toute la ligne ; ce n’est pas un ancrage.",
+  "correction": {
+   "bound": "minimum"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0332",
+  "verdict": "agreement",
+  "rationale": "« mezzanines au-dessus des voies » : disposition générale de M14, écrite.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0333",
+  "verdict": "agreement",
+  "rationale": "Tunnel de 433 m entre Champs-Élysées-Clemenceau et Invalides.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0334",
+  "verdict": "agreement",
+  "rationale": "129 m sous la Seine, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0335",
+  "verdict": "agreement",
+  "rationale": "Passage sous la Seine, écrit.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0338",
+  "verdict": "disagreement",
+  "rationale": "Doublon d’agy_ap_0244 ; contredit l’ancrage vérifié de M5 à Gare d’Austerlitz (rail environ 7,9 m au-dessus du sol, cote du Génie civil, cn_063 « 41.35 / 33.49 ») : le rail ne peut pas être à plus de 20 m au-dessus des voies SNCF, qui sont au niveau du sol. Page de vulgarisation : formule exagérée ou mal comprise.",
+  "correction": {
+   "bound": "minimum"
+  },
+  "perimeter": "complete",
+  "type": "height"
+ },
+ {
+  "id": "agy_ap_0339",
+  "verdict": "agreement",
+  "rationale": "M5 au-dessus des voies des grandes lignes : écrit (la hauteur ne l’est pas, voir agy_ap_0338).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0340",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0245.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0341",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0246.",
+  "correction": {
+   "sigma": 3
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0342",
+  "verdict": "disagreement",
+  "rationale": "Doublon d’agy_ap_0247, même contradiction.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0343",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0248.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0345",
+  "verdict": "imprecise",
+  "rationale": "Légende de photo « Station au dessus du Pavillon de l’Arsenal » recopiée telle quelle. M1 franchit à Bastille le bassin (port) de l’Arsenal ; le Pavillon de l’Arsenal est un bâtiment du boulevard Morland, à environ 600 m. La légende se trompe vraisemblablement d’objet. Ligne : M1.",
+  "correction": {
+   "line": "M1",
+   "measured_object": "bassin_de_l_arsenal (à confirmer)"
+  },
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0350",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0258.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "width"
+ },
+ {
+  "id": "agy_ap_0351",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0260.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "length"
+ },
+ {
+  "id": "agy_ap_0356",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0266.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0357",
+  "verdict": "imprecise",
+  "rationale": "Doublon d’agy_ap_0267 : borne inférieure.",
+  "correction": {
+   "bound": "minimum"
+  },
+  "perimeter": "complete",
+  "type": "height"
+ },
+ {
+  "id": "agy_ap_0358",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0268 et 0269.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0365",
+  "verdict": "agreement",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L5, légende p26). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 6,0 m : compatible.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0366",
+  "verdict": "agreement",
+  "rationale": "« Station très profonde » : selon la légende, dénivelé rue-quai > 7,5 m (livret L5, légende p26). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. « (équivalent 3 à 4 étages) ». Ancrage vérifié M5 : rail à 10,7 m, compatible.",
+  "correction": {
+   "value_min": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "minimum"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0367",
+  "verdict": "agreement",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L5, légende p26). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 7,9 m (interpolé), soit un quai vers 6,9 m : léger écart.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0368",
+  "verdict": "agreement",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L5, légende p26). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. station_id manquant, proposé. Ancrage vérifié : rail à 6,4 m, compatible.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range",
+   "station_id": "breguet_sabin"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0369",
+  "verdict": "agreement",
+  "rationale": "« Station très peu profonde (dénivelé 1,3 mètre) » p21 : écrit. Attention : l’ancrage vérifié (wikipedia_de, rail à 35,71 NGF ; campagne_m5_010, rail à 35,62) met le rail AU-DESSUS du sol du modèle (34,7). Le dénivelé de 1,3 m se compte depuis la rue d’accès (place Mazas, plus haute), pas depuis le sol du modèle : à ne pas convertir en profondeur sous le sol du modèle.",
+  "correction": {
+   "measured_object": "quai (dénivelé rue d’accès-quai)",
+   "sigma": 0.3
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0371",
+  "verdict": "agreement",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L5, légende p26). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Ancrage vérifié : rail à 6,9 m, soit un quai vers 5,9 m : compatible.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0372",
+  "verdict": "agreement",
+  "rationale": "« Station peu profonde » : selon la légende, dénivelé rue-quai ≤ 6 m (livret L5, légende p26). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Ancrage vérifié : rail à 6,8 m, soit un quai vers 5,8 m : compatible.",
+  "correction": {
+   "value_min": 0,
+   "value_max": 6,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "height_difference"
+ },
+ {
+  "id": "agy_ap_0374",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L7, légende p51). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 6,9 m : compatible.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0376",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L7, légende p51). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 7,3 m : compatible.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0377",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L7, légende p51). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 6,9 m : compatible.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0383",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L7, légende p51). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 12,9 m (heuristique), ce qui est contredit.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0385",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L7, légende p51). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 15,4 m (heuristique), ce qui est contredit.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0386",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L7, légende p51). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. station_id manquant, proposé. Le modèle met le rail à 16,1 m (heuristique), ce qui est contredit.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range",
+   "station_id": "sully_morland"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0396",
+  "verdict": "agreement",
+  "rationale": "« Station de moyenne profondeur » : selon la légende, dénivelé rue-quai de 6 à 7,5 m (livret L7, légende p51). Catégorie bien lue à la page dite ; c’est une plage, pas une valeur. Le modèle met le rail à 21,1 m (interpolé), ce qui est fortement contredit. m05_m09_f004 place le rail à 33,49 m au-dessus du « sol ferme » de fondation (anciennes carrières), ce qui est cohérent avec une station peu enterrée.",
+  "correction": {
+   "value_min": 6,
+   "value_max": 7.5,
+   "measured_object": "quai (dénivelé rue-quai)",
+   "bound": "range"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0403",
+  "verdict": "agreement",
+  "rationale": "« au niveau -5, près des escalators (accès quais RER E) » : c’est le niveau du point d’accueil, pas celui des quais.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0405",
+  "verdict": "agreement",
+  "rationale": "Page rendue : sortie 1 « bd Bessières », à l’ouest de l’avenue, avec Services et Tickets.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0406",
+  "verdict": "agreement",
+  "rationale": "Page rendue : sortie 2 « av. de Saint-Ouen / Hôpital Bichat », du côté est de l’avenue (bd Ney à l’est de la porte, non écrit sur le plan).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0407",
+  "verdict": "agreement",
+  "rationale": "Page rendue : sortie 3 « r. Leibniz », pictogramme d’escalier mécanique, « Depuis le quai M13 direction St-Denis ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0412",
+  "verdict": "agreement",
+  "rationale": "Ouvrage commun sous les installations SNCF, écrit (notice de 1980, existant aujourd’hui).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0413",
+  "verdict": "agreement",
+  "rationale": "« excavation down to 23 M » : fond de fouille de l’ouvrage commun, pas une profondeur de rail. Compatible avec l’ancrage du RER D (rail à 18,9 m). Le RER A (rail à 25,3 m) relève d’un autre ouvrage (1977).",
+  "correction": {
+   "measured_object": "excavation_background"
+  },
+  "perimeter": "complete",
+  "type": "depth"
+ },
+ {
+  "id": "agy_ap_0438",
+  "verdict": "agreement",
+  "rationale": "« église de la Madeleine, située juste au-dessus du métro » : écrit (page grand public, ligne non précisée).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0517",
+  "verdict": "agreement",
+  "rationale": "« Paris Gare de Lyon : niveau -2, Gare RER » (titre d’un plan SNCF) : écrit. station_id manquant, proposé.",
+  "correction": {
+   "station_id": "gare_de_lyon"
+  },
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0524",
+  "verdict": "agreement",
+  "rationale": "« elle comprend une troisième voie de circulation » : raccordement vers M4.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0530",
+  "verdict": "agreement",
+  "rationale": "« traversée sous-fluviale Sully–Morland – Jussieu » : tunnel de M7 sous la Seine.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0533",
+  "verdict": "agreement",
+  "rationale": "Lavatories « sous le Palais de Chaillot » : écrit ; ce ne sont pas des ouvrages du métro.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0535",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0221 et 0222 (niveau -5, quai M14).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0536",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0221 et 0222 (niveau -5, quai M14).",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0537",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0223.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0538",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0224.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0539",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0225.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0542",
+  "verdict": "agreement",
+  "rationale": "« Étage -1 : salle des échanges ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0543",
+  "verdict": "agreement",
+  "rationale": "« Étage 0 : sortie 1 (Rue Cardinet) » : ici l’étage 0 est bien la rue.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0544",
+  "verdict": "agreement",
+  "rationale": "« Étage -3 : quai M14 direction Aéroport d’Orly ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0545",
+  "verdict": "agreement",
+  "rationale": "« Étage -3 : quai M14 direction Saint Denis ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0553",
+  "verdict": "imprecise",
+  "rationale": "« Etage -2 : Depuis M12 » : c’est le palier de l’ascenseur du côté de la correspondance avec M12, pas le quai M14. La numérotation est propre à l’appareil (l’étage 0 est la salle souterraine après les portiques).",
+  "correction": {
+   "measured_object": "landing_connection_M12"
+  },
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0555",
+  "verdict": "imprecise",
+  "rationale": "Même remarque qu’agy_ap_0553.",
+  "correction": {
+   "measured_object": "landing_connection_M12"
+  },
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0557",
+  "verdict": "disagreement",
+  "rationale": "« Etage 0 : En face du point services RATP, après les portiques » : l’étage 0 est ici la salle souterraine (les portiques de Madeleine sont sous terre), pas le niveau de la rue. Le prendre pour un niveau 0 = surface serait faux.",
+  "correction": {
+   "value": null,
+   "measured_object": "hall_underground_check"
+  },
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0560",
+  "verdict": "agreement",
+  "rationale": "« Étage 1 : salle d’échange, au dessus des quais M14 ».",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "order_vertical"
+ },
+ {
+  "id": "agy_ap_0561",
+  "verdict": "agreement",
+  "rationale": "Étage 1 dans la numérotation de l’ascenseur (étage 0 = quai) : Antigravity le dit. À ne pas lire comme un niveau par rapport à la rue.",
+  "correction": {},
+  "perimeter": "complete",
+  "type": "floor_level"
+ },
+ {
+  "id": "agy_ap_0414",
+  "verdict": "agreement",
+  "rationale": "« common interchange between metro and mainline rail services » (notice de 1980).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0546",
+  "verdict": "agreement",
+  "rationale": "« Étage -1 : salle des échanges Étage 0 : sortie 1 (Rue Cardinet) ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0352",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0263.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0532",
+  "verdict": "agreement",
+  "rationale": "Lavatories « Situés à la sortie 1 (avenue du Président-Wilson) ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0361",
+  "verdict": "agreement",
+  "rationale": "Jourdain : « Quai en courbe ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0240",
+  "verdict": "agreement",
+  "rationale": "Ascenseur entre le quai RER B direction CDG/Mitry et la sortie 4 bd Saint-Jacques.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0270",
+  "verdict": "agreement",
+  "rationale": "« un escalier central, qui bifurque pour accéder à chaque quai » (M2).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0205",
+  "verdict": "agreement",
+  "rationale": "« Salle d’échange - Quai 2 / Direction : RER A Ouest - RER B Nord ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0182",
+  "verdict": "disagreement",
+  "rationale": "Il s’agit d’une demande d’usager (« Il faudrait aussi créer des escaliers supplémentaires … ») : la liaison existante par escaliers entre le RER A et le RER E est déduite d’un avis, elle n’est pas écrite comme un fait.",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0228",
+  "verdict": "agreement",
+  "rationale": "Ascenseur au dôme de la sortie 1, Cour de Rome.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0462",
+  "verdict": "agreement",
+  "rationale": "« esc mec - 816 - HALL 3 - accès voies G-H » (gare SNCF de surface, pas de station du modèle).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0408",
+  "verdict": "agreement",
+  "rationale": "« combines underground and elevated platforms » (miroir de Wikipédia).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0509",
+  "verdict": "agreement",
+  "rationale": "EM n°1 : « Voies 2 et 4 RER C / Accès Quais Gare souterraine ». station_id manquant, proposé.",
+  "correction": {
+   "station_id": "paris_austerlitz_rer"
+  },
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0090",
+  "verdict": "agreement",
+  "rationale": "« tunnels connecting to … Opéra, and Saint-Lazare » (miroir de Wikipédia).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0525",
+  "verdict": "agreement",
+  "rationale": "« début de raccordement à voie unique rejoignant la ligne 4 à Odéon ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0003",
+  "verdict": "agreement",
+  "rationale": "Nouveau couloir souterrain « depuis/vers les quais de la gare de l’Est », projet.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0299",
+  "verdict": "agreement",
+  "rationale": "Bercy M6 : « Quai en courbe ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0404",
+  "verdict": "agreement",
+  "rationale": "Escalators au niveau -5 « (accès quais RER E) ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0201",
+  "verdict": "imprecise",
+  "rationale": "La salle d’échange avec toilettes existe, mais la page rendue ne montre que les pastilles M1, M2 et M6 après « Salle d’Échange » : il n’y a pas de M9, contrairement à la note.",
+  "correction": {
+   "lines": [
+    "M1",
+    "M2",
+    "M6"
+   ]
+  },
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0390",
+  "verdict": "agreement",
+  "rationale": "« Fourche • Marie d’Ivry/Villejuif- Louis Aragon » (coquille de la source).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0554",
+  "verdict": "agreement",
+  "rationale": "Ascenseur « Etage -2 : Depuis M12 … Direction : Mairie de Saint-Ouen ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0363",
+  "verdict": "agreement",
+  "rationale": "Jaurès M5 : pictogramme « Ascenseur » ; les niveaux reliés ne sont pas dits (Antigravity le note).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0436",
+  "verdict": "agreement",
+  "rationale": "Sortie 3 « Avenue du Général Leclerc ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0336",
+  "verdict": "agreement",
+  "rationale": "Rotonde « située au croisement des lignes 12 et 13 ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0220",
+  "verdict": "agreement",
+  "rationale": "« 6, rue Auber - Entrée » : ascenseur.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0022",
+  "verdict": "agreement",
+  "rationale": "Sortie 2 « Rue Daguerre », écrit.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0566",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0238.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0233",
+  "verdict": "agreement",
+  "rationale": "« Tramway T2 - Salle d’échange ». station_id manquant, proposé.",
+  "correction": {
+   "station_id": "la_defense_grande_arche"
+  },
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0344",
+  "verdict": "agreement",
+  "rationale": "Légende « Station aérienne de la ligne 1 » : M1 franchit le bassin de l’Arsenal.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0154",
+  "verdict": "agreement",
+  "rationale": "« aux quais du métro de la ligne 8, depuis la mezzanine du bâtiment voyageur », projet (station absente du référentiel du modèle).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0186",
+  "verdict": "agreement",
+  "rationale": "Débouché ouest du passage Est-Ouest, projet.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0255",
+  "verdict": "agreement",
+  "rationale": "La voie sud « sert encore au raccordement des lignes 1 et 5 ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0010",
+  "verdict": "agreement",
+  "rationale": "Aménagements « depuis le Hall Alsace (gare de l’Est) et la gare Magenta », projet.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0263",
+  "verdict": "agreement",
+  "rationale": "Demi-rotonde avec deux escaliers latéraux et un escalator, écrit.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0349",
+  "verdict": "agreement",
+  "rationale": "Doublon d’agy_ap_0257.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0309",
+  "verdict": "agreement",
+  "rationale": "République M8 : « Quai en courbe ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0400",
+  "verdict": "agreement",
+  "rationale": "Double escalier mécanique « entre la gare de surface et la salle d’échange RER/ Métro », projet.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0431",
+  "verdict": "agreement",
+  "rationale": "Sortie 3 « Boulevard de Grenelle ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0416",
+  "verdict": "agreement",
+  "rationale": "« Lines 6 and 13 are south under Boulevard de Vaugirard and Avenue du Maine respectively » : M6 sous le bd de Vaugirard.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0552",
+  "verdict": "agreement",
+  "rationale": "« À l’extrémité arrière du quai RER A direction Boissy-St-Léger/Marne-La-Vallée, au niveau de la voie A ». station_id manquant, proposé.",
+  "correction": {
+   "station_id": "la_defense_grande_arche"
+  },
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0167",
+  "verdict": "agreement",
+  "rationale": "« sorties sur le Parc Montsouris » : projet de Cité Universitaire.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0238",
+  "verdict": "agreement",
+  "rationale": "Ascenseur de la salle d’échange vers le RER A et le RER D (voies 1 et 3).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0491",
+  "verdict": "agreement",
+  "rationale": "« Ascenseur - A13 / Cours Messagerie / Rue Alsace / Acces aux trains ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0170",
+  "verdict": "agreement",
+  "rationale": "« 2 quais latéraux + interconnexion future L15 » : chantier de janvier à juin 2026.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0331",
+  "verdict": "agreement",
+  "rationale": "« le puits de correspondance de Madeleine » (M14).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0528",
+  "verdict": "agreement",
+  "rationale": "« la triple voie de Cluny-La Sorbonne » (titre de vidéo RATP).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0024",
+  "verdict": "agreement",
+  "rationale": "« palier haut de l’escalier mecanique menant vers la tete de quai direction Paris », écrit.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0540",
+  "verdict": "agreement",
+  "rationale": "Ascenseur reliant les niveaux -5, -4 et 0 (direction Orly).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0321",
+  "verdict": "agreement",
+  "rationale": "« le couloir d’accès au Carrousel du Louvre » (Palais Royal).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0175",
+  "verdict": "agreement",
+  "rationale": "Quais AB et EF à BFM, écrit.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0437",
+  "verdict": "agreement",
+  "rationale": "Toilettes : « Sortie 1 dans la salle d’echanges ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0193",
+  "verdict": "agreement",
+  "rationale": "« entre les rues et les souterrains : mise en service d’escalators », projet.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0162",
+  "verdict": "agreement",
+  "rationale": "« débouché des PASO Nord et Nord-Sud coté Péripole : le bâtiment voyageur (BV) Nord-Est », projet.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0257",
+  "verdict": "agreement",
+  "rationale": "Couloir entre les deux groupes de stations, écrit.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0562",
+  "verdict": "agreement",
+  "rationale": "Étage 1 (salle d’échange) vers étage 0 (extrémité du quai direction Orly).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0355",
+  "verdict": "agreement",
+  "rationale": "« deux quais séparés par les voies du métro » pour les trois lignes.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0048",
+  "verdict": "agreement",
+  "rationale": "Hall de correspondance entre M1, le RER C et T3, écrit.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0123",
+  "verdict": "agreement",
+  "rationale": "Escalier mécanique E519 DDF2 au « Pôle Saint Denis » (Magenta), écrit.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0070",
+  "verdict": "agreement",
+  "rationale": "« point d’accès direct au pôle bus (Jules Verne) ». station_id manquant, proposé.",
+  "correction": {
+   "station_id": "la_defense_grande_arche"
+  },
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0328",
+  "verdict": "agreement",
+  "rationale": "Paragraphe sur les quais de la ligne 8 : « partie basse de ses piédroits … verticale ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0518",
+  "verdict": "agreement",
+  "rationale": "« Sous le boulevard Saint-Germain, la station « Cluny - La Sorbonne » ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0547",
+  "verdict": "agreement",
+  "rationale": "Étage -1 (salle des échanges) vers étage -3 (quai direction Orly).",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "link"
+ },
+ {
+  "id": "agy_ap_0353",
+  "verdict": "imprecise",
+  "rationale": "La phrase décrit le style Nord-Sud en général (« le voyageur qui s’y engage découvre … longs couloirs … courbes ») ; elle n’est pas propre à Sèvres-Babylone. Portée générale, à ne pas prendre pour une mesure de la station.",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "id": "agy_ap_0360",
+  "verdict": "agreement",
+  "rationale": "Pyrénées : « Quai en courbe ».",
+  "correction": {},
+  "perimeter": "sample",
+  "type": "layout"
+ },
+ {
+  "sample": {
+   "seed": 20261214,
+   "method": "faits liaison et disposition hors périmètre complet (370) ; tirage stratifié par document (random.Random(graine), mélange des documents puis tirage à tour de rôle, un fait par document et par tour)",
+   "n": 64,
+   "documents": 61,
+   "errors": 1,
+   "taux": 0.0156,
+   "imprecise": 2,
+   "taux_errors_and_imprecise": 0.0469
+  },
+  "perimeter_complete": {
+   "n": 196,
+   "criterion": "valeur non nulle, ou type autre que liaison/disposition (ordre_vertical, niveau, profondeur, denivelee, longueur, largeur, hauteur), ou a_relire, ou dans=image"
+  },
+  "verifier": "Vérificateur (contexte neuf), 2026-12-14 ; aucun accès réseau ; images rendues avec pymupdf"
+ }
+]

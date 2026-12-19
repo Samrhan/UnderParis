@@ -1,0 +1,175 @@
+# Sources nouvelles déclarées par le documentaliste, lot « gare_d_austerlitz_equipements ». Consultation : 2026-12-14.
+# Question : salles, couloirs, niveaux et équipements (escaliers mécaniques, ascenseurs) du pôle Gare d'Austerlitz
+# (M5 aérienne dans la halle, M10 terminus souterrain, gare souterraine du RER C, gare de surface), et ce que la
+# rénovation 2019-2027 écrit des niveaux et des liaisons.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Téléchargements : outil du projet (robots.txt lu, identifiant générique underparis), une requête à la fois.
+# Déjà au registre, relus et cités, non redéclarés : histolab_ratp_per001_196903, histolab_ratp_per001_197701 (et les
+# 76 autres bulletins et numéros d'Études-Projets en cache, relus en entier pour « Austerlitz » et « gare d'Orléans »),
+# archiveorg_lechemindefermt00biengoog (Biette, 1906), archiveorg_geniecivil4819unse et archiveorg_geniecivil3418unse
+# (Génie civil, faits déjà au dépôt), apport_sncf_etat-fonctionnement-elevatique-gare, igedd_ae_austerlitz_2019,
+# navigateur_ratp_travaux_austerlitz_l5, wikipedia_fr:Gare d'Austerlitz (métro de Paris), wikipedia_fr:Gare de
+# Paris-Austerlitz. Toujours inaccessibles, déjà au registre : region_idf_austerlitz_liaisons_2026 (403 au client du
+# projet ce jour), pref_ep_austerlitz_2020 (page du rapport), idfm_depliant_concertation_tripole, idfm_comites_travaux_rer_c.
+sources:
+- id: pref_ep_austerlitz_2020_annexes
+  title: 'Commission d''enquête (M.-C. Eustache, V. Hibon, Y. Naudet), annexes au rapport d''enquête publique unique, modernisation de la gare d''Austerlitz et ensemble immobilier A7A8, 9 novembre 2020 (dépouillement des observations, procès-verbal de fin d''enquête)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/irecontenu/telechargement/77835/503231/file/Annexes.pdf
+  format: PDF (174 p., texte)
+  license: non précisée (document administratif)
+  republishable: non
+  date: '2026-12-14'
+  sha256: d2ed835b8cf658cd273039412600ebc03ee5e43432f4744c6ec36e130e9df8bb
+  access: ok
+  access_state: ok
+  file: data/raw/pref_ep_austerlitz_2020_annexes/Annexes.pdf
+  layer: pedestrian
+  note: 'Contient les noms et adresses de particuliers ayant déposé des observations : rien de personnel n''est repris.
+    Utile : contribution d''Île-de-France Mobilités (p. 86) qui résume le schéma de principe du pôle approuvé le 8 juillet
+    2020 (mécanisation des accès au viaduc de la ligne 5 ; trémie de la salle d''échanges souterraine du RER C vers la
+    Grande Halle par ascenseur ou escalier mécanique ; deux traversées nord-sud). Questions 50 à 55 de la commission
+    (p. 141) : salle d''échanges du RER C sous les voies, absence d''escaliers mécaniques et d''ascenseur vers la ligne 5
+    dans le dossier de 2020. Les réponses du maître d''ouvrage ne sont pas dans ces annexes. Couche texte à accents
+    détachés (« me´canique »).'
+  expected_contribution: texte descriptif (liaisons projetées en 2020)
+  useful_pages:
+  - page_pdf: 86
+    nature: 'contribution d''IDFM : principes du schéma de principe du pôle (liaisons RER C - Grande Halle, viaduc M5)'
+  - page_pdf: 141
+    nature: 'procès-verbal de fin d''enquête, questions 50-55 : accès RER C, salle d''échanges, ligne 5'
+- id: drieat_ap_2020_austerlitz_a7a8
+  title: 'Préfet de la région d''Île-de-France, arrêté n° IDF-2020-12-24-007 du 24 décembre 2020 portant autorisation environnementale : modernisation de la gare d''Austerlitz et ensemble immobilier A7A8'
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/ap_2020_12_24_007_gare_austerlitz_ilot_a7a8_ocr.pdf
+  format: PDF (37 p., texte OCR)
+  license: non précisée (acte administratif)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 8203a261e3d7c094d145258f74ac8b47ecd14eaf6b60f913d0e39b06b7d97ab1
+  access: ok
+  access_state: ok
+  file: data/raw/drieat_ap_2020_austerlitz_a7a8/arrete.pdf
+  layer: pedestrian
+  note: 'Pauvre en intérieurs. Crue de référence 34,70 m NGF ; tableau des volumes d''expansion de crue (p. 27) avec une
+    tranche « GHV niveau rdc » de 34,15 à 34,70 m NGF et un « sous-sol GHV » ; piézomètres à Z sol 34 m NGF (p. 16) ;
+    îlot A7A8 sur 5 niveaux de sous-sol. Terrassements dans la Grande Halle pour le « Rez-de-Jardin » et sa liaison
+    avec la halle.'
+  expected_contribution: texte descriptif (altitudes NGF du sol et du rez-de-chaussée de la halle)
+  useful_pages:
+  - page_pdf: 16
+    nature: tableau des piézomètres (coordonnées Lambert 93, Z sol NGF)
+  - page_pdf: 27
+    nature: tranches altimétriques inondables (GHV rdc, sous-sol GHV, cour Muséum, îlot A7A8)
+- id: drieat_aeu_2023_austerlitz
+  title: 'Préfet de la région d''Île-de-France, arrêté complémentaire n° 2023/DRIEAT/SPPE/069 (porter-à-connaissance 75-2023-00013), gare d''Austerlitz et ensemble A7/A8'
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/23.10.05_-_aeu_75-2023-00013ocr.pdf
+  format: PDF (5 p., texte OCR)
+  license: non précisée (acte administratif)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 141ccd6791cd337aef59d64765d24c6ccd5753b68cd2fbfd906b383b8fad6d95
+  access: ok
+  access_state: ok
+  file: data/raw/drieat_aeu_2023_austerlitz/decision.pdf
+  layer: null
+  note: 'Aucun fait d''intérieur : débits de pompage pour les terrassements de la Grande Halle (Rez-de-Jardin et sa
+    liaison avec la halle), juillet 2023 à juin 2026. Gardé pour ne pas le rechercher à nouveau.'
+  expected_contribution: aucun (vérifié)
+  useful_pages: []
+- id: batiweb_austerlitz_etape_clef_2023
+  title: 'Batiweb (M. Gérald, avec AFP), « La gare d''Austerlitz franchit une étape clef dans son projet de rénovation », 27 juin 2023'
+  url: https://www.batiweb.com/actualites/architecture/la-gare-d-austerlitz-franchit-une-etape-clef-dans-son-projet-de-renovation-42533
+  format: HTML
+  license: inconnue (presse)
+  republishable: non
+  date: '2026-12-14'
+  sha256: d8f96ddd5948fbd72748367ac6ea402b2574a23000fcd42920282731899d1087
+  access: ok
+  access_state: ok
+  file: data/raw/batiweb_austerlitz_etape_clef_2023/page.html
+  layer: pedestrian
+  note: 'Grande Halle de 280 m de long, 15 000 m2 de verrière ; première étape avant les Jeux de 2024 pour mieux relier la
+    gare souterraine du RER et la gare de surface ; modernisation achevée au printemps 2027 ; 7 000 m2 de commerces.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_en:Gare d'Austerlitz (Paris Metro)
+  title: 'Wikipédia EN : Gare d''Austerlitz (Paris Metro) (révision 1378281729)'
+  url: https://en.wikipedia.org/wiki/Gare_d%27Austerlitz_(Paris_Metro)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-14'
+  sha256: 027614a30a1424c1366b8be7efe8c83a8a452fad0e63f55ec0bde144dfaab29e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/Gare d'Austerlitz (Paris Metro).html
+  layer: pedestrian
+  note: 'Déjà en cache dans data/raw (fichier et empreinte présents), absent du registre sous cet identifiant. Tableau
+    « Station layout » : quais M5, mezzanine M5, rue, mezzanine M10, quais M10 (ordre seulement, étiquettes B1 douteuses).'
+  expected_contribution: texte descriptif (ordre des niveaux)
+  useful_pages: []
+- id: ratp_un_jour_une_station_austerlitz_viaduc
+  title: 'RATP, « Un jour, une station : Gare d''Austerlitz, la station au viaduc »'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-gare-dausterlitz-la-station-au-viaduc
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'robots.txt de www.ratp.fr autorise le chemin, mais le serveur répond 403 au client du projet. Non retenté. Selon
+    l''extrait d''un moteur de recherche (non lu, simple piste) : correspondance avec la ligne 10 « à 10 mètres de
+    profondeur, soit un dénivelé de 30 mètres » : chiffres à lire avant tout usage (le croquis de 1977 donne 12,6 m de
+    profondeur pour les quais de la ligne 10, aus_eq_022).'
+  expected_contribution: texte descriptif (profondeur, dénivelé entre les quais M5 et M10)
+  useful_pages: []
+- id: ratp_histoire_station_gare_austerlitz
+  title: 'RATP, « Patrimoine : histoire de la station Gare d''Austerlitz » (lignes 5 et 10)'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-gare-austerlitz
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Non tentée : même hôte, la page voisine a reçu un refus 403 du serveur le même jour (pas de nouvel essai sur ce site).'
+  expected_contribution: texte descriptif (histoire de la station, correspondances)
+  useful_pages: []
+- id: sncf_gc_book_press_austerlitz_2024
+  title: 'SNCF Gares & Connexions, dossier de presse « book press v11 » (février 2024, rénovation de la gare d''Austerlitz, probablement)'
+  url: https://garesetconnexions.sncf/sites/default/files/2024-02/book-press-v11.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'robots.txt de garesetconnexions.sncf en 403 (hôte considéré fermé, RFC 9309). Signalé par un moteur de recherche
+    sur une requête « Austerlitz escaliers mécaniques gare souterraine ».'
+  expected_contribution: texte descriptif (nouvelles circulations verticales, calendrier)
+  useful_pages: []
+- id: sncf_brochure_gare_souterraine_austerlitz_1969
+  title: 'SNCF, « La gare souterraine de Paris-Austerlitz » (brochure, 1969 ; signalée parmi les ouvrages reçus par la bibliothèque technique de la RATP, bulletin d''octobre 1969)'
+  url: null
+  format: imprimé
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: 'Référence lue dans histolab_ratp_per001_196911 (PDF p. 29). Aucune copie en ligne trouvée. Gallica, où la Revue
+    générale des chemins de fer de 1968-1970 pourrait décrire la même gare, refuse les robots (robots.txt en 403).'
+  expected_contribution: coupes et niveaux de la gare souterraine de 1969 (RER C)
+  useful_pages: []

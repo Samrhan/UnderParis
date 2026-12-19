@@ -1,0 +1,260 @@
+# Sources nouvelles déclarées par le documentaliste, lot « gare_du_nord_equipements ». Consultation : 2026-12-13.
+# Question : équipements chiffrés (escaliers mécaniques, trottoirs roulants, couloirs) et salles du pôle Gare du Nord -
+# Magenta - La Chapelle (M2, M4, M5, RER B, RER D, RER E).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, relus sans redéclaration : histolab_ratp_per001_197609 (21 faits nouveaux gdn_eq_001 à 021, en plus de
+# hl_096 à hl_098), histolab_ratp_per001_198207 (2 faits), wikipedia_fr:Gare de Paris-Nord (3), wikipedia_fr:Gare de Magenta (1),
+# enpc_eole_symphonie_technique_sous_sol (1), igedd_bilan_loti_rer_e (relu : rien de nouveau sur ce pôle),
+# apport_garesetconnexions_gdn_dp_2015 et apport_eole_eia_2018_chap2 (relus : déjà dépouillés par d'autres lots).
+# Téléchargements : agent générique « UnderParis-documentaliste », une requête à la fois. Exception : les deux notices
+# Histolab octobre-décembre 1981 et janvier-mars 1982 ont été lues une fois avec un agent de forme « Mozilla/5.0 (compatible;
+# generic-reader) » ; écart signalé dans le rapport, aucun fichier n'a été obtenu par cette voie (les PDF ont été pris avec
+# l'agent générique).
+sources:
+- id: histolab_ratp_per001_198107
+  title: 'RATP, Bulletin d''information et de documentation, juillet-août-septembre 1981, cote FRAHRATP_PER001_198107 (Histolab) : « Les travaux de gros œuvre du prolongement de la ligne B du RER de Châtelet-Les Halles à Gare du Nord »'
+  url: https://ratp.histolab.fr/uploads/r/null/2/9/4/29473c7cde28ec22e30cb9a9c2c1b083d72d672bc214cdd301c8671f5dc86d02/FRAHRATP_PER001_198107.pdf
+  notice: https://ratp.histolab.fr/index.php/juillet-aout-septembre-1981
+  format: PDF (64 p., texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 29473c7cde28ec22e30cb9a9c2c1b083d72d672bc214cdd301c8671f5dc86d02
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_198107/FRAHRATP_PER001_198107.pdf
+  layer: pedestrian
+  note: 'Accès sud (deux salles superposées 70 m x 24 m) et accès nord vers La Chapelle (souterrain de 6,25 m d''ouverture et 120 m, débouché par escaliers mécaniques et un escalier fixe). 7 faits (gdn_eq_022 à 028). SHA-256 conforme à l''adresse.'
+  expected_contribution: texte descriptif coté (dimensions des salles et du couloir)
+  useful_pages:
+  - page_pdf: 15
+    nature: 'texte : consistance des ouvrages (accès sud, accès nord)'
+  - page_pdf: 21
+    nature: 'texte : accès sud, deux salles superposées 70 x 24 m'
+  - page_pdf: 22
+    nature: 'texte : accès nord vers La Chapelle ; photo des salles des accès sud (lecture seule)'
+- id: histolab_ratp_per001_198201
+  title: 'RATP, Bulletin d''information et de documentation, janvier-février-mars 1982, cote FRAHRATP_PER001_198201 (Histolab) : « Inauguration du prolongement de la ligne B du RER à Gare du Nord »'
+  url: https://ratp.histolab.fr/uploads/r/null/c/0/8/c08680f11f4e04c7a79c0453dfb9eb6101f1639f9d54b3c6c2a8e9ba5fdaa5c5/FRAHRATP_PER001_198201.pdf
+  notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1982
+  format: PDF (72 p., texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: c08680f11f4e04c7a79c0453dfb9eb6101f1639f9d54b3c6c2a8e9ba5fdaa5c5
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_198201/FRAHRATP_PER001_198201.pdf
+  layer: pedestrian
+  note: 'Gare de 320 m x 50 m, quatre niveaux superposés, quais RER « à 13 m de profondeur », accès sud 70 x 24 m, tunnel de 170 m vers La Chapelle (ouvert en 1981). Coupe schématique p. 10-11 (lecture seule). 5 faits (gdn_eq_029 à 033).'
+  expected_contribution: texte descriptif (niveaux, liaisons) ; coupe schématique
+  useful_pages:
+  - page_pdf: 10
+    nature: 'texte : dimensions de la gare ; coupe en travers schématique'
+  - page_pdf: 11
+    nature: 'texte : les quatre niveaux et leur rôle'
+  - page_pdf: 12
+    nature: 'texte : correspondances RATP-SNCF (accès sud, tunnel de La Chapelle)'
+- id: mrae_avis_gdn_2019
+  title: 'MRAe Île-de-France, avis délibéré du 4 septembre 2019 sur le projet de transformation et d''extension de la gare du Nord (Paris 10e)'
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/190904_mrae_avis_sur_projet_transformation_et_extension_gare_du_nord_paris_10_.pdf
+  format: PDF (16 p.)
+  license: inconnue (avis administratif publié ; réutilisation des informations publiques libre par défaut, CRPA L321-1, D-016)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 33ed285cb6d7aed4c979d6fadff988d9a85eb28ae6788a23c67f799448281b80
+  access: ok
+  access_state: ok
+  file: data/raw/mrae_avis_gdn_2019/avis_mrae_2019.pdf
+  layer: pedestrian
+  note: 'Nomenclature des niveaux de la gare en 2019 (métro -1 et -2, RER B/D -3, Transmanche et gare routière +1), d''après l''étude d''impact (partie 1, p. 76). 3 faits (gdn_eq_041 à 043). robots.txt du domaine : seul /ecrire/ interdit.'
+  expected_contribution: texte descriptif (niveaux nommés)
+  useful_pages:
+  - page_pdf: 9
+    nature: 'texte : desserte de la gare par niveau'
+  - page_pdf: 13
+    nature: 'texte : niveaux N00, S01, S02 (modélisation des flux)'
+- id: mrae_avis_gdn_2021
+  title: 'MRAe Île-de-France, avis du 15 juillet 2021 sur le projet modifié de transformation de la gare du Nord (n° 2021-1706)'
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/2021-07-15_avis_projet_modifie_gare_du_nord_final.pdf
+  format: PDF (20 p.)
+  license: inconnue (avis administratif publié)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 5f15ded0d0f9c5de8c03ed433e4ab3c592d882c0aa8419e505a0458e08df196d
+  access: ok
+  access_state: ok
+  file: data/raw/mrae_avis_gdn_2021/avis_mrae_2021.pdf
+  layer: pedestrian
+  note: 'Liaisons verticales projetées (S02-N00 ; N00-S01 vers M4/M5). Projet abandonné en septembre 2021 (Wikipédia). 1 fait (gdn_eq_070).'
+  expected_contribution: texte descriptif (projet)
+  useful_pages:
+  - page_pdf: 6
+    nature: 'texte : restructuration des liaisons verticales'
+- id: pref_ce_rapport_gdn_2020
+  title: 'Commission d''enquête, rapport du 25 février 2020, enquête publique préalable au permis de construire du projet de transformation de la gare du Nord (dossier E19000010/75), préfecture de la région Île-de-France'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/ile-de-france/irecontenu/telechargement/67500/441496/file/1-Rapport%20Gare%20duNord.pdf
+  format: PDF (241 p.)
+  license: inconnue (document administratif publié)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 2777220bd810ce57b7a6aaa2d4bf5415c32dd3deb6b0cb3108890adb4568a0ba
+  access: ok
+  access_state: ok
+  file: data/raw/pref_ce_rapport_gdn_2020/rapport_commission_enquete.pdf
+  layer: pedestrian
+  note: 'Niveaux S01, S02, S03, N00, N01 ; salle d''échanges RER au niveau -2 ; couloir M4 au S02 ; ascenseurs du passage couvert vers la salle d''échange et Magenta ; recopie (avec une erreur) le tableau des liaisons verticales de la FNAUT, confirmé par le maître d''ouvrage. robots.txt du domaine : rien d''interdit. 10 faits (gdn_eq_044 à 053).'
+  expected_contribution: texte descriptif (niveaux nommés, liaisons, équipements)
+  useful_pages:
+  - page_pdf: 46
+    nature: 'texte : 61 ascenseurs et 113 escaliers mécaniques projetés ; souterrain Maubeuge ; 3 ascenseurs salle d''échange RER - Magenta'
+  - page_pdf: 51
+    nature: 'tableau : décompte des liaisons verticales avant/après (recopie de la FNAUT)'
+  - page_pdf: 52
+    nature: 'texte : escalier fixe de 4 m entre N0 et S01'
+  - page_pdf: 68
+    nature: 'texte : réponse du maître d''ouvrage, Mass Transit (4 escaliers mécaniques mezzanine - Transilien)'
+  - page_pdf: 72
+    nature: 'texte : couloir d''accès au quai sud de la ligne 4 au S02'
+  - page_pdf: 73
+    nature: 'texte : accès aux quais M4 côtés nord et sud depuis S01 et S02'
+  - page_pdf: 81
+    nature: 'texte : salle d''échanges RER au niveau -2 ; plateau des voies 30 à 36'
+  - page_pdf: 217
+    nature: 'texte : trois niveaux de sous-sol S01, S02, S03'
+- id: pref_gdn_fnaut_contribution_3084
+  title: 'AUT / FNAUT Île-de-France, avis « Gare du Nord 2024 », contribution n° 3084 à l''enquête publique (2019)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/ile-de-france/irecontenu/telechargement/67451/441300/file/contribution%203084%20FNAUT%20IDF.pdf
+  format: PDF (12 p.)
+  license: inconnue (contribution d'association publiée par la préfecture)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9814a7f8e8e4965219c2d28378c5ac8767385211c5bd39c725c87ab1d0791dd3
+  access: ok
+  access_state: ok
+  file: data/raw/pref_gdn_fnaut_contribution_3084/contribution_3084_FNAUT_IDF.pdf
+  layer: pedestrian
+  note: 'Tableaux des escaliers mécaniques, fixes et ascenseurs entre N01, N00, S01 et S02, avant et après projet, d''après StatioNord. Seule source trouvée qui compte les liaisons verticales existantes. 11 faits (gdn_eq_054 à 064).'
+  expected_contribution: texte descriptif chiffré (nombre d'équipements par paire de niveaux)
+  useful_pages:
+  - page_pdf: 3
+    nature: 'texte : accès existants (tunnel Maubeuge, 181 rue du Faubourg-Saint-Denis)'
+  - page_pdf: 4
+    nature: 'tableaux : liaisons verticales avant/après'
+  - page_pdf: 5
+    nature: 'texte : commentaires des tableaux ; quais RER sans accès nord'
+- id: pref_gdn_annexe07_fnaut
+  title: 'SA Gare du Nord 2024, annexe 07 « Observations complémentaires sur la contribution de la FNAUT Île-de-France » (pièce du rapport d''enquête, 2020)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/ile-de-france/irecontenu/telechargement/67484/441432/file/Annexe%2007%20-%20Observations%20compl%C3%A9mentaires%20contribution%20FNAUT.pdf
+  format: PDF (37 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0a0f151fa571d810e37a2205858830d44addab4f1231d624403ad837b14e8952
+  access: ok
+  access_state: ok
+  file: data/raw/pref_gdn_annexe07_fnaut/annexe07_observations_fnaut.pdf
+  layer: pedestrian
+  note: 'Réponse du maître d''ouvrage : trémie sud-est, accès est et ouest de la ligne 4, accès du 181 rue du Faubourg-Saint-Denis, 8 CAB dans le couloir de la ligne 2, accès nord S3-S2 sous-utilisés. Plans de flux (lecture seule). 5 faits (gdn_eq_065 à 069).'
+  expected_contribution: texte descriptif ; plans de flux (lecture seule)
+  useful_pages:
+  - page_pdf: 3
+    nature: 'texte : angle sud-est, trémie vers métro et RER'
+  - page_pdf: 4
+    nature: 'texte : circulations verticales directes S2 - N01 projetées'
+  - page_pdf: 6
+    nature: 'texte et légende : accès 181 Faubourg-Saint-Denis, CAB du couloir de la ligne 2'
+  - page_pdf: 15
+    nature: 'texte : liaisons S2-S3 remises à niveau en 2015, accès nord sous-utilisés'
+- id: arep_lhyp_fref_paris_nord_2022
+  title: 'AREP L''hypercube, fiche de référence « Gare de Paris Nord » (étude de confort au vent et thermique, 2022)'
+  url: https://lhypercube.arep.fr/files/Fiches_ref/FRef_LHYP_PARIS-NORD_2022.pdf
+  format: PDF (2 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: e4bd29fc20a68778dbf16b457f68cc0e79220f38f2e928d737d1b18246b97b03
+  access: ok
+  access_state: ok
+  file: data/raw/arep_lhyp_fref_paris_nord_2022/FRef_LHYP_PARIS-NORD_2022.pdf
+  layer: null
+  note: 'Lue : aucune donnée sur les espaces souterrains (surface d''étude 50 000 m², halle). Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: web_paris_tunnel_pieton_gde_gdn_2027
+  title: 'Ville de Paris, « Un tunnel piéton reliera les gares de l''Est et du Nord en 2027 » (page mise à jour le 17/04/2026)'
+  url: https://www.paris.fr/pages/un-tunnel-pieton-reliera-les-gares-de-l-est-et-du-nord-en-2027-34968
+  format: HTML
+  license: inconnue (site de la Ville de Paris ; pas de licence affichée sur la page)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 8d5dcc13399eb4ff6be653265fbd846c1c0d23e612b43f3305805e685a310d91
+  access: ok
+  access_state: ok
+  file: data/raw/web_paris_tunnel_pieton_gde_gdn_2027/page.html
+  layer: pedestrian
+  note: 'Tunnel de 56 m x 5,5 m depuis le niveau -2 de Magenta, mise en service mars 2027 ; 2 escaliers mécaniques et 1 ascenseur rue d''Alsace (fin 2023). robots.txt : rien d''interdit. 4 faits (gdn_eq_071 à 074).'
+  expected_contribution: texte descriptif coté
+  useful_pages: []
+- id: web_france3_tunnel_gde_gdn_2025
+  title: 'France 3 Paris Île-de-France, « 500 mètres en 5 minutes : le tunnel qui va révolutionner le transfert entre gare du Nord et gare de l''Est », 28 novembre 2025'
+  url: https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/500-metres-en-5-minutes-le-tunnel-qui-va-revolutionner-le-transfert-entre-gare-du-nord-et-gare-de-l-est-3256024.html
+  format: HTML
+  license: droits réservés (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: c6112387b5b2535b1a02158f66727a0107a177658eea6f1b6f30d6fb6ad01d23
+  access: ok
+  access_state: ok
+  file: data/raw/web_france3_tunnel_gde_gdn_2025/page.html
+  layer: pedestrian
+  note: 'Référence [11] de Wikipédia FR Gare de Magenta. Traversée souterraine « à peu près 50 mètres », ouverture mars 2027. 1 fait (gdn_eq_075).'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wayback_revue_travaux_eole_betons_magenta
+  title: 'Revue Travaux n° 744 (juillet-août 1998), « Eole : les bétons architecturaux de la gare Magenta » : page de présentation (copie web.archive.org du 12/04/2020)'
+  url: http://web.archive.org/web/20200412071955/http://www.revue-travaux.fr/tunnels/eole--les-betons-architecturaux-de-la-gare-magenta/
+  url_origin: http://www.revue-travaux.fr/tunnels/eole--les-betons-architecturaux-de-la-gare-magenta/
+  format: HTML (résumé seulement)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: d32f497f5ca8de61bfda74260c177b4daef4c73202b1f630819455307c709f59
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_revue_travaux_eole_betons_magenta/page.html
+  layer: null
+  note: 'Référence [7] de Wikipédia FR Gare de Magenta. Site d''origine disparu (redirige vers une page générique de la FNTP) : lecture par web.archive.org admise (D-010). Le résumé redit « 30 m de profondeur » (déjà connu : apport_divers_001, web_structurae_magenta_web_1) : aucun fait nouveau. Le PDF de l''article n''a pas été obtenu (voir a_telecharger_gare_du_nord.jsonl).'
+  expected_contribution: 'texte descriptif (le PDF de l''article reste à lire)'
+  useful_pages: []
+- id: garesetconnexions_magenta_etat_equipements
+  title: 'SNCF Gares & Connexions, pages « état des équipements » et « infos pratiques » des gares Magenta et Paris-Nord'
+  url: https://www.garesetconnexions.sncf/fr/gares-services/magenta/etat-equipements
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: null
+  note: 'Le domaine renvoie une page de test anti-robot (captcha-delivery) dès robots.txt ; non contourné. Un moteur de recherche résume la page Magenta par « 39 escalators en service, 3 hors service » : piste non lue, aucun fait.'
+  expected_contribution: 'nombre et emplacement des escaliers mécaniques de Magenta'
+  useful_pages: []
+- id: idfm_pole_gdn_gde_fiche_2018
+  title: 'Île-de-France Mobilités, fiche projet 2018 « Pôle Gare du Nord - Gare de l''Est » et note « gare de l''Est - gare du Nord, une correspondance en moins de 6 minutes et 100 % accessible »'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/f8b37e18-319d-47e6-ab43-3e7170466a3d_FP-2018_Pole-GDN-GDE_MEL.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: null
+  note: 'Domaine bloqué aux automates (page Cloudflare « Sorry, you have been blocked » dès robots.txt). Inscrit sur a_telecharger_gare_du_nord.jsonl.'
+  expected_contribution: 'texte descriptif et plans du pôle (liaisons Magenta - gare du Nord - gare de l''Est)'
+  useful_pages: []

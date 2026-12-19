@@ -1,0 +1,66 @@
+# Propositions pour le Modeleur : pôle pigalle (Pigalle : M2, M12). Documentaliste, 2026-12-14, lot deux_lignes_a_equipements.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/deux_lignes_a_equipements_faits.jsonl (dla_eq_001 à dla_eq_007) et faits plus
+# anciens cités par leur identifiant (m2_056 à m2_059, v4_x_007, agy_pr_008, or_046). Aucune valeur mesurée sur un dessin.
+#
+# Ce qu'OpenStreetMap décrit (reports/hub_interiors.md ; data/interim/parts/features_hubs.parquet) : pôle « accès et
+# liaisons seulement », 68 objets (36 couloirs, 20 escaliers, 2 escaliers mécaniques, 10 salles), une seule composante.
+# Niveaux OSM : quais M2 level -2, quais M12 level -4 ; escaliers mécaniques -3 vers -4 et -1 vers -3 ; salles aux
+# levels -1 à -4. 23 objets supposés (38 % des mètres), aucun documenté.
+#
+# Ordre vertical écrit : M12 SOUS la M2, au croisement à l'ouest de la station M2, presque à angle droit. Cinq phrases :
+# m2_057 (Wikipédia fr, page station, sans référence) ; dla_eq_005 (Wikipédia fr « Ligne 12 », réf. Tricoire 1999 p. 302) ;
+# dla_eq_006 (Wikipédia de) ; dla_eq_002 (Génie civil 1906, projet) ; dla_eq_004 (Mémoires des ingénieurs civils 1905,
+# projet). Aucune source ne contredit. L'appui or_046 (chasseur) peut citer dla_eq_005 au lieu de la seule page station.
+#
+# Hauteur entre les deux lignes : NON écrite. Écrit : quais M12 à 13 m sous le sol en 1911 (v4_x_007) ; M2 « à faible
+# profondeur » (dla_eq_007, qualitatif). Rail M2 mesuré sur un profil de 1903 (agy_pr_008, 56,71, mesure graphique,
+# D-015) : ne pas en tirer d'écart avec la M12.
+# Ascenseurs d'origine : AUCUN écrit pour Pigalle. Le cahier des charges du Nord-Sud imposait des ascenseurs au-delà de
+# 12 m sol-quai (dla_eq_003) ; le projet de 1906 n'en prévoyait qu'à Abbesses ; la Revue électrique (1911) annonce pour
+# Pigalle un escalier mécanique (dla_eq_001), pas d'ascenseur.
+
+propositions:
+
+- id: dla_pig_ordre_m12_sous_m2
+  link_kind: constraint
+  station: pigalle
+  display_name: ordre vertical au croisement M2 / M12 (M12 dessous)
+  written:
+    - "M12 sous le tunnel de la M2, croisé perpendiculairement (m2_057 ; dla_eq_006)"
+    - "station M12 en courbe sous la ligne 2 et sous un collecteur, réf. Tricoire 1999 p. 302 (dla_eq_005)"
+    - "en 1905-1906 déjà, le Nord-Sud s'enfonce place Pigalle pour passer sous la M2 Nord (dla_eq_002, dla_eq_004)"
+  assumed: "écart vertical entre les deux tunnels (non écrit)"
+  osm: "Cohérent avec OSM (quais M2 level -2, quais M12 level -4). Rien à ajouter au dessin."
+  action: annoter (ordre écrit et référencé ; source de première main de 1905-1906)
+
+- id: dla_pig_escalier_mecanique_m12
+  link_kind: link
+  station: pigalle
+  display_name: escalier mécanique desservant les quais M12 (prévu en 1911)
+  written:
+    - "quais M12 « desservis par un escalier mécanique », à 13 m sous le sol (dla_eq_001 ; profondeur v4_x_007), état 1911 (projet à la veille de l'ouverture)"
+  assumed: "extrémités (salle ou rue), dénivelée de l'appareil, existence actuelle de cet appareil"
+  osm: "Deux escaliers mécaniques OSM (level -1 vers -3 et -3 vers -4) côté M12 : garder ceux d'OSM ; le fait date l'équipement mécanique du Nord-Sud dès l'origine."
+  action: annoter (date et nature ; aucune valeur à poser)
+
+- id: dla_pig_halls
+  link_kind: hall
+  station: pigalle
+  display_name: deux halls d'accueil distincts (CMP pour la M2, Nord-Sud pour la M12)
+  written:
+    - "deux halls d'accueil distincts (m2_056) ; entrée orientale (Guimard) donnant accès direct aux quais M2 seulement (m2_059)"
+  assumed: "dimensions et niveaux des halls"
+  osm: "OSM décrit des salles aux levels -1 et -2 : probablement ces halls. Ne pas doubler ; aucun ajout."
+  action: rien (OSM suffit)
+
+- id: dla_pig_couloir_correspondance
+  link_kind: link
+  station: pigalle
+  display_name: couloirs de correspondance M2 - M12
+  written:
+    - "aucune longueur, aucun nombre de marches écrit (couloirs rénovés en 2005, Wikipédia, sans dimension)"
+  assumed: "tout"
+  osm: "Couloirs OSM levels -1 à -4 : garder OSM."
+  action: rien

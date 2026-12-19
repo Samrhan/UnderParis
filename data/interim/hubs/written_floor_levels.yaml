@@ -1,0 +1,123 @@
+# Levels d'OpenStreetMap calés sur une dénivelée ÉCRITE depuis un quai du modèle (demande de l'utilisateur : « l'espace
+# d'arrivée se place à quai ± dénivelée écrite »). Lue par pipeline/export/hub_interiors.py (points_ecrits).
+#
+# Règles :
+# - Le quai de départ et la dénivelée sont écrits (`faits`) ; le RAPPROCHEMENT entre le level OSM et l'espace du texte est
+#   supposé et dit tel (`rapprochement`).
+# - Le level reçoit un point fixe de l'échelle des niveaux du pôle : altitude = quai du modèle (médiane) + dz. Méthode
+#   `niveau_converti` (valeur déduite, pas une cote). Aucun ancien repère converti, rien mesuré sur un plan (D-015).
+# - Un level déjà tenu par un quai du modèle n'est jamais recalé (un quai ne bouge pas) ; un point écrit non monotone avec
+#   le sol et les quais est écarté par l'échelle. Dans les deux cas : dit au rapport, jamais forcé.
+# - La règle de couverture type (plancher 3 m sous le relief) n'abaisse pas un level calé : l'écart est signalé.
+# - N'agit que sur le pôle nommé : les autres pôles ne changent pas.
+#
+# Champs : id, pole, station (station de l'échelle), level, depuis {station, ligne} | {quai_id}, dz (m, positif =
+#   au-dessus du quai), sigma_ecart, objet (texte court de la chaîne écrite), faits, source_ids, rapprochement,
+#   recoupements [texte], desaccords [texte], applique (false : entrée gardée mais non appliquée, avec `motif`).
+
+floor_levels:
+
+- id: gde_level_pas_perdus
+  hub: gare_de_l_est
+  station: gare_de_l_est
+  level: -1
+  from: {station: gare_de_l_est, line: M7}
+  dz: 4.25
+  sigma_deviation: 0.5
+  object: "couloir de sortie au niveau du quai M7 direction Ivry, puis deux escaliers mécaniques de 4,25 m vers la salle des pas perdus (1975)"
+  facts: [gde_eq_018, gde_eq_021, gde_eq_012, gde_eq_028, gde_eq_030]
+  source_ids: [histolab_ratp_per001_197501]
+  matching: "supposé : le level -1 d'OSM (grandes salles sans nom reliées aux quais de la gare par des escaliers mécaniques) est rapproché de la salle des pas perdus souterraine de 1930 ; le couloir de sortie est écrit au niveau du quai M7 direction Ivry, pris à l'altitude des quais M7 du modèle (les deux quais M7 ont la même)"
+  cross_checks:
+    - "par la ligne 4 : quai M4 du modèle + 6 m (escaliers mécaniques côté Clignancourt, gde_eq_019) + 4,25 m ; ou + 5,65 m (côté Orléans, gde_eq_020) + 4,25 m"
+    - "schéma de 1975 : niveaux ronds (37) quais M5/M7 et (41) pas perdus, soit 4 en valeurs rondes (repère non écrit, différence seule)"
+  disagreements:
+    - "le texte met la salle des billets RATP 1,60 m sous les pas perdus (gde_eq_011) ; le schéma (40) et (41), soit 1 en valeurs rondes ; si elle est au level -1 d'OSM, elle est calée trop haut d'autant"
+
+# ------------------------------------------------------------------ Saint-Michel - Notre-Dame (revue RATP Études-Projets 1987 et 1988)
+# Entrées préparées par le Modeleur précédent (reports/interior-modeler/saint_michel_rail_station_of_is_bastille.md).
+- id: smn_level_salle_echanges
+  hub: saint_michel_notre_dame
+  station: saint_michel_notre_dame
+  level: -3
+  from: {station: saint_michel_notre_dame, line: RER B}
+  dz: 12.5
+  sigma_deviation: 0.5
+  object: "deux gaines à escaliers mécaniques de 12,50 m entre les quais du RER B et la salle des échanges B-C (1987 : « dénivelée de 12,50 m environ » ; 1988 : 12,50 m d'élévation)"
+  facts: [smn_eq_015, smn_eq_068, smn_eq_012]
+  source_ids: [histolab_ratp_per003_198701, histolab_ratp_per003_198801]
+  matching: "supposé : la salle OSM du level -3 (relation 13760536), seule salle entre les quais RER C (level -2) et RER B (level -6), atteinte par les escaliers mécaniques montant des quais B, est rapprochée de la salle des échanges"
+  cross_checks:
+    - "cotes de la figure 12 (tenues pour NGF par recoupement écrit) : salle (21.50) - quai B (8.90) = 12,60 m ; la cote (21.50) seule donnerait le même plancher à 0,01 m près"
+  disagreements:
+    - "le palier de l'accès sud est aussi au level -3 d'OSM, mais sa cote (20.50, smn_eq_048) est 1 m sous celle de la salle : un seul level, deux cotes ; le palier garde l'écart (rapporté)"
+    - "profondeur « 13 m environ » (1988) contre sol (35.15) - salle (21.50) = 13,65 m (même figure)"
+
+- id: smn_level_petit_pont
+  applied: false
+  rationale: "essayé le 2026-12-14 : le level -1 calé (33,10 m) passe au-dessus des objets du level -0,5 que la règle de couverture abaisse près de la berge (29,2 m) et du relief le plus bas de quatre groupes (31,9 à 35,4 m) ; pipeline.checks signale niveaux_ordonnes (niveaux -1 et -0,5 de la station). Garde non forcée : entrée gardée, non appliquée"
+  hub: saint_michel_notre_dame
+  station: saint_michel_notre_dame
+  level: -1
+  from: {station: saint_michel_notre_dame, line: RER C}
+  dz: 4.45
+  sigma_deviation: 0.5
+  object: "salle des billets Petit Pont au-dessus des voies du RER C : Billets (32.70) - Quai (28.25), même figure 42 (1987)"
+  facts: [smn_eq_054, smn_eq_052, smn_eq_006]
+  source_ids: [histolab_ratp_per003_198701]
+  matching: "supposé : la salle OSM du level -1 au pied de l'accès 3 Petit Pont Notre-Dame (way 421837399) est rapprochée de la salle des billets Petit Pont ; quel quai porte la cote (28.25) n'est pas dit : médiane des quais RER C du modèle (un seul quai à level)"
+  cross_checks:
+    - "la cote (32.70) seule placerait le plancher 0,40 m plus bas : c'est l'écart du quai RER C du modèle à la cote (28.25)"
+  disagreements:
+    - "escaliers fixes vers le quai C de 4,60 m (nord) et 4,80 m (sud) écrits dans le texte, contre 4,45 m entre les deux cotes de la figure"
+
+# ------------------------------------------------------------------ Madeleine (fiche data/interim/hubs/propositions/madeleine.yaml)
+# Calage sur le quai de la ligne 12 (11 m sous le sol écrits, en accord avec le modèle), jamais sur la ligne 8 : le modèle met
+# la ligne 8 sous la ligne 12, contre quatre textes (ORDRES_CONNUS) ; voies à corriger par le Modélisateur.
+- id: mad_level_salle_billets_m12
+  hub: madeleine
+  station: madeleine
+  level: -1
+  from: {station: madeleine, line: M12}
+  dz: 7.75
+  sigma_deviation: 0.5
+  object: "deux escaliers mécaniques de sortie de 7,55 m et 7,95 m d'élévation des quais de la ligne 12 au niveau de la salle des billets (1971) ; 7,75 m = médiane des deux valeurs écrites"
+  facts: [cma_eq_013, cma_eq_014, cma_eq_015, cma_eq_016]
+  source_ids: [histolab_ratp_per001_197104]
+  matching: "supposé : les couloirs OSM du level -1 (sans quai, au-dessus des quais de la ligne 12 et vers la place) sont rapprochés du niveau de la salle des billets de la ligne 12 ; la médiane des deux élévations est une valeur déduite"
+  cross_checks:
+    - "projet de 1969 : escaliers aboutissant à 3 m sous la chaussée (cma_eq_020) ; 3 + 7,55 ou 7,95 = 10,55 à 10,95 m, contre quais à 11 m sous le sol (cma_eq_001)"
+  disagreements:
+    - "7,55 m (ouest) et 7,95 m (est) : deux appareils, même niveau d'arrivée écrit ; l'écart de 0,40 m n'est pas expliqué (quais ou paliers à des niveaux différents) : chaque escalier garde sa valeur, le level prend la médiane"
+
+# Sols de référence ÉCRITS (cote de sol d'une figure, NGF écrite ou tenue pour NGF par un recoupement écrit et vérifié) :
+# remplacent le 10e centile du relief IGN comme point fixe « level 0 » de l'échelle d'une station nommée. Les objets de
+# surface gardent l'altitude du relief IGN à leur point. Champs : id, pole, station, ngf, objet, faits, source_ids, texte_ngf.
+# ------------------------------------------------------------------ Porte Maillot (étude d'impact d'Eole, 2018 ; coupe de la gare RER E)
+- id: pm_level_coursives
+  hub: porte_maillot
+  station: porte_maillot
+  level: -2
+  from: {station: porte_maillot, line: RER E}
+  dz: 18.033
+  sigma_deviation: 0.5
+  object: "sol fini des quais RER E +11,770 et sol fini des coursives (niveau -2 de la gare) +29,803, même coupe de l'étude d'impact (état projeté 2018)"
+  facts: [apport_eole_eia_2018_069, apport_eole_eia_2018_074, apport_eole_eia_2018_081, apport_eole_eia_2018_080]
+  source_ids: [apport_eole_eia_2018]
+  matching: "supposé : le level -2 d'OSM, où arrivent les huit grands escaliers mécaniques partis des quais RER E (level -6), est rapproché des coursives nord et sud de la gare (niveau -2 de l'étude d'impact), d'où partent les escaliers vers les quais ; les numéros de niveau d'OSM et de l'étude ne se convertissent pas l'un en l'autre"
+  cross_checks:
+    - "quai M1 +28,130 sur la même coupe : coursives 1,67 m au-dessus du quai M1 (contrôle, au rapport)"
+  disagreements:
+    - "cotes d'un état projeté (2018) ; la gare est en service depuis 2024 : écart possible avec l'ouvrage construit, non écrit"
+
+
+grounds:
+
+- id: smn_sol_figure_12
+  hub: saint_michel_notre_dame
+  station: saint_michel_notre_dame
+  ngf: 35.15
+  object: "sol (35.15) au-dessus de la salle des échanges, figure 12 (1987)"
+  facts: [smn_eq_044]
+  source_ids: [histolab_ratp_per003_198701]
+  text_ngf: "cote de figure sans mention NGF, tenue pour NGF par recoupement écrit (étiage 26,50 NGF dans le texte, (26.50) sur la figure), vérifié par le Vérificateur"

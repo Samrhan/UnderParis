@@ -1,0 +1,212 @@
+# Pages lues au navigateur intégré par l'agent principal, à la demande de l'utilisateur (D-025). 2026-12-13.
+sources:
+- id: navigateur_ratp_rer_b_cite_universitaire
+  title: 'RER B : les accès aux quais reconfigurés et redimensionnés à Cité Universitaire | RATP'
+  url: https://www.ratp.fr/rer-b-cite-universitaire
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7598ee93eefeed34a2d871d1fcb273c7a16620912b9b4104a063d62af7b30f90
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_rer_b_cite_universitaire/page.txt
+  perimeter: Cité Universitaire (RER B)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_ratp_val_de_fontenay_modernisation
+  title: 'Modernisation de la gare RER A de Val de Fontenay : ouvrir la gare aux changements | RATP'
+  url: https://www.ratp.fr/modernisation-du-reseau/modernisation-gare-rer-a-val-de-fontenay
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 391b3a11722cc8702a859fba749910c952072f32fa33c902609571775de1f19b
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_val_de_fontenay_modernisation/page.txt
+  perimeter: Val de Fontenay (RER A)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_ratp_neuilly_plaisance_transformation
+  title: La gare de Neuilly-Plaisance se transforme | RATP
+  url: https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/la-gare-de-neuilly-plaisance-se-transforme
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3ca22e4bf4ccdb755582a80a93e652602d3e53a05bb660e1e46a886b67ed2406
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_neuilly_plaisance_transformation/page.txt
+  perimeter: Neuilly-Plaisance (RER A)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_ratp_histoire_ligne_3
+  title: 'Une ligne, une histoire : la ligne 3 du métro | RATP'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-metro-ligne-3
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 1dbe67f31082985fb95fd8d52bdd072ee620aeec6b795ce7e78d8dd4a35cb5a7
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_histoire_ligne_3/page.txt
+  perimeter: 'Ligne 3 et 3 bis : Gambetta - Porte des Lilas'
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_ratp_histoire_station_gambetta
+  title: 'Un jour, une station : Gambetta, la grande station qui a mangé la petite | RATP'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-gambetta
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 27a97306913100725366ad9d525309fd4c46d5af9036bf49b22fb472a853d829
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_histoire_station_gambetta/page.txt
+  perimeter: Gambetta (ligne 3)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_ratp_travaux_republique
+  title: La station République fait peau neuve | RATP
+  url: https://www.ratp.fr/travaux-station-metro-republique
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 1cb774688761e542cfe8cad5473a31cb6043ad04ab55c536cbeb05911da2d7ce
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_travaux_republique/page.txt
+  perimeter: République
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_ratp_ascenseurs_mairie_de_montrouge
+  title: État des ascenseurs du Métro 4 à la station Mairie de Montrouge | RATP
+  url: https://www.ratp.fr/services/etat-equipement/metro/4/ITIV_IDFM_C01374_A_-1939691571/ART_IDFM_45904
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 11a2dea8b4e988a2fd63b1bf58e1781b319d347ba916289b20f1fc4dfc0987ef
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_ascenseurs_mairie_de_montrouge/page.txt
+  perimeter: Mairie de Montrouge (ligne 4)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_ratp_ascenseurs_pelleport
+  title: État des ascenseurs du Métro 3Bis à la station Pelleport | RATP
+  url: https://www.ratp.fr/services/etat-equipement/metro/3b/ITIV_IDFM_C01386_A_-1146732694/ART_IDFM_45630
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: f757080938e181b71bce648645d1f6e7180601c705b4eeeca7022443d3c1158f
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_ascenseurs_pelleport/page.txt
+  perimeter: Pelleport (ligne 3 bis)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_ratp_ascenseurs_buttes_chaumont
+  title: État des ascenseurs du Métro 7Bis à la station Buttes-Chaumont | RATP
+  url: https://www.ratp.fr/services/etat-equipement/metro/7b/ITIV_IDFM_C01387_R_-1936377335/ART_IDFM_45609
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3d2642f7f7c0d2e5358c79d47460bb92cf85cfa2ba727d02da36220f488d0821
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_ascenseurs_buttes_chaumont/page.txt
+  perimeter: Buttes-Chaumont (ligne 7 bis)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_ratp_ascenseurs_maison_blanche
+  title: État des ascenseurs du Métro 14 à la station Maison Blanche | RATP
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_A_1745407019/ART_IDFM_44057
+  format: texte de page web (extrait)
+  license: non précisée (site ratp.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3689a0e6749143c880c5e068705f5cfa7c0a2b77957c2e7b81ab7aff4ee4d6c9
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_ratp_ascenseurs_maison_blanche/page.txt
+  perimeter: Maison Blanche (lignes 14 et 7)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_structurae_mairie_de_saint_ouen_l14
+  title: Mairie de Saint-Ouen Metro Station (Line 14) (Saint-Ouen, 2020) | Structurae
+  url: https://structurae.net/en/structures/mairie-de-saint-ouen-metro-station-line-14
+  format: texte de page web (extrait)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 56f5097ad74c700b871a557221a53193cfe62b3c1a59f159e420076184dec11e
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_structurae_mairie_de_saint_ouen_l14/page.txt
+  perimeter: Mairie de Saint-Ouen (ligne 14)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_structurae_kremlin_bicetre_hopital
+  title: Kremlin-Bicêtre Hôpital Metro Station (Gentilly/Le Kremlin-Bicêtre, 2024) | Structurae
+  url: https://structurae.net/en/structures/kremlin-bicetre-hopital-metro-station
+  format: texte de page web (extrait)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: ba290c4521e4c1bed0120b837a765502d3f423068c78ac4aa5a65451dd8558f3
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_structurae_kremlin_bicetre_hopital/page.txt
+  perimeter: Hôpital Bicêtre (ligne 14)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_world_architects_kremlin_bicetre
+  title: Kremlin-Bicetre Station VIGUIER architecture urbanisme paysage
+  url: https://world-architects.com/fr/projects/view/kremlin-bicetre-station
+  format: texte de page web (extrait)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0a23e218f51fc8b5af4c5d27aaae6f0581d137767a3f74409bbb0acf33ba94fc
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_world_architects_kremlin_bicetre/page.txt
+  perimeter: Hôpital Bicêtre (ligne 14)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_idfm_cable_c1_pointe_du_lac
+  title: Pointe du Lac - Câble C1 – Créteil - Villeneuve-Saint-Georges | Île-de-France Mobilités
+  url: https://www.iledefrance-mobilites.fr/le-reseau/projets/cablec1/creteil--pointe-du-lac
+  format: texte de page web (extrait)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: d7d731bd99db25631d558b01614f4001b1ebc30d5f3ed1142c17b2ee1c568463
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_idfm_cable_c1_pointe_du_lac/page.txt
+  perimeter: Pointe du Lac (ligne 8)
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).
+- id: navigateur_gares_connexions_paris_saint_lazare
+  title: Paris Saint-Lazare | Gares & Connexions
+  url: https://www.garesetconnexions.sncf/fr/gares-services/paris-saint-lazare
+  format: texte de page web (extrait)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: e08838944d1046a4621ec7f563d829f1f1ceebbc027cb31e867b753d8a018111
+  access: ok
+  access_state: ok
+  file: data/raw/navigateur_gares_connexions_paris_saint_lazare/page.txt
+  perimeter: Paris Saint-Lazare
+  expected_contribution: texte descriptif
+  note: obtenu par le navigateur intégré, à la demande de l'utilisateur (D-025).

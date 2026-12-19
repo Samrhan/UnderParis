@@ -1,0 +1,332 @@
+# Sources nouvelles déclarées par le documentaliste, lot « la_defense_equipements ». Consultation : 2026-12-13.
+# Question : équipements chiffrés (escaliers mécaniques, ascenseurs, trottoirs roulants), salle d'échanges « Cœur Transport »,
+# quais de la ligne 1, gare du RER E sous le CNIT et ses liaisons, niveaux nommés du pôle de La Défense.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, non redéclarées (et relues pour ce lot) : histolab_ratp_per001_197003, histolab_ratp_per001_197111_brochure,
+# histolab_ratp_per001_197601, histolab_ratp_per001_197709, apport_eole_eia_2018_chap2, afgc_gare_cnit_2017 (aucun équipement),
+# iesf_eole_2020, bybeton_eole_cnit_2017, wikipedia_fr:Gare de la Défense, enpc_journee_pedagogique_2017 (toujours inaccessible :
+# robots.txt sans réponse ce jour), groupe-sncf (robots.txt 403, déjà noté).
+sources:
+- id: defense92_escalators_51127
+  title: 'Defense-92.fr, 14/03/2017 : « La Ratp continue son programme de remplacement des escalators de la gare de La Défense »'
+  url: https://www.defense-92.fr/?p=51127
+  format: HTML (texte gardé tel que servi)
+  license: inconnue (presse en ligne)
+  republishable: non
+  date: '2026-12-13'
+  sha256: e7ec6a3047727eebf2e044e426d43590a4f248d5e11a95c1f469473f5cdacab6
+  access: ok
+  access_state: ok
+  file: data/raw/defense92_escalators_51127/page.html
+  layer: pedestrian
+  note: Escaliers mécaniques de la sortie 4 Parvis-Esplanade entre le niveau intermédiaire (desserte des bus) et le parvis ; ascenseur
+    salle d'échanges - mezzanine - parvis au pied de la Grande Arche ; second ascenseur sortie 5 Calder-Miró. Faits ldf_eq_019 à ldf_eq_021.
+  expected_contribution: texte descriptif (liaisons verticales nommées, sans dénivelée)
+  useful_pages: []
+- id: defense92_lifting_48276
+  title: 'Defense-92.fr, 31/07/2016 : « La gare de La Défense s''offre un lifting à 1,5 million d''euros »'
+  url: https://www.defense-92.fr/?p=48276
+  format: HTML
+  license: inconnue (presse en ligne)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 5ce0f1323501b88ded41f58b50c6b84465c5a717d12ce1cc7a129ca506c70866
+  access: ok
+  access_state: ok
+  file: data/raw/defense92_lifting_48276/page.html
+  layer: pedestrian
+  note: Cinquantaine d'escaliers mécaniques, 34 000 m² de sol, renumérotation des sorties (F devient 5 Calder-Miró). Faits ldf_eq_022
+    à ldf_eq_024.
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: defense92_poste_gare_26067
+  title: 'Defense-92.fr, 11/12/2014 : « 400 000 euros investis pour moderniser le bureau de Poste de la gare de La Défense »'
+  url: https://www.defense-92.fr/?p=26067
+  format: HTML
+  license: inconnue (presse en ligne)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 1c54aa81d650e57b05f19db1ba9b1cd486b115225e01e0d72e13c56e7542d284
+  access: ok
+  access_state: ok
+  file: data/raw/defense92_poste_gare_26067/page.html
+  layer: pedestrian
+  note: Existence d'une mezzanine dans la grande salle d'échange (fait ldf_eq_025).
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: defense92_ligne1_30ans_72424
+  title: 'Defense-92.fr, 01/04/2022 : « Il y a trente ans la ligne 1 du métro atteignait La Défense »'
+  url: https://www.defense-92.fr/?p=72424
+  format: HTML
+  license: inconnue (presse en ligne ; photos RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 93b8296b89246e9ffa0d8adcd21cfcbe9f542518024a9813145627b7755ffc34
+  access: ok
+  access_state: ok
+  file: data/raw/defense92_ligne1_30ans_72424/page.html
+  layer: metro
+  note: Quais de la ligne 1 de part et d'autre de la salle d'échanges, quai d'arrivée côté CNIT, quai de départ côté Quatre Temps, voies
+    réunies au-delà de l'Arche ; coques réservées par l'EPAD (Michelet, sous les Quatre Temps). Faits ldf_eq_026 à ldf_eq_028.
+  expected_contribution: texte descriptif (position des quais de la ligne 1)
+  useful_pages: []
+- id: defense92_eole_cathedrale_formes_73769
+  title: 'Defense-92.fr, 09/09/2022 : « Sous le Cnit, la gare cathédrale d''Eole a pris ses formes »'
+  url: https://www.defense-92.fr/?p=73769
+  format: HTML
+  license: inconnue (presse en ligne)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 94f640d4000e308ed00c2630c7c3ba1ea3ce9219154c52343a651da4ed9196db
+  access: ok
+  access_state: ok
+  file: data/raw/defense92_eole_cathedrale_formes_73769/page.html
+  layer: rer
+  note: 56 escalators et une douzaine d'ascenseurs pour la gare RER E ; hauteur sous plafond 18 m (24 m avec les parties enterrées)
+    ; longueur 120 m ; mezzanine circulaire ; 120 poteaux du CNIT repris, 60 colonnes (l'AFGC 2017 écrit 110 poteaux et 48 piliers,
+    données de structure non reprises en faits). Faits ldf_eq_029 à ldf_eq_034.
+  expected_contribution: texte descriptif chiffré
+  useful_pages: []
+- id: defense92_avenir_gare_86182
+  title: 'Defense-92.fr, 21/01/2026 : « Paris La Défense et la RATP préparent un nouvel avenir pour la gare de La Défense »'
+  url: https://www.defense-92.fr/?p=86182
+  format: HTML
+  license: inconnue (presse en ligne)
+  republishable: non
+  date: '2026-12-13'
+  sha256: cb5d9b9e29a6e8e5c27c430523b62858b23abe06a51fb27eec04dd708b382f73
+  access: ok
+  access_state: ok
+  file: data/raw/defense92_avenir_gare_86182/page.html
+  layer: pedestrian
+  note: Contexte seulement (étude de réaménagement de la salle d'échange confiée à Grimshaw / Lafayette / Setec ; émergence Calder-Miró
+    sous verrière). Aucune dimension. Aucun fait.
+  expected_contribution: aucun (contexte)
+  useful_pages: []
+- id: defense92_coup_de_propre_45191
+  title: 'Defense-92.fr, 02/04/2016 : « Un coup de propre pour la gare de La Défense »'
+  url: https://www.defense-92.fr/?p=45191
+  format: HTML
+  license: inconnue (presse en ligne)
+  republishable: non
+  date: '2026-12-13'
+  sha256: dcf49fa3778587360c6a4d9a377a780f17e669551050423949a4251c97a5d7cf
+  access: ok
+  access_state: ok
+  file: data/raw/defense92_coup_de_propre_45191/page.html
+  layer: pedestrian
+  note: Contexte (rénovation de la fin des années 1990 rebaptisée « Coeur Transport »). Aucun fait.
+  expected_contribution: aucun (contexte)
+  useful_pages: []
+- id: webissimo_cerfa_v2_cle5b198f
+  title: 'Société des Grands Projets, demande d''examen au cas par cas et notice environnementale : déplacement de la gare La Défense
+    de la ligne 15 Ouest (février 2024), copie DRIEAT (webissimo)'
+  url: https://webissimo.developpement-durable.gouv.fr/IMG/pdf/cerfa_v2_cle5b198f.pdf
+  format: PDF (143 p.)
+  license: 'inconnue (document administratif publié ; « Classification : Interne GPE » en pied de page)'
+  republishable: non
+  date: '2026-12-13'
+  sha256: f1682ff70338397a8faf4fd2b49cf7304949a5cae42ceb1654c7e22b1f1b5abe
+  access: ok
+  access_state: ok
+  file: data/raw/webissimo_cerfa_v2_cle5b198f/cerfa_v2_cle5b198f.pdf
+  layer: pedestrian
+  note: Liaison basse de la future gare L15 vers les quais du RER A par le couloir Eole existant, avec un trottoir roulant par sens
+    ; interconnexion haute vers Cœur Transport. Longueurs non écrites. Faits ldf_eq_045 à ldf_eq_047.
+  expected_contribution: texte descriptif ; coupe longitudinale de la gare L15 (p. 43, non lue en image, hors pôle actuel)
+  useful_pages:
+  - page_pdf: 42
+    nature: 'texte : accès et interconnexions haute (Cœur Transport) et basse (RER A et E)'
+  - page_pdf: 43
+    nature: 'texte : itinéraires B et E, trottoir roulant dans chaque sens dans la liaison par le couloir Eole'
+  - page_pdf: 54
+    nature: 'texte : couloir haut en partie dans le niveau SS6 du parking Window'
+- id: wikipedia_fr:La Défense (métro de Paris)
+  title: 'Wikipédia FR : La Défense (métro de Paris) (page de la source générique wikipedia_fr)'
+  url: https://fr.wikipedia.org/wiki/La_Défense_(métro_de_Paris)
+  format: HTML (page /wiki/, déjà en cache)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 5b7b2a60e1aa48b4734e083c2a40fb9d6cafc4cc5e9f552d71c83ac41bb17a92
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/La Défense (métro de Paris).html
+  layer: metro
+  note: Quais de la ligne 1 « au niveau -1 », de part et d'autre de la salle d'échange ; quai d'arrivée plus étroit et un peu plus haut.
+    Faits ldf_eq_048, ldf_eq_049.
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_en:La Défense–Grande Arche
+  title: 'Wikipédia EN : La Défense station (redirection depuis La Défense–Grande Arche ; page de la source générique wikipedia_en)'
+  url: https://en.wikipedia.org/wiki/La_Défense–Grande_Arche
+  format: HTML (page /wiki/, déjà en cache)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 689da7732811ac1a85b31c82984235f8bed01ad65944a30b1f273ff49150747e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/La Défense–Grande Arche.html
+  layer: null
+  note: Tableau « Station layout » (mezzanine -2, M1 -3, RER A -4, RER E -5), en désaccord avec Wikipédia FR. Fait ldf_eq_056.
+  expected_contribution: texte (niveaux nommés par des rédacteurs)
+  useful_pages: []
+- id: boamp_24_137612
+  title: 'BOAMP, avis de marché 24-137612 (2024) : « Coeur Transport La Défense, faisabilité scénarios d''aménagement salle d''échanges
+    et accès »'
+  url: https://www.boamp.fr/telechargements/FILES/PDF/2024/12/24-137612.pdf
+  format: PDF (7 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0d549c0e175c530bbfa1b3f8427b2695cab68809358ba662b9191a061f7664b7
+  access: ok
+  access_state: ok
+  file: data/raw/boamp_24_137612/24-137612.pdf
+  layer: null
+  note: Avis administratif sans description physique de la salle. Aucun fait.
+  expected_contribution: aucun
+  useful_pages: []
+- id: idf_region_pole_defense_151487
+  title: 'Région Île-de-France, fiche « Pôle de La Défense : Aménagement et modernisation des transports » (vote 2019)'
+  url: https://www.iledefrance.fr/tous-les-services/ma-region-pres-de-chez-moi/transport-et-mobilite/151487-pole-de-la-defense-amenagement-et-modernisation-des-transports
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: f52b096f85e6360189522c186b2187e9339c7b577ed323f0d81e9d97963da67d
+  access: ok
+  access_state: ok
+  file: data/raw/idf_region_pole_defense_151487/page.html
+  layer: null
+  note: Résumé d'une ligne (études). Aucun fait.
+  expected_contribution: aucun
+  useful_pages: []
+- id: hal_these_bertrand_pac
+  title: B. Pac, thèse (2016), HAL tel-01384314
+  url: https://theses.hal.science/tel-01384314v1/file/These_Bertrand_PAC.pdf
+  format: PDF (461 p.)
+  license: inconnue (dépôt HAL, licence non relevée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 57abe1d2498b8738d7bd2b9eac76296b18089adf2a5f4285af883d1e84b858e6
+  access: ok
+  access_state: ok
+  file: data/raw/hal_these_bertrand_pac/These_Bertrand_PAC.pdf
+  layer: null
+  note: Une seule mention de la salle des échanges (citation de presse, sans dimension). Aucun fait.
+  expected_contribution: aucun
+  useful_pages: []
+- id: cpdp_grandparis_doc_a0c1
+  title: 'CPDP Grand Paris (2010), document NTSP_DOCUMENT_FILE_DOWNLOADA0C1 (étude citée par le moteur de recherche : niveaux de la
+    salle des échanges, des quais de la ligne 1 et du RER A)'
+  url: https://cpdp.debatpublic.fr/cpdp-grandparis/site/DEBATPUBLIC_GRANDPARIS_ORG/_SCRIPT/NTSP_DOCUMENT_FILE_DOWNLOADA0C1.PDF
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Hôte cpdp.debatpublic.fr sans réponse (robots.txt en délai dépassé, deux essais à 20 s et 40 s) ; hôte considéré fermé, comme
+    dans les lots précédents. Contenu connu seulement par l''extrait du moteur de recherche (salle des échanges vers 51,5 m ; pôle sur
+    4 niveaux) : non retenu comme fait. Inscrit dans a_telecharger_la_defense.jsonl.'
+  expected_contribution: coupes ou texte coté (niveaux de la salle, des quais M1 et RER A)
+  useful_pages: []
+- id: cpdp_grandparis_doc_a624
+  title: CPDP Grand Paris (2010), document NTSP_DOCUMENT_FILE_DOWNLOADA624
+  url: https://cpdp.debatpublic.fr/cpdp-grandparis/site/DEBATPUBLIC_GRANDPARIS_ORG/_SCRIPT/NTSP_DOCUMENT_FILE_DOWNLOADA624.PDF
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: Même hôte injoignable. Proposé par le moteur pour « salle d'échanges La Défense ».
+  expected_contribution: inconnu
+  useful_pages: []
+- id: cpdp_grandparis_doc_cb59
+  title: CPDP Grand Paris (2010), document NTSP_DOCUMENT_FILE_DOWNLOADCB59
+  url: https://cpdp.debatpublic.fr/cpdp-grandparis/site/DEBATPUBLIC_GRANDPARIS_ORG/_SCRIPT/NTSP_DOCUMENT_FILE_DOWNLOADCB59.PDF
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: Même hôte injoignable. Proposé par le moteur pour « Cœur Transport ».
+  expected_contribution: inconnu
+  useful_pages: []
+- id: cpdp_arcexpress_setec_003_24259
+  title: CPDP Arc Express (2010), setec-ingérop-xélis, note technique station (arc nord-ouest, tracé éloigné) 003-24259-I-P-EP2-313-C
+  url: https://cpdp.debatpublic.fr/cpdp-arcexpress/docs/etudes/etudes-insertion-traces-setec-ingerop-xelis/4-arc-nord-ouest/4-1_trace-eloigne/4-1-1_notes-technique-stations/003-24259-I-P-EP2-313-C.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: Même hôte injoignable. D'après l'extrait du moteur, décrit le pôle « sur quatre niveaux souterrains » sous l'esplanade.
+  expected_contribution: texte descriptif, peut-être coupe
+  useful_pages: []
+- id: ratp_etat_equipement_ldf
+  title: RATP, pages « État des ascenseurs » du RER A et du métro 1 à La Défense
+  url: https://www.ratp.fr/services/etat-equipement/rer/a/ITIV_IDFM_C01742_A_1851459148/ART_IDFM_470549
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: robots.txt l'autorise, mais le serveur répond 403 avec une page de test anti-robot (Cloudflare). Non contourné ; la page de
+    refus n'a pas été gardée. Seconde adresse (métro 1) https://www.ratp.fr/services/etat-equipement/metro/1/ITIV_IDFM_C01371_R_-711163579/ART_IDFM_470548,
+    même refus. Pourrait nommer chaque ascenseur et ses deux niveaux.
+  expected_contribution: texte (ascenseurs nommés, niveaux reliés)
+  useful_pages: []
+- id: architizer_ldf_grande_arche
+  title: Architizer, « La Défense Grande Arche station » (fiche de projet)
+  url: https://architizer.com/projects/la-defense-grande-arche-station/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: rer
+  note: 'robots.txt l''autorise, le serveur répond 403. D''après l''extrait du moteur, la fiche parle d''un des plus longs escaliers
+    mécaniques de France, pour une dénivelée de 25 m : non retenu comme fait (document non lu).'
+  expected_contribution: texte (dénivelée d'un escalier mécanique)
+  useful_pages: []
+- id: archello_ldf_grande_arche
+  title: Archello, « La Défense Grande Arche station » (fiche de projet)
+  url: https://archello.com/project/la-defense-grande-arche-station
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: rer
+  note: robots.txt lui-même servi derrière un test anti-robot (Cloudflare). Non contourné.
+  expected_contribution: texte
+  useful_pages: []

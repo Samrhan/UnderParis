@@ -1,0 +1,200 @@
+# Entités proposées par le lecteur de documents, lot gpe_avp_l15sud_livret1
+# (Société du Grand Paris, ligne 15 Sud, avant-projet du maître d'ouvrage, livret 1 sur 5, 7 mars 2016).
+# ENTITES.yaml ne contient que les entités du pôle Châtelet-Les Halles : aucune ne convient.
+# Dans le .jsonl, `entites`, `de` et `vers` restent vides ; la note de chaque fait porte
+# « entites_proposees=[...] », « de_propose= », « vers_propose= ». ENTITES.yaml n'est pas modifié.
+# `station` : identifiant de station du modèle (data/canonical/features.parquet) quand il existe.
+source_id: apport_sgp_avp_l15sud_livret1
+proposed_entities:
+- id: l15s_ligne
+  display_name: "Ligne 15 Sud (tronçon Pont de Sèvres – Noisy-Champs)"
+  type: line
+  alias: ["Ligne 15 Sud", "tronçon Pont de Sèvres – Noisy-Champs", "ligne rouge 15 Sud", "L15 Sud"]
+  station: null
+  facts: [gpe_avp_l15sud_livret1_p7_1, gpe_avp_l15sud_livret1_p7_2, gpe_avp_l15sud_livret1_p7_3, gpe_avp_l15sud_livret1_p18_1, gpe_avp_l15sud_livret1_p26_1, gpe_avp_l15sud_livret1_p38_1, gpe_avp_l15sud_livret1_p38_2, gpe_avp_l15sud_livret1_p38_3, gpe_avp_l15sud_livret1_p38_4, gpe_avp_l15sud_livret1_p40_1, gpe_avp_l15sud_livret1_p40_2, gpe_avp_l15sud_livret1_p41_1, gpe_avp_l15sud_livret1_p43_1]
+- id: l15s_gare_pont_de_sevres
+  display_name: "Gare Pont de Sèvres (ligne 15)"
+  type: rail_station
+  alias: ["Pont de Sèvres", "Pont-de-Sèvres"]
+  station: pont_de_sevres
+  facts: [gpe_avp_l15sud_livret1_p7_4, gpe_avp_l15sud_livret1_p22_1, gpe_avp_l15sud_livret1_p35_4, gpe_avp_l15sud_livret1_p45_16, gpe_avp_l15sud_livret1_p49_1]
+- id: l15s_gare_issy_rer
+  display_name: "Gare Issy RER (ligne 15)"
+  type: rail_station
+  alias: ["Issy RER"]
+  station: issy
+  facts: [gpe_avp_l15sud_livret1_p7_4, gpe_avp_l15sud_livret1_p7_5, gpe_avp_l15sud_livret1_p45_15]
+- id: l15s_gare_fort_d_issy_vanves_clamart
+  display_name: "Gare Fort d'Issy-Vanves-Clamart (ligne 15)"
+  type: rail_station
+  alias: ["Fort d'Issy-Vanves-Clamart", "Fort d'Issy Vanves Clamart"]
+  station: null
+  facts: [gpe_avp_l15sud_livret1_p7_5, gpe_avp_l15sud_livret1_p7_6, gpe_avp_l15sud_livret1_p20_1, gpe_avp_l15sud_livret1_p45_2, gpe_avp_l15sud_livret1_p45_14]
+- id: l15s_gare_chatillon_montrouge
+  display_name: "Gare Châtillon-Montrouge (ligne 15)"
+  type: rail_station
+  alias: ["Châtillon-Montrouge", "Châtillon Montrouge"]
+  station: chatillon_montrouge
+  facts: [gpe_avp_l15sud_livret1_p7_6, gpe_avp_l15sud_livret1_p7_7, gpe_avp_l15sud_livret1_p35_3, gpe_avp_l15sud_livret1_p40_6, gpe_avp_l15sud_livret1_p43_4, gpe_avp_l15sud_livret1_p45_13]
+- id: l15s_gare_bagneux
+  display_name: "Gare Bagneux (ligne 15)"
+  type: rail_station
+  alias: ["Bagneux", "Bagneux M4"]
+  station: bagneux_lucie_aubrac
+  justification: "Le modèle n'a pas de station M4 « bagneux » : la station existante est bagneux_lucie_aubrac (M4) ; un identifiant « bagneux » existe pour le RER B, sans rapport ici."
+  facts: [gpe_avp_l15sud_livret1_p7_7, gpe_avp_l15sud_livret1_p7_8, gpe_avp_l15sud_livret1_p43_3, gpe_avp_l15sud_livret1_p45_12]
+- id: l15s_gare_arcueil_cachan
+  display_name: "Gare Arcueil-Cachan (ligne 15)"
+  type: rail_station
+  alias: ["Arcueil - Cachan", "Arcueil Cachan"]
+  station: arcueil_cachan
+  facts: [gpe_avp_l15sud_livret1_p7_8, gpe_avp_l15sud_livret1_p7_9, gpe_avp_l15sud_livret1_p45_11]
+- id: l15s_gare_villejuif_igr
+  display_name: "Gare Villejuif Institut Gustave Roussy (lignes 14 et 15)"
+  type: rail_station
+  alias: ["Villejuif IGR", "Institut Gustave Roussy", "Villejuif Institut Gustave Roussy"]
+  station: villejuif_gustave_roussy
+  facts: [gpe_avp_l15sud_livret1_p7_9, gpe_avp_l15sud_livret1_p7_10, gpe_avp_l15sud_livret1_p40_5, gpe_avp_l15sud_livret1_p41_2, gpe_avp_l15sud_livret1_p43_6, gpe_avp_l15sud_livret1_p45_1]
+- id: l15s_gare_villejuif_louis_aragon
+  display_name: "Gare Villejuif Louis Aragon (ligne 15)"
+  type: rail_station
+  alias: ["Villejuif Louis Aragon"]
+  station: villejuif_louis_aragon
+  facts: [gpe_avp_l15sud_livret1_p7_10, gpe_avp_l15sud_livret1_p7_11, gpe_avp_l15sud_livret1_p35_2, gpe_avp_l15sud_livret1_p45_10]
+- id: l15s_gare_vitry_centre
+  display_name: "Gare Vitry Centre (ligne 15)"
+  type: rail_station
+  alias: ["Vitry Centre"]
+  station: null
+  facts: [gpe_avp_l15sud_livret1_p7_11, gpe_avp_l15sud_livret1_p7_12, gpe_avp_l15sud_livret1_p26_1]
+- id: l15s_gare_les_ardoines
+  display_name: "Gare Les Ardoines (ligne 15)"
+  type: rail_station
+  alias: ["Les Ardoines"]
+  station: les_ardoines
+  facts: [gpe_avp_l15sud_livret1_p7_12, gpe_avp_l15sud_livret1_p7_13, gpe_avp_l15sud_livret1_p45_9]
+- id: l15s_gare_le_vert_de_maisons
+  display_name: "Gare Le Vert de Maisons (ligne 15)"
+  type: rail_station
+  alias: ["Le Vert de Maisons"]
+  station: le_vert_de_maisons
+  facts: [gpe_avp_l15sud_livret1_p7_13, gpe_avp_l15sud_livret1_p7_14, gpe_avp_l15sud_livret1_p40_4, gpe_avp_l15sud_livret1_p43_2, gpe_avp_l15sud_livret1_p45_8]
+- id: l15s_gare_creteil_l_echat
+  display_name: "Gare Créteil L'Échat (ligne 15)"
+  type: rail_station
+  alias: ["Créteil L'Echat", "Créteil l'Échat"]
+  station: creteil_l_echat
+  facts: [gpe_avp_l15sud_livret1_p7_14, gpe_avp_l15sud_livret1_p7_15, gpe_avp_l15sud_livret1_p35_1, gpe_avp_l15sud_livret1_p45_7]
+- id: l15s_gare_saint_maur_creteil
+  display_name: "Gare Saint-Maur Créteil (ligne 15)"
+  type: rail_station
+  alias: ["Saint-Maur Créteil", "Saint-Maur - Créteil"]
+  station: saint_maur_creteil
+  facts: [gpe_avp_l15sud_livret1_p7_15, gpe_avp_l15sud_livret1_p7_16, gpe_avp_l15sud_livret1_p40_3, gpe_avp_l15sud_livret1_p43_5, gpe_avp_l15sud_livret1_p45_6]
+- id: l15s_gare_champigny_centre
+  display_name: "Gare Champigny Centre (ligne 15)"
+  type: rail_station
+  alias: ["Champigny Centre", "gare de Champigny"]
+  station: null
+  facts: [gpe_avp_l15sud_livret1_p7_16, gpe_avp_l15sud_livret1_p7_17, gpe_avp_l15sud_livret1_p22_2, gpe_avp_l15sud_livret1_p23_1, gpe_avp_l15sud_livret1_p26_1]
+- id: l15s_gare_bry_villiers_champigny
+  display_name: "Gare Bry-Villiers-Champigny (ligne 15)"
+  type: rail_station
+  alias: ["Bry-Villiers-Champigny", "Bry Villiers Champigny"]
+  station: null
+  facts: [gpe_avp_l15sud_livret1_p7_17, gpe_avp_l15sud_livret1_p7_18, gpe_avp_l15sud_livret1_p45_5]
+- id: l15s_gare_noisy_champs
+  display_name: "Gare Noisy-Champs (lignes 15 et 16)"
+  type: rail_station
+  alias: ["Noisy-Champs", "Noisy Champs", "Noisy - Champs"]
+  station: null
+  facts: [gpe_avp_l15sud_livret1_p7_18, gpe_avp_l15sud_livret1_p38_5, gpe_avp_l15sud_livret1_p45_1, gpe_avp_l15sud_livret1_p45_4]
+- id: ex_pont_de_sevres_m9
+  display_name: "Station Pont de Sèvres, ligne 9"
+  type: station
+  alias: []
+  station: pont_de_sevres
+  facts: [gpe_avp_l15sud_livret1_p35_4, gpe_avp_l15sud_livret1_p45_16]
+- id: ex_issy_rer_c
+  display_name: "Gare d'Issy, RER C"
+  type: rail_station
+  alias: ["Issy RER"]
+  station: issy
+  justification: "Le modèle a « issy » (RER C) et « issy_val_de_seine » (RER C) : la gare Issy RER de la ligne 15 correspond à « issy » (connaissance externe, non écrite dans le livret)."
+  facts: [gpe_avp_l15sud_livret1_p45_3, gpe_avp_l15sud_livret1_p45_15]
+- id: ex_clamart_transilien_n
+  display_name: "Gare de Clamart, Transilien N (quai aérien)"
+  type: rail_station
+  alias: ["quai aérien Transilien SNCF"]
+  station: null
+  justification: "Hors modèle (Transilien). Le document dit seulement « quai aérien Transilien SNCF » ; le nom de la gare (Clamart) est une connaissance externe."
+  facts: [gpe_avp_l15sud_livret1_p45_2, gpe_avp_l15sud_livret1_p45_3, gpe_avp_l15sud_livret1_p45_14]
+- id: ex_chatillon_montrouge_m13
+  display_name: "Station Châtillon - Montrouge, ligne 13"
+  type: station
+  alias: []
+  station: chatillon_montrouge
+  facts: [gpe_avp_l15sud_livret1_p35_3, gpe_avp_l15sud_livret1_p45_13]
+- id: ex_bagneux_lucie_aubrac_m4
+  display_name: "Station Bagneux - Lucie Aubrac, ligne 4"
+  type: station
+  alias: ["Bagneux M4"]
+  station: bagneux_lucie_aubrac
+  facts: [gpe_avp_l15sud_livret1_p45_12]
+- id: ex_arcueil_cachan_rer_b
+  display_name: "Gare d'Arcueil - Cachan, RER B"
+  type: rail_station
+  alias: []
+  station: arcueil_cachan
+  facts: [gpe_avp_l15sud_livret1_p45_11]
+- id: ex_villejuif_louis_aragon_m7
+  display_name: "Station Villejuif - Louis Aragon, ligne 7"
+  type: station
+  alias: []
+  station: villejuif_louis_aragon
+  facts: [gpe_avp_l15sud_livret1_p35_2, gpe_avp_l15sud_livret1_p45_10]
+- id: ex_villejuif_gustave_roussy_m14
+  display_name: "Station Villejuif - Gustave Roussy, ligne 14 (projetée en 2016)"
+  type: station
+  alias: []
+  station: villejuif_gustave_roussy
+  justification: "En 2016 la ligne 14 sud était projetée (« Nouvelle (14-15) ») ; aujourd'hui dans le modèle (villejuif_gustave_roussy, M14)."
+  facts: [gpe_avp_l15sud_livret1_p45_1]
+- id: ex_les_ardoines_rer_c
+  display_name: "Gare Les Ardoines, RER C"
+  type: rail_station
+  alias: []
+  station: les_ardoines
+  facts: [gpe_avp_l15sud_livret1_p45_3, gpe_avp_l15sud_livret1_p45_9]
+- id: ex_le_vert_de_maisons_rer_d
+  display_name: "Gare Le Vert de Maisons, RER D"
+  type: rail_station
+  alias: []
+  station: le_vert_de_maisons
+  facts: [gpe_avp_l15sud_livret1_p45_3, gpe_avp_l15sud_livret1_p45_8]
+- id: ex_creteil_l_echat_m8
+  display_name: "Station Créteil - L'Échat, ligne 8"
+  type: station
+  alias: []
+  station: creteil_l_echat
+  facts: [gpe_avp_l15sud_livret1_p35_1, gpe_avp_l15sud_livret1_p45_7]
+- id: ex_saint_maur_creteil_rer_a
+  display_name: "Gare de Saint-Maur - Créteil, RER A"
+  type: rail_station
+  alias: []
+  station: saint_maur_creteil
+  facts: [gpe_avp_l15sud_livret1_p45_6]
+- id: ex_noisy_champs_rer_a
+  display_name: "Gare de Noisy - Champs, RER A"
+  type: rail_station
+  alias: []
+  station: null
+  justification: "Station absente du modèle (aucun identifiant noisy_champs trouvé dans data/canonical/features.parquet)."
+  facts: [gpe_avp_l15sud_livret1_p45_4]
+- id: ex_les_boullereaux_champigny_rer_e
+  display_name: "Gare ferroviaire en correspondance à Bry-Villiers-Champigny (SNCF)"
+  type: rail_station
+  alias: []
+  station: null
+  justification: "Le document dit seulement « SNCF » (figure 15). Rattachement à une gare existante précise (RER E Les Boullereaux-Champigny, ou gare nouvelle) non établi : identifiant provisoire, à revoir."
+  facts: [gpe_avp_l15sud_livret1_p45_3, gpe_avp_l15sud_livret1_p45_5]

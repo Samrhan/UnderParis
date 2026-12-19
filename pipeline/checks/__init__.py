@@ -258,8 +258,20 @@ def labels(f=None):
     return out
 
 
+def catacombs_outside_structures(f=None):
+    """The catacombs route does not intersect in volume any track, platform, corridor or hall of the network."""
+    f = _features() if f is None else f
+    if "layer" not in f or not (f.layer == "catacombs").any():
+        return []
+    from pipeline.export.catacombs import conflicts
+    cat = f[f.layer == "catacombs"]
+    other = f[f.layer.isin(["metro", "rer", "pedestrian"])]
+    return [_v("catacombs_outside_structures", f"{c['object']} x {c['other']}", c["deviation"], 0.0,
+               f"{c['layer']} {c['type']} at {c['distance_plan']} m in plan") for c in conflicts(cat, other)]
+
+
 CHECKS = [slopes, horizontal_platforms, crossings, ground_and_water, nothing_above_terrain, depths,
-             floor_levels_ordered, corridors_and_time, dimensions, labels]
+             floor_levels_ordered, corridors_and_time, dimensions, labels, catacombs_outside_structures]
 
 
 def run_all(report=True):
@@ -286,9 +298,16 @@ def run_all(report=True):
     return violations
 
 
-if __name__ == "__main__":
-    v = run_all()
+def main(run=run_all) -> int:
+    """Runs the checks, prints the summary; exit code 1 as soon as a violation exists (a violation blocks)."""
+    v = run()
     print(len(v), "violations")
-    print(pd.DataFrame(v).groupby("rule").size().to_string() if v else "none")
-    for x in v[:15]:
-        print(x)
+    if v:
+        d = pd.DataFrame(v)
+        print(d.groupby("rule").size().to_string())
+        print(d.groupby("rule").head(4).to_string())
+    return 1 if v else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

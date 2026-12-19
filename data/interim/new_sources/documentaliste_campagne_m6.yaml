@@ -1,0 +1,85 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots m6_1 et m6_2 (stations de la ligne 6).
+# Consultation : 2026-12-13. acces : ok / inaccessible (robots.txt, 401, 403 ou hôte fermé) / introuvable (404).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre et non redéclarés (pages nouvelles lues par ce lot) : wikipedia_fr (articles en cache),
+# archiveorg_lechemindefermt00biengoog (Hervieu 1908, t. II : p. 71-91, 119-131 ; images relues p. 72, 74, 76-81, 87, 89, 90, 119, 124, 128),
+# archiveorg_lechemindefermt01biengoog (t. I, p. 51), archiveorg_geniecivil4219unse (p. 363, texte).
+sources:
+- id: paris_ratp_cambronne_escaliers_2025
+  title: 'RATP, « Remplacement de deux escaliers métalliques et réparation des pieds de ferme - Station Cambronne ; Ligne 6 », présentation au conseil de quartier Cambronne-Garibaldi du 30 juin 2025, mise en ligne par la Ville de Paris'
+  url: https://cdn.paris.fr/paris/2025/08/08/presentation-des-travaux-ratp-ligne-6-et-accessibilite-cq-cambronne-garibaldi-30-06-25-lS4Y.pdf
+  format: PDF (10 vues, diaporama avec couche texte)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 654f53cc76c181c2fcfb88af4e43630d7e179a9a9aadecb391ac018faa4c3d21
+  access: ok
+  access_state: ok
+  file: data/raw/paris_ratp_cambronne_escaliers_2025/document.pdf
+  expected_contribution: texte descriptif
+  note: 'Deux escaliers métalliques centenaires remplacés (station fermée du 30 juin au 28 septembre 2025), locaux techniques sous le palier central, murs des locaux édicules. p. 6 : plan d''emprise en voirie (non relevé). Aucune cote.'
+- id: paris_ratp_viaduc_l6_2021
+  title: 'RATP, « Rénovation du viaduc - Modernisation de la ligne 6 », lettre d''information travaux de l''été 2021 (6 pages), mise en ligne par la Ville de Paris'
+  url: https://cdn.paris.fr/paris/2021/05/21/46d99c3d4b18808e7f83158fcdd74232.pdf
+  format: PDF (6 pages, texte)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 54b42c3cf4baef5602f811ac1268bcd4a132b06a438952dda9462ad35034ee5b
+  access: ok
+  access_state: ok
+  file: data/raw/paris_ratp_viaduc_l6_2021/document.pdf
+  expected_contribution: texte descriptif
+  note: 'p. 2 : couloir d''interconnexion avec le RER C à Bir-Hakeim (fermé à partir du 26 juin 2021). p. 4 : réparation d''un radier entre Pasteur et Sèvres - Lecourbe. p. 5 : réfection de l''escalier de Dupleix.'
+- id: paris_ratp_viaduc_l6_fin_2021
+  title: 'RATP, lettre aux riverains du 9 septembre 2021 : derniers travaux de rénovation du viaduc de la ligne 6 entre Passy et Pasteur'
+  url: https://cdn.paris.fr/paris/2021/09/09/02ce4918760e41425d7d5e2e08ace84d.pdf
+  format: PDF (2 pages, texte)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 70e11fef582ef94dadfb97473b6984f02670e107ba27841ecb72ef1d8a0ae3c4
+  access: ok
+  access_state: ok
+  file: data/raw/paris_ratp_viaduc_l6_fin_2021/document.pdf
+  expected_contribution: texte descriptif
+  note: 'Calendrier par station (rivets des arches, garde-corps, échafaudages). Aucun fait d''intérieur.'
+- id: paris_ratp_l6_etoile_trocadero_2020
+  title: 'RATP, lettre d''information travaux « Travaux de modernisation entre Charles-de-Gaulle Étoile et Trocadéro du 25 juillet au 23 août 2020 »'
+  url: https://cdn.paris.fr/paris/2020/09/23/214f9886ae07032fd007705018f6085e.pdf
+  format: PDF (1 page, texte)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 827b5d5bae7bca8e344a6b079ea1a7071fe30693a896ddcac2514f22e07527f5
+  access: ok
+  access_state: ok
+  file: data/raw/paris_ratp_l6_etoile_trocadero_2020/document.pdf
+  expected_contribution: texte descriptif
+  note: 'Fermeture de Kléber, Boissière et de la partie M6 d''Étoile ; grutage aux abords de Passy. Aucun fait d''intérieur.'
+- id: igedd_ae_l14_adaptation_stations_2013
+  title: 'Autorité environnementale (CGEDD), avis délibéré n° Ae 2013-61 du 24 juillet 2013 sur l''adaptation des stations existantes de la ligne 14'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/009056-01_avis-delibere_ae_cle1f5c16.pdf
+  format: PDF (10 pages, texte)
+  license: inconnue (document administratif public)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 23aa5f4b34b60b14f9b7cd3b84b0f9043ae33cebd94d9b70adb6400ab0e6417b
+  access: ok
+  access_state: ok
+  file: data/raw/igedd_ae_l14_adaptation_stations_2013/document.pdf
+  expected_contribution: texte descriptif
+  note: 'p. 5 : Bercy, création d''un accès secondaire et réaménagement de l''accès principal ; risque d''inondation des sorties de Bercy (M14 et M6). L''étude d''impact elle-même (dossier d''enquête 2013-2014) n''a pas été trouvée en ligne. robots.txt de l''hôte : seul /ecrire/ interdit.'
+- id: ratp_livret_accessibilite_l6
+  title: 'RATP, « L6 - livret par station » (accessibilité : cheminements, escaliers, ascenseurs)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1692617312/bonjour-web/Site-L6-LivretParStationDb.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  expected_contribution: plans
+  note: 'HTTP 401 au robot, non téléchargé ; ajouté à a_telecharger.jsonl. Probablement des cheminements par station avec ascenseurs et escaliers (comme les livrets L8 et L12 déjà au registre).'

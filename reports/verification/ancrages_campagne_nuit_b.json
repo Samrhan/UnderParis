@@ -1,0 +1,228 @@
+[
+  {
+    "id": "cn_001",
+    "verdict": "agreement",
+    "rationale": "Relu (couche texte, PDF p. 7) : « deux quais de 8,5 m de large […] ces quais sont à 31,40 m sous le niveau de la rue », salle des échanges à 22,20 m. Objet quai, référence rue : étiquettes justes. Valeur publiée par l'exploitant au centimètre : sigma 0,5 tenable (le radier à 36 m d'une voûte à radier incurvé n'y contredit pas). La coupe en repère local du même bulletin n'intervient pas : la valeur est une profondeur écrite. Rail implicite 1,7 NGF, ancrage existant v4_ra_001 3,1 (écart 1,4 m, dans les sigmas) ; le modèle (7,2) est trop haut.",
+    "value_reread": 31.4,
+    "source_consulted": "data/raw/histolab_ratp_per001_197111/FRAHRATP_PER001_197111.pdf p. 7"
+  },
+  {
+    "id": "cn_003",
+    "verdict": "agreement",
+    "rationale": "Relu (couche texte, PDF p. 24) : « Station CHARLES-DE-GAULLE - ÉTOILE […] le niveau du rail étant à 25 m sous le sol ». Objet rail, référence sol (place). Sigma 2 pour une valeur ronde : honnête.",
+    "value_reread": 25,
+    "source_consulted": "data/raw/histolab_ratp_per001_197111_brochure/FRAHRATP_PER001_197111_brochure.pdf p. 24"
+  },
+  {
+    "id": "cn_004",
+    "verdict": "agreement",
+    "rationale": "Relu (couche texte, PDF p. 33) : « La station MABILLON a ses quais à 11,56 m sous le niveau du sol, la salle de recette étant elle-même à 3,04 m au-dessus des quais et à 8,52 m sous le trottoir » (3,04 + 8,52 = 11,56 : le sol est le trottoir). Rattachement ligne 10 juste.",
+    "value_reread": 11.56,
+    "source_consulted": "data/raw/histolab_ratp_per001_197401/FRAHRATP_PER001_197401.pdf p. 33"
+  },
+  {
+    "id": "cn_005",
+    "verdict": "agreement",
+    "rationale": "Relu (couche texte, PDF p. 16) : « les voyageurs débarquant sur un quai de la ligne n° 13, à 12,80 environ sous le niveau du sol » ; le paragraphe décrit Champs-Élysées-Clemenceau (correspondance lignes 1 et 13, quai L13 « niveau 20,05 », salle des contrôles 29,05). Recoupement interne : sol IGN 33,0 − 20,05 = 12,95. Sigma 1 pour « environ » : juste.",
+    "value_reread": 12.8,
+    "source_consulted": "data/raw/histolab_ratp_per001_197501/FRAHRATP_PER001_197501.pdf p. 16"
+  },
+  {
+    "id": "cn_006",
+    "verdict": "agreement",
+    "rationale": "Relu (couche texte, PDF p. 11) : « La station ABBESSES de la ligne n° 12 […] les quais étant situés à 29 m au-dessous du niveau du sol » ; cohérent dans le texte même : ascenseurs de 23,50 m d'élévation entre quai et salle des billets « établie à 6 m sous le niveau du sol » (23,5 + 6 = 29,5). Lecture et objet justes. Contredit l'ancrage existant cp_m10m14_029 (Wikipédia, « −36 m sous la surface », sans source) de 7 m : la source d'exploitant de 1971, chiffrée et cohérente, est la meilleure des deux, mais le sol de référence (place des Abbesses ou rue) n'est pas dit et l'écart n'est pas expliqué : sigma porté à 2 m ; les deux valeurs se gardent (section 5).",
+    "value_reread": 29,
+    "source_consulted": "data/raw/histolab_ratp_per001_197101/FRAHRATP_PER001_197101.pdf p. 11",
+    "correction": {
+      "sigma": 2.0
+    }
+  },
+  {
+    "id": "cn_007",
+    "verdict": "agreement",
+    "rationale": "Relu (couche texte, PDF p. 11) : « PORTE DE VANVES Ligne n° 14 […] Les quais de la station sont à 10,50 m au-dessous du niveau du sol » (ancienne ligne 14, aujourd'hui 13 : rattachement juste ; station conservée lors du prolongement de 1976). Le modèle (6,5 m) est 4,8 m trop haut.",
+    "value_reread": 10.5,
+    "source_consulted": "data/raw/histolab_ratp_per001_196911/FRAHRATP_PER001_196911.pdf p. 11"
+  },
+  {
+    "id": "cn_009",
+    "verdict": "agreement",
+    "rationale": "Relu (couche texte, PDF p. 18) : « ces quais sont situés à 10 m de profondeur moyenne au-dessous de la voie publique, les deux stations étant au même niveau » (lignes 8 et 9) ; recoupement : galerie à 3 m au-dessus des quais + escalier mécanique de 7,21 m = 10,2. Sigma 2 : honnête.",
+    "value_reread": 10,
+    "source_consulted": "data/raw/histolab_ratp_per001_197303/FRAHRATP_PER001_197303.pdf p. 18"
+  },
+  {
+    "id": "cn_010",
+    "verdict": "agreement",
+    "rationale": "Même phrase que cn_009, qui vaut explicitement pour les deux stations (« les deux stations étant au même niveau », l'une sous le boulevard des Italiens, l'autre sous le boulevard Haussmann). Rattachement ligne 9 juste.",
+    "value_reread": 10,
+    "source_consulted": "data/raw/histolab_ratp_per001_197303/FRAHRATP_PER001_197303.pdf p. 18"
+  },
+  {
+    "id": "cn_020",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (p. 10 du PDF, figure tramée, rendue à 500 et 1600 dpi) : « 20,37 » sur la cote bleue verticale de LIBERTÉ, du trait vert du terrain au trait rouge mixte. Ce trait mixte court entre les deux traits doubles du tunnel, au quart inférieur de sa hauteur : c'est bien la position du niveau du rail (ligne rouge du profil). Recoupement d'échelle : les longueurs des cotes de Liberté, Place Carnot et Hôpital Nord sont proportionnelles à leurs valeurs à 3 % près (même échelle). Interprétation du trait non légendée : sigma 2,5 honnête. Station construite là (2024).",
+    "value_reread": 20.37,
+    "source_consulted": "data/raw/wayback_l11est_prol1rbp_deup_piece_e/PROL1RBP_DEUP_piece-E.pdf p. 10"
+  },
+  {
+    "id": "cn_021",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (p. 10, 450 et 1600 dpi) : la cote de PLACE CARNOT se lit « 26,71 » (pixels flous ; « 28,71 » exclu par la longueur du trait, 26,5 m à l'échelle des cotes voisines). Même trait mixte que cn_020. Accord à 0,4 m avec l'ancrage existant.",
+    "value_reread": 26.71,
+    "source_consulted": "data/raw/wayback_l11est_prol1rbp_deup_piece_e/PROL1RBP_DEUP_piece-E.pdf p. 10"
+  },
+  {
+    "id": "cn_022",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (p. 10, 450 dpi) : « 20,26 » à HOPITAL NORD (station Montreuil - Hôpital), terrain → trait mixte. Accord à 0,6 m avec l'ancrage existant.",
+    "value_reread": 20.26,
+    "source_consulted": "data/raw/wayback_l11est_prol1rbp_deup_piece_e/PROL1RBP_DEUP_piece-E.pdf p. 10"
+  },
+  {
+    "id": "cn_023",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (p. 10, 500 et 1600 dpi) : « 11,8(0) » sous ROSNY-BOIS-PERRIER, du terrain (trait vert plat, parking du centre commercial à côté) au même trait mixte, dans une boîte de station. Le désaccord avec le modèle (−6,3 m) vient du modèle (5,5 m sous le sol, valeur par défaut) ; rien dans la figure ne fait douter de la lecture. Sigma 2,5 (objet interprété, projet) maintenu.",
+    "value_reread": 11.8,
+    "source_consulted": "data/raw/wayback_l11est_prol1rbp_deup_piece_e/PROL1RBP_DEUP_piece-E.pdf p. 10"
+  },
+  {
+    "id": "cn_030",
+    "verdict": "agreement",
+    "rationale": "Relu : texte p. 86 « son radier se situe à la cote (12,64 NGF), soit 21 m au-dessous du niveau de la rue (33,60 NGF environ) » ; coupe p. 18 rendue à 400 dpi : « 12.64 » sur le dessus de la dalle de fond de la station RER (dessous à 10.64), quais RER « 14.90 », hall d'arrivées « 33.75 » au niveau de la rue de Bercy. La coupe est donc dans le repère NGF du texte (12.64 identique ; 33.75 contre rue 33,60). Quai − radier = 2,26 m, compatible avec un quai RER de 1,10 m sur voie posée sur radier. Altitude NGF 14,90 admise.",
+    "value_reread": 14.9,
+    "source_consulted": "data/raw/histolab_ratp_per001_197709/FRAHRATP_PER001_197709.pdf p. 86 et p. 18"
+  },
+  {
+    "id": "cn_032",
+    "verdict": "agreement",
+    "rationale": "Relu : texte p. 86 « La nouvelle gare de banlieue SNCF placée immédiatement au-dessus (niveau plancher 19,70 NGF) » ; coupe p. 18 (400 dpi) : « 19.70 » repéré contre la paroi au niveau du plancher de la « GARE SNCF », quais SNCF « 21.10 » de part et d'autre, dalle entre GARE SNCF et STATION RER. Même coupe en NGF (voir cn_030) : l'identité plancher 19,70 = cote 19.70 de la coupe tient. Quai − plancher 1,40 m, plausible (voie sur dalle + quai haut). Gare souterraine de banlieue de 1977 = voies du RER D : rattachement juste. Le modèle (25,5) est 5,4 m trop haut.",
+    "value_reread": 21.1,
+    "source_consulted": "data/raw/histolab_ratp_per001_197709/FRAHRATP_PER001_197709.pdf p. 86 et p. 18"
+  },
+  {
+    "id": "cn_031",
+    "verdict": "agreement",
+    "rationale": "Relu (diapositive 21, image rendue à 600-900 dpi) : coupe A « Niveau L ▽ +25.460 », coupe B « Niveau L ▽ +25.401 » (deux fois), « Eaux basses +26.2 NGF », « Eaux fréquentes +28 NGF », « Eaux hautes +30.3 NGF » sur la même coupe : repère NGF écrit. Le « Niveau L » est une dalle bordant la voie (axe « AXE S V2 », nez à 1,6525 m de l'axe = distance normale d'un bord de quai SNCF, marche de ~1 m vers la plateforme de voie) : c'est le quai. Avant-gare Est, partie de la gare (quais prolongés). Rail ≈ 24,4 NGF, modèle 23,4 : accord. L'ancrage existant (Wikipédia « 32 ou 36 m de profondeur », sans repère) donne 15,8 parce qu'il est appliqué au sol IGN du nœud (50,7) alors que ces profondeurs sont vraisemblablement prises depuis la dalle du parvis : c'est lui qu'il faut revoir, pas ce candidat.",
+    "value_reread": 25.431,
+    "source_consulted": "data/raw/docs/iesf_eole_2020/201016_IESF_EOLE_Michel_PRE.pdf p. 21"
+  },
+  {
+    "id": "cn_070",
+    "verdict": "agreement",
+    "rationale": "Relu (PDF p. 59, fig. 8 « Coupe suivant AB. — Station de la gare de Lyon », image tournée, 350 dpi) : « Rails 28.25 » au niveau des voies, « (34.80) » sur le profil de la chaussée au-dessus du tablier à voûtains. Différence 6,55 m juste. Contrôle au dessin : 4,12 m rail-sous-tablier, chaussée environ 1,7 m plus haut, soit ~5,9 m à l'échelle : écart de 0,6 m couvert par le sigma 1. Station de 1900 conservée (voies et quais).",
+    "value_reread": 6.55,
+    "source_consulted": "data/raw/archiveorg_lechemindefermt01biengoog/lechemindefermt01biengoog.pdf p. 59 (PDF)"
+  },
+  {
+    "id": "cn_071",
+    "verdict": "disagreement",
+    "rationale": "Valeurs bien lues (PDF p. 103 = page imprimée 80, fig. 17, plan au 1/250 : « Quai (52,31) », « (56,47) » en tête des escaliers, palier (54,39)), mais la référence est fausse : 56,47 est le niveau de la passerelle / du pavillon d'accès bâti au-dessus des voies (« le second escalier aboutit à une passerelle établie au-dessus du souterrain »), le même que le plancher du pavillon « (56,45) » de la coupe du Génie civil (fig. 11-12), tandis que le terrain y est écrit (54,96). La différence 4,16 m n'est donc pas une profondeur sous le sol : elle exagère de 1,5 m. cn_089 (même station, terrain 54,96) la remplace. Erreur de référence, pas de lecture.",
+    "value_reread": 4.16,
+    "source_consulted": "data/raw/archiveorg_lechemindefermt00biengoog/lechemindefermt00biengoog.pdf p. 103 (PDF) ; data/raw/archiveorg_geniecivil4219unse/vue436.jpg"
+  },
+  {
+    "id": "cn_080",
+    "verdict": "agreement",
+    "rationale": "Relu (vue47.jpg, fig. 2 et 3) : plan fig. 2 « Rail 28.20 » ; coupe fig. 3 « Quai d'Orsay (34.20) », « Rue de Lille (32.00) », rail « (28.20) », « Trottoir (29.08) » (quai à 0,88 m), rue de Bellechasse (32.50)/(34.00). Texte : fouille « à 5m80 environ au-dessous du niveau de la chaussée ». 34,20 − 28,20 = 6,00 juste ; depuis la rue de Lille ce serait 3,8 m : le sol IGN de la gare (33,75) est entre les deux. Sigma 1,5 honnête ; voies RER C toujours dans le même sous-sol.",
+    "value_reread": 6.0,
+    "source_consulted": "data/raw/archiveorg_geniecivil3418unse/vue47.jpg"
+  },
+  {
+    "id": "cn_081",
+    "verdict": "agreement",
+    "rationale": "Relu (vue205.jpg, fig. 7 « Gare du quai Saint-Michel, sous tablier métallique ») : « Rails (28.17) » et « (33.85) » en haut à droite, sur le dessus du mur côté Seine (bord de chaussée / trottoir du quai). Différence 5,68 juste. Le sol IGN du nœud RER C (35,41) est 1,6 m au-dessus de 33,85 (place Saint-Michel plus haute que le bord du quai) : la profondeur appliquée à ce sol place le rail ~1,5 m trop haut si le repère ancien est voisin du NGF. Sigma porté à 2,0.",
+    "value_reread": 5.68,
+    "source_consulted": "data/raw/archiveorg_geniecivil3418unse/vue205.jpg",
+    "correction": {
+      "sigma": 2.0
+    }
+  },
+  {
+    "id": "cn_082",
+    "verdict": "agreement",
+    "rationale": "Relu (vue11.jpg, profil P. 8 + 89 m) : rails « (41.11) » et « (41.17) » sous une voûte de 14,34 m entre deux murs de soutènement, dont les têtes portent « (49.72) » (gauche) et « (51.30) » (droite) ; rail cohérent avec 41,32 / 40,79 du plan de la station (gc98_rerc_001/002) : rattachement à la partie couverte de Boulainvilliers plausible. Le candidat ne retient que le mur gauche ; rien ne le justifie. Correction : moyenne des deux têtes de mur (50,51) − moyenne des rails (41,14) = 9,37 m, sigma 1,5 (demi-écart des murs 0,8 + position du profil + projet).",
+    "value_reread": 8.61,
+    "source_consulted": "data/raw/archiveorg_geniecivil3318unse/vue11.jpg",
+    "correction": {
+      "depth_m": 9.37,
+      "sigma": 1.5
+    }
+  },
+  {
+    "id": "cn_083",
+    "verdict": "agreement",
+    "rationale": "Relu (PDF p. 12, coupe « PLACE DE LA NATION », 400 dpi) : « (49,38) ENV. » sur la chaussée, « RAIL (24,09) » RER, quais « (25,19) » ; texte même page : « le niveau du rail est situé à 25 m sous la voie publique ». 49,38 − 24,09 = 25,29 ; seule la différence est utilisée (repère non dit) : conforme. Accord à 1,3 m avec l'ancrage existant.",
+    "value_reread": 25.29,
+    "source_consulted": "data/raw/histolab_ratp_per001_197111_brochure/FRAHRATP_PER001_197111_brochure.pdf p. 12"
+  },
+  {
+    "id": "cn_084",
+    "verdict": "agreement",
+    "rationale": "Relu (même coupe) : caisson « Ligne n° 2 RAIL (43,58) » sous la place (49,38) ENV. ; différence 5,80 juste. Le caisson est sur la boucle terminale de la ligne 2 sous la place ; qu'il s'agisse exactement de la section des quais n'est pas écrit (la place est plate, la boucle peu pentue) : sigma porté à 1,5.",
+    "value_reread": 5.8,
+    "source_consulted": "data/raw/histolab_ratp_per001_197111_brochure/FRAHRATP_PER001_197111_brochure.pdf p. 12",
+    "correction": {
+      "sigma": 1.5
+    }
+  },
+  {
+    "id": "cn_085",
+    "verdict": "agreement",
+    "rationale": "Relu (vue460.jpg, fig. 8 « Coupe suivant ABCDEF ») : « Sol (36,22) », « Rail (29,73) » au niveau supérieur (ligne 3, premier étage de l'ouvrage commun d'après le texte : lignes 3, 7, 8 de haut en bas ; ligne 8 « Rail (20,13) », « 16 mètres au-dessous du sol de la place de l'Opéra »). Différence 6,49 juste.",
+    "value_reread": 6.49,
+    "source_consulted": "data/raw/archiveorg_geniecivil4219unse/vue460.jpg"
+  },
+  {
+    "id": "cn_086",
+    "verdict": "agreement",
+    "rationale": "Relu (vue462.jpg, fig. 17-18 « Traversée de la ligne n° 4 ») : « Sol (35,63) » ; ligne 3 « Rail (24,08) » fig. 17, « rail (24,28) » fig. 18 ; ligne 4 « Rail (28,78) ». Différence 11,35 juste (11,55 avec fig. 17). Croisement au boulevard de Sébastopol, à ~110 m du nœud de la station L3 dont le sol IGN (34,09) est 1,5 m sous le sol écrit : sigma porté à 1,5.",
+    "value_reread": 11.35,
+    "source_consulted": "data/raw/archiveorg_geniecivil4219unse/vue462.jpg",
+    "correction": {
+      "sigma": 1.5
+    }
+  },
+  {
+    "id": "cn_088",
+    "verdict": "disagreement",
+    "rationale": "Valeurs bien lues (vue436.jpg, fig. 6 : « Rail (43,00) », « Quai (43,85) », « (48,30) » en haut de l'escalier, « (48,50) » à l'édicule, « (36,65) » au pied du viaduc), mais la référence ne tient pas : la station de Passy est adossée à la colline, couverte côté ouest et sur viaduc côté est ; 48,30 est le terrain haut au débouché de l'escalier, tandis que le terrain bas, sous la station, est à 36,65 (rail 6,35 m AU-DESSUS). Une « profondeur » de 5,30 m appliquée au sol IGN du nœud (41,6) met le rail à 36,3, sous le terrain du viaduc : absurde. L'ancrage existant gc42_a_002 (43,0) et le modèle (42,2) sont cohérents ; ce candidat est à écarter. Erreur de référence, pas de lecture.",
+    "value_reread": 5.3,
+    "source_consulted": "data/raw/archiveorg_geniecivil4219unse/vue436.jpg"
+  },
+  {
+    "id": "cn_089",
+    "verdict": "agreement",
+    "rationale": "Relu (vue436.jpg, fig. 11-12) : « Rail (51,46) », « Quai (52,31) », terrain « (54,96) » des deux côtés de la coupe transversale (trait de sol hachuré), plancher du pavillon « (56,45) ». Le terrain 54,96 est le bon sol : 3,50 m juste. Réserve : le sol IGN du nœud (52,67) est 2,3 m sous le terrain écrit (le MNT tombe sans doute dans la tranchée de la station) : appliquée à ce sol, la profondeur place le rail ~2 m trop bas (49,2 contre ~51,5 si le repère de 1903 est voisin du NGF, comme ailleurs dans ce volume). Sigma porté à 2,5 ; à revoir côté modèle (sol de la station).",
+    "value_reread": 3.5,
+    "source_consulted": "data/raw/archiveorg_geniecivil4219unse/vue436.jpg",
+    "correction": {
+      "sigma": 2.5
+    }
+  },
+  {
+    "id": "cn_090",
+    "verdict": "agreement",
+    "rationale": "Relu (plaquette SGP, apport utilisateur, p. 1 ; couche texte et image 300 dpi) : « QUAIS LIGNE 14 » « –36,77 m », « 0 m » dessiné au niveau du terrain et du rez-de-chaussée de la gare ; texte : « les quais de la ligne 14 au niveau -7 à 36,7 m […] de profondeur ». Objet quai, référence sol : justes. Accord à 0,1 m avec l'ancrage existant ; le modèle est 9,8 m trop haut. Défaut de forme : champ `fichier` nul ; le fichier est data/raw/apport_utilisateur/PlaquetteGare_VLA.pdf. Sigma 3,68 large mais laissé.",
+    "value_reread": 36.77,
+    "source_consulted": "data/raw/apport_utilisateur/PlaquetteGare_VLA.pdf p. 1"
+  },
+  {
+    "id": "cn_091",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (PDF p. 30, plan du milieu, 330-450 dpi) : « Rail (20,58) », quai direction Paris « (21,43) », salle des billets « (25,43) », sols des trois accès « Sol (28,48) » (rue des Bas), « Sol (28,78) » et « Sol (28,55) » (accès sud) : sols de voirie (escaliers débouchant sur les trottoirs). Plan de la station terminus (gare routière au-dessus, rue des Bas, rue d'Alembert, avenue Gabriel-Péri sur le plan du bas) = Asnières-Gennevilliers I, aujourd'hui Gabriel Péri : rattachement juste. 28,55 − 20,58 = 7,97 juste ; les trois sols ne diffèrent que de 0,3 m ; sol IGN 29,08 cohérent.",
+    "value_reread": 7.97,
+    "source_consulted": "data/raw/histolab_ratp_per001_197704/FRAHRATP_PER001_197704.pdf p. 30"
+  },
+  {
+    "id": "cn_092",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (PDF p. 30, plan du haut, 400 dpi) : « Quai direction Paris (22,50) », « Quai direction Asnières (22,50) », salles des billets (26,55) et (26,54), escaliers débouchant sur la voirie à (30,30), (30,41), (30,70), (30,92), (31,00) ; rue Charles-Auffray et rue Villeneuve : plan de Clichy-Centre (Mairie de Clichy), l'autre station de la page étant Asnières. Le candidat ne prend que l'accès le plus bas (30,30). Correction : moyenne des cinq débouchés 30,67 − 22,50 = 8,17 m (sol IGN 30,66, identique), sigma 1,5 maintenu.",
+    "value_reread": 7.8,
+    "source_consulted": "data/raw/histolab_ratp_per001_197704/FRAHRATP_PER001_197704.pdf p. 30",
+    "correction": {
+      "depth_m": 8.17,
+      "sigma": 1.5
+    }
+  }
+]

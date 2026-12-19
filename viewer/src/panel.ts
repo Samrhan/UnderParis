@@ -77,10 +77,21 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
   const QUALITY: Record<string, string> = {
     'complete': 'Complete interior: from the street, each underground platform is reached through spaces described in OpenStreetMap, with few assumed links.',
     'access_links_only': 'Partial interior (entrances and links only): the street is linked to at least one platform, but there are missing spaces, unlinked platforms or too many assumed links to speak of a complete interior.',
-    'fragments': 'Fragmentary interior: OpenStreetMap only describes pieces, with no continuous route from the street to the platforms, or with a large share of assumed links.'
+    'fragments': 'Fragmentary interior: OpenStreetMap only describes pieces, with no continuous route from the street to the platforms, or with a large share of assumed links.',
+    "reconstructed": 'Interior reconstructed from texts, assumed positions: OpenStreetMap does not describe the passenger spaces here; public documents write the level of at least one space and its links to the platforms. The written levels are used; the position and path of each object are assumed.'
   };
 
   const pc = (v: number) => `${Math.round(v * 100)} %`;
+  // origin of the assumed paths: objects attested by texts (halls, documented links) or generic links
+  const assumedOrigin = (p: {assumed_documented?: number | null; assumed_generic?: number | null; objects_models: number}, nSup: number) => {
+    const nd = p.assumed_documented, ng = p.assumed_generic;
+    if (nd == null || ng == null) return ': links added where OpenStreetMap does not connect two spaces';
+    const parts = [
+      nd > 0 ? `${nd} documented object${nd > 1 ? 's' : ''} attested by texts (halls or written links, assumed position and path)` : null,
+      ng > 0 ? `${ng} generic link${ng > 1 ? 's' : ''} (connection${ng > 1 ? 's' : ''} added where OpenStreetMap does not connect two spaces, path${ng > 1 ? 's' : ''} assumed)` : null
+    ].filter(Boolean);
+    return `; ${p.objects_models - nSup} path${p.objects_models - nSup > 1 ? 's' : ''} from OpenStreetMap; ${parts.join(', ')}`;
+  };
   const bulletsLines = (lines: string[]) => {
     const bullets = h('div', {class: 'puces'});
     for (const l of lines) {
@@ -119,16 +130,17 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
     const nSup = p.assumed ?? null;
     const assumed = nSup == null ? null
       : nSup === 0 ? 'No assumed path: all the spaces shown are drawn in OpenStreetMap.'
-      : `${nSup} assumed path${nSup > 1 ? 's' : ''} out of ${p.objects_models} (${pc(p.assumed_part_objects ?? nSup / Math.max(1, p.objects_models))} of the spaces${p.assumed_part_meters != null ? `, ${pc(p.assumed_part_meters)} de la longueur` : ''}): links added where OpenStreetMap does not connect two spaces, drawn as pale line${nSup > 1 ? 's' : ''}.`;
+      : `${nSup} assumed path${nSup > 1 ? 's' : ''} out of ${p.objects_models} (${pc(p.assumed_part_objects ?? nSup / Math.max(1, p.objects_models))} of the spaces${p.assumed_part_meters != null ? `, ${pc(p.assumed_part_meters)} de la longueur` : ''}), drawn as pale line${nSup > 1 ? 's' : ''}${assumedOrigin(p, nSup)}.`;
     const src = p.source_id ? m.sources[p.source_id] : undefined;
+    const texts = p.texts ?? [], textsAnnot = p.texts_annotations ?? [];
     cardHub.replaceChildren(...([
       bulletsLines(p.lines),
       h('p', {class: 'note'}, `${nTypes || p.objects_models} passenger spaces shown${types ? ' : ' + types : ''}.`),
       members.length > 1 ? h('p', {class: 'note'}, `Groups ${members.length} model stations: ${members.join(', ')}.`) : null,
       h('p', {class: partial(p.quality) ? 'note alerte' : 'note'}, QUALITY[p.quality] ?? `Quality: ${p.quality}.`),
       assumed ? h('p', {class: 'note'}, assumed) : null,
-      h('p', {class: 'note'}, `Path source: OpenStreetMap${src?.license ? ` — ${src.license}` : ' (ODbL)'}.`),
-      h('p', {class: 'note'}, 'Altitudes inferred from the OpenStreetMap floors, fitted on the ground and the platforms: not measured elevations (uncertainty from a few metres to more than 15 m, see the tooltip).')
+      h('p', {class: 'note'}, `Path source: OpenStreetMap${src?.license ? ` — ${src.license}` : ' (ODbL)'}${texts.length ? ` ; objets ajoutés d’après des textes (position et tracé supposés) : ${texts.join(' ; ')}` : ''}${textsAnnot.length ? ` ; objets d’OpenStreetMap annotés par des textes : ${textsAnnot.join(' ; ')}` : ''}.`),
+      h('p', {class: 'note'}, p.sentence_altitudes ?? 'Altitudes inferred from the OpenStreetMap floors, fitted on the ground and the platforms: not measured elevations (uncertainty from a few metres to more than 15 m, see the tooltip).')
     ] as (HTMLElement | null)[]).filter((x): x is HTMLElement => !!x));
   };
   const blockStation = h('section', {class: 'bloc'}, h('label', {for: 'choix-station', class: 'titre'}, 'Displayed station or hub'), choice, cardHub);
@@ -251,10 +263,11 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
     palette(rgb('stair'), 'stairs'),
     palette(rgb('escalator'), 'escaliers mécaniques'),
     palette(rgb('elevator'), 'elevators'),
-    palette(rgb('access'), 'entrances (point)', 'round'),
+    palette(rgb('access'), 'entrances (point, or stair footprint when the Paris Plan de voirie gives it)', 'round'),
     palette(rgb('tunnel'), 'connecting tunnels (no line)'),
     palette(rgb('zone'), 'quarries (zones)'),
     palette(`rgb(${COLOR_LAYER.sewers.join(',')})`, 'sewers (thin lines)', 'stroke'),
+    palette(`rgb(${COLOR_LAYER.catacombs.join(',')})`, 'catacombs, public route: assumed path, written level', 'stroke'),
     palette('#f5f5f5', 'switches and points (white dot)', 'round'));
 
   // scroll hint, always visible as long as there is content further down (the scroll bars
@@ -267,6 +280,8 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
   const nonRep = LAYERS.reduce((s, c) => s + (m.layers[c]?.non_republishable ?? 0), 0);
   const foot = h('footer', {},
     h('p', {class: 'note'}, `Data exported on ${date}. Sources: OpenStreetMap contributors (ODbL), IGN RGE ALTI, project register.`),
+    ...(m.contributed_accesses?.attributions ?? []).map(t => h('p', {class: 'note'}, `${t}.`)),
+    ...(m.street_profile?.attributions ?? []).map(t => h('p', {class: 'note'}, `${t}.`)),
     nonRep ? h('p', {class: 'note alerte'}, `${nonRep} object${nonRep > 1 ? 's' : ''} whose path comes from a non-republishable source: to be removed before any publication online.`) : null);
 
   root.replaceChildren(

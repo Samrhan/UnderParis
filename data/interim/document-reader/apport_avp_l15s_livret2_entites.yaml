@@ -1,0 +1,61 @@
+# Entités proposées, lot apport_avp_l15s_livret2 (AVP MOA ligne 15 Sud, livret 2, 2016).
+# Mêmes identifiants que le lot gpe_avp_l15sud_livret1 (aucun nouveau nom). ENTITES.yaml n'est pas modifié ;
+# dans le .jsonl, `entites` reste vide et `entites_proposees` porte ces identifiants.
+source_id: apport_160412_avp_moa_l15s_ch_4_1_2_a_4_1_9_livret_2
+proposed_entities:
+- id: l15s_gare_saint_maur_creteil
+  display_name: "Gare Saint-Maur Créteil (ligne 15)"
+  type: rail_station
+  alias: ["Saint-Maur Créteil", "Saint-Maur  Créteil", "St-Maur"]
+  station: saint_maur_creteil
+  resumption_of: gpe_avp_l15sud_livret1
+  facts: [apport_avp_l15s_livret2_p62_1, apport_avp_l15s_livret2_p59_1, apport_avp_l15s_livret2_p59_2, apport_avp_l15s_livret2_p62_2, apport_avp_l15s_livret2_p62_3, apport_avp_l15s_livret2_p62_4, apport_avp_l15s_livret2_p62_5, apport_avp_l15s_livret2_p68_1, apport_avp_l15s_livret2_p68_2, apport_avp_l15s_livret2_p59_3, apport_avp_l15s_livret2_p70_1, apport_avp_l15s_livret2_p64_2, apport_avp_l15s_livret2_p76_1, apport_avp_l15s_livret2_p76_2, apport_avp_l15s_livret2_p75_1, apport_avp_l15s_livret2_p63_1]
+- id: ex_saint_maur_creteil_rer_a
+  display_name: "Gare RER A Saint-Maur – Créteil (existante)"
+  type: station
+  alias: ["gare RER de Saint-Maur Créteil", "Station RER A Saint-Maur Créteil"]
+  station: saint_maur_creteil
+  resumption_of: gpe_avp_l15sud_livret1
+  facts: [apport_avp_l15s_livret2_p64_1, apport_avp_l15s_livret2_p62_1, apport_avp_l15s_livret2_p56_1, apport_avp_l15s_livret2_p69_1, apport_avp_l15s_livret2_p69_2, apport_avp_l15s_livret2_p69_3, apport_avp_l15s_livret2_p69_4, apport_avp_l15s_livret2_p57_1, apport_avp_l15s_livret2_p59_3, apport_avp_l15s_livret2_p70_1, apport_avp_l15s_livret2_p64_2, apport_avp_l15s_livret2_p76_1, apport_avp_l15s_livret2_p76_2]
+- id: l15s_gare_creteil_l_echat
+  display_name: "Gare Créteil l'Échat (ligne 15)"
+  type: rail_station
+  alias: ["Créteil l’Échat", "Créteil l'Echat", "Créteil L’Échat"]
+  station: creteil_l_echat
+  resumption_of: gpe_avp_l15sud_livret1
+  facts: [apport_avp_l15s_livret2_p89_1, apport_avp_l15s_livret2_p97_3, apport_avp_l15s_livret2_p90_1, apport_avp_l15s_livret2_p90_2, apport_avp_l15s_livret2_p90_3, apport_avp_l15s_livret2_p90_4, apport_avp_l15s_livret2_p90_5, apport_avp_l15s_livret2_p95_1, apport_avp_l15s_livret2_p89_2]
+- id: ex_creteil_l_echat_m8
+  display_name: "Station Créteil – L'Échat, ligne 8 (existante)"
+  type: station
+  alias: ["station de métro de Créteil l’Echat", "station Créteil l’Échat"]
+  station: creteil_l_echat
+  resumption_of: gpe_avp_l15sud_livret1
+  facts: [apport_avp_l15s_livret2_p80_1, apport_avp_l15s_livret2_p88_1, apport_avp_l15s_livret2_p89_1, apport_avp_l15s_livret2_p97_1, apport_avp_l15s_livret2_p97_2, apport_avp_l15s_livret2_p97_3]
+- id: l15s_gare_le_vert_de_maisons
+  display_name: "Gare Le Vert de Maisons (ligne 15)"
+  type: rail_station
+  alias: ["Vert de Maisons", "Vert-de-Maisons", "Gare du Vert de Maisons"]
+  station: le_vert_de_maisons
+  resumption_of: gpe_avp_l15sud_livret1
+  facts: [apport_avp_l15s_livret2_p105_1, apport_avp_l15s_livret2_p105_2, apport_avp_l15s_livret2_p105_3, apport_avp_l15s_livret2_p105_4, apport_avp_l15s_livret2_p106_1, apport_avp_l15s_livret2_p111_2, apport_avp_l15s_livret2_p107_1, apport_avp_l15s_livret2_p111_3, apport_avp_l15s_livret2_p111_4, apport_avp_l15s_livret2_p111_5, apport_avp_l15s_livret2_p107_2, apport_avp_l15s_livret2_p114_1, apport_avp_l15s_livret2_p116_1]
+- id: ex_le_vert_de_maisons_rer_d
+  display_name: "Gare RER D Le Vert de Maisons (existante)"
+  type: station
+  alias: ["gare existante RER D du Vert de Maisons"]
+  station: le_vert_de_maisons
+  resumption_of: gpe_avp_l15sud_livret1
+  facts: [apport_avp_l15s_livret2_p99_1, apport_avp_l15s_livret2_p101_1, apport_avp_l15s_livret2_p101_2, apport_avp_l15s_livret2_p108_1, apport_avp_l15s_livret2_p111_1, apport_avp_l15s_livret2_p105_2, apport_avp_l15s_livret2_p111_3, apport_avp_l15s_livret2_p111_4, apport_avp_l15s_livret2_p111_5, apport_avp_l15s_livret2_p107_2, apport_avp_l15s_livret2_p116_1]
+- id: l15s_gare_les_ardoines
+  display_name: "Gare Les Ardoines (ligne 15)"
+  type: rail_station
+  alias: ["Gare des Ardoines", "Les Ardoines"]
+  station: les_ardoines
+  resumption_of: gpe_avp_l15sud_livret1
+  facts: [apport_avp_l15s_livret2_p128_1, apport_avp_l15s_livret2_p127_1, apport_avp_l15s_livret2_p127_2, apport_avp_l15s_livret2_p127_3, apport_avp_l15s_livret2_p127_4, apport_avp_l15s_livret2_p127_5, apport_avp_l15s_livret2_p130_1, apport_avp_l15s_livret2_p134_1, apport_avp_l15s_livret2_p134_2, apport_avp_l15s_livret2_p136_1, apport_avp_l15s_livret2_p136_2, apport_avp_l15s_livret2_p136_3]
+- id: ex_les_ardoines_rer_c
+  display_name: "Gare RER C Les Ardoines (existante)"
+  type: station
+  alias: ["gare RER C existante des Ardoines", "gare RER des Ardoines"]
+  station: les_ardoines
+  resumption_of: gpe_avp_l15sud_livret1
+  facts: [apport_avp_l15s_livret2_p123_1, apport_avp_l15s_livret2_p123_2, apport_avp_l15s_livret2_p133_1, apport_avp_l15s_livret2_p133_2, apport_avp_l15s_livret2_p128_1, apport_avp_l15s_livret2_p127_3, apport_avp_l15s_livret2_p134_1, apport_avp_l15s_livret2_p134_2, apport_avp_l15s_livret2_p136_1, apport_avp_l15s_livret2_p136_2, apport_avp_l15s_livret2_p136_3]

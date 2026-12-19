@@ -1,0 +1,338 @@
+# Propositions pour le Modeleur : pôle du modèle saint_lazare_auber_opera, stations saint_lazare (M3, M12, M13, M14 ; gare
+# SNCF en surface) et opera (M3, M7, M8). Documentaliste, 2026-12-14.
+# Auber, Haussmann - Saint-Lazare et Havre-Caumartin ont leurs lots (auber_couloirs_faits.jsonl,
+# haussmann_auber_jonction_faits.jsonl) : non refaits ici, cités quand ils touchent ces deux stations.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits), ce
+# qui est DÉDUIT (calcul simple sur des valeurs écrites, dit tel), ce qui reste SUPPOSÉ, les désaccords (gardés, non
+# tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/saint_lazare_opera_equipements_faits.jsonl (slo_eq_001 à slo_eq_088) et faits plus
+# anciens cités par leur identifiant (hl_*, hlra_*, m3_*, gc03_m3m6_*, v3_f*, apport_eole_eia_2018_*, apport_gares_poles_hsl_*).
+# Aucune valeur mesurée sur un dessin. Les cotes des bulletins RATP et du Génie civil n'ont pas de repère écrit : jamais
+# converties ; seules leurs différences sur une même figure sont utilisées.
+#
+# Ce qu'OpenStreetMap décrit (data/interim/hubs/hubs.json, reports/hub_interiors.md ; extrait
+# data/raw/osm/poles_saint_lazare_auber_opera.json) : pôle « complet », 774 objets exportés dont 111 salles, 405 couloirs,
+# 133 escaliers, 106 escaliers mécaniques, 19 ascenseurs ; échelle des niveaux par station. Zones nommées utiles :
+# « Salle des Pas Perdus » (level -2 dans OSM, à vérifier : c'est le niveau des quais SNCF dans les textes),
+# « Centre commercial (niveau métro) » (-1), « Niveau Passerelle » (-5, M14), salle « Saint-Lazare » (levels 0 à -4 :
+# probablement le puits de la cour de Rome), quais M3 (-2), M12 (-3), M13 (-4), M14 (-5 dans OSM). Beaucoup de zones sans
+# nom. Aucun trottoir roulant tagué. Conséquence : presque tout ce qui suit est à ANNOTER (dénivelées écrites, longueurs,
+# désaccords), pas à ajouter ; seules la salle Caumartin (M12) et, peut-être, la rotonde sont à vérifier avant ajout.
+
+propositions:
+
+# ============================== SAINT-LAZARE ==============================
+
+- id: sl_rotonde_nord_sud
+  link_kind: hall
+  station: saint_lazare
+  display_name: rotonde du Nord-Sud sous la place du Havre (salle des billets des lignes 12 et 13)
+  written:
+    - "salle de contrôle des lignes 12 et 13 « en rotonde sous la place du Havre » (slo_eq_002, 1971)"
+    - "rotonde octogonale, hall d'origine, entre les points d'arrêt des lignes 12 et 13 (slo_eq_050)"
+    - "salle des billets dans la rotonde, rénovée (achevée le 27 mai, bulletin de 1988 : slo_eq_036)"
+    - "à l'origine, un seul couloir par quai M12 vers la rotonde (slo_eq_017) ; couloir de 4 ou 5 m vers les sous-sols de la gare (hl_064)"
+    - "les couloirs de sortie M12 passent SOUS la rotonde (slo_eq_021, slo_eq_022)"
+  assumed: "emprise (forme octogonale écrite, dimensions non écrites), niveau (entre la rue et les quais M12/M13 : non écrit)"
+  osm: "Probablement une des zones sans nom des levels -2/-3 près de la place du Havre ; couloir OSM « 2 Place du Havre » (-2;-1). À vérifier avant tout ajout : ne pas doubler."
+  action: vérifier puis nommer (renommer la zone OSM existante en « rotonde (salle des billets L12-L13) » si elle existe ; sinon salle documentée, position supposée sous la place du Havre)
+
+- id: sl_salle_l3_cour_de_rome
+  link_kind: hall
+  station: saint_lazare
+  display_name: salle de contrôle (salle de distribution des billets) de la ligne 3 sous la cour de Rome
+  written:
+    - "salle de la ligne 3 sous la cour de Rome (slo_eq_001)"
+    - "escalier mécanique compact de cette salle à la cour de Rome, mis en service le 27 mars 1974 (slo_eq_029, slo_eq_027)"
+    - "reliée aux sous-sols de la gare par un couloir de 5 ou 4 m de large (hl_064)"
+  assumed: "emprise, niveau (au-dessus des quais M3 « à fleur de sol » : m3_096)"
+  osm: "Accès n° 1 « cour de Rome » et salle « Saint-Lazare » (levels 0 à -4) dans OSM : la salle L3 est sans doute décrite ou absorbée. Ne pas doubler."
+  action: annoter
+
+- id: sl_salle_caumartin_m12
+  link_kind: hall
+  station: saint_lazare
+  display_name: salle des billets de la ligne 12 côté rue Caumartin (1974)
+  written:
+    - "construite côté rue Caumartin, en haut des escaliers existants, mise en service le 10 juin 1974 (slo_eq_030)"
+    - "trois débouchés sur la rue Saint-Lazare (slo_eq_031) ; avant 1974, seulement des escaliers de sortie à cette extrémité (slo_eq_032)"
+    - "Wikipédia : accès n° 10 « rue Caumartin », 95-97 rue Saint-Lazare (page en cache, non relevé comme fait)"
+  assumed: "dimensions, position exacte (au-dessus de l'extrémité est des quais M12), niveau"
+  osm: "Non repérée parmi les zones nommées. À vérifier près de l'extrémité est des quais M12 (level -3)."
+  action: ajouter si absente (salle documentée ; position au_dela ou le_long de l'extrémité est des quais M12, près de la sortie « Caumartin » ; dimensions et niveau supposés)
+
+- id: sl_sortie_m12_vers_gare
+  link_kind: link
+  station: saint_lazare
+  display_name: couloirs de sortie des quais M12 vers la gare (sous la rotonde, puis carrefour vers rue d'Amsterdam et galerie de liaison)
+  written:
+    - "couloirs latéraux en tréfonds des immeubles, baies de 4,50 m dans les piédroits (slo_eq_020)"
+    - "escaliers mécaniques descendants de 5,30 m, passage sous la rotonde (slo_eq_021, slo_eq_022) ; en 1971 : couloir sous les tunnels M12 et M13 (slo_eq_011)"
+    - "double escalier mécanique montant de 9,30 m vers un carrefour (slo_eq_023 ; projet : hl_063)"
+    - "du carrefour : 7,80 m vers l'extrémité est de la gare, rue d'Amsterdam (slo_eq_024) ; deux escaliers de 2,70 m vers la galerie de liaison (slo_eq_025)"
+    - "mise en service le 5 novembre 1973, 6 escaliers mécaniques plus 2 (slo_eq_019)"
+  inferred: "à partir du niveau des quais M12 : couloir bas -5,30 m ; carrefour +4,00 m ; galerie de liaison +6,70 m ; débouché rue d'Amsterdam +11,80 m (sommes de dénivelées écrites, à condition que chaque appareil parte du palier du précédent)"
+  assumed: "tracé des couloirs, position du carrefour, longueurs (aucune écrite)"
+  disagreements:
+    - "escalier vers la rue d'Amsterdam : 8 m (projet 1971, slo_eq_013) contre 7,80 m (1974, slo_eq_024)"
+    - "hl_063 décrit cette sortie « sous la cour de Rome » : le texte de 1971 place la sortie de la cour de Rome au paragraphe a) (3,80 et 3,90 m) et les 9,30 m au paragraphe b) (tréfonds des immeubles, place du Havre). À corriger dans le lot campagne_histolab (pas fait ici)."
+  osm: "Escaliers mécaniques OSM nombreux (levels -4;-3, -3;-1…) : rapprocher les dénivelées par le palier, sans créer d'objet."
+  written_height_differences_m:
+    - {value: -5.30, object: "escaliers descendants quais M12 -> couloir sous la rotonde", facts: [slo_eq_021]}
+    - {value: 9.30, object: "double escalier montant -> carrefour", facts: [slo_eq_023, hl_063]}
+    - {value: 7.80, object: "carrefour -> extrémité est de la gare (rue d'Amsterdam)", facts: [slo_eq_024]}
+    - {value: 2.70, object: "carrefour -> galerie de liaison RATP-SNCF", facts: [slo_eq_025, slo_eq_012]}
+  action: annoter (dénivelées écrites sur les escaliers OSM correspondants)
+
+- id: sl_sortie_m13_cour_de_rome
+  link_kind: link
+  station: saint_lazare
+  display_name: couloirs de sortie des quais M13 vers la gare sous la cour de Rome
+  written:
+    - "couloirs de sortie des deux quais M13 sous la cour de Rome, trois escaliers mécaniques, mis en service en 1973 (hl_074)"
+    - "projet 1971 : un escalier de 3,80 m depuis le quai direction Miromesnil, puis deux escaliers de 3,90 m vers la galerie nouvelle SNCF (slo_eq_009, slo_eq_010)"
+    - "au bout, ouvrages SNCF : escalier fixe vers la galerie marchande, flanqué plus tard de deux escaliers mécaniques (slo_eq_016)"
+    - "nouveaux accès M13 : large couloir vers le quai Clichy-Pleyel côté cour du Havre (slo_eq_014) ; escalier vers le quai Miromesnil (slo_eq_015)"
+  inferred: "quai M13 -> galerie nouvelle SNCF : 3,80 + 3,90 = 7,70 m si les appareils s'enchaînent (projet 1971)"
+  assumed: "tracé, longueurs"
+  disagreements:
+    - "le paragraphe de 1971 écrit « ligne n° 12 » pour cette sortie ; Miromesnil et le plan indiquent la ligne 13 (ambiguïté gardée, slo_eq_009)"
+  osm: "Fragments OSM probables (couloirs et escaliers mécaniques -4;-3, -4;-2) : annoter."
+  written_height_differences_m:
+    - {value: 3.80, object: "quai M13 direction Miromesnil -> couloir de sortie (projet 1971)", facts: [slo_eq_009]}
+    - {value: 3.90, object: "couloir de sortie -> galerie nouvelle SNCF, deux appareils (projet 1971)", facts: [slo_eq_010]}
+  action: annoter
+
+- id: sl_galerie_liaison_sncf
+  link_kind: hall
+  station: saint_lazare
+  display_name: galerie de liaison RATP-SNCF (nouvelle galerie en sous-sol devant la façade de la gare)
+  written:
+    - "galerie en sous-sol le long de la façade, vers les quais de banlieue à l'ouest (slo_eq_026)"
+    - "cote inscrite (29,20), repère non dit (slo_eq_007)"
+    - "volée de 4 m du sous-sol à la galerie marchande (slo_eq_003) ; 14 escaliers mécaniques SNCF (slo_eq_008)"
+  inferred: "29,20 sous la galerie marchande (33,50) : 4,30 m ; sous les pas perdus (38,40) : 9,20 m (différences sur la même figure)"
+  disagreements:
+    - "galerie -> galerie marchande : volée de 4 m (slo_eq_003) contre 4,30 m d'écart des cotes"
+  osm: "Probablement « Centre commercial (niveau métro) » (level -1) et ses couloirs : déjà décrit. Ne pas doubler."
+  action: annoter (niveau relatif à la galerie marchande et aux pas perdus)
+
+- id: sl_gare_niveaux
+  link_kind: floor_levels
+  station: saint_lazare
+  display_name: niveaux de la gare SNCF au-dessus du métro (pas perdus, galerie marchande, sous-sol)
+  written:
+    - "salle des pas perdus et quais (38,40) ; galerie marchande 33,50 ; nouvelle galerie en sous-sol 29,20 (slo_eq_005, slo_eq_006, slo_eq_007) ; repère non dit"
+    - "volées : 4 m (sous-sol -> galerie marchande), 4,40 m (galerie marchande -> pas perdus) (slo_eq_003, slo_eq_004)"
+    - "Gares & Connexions : centre commercial « niveau métro » et « niveau quai », entrée cour de Rome (navp_064, navp_065)"
+  disagreements:
+    - "galerie marchande -> pas perdus : 4,40 m (volée) contre 4,90 m (cotes 38,40 - 33,50)"
+  osm: "« Salle des Pas Perdus » taguée level -2 dans OSM, alors que les textes la mettent au niveau des quais SNCF (au-dessus de la rue) : à signaler, pas à corriger ici."
+  action: annoter (contrôle de l'échelle des niveaux de la station saint_lazare)
+
+- id: sl_m14_puits_mezzanine
+  link_kind: hall
+  station: saint_lazare
+  display_name: puits circulaire de la cour de Rome (lentille), mezzanine circulaire et passerelle au-dessus des quais M14 (2003)
+  written:
+    - "station M14 en profondeur sous la cour de Rome, axe nord-est / sud-ouest (slo_eq_037) ; ouverte le 16 décembre 2003 (slo_eq_048)"
+    - "puits d'accès circulaire, cylindrique (slo_eq_038, slo_eq_043) ; services répartis sur plusieurs niveaux (slo_eq_045)"
+    - "mezzanine circulaire au fond du puits, surplombant les quais (slo_eq_039) ; le puits interrompt la voûte par une passerelle vitrée (slo_eq_040)"
+    - "quais cinq niveaux sous la voirie (slo_eq_054)"
+    - "deux escaliers mécaniques, un escalier central, un appareil incliné pour PMR (slo_eq_044)"
+    - "lentille : 15,8 m x 4,3 m (slo_eq_041) ou 15,5 m x 4 m (slo_eq_042)"
+    - "cotes de l'étude d'impact Eole 2018 (repère de la figure non écrit) : rail M14 +12,66, quai +13,62 (apport_eole_eia_2018_097, apport_eole_eia_2018_098)"
+    - "quais aménagés sur 90 m à l'origine, 120 m depuis 2018-2020 (slo_eq_049, m3_097)"
+  assumed: "diamètre du puits (non écrit ; la lentille n'est pas le puits), hauteur de chaque niveau, dénivelée des escaliers mécaniques (aucune écrite)"
+  disagreements:
+    - "lentille 15,8 x 4,3 m (Wikipédia citant Construction métallique 2005) contre 15,5 x 4 m (architecte)"
+  osm: "Salle OSM « Saint-Lazare » (levels 0;-1;-2;-3;-4) et zone « Niveau Passerelle » (-5) : déjà décrits. Ne pas doubler ; ajouter seulement le nom « puits de la cour de Rome / mezzanine » en annotation."
+  action: annoter
+
+- id: sl_couloir_saint_augustin
+  link_kind: link
+  station: saint_lazare
+  display_name: couloir de Saint-Augustin (M9) à l'extrémité sud-ouest de la station M14
+  written:
+    - "couloir en légère courbe, de Saint-Augustin à l'extrémité sud-ouest de la station M14 (slo_eq_046)"
+    - "correspondance indirecte M9 - M12 par ce couloir (slo_eq_046, note)"
+  assumed: "longueur (non écrite), largeur, niveau"
+  disagreements:
+    - "ouverture : 9 décembre 2003 (slo_eq_047) contre 16 décembre 2003 (même article : slo_eq_048 et section Histoire)"
+  osm: "lignes_atteintes du pôle contient M9 : le couloir est sans doute dans OSM. Annoter seulement."
+  action: annoter
+
+- id: sl_correspondances_sous_m12
+  link_kind: link
+  station: saint_lazare
+  display_name: couloirs de correspondance des lignes 3 et 13 vers le milieu des quais M12 (sous les quais, escaliers en trémie)
+  written:
+    - "construits sous les quais M12, aboutissant à des escaliers en trémie au milieu de la station (slo_eq_018)"
+  assumed: "état actuel (trémies élargies en 1971-1973 ; existent-elles encore ?)"
+  osm: "Escaliers OSM -4;-3 au milieu des quais M12 possibles : à rapprocher."
+  action: "annoter (ordre vertical : couloir sous les quais M12)"
+
+- id: sl_projet_trax_1976
+  link_kind: link
+  station: saint_lazare
+  display_name: projet de liaison Auber - Saint-Lazare (TRAX sous la rue de Rome ou trottoirs roulants sous la rue du Havre), 1976
+  written:
+    - "tracé 1 : couloir de 350 m, TRAX de 330 m, rayon 200 m, sous la rue de Rome, vers une salle des billets sous la cour de Rome (slo_eq_033)"
+    - "tracé 2 : couloir de 180 m sous la rue du Havre, deux trottoirs roulants de 150 m, vers la rotonde (slo_eq_034, slo_eq_035)"
+    - "passage souterrain projeté le long de la rue du Havre (slo_eq_028)"
+  state: projete (non réalisé sous cette forme ; la liaison actuelle passe par Haussmann - Saint-Lazare, 1999)
+  osm: "Sans objet."
+  draw: false
+  action: rapport seulement
+
+- id: sl_ordre_m14_rer_a_m9
+  link_kind: question
+  station: saint_lazare
+  display_name: la ligne 14 passe-t-elle au-dessus ou au-dessous du RER A et de la ligne 9 près de Saint-Augustin ?
+  written:
+    - "Wikipédia FR (Ligne 14, révision 241090211, paragraphe SANS référence) : « … se dirige en pente vers le sud, en tréfonds d'immeubles, sous les tunnels de la ligne A du RER et de la ligne 9 du métro » (slo_eq_051)"
+    - "même paragraphe : sous les lignes 3 et 13 (slo_eq_052), puis sous la ligne 12 (slo_eq_053)"
+    - "à Saint-Lazare même, le RER E passe sous la M14 (chambre de 38 m « pour le passage sous la ligne 14 », slo_eq_055 ; apport_gares_poles_hsl_012)"
+    - "Saint-Augustin : rail du RER (6,40), rail M9 (23,00), sol (31,67), même figure 1965, repère non dit (etrer_033 à etrer_035)"
+  disagreements:
+    - "D-027 : les cotes vérifiées (L14 vers 13,8 m à Saint-Lazare, RER A vers 6,8 m près de Saint-Augustin, Auber 2,4 m) placent la M14 AU-DESSUS du RER A au droit de Saint-Lazare ; Wikipédia écrit « sous ». Les deux ne parlent pas forcément du même point : la M14 descend en pente vers Madeleine. Rien n'est tranché ; la phrase de Wikipédia n'a pas de source et ne vaut pas une cote."
+  to_obtain: "Rauzy, Travaux n° 705 (1995) ; Vergnaux, TOS n° 153 (1999) : voir data/interim/document_campaign/a_telecharger_saint_lazare_opera.jsonl"
+  draw: false
+  action: rapport (dossier D-027)
+
+# ============================== OPÉRA ==============================
+
+- id: op_ouvrage_commun_1904
+  link_kind: floor_levels
+  station: opera
+  display_name: ouvrage commun de superposition des lignes 3, 7 et 8 sous la place de l'Opéra
+  written:
+    - "ordre de haut en bas : ligne 3, ligne 7, ligne 8 (m3_127, hl_058, m3_109)"
+    - "Génie civil 1903, même figure, repère non dit : sol (36,22), rail M3 (29,73), fondations à (15,00) (gc03_m3m6_016, gc03_m3m6_017, gc03_m3m6_019)"
+    - "rail M8 à la cote 20,13, « 16 mètres au-dessous du sol » (v3_f001, v3_f002) ; rail M7 à 11 m sous le sol au croisement (v3_f003)"
+    - "intrados des têtes M8 : 33,00 / 18,00 / 28,03 ; tête M7 : 33,18 (gc03_m3m6_021 à gc03_m3m6_023, m3_131)"
+    - "près de 130 marches de l'étage inférieur au sol (estimation 1903, m3_141)"
+  inferred: "rail M3 6,49 m sous le sol (36,22 - 29,73) ; rail M8 16,09 m sous le sol (36,22 - 20,13) ; écart rail M3 - rail M8 9,60 m ; M7 vers 11 m sous le sol (autre source) : environ 4,5 m sous M3 et 5 m au-dessus de M8"
+  assumed: "rien à tracer : les quais sont dans OSM (levels -2, -3, -5)"
+  disagreements:
+    - "quais M3 / M8 sur le schéma de 1972 : 30 et 20 (écart 10, hlra_040, hlra_039) contre rails 29,73 et 20,13 en 1903 (écart 9,60) : cohérents à l'arrondi près, repères non dits"
+  osm: "Quais décrits ; échelle de la station opera : M3 30,6 m, M7 24,7 m, M8 19,0 m (reports/hub_interiors.md)."
+  action: annoter (contrôle de l'échelle des niveaux)
+
+- id: op_salle_controle
+  link_kind: hall
+  station: opera
+  display_name: salle de contrôle (salle de recette) unique sous la place
+  written:
+    - "vaste salle de contrôle occupant toute la longueur de la place, vers l'ouest (slo_eq_060) ; sous le niveau de la place (hl_065)"
+    - "une ligne de dix tourniquets (slo_eq_072)"
+    - "niveau cerclé 32 sur le schéma de 1972 (hlra_041), repère non dit"
+    - "remplace deux salles : M3 sous le terre-plein nord-ouest, M7 sous le terre-plein sud-est (slo_eq_056, slo_eq_057)"
+  assumed: "emprise exacte"
+  osm: "Zones sans nom au level -1 de la station opera : la salle est vraisemblablement décrite. Ne pas doubler."
+  action: annoter
+
+- id: op_carrefours_echanges
+  link_kind: hall
+  station: opera
+  display_name: carrefours d'échanges à trois niveaux sous la salle de contrôle (axe du boulevard des Capucines)
+  written:
+    - "salles ou couloirs à trois niveaux superposés (hl_062), sous la salle de contrôle, dans l'axe du boulevard des Capucines (slo_eq_061)"
+    - "ce sont les paliers supérieurs des escaliers vers Auber (slo_eq_067, slo_eq_068, hl_061)"
+    - "schéma 1972, niveaux cerclés : 29 (deux paliers), 25, 23, 21 (slo_eq_075, slo_eq_076, slo_eq_077, hlra_042) ; nombres simples = numéros d'escaliers (slo_eq_078)"
+  assumed: "emprise, niveaux réels (les cotes du schéma sont arrondies et sans repère)"
+  osm: "Zones -2.5 / -3 / -4 de la station opera : probablement décrites en partie."
+  action: "annoter (niveaux 29 / 25 / 23 / 21 : écarts au quai M8 (20) de 9, 5, 3 et 1 m, différences sur la même figure)"
+
+- id: op_m8_acces
+  link_kind: link
+  station: opera
+  display_name: escaliers mécaniques des quais M8 (sorties 32-33-34, correspondance vers M3, entrée de 6,75 m)
+  written:
+    - "sorties : 8,30 et 8,60 m (n° 32, 33 : hl_059), puis 2,75 m (n° 34, slo_eq_064)"
+    - "correspondance vers M3 : 3,30 m après les escaliers 32-33 (slo_eq_065)"
+    - "entrée : 6,75 m de la salle de contrôle au niveau qui surplombe les deux quais (slo_eq_062, slo_eq_063)"
+    - "mise en service des sorties le 5 juin 1971 ; ascenseurs de 1916 supprimés (slo_eq_069, slo_eq_058)"
+    - "station M8 allongée à 105 m (slo_eq_087)"
+  inferred: "quai M8 -> salle de contrôle : 11,05 à 11,35 m (8,30 ou 8,60 + 2,75) ; quai M8 -> niveau M3 : 11,60 à 11,90 m (8,30 ou 8,60 + 3,30)"
+  disagreements:
+    - "schéma 1972 : quais M8 20, salle 32 (écart 12) et quais M3 30 (écart 10), contre 11,05-11,35 et 11,60-11,90 m par les escaliers ; l'écart M8 - M3 par les escaliers dépasse celui des cotes : la correspondance arrive peut-être sur un palier au-dessus des quais M3 (non écrit)"
+  osm: "Escaliers mécaniques OSM (-5;-4, -5;-3…) : rapprocher et annoter les dénivelées."
+  written_height_differences_m:
+    - {value: 8.30, object: "quai M8 -> palier (n° 32 ou 33)", facts: [hl_059]}
+    - {value: 8.60, object: "quai M8 -> palier (n° 32 ou 33)", facts: [hl_059]}
+    - {value: 2.75, object: "palier -> salle de contrôle (n° 34)", facts: [slo_eq_064]}
+    - {value: 3.30, object: "palier -> ligne 3", facts: [slo_eq_065]}
+    - {value: -6.75, object: "salle de contrôle -> niveau surplombant les quais M8 (entrée)", facts: [slo_eq_062]}
+  action: annoter
+
+- id: op_m7_acces
+  link_kind: link
+  station: opera
+  display_name: escaliers mécaniques des quais M7 (sorties 27 et 30, passage vers M3 sous les voies) et couloir du quai Mairie d'Ivry
+  written:
+    - "sorties : 6,05 et 6,55 m (n° 27, 30 : hl_060)"
+    - "vers M3 depuis le quai direction La Villette, en passant sous les voies : 4,78 m (slo_eq_066) ou 4,80 m (slo_eq_071)"
+    - "couloir d'entrée du quai Mairie d'Ivry : 40 m environ, 4 ou 5 m de large, 1968 (slo_eq_079, slo_eq_080) ; ancien couloir de 3 m devenu sortie (slo_eq_081)"
+    - "quai Porte de la Villette : trois couloirs totalisant 10 m de large (slo_eq_082)"
+  inferred: "quais M7 environ 6,05 à 6,55 m sous la salle de contrôle (32) : vers 25,5 - 26 sur le repère du schéma ; le schéma met un niveau 25 à côté des quais M7 (hlra_042)"
+  disagreements:
+    - "4,78 m (1971) contre 4,80 m (1972)"
+  osm: "Couloirs et escaliers M7 décrits par OSM (level -3) : annoter la longueur de 40 m sur le couloir d'entrée du quai Mairie d'Ivry si on l'identifie."
+  written_height_differences_m:
+    - {value: 6.05, object: "sortie d'un quai M7 (n° 27 ou 30)", facts: [hl_060]}
+    - {value: 6.55, object: "sortie d'un quai M7 (n° 27 ou 30)", facts: [hl_060]}
+    - {value: 4.78, object: "quai M7 dir. La Villette -> ligne 3 (sous les voies)", facts: [slo_eq_066, slo_eq_071]}
+  action: annoter
+
+- id: op_m3_sortie
+  link_kind: link
+  station: opera
+  display_name: escalier mécanique de sortie du quai M3 direction Gallieni
+  written:
+    - "3,10 m (slo_eq_070)"
+  disagreements:
+    - "schéma 1972 : quais M3 30, salle 32 (écart 2) contre 3,10 m"
+  osm: "Escalier mécanique OSM probable (-2;-1) : annoter."
+  written_height_differences_m:
+    - {value: 3.10, object: "quai M3 dir. Gallieni -> salle de contrôle", facts: [slo_eq_070]}
+  action: annoter
+
+- id: op_escaliers_vers_auber
+  link_kind: link
+  station: opera
+  display_name: escaliers mécaniques entre les carrefours d'échanges (M7, M8) et les galeries des trottoirs roulants vers Auber
+  written:
+    - "descendants : trois de 10,84 m (slo_eq_067) et un de 7,50 m (slo_eq_068)"
+    - "montants : 11,50, 17,10 et 20,30 m (hl_061) ; « de 7,50 m à 20,30 m » (hl_013, 1971)"
+    - "1972 : 7 escaliers de 7,50 à 17 m, 4 descendants, 3 montants, en service le 1er octobre 1972 (slo_eq_073)"
+    - "galeries des trottoirs roulants aux niveaux cerclés 12,50 (vers le RER) et 8,50 (du RER) (hlra_037, hlra_038)"
+    - "légende : trois escaliers parallèles de correspondance vers Auber (slo_eq_088)"
+  disagreements:
+    - "hauteur maximale : 20,30 m (1971) contre 17 m (1972) ; non tranché"
+  osm: "Escaliers mécaniques OSM -5;-3 / -6;-5;-4 probables. Annoter."
+  action: annoter (et voir le lot auber_couloirs pour les galeries elles-mêmes)
+
+- id: op_galeries_trottoirs_auber
+  link_kind: link
+  station: opera
+  display_name: galeries superposées à trottoirs roulants Auber - Opéra (côté Opéra)
+  written:
+    - "quatre trottoirs roulants : 70 m environ (1970, slo_eq_084 ; brochure 1971, hl_027), 77 m (hl_012), 78 m (hl_067, hl_047), 80 m (1975, slo_eq_086)"
+    - "batterie de 5 ascenseurs sous le terre-plein du théâtre, sortie du RER par la salle de contrôle d'Opéra (slo_eq_074)"
+  disagreements:
+    - "longueur des trottoirs roulants : 70 / 77 / 78 / 80 m ; médiane 77,5 m, sigma élargi à l'écart (section 5)"
+  osm: "Galeries traitées par le lot auber_couloirs et déjà dans la table des correspondances documentées : ne pas doubler."
+  action: "annoter (longueur minimale du couloir : 70 m au moins, toutes sources)"
+
+- id: op_ancien_etat
+  link_kind: hall
+  station: opera
+  display_name: état d'avant 1969-1972 (deux salles des billets sous les terre-pleins, quatre ascenseurs de 1916 vers M8)
+  written:
+    - "salle M3 sous le terre-plein nord-ouest ; salle M7 sous le terre-plein sud-est (slo_eq_056, slo_eq_057)"
+    - "quatre ascenseurs de 1916 vers les quais M8 (slo_eq_058)"
+    - "projet 1970 : salle de distribution sous la partie ouest de la place (slo_eq_083) ; seize escaliers mécaniques pour la salle M7-M8 (slo_eq_085)"
+  state: supprime
+  draw: false
+  action: rapport seulement

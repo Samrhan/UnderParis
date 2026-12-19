@@ -1,0 +1,972 @@
+# Annotations documentées : ce que des TEXTES publics écrivent sur des objets qu'OpenStreetMap DESSINE déjà.
+# Lue par pipeline/export/hub_interiors.py (fonction annoter_doc) ; contrôlée par les tests de chaque pôle.
+#
+# Règles (mêmes que les tables des salles et des correspondances documentées) :
+# - On n'ajoute aucun objet et on ne déplace rien : le tracé et le niveau restent ceux d'OSM et de l'échelle du pôle.
+#   L'objet reçoit le nom écrit (seulement s'il n'en a pas dans OSM), le texte court, la rubrique « écrit / supposé »
+#   (`doc_part`) et les faits.
+# - Le RAPPROCHEMENT entre l'objet OSM et l'objet du texte est dit écrit ou supposé (`rapprochement`).
+# - Hauteurs écrites (`controles_dz`) : écart entre deux cotes d'une même figure (aucune cote convertie) ; le rapport
+#   compare l'écart du modèle à l'écart écrit. C'est un CONTRÔLE : il n'est jamais imposé (un quai du modèle ne bouge
+#   pas, et un plancher OSM suit l'échelle des niveaux du pôle).
+# - Longueurs écrites (`longueur_ecrite_m`, `longueur_equipement_m`) : comparées à la longueur de l'objet OSM, rapportées.
+# - Chaque fait cité doit exister (data/interim/documentalist/*.jsonl, data/interim/document-reader/*.jsonl).
+#
+# Champs :
+#   id, pole, objets (identifiants OSM des objets du pôle : osm:way:…, osm:relation:…), nom (nom écrit, posé seulement si
+#   OSM n'en donne pas), rapprochement (texte : pourquoi cet objet OSM est l'objet du texte, et si c'est écrit ou supposé),
+#   ecrit [..], suppose [..], texte (fiche « Texte publié »), faits, source_ids, libelle_source,
+#   longueur_ecrite_m, longueur_ecrites_m, longueur_equipement_m {valeur, min, max, objet}, largeur_ecrite_m,
+#   controles_dz [{haut: {osm, sommet (bool : haut d'une volée)} | {quai, station}, bas: {osm} | {quai, station}, dz, faits, texte}],
+#   controles_ngf [{objet: {osm, sommet} | {quai_id} | {quai, station} | {sol: <station>}, ngf, faits, texte}] : altitude du
+#     modèle comparée à une cote NGF écrite (ou tenue pour NGF par un recoupement écrit du Documentaliste, dit dans
+#     `texte_ngf`) ; écart = modèle - écrit ; CONTRÔLE rapporté, jamais imposé.
+#   controles_dz : bouts possibles aussi {quai_id} (quai précis du modèle) ; texte_ngf (statut des cotes NGF de l'entrée) ;
+#   desaccords, note.
+
+annotations:
+
+# ------------------------------------------------------------------ Gare de Lyon
+- id: gdl_salle_echanges
+  hub: gare_de_lyon
+  objects: ["osm:relation:9996533"]
+  display_name: salle d'échanges RATP
+  matching: "supposé : la salle OSM « Espace de correspondance RER & Métro » (level -2) est rapprochée de la salle d'échanges des textes (« niveau 26 », au-dessus du niveau SNCF) par son nom et son étage ; ce n'est pas écrit"
+  written:
+    - "deux ascenseurs de la salle d'échange vers le RER A et le RER D (voies 1 et 3, voies 2 et 4) ; ouvrage commun sous les installations SNCF (fiche d'ascenseurs RATP ; Arcadis)"
+    - "existence, au-dessus du niveau SNCF, troisième niveau de l'ouvrage commun (« niveau 26 »)"
+    - "plancher à 25,95 (coupe p. 87) ou sol à 26,10 (coupe p. 18), repère des cotes non écrit sur la figure"
+    - "11,20 m au-dessus du quai RER A et 5,00 m au-dessus du quai RER D (écarts de deux cotes de la même coupe)"
+    - "escaliers mécaniques vers les deux stations et vers le quai RER A"
+  assumed:
+    - "rapprochement avec la salle OSM"
+    - "altitude du plancher : celle de l'échelle des niveaux du pôle (level -2), pas la cote écrite (écart rapporté)"
+  text: "salle d'échanges RATP (RER A, RER D, ligne 14, vers la ligne 1 et la gare) : « niveau 26 » ; sol coté 26,10 sur une coupe de 1977, 11,20 m au-dessus du quai RER A et 5,00 m au-dessus du quai RER D"
+  facts: [hl_036, hl_038, campagne_rer_a_021, rer_a_gdl_vdf_002, hlra_047, hlra_051, hlra_052, hlra_053, gdl_eq_013, gdl_eq_016, gdl_eq_017, agy_ap_0237, agy_ap_0238, agy_ap_0239, agy_ap_0412, agy_ap_0414, agy_ap_0472, agy_ap_0474]
+  source_ids: [histolab_ratp_per001_197709, histolab_ratp_per001_197406, histolab_ratp_per001_197611, histolab_ratp_per001_197711]
+  caption_source: "bulletins RATP 1974-1977 (coupes de 1977)"
+  checks_dz:
+    - {top: {osm: "osm:relation:9996533"}, bottom: {platform: RER A, station: gare_de_lyon}, dz: 11.2, facts: [hlra_051, hlra_053], text: "sol de la salle 26,10 et quai RER A 14,90 (même coupe, p. 18)"}
+    - {top: {osm: "osm:relation:9996533"}, bottom: {platform: RER D, station: gare_de_lyon}, dz: 5.0, facts: [hlra_052, hlra_053], text: "sol de la salle 26,10 et quai RER D 21,10 (même coupe, p. 18)"}
+    - {top: {platform: RER D, station: gare_de_lyon}, bottom: {platform: RER A, station: gare_de_lyon}, dz: 6.2, facts: [hlra_051, hlra_052], text: "quai RER D 21,10 et quai RER A 14,90 (même coupe, p. 18)"}
+  disagreements:
+    - "cote du sol de la salle : 25,95 (plancher, coupe p. 87, hlra_047) ou 26,10 (sol, coupe p. 18, hlra_053) : écart de 0,15 m, gardé ; les contrôles utilisent la coupe p. 18, seule à donner aussi les quais"
+    - "nombre de niveaux souterrains : 4, 5 ou 6 selon les textes (décomptes différents)"
+  note: "Les deux écarts écrits (11,20 et 5,00 m) ne peuvent pas être tenus ensemble par le modèle : ses quais RER A et RER D sont à 9,1 m l'un de l'autre contre 6,20 m écrits. Aucun quai n'est déplacé ; le plancher de la salle reste celui de l'échelle (level -2, tenu aussi par le quai M1) : écarts rapportés, non corrigés."
+
+# ------------------------------------------------------------------ Montparnasse - Bienvenüe
+- id: mpb_galerie_trottoirs
+  hub: montparnasse_bienvenue
+  objects: ["osm:way:679262559", "osm:way:679474667"]
+  display_name: galerie des trottoirs roulants
+  matching: "supposé : la surface de couloir OSM (level -3, sans nom) et le trottoir roulant OSM qui la parcourt sont rapprochés du couloir de 1968 par leur forme (longue galerie entre les groupes nord et sud) et par la longueur du trottoir (186 m en plan contre 180 à 185 m écrits) ; ce n'est pas écrit"
+  written:
+    - "couloir de 10 m de large entre les deux groupes, trois trottoirs roulants de 185 m (page RATP)"
+    - "existence, couloir voûté le long de la rue de l'Arrivée, en grande partie à ciel ouvert, inauguré en juillet 1968"
+    - "longueur 210 m, largeur 10 à 11 m (bulletin RATP 1968)"
+    - "trois trottoirs roulants de 183 à 185 m (1968), remplacés en 2019-2021 par quatre de 90 m (deux par sens) autour d'un trottoir central d'environ 180 m"
+  assumed:
+    - "rapprochement avec les objets OSM"
+    - "niveau : celui de l'échelle des niveaux du pôle (level -3), aucun niveau écrit"
+  text: "galerie à trottoirs roulants entre le groupe nord (lignes 4 et 12) et le groupe sud (lignes 6 et 13) : 210 m sur 10 à 11 m (1968) ; trottoirs de 183 à 185 m (1968), 180 m (2018), remplacés par 4 x 90 m en 2019-2021"
+  facts: [hl_055, hl_046, campagne_m4_045, campagne_m4_050, mpb_eq_001, mpb_eq_002, mpb_eq_009, mpb_eq_010, mpb_eq_014, mpb_eq_019, mpb_eq_021, mpb_eq_039, mpb_eq_040, mpb_eq_042, mpb_eq_043, mpb_eq_044, mpb_eq_045, mpb_eq_047, mpb_eq_050, mpb_eq_051, agy_ap_0257, agy_ap_0258, agy_ap_0259, agy_ap_0260, agy_ap_0420, agy_ap_0421]
+  source_ids: [histolab_ratp_per001_196809, histolab_ratp_per001_196903, histolab_ratp_per001_196909, histolab_ratp_per001_197709, apur_quartier_montparnasse_2005, ted_455518_2018, wikipedia_fr_trottoir_roulant_rapide]
+  caption_source: "bulletins RATP 1968-1977, Apur 2005, avis de marché RATP 2018-2019, Wikipédia"
+  written_length_m: 210
+  length_equipment_m: {value: 183, min: 180, max: 185, object: "trottoirs roulants"}
+  written_width_m: 10.5
+  disagreements:
+    - "longueur des trottoirs de 1968 : 185 m (textes RATP 1968-1977, Apur) contre 183 m (légende du plan et rapport annuel 1968, bulletin 1969) contre 180 m (avis de marché 2018) : médiane 183 m, gardés tous trois"
+    - "longueur du couloir : 210 m (bulletin RATP 1968) contre « couloir long de 185 m » (Apur 2005, sans doute la longueur des trottoirs)"
+    - "mise en service : 25 juillet 1968 (bulletin) contre 27 juillet 1968 (rapport annuel)"
+    - "démontage du trottoir rapide : septembre 2009 ou mars 2011"
+  note: "La disposition actuelle (deux files de deux trottoirs de 90 m) est une lecture probable des avis de marché, non écrite : non dessinée."
+
+- id: mpb_salle_echange_gare
+  hub: montparnasse_bienvenue
+  objects: ["osm:way:1063659669"]
+  matching: "supposé : l'aire OSM « Métro » (level -1, côté gare) est rapprochée de la salle de contrôle de 1969 « devant la façade de la gare », dite en 2005 salle d'échange métro - gare et en 2017 niveau Y « métro » ; que ces textes et l'objet OSM désignent le même espace n'est pas écrit"
+  written:
+    - "salle de contrôle mise en service le 5 mars 1969 devant la façade de la nouvelle gare ; dix points de contrôle"
+    - "un couloir vers les lignes 6 et 13, un autre qui aboutit par trois escaliers mécaniques parallèles à la galerie des trottoirs roulants (plus basse)"
+    - "hauteur des trois escaliers : 4,50 m (légende du plan de 1968)"
+  assumed:
+    - "rapprochement avec l'aire OSM"
+    - "niveaux de la salle et de la galerie : ceux de l'échelle des niveaux du pôle (écart à la hauteur écrite rapporté, non corrigé)"
+  text: "salle de contrôle de 1969 devant la gare, aujourd'hui salle d'échange métro - gare : trois escaliers mécaniques de 4,50 m de hauteur (plan 1968) vers la galerie des trottoirs roulants"
+  facts: [mpb_eq_006, mpb_eq_011, mpb_eq_013, mpb_eq_014, mpb_eq_015, mpb_eq_016, mpb_eq_017, mpb_eq_018, mpb_eq_020, mpb_eq_035, mpb_eq_054, mpb_eq_056]
+  source_ids: [histolab_ratp_per001_196809, histolab_ratp_per001_196903, apur_quartier_montparnasse_2005]
+  caption_source: "bulletins RATP 1968-1969, Apur 2005, SNCF 2017"
+  checks_dz:
+    - {top: {osm: "osm:way:1063659669"}, bottom: {osm: "osm:way:679262559"}, dz: 4.5, facts: [mpb_eq_011, mpb_eq_015], text: "« 3 Escaliers mécaniques Hauteur 4,50 m » (légende du plan de 1968) : dénivelée écrite d'escalier entre la salle et la galerie"}
+  disagreements:
+    - "hauteur des trois escaliers : 4,50 m (légende du plan de 1968, ouvrage en construction) contre « trois escaliers mécaniques de 1,50 m » (mars 1969, grandeur non dite) : non tranché, le contrôle utilise 4,50 m"
+
+# ------------------------------------------------------------------ Gare du Nord - Magenta - La Chapelle
+- id: gdn_mezzanine_rer
+  hub: gare_du_nord
+  objects: ["osm:relation:10172956"]
+  display_name: mezzanine RER
+  matching: "supposé : la salle OSM « Hall 4 » (level -2, 345 m sur 52 m au rectangle minimal) est rapprochée de la mezzanine RER des textes (« environ 320 m » sur « de l'ordre de 50 m », niveau S02 / -2) par ses dimensions et son niveau ; ce n'est pas écrit"
+  written:
+    - "mezzanine (salle d'échanges RER) au niveau S02, dit « niveau -2 »"
+    - "environ 320 m de long, largeur variable de l'ordre de 50 m, hauteur 4,10 m sous dalle et 3,80 m sous poutre (avant-projet 1976)"
+    - "5,00 m au-dessus des quais RER B et D (cotes (40,46) et (45,46) du même texte, repère non dit)"
+  assumed:
+    - "rapprochement avec la salle OSM « Hall 4 »"
+    - "plancher : celui de l'échelle des niveaux du pôle (level -2) ; écart à la hauteur écrite rapporté"
+  text: "mezzanine RER (salle d'échanges RER, niveau S02) : environ 320 m sur 50 m, 4,10 m sous dalle (projet 1976), 5,00 m au-dessus des quais"
+  facts: [gdn_eq_001, gdn_eq_002, gdn_eq_003, gdn_eq_004, gdn_eq_031, gdn_eq_044, gdn_eq_045, hl_096, hl_097]
+  source_ids: [histolab_ratp_per001_197609, histolab_ratp_per001_198201, pref_ce_rapport_gdn_2020]
+  caption_source: "bulletins RATP 1976 et 1982, rapport de la commission d'enquête 2020"
+  written_length_m: 320
+  checks_dz:
+    - {top: {osm: "osm:relation:10172956"}, bottom: {platform: RER B, station: paris_gare_du_nord}, dz: 5.0, facts: [hl_096, hl_097], text: "quais (40,46) et mezzanine (45,46), même texte de 1976, repère non dit : seul l'écart est repris"}
+  disagreements:
+    - "deux batteries de deux trottoirs mécaniques de 74 m puis 80 m le long de la paroi est (avant-projet 1976, gdn_eq_005, gdn_eq_006) : aucune source de 1981-2020 ne les cite, aucun trottoir roulant dans OSM : projet, non tracé"
+    - "surface commerciale : 3 000 m², 3 500 m² ou 4 000 m² selon les sources (objets voisins)"
+    - "accès au nord des quais : inexistants selon la FNAUT, existants mais sous-utilisés selon le maître d'ouvrage"
+
+- id: gdn_salles_acces_sud
+  hub: gare_du_nord
+  objects: ["osm:relation:6109148", "osm:relation:13852076"]
+  display_name: salles des accès sud (salle des échanges, salle des billets)
+  matching: "supposé : deux salles OSM superposées (level -2, 90 m sur 39 m ; level -1, 89 m sur 18 m, rectangles minimaux) au sud des quais RER du modèle sont rapprochées des « deux salles superposées de 70 m sur 24 m » au-dessus de l'extrémité nord des tunnels du RER ; ni la position ni les dimensions OSM ne sont écrites"
+  written:
+    - "deux salles superposées de 70 m sur 24 m (1981, 1982), au sud de la gare souterraine"
+    - "salle des échanges en bas, à la cote (45,46), de plain-pied avec la mezzanine, sous contrôle ; salle des billets en haut, à (49,10), hors contrôle : 3,64 m plus haut (même texte)"
+    - "vers les lignes 4 et 5 et les voies de surface par couloirs et gaines mécanisés"
+  assumed:
+    - "rapprochement avec les deux salles OSM"
+    - "planchers : ceux de l'échelle des niveaux du pôle (levels -2 et -1) ; écart à la hauteur écrite rapporté"
+  text: "accès sud de la gare RER : deux salles superposées de 70 m sur 24 m, salle des échanges (bas, de plain-pied avec la mezzanine) et salle des billets (haut, 3,64 m plus haut)"
+  facts: [gdn_eq_012, gdn_eq_013, gdn_eq_022, gdn_eq_023, gdn_eq_024, gdn_eq_032, gdn_eq_015]
+  source_ids: [histolab_ratp_per001_197609, histolab_ratp_per001_198107, histolab_ratp_per001_198201]
+  caption_source: "bulletins RATP 1976, 1981 et 1982"
+  checks_dz:
+    - {top: {osm: "osm:relation:13852076"}, bottom: {osm: "osm:relation:6109148"}, dz: 3.64, facts: [gdn_eq_012, gdn_eq_013], text: "salle des billets (49,10) et salle des échanges (45,46), même texte de 1976, repère non dit"}
+  disagreements:
+    - "dimensions : 70 m sur 24 m écrits ; les salles OSM rapprochées font 90 m sur 39 m et 89 m sur 18 m (rectangles minimaux du modèle, pas des mesures)"
+
+# ------------------------------------------------------------------ La Défense (cotes NGF de l'étude d'impact d'Eole, 2018 :
+# seules des DIFFÉRENCES de deux cotes de la même page ou du même tableau servent de contrôle ; aucune cote n'est convertie)
+- id: ldf_salle_echanges
+  hub: la_defense
+  objects: ["osm:relation:13748517"]
+  display_name: salle des échanges (Cœur Transport)
+  matching: "supposé : la grande surface OSM sans nom du level -2 (environ 7 400 m²) est rapprochée de la salle des échanges (225 m sur 35 m écrits, 7 875 m²) par sa surface et son niveau ; ce n'est pas écrit"
+  written:
+    - "salle d'échanges sous la dalle ; accès au RER A et à M1 au centre, vers le pôle bus ; toutes les correspondances y passent sauf RER A / M1 et Transilien / T2 (concertation 2010)"
+    - "salle des échanges de 225 m sur 35 m, niveau 3 d'un ouvrage de 4 niveaux haut de 25 m, long de 225 m, large de 80 m (1970-1971)"
+    - "58 postes de contrôle ; rue Perronet Nord entre la salle et le CNIT, rue Perronet Sud entre la salle et les Quatre Temps"
+    - "balcon (mezzanine) au niveau 4 sur son pourtour"
+  assumed:
+    - "rapprochement avec la surface OSM ; contour exact"
+    - "plancher : celui de l'échelle des niveaux du pôle (level -2) ; la cote (51,50) de la coupe de 1965 n'a pas de repère écrit et n'est pas convertie"
+  text: "salle des échanges « Cœur Transport » : 225 m sur 35 m (1971), niveau 3 de l'ouvrage ; balcon au niveau 4 sur son pourtour"
+  facts: [hl_024, hl_025, ldf_eq_003, ldf_eq_013, ldf_eq_014, ldf_eq_011, ldf_eq_025, etrer_018, agy_ap_0071, agy_ap_0072, agy_ap_0074]
+  source_ids: [histolab_ratp_per001_197101, histolab_ratp_per001_197111]
+  caption_source: "bulletins RATP 1970-1971"
+  written_length_m: 225
+  disagreements:
+    - "plancher : cote « (51,50) » sur la coupe de 1965 (repère non écrit) ; écart de 1,35 m avec le niveau C du CNIT (+53,14 m NGF) après réaménagement, sens non écrit : aucune des deux ne fixe le plancher ; le level -2 de l'échelle vaut 48,9 m (sol IGN de référence 52,6 m, levels -1 à -3 tassés entre le sol et les quais M1)"
+  note: "Le balcon du niveau 4 n'est rapproché d'aucun objet OSM (aucune surface nommée ; emprise non écrite) : non annoté."
+
+- id: ldf_faille
+  hub: la_defense
+  objects: ["osm:way:1318134668", "osm:way:1318134659", "osm:way:1318134669", "osm:way:1318134660", "osm:way:1318134661", "osm:way:1318134665", "osm:way:1318134663", "osm:way:1318134670"]
+  display_name: Faille (émergence CNIT)
+  matching: "supposé : escaliers mécaniques OSM qui montent du level -6 (mezzanine du RER E) autour de l'accès « CNIT – Sorties 9 - 10 - 11 » rapprochés de la Faille ; leur répartition par volée n'est pas écrite"
+  written:
+    - "Faille d'environ 90 m de long, 8 m de large, 20 m de haut, à travers les niveaux F à C du CNIT"
+    - "6 escaliers mécaniques en 12 volées, 2 ascenseurs, 1 escalier fixe en 7 volées"
+    - "de la mezzanine (niveau J, +32,59) au niveau C du CNIT (+53,14) : 20,55 m (même tableau des niveaux)"
+  assumed:
+    - "rapprochement avec les volées OSM ; répartition des appareils"
+    - "altitudes : celles de l'échelle des niveaux du pôle ; la dénivelée écrite est un contrôle"
+  text: "Faille (émergence CNIT) : 6 escaliers mécaniques en 12 volées, 2 ascenseurs, 1 escalier fixe ; 20,55 m de la mezzanine du RER E au niveau C du CNIT (étude d'impact 2018)"
+  facts: [ldf_eq_036, ldf_eq_037, apport_eole_eia_2018_004, apport_eole_eia_2018_011, apport_eole_eia_2018_045, apport_eole_eia_2018_057]
+  source_ids: [apport_eole_eia_2018]
+  caption_source: "étude d'impact du prolongement du RER E (2018), presse 2022"
+  checks_dz:
+    - {top: {osm: "osm:way:1318134668", vertex: true}, bottom: {osm: "osm:relation:18082729"}, dz: 20.55, facts: [apport_eole_eia_2018_004, apport_eole_eia_2018_011], text: "niveau J +32,59 et niveau C +53,14 m NGF, même tableau : seul l'écart est repris"}
+  disagreements:
+    - "largeur : 8 m (étude d'impact), espace libre minimal 7,50 m, « 80 mètres sur 10 » (presse)"
+
+- id: ldf_emergence_grande_arche
+  hub: la_defense
+  objects: ["osm:way:1317834399", "osm:way:1317834400", "osm:way:1317834401", "osm:way:1317834398"]
+  display_name: émergence Grande Arche (RER E)
+  matching: "supposé : trois escaliers mécaniques et un escalier OSM qui montent de l'angle sud-ouest de la mezzanine du RER E rapprochés de l'émergence Grande Arche (3 escaliers mécaniques et 1 escalier fixe écrits, angle sud-ouest) ; ce n'est pas écrit"
+  written:
+    - "« one of France’s longest escalators », 25 m de dénivelée (presse d'architecture, 2024)"
+    - "3 escaliers mécaniques et 1 escalier fixe de 4 unités de passage, largeur utile 7,4 m, à travers les niveaux C à F du CNIT, angle sud-ouest de la mezzanine"
+    - "de +32,74 (départ mezzanine) à +57,47 m NGF (cour anglaise, niveau A) : 24,73 m (même page)"
+  assumed:
+    - "rapprochement avec les volées OSM ; une ou plusieurs volées (non écrit)"
+    - "altitudes : celles de l'échelle des niveaux du pôle ; la dénivelée écrite est un contrôle"
+  text: "émergence Grande Arche : 3 escaliers mécaniques et 1 escalier fixe, 24,73 m de la mezzanine du RER E à la cour anglaise (étude d'impact 2018)"
+  facts: [apport_eole_eia_2018_018, apport_eole_eia_2018_019, apport_eole_eia_2018_040, apport_eole_eia_2018_054, ldf_eq_042, agy_ap_0016]
+  source_ids: [apport_eole_eia_2018]
+  caption_source: "étude d'impact du prolongement du RER E (2018)"
+  checks_dz:
+    - {top: {osm: "osm:way:1317834399", vertex: true}, bottom: {osm: "osm:way:1317834399"}, dz: 24.73, facts: [apport_eole_eia_2018_018, apport_eole_eia_2018_019], text: "+32,74 et +57,47 m NGF, même page : seul l'écart est repris"}
+    - {top: {osm: "osm:way:1317834399", vertex: true}, bottom: {osm: "osm:way:1317834399"}, dz: 25, facts: [agy_ap_0016], text: "« bridging a 25-metre height difference » (architizer, lu par Antigravity, vérifié) : valeur ronde, même ouvrage que les 24,73 m"}
+  disagreements:
+    - "niveau A : +57,74 (tableau), +57,47 (texte), +57,81 (plan) m NGF ; le contrôle utilise +57,47 (même page que +32,74)"
+
+- id: ldf_corr_rer_a
+  hub: la_defense
+  objects: ["osm:way:1364246578", "osm:way:1317834393", "osm:way:1317834394", "osm:way:1317834388", "osm:way:1317834390", "osm:way:1317834392", "osm:way:1317834389"]
+  display_name: correspondance RER E - RER A (sud-est)
+  matching: "supposé : le couloir OSM du level -6 qui part de la mezzanine vers le sud et les 4 escaliers mécaniques et 2 escaliers qui montent au quai du RER A sont rapprochés de la correspondance sud-est (4 escaliers mécaniques et 2 escaliers fixes écrits) ; ce n'est pas écrit"
+  written:
+    - "correspondance au sud-est, en trois parties dont une de section rectangulaire sous le RER A"
+    - "2 ascenseurs, 4 escaliers mécaniques, 2 escaliers fixes vers les quais du RER A"
+    - "de +32,34 (gare) à +38,01 m NGF (quai du RER A, niveau fini) : 5,67 m (même page)"
+  assumed:
+    - "rapprochement avec les objets OSM ; longueur du couloir (non écrite)"
+    - "altitudes : celles de l'échelle des niveaux du pôle ; la dénivelée écrite est un contrôle"
+  text: "correspondance RER E - RER A au sud-est : 4 escaliers mécaniques, 2 escaliers fixes, 2 ascenseurs ; 5,67 m de dénivelée (étude d'impact 2018)"
+  facts: [apport_eole_eia_2018_016, apport_eole_eia_2018_017, apport_eole_eia_2018_044, apport_eole_eia_2018_049, apport_eole_eia_2018_051, ldf_eq_041]
+  source_ids: [apport_eole_eia_2018]
+  caption_source: "étude d'impact du prolongement du RER E (2018)"
+  checks_dz:
+    - {top: {osm: "osm:way:1317834393", vertex: true}, bottom: {osm: "osm:way:1364246578"}, dz: 5.67, facts: [apport_eole_eia_2018_016, apport_eole_eia_2018_017], text: "+32,34 (gare) et +38,01 m NGF (quai RER A), même page ; haut de la volée OSM = quai RER A du modèle (les quais RER A du modèle au level -1 d'OSM, à 28,8 m, faussent une médiane de quais)"}
+  disagreements:
+    - "point de départ : « niveau du quai de la gare CNIT » (presse) contre +32,34 m NGF, proche de la mezzanine J (+32,59)"
+    - "projet : la ligne 15 réutiliserait ce couloir avec un trottoir roulant par sens (longueur non écrite) : projet, non tracé"
+
+- id: ldf_corr_ouest
+  hub: la_defense
+  objects: ["osm:way:1317834380", "osm:way:1317834381", "osm:way:1317834382", "osm:way:1317834383", "osm:way:1317834379", "osm:way:1317846916", "osm:way:1317846917", "osm:way:1317846919", "osm:way:1317846920"]
+  display_name: correspondance ouest RER E - Transilien / tramway T2
+  matching: "supposé : deux volées OSM de quatre escaliers mécaniques à l'ouest de la mezzanine (level -6 vers -5, puis -5 vers -3) rapprochées de la correspondance ouest (4 escaliers mécaniques et 1 escalier fixe, deux volées écrites) ; ce n'est pas écrit"
+  written:
+    - "couloir de correspondance de 9 m de large ; 4 escaliers mécaniques et 1 escalier fixe"
+    - "cotes 32,83 / 32,97 puis 42,25 / 42,52 puis 50,54 m NGF (même page) : deux volées de 9,28 et 8,02 m, 17,71 m en tout ; couloir existant sous les quais à 50,70 m NGF"
+  assumed:
+    - "rapprochement avec les volées OSM ; 2 escaliers mécaniques par volée"
+    - "altitudes : celles de l'échelle des niveaux du pôle ; les dénivelées écrites sont un contrôle"
+  text: "correspondance ouest RER E - Transilien / T2 : couloir de 9 m de large, deux volées d'escaliers mécaniques de 9,28 et 8,02 m (étude d'impact 2018)"
+  facts: [apport_eole_eia_2018_021, apport_eole_eia_2018_022, apport_eole_eia_2018_023, apport_eole_eia_2018_024, apport_eole_eia_2018_025, apport_eole_eia_2018_026, apport_eole_eia_2018_050, ldf_eq_035]
+  source_ids: [apport_eole_eia_2018]
+  caption_source: "étude d'impact du prolongement du RER E (2018)"
+  checks_dz:
+    - {top: {osm: "osm:way:1317846916", vertex: true}, bottom: {osm: "osm:way:1317834380"}, dz: 17.71, facts: [apport_eole_eia_2018_022, apport_eole_eia_2018_026], text: "32,83 et 50,54 m NGF, même page : écart total des deux volées"}
+  disagreements: []
+
+# ------------------------------------------------------------------ Nation
+- id: nat_ascenseur_bel_air
+  hub: nation
+  objects: ["osm:node:2535336387"]
+  display_name: ascenseur de l'accès 6 Avenue du Bel-Air
+  matching: "écrit en mots : OSM nomme l'ascenseur « Avenue du Bel-Air (RER) » et Wikipédia écrit que l'accès 6 Avenue du Bel-Air est un ascenseur menant au RER seulement ; le rapprochement par le nom est sûr, l'arrivée souterraine n'est pas écrite"
+  written:
+    - "plan RATP : sortie 6 avenue du Bel-Air équipée d'un ascenseur"
+    - "accès 6 Avenue du Bel-Air : un ascenseur, vers le RER seulement"
+  assumed:
+    - "niveau d'arrivée : celui de l'échelle des niveaux du pôle (level -1 d'OSM), aucune cote écrite"
+  text: "accès 6 Avenue du Bel-Air : « un ascenseur qui permet uniquement d'accéder au RER »"
+  facts: [nat_eq_048, agy_ap_0200]
+  source_ids: ["wikipedia_fr:Nation (métro de Paris)"]
+  caption_source: "Wikipédia (fr)"
+
+# ------------------------------------------------------------------ République
+- id: rep_reseau_correspondance_niveau_3
+  hub: republique
+  objects: ["osm:relation:6705357"]
+  matching: "supposé : la grande surface de couloir OSM du level -3 (sans nom) passe sous les voies des lignes 5, 8 et 9 ; elle est rapprochée du réseau des couloirs de correspondance de 1935-1968 et du carrefour sous la ligne 5 ; ce n'est pas écrit"
+  written:
+    - "carrefour souterrain sous les voies de la ligne 5, sept couloirs de 3 ou 4 m vers les quais (1968)"
+    - "escalier mécanique de 5,12 m d'élévation aboutissant au quai de la ligne 5 direction Pantin (1974)"
+  assumed:
+    - "rapprochement avec l'objet OSM"
+    - "niveau : celui de l'échelle des niveaux du pôle (level -3, à la hauteur des quais de la ligne 3), pas la dénivelée écrite (écart rapporté)"
+  text: "réseau de couloirs de correspondance (1935, remanié en 1968) : carrefour à sept couloirs sous la ligne 5 ; escalier mécanique de 5,12 m vers le quai Pantin (1974)"
+  facts: [rep_eq_027, rep_eq_026, rep_eq_023, rep_eq_033]
+  source_ids: [histolab_ratp_per001_196811, histolab_ratp_per001_197411]
+  caption_source: "bulletins RATP 1968 et 1974"
+  checks_dz:
+    - {top: {platform: M5, station: republique}, bottom: {osm: "osm:relation:6705357"}, dz: 5.12, facts: [rep_eq_033], text: "dénivelée écrite de l'escalier mécanique aboutissant au quai Pantin, si son départ est à ce niveau (non écrit)"}
+  note: "La salle de correspondance documentée (salles_documentees.yaml) est placée à quai - 5,12 m ; cette surface OSM reste à son level -3 (rien n'est déplacé) : les deux sont gardés, l'écart est rapporté."
+
+# ------------------------------------------------------------------ Place d'Italie
+- id: pit_escalier_sortie_blanqui
+  hub: place_d_italie
+  objects: ["osm:way:1327071343"]
+  matching: "supposé : l'« escalateur de sortie » d'OSM près de l'accès 1 Boulevard Auguste-Blanqui est rapproché de l'escalier mécanique salle des billets -> voirie du projet de mécanisation (Wikipédia : escalier mécanique de sortie à l'accès 1 depuis 2023)"
+  written:
+    - "escalier mécanique montant de la salle des billets SA 220 (+56,77 NGF) à la voirie (+60,20 NGF), nouveau débouché de l'accès Blanqui"
+  assumed:
+    - "rapprochement avec l'objet OSM"
+    - "altitude du pied : celle de l'échelle des niveaux du pôle (level -1), pas la cote écrite (écart rapporté)"
+  text: "escalier mécanique de sortie de l'accès Blanqui : salle +56,77 NGF -> voirie +60,20 NGF (3,43 m ; « 4 m » en légende)"
+  facts: [pit_eq_001, pit_eq_003, pit_eq_015, pit_eq_016, pit_eq_034]
+  source_ids: [tekla_bim_awards_place_d_italie, paris_pit_mecanisation_comite_2023, "wikipedia_fr:Place d'Italie (métro de Paris)"]
+  caption_source: "fiche du projet, comité des transports 2023, Wikipédia (fr)"
+  checks_dz:
+    - {top: {osm: "osm:way:1327071343", vertex: true}, bottom: {osm: "osm:way:1327071343"}, dz: 3.43, facts: [pit_eq_001, pit_eq_003], text: "voirie +60,20 et salle +56,77 NGF (même fiche)"}
+
+# ------------------------------------------------------------------ Saint-Michel - Notre-Dame (fiche data/interim/hubs/propositions/saint_michel_notre_dame.yaml)
+# Revue RATP « Études-Projets » 1987 (C. Selosse) et 1988. Les cotes de figure entre parenthèses ne portent pas « NGF » :
+# le Documentaliste les tient pour NGF par recoupement écrit (l'article écrit « étiage 26,50 NGF » et la figure 12 porte
+# (26.50) pour la Seine). Elles sont des CONTRÔLES, comme les dénivelées écrites : rien n'est déplacé (l'échelle des
+# niveaux du pôle n'a pas de point fixe écrit ; voir le rapport du Modeleur).
+- id: smn_salle_echanges
+  hub: saint_michel_notre_dame
+  objects: ["osm:relation:13760536"]
+  display_name: salle des échanges RER B - RER C
+  matching: "supposé : la seule salle OSM du level -3 entre les quais RER C (level -2) et RER B (level -6), atteinte par les escaliers mécaniques montant des quais B ; ce n'est pas écrit"
+  written:
+    - "existence, sous la gare SNCF de la ligne C, directement sous ses quais et ses voies"
+    - "22 m sur 10 m ; plus de 200 m² ; à 13 m de profondeur environ"
+    - "deux gaines à escaliers mécaniques de 12,50 m vers les quais B ; deux gaines vers chaque quai C (6,70 m côté Orsay, 6,60 m côté Austerlitz)"
+    - "cote (21.50) au niveau de la salle, quai B (8.90), sol (35.15) sur la même figure"
+  assumed:
+    - "rapprochement avec la salle OSM ; objet exact de la cote (21.50) (sol de la salle ?)"
+    - "altitude : celle de l'échelle des niveaux du pôle (level -3), pas la cote écrite (écart rapporté)"
+  text: "salle des échanges RER B - RER C (1988) : 22 x 10 m, à 13 m environ ; 12,50 m au-dessus des quais B, 6,70 m (Orsay) et 6,60 m (Austerlitz) sous les quais C ; cote (21.50)"
+  text_ngf: "cotes de figure sans mention NGF, tenues pour NGF par recoupement écrit (Documentaliste : étiage 26,50 NGF dans le texte, (26.50) sur la figure)"
+  facts: [smn_eq_003, smn_eq_010, smn_eq_011, smn_eq_066, smn_eq_067, smn_eq_015, smn_eq_068, smn_eq_018, smn_eq_021, smn_eq_069, smn_eq_044, smn_eq_046, smn_eq_047, smn_eq_008, hl_099]
+  source_ids: [histolab_ratp_per003_198701, histolab_ratp_per003_198801]
+  caption_source: "revue RATP Études-Projets 1987 et 1988"
+  written_length_m: 22
+  written_width_m: 10
+  checks_dz:
+    - {top: {osm: "osm:relation:13760536"}, bottom: {platform: RER B, station: saint_michel_notre_dame}, dz: 12.5, facts: [smn_eq_015, smn_eq_068], text: "gaines quais B -> salle : « dénivelée de 12,50 m environ » (1987), escaliers mécaniques de 12,50 m (1988)"}
+    - {top: {platform_id: "osm:way:421837409"}, bottom: {osm: "osm:relation:13760536"}, dz: 6.7, facts: [smn_eq_018, smn_eq_069], text: "salle -> quai C direction Orsay (au sud) : 6,70 m ; quai du modèle « Quai B » d'OSM, rapprochement supposé"}
+    - {top: {osm: "osm:way:421837408"}, bottom: {osm: "osm:relation:13760536"}, dz: 6.6, facts: [smn_eq_021], text: "salle -> quai C direction Austerlitz (côté berge) : 6,60 m (1987 ; 6,70 m pour chaque quai en 1988) ; surface OSM « Quai A »"}
+  checks_ngf:
+    - {object: {osm: "osm:relation:13760536"}, ngf: 21.5, facts: [smn_eq_046], text: "cote (21.50) au niveau de la salle (figures 11 et 12)"}
+    - {object: {platform: RER B, station: saint_michel_notre_dame}, ngf: 8.9, facts: [smn_eq_047], text: "cote (8.90) de la gare B (figure 12, objet non légendé : quai ou couloir bas)"}
+    - {object: {platform_id: "osm:way:421837409"}, ngf: 28.25, facts: [smn_eq_052], text: "Quai (28.25) de la ligne C (figure 42)"}
+    - {object: {osm: "osm:way:421837408"}, ngf: 28.25, facts: [smn_eq_052], text: "Quai (28.25) de la ligne C (figure 42) ; quel quai, non dit"}
+    - {object: {ground: saint_michel_notre_dame}, ngf: 35.15, facts: [smn_eq_044], text: "sol (35.15) sur la figure 12"}
+  disagreements:
+    - "dénivelée vers le quai C Austerlitz : 6,60 m (1987) contre 6,70 m « pour chaque quai » (1988)"
+    - "profondeur « 13 m environ » (1988) contre sol (35.15) - salle (21.50) = 13,65 m (même figure)"
+  note: "Les deux quais RER C sont à 1,76 m l'un de l'autre au modèle (28,65 m pour le quai du modèle, 26,89 m pour la surface OSM « Quai A », plancher abaissé sous le relief de la berge) ; le texte les met au même niveau."
+
+- id: smn_gaines_b_salle
+  hub: saint_michel_notre_dame
+  objects: ["osm:way:597763138", "osm:way:597763139", "osm:way:597763134", "osm:way:1028124990", "osm:way:1028124991", "osm:way:1028124992"]
+  matching: "supposé : les deux groupes OSM (deux escaliers mécaniques et un escalier fixe de 92 marches chacun) montent des quais B à la salle du level -3 ; lequel est la gaine sous l'îlot Saint-Séverin et lequel la gaine sous le petit bras n'est pas dit"
+  written:
+    - "deux gaines de 6,70 m d'ouverture, 12,50 m de dénivelée ; en 1987 un escalier mécanique montant et un escalier fixe de 4,40 m par gaine, place réservée pour un second escalier mécanique"
+  assumed:
+    - "rapprochement avec les volées OSM ; nombre d'escaliers mécaniques posés aujourd'hui"
+    - "altitudes : celles de l'échelle des niveaux du pôle"
+  text: "gaines quais B -> salle des échanges : 6,70 m d'ouverture, 12,50 m de dénivelée (1987, 1988)"
+  facts: [smn_eq_012, smn_eq_015, smn_eq_016, smn_eq_017, smn_eq_068, smn_eq_081]
+  source_ids: [histolab_ratp_per003_198701, histolab_ratp_per003_198801]
+  caption_source: "revue RATP Études-Projets 1987 et 1988"
+  written_width_m: 6.7
+  checks_dz:
+    - {top: {osm: "osm:way:597763138", vertex: true}, bottom: {osm: "osm:way:597763138"}, dz: 12.5, facts: [smn_eq_068], text: "escaliers mécaniques de 12,50 m d'élévation (1988)"}
+  disagreements:
+    - "projet 1982 : deux escaliers mécaniques par gaine ; 1987 : un, plus une place réservée ; 1988 : nombre non écrit"
+
+- id: smn_palier_acces_sud
+  hub: saint_michel_notre_dame
+  objects: ["osm:way:602251056", "osm:way:787482187"]
+  display_name: palier de l'accès sud
+  matching: "supposé : la surface OSM du level -3 (23 x 7 m au rectangle minimal) entre la volée de 92 marches qui monte des quais B et la volée qui monte au couloir de la rue de la Harpe ; rapprochée du palier de 22 m de l'accès sud ; ce n'est pas écrit"
+  written:
+    - "deux gaines de 6,70 m, dénivelées 9 et 11,30 m (1987) ou 9,10 et 11,40 m (1988), séparées par un palier de 22 m de même largeur"
+    - "cote (20.50) du palier sur la figure 12"
+  assumed:
+    - "rapprochement avec la surface OSM"
+    - "ordre des gaines : non écrit ; avec quai B (8.90) et couloir de la Harpe (29.70), seule la gaine de 11,30 m en bas s'accorde avec (20.50)"
+    - "altitude : celle de l'échelle des niveaux du pôle (level -3)"
+  text: "palier de l'accès sud entre deux gaines de 9 et 11,30 m (1987) : 22 m ; cote (20.50)"
+  text_ngf: "cote de figure tenue pour NGF par recoupement écrit (Documentaliste)"
+  facts: [smn_eq_031, smn_eq_032, smn_eq_033, smn_eq_072, smn_eq_073, smn_eq_048]
+  source_ids: [histolab_ratp_per003_198701, histolab_ratp_per003_198801]
+  caption_source: "revue RATP Études-Projets 1987 et 1988"
+  written_length_m: 22
+  written_width_m: 6.7
+  checks_dz:
+    - {top: {osm: "osm:way:602251056"}, bottom: {platform: RER B, station: saint_michel_notre_dame}, dz: 11.3, facts: [smn_eq_032], text: "gaine basse de 11,30 m (ordre déduit des cotes, non écrit)"}
+  checks_ngf:
+    - {object: {osm: "osm:way:602251056"}, ngf: 20.5, facts: [smn_eq_048], text: "palier (20.50), figure 12, cote de petite taille"}
+  disagreements:
+    - "dénivelées 9 / 11,30 m (1987) contre 9,10 / 11,40 m (1988)"
+
+- id: smn_couloir_harpe
+  hub: saint_michel_notre_dame
+  objects: ["osm:way:1488525718", "osm:way:1028124968"]
+  display_name: couloir sous la rue de la Harpe
+  matching: "supposé : la longue surface de couloir OSM du level -1 (129 m au rectangle minimal) et le cheminement qui la parcourt (155 m), entre le palier de l'accès sud et la salle de Cluny ; ce n'est pas écrit"
+  written:
+    - "couloir sous la rue de la Harpe de 100 m environ et 6,10 m de largeur, avec un trottoir roulant dans le sens de la pointe ; passage restant 4,30 m"
+    - "trottoir roulant en cours d'installation à partir de mars 1987"
+    - "cote (29.70) au cadre du couloir (figure 43)"
+  assumed:
+    - "rapprochement avec les objets OSM ; longueur du trottoir roulant (non écrite) ; objet exact de la cote (radier ?)"
+    - "altitude : celle de l'échelle des niveaux du pôle (level -1)"
+  text: "couloir sous la rue de la Harpe (1988) : 100 m environ sur 6,10 m, trottoir roulant ; cote (29.70)"
+  text_ngf: "cote de figure tenue pour NGF par recoupement écrit (Documentaliste)"
+  facts: [smn_eq_005, smn_eq_070, smn_eq_071, smn_eq_034, smn_eq_035, smn_eq_061, smn_eq_056]
+  source_ids: [histolab_ratp_per003_198701, histolab_ratp_per003_198801]
+  caption_source: "revue RATP Études-Projets 1987 et 1988"
+  written_length_m: 100
+  written_width_m: 6.1
+  checks_dz:
+    - {top: {osm: "osm:way:1488525718"}, bottom: {osm: "osm:way:602251056"}, dz: 9.0, facts: [smn_eq_031], text: "gaine haute de 9 m (1987 ; 9,10 m en 1988) entre le palier et le couloir (ordre déduit des cotes)"}
+  checks_ngf:
+    - {object: {osm: "osm:way:1488525718"}, ngf: 29.7, facts: [smn_eq_056], text: "cote (29.70) à l'angle bas du cadre"}
+  disagreements:
+    - "longueur : « 100 m environ » contre 129 m (surface OSM) et 155 m (cheminement OSM), qui comprennent peut-être d'autres ouvrages"
+
+- id: smn_salle_cluny
+  hub: saint_michel_notre_dame
+  objects: ["osm:way:1028124969"]
+  display_name: salle des billets Cluny
+  matching: "supposé : la salle OSM du level -1 au bout du couloir de la rue de la Harpe, près de l'accès 2 Boulevard Saint-Germain ; ce n'est pas écrit"
+  written:
+    - "salle des billets de 18,80 m x 8,50 m sous le boulevard Saint-Germain, au-dessus de l'avant-gare de Cluny"
+    - "hauteur abaissée de 2,70 m à 2,10 m sous une multitubulaire"
+    - "cote (31.70) sur la salle, sol (35.75), voies M10 (25.15) (figure 46)"
+  assumed:
+    - "rapprochement avec la salle OSM ; objet exact des cotes"
+    - "altitude : celle de l'échelle des niveaux du pôle (level -1)"
+  text: "salle des billets Cluny (1987) : 18,80 x 8,50 m, hauteur 2,70 m (2,10 m par endroits) ; cote (31.70)"
+  text_ngf: "cotes de figure tenues pour NGF par recoupement écrit (Documentaliste)"
+  facts: [smn_eq_037, smn_eq_038, smn_eq_039, smn_eq_040, smn_eq_041, smn_eq_042, smn_eq_043]
+  source_ids: [histolab_ratp_per003_198701]
+  caption_source: "revue RATP Études-Projets 1987"
+  written_length_m: 18.8
+  written_width_m: 8.5
+  checks_ngf:
+    - {object: {osm: "osm:way:1028124969"}, ngf: 31.7, facts: [smn_eq_041], text: "cote (31.70) sur la salle (figure 46)"}
+  disagreements:
+    - "18,80 x 8,50 m (texte) contre 21.00 et 17.00 portés sur le plan de la figure 46"
+
+- id: smn_salle_petit_pont
+  hub: saint_michel_notre_dame
+  objects: ["osm:way:421837399"]
+  display_name: salle des billets Petit Pont
+  matching: "supposé : la salle OSM du level -1 au pied de l'accès 3 Petit Pont Notre-Dame ; ce n'est pas écrit"
+  written:
+    - "salle des billets intégrée à la gare SNCF, 10,50 m sur 9,70 m, au-dessus des voies"
+    - "escaliers fixes vers le quai C : nord 4,60 m, sud 4,80 m de dénivelée"
+    - "Billets (32.70), Quai (28.25), Rail (27.85) sur la figure 42"
+  assumed:
+    - "rapprochement avec la salle OSM ; orientation"
+    - "altitude : celle de l'échelle des niveaux du pôle (level -1)"
+  text: "salle des billets Petit Pont (1987) : 10,50 x 9,70 m au-dessus des voies ; escaliers de 4,60 et 4,80 m vers le quai C ; cote (32.70)"
+  text_ngf: "cotes de figure tenues pour NGF par recoupement écrit (Documentaliste)"
+  facts: [smn_eq_006, smn_eq_027, smn_eq_028, smn_eq_029, smn_eq_030, smn_eq_052, smn_eq_053, smn_eq_054]
+  source_ids: [histolab_ratp_per003_198701]
+  caption_source: "revue RATP Études-Projets 1987"
+  written_length_m: 10.5
+  written_width_m: 9.7
+  checks_dz:
+    - {top: {osm: "osm:way:421837399"}, bottom: {platform_id: "osm:way:421837409"}, dz: 4.45, facts: [smn_eq_054, smn_eq_052], text: "Billets (32.70) - Quai (28.25), même figure"}
+  checks_ngf:
+    - {object: {osm: "osm:way:421837399"}, ngf: 32.7, facts: [smn_eq_054], text: "Billets (32.70), figure 42"}
+  disagreements:
+    - "dénivelée salle - quai : 4,45 m (cotes) contre escaliers de 4,60 et 4,80 m (texte)"
+
+- id: smn_acces_nord
+  hub: saint_michel_notre_dame
+  objects: ["osm:way:1182269307", "osm:way:1028125006"]
+  matching: "supposé : les objets OSM entre le bout nord-est des quais B et l'accès 5 Hôtel-Dieu - Parvis de Notre-Dame (couloir de 58 m et salle du level -4) sont rapprochés du couloir en palier des ouvrages nord ; ce n'est pas écrit"
+  written:
+    - "trémie de 4,80 m vers la voirie ; gaine de 11,40 m ; couloir en palier de 5 m sur 50 m ; gaine de 4,80 m descendant vers le bout nord du quai B"
+    - "en 1987 issue de secours ; ouverture prévue en septembre 1988 avec escalier fixe et escalier mécanique vers le parvis"
+  assumed:
+    - "rapprochement avec les objets OSM ; date d'ouverture effective"
+    - "altitudes : celles de l'échelle des niveaux du pôle (levels -4 et -2)"
+  text: "accès nord (1987) : gaine de 4,80 m depuis le quai B, couloir en palier de 5 x 50 m, gaine de 11,40 m, trémie de 4,80 m"
+  text_ngf: "cote de figure tenue pour NGF par recoupement écrit (Documentaliste), confiance basse"
+  facts: [smn_eq_004, smn_eq_023, smn_eq_024, smn_eq_025, smn_eq_026, smn_eq_074, smn_eq_051, smn_eq_049, hl_100]
+  source_ids: [histolab_ratp_per003_198701, histolab_ratp_per003_198801]
+  caption_source: "revue RATP Études-Projets 1987 et 1988"
+  written_length_m: 50
+  written_width_m: 5
+  checks_dz:
+    - {top: {osm: "osm:way:1182269307"}, bottom: {platform: RER B, station: saint_michel_notre_dame}, dz: 4.8, facts: [smn_eq_026], text: "gaine de 4,80 m entre le bout nord du quai B et le couloir en palier"}
+    - {top: {osm: "osm:way:1182269304"}, bottom: {osm: "osm:way:1182269307"}, dz: 11.4, facts: [smn_eq_024], text: "gaine de 11,40 m au-dessus du couloir en palier (arrivée au couloir OSM du level -2 : supposée)"}
+  checks_ngf:
+    - {object: {osm: "osm:way:1182269307"}, ngf: 13.4, facts: [smn_eq_051], text: "(13.40) sur le profil (confiance basse ; (28.00) sur la coupe pour le même couloir)"}
+  disagreements:
+    - "cote du couloir : (13.40) sur le profil contre (28.00) sur la coupe"
+    - "somme des dénivelées écrites (21 m) contre sol (35.20) - quai B (8.90) = 26,3 m"
+    - "projet 1982 : quatre escaliers mécaniques deux à deux en série, non réalisé tel quel"
+
+- id: smn_ascenseur_xavier_privas
+  hub: saint_michel_notre_dame
+  objects: ["osm:way:1028124976", "osm:node:1079716564"]
+  display_name: ascenseur du quai Saint-Michel (rue Xavier-Privas)
+  matching: "écrit en mots : l'ascenseur OSM est au droit de l'accès 6 Rue Xavier Privas ; le texte place l'ascenseur pour handicapés au quai Saint-Michel, à l'angle de la rue Xavier-Privas"
+  written:
+    - "un ascenseur réservé aux handicapés relie la voie publique au quai central de la gare B (1988)"
+  assumed:
+    - "arrêts : ceux d'OSM (surface et level -3)"
+  text: "ascenseur pour handicapés : voie publique -> quai central de la gare B (1988)"
+  facts: [smn_eq_075, smn_eq_007]
+  source_ids: [histolab_ratp_per003_198801, histolab_ratp_per003_198701]
+  caption_source: "revue RATP Études-Projets 1987 et 1988"
+  disagreements:
+    - "OSM arrête l'ascenseur au level -3 (salle) ; le texte de 1988 le fait descendre au quai central B"
+
+- id: smn_salle_billets_m4
+  hub: saint_michel_notre_dame
+  objects: ["osm:way:597725691"]
+  matching: "supposé : la grande salle OSM du level -1 au pied de l'accès 2 Place Saint-Michel est rapprochée de la salle des billets côté place Saint-Michel ; ce n'est pas écrit"
+  written:
+    - "côté place Saint-Michel, escaliers fixes ; 12 m de dénivellation entre quais M4 et salle des billets (état avant 1976)"
+  assumed:
+    - "rapprochement avec la salle OSM ; réalisation du projet d'escaliers mécaniques de 1976 (4,33 et 3,35 m, non tracés)"
+    - "altitude : celle de l'échelle des niveaux de la station (level -1)"
+  text: "salle des billets M4 côté place Saint-Michel : 12 m au-dessus des quais (bulletin RATP 1976)"
+  facts: [smn_eq_086, smn_eq_084, smn_eq_092, smn_eq_093, smn_eq_094]
+  source_ids: [histolab_ratp_per001_197606]
+  caption_source: "bulletin RATP 1976"
+  checks_dz:
+    - {top: {osm: "osm:way:597725691"}, bottom: {platform: M4, station: saint_michel}, dz: 12.0, facts: [smn_eq_086], text: "12 m entre quais et salle des billets (1976)"}
+
+# ------------------------------------------------------------------ Gare de l'Est (fiche data/interim/hubs/propositions/gare_de_l_est.yaml)
+# Bulletin RATP de janvier-mars 1975 : chaîne des hauteurs écrites. Le level -1 d'OSM est calé à « quai M7 + 4,25 m »
+# (data/interim/hubs/written_floor_levels.yaml) ; les autres dénivelées écrites sont des contrôles.
+- id: gde_salle_pas_perdus
+  hub: gare_de_l_est
+  objects: ["osm:relation:6037970", "osm:relation:6037971", "osm:relation:6037972"]
+  display_name: salle des pas perdus souterraine (cœur de gare)
+  matching: "supposé : les grandes salles OSM sans nom du level -1, reliées par des escaliers mécaniques au niveau des quais de la gare, sont rapprochées de la salle des pas perdus souterraine de 1930 (« cœur de gare » en 2007) ; ce n'est pas écrit"
+  written:
+    - "salle des pas perdus en sous-sol, construite vers 1930 entre la façade et le quai transversal"
+    - "couloir de sortie au niveau du quai M7 direction Ivry, puis deux escaliers mécaniques de 4,25 m débouchant dans la salle"
+    - "escaliers mécaniques de 3,7 m de la salle aux quais de banlieue"
+    - "niveaux ronds du schéma de 1975 : (37) quais M5 et M7, (41) pas perdus, (45) quais SNCF (repère non écrit, différences seules)"
+    - "plaquette de 1931 : vaste salle des pas perdus d'environ 2 250 m², au-dessus de la voûte du métropolitain ; vestibule (45.73) et salle (42.13), soit 3,60 m (repère non écrit, différence seule)"
+  assumed:
+    - "rapprochement avec les salles OSM ; identité avec le cœur de gare d'aujourd'hui"
+    - "altitude : level -1 calé à quai M7 du modèle + 4,25 m écrits (point fixe écrit de l'échelle)"
+  text: "salle des pas perdus (vers 1930) : 4,25 m au-dessus du couloir de sortie (niveau du quai M7 direction Ivry), 3,7 m sous les quais de banlieue (bulletin RATP 1975)"
+  facts: [gde_eq_012, gde_eq_018, gde_eq_021, gde_eq_017, gde_eq_019, gde_eq_027, gde_eq_028, gde_eq_030, gde_eq_054, gde_eq_069, gde_eq_070, opus_anciens_b_024, opus_anciens_b_029, opus_anciens_b_031]
+  source_ids: [histolab_ratp_per001_197501, apport_sncf_etat-fonctionnement-elevatique-gare, "wikipedia_fr:Gare de Paris-Est"]
+  caption_source: "bulletin RATP 1975, jeu SNCF des escaliers mécaniques"
+  checks_dz:
+    - {top: {osm: "osm:relation:6037971"}, bottom: {platform: M7, station: gare_de_l_est}, dz: 4.25, facts: [gde_eq_018, gde_eq_021], text: "couloir au niveau du quai M7 direction Ivry, escaliers mécaniques de 4,25 m"}
+    - {top: {osm: "osm:relation:6037971"}, bottom: {platform: M4, station: gare_de_l_est}, dz: 10.25, facts: [gde_eq_019, gde_eq_021], text: "somme de deux dénivelées écrites : 6 m (quai M4 Clignancourt -> couloir) + 4,25 m"}
+    - {top: {osm: "osm:way:402515948", vertex: true}, bottom: {osm: "osm:way:402515948"}, dz: 3.7, facts: [gde_eq_017], text: "escaliers mécaniques de 3,7 m vers les quais de banlieue (volée OSM rapprochée, supposé)"}
+  disagreements:
+    - "salle des billets RATP 1,60 m sous les pas perdus (texte, gde_eq_011) contre 1 en valeurs rondes ((40) et (41) du schéma)"
+
+- id: gde_escaliers_m4_m7
+  hub: gare_de_l_est
+  objects: ["osm:way:453109326", "osm:way:453109363"]
+  matching: "supposé : les volées fixes OSM qui montent des quais M4 au niveau des quais M5/M7 sont rapprochées des liaisons écrites quai M4 -> couloir de sortie ; les escaliers mécaniques de 1975 (6 m côté Clignancourt, 5,65 m côté Orléans) ne sont pas décrits par OSM"
+  written:
+    - "quai M4 Clignancourt -> couloir de sortie (niveau du quai M7 direction Ivry) : deux escaliers mécaniques accolés de 6 m (12 avril 1975) ; côté Orléans un appareil de 5,65 m"
+    - "quais M5/M7 37,85 et M4 31,85 sur la même figure (Génie civil 1906) : 6,00 m"
+  assumed:
+    - "rapprochement avec les volées OSM ; existence actuelle des escaliers mécaniques de 1975 (non écrite) ; lequel des deux quais M4 du modèle va vers Clignancourt (non dit)"
+  text: "liaison quais M4 -> niveau des quais M5/M7 : 6 m (Clignancourt) et 5,65 m (Orléans) d'élévation (1975) ; 6,00 m entre quais (Génie civil 1906)"
+  facts: [gde_eq_019, gde_eq_020, gde_eq_042, campagne_m4_058, campagne_m4_059]
+  source_ids: [histolab_ratp_per001_197501, histolab_ratp_per001_197507, archiveorg_geniecivil4819unse]
+  caption_source: "bulletins RATP 1975, Génie civil 1906"
+  checks_dz:
+    - {top: {platform: M7, station: gare_de_l_est}, bottom: {platform: M4, station: gare_de_l_est}, dz: 6.0, facts: [gde_eq_019, campagne_m4_058, campagne_m4_059], text: "6 m (escaliers mécaniques côté Clignancourt, 1975) ; 37,85 - 31,85 (Génie civil 1906, même figure)"}
+    - {top: {platform: M7, station: gare_de_l_est}, bottom: {platform: M4, station: gare_de_l_est}, dz: 5.65, facts: [gde_eq_020], text: "5,65 m côté Orléans (1975)"}
+  disagreements:
+    - "6 m côté Clignancourt contre 5,65 m côté Orléans : deux quais M4 à deux hauteurs, ou départs différents ; non tranché"
+
+- id: gde_galerie_sncf
+  hub: gare_de_l_est
+  objects: ["osm:way:453109411", "osm:way:453109367"]
+  matching: "supposé, faible : volées OSM montant du niveau des quais M5/M7 vers le level -1 du côté de la gare, rapprochées des escaliers vers la galerie SNCF ; OSM leur donne 10 marches"
+  written:
+    - "galerie SNCF de 8 m de large, perpendiculaire à la façade, sous la cour"
+    - "bout des quais M5 Pantin et M7 Villette -> passage SNCF : deux escaliers mécaniques de 4,50 m (1975) ou 4,55 m (1970, 1972)"
+    - "vers le passage métro : escaliers fixes de 17 marches"
+  assumed:
+    - "rapprochement avec les volées OSM ; altitudes : celles de l'échelle des niveaux du pôle"
+  text: "galerie SNCF au-dessus des lignes 5 et 7 : 8 m de large ; escaliers mécaniques de 4,50 ou 4,55 m depuis les quais M5 Pantin et M7 Villette"
+  facts: [gde_eq_013, gde_eq_015, gde_eq_033, gde_eq_035, gde_eq_036, gde_eq_037]
+  source_ids: [histolab_ratp_per001_197501, histolab_ratp_per001_197009, histolab_ratp_per001_197201]
+  caption_source: "bulletins RATP 1970, 1972 et 1975"
+  checks_dz:
+    - {top: {osm: "osm:way:453109411", vertex: true}, bottom: {platform: M7, station: gare_de_l_est}, dz: 4.5, facts: [gde_eq_015], text: "4,50 m (1975) ; 4,55 m en 1970 et 1972"}
+  disagreements:
+    - "élévation 4,50 m (1975) contre 4,55 m (1970, 1972)"
+    - "date : 1970 (article de 1975) contre 29 janvier 1972 (bulletin de 1972)"
+    - "OSM : volées de 10 marches ; texte : 17 marches vers le passage métro, escaliers mécaniques vers le passage SNCF"
+
+# ------------------------------------------------------------------ Bastille
+- id: bas_quai_m1_2
+  hub: bastille
+  objects: ["osm:way:859801251"]
+  display_name: quai n° 2 de la ligne 1 (classé « salle » par le module)
+  matching: "écrit dans OSM : l'objet porte railway=platform, public_transport=platform, ref 2, bridge=yes, level -1 (extraction OSM du lot 19, vérifiée) ; ce n'est pas une salle. Il n'est pas un quai du modèle (seul le quai 1 l'est), d'où son classement en salle"
+  written:
+    - "quais de la ligne 1 de 125 m, sur le viaduc du bassin de l'Arsenal ; largeur 4 m (1900) ou 4,10 m"
+  assumed:
+    - "altitude : celle du module pour un plancher non relié à un quai (26,95 m au calcul), pas celle du quai 1 du modèle (34,19 m) : fausse, signalée"
+  text: "quai n° 2 de la ligne 1 (OSM : railway=platform, ref 2) ; quais de 125 m sur le viaduc de l'Arsenal ; son altitude ici n'est pas celle d'un quai"
+  facts: [bas_eq_034, bas_eq_047, bas_eq_029, bas_eq_048]
+  source_ids: ["wikipedia_fr:Bastille (métro de Paris)", wikipedia_de_bastille_metro, archiveorg_lechemindefermt01biengoog]
+  caption_source: "Wikipédia (fr, de), Le chemin de fer métropolitain (1900), OpenStreetMap"
+  note: "Correction proposée, non faite (elle toucherait 16 objets de 10 pôles) : ne jamais classer en salle un objet railway=platform ; le rattacher aux quais du modèle."
+
+# ------------------------------------------------------------------ Gare d'Austerlitz
+- id: aus_salle_echanges_rer_c
+  hub: gare_d_austerlitz
+  objects: ["osm:relation:6113098", "osm:relation:10103138"]
+  display_name: salle des billets SNCF de la gare souterraine (salle d'échanges du RER C)
+  matching: "supposé : les grandes salles OSM du level -2 sous les quais RER C (level -1) sont rapprochées de la salle des billets SNCF « au niveau - 2 », sous les voies ; ce n'est pas écrit"
+  written:
+    - "niveaux nommés de 1969 : quais SNCF au niveau 0, quatre voies de la gare souterraine au niveau - 1, salle des billets SNCF au niveau - 2 (sous les voies)"
+    - "passage de 120 m vers la salle de la ligne 5 : escaliers mécaniques du niveau - 2 au niveau - 1, couloir de 5 m (niveau - 1), deux escaliers mécaniques vers la salle du métro"
+    - "salle d'échanges située sous les voies (2020)"
+  assumed:
+    - "rapprochement avec les salles OSM ; altitudes : celles de l'échelle des niveaux du pôle (les niveaux nommés n'ont pas de hauteur écrite)"
+  text: "salle des billets SNCF au niveau - 2, sous les quatre voies de la gare souterraine (niveau - 1) (1969, 2020)"
+  facts: [aus_eq_003, aus_eq_004, aus_eq_005, aus_eq_006, aus_eq_007, aus_eq_008, aus_eq_042]
+  source_ids: [histolab_ratp_per001_196903, pref_ep_austerlitz_2020_annexes]
+  caption_source: "bulletin RATP 1969, enquête publique 2020"
+  disagreements: []
+
+# ------------------------------------------------------------------ Invalides (fiche data/interim/hubs/propositions/invalides.yaml)
+# Bulletins RATP 1975 (salle des billets, correspondance M8 - M13), 1977 (avant-projet de la correspondance RER C) et 1980
+# (mise en service). Contrôles seulement : rien n'est ajouté ni déplacé.
+- id: ist_inv_escalier_constantine
+  hub: invalides
+  objects: ["osm:way:672842295"]
+  display_name: escalier mécanique du débouché rue de Constantine
+  matching: "supposé : le seul escalier mécanique OSM montant du level -1 au sol (level -1;0), près de la salle du level -1 côté rue de Constantine ; ce n'est pas écrit"
+  written:
+    - "vaste salle des billets à l'extrémité nord de la station de la ligne 8, mise en service le 1er avril 1975"
+    - "débouché sur la rue de Constantine équipé d'un escalier mécanique de 5,37 m d'élévation"
+  assumed:
+    - "rapprochement avec l'escalier OSM ; départ de l'appareil dans la salle des billets"
+    - "altitudes : celles de l'échelle des niveaux du pôle"
+  text: "escalier mécanique du débouché rue de Constantine (1975) : 5,37 m d'élévation"
+  facts: [ist_eq_010, ist_eq_011, ist_eq_013]
+  source_ids: [histolab_ratp_per001_197507]
+  caption_source: "bulletin RATP juillet 1975"
+  checks_dz:
+    - {top: {osm: "osm:way:672842295", vertex: true}, bottom: {osm: "osm:way:672842295"}, dz: 5.37, facts: [ist_eq_011], text: "escalier mécanique de 5,37 m d'élévation (1975)"}
+
+- id: ist_inv_gaine
+  hub: invalides
+  objects: ["osm:way:670419290", "osm:way:670419291", "osm:way:670421189"]
+  display_name: gaine inclinée à trois escaliers mécaniques
+  matching: "supposé : les trois escaliers mécaniques OSM côte à côte montant du level -2 (galerie à trottoirs roulants) au level -1, côté métro ; ce n'est pas écrit"
+  written:
+    - "gaine inclinée de 9 m de longueur et 7,75 m de dénivelée, trois escaliers mécaniques inclinés à 30° et un escalier fixe de 2 m (avant-projet de 1977)"
+    - "la gaine relie le niveau imposé par le passage sous un collecteur et sous les tunnels de garage du métro à celui des accès aux lignes 8 et 13"
+  assumed:
+    - "rapprochement avec les escaliers OSM ; réalisation de l'avant-projet telle quelle (le texte de 1980 ne chiffre pas la gaine)"
+  text: "gaine de la correspondance RER C - métro (avant-projet 1977) : 7,75 m de dénivelée, trois escaliers mécaniques"
+  facts: [hl_092, ist_eq_025, ist_eq_027, ist_eq_028]
+  source_ids: [histolab_ratp_per001_197707]
+  caption_source: "bulletin RATP juillet 1977 (avant-projet)"
+  checks_dz:
+    - {top: {osm: "osm:way:670419290", vertex: true}, bottom: {osm: "osm:way:670419290"}, dz: 7.75, facts: [hl_092], text: "dénivelée de 7,75 m de la gaine (avant-projet 1977)"}
+  disagreements:
+    - "9 m de longueur pour 7,75 m de dénivelée contre des escaliers à 30°, qui demandent environ 13,4 m en plan : la grandeur « 9 m » n'est peut-être pas la longueur en plan"
+    - "valeurs d'avant-projet (1977) ; l'ouvrage mis en service en 1979 n'est pas chiffré"
+
+- id: ist_inv_galerie_trottoirs
+  hub: invalides
+  objects: ["osm:way:670419288", "osm:way:670419289"]
+  display_name: galerie de correspondance RER C - métro (trottoirs roulants)
+  matching: "supposé : les deux trottoirs roulants OSM du level -2 entre la gare et la station ; ce n'est pas écrit"
+  written:
+    - "ouvrage d'une longueur voisine de 200 m équipé d'un trottoir roulant, mis en service en septembre 1979 (bulletin de 1980)"
+    - "galerie de 185 m x 9,90 m en pente de 1,8 %, de plain-pied avec la salle de contrôle (avant-projet 1977)"
+    - "installation d'un second trottoir roulant de 168 m dans le couloir de correspondance M8/M13 - RER C (travaux commencés le 30 novembre 1988)"
+  assumed:
+    - "rapprochement avec les objets OSM ; lequel des deux trottoirs OSM est le second (non écrit)"
+  text: "galerie de correspondance RER C - métro : longueur voisine de 200 m, un trottoir roulant (1979) ; trottoirs de 174 m (première version) ou 168 m (prévision) au projet"
+  facts: [ist_eq_034, ist_eq_035, hl_091, hl_093, ist_eq_029, ist_eq_030, ist_eq_033, ist_eq_036, opus_anciens_b_015, opus_anciens_b_016]
+  source_ids: [histolab_ratp_per001_198001, histolab_ratp_per001_197707, apport_frahratp_per003_198901]
+  caption_source: "bulletins RATP juillet 1977 et 1980 ; revue RATP 1989"
+  length_equipment_m: {value: 171, min: 168, max: 174, object: "trottoir roulant (longueurs de projet ; médiane de 168 et 174 m)"}
+  disagreements:
+    - "longueur du trottoir : 3 x 174 m (première version) contre 168 m (prévision « probable ») : valeurs de projet, médiane 171 m ; aucune longueur écrite pour l'appareil posé"
+    - "TRAX de 175 m (marché passé en 1979, projet abandonné) : autre équipement, non retenu"
+    - "un seul trottoir roulant écrit en 1979, un second de 168 m installé à partir de 1988 (lu par Opus) ; OSM en dessine deux d'environ 148 m"
+
+- id: ist_inv_corresp_m8_m13
+  hub: invalides
+  objects: ["osm:way:661689881"]
+  matching: "supposé, faible : petite surface OSM au niveau des quais de la ligne 8 (level -2, sous-niveau des quais M8), près des quais ; l'escalier mécanique de 4,74 m n'est pas identifié dans OSM. L'objet ne sert qu'à porter le contrôle quai - quai"
+  written:
+    - "escalier mécanique de correspondance de 4,74 m d'élévation, du quai de la ligne 8 direction Balard vers les deux quais de la ligne 14 (aujourd'hui 13), mars 1976"
+    - "station de la ligne 8 à un niveau inférieur à celle de la ligne 14 ; ligne 8 « légèrement plus bas »"
+  assumed:
+    - "que l'escalier relie directement le quai M8 au niveau des quais M13 (non écrit)"
+  text: "correspondance M8 -> M13 (1975-1976) : escalier mécanique de 4,74 m du quai M8 direction Balard"
+  facts: [hl_089, hl_090, ist_eq_015, ist_eq_037, ist_eq_024]
+  source_ids: [histolab_ratp_per001_197507, "wikipedia_fr:Invalides (métro de Paris)"]
+  caption_source: "bulletin RATP juillet 1975, Wikipédia (fr)"
+  checks_dz:
+    - {top: {platform: M13, station: invalides}, bottom: {platform: M8, station: invalides}, dz: 4.74, facts: [hl_090], text: "escalier mécanique de 4,74 m du quai M8 vers les quais M13 (si la liaison est directe : non écrit) ; quel quai M8 va vers Balard n'est pas dit dans OSM (les deux quais M8 du modèle ont la même altitude)"}
+  disagreements:
+    - "le modèle met 9,1 m entre les quais M13 et M8 ; les textes écrivent « légèrement plus bas » et un seul escalier de 4,74 m : écart des voies du modèle, rapporté au Modélisateur (voies non touchées)"
+
+# ------------------------------------------------------------------ Porte Maillot (fiche data/interim/hubs/propositions/porte_maillot.yaml)
+- id: pm_salle_neuilly
+  hub: porte_maillot
+  objects: ["osm:way:1318511014", "osm:way:1318511012"]
+  display_name: salle de contrôle côté Neuilly (1973)
+  matching: "supposé : la salle OSM du level -1 à l'ouest des quais M1 (vers les sorties 3 et 4, avenue Charles-de-Gaulle) et l'escalier mécanique OSM qui y monte depuis le level -3 sont rapprochés de la salle de contrôle reconstruite en 1973 et d'un des deux escaliers mécaniques des couloirs latéraux ; ce n'est pas écrit"
+  written:
+    - "salle reconstruite 25 m plus à l'ouest, ouverte le 26 novembre 1973, directement sous le niveau du sol, passage public sous l'avenue"
+    - "reliée aux quais par deux couloirs latéraux passant sous les ouvrages du périphérique ; de chaque côté un escalier fixe et un escalier mécanique"
+    - "différence de niveau entre ces couloirs et la salle : 6,20 m (1974 ; même valeur au projet de 1971)"
+  assumed:
+    - "rapprochement avec la salle et l'escalier mécanique d'OSM"
+    - "altitudes : celles de l'échelle des niveaux du pôle (levels -3 et -1, tenus par les quais M1 et RER C), pas la dénivelée écrite (écart rapporté)"
+  text: "salle de contrôle côté Neuilly (1973), juste sous la rue, reliée aux quais M1 par deux couloirs latéraux ; escaliers mécaniques de 6,20 m entre les couloirs et la salle"
+  facts: [mcl_eq_003, mcl_eq_004, mcl_eq_005, mcl_eq_006, mcl_eq_007, mcl_eq_008, mcl_eq_009, mcl_eq_010]
+  source_ids: [histolab_ratp_per001_197401]
+  caption_source: "bulletins RATP 1971-1974"
+  checks_dz:
+    - {top: {osm: "osm:way:1318511012", vertex: true}, bottom: {osm: "osm:way:1318511012"}, dz: 6.2, facts: [mcl_eq_008, mcl_eq_004], text: "différence de niveau couloirs latéraux - salle : 6,20 m (escaliers mécaniques de 6,20 m d'élévation)"}
+  disagreements: []
+  note: "Les levels -3 (quais M1) et -1 (quai RER C) sont tenus par des quais du modèle : aucun calage possible ; l'écart à 6,20 m est rapporté. Le second escalier mécanique écrit (de l'autre côté) n'a pas été rapproché."
+
+- id: pm_gare_rer_e
+  hub: porte_maillot
+  objects: ["osm:relation:18092971", "osm:way:1318511037", "osm:way:1318511038", "osm:way:1318511039", "osm:way:1318511040", "osm:way:1318511041", "osm:way:1318511042", "osm:way:1318511043", "osm:way:1318511044"]
+  display_name: null
+  matching: "supposé : la zone OSM du level -2 et les huit escaliers mécaniques OSM qui y montent depuis les quais RER E sont rapprochés des coursives (niveau -2) et des escaliers des quais décrits par l'étude d'impact ; ce n'est pas écrit"
+  written:
+    - "hall à ciel ouvert de 155 m sur 25 m ; partie souterraine de 70 m sur 15 m, haute de 14 m ; quais de 225 m ; hall de correspondance vers M1, le RER C et T3 (Bouygues, SNCF)"
+    - "six niveaux dont quatre souterrains ; deux coursives nord et sud et des passerelles au-dessus des quais, avec escaliers vers les quais"
+    - "chaque quai : huit escaliers dont cinq escaliers mécaniques, et deux ascenseurs"
+    - "sol fini des quais +11,770, coursives +29,803, quai Métro +28,130 (même coupe, état projeté 2018)"
+  assumed:
+    - "rapprochement avec les objets OSM"
+  text: "gare RER E (étude d'impact 2018) : quais +11,770, coursives +29,803, quai M1 +28,130 ; huit escaliers par quai dont cinq mécaniques"
+  text_ngf: "cotes portées comme NGF sur la coupe de l'étude d'impact (déjà retenues en appui des voies, D-022) ; ici elles servent de contrôle"
+  facts: [apport_eole_eia_2018_069, apport_eole_eia_2018_074, apport_eole_eia_2018_077, apport_eole_eia_2018_078, apport_eole_eia_2018_079, apport_eole_eia_2018_080, apport_eole_eia_2018_081, mcl_eq_020, mcl_eq_021, mcl_eq_025, rer_de_007, agy_ap_0041, agy_ap_0042, agy_ap_0044, agy_ap_0045, agy_ap_0046, agy_ap_0047, agy_ap_0048, agy_ap_0148]
+  source_ids: [apport_eole_eia_2018]
+  caption_source: "étude d'impact du prolongement d'Eole (2018)"
+  checks_dz:
+    - {top: {platform: M1, station: porte_maillot}, bottom: {platform: RER E, station: porte_maillot}, dz: 16.36, facts: [apport_eole_eia_2018_077, apport_eole_eia_2018_069], text: "quai Métro +28,130 et sol fini des quais RER E +11,770 (même coupe)"}
+    - {top: {osm: "osm:relation:18092971"}, bottom: {platform: RER E, station: porte_maillot}, dz: 18.033, facts: [apport_eole_eia_2018_074, apport_eole_eia_2018_069], text: "coursives +29,803 et quais +11,770 (même coupe) ; level -2 calé sur cet écart"}
+  checks_ngf:
+    - {object: {platform: RER E, station: porte_maillot}, ngf: 11.77, facts: [apport_eole_eia_2018_069], text: "sol fini des quais RER E +11,770"}
+    - {object: {osm: "osm:relation:18092971"}, ngf: 29.803, facts: [apport_eole_eia_2018_074], text: "sol fini des coursives +29,803"}
+    - {object: {platform: M1, station: porte_maillot}, ngf: 28.13, facts: [apport_eole_eia_2018_077], text: "quai Métro +28,130"}
+  disagreements:
+    - "profondeur des quais RER E : « -29,23 environ du TN » (étude d'impact), 30 m (Wikipédia), « plus de 30 mètres » (presse) ; profondeur de l'ouvrage : 30 m (AFGC 2020) contre 35 m (AFGC 2021) : toutes gardées, aucune imposée"
+    - "huit escaliers par quai dont cinq mécaniques (écrit) contre quatre grands escaliers mécaniques par quai dans OSM"
+
+# ------------------------------------------------------------------ Opéra et Saint-Lazare (fiche data/interim/hubs/propositions/saint_lazare_opera.yaml)
+# Dénivelées écrites d'escaliers mécaniques (bulletins RATP 1971-1974) comparées aux escaliers d'OSM ; rapprochements
+# supposés (sens, extrémités et dénivelée du modèle) ; rien n'est déplacé ni calé : les levels sont tenus par les quais.
+- id: op_escaliers_m8_m3
+  hub: saint_lazare_auber_opera
+  objects: ["osm:way:1319689526", "osm:way:475595396"]
+  display_name: null
+  matching: "supposé : les deux escaliers mécaniques OSM qui montent des quais M8 au level des quais M3 sont rapprochés des escaliers de sortie n° 32 et 33 (8,30 et 8,60 m) suivis de l'escalier de correspondance vers la ligne 3 (3,30 m) ; ce n'est pas écrit"
+  written:
+    - "deux escaliers mécaniques de sortie des quais M8 de 8,30 m et 8,60 m (n° 32, 33), puis 2,75 m vers la salle de contrôle (n° 34) ou 3,30 m vers la ligne 3 (1971)"
+    - "entrée : escalier mécanique de 6,75 m de la salle de contrôle au niveau qui surplombe les deux quais M8 (1971)"
+    - "quais M3 (30), M8 (20), salle de contrôle (32) : niveaux cerclés du schéma de 1972, valeurs rondes, repère non écrit"
+  assumed:
+    - "rapprochement avec les escaliers OSM ; enchaînement des deux appareils (somme de deux dénivelées écrites)"
+  text: "Opéra, ligne 8 : escaliers mécaniques de 8,30 et 8,60 m depuis les quais, puis 3,30 m vers la ligne 3 ou 2,75 m vers la salle de contrôle ; entrée de 6,75 m"
+  facts: [hl_059, slo_eq_064, slo_eq_065, slo_eq_062, hlra_039, hlra_040, hlra_041]
+  source_ids: [histolab_ratp_per001_197106, histolab_ratp_per001_197209]
+  caption_source: "bulletins RATP juin 1971 et septembre 1972"
+  checks_dz:
+    - {top: {osm: "osm:way:1319689526", vertex: true}, bottom: {platform: M8, station: opera}, dz: 11.6, facts: [hl_059, slo_eq_065], text: "somme de deux dénivelées écrites : 8,30 m (n° 32 ou 33) + 3,30 m (vers la ligne 3)"}
+    - {top: {osm: "osm:way:475595396", vertex: true}, bottom: {platform: M8, station: opera}, dz: 11.9, facts: [hl_059, slo_eq_065], text: "somme de deux dénivelées écrites : 8,60 m (n° 32 ou 33) + 3,30 m (vers la ligne 3)"}
+    - {top: {platform: M3, station: opera}, bottom: {platform: M8, station: opera}, dz: 10, facts: [hlra_040, hlra_039], text: "quais M3 (30) et M8 (20), schéma de 1972, valeurs rondes"}
+  disagreements:
+    - "quais M8 - M3 : 10 m par les niveaux ronds du schéma de 1972 contre 11,60 à 11,90 m par les escaliers (la correspondance arrive peut-être sur un palier au-dessus des quais M3, non écrit) : gardés"
+
+- id: op_sorties_m7
+  hub: saint_lazare_auber_opera
+  objects: ["osm:way:475595289", "osm:way:475595391"]
+  display_name: null
+  matching: "supposé : deux escaliers mécaniques OSM qui montent des quais M7 sont rapprochés des escaliers de sortie n° 27 et 30 ; l'attribution de 6,05 et 6,55 m à l'un ou à l'autre est supposée"
+  written:
+    - "un escalier mécanique de sortie pour chaque quai M7 : 6,05 m et 6,55 m (n° 27, 30) (1971)"
+    - "vers la ligne 3 depuis le quai direction La Villette, en passant sous les voies : 4,78 m (1971) ou 4,80 m (1972)"
+    - "couloir d'entrée du quai Mairie d'Ivry : 40 m environ (1968)"
+  assumed:
+    - "rapprochement et attribution des dénivelées"
+  text: "Opéra, ligne 7 : escaliers mécaniques de sortie de 6,05 et 6,55 m ; 4,78 m vers la ligne 3 en passant sous les voies"
+  facts: [hl_060, slo_eq_066, slo_eq_071, slo_eq_079]
+  source_ids: [histolab_ratp_per001_197106, histolab_ratp_per001_197209]
+  caption_source: "bulletins RATP juin 1971 et septembre 1972"
+  checks_dz:
+    - {top: {osm: "osm:way:475595289", vertex: true}, bottom: {osm: "osm:way:475595289"}, dz: 6.05, facts: [hl_060], text: "escalier mécanique de sortie n° 27 ou 30 (attribution supposée)"}
+    - {top: {osm: "osm:way:475595391", vertex: true}, bottom: {osm: "osm:way:475595391"}, dz: 6.55, facts: [hl_060], text: "escalier mécanique de sortie n° 27 ou 30 (attribution supposée)"}
+  disagreements:
+    - "4,78 m (1971) contre 4,80 m (1972) pour l'escalier vers la ligne 3"
+
+- id: op_sortie_m3
+  hub: saint_lazare_auber_opera
+  objects: ["osm:way:475595405"]
+  display_name: null
+  matching: "supposé : un escalier mécanique OSM qui monte des quais M3 vers le level de la salle de contrôle est rapproché de l'escalier de sortie du quai direction Gallieni"
+  written:
+    - "un escalier de sortie de 3,10 m du quai Gallieni (1972)"
+  assumed:
+    - "rapprochement avec l'escalier OSM"
+  text: "Opéra, ligne 3 : escalier mécanique de sortie de 3,10 m (quai direction Gallieni)"
+  facts: [slo_eq_070, hlra_040, hlra_041]
+  source_ids: [histolab_ratp_per001_197209]
+  caption_source: "bulletin RATP septembre 1972"
+  checks_dz:
+    - {top: {osm: "osm:way:475595405", vertex: true}, bottom: {osm: "osm:way:475595405"}, dz: 3.1, facts: [slo_eq_070], text: "escalier de sortie de 3,10 m du quai Gallieni"}
+  disagreements:
+    - "schéma de 1972 : quais M3 (30), salle de contrôle (32), soit 2 en valeurs rondes, contre 3,10 m"
+
+- id: sl_couloir_bas_m12
+  hub: saint_lazare_auber_opera
+  objects: ["osm:way:701578849", "osm:way:701578850", "osm:way:720435508"]
+  display_name: null
+  matching: "supposé : les escaliers mécaniques OSM entre le level des quais M12 et le level inférieur (sous la rotonde) sont rapprochés des escaliers descendants de 5,30 m de la sortie de 1973 ; ce n'est pas écrit"
+  written:
+    - "couloirs latéraux en tréfonds des immeubles ; escaliers mécaniques descendants de 5,30 m, passage sous la rotonde (1974)"
+    - "puis double escalier mécanique montant de 9,30 m vers un carrefour ; du carrefour, 7,80 m vers l'extrémité est de la gare (rue d'Amsterdam) et deux escaliers de 2,70 m vers la galerie de liaison (1974) : non rapprochés d'objets OSM"
+  assumed:
+    - "rapprochement avec les escaliers OSM"
+  text: "Saint-Lazare, ligne 12 : sortie de 1973 par un couloir bas (escaliers descendants de 5,30 m), puis 9,30 m vers un carrefour, 7,80 m vers la rue d'Amsterdam, 2,70 m vers la galerie de liaison"
+  facts: [slo_eq_019, slo_eq_020, slo_eq_021, slo_eq_022, slo_eq_023, slo_eq_024, slo_eq_025]
+  source_ids: [histolab_ratp_per001_197401]
+  caption_source: "bulletin RATP janvier 1974"
+  checks_dz:
+    - {top: {osm: "osm:way:701578849", vertex: true}, bottom: {osm: "osm:way:701578849"}, dz: 5.3, facts: [slo_eq_021], text: "escaliers mécaniques descendants de 5,30 m (quais M12 -> couloir sous la rotonde)"}
+  disagreements:
+    - "escalier vers la rue d'Amsterdam : 8 m (projet 1971) contre 7,80 m (1974)"
+
+- id: sl_escaliers_pas_perdus
+  hub: saint_lazare_auber_opera
+  objects: ["osm:way:348035138", "osm:way:729008386"]
+  display_name: null
+  matching: "supposé, par les noms : la zone OSM « Salle des Pas Perdus » et la zone « Centre commercial (niveau métro) » sont rapprochées de la salle des pas perdus et de la galerie marchande des textes"
+  written:
+    - "deux volées d'escaliers mécaniques SNCF : 4 m du sous-sol à la galerie marchande, 4,40 m de la galerie marchande à la salle des pas perdus (1971)"
+  assumed:
+    - "rapprochement avec les zones OSM"
+  text: "Saint-Lazare, gare SNCF : 4 m du sous-sol à la galerie marchande, puis 4,40 m jusqu'à la salle des pas perdus"
+  facts: [slo_eq_003, slo_eq_004, slo_eq_005]
+  source_ids: [histolab_ratp_per001_197106]
+  caption_source: "bulletin RATP juin 1971"
+  checks_dz:
+    - {top: {osm: "osm:way:348035138"}, bottom: {osm: "osm:way:729008386"}, dz: 4.4, facts: [slo_eq_004], text: "escaliers mécaniques de 4,40 m de la galerie marchande à la salle des pas perdus"}
+  disagreements: []
+  note: "OSM met la « Salle des Pas Perdus » au level -2, sous le centre commercial (level -1) ; les textes la mettent au-dessus (niveau des quais SNCF) : écart rapporté, rien corrigé."
+
+# ------------------------------------------------------------------ Jussieu (fiche data/interim/hubs/propositions/jussieu.yaml)
+- id: jus_passages_piedroit
+  hub: jussieu
+  objects: ["osm:way:406229103", "osm:way:406229105", "osm:way:406229112", "osm:way:406229114"]
+  display_name: passage à travers le piédroit commun des lignes 7 et 10
+  matching: "supposé : quatre couloirs OSM courts, transversaux aux quais, du level -3 des quais, entre le quai M10 direction Boulogne et le quai M7 direction Villejuif ; le texte écrit des passages à travers le piédroit commun sans les situer"
+  written:
+    - "stations des lignes 7 et 10 au même niveau, parallèles, quais côte à côte (en mots, pas une cote)"
+    - "passages de communication à travers le piédroit commun aux deux voûtes : trois (Wikipédia fr) ou quatre (Wikipédia de)"
+  assumed:
+    - "rapprochement des couloirs OSM avec les passages"
+    - "altitude : celle du level -3 de l'échelle du pôle (médiane des deux quais), pas la cote d'un texte"
+  text: "passages à travers le piédroit commun des stations des lignes 7 et 10, « positionnées au même niveau de façon parallèle »"
+  facts: [m7_023, dla_eq_012, dla_eq_008, dla_eq_009, dla_eq_014]
+  source_ids: [wikipedia_fr, wikipedia_de]
+  caption_source: "Wikipédia (fr, de)"
+  checks_dz:
+    - {top: {platform_id: "osm:way:406229053"}, bottom: {platform_id: "osm:way:406229060"}, dz: 0, facts: [dla_eq_008, dla_eq_009], text: "« au même niveau » (fr), « in einer Ebene » (de) : écart nul écrit en mots, pas une cote ; quai M10 direction Boulogne et quai M7 direction Villejuif, de part et d'autre du piédroit"}
+  disagreements:
+    - "nombre de passages : trois (m7_023) ou quatre (dla_eq_012) ; OSM en dessine quatre : gardé, non tranché"
+  note: "Le modèle des voies met les quais M10 environ 2,9 m au-dessus des quais M7, contre « au même niveau » écrit : rapporté au Modélisateur, aucun quai déplacé."
+
+# ------------------------------------------------------------------ Duroc (fiche data/interim/hubs/propositions/duroc.yaml)
+- id: dur_salle_recette
+  hub: duroc
+  objects: ["osm:way:676996727"]
+  display_name: salle de recette
+  matching: "supposé : la grande salle OSM du level -1, au pied des quatre escaliers de sortie et en haut des escaliers vers les quais des deux lignes, est rapprochée de la salle de recette « d'où partent » couloirs et sorties ; ce n'est pas écrit"
+  written:
+    - "salle de recette d'où l'on choisit le couloir ou la sortie (1993)"
+  assumed:
+    - "rapprochement avec la salle OSM"
+    - "niveau et dimensions : ceux d'OSM et de l'échelle du pôle"
+  text: "salle de recette de la station, d'où partent plusieurs couloirs et les sorties"
+  facts: [dlc_eq_031]
+  source_ids: [histolab_ratp_per002_199310]
+  caption_source: "revue RATP octobre 1993"
+  disagreements: []
+  note: "Les voies M10 passent sous les voies M13 au croisement de 1937 (dlc_eq_028) : ordre des voies, pas des quais (stations en L) ; non ajouté aux ordres connus."
+
+# ------------------------------------------------------------------ Saint-Ouen (fiche data/interim/hubs/propositions/saint_ouen.yaml)
+- id: so_ascenseurs_quais
+  hub: saint_ouen
+  objects: ["osm:node:10753521255", "osm:node:10753521258", "osm:node:10753562418", "osm:node:10753562419"]
+  display_name: ascenseur de la salle d'accueil principale vers un quai de la ligne 14
+  matching: "supposé : les quatre ascenseurs OSM « -2;-4 » relient directement le level -2 aux quais M14 (level -4) ; le texte écrit des ascenseurs de la salle d'accueil principale « desservant directement chaque quai » ; le rapprochement du level -2 d'OSM avec cette salle n'est pas écrit"
+  written:
+    - "ascenseurs de la salle d'accueil principale desservant directement chaque quai"
+    - "quais à 18,3 m de profondeur (objet : quai sous le sol, Wikipédia)"
+    - "terrain naturel à +31 m NGF au droit de l'ouvrage cadre (tunnel de la ligne sous la gare RER C), pas au centre de la station"
+  assumed:
+    - "rapprochement des ascenseurs OSM"
+    - "altitudes : celles de l'échelle des niveaux du pôle (quais du modèle), pas les valeurs écrites (écarts rapportés)"
+  text: "ascenseurs directs de la salle d'accueil principale vers chaque quai ; quais à 18,3 m de profondeur"
+  facts: [l14_eq_043, l14_eq_048, l14_eq_020, l14_eq_042]
+  source_ids: [web_chroniques_azc_l14, wikipedia_fr, icop_travaux_956_cso]
+  caption_source: "chroniques du prolongement de la ligne 14 ; Wikipédia ; revue Travaux"
+  checks_dz:
+    - {top: {ground: saint_ouen}, bottom: {platform: M14, station: saint_ouen}, dz: 18.3, facts: [l14_eq_048], text: "« Ses quais sont situés à une profondeur de 18,3 mètres » (Wikipédia) ; sol de référence de l'échelle (relief IGN) - quai M14 du modèle"}
+  checks_ngf:
+    - {object: {ground: saint_ouen}, ngf: 31, facts: [l14_eq_020], text: "terrain naturel à + 31 m NGF au droit de l'ouvrage cadre (sous la gare RER C, à l'est de la station) : comparé au sol de référence de l'échelle, lieux différents"}
+  disagreements:
+    - "boîte de 20 m de profondeur (l14_eq_025, l14_eq_029) et station « creusée à 25 m » (l14_eq_039) : objets différents probables (quai, fond de fouille) ; non comparés"
+    - "« tunnel de correspondance » de 26 m (Wikipédia) contre ouvrage cadre de la ligne de 26 m (articles techniques) : non tracé"
+  note: "La profondeur écrite du quai concerne les voies (lot du Modélisateur) : contrôle rapporté, aucun quai déplacé."
+
+# ------------------------------------------------------------------ Pont Cardinet (fiche data/interim/hubs/propositions/pont_cardinet.yaml)
+- id: pc_ascenseurs_quais
+  hub: pont_cardinet
+  objects: ["osm:node:8238115763", "osm:node:8238115767"]
+  display_name: ascenseur de la salle d'accueil principale vers les quais de la ligne 14
+  matching: "supposé : les deux ascenseurs OSM du level -1 aux quais M14 (level -2) sont rapprochés des ascenseurs de la salle d'accueil principale « desservant chaque bout de quai » ; leur position au bout des quais n'est pas vérifiée"
+  written:
+    - "fiche d'ascenseurs RATP : étage -1 salle des échanges, étage -3 quais M14 (deux directions), étage 0 sortie 1 rue Cardinet ; ascenseurs entre -1 et -3 et entre -1 et 0 (numérotation, pas une altitude)"
+    - "seule la salle d'accueil principale est pourvue d'ascenseurs desservant chaque bout de quai"
+    - "accès principal : un escalier fixe, deux escaliers mécaniques, deux ascenseurs vers la salle principale"
+    - "quais à 20 m de profondeur (Wikipédia)"
+  assumed:
+    - "rapprochement des ascenseurs OSM"
+    - "altitudes : celles de l'échelle des niveaux du pôle, pas les valeurs écrites (écart rapporté)"
+  text: "ascenseurs de la salle d'accueil principale vers les quais ; quais à 20 m de profondeur"
+  facts: [m121314_034, l14_eq_062, l14_eq_057, l14_eq_055, agy_ap_0542, agy_ap_0543, agy_ap_0544, agy_ap_0545, agy_ap_0546, agy_ap_0547, agy_ap_0548]
+  source_ids: [web_chroniques_azc_l14, wikipedia_fr]
+  caption_source: "chroniques du prolongement de la ligne 14 ; Wikipédia"
+  checks_dz:
+    - {top: {ground: pont_cardinet}, bottom: {platform: M14, station: pont_cardinet}, dz: 20, facts: [l14_eq_055], text: "« Ses quais sont situés à une profondeur de 20 mètres » (Wikipédia) ; sol de référence de l'échelle (relief IGN) - quai M14 du modèle"}
+  disagreements:
+    - "boîte étanche de 21 m de profondeur (l14_eq_064) : fond de l'ouvrage, pas le quai ; non comparée"
+  note: "Les trois « salles » OSM du level -1 nommées « Voie B », « Voies C et D », « Voies E et F » sont les quais de la gare SNCF : signalé, non corrigé."
+
+# ------------------------------------------------------------------ Saint-Lazare, ligne 14 (apport lu par Antigravity, vérifié, D-031)
+- id: sl_salle_m14
+  hub: saint_lazare_auber_opera
+  objects: ["osm:way:683348985"]
+  display_name: salle au-dessus des quais de la ligne 14
+  matching: "supposé : l'espace OSM sans nom (indoor=area, level -3, 208 m²) à l'aplomb des quais M14 et un level au-dessus d'eux est rapproché de la salle du niveau -4 « au-dessus des quais de la ligne 14 » ; OSM numérote les quais -4 et le texte -5 : même décalage d'un niveau"
+  written:
+    - "salle au-dessus des quais de la ligne 14, au niveau -4 (« Devant le 10 de l'horloge au sol ») ; quais au niveau -5 ; Cour de Rome (rue) au niveau 0"
+    - "ascenseurs des deux quais (directions Aéroport d'Orly et Saint-Denis) à la salle -4 puis à la Cour de Rome, au dôme de la sortie 1, à gauche des escaliers mécaniques"
+  assumed:
+    - "rapprochement avec l'espace OSM"
+    - "altitude : celle de l'échelle des niveaux du pôle (level -3) ; la numérotation écrite n'est pas convertie en altitude (contrôles sl_m14_* de controles_ecrits.yaml)"
+  text: "salle au-dessus des quais de la ligne 14 (niveau -4 ; quais au niveau -5, Cour de Rome au niveau 0), desservie par les ascenseurs des quais"
+  facts: [agy_ap_0221, agy_ap_0223, agy_ap_0224, agy_ap_0225, agy_ap_0226, agy_ap_0227, agy_ap_0228]
+  source_ids: [apport_ratp_etat_ascenseurs_saint_lazare_m14]
+  caption_source: "état des ascenseurs RATP, Saint-Lazare ligne 14"
+  disagreements:
+    - "la même page est publiée sous une seconde adresse (agy_ap_0534, agy_ap_0538, agy_ap_0540, agy_ap_0541) : comptée une seule fois, non citée"
+  note: "Les ascenseurs M14 écrits (quai, salle -4, Cour de Rome) ne sont pas dessinés par OSM près des quais : liaison manquante, non inventée (le mécanisme des correspondances documentées ne trace pas d'ascenseur)."

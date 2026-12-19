@@ -1,0 +1,195 @@
+# Propositions pour le Modeleur : pôle porte_maillot (Porte Maillot M1 ; Neuilly - Porte Maillot RER C et RER E).
+# Documentaliste, lot maillot_clichy_equipements, 2026-12-14.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/maillot_clichy_equipements_faits.jsonl (mcl_eq_001 à mcl_eq_039) et faits plus anciens
+# cités par leur identifiant (apport_eole_eia_2018_*, eole_coupes_*, rer_de_*, rer_c_c_*, hgc1900_m1_*, gc98_rerc_*).
+# Aucune valeur mesurée sur un dessin. Stations du modèle : porte_maillot (M1, RER E dans les faits existants),
+# neuilly_porte_maillot (RER C).
+#
+# Ce qu'OpenStreetMap décrit (extrait data/raw/osm/poles_lot_10.json) : quais M1 au level -3 (refs 1, 1Bis, 2, 2Bis) ;
+# voies RER E « Voie 21 » et « Voie 22 » au level -6 ; quai RER C (relation « Voies 1 et 2 ») au level -1 ; une grande zone
+# indoor=area au level -2 d'environ 42 x 26 m à l'ouest de la place (côté gare RER E : coursives ou hall ?) ; des pièces non
+# nommées aux levels -1 et 0 (côté Palais des Congrès) ; escaliers mécaniques -6;-5;-4;-3;-2 et ascenseurs -6;-4;-2.
+# Aucune salle n'est NOMMÉE dans OSM. Le modèle exporte 157 objets (31 salles, 60 couloirs, 29 escaliers, 29 escaliers
+# mécaniques, 8 ascenseurs), dont 9 supposés (reports/hub_interiors.md).
+# Échelle des niveaux : les levels OSM ne suivent pas les niveaux nommés de l'étude d'impact (quais RER E : level -6 dans
+# OSM, « niveau -5 » dans l'étude d'impact, apport_eole_eia_2018_079). Ne pas convertir l'un en l'autre sans cote.
+#
+# Niveaux écrits (coupe de l'étude d'impact, NGF écrit sur la figure : « SELON GC NGF + 20.00 » ; état projeté) :
+# dalle de couverture +39,000 ; niveau -1 +34,525 ; coursives (niveau -2) +29,803 ; +24,957 ; +20,760 ; +14,960 ;
+# sol fini des quais RER E (niveau -5) +11,770 ; rail +10,85 ; quai M1 +28,130 (apport_eole_eia_2018_068 à _077).
+# Coupe de l'Ae 2015 (fig. 4) : terrain 35,40 ; station M1 27,04 IGN 69 (rer_de_001, rer_de_002) — déjà points d'appui.
+# Écart quai M1 - quais RER E sur la même figure : 28,130 - 11,770 = 16,36 m (différence de deux cotes écrites ; déduction).
+
+propositions:
+
+- id: pm_m1_salle_neuilly
+  link_kind: hall
+  station: porte_maillot
+  display_name: salle de contrôle (salle des billets) côté Neuilly de la station M1, reconstruite en 1973
+  written:
+    - "reconstruite 25 m plus à l'ouest que l'ancienne, ouverte le 26 novembre 1973 (mcl_eq_003 projet 1971, mcl_eq_005)"
+    - "directement sous le niveau du sol ; deux débouchés ; passage public sous l'avenue Charles-de-Gaulle (mcl_eq_006)"
+    - "entre les ouvrages du boulevard périphérique et les bretelles vers l'A 14 (mcl_eq_003)"
+    - "reliée aux quais M1 par deux couloirs latéraux passant sous les ouvrages du périphérique (mcl_eq_007)"
+    - "étude d'impact : accès ouest de la gare RER E mutualisé avec les couloirs existants entre le quai M1 direction La Défense et la salle des billets côté Neuilly (apport_eole_eia_2018_088)"
+  assumed: "emprise et dimensions (non écrites) ; position exacte sous l'avenue (à l'ouest du périphérique) ; niveau : juste sous la rue (level -1 supposé)"
+  disagreements: []
+  osm: "Aucune salle nommée. Rapprocher d'une pièce OSM au level -1 à l'ouest du périphérique si elle existe ; sinon ajout possible comme salle documentée (niveau sous la rue écrit, emprise supposée)."
+  action: ajouter si OSM ne la décrit pas (salle documentée ; position par la sortie du modèle côté avenue Charles-de-Gaulle ; dimensions supposées)
+
+- id: pm_m1_couloirs_lateraux_neuilly
+  link_kind: link
+  station: porte_maillot
+  display_name: deux couloirs latéraux entre la salle côté Neuilly et les quais M1, avec escalier fixe et escalier mécanique de chaque côté
+  written:
+    - "deux couloirs latéraux, un de chaque côté (mcl_eq_007)"
+    - "dénivelée entre ces couloirs et la salle : 6,20 m (mcl_eq_008, état 1974 ; même valeur projetée en 1971, mcl_eq_004)"
+    - "de chaque côté un escalier fixe et un escalier mécanique : 2 escaliers mécaniques (mcl_eq_009) ; « PORTE MAILLOT (2) » au programme 1973 (mcl_eq_010)"
+  assumed: "longueur des couloirs (non écrite) ; écart couloirs - quais (non écrit : les couloirs peuvent monter ou descendre jusqu'aux quais) ; état actuel des escaliers mécaniques"
+  written_height_differences_m:
+    - {value: 6.20, object: "escaliers mécaniques couloirs latéraux - salle côté Neuilly", facts: [mcl_eq_008, mcl_eq_004]}
+  disagreements: []
+  osm: "À comparer aux couloirs et escaliers mécaniques OSM côté ouest de la station M1. Ne pas doubler un couloir existant ; annoter la dénivelée."
+  action: annoter (dénivelée écrite) ; tracer seulement si OSM ne relie pas la salle aux quais
+
+- id: pm_m1_stations_jumelles
+  link_kind: hall
+  station: porte_maillot
+  display_name: station M1 de 1937 en deux stations jumelles parallèles (quatre voies)
+  written:
+    - "« deux stations jumelles PORTE MAILLOT » (mcl_eq_001, 1971)"
+    - "deux stations classiques parallèles à deux voies, soit quatre voies ; voies extérieures en service, voies centrales en terminus et garage (mcl_eq_033)"
+    - "quai M1 coté +28,130 sur la coupe de l'étude d'impact d'Eole (apport_eole_eia_2018_077) ; station M1 27,04 IGN 69 sur la coupe de l'Ae (rer_de_002)"
+  assumed: "rien à ajouter"
+  disagreements:
+    - "27,04 IGN 69 (coupe Ae 2015, objet « station ») contre +28,130 « Quai Métro » (coupe de l'étude d'impact) : objets peut-être différents (rail contre quai), garder les deux"
+  osm: "Décrit (quatre quais au level -3)."
+  action: rien à tracer (annotation des cotes déjà en points d'appui)
+
+- id: pm_m1_ancienne_boucle
+  link_kind: hall
+  station: porte_maillot
+  display_name: ancienne station en boucle de 1900 (demi-stations départ et arrivée), aujourd'hui atelier
+  written:
+    - "deux demi-stations une centaine de mètres plus à l'est que la station actuelle (mcl_eq_034)"
+    - "au même niveau que la Petite Ceinture (ligne C) ; nouvelles voies plongeant sous la boucle (mcl_eq_035 ; 0,79 m entre rails en 1900, hgc1900_m1_070)"
+    - "quais reconvertis en atelier de maintenance (2007) (mcl_eq_036)"
+  assumed: "position et niveau précis"
+  disagreements: []
+  osm: "Probablement absente (hors espaces voyageurs)."
+  action: ne pas ajouter (hors parcours voyageurs) ; garder pour le rapport
+
+- id: pm_m1_acces_cote_paris
+  link_kind: link
+  station: porte_maillot
+  display_name: accès côté Paris de la station M1 (jardin circulaire de la place, avenue de la Grande-Armée)
+  written:
+    - "débouché principal dans le jardin circulaire de la place, équipé de deux escaliers mécaniques de sortie (mcl_eq_012, 1974)"
+    - "relié par un couloir souterrain à deux débouchés secondaires sur les trottoirs de l'avenue de la Grande-Armée (mcl_eq_013)"
+    - "étude d'impact : accès est 2 de la gare RER E par un couloir souterrain de 6 m d'ouverture rejoignant l'émergence de la ligne M1, côté nord de l'avenue de la Grande-Armée (apport_eole_eia_2018_086)"
+  assumed: "longueurs et dénivelées (non écrites) ; état actuel après la recomposition de la place (2019-2024)"
+  disagreements: []
+  osm: "Accès probablement décrits (sorties « Place de la Porte-Maillot terre-plein central », « Avenue de la Grande-Armée »). À apparier, pas à ajouter."
+  action: annoter (nombre d'escaliers mécaniques écrit en 1974)
+
+- id: pm_couloir_palais_congres
+  link_kind: link
+  station: porte_maillot
+  display_name: large couloir M1 - premier sous-sol du Palais des Congrès (1974), dans le volume du parking
+  written:
+    - "large couloir réunissant les accès existants du métro et le premier sous-sol du Palais des Congrès (mcl_eq_014)"
+    - "dans le volume du parking souterrain « à cinq niveaux » sous le carrefour (mcl_eq_015) ; débouchés extérieurs à l'angle du boulevard Gouvion-Saint-Cyr"
+    - "mis en service le 5 juillet 1974 (mcl_eq_016)"
+    - "Wikipédia : accès direct au Palais des Congrès depuis les couloirs de correspondance métro - RER (mcl_eq_037)"
+    - "étude d'impact : l'accès est 1 assure aussi le lien M1 - Palais des Congrès - RER C (apport_eole_eia_2018_087)"
+  assumed: "tracé, longueur, largeur ; niveau (premier sous-sol du Palais : level -1 supposé)"
+  disagreements:
+    - "parking à cinq niveaux (1974, mcl_eq_015) contre six niveaux (étude d'impact, apport_eole_eia_2018_085 ; six planchers cotés, eole_coupes_015 à 020)"
+  osm: "Les pièces non nommées aux levels -1 et 0 au nord-est de la place (côté Palais) en font peut-être partie. Ne pas doubler."
+  action: annoter (existence et extrémités écrites) ; tracer seulement si OSM ne relie pas M1 au Palais
+
+- id: pm_correspondance_rer_c
+  link_kind: link
+  station: neuilly_porte_maillot
+  display_name: correspondance gare RER C (VMI, 1988) - station M1 - Palais des Congrès
+  written:
+    - "travaux de la correspondance gare VMI Neuilly-Porte Maillot - station M1 débutés le 8 avril (1986 vraisemblablement) (mcl_eq_017)"
+    - "ouvrages de correspondance entre la gare VMI, la station M1 et le Palais des Congrès (mcl_eq_018)"
+    - "une gaine d'escalier mécanique et un escalier fixe dans l'ouvrage Porte Maillot / Palais des Congrès (légende de photo, mcl_eq_019)"
+    - "« de longs couloirs » (rer_c_c_041) ; depuis 2024 : M1 → couloir → gare RER E → autre couloir → RER C (mcl_eq_038, mcl_eq_039)"
+    - "étude d'impact : circulation élargie vers le RER C (rer_c_c_026) ; hall de correspondance vers le RER C (rer_c_c_027) ; hall Pereire = jonction hall est / sortie Pereire / RER C / Palais (apport_eole_eia_2018_087)"
+    - "quais RER C entre les deux voies du boulevard Pereire (mcl_eq_024) ; quai central (légende, mcl_eq_023)"
+  assumed: "longueur des couloirs (aucune n'est écrite) ; nombre et dénivelée des escaliers mécaniques ; niveau des paliers"
+  disagreements: []
+  osm: "Liaison RER C ↔ M1/RER E déjà supposée par le modèle (11,7 m, référentiel Apur : poles.json). Le quai RER C est au level -1 dans OSM."
+  action: annoter (existence écrite, longueur non écrite) ; ne pas allonger la liaison supposée sans longueur écrite
+
+- id: pm_hall_pereire
+  link_kind: hall
+  station: porte_maillot
+  display_name: hall Pereire (salle d'échanges de la gare RER E, au niveau des quais M1)
+  written:
+    - "hall Pereire aux niveaux -1 et -2 ; salle d'échanges au niveau des quais de la ligne M1, desservant sortie ouest, M1, Palais des Congrès, RER C, sorties est 1 et 2 (apport_eole_eia_2018_079, _082)"
+    - "correspondance avec le quai M1 direction La Défense à niveau, par des ouvertures dans la voûte (apport_eole_eia_2018_082) ; avec le quai direction Château de Vincennes via la salle des billets (mcl_eq_031)"
+    - "réalisé à ciel ouvert en parois moulées (rer_c_c_027, apport_eole_eia_2018_087) ; nom confirmé en 2022 : « zone de correspondance et hall pereire » (mcl_eq_029)"
+    - "niveau : quai M1 +28,130 NGF sur la coupe (apport_eole_eia_2018_077) ; coursives +29,803 (apport_eole_eia_2018_074)"
+  assumed: "emprise (non écrite) ; position : côté est, le long du boulevard Pereire (écrit en mots pour l'accès est 1) ; niveau = quais M1 (écrit en mots) ; hauteur sous plafond"
+  disagreements: []
+  osm: "La zone indoor=area au level -2 (≈ 42 x 26 m, sans nom) est peut-être une partie de la gare ; rapprochement non sûr. Ne pas doubler : vérifier la position avant tout ajout."
+  action: ajouter seulement si OSM ne la décrit pas (salle documentée, niveau = quais M1 écrit en mots, emprise supposée)
+
+- id: pm_rere_coursives
+  link_kind: hall
+  station: porte_maillot
+  display_name: coursives nord et sud de la gare RER E (niveau -2) et passerelles vers les quais
+  written:
+    - "deux coursives nord et sud et des passerelles de liaison, avec escaliers vers les quais (apport_eole_eia_2018_081)"
+    - "sol fini +29,803 NGF (apport_eole_eia_2018_074)"
+    - "coursives débouchant à leurs extrémités sur deux halls est et ouest (apport_eole_eia_2018_089)"
+  assumed: "largeur ; nombre de passerelles"
+  disagreements: []
+  osm: "Probablement décrites (escaliers mécaniques -6;-5;-4;-3;-2, zone level -2)."
+  action: annoter la cote NGF écrite ; rien à tracer
+
+- id: pm_rere_quais_escaliers
+  link_kind: link
+  station: porte_maillot
+  display_name: escaliers et escaliers mécaniques des quais RER E (vers les passerelles du niveau -2)
+  written:
+    - "chaque quai : huit escaliers dont cinq escaliers mécaniques, et deux ascenseurs PMR (apport_eole_eia_2018_080)"
+    - "écart sol des quais (+11,770) - coursives (+29,803) : 18,03 m (différence de deux cotes écrites sur la même figure ; déduction)"
+    - "galeries des escaliers d'accès aux quais creusées depuis le puits travaux (mcl_eq_027) ; quais dans la partie creusée au tunnelier (mcl_eq_028)"
+  assumed: "découpage de la dénivelée par volée (paliers intermédiaires +14,960, +20,760, +24,957 écrits, rôle non écrit)"
+  written_height_differences_m: []
+  disagreements:
+    - "profondeur : quais à « -29.23 environ du TN » (apport_eole_eia_2018_078) ; 30 m (Wikipédia, mcl_eq_021) ; « plus de 30 mètres » (mcl_eq_025) ; ouvrage 30 m (AFGC 2020, mcl_eq_020) contre 35 m (AFGC 2021, rer_de_007)"
+  osm: "Décrits en partie (escaliers mécaniques -6;-5;-4;-3;-2 ; ascenseurs -6;-4;-2)."
+  action: annoter
+
+- id: pm_rere_puits_lumiere
+  link_kind: hall
+  station: porte_maillot
+  display_name: puits de lumière / hall à ciel ouvert de la gare RER E
+  written:
+    - "puits de lumière de 120 m de long remontant en surface (mcl_eq_022)"
+    - "hall à ciel ouvert sur 6 niveaux, 150 m de long, 35 m de profondeur (rer_de_007, rer_de_008)"
+  assumed: "rapport entre les deux objets"
+  disagreements:
+    - "120 m (puits de lumière, Wikipédia) contre 150 m (hall à ciel ouvert, AFGC 2021) : objets peut-être différents"
+  osm: "Volume, pas une salle."
+  action: annoter seulement
+
+- id: pm_couloir_rere_m1
+  link_kind: link
+  station: porte_maillot
+  display_name: couloir de correspondance RER E - M1
+  written:
+    - "première étape ouverte aux voyageurs le 1er juillet 2019, seconde prévue en 2020 (mcl_eq_026)"
+    - "M1 reliée à la gare RER E par un couloir souterrain (mcl_eq_038)"
+    - "les coursives débouchent sur les halls est et ouest, en correspondance avec la ligne 1 (apport_eole_eia_2018_089) ; accès ouest mutualisé avec les couloirs M1 côté Neuilly (apport_eole_eia_2018_088)"
+  assumed: "tracé et longueur (non écrits)"
+  disagreements: []
+  osm: "Le modèle relie déjà M1 et RER E dans une même composante (poles.json). Ne pas doubler."
+  action: annoter

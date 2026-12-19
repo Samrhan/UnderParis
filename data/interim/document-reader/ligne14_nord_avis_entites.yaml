@@ -1,0 +1,103 @@
+# Entités proposées par le lecteur de documents, lot ligne14_nord_avis
+# (avis de l'Autorité environnementale du 23 avril 2014 et du 8 octobre 2014 sur les stations Mairie de Saint-Ouen et
+# Clichy Saint-Ouen RER de la ligne 14 ; dépliant RATP 2015 du prolongement à Mairie de Saint-Ouen ; plan de la
+# traversée sous-fluviale de la ligne 8 entre Invalides et Concorde, Wikimedia Commons).
+# ENTITES.yaml ne couvre que Châtelet-Les Halles : aucune entité ne convient. Il n'est pas modifié. Dans le .jsonl,
+# `entites` reste vide et `entites_proposees` porte les identifiants ci-dessous ; `station` = identifiant de
+# data/interim/document_campaign/stations_modele.txt.
+# Identifiants déjà employés ailleurs (data/interim/depth-hunter, documentaliste, apport_avp_l14n_livret3) :
+# repris tels quels (champ `deja_employe_par`), sans redéfinition.
+sources:
+- direct_www_igedd_developpement_durable_gouv_fr_141008_stationclichy_saint_ouen_rer_ligne_14_delib  # = igedd_ae_m14_clichy_2014 (même SHA-256)
+- direct_www_igedd_developpement_durable_gouv_fr_140423_station_mairie_de_st_ouen_ligne_14_delibere  # = igedd_ae_m14_mso_2014 (même SHA-256)
+- direct_www_hauts_de_seine_fr_26312_ratp_depliant_l14_mso_2015_hd  # = hds_m14_mso_depliant_2015 (même SHA-256)
+- direct_upload_wikimedia_org_metro_de_paris_traversee_sous_fluviale_ligne_8_profil_en_plan  # image de commons_m8_traversee_sous_fluviale
+entities_reused:
+- {id: l14n_ligne, already_used_by: apport_avp_l14n_livret3, added_alias: [ligne 14 prolongée, prolongement nord de la ligne 14, prolongement de la ligne 14 à Mairie de Saint-Ouen]}
+- {id: st_concorde_m8, already_used_by: chasseur-profondeurs/m05_m09_faits, added_alias: ["\"CONCORDE\" (plan de la traversée sous-fluviale)"]}
+- {id: st_concorde_m1, already_used_by: chasseur-profondeurs, note: "cité seulement comme extrémité du raccordement (Ligne N° 1)"}
+proposed_entities:
+- id: l14n_stations_prolongement_mso
+  display_name: Les quatre stations du prolongement de la ligne 14 de Saint-Lazare à Mairie de Saint-Ouen
+  type: group
+  alias: [quatre nouvelles stations, 4 NOUVELLES STATIONS, les stations]
+  note: Groupe porteur de règles communes (parois moulées, volume excavé) ; pas un objet physique.
+- id: l14n_station_pont_cardinet
+  display_name: Station Pont Cardinet de la ligne 14
+  type: station
+  alias: [Pont Cardinet, PONT CARDINET]
+  station: pont_cardinet
+  line: M14
+- id: l14n_station_porte_de_clichy
+  display_name: Station Porte de Clichy de la ligne 14
+  type: station
+  alias: [Porte de Clichy, PORTE DE CLICHY]
+  station: porte_de_clichy_14
+  line: M14
+- id: l14n_station_saint_ouen
+  display_name: Station Saint-Ouen de la ligne 14 (nom de projet Clichy Saint-Ouen RER)
+  type: station
+  alias: [Clichy Saint-Ouen RER, Clichy Saint Ouen RER, Clichy Saint-Ouen, CLICHY SAINT-OUEN, station Clichy Saint-Ouen]
+  station: saint_ouen
+  line: M14
+- id: l14n_station_mairie_de_saint_ouen
+  display_name: Station Mairie de Saint-Ouen de la ligne 14
+  type: station
+  alias: [Mairie de Saint-Ouen, MAIRIE DE SAINT-OUEN, station « Mairie de Saint-Ouen »]
+  station: mairie_de_saint_ouen_line_14
+  line: M14
+- id: l14n_tunnel_prolongement_mso
+  display_name: Tunnel du prolongement nord de la ligne 14 (Saint-Lazare - Mairie de Saint-Ouen)
+  type: tunnel
+  alias: [tunnel, tunnel du prolongement]
+  line: M14
+  part_of: l14n_ligne
+- id: rerc_gare_saint_ouen
+  display_name: Gare RER C de Saint-Ouen (existante)
+  type: rail_station
+  alias: [station préexistante du RER C, station du RER C, gare RER, Saint-Ouen RER C]
+  station: saint_ouen
+  line: RER C
+  state: existing
+- id: rerc_gare_porte_de_clichy
+  display_name: Gare RER C de Porte de Clichy (existante)
+  type: rail_station
+  station: porte_de_clichy_rer_c
+  line: RER C
+  state: existing
+- id: m13_station_mairie_de_saint_ouen
+  display_name: Station Mairie de Saint-Ouen de la ligne 13 (existante)
+  type: station
+  station: mairie_de_saint_ouen_line_13
+  line: M13
+  see_also: [st_mairie_de_saint_ouen_m13]
+  note: Probablement le même objet que st_mairie_de_saint_ouen_m13 (chasseur-profondeurs v4_m13) ; non fusionné.
+- id: m13_station_porte_de_clichy
+  display_name: Station Porte de Clichy de la ligne 13 (existante)
+  type: station
+  station: porte_de_clichy_13
+  line: M13
+  see_also: [st_porte_de_clichy_m13]
+  note: Probablement le même objet que st_porte_de_clichy_m13 ; non fusionné.
+- {id: l14n_pont_cardinet_acces, display_name: "Accès de Pont Cardinet (ensemble, en rez-de-chaussée d'immeubles)", type: access, station: pont_cardinet, line: M14}
+- {id: l14n_pont_cardinet_acces_principal, display_name: "Pont Cardinet, accès principal face au square des Batignolles", type: access, station: pont_cardinet, line: M14, part_of: l14n_pont_cardinet_acces}
+- {id: l14n_porte_de_clichy_acces_tgi, display_name: "Porte de Clichy, accès secondaire parvis du tribunal de grande instance", type: access, station: porte_de_clichy_14, line: M14}
+- {id: l14n_porte_de_clichy_acces_berthier, display_name: "Porte de Clichy, accès secondaire îlot Berthier (correspondance T3b)", type: access, station: porte_de_clichy_14, line: M14}
+- {id: l14n_saint_ouen_acces_principal, display_name: "Saint-Ouen (L14), accès principal près de la gare RER et du BUCSO", type: access, station: saint_ouen, line: M14}
+- {id: l14n_saint_ouen_acces_pierre_dreyfus, display_name: "Saint-Ouen (L14), accès place Pierre Dreyfus", type: access, station: saint_ouen, line: M14}
+- {id: l14n_saint_ouen_acces_sanzillon, display_name: "Saint-Ouen (L14), accès rue Madame de Sanzillon (Clichy-la-Garenne)", type: access, station: saint_ouen, line: M14}
+- {id: l14n_mairie_de_saint_ouen_acces, display_name: "Accès de Mairie de Saint-Ouen L14 (ensemble, en rez-de-chaussée d'immeubles)", type: access, station: mairie_de_saint_ouen_line_14, line: M14}
+- {id: l14n_mairie_de_saint_ouen_acces_principal, display_name: "Mairie de Saint-Ouen L14, accès principal angle nord bd Jean-Jaurès / rue Albert Dhalenne", type: access, station: mairie_de_saint_ouen_line_14, line: M14, part_of: l14n_mairie_de_saint_ouen_acces}
+- {id: l14n_mairie_de_saint_ouen_acces_sud, display_name: "Mairie de Saint-Ouen L14, accès secondaire sud bd Jean-Jaurès", type: access, station: mairie_de_saint_ouen_line_14, line: M14, part_of: l14n_mairie_de_saint_ouen_acces}
+- id: m8_tunnel_concorde_invalides
+  display_name: Tunnel de la ligne 8 entre Concorde et Invalides (traversée sous-fluviale de la Seine)
+  type: tunnel
+  alias: [traversée sous-fluviale ligne 8]
+  line: M8
+  note: Distinct de ouv_m12_traversee_seine_concorde (ligne 12), déjà employé ailleurs.
+- id: m8_m1_raccord_concorde
+  display_name: Voie de raccordement ligne 8 - ligne 1 à Concorde
+  type: track
+  alias: [raccord, Origine du raccord, Fin du raccord]
+  station: concorde
+  line: M8;M1

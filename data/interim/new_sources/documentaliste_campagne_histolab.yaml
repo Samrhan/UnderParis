@@ -1,0 +1,1085 @@
+- id: histolab_ratp_portail
+  title: 'Archives historiques du Groupe RATP (portail AtoM ratp.histolab.fr) : inventaire des revues internes numérisées'
+  url: https://ratp.histolab.fr/
+  format: HTML
+  license: inconnue (aucune condition de réutilisation affichée ; robots.txt sans interdiction)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: null
+  note: robots.txt entièrement commenté (aucune interdiction). Consultation libre des revues numérisées, sans compte. Inventaire dans reports/documentalist/campagne_histolab.md.
+- id: histolab_ratp_per001_196701
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février 1967, cote FRAHRATP_PER001_196701 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/9/c/f/9cf62a75daea59f7f4fa82ebe6a99bc515f77aee0e94babcd192cff32418e66d/FRAHRATP_PER001_196701.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-1967
+  format: PDF (36 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9cf62a75daea59f7f4fa82ebe6a99bc515f77aee0e94babcd192cff32418e66d
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196701/FRAHRATP_PER001_196701.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 1
+  useful_pages:
+  - PDF p. 5
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196703
+  title: RATP, Bulletin d'information et de documentation, Mars - Avril 1967, cote FRAHRATP_PER001_196703 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/e/5/a/e5ae9efe323d5cb46ed565341b18c42545dd36664366a8c035283795ce0d27f1/FRAHRATP_PER001_196703.pdf
+  page_notice: https://ratp.histolab.fr/index.php/mars-avril-1967
+  format: PDF (36 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: e5ae9efe323d5cb46ed565341b18c42545dd36664366a8c035283795ce0d27f1
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196703/FRAHRATP_PER001_196703.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196705
+  title: RATP, Bulletin d'information et de documentation, Mai - Juin 1967, cote FRAHRATP_PER001_196705 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/4/4/0/4405fd6fdbbcc7438c42f05916310bf52fc91f0e12b2146199dfcf1f49857538/FRAHRATP_PER001_196705.pdf
+  page_notice: https://ratp.histolab.fr/index.php/mai-juin-1967-supplement
+  format: PDF (36 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4405fd6fdbbcc7438c42f05916310bf52fc91f0e12b2146199dfcf1f49857538
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196705/FRAHRATP_PER001_196705.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196707
+  title: RATP, Bulletin d'information et de documentation, Juillet - Août - Septembre 1967, cote FRAHRATP_PER001_196707 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/3/e/8/3e855fb96edcda1cb09cd7a0592f793a4e2d301c360917710f1f7262f73574a9/FRAHRATP_PER001_196707.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juillet-aout-septembre-1967
+  format: PDF (36 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3e855fb96edcda1cb09cd7a0592f793a4e2d301c360917710f1f7262f73574a9
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196707/FRAHRATP_PER001_196707.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196710
+  title: RATP, Bulletin d'information et de documentation, Octobre - Novembre 1967, cote FRAHRATP_PER001_196710 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/d/2/e/d2ef500be72781e05a7e49be918eaa48bfd987f62d87fb744022c538d985dd5c/FRAHRATP_PER001_196710.pdf
+  page_notice: https://ratp.histolab.fr/index.php/octobre-novembre-1967
+  format: PDF (44 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: d2ef500be72781e05a7e49be918eaa48bfd987f62d87fb744022c538d985dd5c
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196710/FRAHRATP_PER001_196710.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196712
+  title: RATP, Bulletin d'information et de documentation, Décembre 1967, cote FRAHRATP_PER001_196712 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/1/a/a/1aa2dc6c4ca53947a225f2646690b3bec344aecbc9b2d71e29678fd7db7d1bc1/FRAHRATP_PER001_196712.pdf
+  page_notice: https://ratp.histolab.fr/index.php/decembre-1967
+  format: PDF (48 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 1aa2dc6c4ca53947a225f2646690b3bec344aecbc9b2d71e29678fd7db7d1bc1
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196712/FRAHRATP_PER001_196712.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 2
+  useful_pages:
+  - PDF p. 14
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196801
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février 1968, cote FRAHRATP_PER001_196801 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/9/6/e/96ee7d9bdbba8a276b535d3d0d5c5a8e0ab485df559e651b6e898c06fb8c5975/FRAHRATP_PER001_196801.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-1968
+  format: PDF (32 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 96ee7d9bdbba8a276b535d3d0d5c5a8e0ab485df559e651b6e898c06fb8c5975
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196801/FRAHRATP_PER001_196801.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196803
+  title: RATP, Bulletin d'information et de documentation, Mars - Avril 1968, cote FRAHRATP_PER001_196803 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/d/9/3/d934c7b8011294738b68c76dc643a881362106c21f24e932896ff4ef99794332/FRAHRATP_PER001_196803.pdf
+  page_notice: https://ratp.histolab.fr/index.php/mars-avril-1968
+  format: PDF (40 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: d934c7b8011294738b68c76dc643a881362106c21f24e932896ff4ef99794332
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196803/FRAHRATP_PER001_196803.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196805
+  title: RATP, Bulletin d'information et de documentation, Mai - Juin - Juillet 1968, cote FRAHRATP_PER001_196805 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/5/2/3/5237300ca8a505d54febcf141b773af9ac53380b24ff2a6e3f76fe9fb8fd3998/FRAHRATP_PER001_196805.pdf
+  page_notice: https://ratp.histolab.fr/index.php/mai-juin-juillet-1968
+  format: PDF (41 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 5237300ca8a505d54febcf141b773af9ac53380b24ff2a6e3f76fe9fb8fd3998
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196805/FRAHRATP_PER001_196805.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196809
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1968, cote FRAHRATP_PER001_196809 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/d/4/6/d46f0b55765a37e65b35f3463a3a46078ff401ce90ab1b1321027189ccc4de7e/FRAHRATP_PER001_196809.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1968
+  format: PDF (56 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: d46f0b55765a37e65b35f3463a3a46078ff401ce90ab1b1321027189ccc4de7e
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196809/FRAHRATP_PER001_196809.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 1
+  useful_pages:
+  - PDF p. 16
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196811
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1968, cote FRAHRATP_PER001_196811 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/0/1/7/017ccce5ab8282f3fa82ca61b268854e48a1b8d41cdef705f97cb2e4a6a40f95/FRAHRATP_PER001_196811.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1968
+  format: PDF (48 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 017ccce5ab8282f3fa82ca61b268854e48a1b8d41cdef705f97cb2e4a6a40f95
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196811/FRAHRATP_PER001_196811.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196901
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février 1969, cote FRAHRATP_PER001_196901 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/2/8/5/28552e1919306ccd85f7981a592d1511cd3b0dea6e375f3609b675e88299858f/FRAHRATP_PER001_196901.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-1969
+  format: PDF (40 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 28552e1919306ccd85f7981a592d1511cd3b0dea6e375f3609b675e88299858f
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196901/FRAHRATP_PER001_196901.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196903
+  title: RATP, Bulletin d'information et de documentation, Mars - Avril - Mai 1969, cote FRAHRATP_PER001_196903 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/c/d/2/cd2bad08af94453107eefc17e350ba5bb49f8ca7e6fb9fea935be2282576546a/FRAHRATP_PER001_196903.pdf
+  page_notice: https://ratp.histolab.fr/index.php/mars-avril-mai-1969
+  format: PDF (44 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: cd2bad08af94453107eefc17e350ba5bb49f8ca7e6fb9fea935be2282576546a
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196903/FRAHRATP_PER001_196903.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196906
+  title: RATP, Bulletin d'information et de documentation, Juin - Juillet 1969, cote FRAHRATP_PER001_196906 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/a/4/9/a49afc437b97cbdc20512df9a250c15b8564529d98b3707064f8263aa23aa37a/FRAHRATP_PER001_196906.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juin-juillet-1969
+  format: PDF (36 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: a49afc437b97cbdc20512df9a250c15b8564529d98b3707064f8263aa23aa37a
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196906/FRAHRATP_PER001_196906.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196909
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1969, cote FRAHRATP_PER001_196909 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/8/4/0/840064f602d7c4f4ea264a6c08da66c37064bab314510b7ff71d1da941ca3154/FRAHRATP_PER001_196909.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1969
+  format: PDF (52 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 840064f602d7c4f4ea264a6c08da66c37064bab314510b7ff71d1da941ca3154
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196909/FRAHRATP_PER001_196909.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_196911
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1969, cote FRAHRATP_PER001_196911 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/6/4/7/647f28caab49a6f26b8ada274040e2d734925583d4d791f2b5d6aca81332dcfa/FRAHRATP_PER001_196911.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1969
+  format: PDF (36 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 647f28caab49a6f26b8ada274040e2d734925583d4d791f2b5d6aca81332dcfa
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_196911/FRAHRATP_PER001_196911.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 3
+  useful_pages:
+  - PDF p. 11
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197001
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février 1970, cote FRAHRATP_PER001_197001 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/4/a/6/4a6fee09a4802742749a2b0c3599b0c0f247e357c64195cb7f92ec001bb5a7f8/FRAHRATP_PER001_197001.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-1970
+  format: PDF (48 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4a6fee09a4802742749a2b0c3599b0c0f247e357c64195cb7f92ec001bb5a7f8
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197001/FRAHRATP_PER001_197001.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197003
+  title: RATP, Bulletin d'information et de documentation, Mars - Avril - Mai 1970, cote FRAHRATP_PER001_197003 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/0/f/b/0fb7ec424a3428f6bea5f8b7950d33b7b39dcf3272c82ac050b64cd3b1612c90/FRAHRATP_PER001_197003.pdf
+  page_notice: https://ratp.histolab.fr/index.php/mars-avril-mai-1970
+  format: PDF (48 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0fb7ec424a3428f6bea5f8b7950d33b7b39dcf3272c82ac050b64cd3b1612c90
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197003/FRAHRATP_PER001_197003.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197004_brochure
+  title: RATP, Bulletin d'information et de documentation, Avril 1970 (brochure), cote FRAHRATP_PER001_197004_brochure (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/8/8/d/88d6cba45a72d40b76f7c6ab0299f7fdf6e80d5ab5d5a35f44ddf7fda16dd09f/FRAHRATP_PER001_197004_brochure.pdf
+  page_notice: https://ratp.histolab.fr/index.php/avril-1970-brochure
+  format: PDF (52 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 88d6cba45a72d40b76f7c6ab0299f7fdf6e80d5ab5d5a35f44ddf7fda16dd09f
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197004_brochure/FRAHRATP_PER001_197004_brochure.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197006
+  title: RATP, Bulletin d'information et de documentation, Juin - Juillet 1970, cote FRAHRATP_PER001_197006 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/3/a/a/3aae6416323c6116fef228b0226472420b16532c53946dc556efa3a2bbc08a37/FRAHRATP_PER001_197006.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juin-juillet-1970
+  format: PDF (44 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3aae6416323c6116fef228b0226472420b16532c53946dc556efa3a2bbc08a37
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197006/FRAHRATP_PER001_197006.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197009
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1970, cote FRAHRATP_PER001_197009 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/9/c/0/9c0f6296133e91979624529882d64bee7973214d0f3c68f245b40fcfd2a9851b/FRAHRATP_PER001_197009.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1970
+  format: PDF (60 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9c0f6296133e91979624529882d64bee7973214d0f3c68f245b40fcfd2a9851b
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197009/FRAHRATP_PER001_197009.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197011
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1970, cote FRAHRATP_PER001_197011 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/b/c/f/bcf7302c43849d5c4a01be8f7f035985be6e47e0f6208cac9d2eb93216f251a7/FRAHRATP_PER001_197011.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1970
+  format: PDF (48 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: bcf7302c43849d5c4a01be8f7f035985be6e47e0f6208cac9d2eb93216f251a7
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197011/FRAHRATP_PER001_197011.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197101
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février - Mars 1971, cote FRAHRATP_PER001_197101 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/f/0/0/f0005ce614e2acfb38a4fe01c34bfb9d81c1847c272603704104042185d8a4a8/FRAHRATP_PER001_197101.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1971
+  format: PDF (52 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: f0005ce614e2acfb38a4fe01c34bfb9d81c1847c272603704104042185d8a4a8
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197101/FRAHRATP_PER001_197101.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 1
+  useful_pages:
+  - PDF p. 11
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197104
+  title: RATP, Bulletin d'information et de documentation, Avril - Mai 1971, cote FRAHRATP_PER001_197104 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/8/a/8/8a820692a55db9f554d39d11663416591f3398d899df2448b4a8696b8b6da5cc/FRAHRATP_PER001_197104.pdf
+  page_notice: https://ratp.histolab.fr/index.php/avril-mai-1971
+  format: PDF (60 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 8a820692a55db9f554d39d11663416591f3398d899df2448b4a8696b8b6da5cc
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197104/FRAHRATP_PER001_197104.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197106
+  title: RATP, Bulletin d'information et de documentation, Juin - Juillet 1971, cote FRAHRATP_PER001_197106 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/0/9/b/09bc15dc8eb514ecaa4c109dbd1d70f7c984d53f230f1717c705c94164d51d8d/FRAHRATP_PER001_197106.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juin-juillet-1971
+  format: PDF (36 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 09bc15dc8eb514ecaa4c109dbd1d70f7c984d53f230f1717c705c94164d51d8d
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197106/FRAHRATP_PER001_197106.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 7
+  useful_pages:
+  - PDF p. 10
+  - PDF p. 11
+  - PDF p. 12
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197109
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1971, cote FRAHRATP_PER001_197109 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/c/1/9/c19face655fd70add8b25f095c1944fe29bffd7cb72ebe749c40f0609cc78113/FRAHRATP_PER001_197109.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1971
+  format: PDF (36 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: c19face655fd70add8b25f095c1944fe29bffd7cb72ebe749c40f0609cc78113
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197109/FRAHRATP_PER001_197109.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197111
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1971, cote FRAHRATP_PER001_197111 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/3/a/6/3a61a16cb51cc7b271eb9b145366c966a19bfe47be9751d2e795c9ebbdd4033d/FRAHRATP_PER001_197111.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1971
+  format: PDF (48 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3a61a16cb51cc7b271eb9b145366c966a19bfe47be9751d2e795c9ebbdd4033d
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197111/FRAHRATP_PER001_197111.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 14
+  useful_pages:
+  - PDF p. 11
+  - PDF p. 12
+  - PDF p. 7
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197111_brochure
+  title: RATP, Bulletin d'information et de documentation, Novembre 1971 (brochure), cote FRAHRATP_PER001_197111_brochure (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/3/a/b/3abd07bc3d63b558a1aabce5c78c402f2b4be668f3024788a8998e47e2b19bf2/FRAHRATP_PER001_197111_brochure.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-1971-brochure
+  format: PDF (50 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3abd07bc3d63b558a1aabce5c78c402f2b4be668f3024788a8998e47e2b19bf2
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197111_brochure/FRAHRATP_PER001_197111_brochure.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 13
+  useful_pages:
+  - PDF p. 12
+  - PDF p. 22
+  - PDF p. 24
+  - PDF p. 26
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197201
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février - Mars 1972, cote FRAHRATP_PER001_197201 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/b/8/a/b8a85c77621efaf1c812703b92bb629c1a2a847223c641199af076d28bcdaa46/FRAHRATP_PER001_197201.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1972
+  format: PDF (44 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: b8a85c77621efaf1c812703b92bb629c1a2a847223c641199af076d28bcdaa46
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197201/FRAHRATP_PER001_197201.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197206
+  title: RATP, Bulletin d'information et de documentation, Juin - Juillet 1972, cote FRAHRATP_PER001_197206 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/3/e/f/3ef76f632a0ff361c263c600cb60d848d17a3b7610c47cce08652f630e3ab664/FRAHRATP_PER001_197206.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juin-juillet-1972
+  format: PDF (44 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3ef76f632a0ff361c263c600cb60d848d17a3b7610c47cce08652f630e3ab664
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197206/FRAHRATP_PER001_197206.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197209
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1972, cote FRAHRATP_PER001_197209 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/3/f/a/3facb43cef7116143f0a7c3b56e4cecc2cc102f2b525ff8742e6057cd04d4eeb/FRAHRATP_PER001_197209.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1972
+  format: PDF (56 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3facb43cef7116143f0a7c3b56e4cecc2cc102f2b525ff8742e6057cd04d4eeb
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197209/FRAHRATP_PER001_197209.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 4
+  useful_pages:
+  - PDF p. 11
+  - PDF p. 30
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197211
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1972, cote FRAHRATP_PER001_197211 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/2/3/c/23c7abb2ce317259f732b00426d628ae06b22fc4d29944cd8916755a07473619/FRAHRATP_PER001_197211.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1972
+  format: PDF (48 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 23c7abb2ce317259f732b00426d628ae06b22fc4d29944cd8916755a07473619
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197211/FRAHRATP_PER001_197211.pdf
+  layer: interiors
+  reading: passé au crible (extraction de phrases par mots-clés, pas de lecture)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197305
+  title: RATP, Bulletin d'information et de documentation, Mai - Juin - Juillet 1973, cote FRAHRATP_PER001_197305 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/2/c/0/2c09419bdb4dd31dac941c9dfb3ff5733369af8fb22e1bc5bb12e8ee60b93831/FRAHRATP_PER001_197305.pdf
+  page_notice: https://ratp.histolab.fr/index.php/mai-juin-juillet-1973
+  format: PDF (40 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 2c09419bdb4dd31dac941c9dfb3ff5733369af8fb22e1bc5bb12e8ee60b93831
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197305/FRAHRATP_PER001_197305.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 5
+  useful_pages:
+  - PDF p. 11
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197306_brochure
+  title: RATP, Bulletin d'information et de documentation, Juin 1973 (brochure), cote FRAHRATP_PER001_197306_brochure (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/4/f/0/4f0320eb176653004ef0054c1e8fef50e109a577f5de546355ca935812314e82/FRAHRATP_PER001_197306_brochure.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juin-1973-brochure
+  format: PDF (52 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4f0320eb176653004ef0054c1e8fef50e109a577f5de546355ca935812314e82
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197306_brochure/FRAHRATP_PER001_197306_brochure.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197309
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1973, cote FRAHRATP_PER001_197309 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/a/d/4/ad40a2dfb89a8377be2a96e2fb158886b5ff62669c84eadb7052c93f8eb86d72/FRAHRATP_PER001_197309.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1973
+  format: PDF (72 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: ad40a2dfb89a8377be2a96e2fb158886b5ff62669c84eadb7052c93f8eb86d72
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197309/FRAHRATP_PER001_197309.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 1
+  useful_pages:
+  - PDF p. 7
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197311
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1973, cote FRAHRATP_PER001_197311 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/c/e/a/ceaad952fdbfa7e2ea1c75d13fd72859efe0db45597ef6e60fe7ba6dceeb2fd9/FRAHRATP_PER001_197311.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1973
+  format: PDF (60 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: ceaad952fdbfa7e2ea1c75d13fd72859efe0db45597ef6e60fe7ba6dceeb2fd9
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197311/FRAHRATP_PER001_197311.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197401
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février - Mars 1974, cote FRAHRATP_PER001_197401 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/2/1/e/21e9218d9a0e41dcecee69f1be700765291eedcb1cd1f4de96cb1b27f4c41408/FRAHRATP_PER001_197401.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1974
+  format: PDF (48 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 21e9218d9a0e41dcecee69f1be700765291eedcb1cd1f4de96cb1b27f4c41408
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197401/FRAHRATP_PER001_197401.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 3
+  useful_pages:
+  - PDF p. 27
+  - PDF p. 33
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197404
+  title: RATP, Bulletin d'information et de documentation, Avril - Mai 1974, cote FRAHRATP_PER001_197404 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/6/3/5/6358aef99caa39d19f63b4f3d2d7d77589a0c02964b8087b900d61b15cb9a810/FRAHRATP_PER001_197404.pdf
+  page_notice: https://ratp.histolab.fr/index.php/avril-mai-1974
+  format: PDF (40 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6358aef99caa39d19f63b4f3d2d7d77589a0c02964b8087b900d61b15cb9a810
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197404/FRAHRATP_PER001_197404.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197406
+  title: RATP, Bulletin d'information et de documentation, Juin - Juillet - Août 1974, cote FRAHRATP_PER001_197406 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/a/8/c/a8cde71c90aaafb28c2844b2885b68bd0a7203fb0771c01b6506b9a55ace43ec/FRAHRATP_PER001_197406.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juin-juillet-aout-1974
+  format: PDF (68 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: a8cde71c90aaafb28c2844b2885b68bd0a7203fb0771c01b6506b9a55ace43ec
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197406/FRAHRATP_PER001_197406.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 3
+  useful_pages:
+  - PDF p. 13
+  - PDF p. 19
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197409
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1974, cote FRAHRATP_PER001_197409 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/b/2/d/b2d0133eb26ca708d4504a1506e12555f0b004b0ec8444db0ca185db9c4e4e0c/FRAHRATP_PER001_197409.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1974
+  format: PDF (60 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: b2d0133eb26ca708d4504a1506e12555f0b004b0ec8444db0ca185db9c4e4e0c
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197409/FRAHRATP_PER001_197409.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197411
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1974, cote FRAHRATP_PER001_197411 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/1/f/f/1ffec63c8ba33f3b6c0bf9ddc3befda072a33fb9391b67b62c8148a1e1bd9730/FRAHRATP_PER001_197411.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1974
+  format: PDF (68 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 1ffec63c8ba33f3b6c0bf9ddc3befda072a33fb9391b67b62c8148a1e1bd9730
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197411/FRAHRATP_PER001_197411.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197501
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février - Mars 1975, cote FRAHRATP_PER001_197501 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/b/5/6/b567f9732c094d2fbc296faffccaf771b530c07a3d157241e8a1eb73e672b0f0/FRAHRATP_PER001_197501.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1975
+  format: PDF (68 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: b567f9732c094d2fbc296faffccaf771b530c07a3d157241e8a1eb73e672b0f0
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197501/FRAHRATP_PER001_197501.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 8
+  useful_pages:
+  - PDF p. 15
+  - PDF p. 16
+  - PDF p. 18
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197504
+  title: RATP, Bulletin d'information et de documentation, Avril - Mai - Juin 1975, cote FRAHRATP_PER001_197504 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/a/3/a/a3aec9cebb771c80924b38bfa4c7c601f359bab3b8bfd1f444fbf30de6f03070/FRAHRATP_PER001_197504.pdf
+  page_notice: https://ratp.histolab.fr/index.php/avril-mai-juin-1975
+  format: PDF (88 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: a3aec9cebb771c80924b38bfa4c7c601f359bab3b8bfd1f444fbf30de6f03070
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197504/FRAHRATP_PER001_197504.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197507
+  title: RATP, Bulletin d'information et de documentation, Juillet - Août 1975, cote FRAHRATP_PER001_197507 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/1/1/9/119c52ccecc51325f39d1d13c9e7a3ef5207df563f979be29c2cdbd36fc45412/FRAHRATP_PER001_197507.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juillet-aout-1975
+  format: PDF (68 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 119c52ccecc51325f39d1d13c9e7a3ef5207df563f979be29c2cdbd36fc45412
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197507/FRAHRATP_PER001_197507.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 2
+  useful_pages:
+  - PDF p. 12
+  - PDF p. 15
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197509
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1975, cote FRAHRATP_PER001_197509 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/f/2/c/f2c82eea42a06020c3b415d6c35ff920ae78fac34a1f15f25c3a57c9c5b1c2f2/FRAHRATP_PER001_197509.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1975
+  format: PDF (52 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: f2c82eea42a06020c3b415d6c35ff920ae78fac34a1f15f25c3a57c9c5b1c2f2
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197509/FRAHRATP_PER001_197509.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197601
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février - Mars 1976, cote FRAHRATP_PER001_197601 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/a/c/1/ac11a8286764ffac5bcf7f0e0b553a7c92fc58b82671bb921fa103440b96b385/FRAHRATP_PER001_197601.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1976
+  format: PDF (60 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: ac11a8286764ffac5bcf7f0e0b553a7c92fc58b82671bb921fa103440b96b385
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197601/FRAHRATP_PER001_197601.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 1
+  useful_pages:
+  - PDF p. 18
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197604
+  title: RATP, Bulletin d'information et de documentation, Avril - Mai 1976, cote FRAHRATP_PER001_197604 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/8/9/c/89cb8edc4f8036646372102fb79ecdd60c27eb7387922b88a07d5b8d53c5addf/FRAHRATP_PER001_197604.pdf
+  page_notice: https://ratp.histolab.fr/index.php/avril-mai-1976
+  format: PDF (48 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 89cb8edc4f8036646372102fb79ecdd60c27eb7387922b88a07d5b8d53c5addf
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197604/FRAHRATP_PER001_197604.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197606
+  title: RATP, Bulletin d'information et de documentation, Juin - Juillet - Août 1976, cote FRAHRATP_PER001_197606 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/d/c/0/dc096fd584e28f1b17f8bdde82b5fe5a120ce3190b0a679df7b26e4cf5021943/FRAHRATP_PER001_197606.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juin-juillet-aout-1976
+  format: PDF (62 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: dc096fd584e28f1b17f8bdde82b5fe5a120ce3190b0a679df7b26e4cf5021943
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197606/FRAHRATP_PER001_197606.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197609
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1976, cote FRAHRATP_PER001_197609 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/9/c/3/9c384117acaf6e4fb9cf099a67ec6b7e26ef06fbb0931d480874fd9bc80f742b/FRAHRATP_PER001_197609.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1976
+  format: PDF (68 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9c384117acaf6e4fb9cf099a67ec6b7e26ef06fbb0931d480874fd9bc80f742b
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197609/FRAHRATP_PER001_197609.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 3
+  useful_pages:
+  - PDF p. 21-22
+  - PDF p. 25
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197611
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1976, cote FRAHRATP_PER001_197611 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/5/9/3/59353b451d98686ff827f33a3cdc4268528db97af48893f1c741cf42e5e349f9/FRAHRATP_PER001_197611.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1976
+  format: PDF (72 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 59353b451d98686ff827f33a3cdc4268528db97af48893f1c741cf42e5e349f9
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197611/FRAHRATP_PER001_197611.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197611_sp__cial
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1976 (spécial), cote FRAHRATP_PER001_197611-sp__cial (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/c/4/d/c4d4da2b2786885b62422b0a9482a91d24e9a30b3883d75d9851bccaff87b251/FRAHRATP_PER001_197611-sp__cial.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1976-special
+  format: PDF (20 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: c4d4da2b2786885b62422b0a9482a91d24e9a30b3883d75d9851bccaff87b251
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197611_sp__cial/FRAHRATP_PER001_197611-sp__cial.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197701
+  title: RATP, Bulletin d'information et de documentation, Janvier - Février - Mars 1977, cote FRAHRATP_PER001_197701 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/9/8/1/9813e4cae82b54262d857d50bba53d501769f3b0315367c0b4681d7aa4e2fe88/FRAHRATP_PER001_197701.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1977
+  format: PDF (60 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9813e4cae82b54262d857d50bba53d501769f3b0315367c0b4681d7aa4e2fe88
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197701/FRAHRATP_PER001_197701.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197704
+  title: RATP, Bulletin d'information et de documentation, Avril - Mai - Juin 1977, cote FRAHRATP_PER001_197704 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/4/d/3/4d34ca179dd605b4a1ac513ad3105cda290bbcb37f78a00a3fad9646e9ee4bb8/FRAHRATP_PER001_197704.pdf
+  page_notice: https://ratp.histolab.fr/index.php/avril-mai-juin-1977
+  format: PDF (52 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4d34ca179dd605b4a1ac513ad3105cda290bbcb37f78a00a3fad9646e9ee4bb8
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197704/FRAHRATP_PER001_197704.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197707
+  title: RATP, Bulletin d'information et de documentation, Juillet - Août 1977, cote FRAHRATP_PER001_197707 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/7/a/e/7aeab6000172aad89eb7b5c47039d7b3b4c8a5b48851951787301e8ed3587a5c/FRAHRATP_PER001_197707.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juillet-aout-1977
+  format: PDF (68 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7aeab6000172aad89eb7b5c47039d7b3b4c8a5b48851951787301e8ed3587a5c
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197707/FRAHRATP_PER001_197707.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 3
+  useful_pages:
+  - PDF p. 30
+  - PDF p. 31
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197709
+  title: RATP, Bulletin d'information et de documentation, Septembre - Octobre 1977, cote FRAHRATP_PER001_197709 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/4/e/7/4e7f48db9d10b2a8fee0aec0c035c5ce81bb40c7a80425113781a9c7318f9b9c/FRAHRATP_PER001_197709.pdf
+  page_notice: https://ratp.histolab.fr/index.php/septembre-octobre-1977
+  format: PDF (124 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4e7f48db9d10b2a8fee0aec0c035c5ce81bb40c7a80425113781a9c7318f9b9c
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197709/FRAHRATP_PER001_197709.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 24
+  useful_pages:
+  - PDF p. 14
+  - PDF p. 15
+  - PDF p. 16
+  - PDF p. 17
+  - PDF p. 17-18
+  - PDF p. 18
+  - PDF p. 19-22
+  - PDF p. 22-23
+  - PDF p. 36
+  - PDF p. 37
+  - PDF p. 38
+  - PDF p. 48
+  - PDF p. 49
+  - PDF p. 50
+  - PDF p. 86
+  - PDF p. 87
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_197711
+  title: RATP, Bulletin d'information et de documentation, Novembre - Décembre 1977, cote FRAHRATP_PER001_197711 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/4/3/4/434715e48a856a9bd164516e643503a8480809f5d63b8d9ee0831f746169b8ef/FRAHRATP_PER001_197711.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-decembre-1977
+  format: PDF (84 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 434715e48a856a9bd164516e643503a8480809f5d63b8d9ee0831f746169b8ef
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197711/FRAHRATP_PER001_197711.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 2
+  useful_pages:
+  - PDF p. 15
+  - PDF p. 16
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_198007
+  title: RATP, Bulletin d'information et de documentation, Juillet - Août - Septembre 1980, cote FRAHRATP_PER001_198007 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/3/3/e/33e26dea564f1c39c1bed6b8e88925d36bafd2ef8060659f1dead53e9434fc40/FRAHRATP_PER001_198007.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juillet-aout-septembre-1980
+  format: PDF (76 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 33e26dea564f1c39c1bed6b8e88925d36bafd2ef8060659f1dead53e9434fc40
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_198007/FRAHRATP_PER001_198007.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_198010
+  title: RATP, Bulletin d'information et de documentation, Octobre - Novembre - Décembre 1980, cote FRAHRATP_PER001_198010 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/d/5/7/d570a1a073fb5829183ef0e6d9ef4b7cc7a009f1244c61d53c5637aea50ede97/FRAHRATP_PER001_198010.pdf
+  page_notice: https://ratp.histolab.fr/index.php/octobre-novembre-decembre-1980
+  format: PDF (64 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: d570a1a073fb5829183ef0e6d9ef4b7cc7a009f1244c61d53c5637aea50ede97
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_198010/FRAHRATP_PER001_198010.pdf
+  layer: interiors
+  reading: téléchargé, non lu
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_198101_table
+  title: RATP, Bulletin d'information et de documentation, Table analytique, cote FRAHRATP_PER001_198101-table (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/5/c/e/5cec7ba22cde90f406975c4104c0a0d65140d65397f52670be0d0ff4e2069938/FRAHRATP_PER001_198101-table.pdf
+  page_notice: https://ratp.histolab.fr/index.php/table-analytique
+  format: PDF (26 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 5cec7ba22cde90f406975c4104c0a0d65140d65397f52670be0d0ff4e2069938
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_198101_table/FRAHRATP_PER001_198101-table.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 0
+  useful_pages: []
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)
+- id: histolab_ratp_per001_198210
+  title: RATP, Bulletin d'information et de documentation, Octobre - Novembre - Décembre 1982, cote FRAHRATP_PER001_198210 (Histolab)
+  url: https://ratp.histolab.fr/uploads/r/null/5/d/1/5d106e0de98c6a3d67fbd59737c7f537500d6ca30fce8c359ea03e3649d6bd2f/FRAHRATP_PER001_198210.pdf
+  page_notice: https://ratp.histolab.fr/index.php/octobre-novembre-decembre-1982
+  format: PDF (80 pages, texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 5d106e0de98c6a3d67fbd59737c7f537500d6ca30fce8c359ea03e3649d6bd2f
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_198210/FRAHRATP_PER001_198210.pdf
+  layer: interiors
+  reading: lu (articles ciblés)
+  num_facts: 2
+  useful_pages:
+  - PDF p. 24
+  - PDF p. 26
+  expected_contribution: texte descriptif coté ; plans schématiques (non lus sur l'image)

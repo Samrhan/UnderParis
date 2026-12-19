@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-13T02:31:56",
+ "batch": "m9_2",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 9), en Île-de-France : Michel-Ange - Molitor (M9, M10) ; Miromesnil (M9, M13) ; Pont de Sèvres (M9) ; Porte de Montreuil (M9) ; Porte de Saint-Cloud (M9) ; Ranelagh (M9) ; Robespierre (M9) ; Rue de la Pompe (M9) ; Rue des Boulets (M9) ; Saint-Ambroise (M9) ; Saint-Augustin (M9) ; Saint-Philippe du Roule (M9) ; Voltaire (M9). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": null,
+ "raw_response": "",
+ "error": "error: Your AI credits balance is too low to continue.\nAGY_ERROR: {\"short_error\":\"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).\",\"status\":\"RESOURCE_EXHAUSTED\",\"error_code\":429,\"code_kind\":\"http\",\"retryable\":false,\"error_id\":\"e049fb08-f579-404b-99b5-b78a3baf0c6e-1-2008\"}",
+ "duration_s": 2
+}

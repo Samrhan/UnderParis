@@ -1,0 +1,57 @@
+# Propositions pour le Modeleur : pôle sevres_babylone (Sèvres - Babylone : M10, M12). Documentaliste, 2026-12-14,
+# lot deux_lignes_a_equipements.
+# Faits : data/interim/documentalist/deux_lignes_a_equipements_faits.jsonl (dla_eq_019 à dla_eq_023) et faits plus
+# anciens (v4_f_034, campagne_m10_m11_094, or_009). Aucune valeur mesurée sur un dessin.
+#
+# Ce qu'OpenStreetMap décrit : pôle sans intérieur exporté (reports/hub_interiors.md, liste des 203 pôles). Diagnostic
+# des escaliers : 5 escaliers, 1 escalier mécanique, quais M10 et M12 tous au level -3 (pas d'ordre vertical dans OSM).
+#
+# ORDRE VERTICAL : M12 DESSUS, M10 DESSOUS. Deux phrases, sans référence : Wikipédia fr « Ligne 12 » (v4_f_034, « au-dessus
+# de la ligne 10 », après un profil en « cuvette ») et Wikipédia de (dla_eq_019, « Ihre Strecke unterfährt die der Linie 12
+# nahezu rechtwinklig »). Elles concordent ; aucune source de première main trouvée (bulletins RATP en cache muets ; Génie
+# civil 1910-1931 absent d'archive.org ; Gallica, ratp.fr et Structurae fermés). Les quais OSM au même level -3 ne
+# contredisent pas (levels relatifs, non cotés).
+# HAUTEUR ENTRE LES LIGNES : non écrite. Indice seulement : des ascenseurs hydrauliques (1927), remplacés en 1948 par un
+# escalier mécanique (dla_eq_020, dla_eq_021) ; ligne desservie et hauteur non écrites.
+
+propositions:
+
+- id: dla_sev_ordre_m10_sous_m12
+  link_kind: constraint
+  station: sevres_babylone
+  display_name: ordre vertical au croisement M10 / M12 (M10 dessous)
+  written:
+    - "M12 au-dessus de la M10 (v4_f_034) ; la M10 passe sous la M12 presque à angle droit (dla_eq_019)"
+  assumed: "écart vertical ; position du croisement (la M10 passe sous le boulevard Raspail à l'est de sa station, rue de Sèvres)"
+  osm: "OSM met les deux quais au level -3 : l'ordre doit venir des textes."
+  action: contrainte d'ordre (deux sources secondaires concordantes, confiance moyenne)
+
+- id: dla_sev_ascenseurs_1927
+  link_kind: link
+  station: sevres_babylone
+  display_name: ascenseurs hydrauliques (1927-1948), remplacés par un escalier mécanique (1948)
+  written:
+    - "ascenseurs hydrauliques montés en 1927 (dla_eq_020), remplacés en 1948 par un escalier mécanique (dla_eq_021)"
+  assumed: "ligne desservie (probablement la M10, plus profonde et ouverte en 1923 : supposé), extrémités, dénivelée"
+  osm: "Un escalier mécanique OSM : peut-être l'appareil de 1948 ou un successeur (non écrit)."
+  action: annoter (historique ; aucune valeur)
+
+- id: dla_sev_acces3_quai_m12
+  link_kind: link
+  station: sevres_babylone
+  display_name: escalier mécanique montant du quai M12 dir. Mairie d'Issy vers l'accès 3 (boulevard Raspail, square Boucicaut)
+  written:
+    - "sortie directe du quai M12 dir. Mairie d'Issy par escalier fixe et escalier mécanique montant (dla_eq_022)"
+  assumed: "dénivelée, nombre de volées, palier intermédiaire"
+  osm: "Pas d'intérieur exporté : liaison à ajouter du quai M12 (côté square Boucicaut) à l'accès 3, longueur et dénivelée supposées."
+  action: ajouter (liaison documentée, géométrie supposée)
+
+- id: dla_sev_acces2
+  link_kind: link
+  station: sevres_babylone
+  display_name: accès 2 (rue Velpeau - Le Bon Marché) avec escalier mécanique montant
+  written:
+    - "court escalier fixe divergeant en deux escaliers, escalier mécanique montant au centre (dla_eq_023)"
+  assumed: "espace desservi en bas (salle ou couloir), dénivelée"
+  osm: "Accès probablement présent comme entrée ; liaison intérieure à supposer."
+  action: annoter

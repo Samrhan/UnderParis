@@ -63,7 +63,7 @@ export function stateInitial(mode: Mode, station: string, hub: string | null = n
     station,
     hub,
     // overview: the 23 000 assumed sewers (under the street axes) drown the network; off by default
-    layers: {metro: true, rer: true, pedestrian: true, quarries: true, sewers: mode !== 'overview'},
+    layers: {metro: true, rer: true, pedestrian: true, quarries: true, sewers: mode !== 'overview', catacombs: true},
     hiddenLines: new Set(),
     exag: mode === 'overview' ? 4 : 2,
     terrain: true,

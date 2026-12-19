@@ -1,0 +1,32 @@
+# Liens directs téléchargés avec curl par l'agent principal, à la demande de l'utilisateur (D-025). 2026-12-13.
+# Trois autres fichiers obtenus le même jour étaient des copies exactes de sources déjà au registre (igedd_ae_m14_clichy_2014, igedd_ae_m14_mso_2014, hds_m14_mso_depliant_2015) : non réinscrits.
+sources:
+- id: direct_upload_wikimedia_org_metro_de_paris_traversee_sous_fluviale_ligne_8_profil_en_plan
+  title: 'Wikimedia Commons : « Métro de Paris - Traversée sous-fluviale ligne 8 - Profil en plan » (image)'
+  url: https://upload.wikimedia.org/wikipedia/commons/9/91/Metro_de_Paris_-_Traversee_sous-fluviale_ligne_8_-_Profil_en_plan.jpg
+  format: image
+  license: domaine public selon la page Commons déjà au registre (commons_m8_traversee_sous_fluviale) ; non revérifié
+  republishable: non
+  date: '2026-12-13'
+  sha256: c2cb5242d7c1b9cc9c0bb5b395e64172cb9ffa40946aaca01c12409a615624b5
+  access: ok
+  access_state: ok
+  file: data/raw/direct_upload_wikimedia_org_metro_de_paris_traversee_sous_fluviale_ligne_8_profil_en_plan/Metro_de_Paris_-_Traversee_sous-fluviale_ligne_8_-_Profil_en_plan.jpg
+  perimeter: Ligne 8, traversée de la Seine entre Concorde et Invalides
+  expected_contribution: profils en long
+  note: 'obtenu par curl sur un lien direct, à la demande de l''utilisateur (D-025) Fichier image de la source commons_m8_traversee_sous_fluviale. Vue en
+    plan : aucune cote verticale.'
+- id: direct_archive_clichy_batignolles_parisetmetropole_amenagement_fr_fiches_transport
+  title: Clichy-Batignolles, fiches transport (5 pages)
+  url: https://archive-clichy-batignolles.parisetmetropole-amenagement.fr/sites/default/files/fiches_transport.pdf
+  format: PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7c020426fd4ff77a8eb84b1bd37c1377f13c4d424d78d549896a94f0efae596b
+  access: ok
+  access_state: ok
+  file: data/raw/direct_archive_clichy_batignolles_parisetmetropole_amenagement_fr_fiches_transport/fiches_transport.pdf
+  perimeter: Pont Cardinet, Porte de Clichy (ligne 14)
+  expected_contribution: texte descriptif
+  note: 'obtenu par curl sur un lien direct, à la demande de l''utilisateur (D-025). Recherche par mots : aucune profondeur ; non lu autrement.'

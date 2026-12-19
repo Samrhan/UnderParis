@@ -51,15 +51,17 @@ def assemble():
     src = yaml.safe_load((ROOT / "SOURCES.yaml").read_text()).get("sources") or []
     pd.DataFrame([{k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else (None if v is None else str(v)))
                    for k, v in s.items()} for s in src]).to_parquet(CANON / "sources.parquet")
-    # Facts: document readers, Documentalist, Depth Hunters (side facts and anchors).
+    # Facts: document readers, Documentalist, Depth Hunters (side facts and anchors), catacombs.
     # The Verifier's verdict is carried by each fact; a fact in disagreement does not enter the model.
     verdicts = {}
     for fv in sorted((ROOT / "reports/verification").glob("*.json")):
         for r in json.loads(fv.read_text()):
-            verdicts[r["id"]] = r.get("verdict")
+            if isinstance(r, dict) and r.get("id"):        # a summary row (sample, rate) is not a verdict
+                verdicts[r["id"]] = r.get("verdict")
     files = (sorted((ROOT / "data/interim/facts").glob("*.jsonl"))
                 + sorted((ROOT / "data/interim/documentalist").glob("*_faits.jsonl"))
-                + sorted((ROOT / "data/interim/depth-hunter").glob("*.jsonl")))
+                + sorted((ROOT / "data/interim/depth-hunter").glob("*.jsonl"))
+                + sorted((ROOT / "data/interim/catacombs").glob("facts.jsonl")))      # public route (Cartographer)
     facts, seen, rejected = [], set(), 0
     for fjson in files:
         for line in fjson.read_text().splitlines():

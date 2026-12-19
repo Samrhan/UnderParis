@@ -1,0 +1,632 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots rer_b_1 et rer_b_2. Consultation : 2026-12-13.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable / bloque.
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+sources:
+- id: pref_ep_cite_u_2024_rapport
+  title: 'Préfecture d''Île-de-France : rapport de la commission d''enquête publique unique, désaturation de la gare Cité Universitaire du RER
+    B et mise en compatibilité du PLU (dossier E23000005/75, enquête du 20/11/2023, 77 p.)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/irecontenu/telechargement/113790/850954/file/Rapport_EP_gare_RER-B.pdf
+  format: PDF (77 p., texte)
+  license: non précisée (document administratif, CRPA L321-1 pour les informations)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 274292e97737e2295584aaad9d935b24fa6da5f2f881460de1f91718b3dd2e34
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pref_ep_cite_u_2024_rapport/rapport.pdf
+  layer: pedestrian
+  note: Description du projet (couloir sortant, escalier mécanique quai 2, lignes de contrôle 3 à 5 et 4 à 7, issues de secours), variante 2017,
+    ascenseurs, options abandonnées vers l'avenue Reille. Aucune cote de profondeur.
+  expected_contribution: texte descriptif (intérieur, projet)
+  useful_pages:
+  - page_pdf: 7
+    nature: programme du projet
+  - page_pdf: 19
+    nature: lignes de contrôle, quais 1 et 2, issues de secours
+  - page_pdf: 32
+    nature: variante 2017 (couloir côté est)
+  - page_pdf: 44
+    nature: ascenseurs renouvelés 2015
+  - page_pdf: 64
+    nature: passerelle de 200 m (1999), refusée
+  - page_pdf: 66
+    nature: passage souterrain abandonné
+- id: igedd_ae_cite_u_2023
+  title: 'Autorité environnementale (IGEDD) : décision n° F-011-23-C-0057 du 18 avril 2023 après examen au cas par cas, désaturation de la gare
+    Cité universitaire - RER B (4 p.)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/decision_desaturation_cite_universitaire_cle78dae9.pdf
+  format: PDF (4 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: ada5fbaab8b76bbea3c60be23f161b076b118376b98121caf92e86c7edd3bb5c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_cite_u_2023/decision.pdf
+  layer: pedestrian
+  note: 'Seule profondeur trouvée pour Cité Universitaire : travaux « à 7 mètres de profondeur environ » (objet : travaux souterrains, pas le
+    rail). Copie identique (même SHA-256) téléchargée d''abord sous le dossier mal nommé data/raw/docs/igedd_cite_u_decision_2017/ : doublon à
+    ignorer.'
+  expected_contribution: texte (profondeur approximative)
+  useful_pages:
+  - page_pdf: 2
+    nature: nature et localisation du projet, profondeur des travaux
+- id: mrae_cite_u_demande_ratp
+  title: 'RATP : demande d''examen au cas par cas (mise en compatibilité du PLU), désaturation de la gare RER B Cité Universitaire, 2023 (9 p.)'
+  url: https://www.mrae.developpement-durable.gouv.fr/IMG/pdf/demande_de_la_ratp.pdf
+  format: PDF (9 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 959b2a57ca84adb1901f931b2aeae900d44400773712d6004c6d24d3bedc24b2
+  access: ok
+  access_state: ok
+  file: data/raw/docs/mrae_cite_u_demande_ratp/demande_de_la_ratp.pdf
+  layer: pedestrian
+  note: 'Liste des ouvrages : nouveau couloir souterrain quai 2, escalier mécanique quai 2 - boulevard Jourdan, issues de secours ; émergence
+    de 60 m². Contient les noms et adresses de deux agents RATP : non repris.'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 1
+    nature: ouvrages créés
+  - page_pdf: 2
+    nature: emprise de l'émergence
+- id: mrae_cite_u_avis_2023
+  title: 'MRAe Île-de-France : décision du 01/06/2023, mise en compatibilité du PLU (Cité universitaire)'
+  url: https://www.mrae.developpement-durable.gouv.fr/IMG/pdf/2023-06-01_paris_mecdp_cite_universitaire_avis_delibere.pdf
+  format: PDF (4 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: d895bfc818755433608bf6c47b511de1ec753ce1f84db60cad45c096a7c4c28c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/mrae_cite_u_avis_2023/avis.pdf
+  layer: pedestrian
+  note: Redit le programme (couloir, escalier mécanique, issues de secours). Aucun fait nouveau.
+  expected_contribution: texte (redondant)
+  useful_pages: []
+- id: mrae_cite_u_decision_2023_07
+  title: 'MRAe Île-de-France : décision du 12/07/2023, mise en compatibilité du PLU par déclaration de projet (RER B, RATP)'
+  url: https://www.mrae.developpement-durable.gouv.fr/IMG/pdf/2023-07-12_dk_paris_rer_b_ratp_mencdp_plu_decision_deliberee.pdf
+  format: PDF (4 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: b31340af651a2fdb255596733f11fb69338d4853a6e12a09051da6a3d89b916e
+  access: ok
+  access_state: ok
+  file: data/raw/docs/mrae_cite_u_decision_2023_07/decision.pdf
+  layer: pedestrian
+  note: Redit le programme. Aucun fait nouveau.
+  expected_contribution: texte (redondant)
+  useful_pages: []
+- id: paris_cite_u_nouvel_acces_2026
+  title: 'RATP : lettre d''info travaux n° 1 (3/11/2025), réaménagement des accès aux quais de Cité Universitaire (publiée sur paris.fr)'
+  url: https://cdn.paris.fr/paris/2026/02/12/630_rerb_nouvel-acces-cite-u_courrier-riverains-36Wg.pdf
+  format: PDF (2 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: cd1d353b16300c0c5ec374125e99493d073f97cbd3695fa39e4b3002f292ff94
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_cite_u_nouvel_acces_2026/courrier.pdf
+  layer: pedestrian
+  note: Calendrier (19/11/2025 - T4 2028), escalier mécanique depuis le quai direction Roissy - Mitry, deux issues de secours. Plan de cheminement
+    dans le parc (p. 2), non repris.
+  expected_contribution: texte
+  useful_pages:
+  - page_pdf: 1
+    nature: programme et calendrier
+- id: paris_cite_u_affichette_2026
+  title: 'RATP : affichette « Renouveau des gares, Cité Universitaire, désaturation et mécanisation » (2025)'
+  url: https://cdn.paris.fr/paris/2026/02/12/cite-u_affichette-arbres-abattus-t2U7.pdf
+  format: PDF (1 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 8748870fa7c8b2b13b31e5f0470e8c0eefbfe5d12a6b1505e2fa78f7b5471b8a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_cite_u_affichette_2026/affichette.pdf
+  layer: pedestrian
+  note: 53 600 voyageurs par jour ; couloir souterrain débouchant sur le boulevard Jourdan par escalier mécanique ; fin des travaux mars 2028.
+    Pas de fait chiffré sur l'ouvrage.
+  expected_contribution: texte
+  useful_pages: []
+- id: paris_pdf_55b45fbc_2022
+  title: 'RATP : « Gare de Port-Royal : un nouvel accès dans votre quartier ! », lettre aux riverains, mars 2022 (publiée sur paris.fr)'
+  url: https://cdn.paris.fr/paris/2022/02/16/55b45fbc05a3d31de98ed67823c349ac.pdf
+  format: PDF (2 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: fa853a47844a00c483f8adeefa8466d555dc034401caee359e4fa1e262f5cae9
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_pdf_55b45fbc_2022/doc.pdf
+  layer: pedestrian
+  note: 'Nouvelle sortie réglementaire à l''angle Henri-Barbusse / Observatoire (évacuation, MI20), nombreux ouvrages souterrains. Contient un
+    nom et un téléphone d''agent : non repris.'
+  expected_contribution: texte
+  useful_pages:
+  - page_pdf: 1
+    nature: nouvelle sortie
+- id: paris_pdf_662da6cb_2022
+  title: 'RATP : « Gare de Port Royal : découverte de vestiges gallo-romains », lettre aux riverains, juin 2022'
+  url: https://cdn.paris.fr/paris/2022/07/01/662da6cbc145b9c52ec83126745fda76.pdf
+  format: PDF (2 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: ad81d9feb12deec6737ccf50181c76dea0b7ba66c9b4dc5e236fbdc5edd28343
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_pdf_662da6cb_2022/doc.pdf
+  layer: pedestrian
+  note: Adaptation des quais (réouverture 29/08/2022), espaces refuge PMR sur quais avec deux ouvertures avenue de l'Observatoire, trémie de la
+    nouvelle sortie.
+  expected_contribution: texte
+  useful_pages:
+  - page_pdf: 2
+    nature: espaces refuge, ouvertures sur voirie
+- id: paris_pdf_39cbf592_2022
+  title: 'RATP : « Gare de Port-Royal : travaux en vue de l''arrivée du MI20 », lettre aux riverains, janvier 2022'
+  url: https://cdn.paris.fr/paris/2022/01/20/39cbf592ff9d5fa1ba236e8cb1f4644e.pdf
+  format: PDF (2 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6ea02399265391a3ae4e3670f6d6a49596a1ea2e09370383cd7d3592d7b235fc
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_pdf_39cbf592_2022/doc.pdf
+  layer: pedestrian
+  note: Base vie rue de l'Observatoire. Sans apport sur l'ouvrage.
+  expected_contribution: aucun
+  useful_pages: []
+- id: paris_pdf_0ae00f55_2022
+  title: 'RATP : dépliant « Fermeture de la gare de Port-Royal du 28 février au 28 août 2022 »'
+  url: https://cdn.paris.fr/paris/2022/02/16/0ae00f55bdeb754d004b4c52d6fdbe13.pdf
+  format: PDF (2 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: ae5168f3748c46a6056205ffc739500e8fc46c5081f521acd5c77aea26900284
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_pdf_0ae00f55_2022/doc.pdf
+  layer: pedestrian
+  note: Programme MI20 (quais, voies, nouvelles sorties). Sans fait propre à l'ouvrage.
+  expected_contribution: aucun
+  useful_pages: []
+- id: paris_lettre_etancheite_port_royal_2019
+  title: 'RATP : lettre aux riverains « Travaux de réfection de l''étanchéité de la gare Port Royal », février 2019 (mairie du 14e)'
+  url: https://www.api-site.paris.fr/mairies/public/assets/2019%2F2%2FLettre%20info%20riverain%20etancheite%20Port%20Royal%20fevrier%202019.pdf
+  format: PDF (1 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0c10bd5c6c25e72ee70fea79965dd67e5718c3d419462c93d12ec0a04e880641
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_lettre_etancheite_port_royal_2019/lettre.pdf
+  layer: pedestrian
+  note: Voûte du tunnel de la gare sous le carrefour Port-Royal / Observatoire, étanchéité refaite depuis la chaussée (2019).
+  expected_contribution: texte
+  useful_pages:
+  - page_pdf: 1
+    nature: voûte, emprise
+- id: paris_lux_brochure_2017
+  title: 'RATP : brochure « Luxembourg, accessibilité des espaces de la gare », août 2017 (mairie du 5e)'
+  url: https://www.api-site.paris.fr/mairies/public/assets/2017%2F8%2FLUX_Brochure_170818.pdf
+  format: PDF (6 p.)
+  license: non précisée (photos Photothèque RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9063e7f4357a4d8445f2e5fa404583a70263beec70f08ee28ee78f94a6725fb3
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_lux_brochure_2017/brochure.pdf
+  layer: pedestrian
+  note: Coupe perspective schématique de la gare avec niveaux 0, -1, -2 (p. 4), deux salles d'accueil au -1, deux ascenseurs en bout de quai nord
+    (l'un vers la salle principale, l'autre vers le 71 bd Saint-Michel), validation au quai. Non coté. Lecture seule, schéma non repris.
+  expected_contribution: coupe schématique (niveaux relatifs) et texte
+  useful_pages:
+  - page_pdf: 4
+    nature: coupe schématique niveaux 0/-1/-2, ascenseurs, lignes de contrôle
+  - page_pdf: 3
+    nature: plan de situation des accès
+- id: paris_v14_2019_25
+  title: 'Conseil du 14e arrondissement : vœu du 24/06/2019 sur les nuisances du quai n° 3 de Denfert-Rochereau'
+  url: https://www.api-site.paris.fr/mairies/public/assets/2019%2F5%2FV14%202019%2025.pdf
+  format: PDF (1 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 493114102d32bdd74f51c2a5aca7c86055e884ed6df21ab6c8be243fb9e389f4
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_v14_2019_25/voeu.pdf
+  layer: pedestrian
+  note: Quai 3 mis en service en 2018, accès par un seul escalier ; ponts métalliques des rues Dareau et Tombe-Issoire.
+  expected_contribution: texte
+  useful_pages:
+  - page_pdf: 1
+    nature: quai 3
+- id: paris_rer_b_2023_P1w4
+  title: 'RATP : avis de travaux, Denfert-Rochereau, rescindement des quais pour le MI20 (février 2023)'
+  url: https://cdn.paris.fr/paris/2023/02/23/rer-b-P1w4.pdf
+  format: PDF (2 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: f55f5384a8959d92e833c7d7bf10c736a0b509acc483ebced558211676f5361d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_rer_b_2023_P1w4/doc.pdf
+  layer: pedestrian
+  note: Découpe des quais (gabarit MI20). Sans fait chiffré.
+  expected_contribution: aucun
+  useful_pages: []
+- id: paris_rer_b_itc_denfert_2024
+  title: 'RATP : affiche de fermeture Denfert-Rochereau - La Croix de Berny (novembre 2024)'
+  url: https://cdn.paris.fr/paris/2024/09/19/38143-rer-b-itc-denfer-cdb-sp_02-hd-592j.pdf
+  format: PDF (1 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: aa3e68556d8c51f4fff5f3f06b3731f5c8b232b8927e1ac5281e51e8110437a1
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_rer_b_itc_denfert_2024/doc.pdf
+  layer: pedestrian
+  note: Plan de substitution par bus. Sans apport.
+  expected_contribution: aucun
+  useful_pages: []
+- id: cachan_sgp_brochure_2015
+  title: 'Société du Grand Paris : brochure « Cachan engage les travaux préparatoires de la ligne 15 Sud », mai 2015 (ville de Cachan)'
+  url: https://ville-cachan.fr/app/uploads/2025/04/SGP_brochure_cachan_20150703.pdf
+  format: PDF (12 p.)
+  license: non précisée (SGP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: f5c7e0f9b00245e6f844de828769088f2f5e3c1453f17cbe77c7ea72f939e147
+  access: ok
+  access_state: ok
+  file: data/raw/docs/cachan_sgp_brochure_2015/brochure.pdf
+  layer: pedestrian
+  note: Emprise de la gare L15 « au niveau des voies du RER B », quais L15 à 25 m (formule générique), sondages sur les quais RER B (planning
+    p. 6).
+  expected_contribution: texte
+  useful_pages:
+  - page_pdf: 2
+    nature: situation de la gare L15, profondeur générique
+- id: cachan_courrier_chantiers_202303
+  title: 'Société du Grand Paris : « Courrier des chantiers », Cachan, mars 2023'
+  url: https://ville-cachan.fr/app/uploads/2025/04/courrier_des_chantiers_202303.pdf
+  format: PDF (2 p.)
+  license: non précisée (SGP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: eb919bc3b6791f149dd29f440a2ec5012bf3cecdd809f89b5eb3c335776af03b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/cachan_courrier_chantiers_202303/doc.pdf
+  layer: pedestrian
+  note: Bâtiment de correspondance en surface reliant les quais RER B à la L15 en 4 minutes.
+  expected_contribution: texte
+  useful_pages:
+  - page_pdf: 2
+    nature: bâtiment de correspondance
+- id: drieat_notre_dame_abords_2023
+  title: 'DRIEAT : décision après examen au cas par cas, réaménagement des abords de Notre-Dame (2023)'
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/drieat-scdd-2023-086.pdf
+  format: PDF (4 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 23f22f1066b3f70f0afbe45cf6f47bde844f7ace869b68b0c14550e77d1b518b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/drieat_notre_dame_abords_2023/decision.pdf
+  layer: pedestrian
+  note: 'Cherché pour les accès RER B du parvis : n''en parle pas (vestibule de l''ancien parking, PPRI). Sans apport.'
+  expected_contribution: aucun
+  useful_pages: []
+- id: wikipedia_fr:Gare de Port-Royal
+  title: 'Wikipédia FR : Gare de Port-Royal'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Port-Royal
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 2286002ca536486accd44c02b60b077a096ee37f6ab51c9037638f2e62adc303
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Port-Royal.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : accès 1 et 2 (2025), bâtiment à cheval
+    sur les voies.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare de Denfert-Rochereau
+  title: 'Wikipédia FR : Gare de Denfert-Rochereau'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Denfert-Rochereau
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f77ef25b2134bb0a6b522fea41a4eb5a4a554382ba61820d59d55b5bf5940544
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Denfert-Rochereau.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : quai 3 (2013), escalier de correspondance
+    quai 1 - quai 3, sortie Jean-Claude-Arnould.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare de Saint-Michel - Notre-Dame
+  title: 'Wikipédia FR : Gare de Saint-Michel - Notre-Dame'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Saint-Michel_-_Notre-Dame
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: d1118c00d82dac163168df7b213fbd731723c3cecffa41bbf09905c54655af33
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Saint-Michel - Notre-Dame.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : correspondance RER B - M4 par le quai
+    A du RER C, accès RER B, PK 3,45.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare de Sevran - Beaudottes
+  title: 'Wikipédia FR : Gare de Sevran - Beaudottes'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Sevran_-_Beaudottes
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: ff2a680e010d9be4b3818ccb806a7f98a30d7aa763b2ccf50dfd429a8556219e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Sevran - Beaudottes.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : gare souterraine, escaliers des quais
+    vers le niveau des entrées, quatre accès.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare de Bagneux
+  title: 'Wikipédia FR : Gare de Bagneux'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Bagneux
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 3f6da90a1ed7e1f63c6a05d06868acef9360131431af3ab3b75309952f16c43d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Bagneux.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : bâtiment voyageurs au-dessus des voies
+    en contrebas.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare de La Croix de Berny
+  title: 'Wikipédia FR : Gare de La Croix de Berny'
+  url: https://fr.wikipedia.org/wiki/Gare_de_La_Croix_de_Berny
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 815d493d06b5ff2cf8b24acd58f9a79f6c1eedb8fd61b412e80640a7829a447b
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de La Croix de Berny.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : passage sous les voies.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare de Bourg-la-Reine
+  title: 'Wikipédia FR : Gare de Bourg-la-Reine'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Bourg-la-Reine
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 8b39b185569ca0ed7baa6140da6d9922ba1c284a1ebf1f863b366f9fbb946548
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Bourg-la-Reine.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : couloir de correspondance, trois ascenseurs.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare de Gentilly
+  title: 'Wikipédia FR : Gare de Gentilly'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Gentilly
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: f1a33001fa455aa2b581df42eced771ce033d26af93f09c41c106c9aa4f829f5
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Gentilly.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : bâtiment au-dessus de l''entrée du tunnel,
+    souterrain de 520 m.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare de Laplace
+  title: 'Wikipédia FR : Gare de Laplace'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Laplace
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: b7bc2eb7b8b0f51215ea19f91509ff321d4eafe3ca031768044172da93bc1a2d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Laplace.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : accès 1 à deux ascenseurs.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare d'Arcueil - Cachan
+  title: 'Wikipédia FR : Gare d''Arcueil - Cachan'
+  url: https://fr.wikipedia.org/wiki/Gare_d'Arcueil_-_Cachan
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: 41e4ea7d652e5bfb0975f35d1bb62f98dcec9a2f408d14661afe21a1f5b19b62
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare d'Arcueil - Cachan.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : accès à escalier et ascenseur ; gare L15
+    sous les voies.'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Gare de Cité universitaire
+  title: 'Wikipédia FR : Gare de Cité universitaire'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Cité_universitaire
+  format: HTML (page /wiki/)
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-12'
+  sha256: b22c983f55f56eaf2debc4260f43d9616f135eeeaf15cc8d323ca25b6a49ff9e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Cité universitaire.html
+  layer: pedestrian
+  note: 'Déjà en cache (adaptateur wikipedia.py), absent du registre jusqu''ici. Lu pour l''intérieur : projet 2017-2022 (escalier mécanique quai
+    2).'
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: garesetconnexions_cp_saint_michel_2022
+  title: 'SNCF Gares & Connexions : communiqué de presse « Rénovation de la gare de Saint-Michel Notre-Dame » (août 2022)'
+  url: https://www.garesetconnexions.sncf/sites/default/files/2022-08/COMMUNIQUE_DE_PRESSE_RENOVATION_DE_LA_GARE_DE_SAINT_MICHEL_NOTRE_DAME.pdf
+  format: PDF ou HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Non téléchargé : robots.txt inaccessible (403). Inscrit dans data/interim/document_campaign/a_telecharger.jsonl.'
+  expected_contribution: à lire après dépôt par l'utilisateur
+  useful_pages: []
+- id: ratp_rer_b_cite_universitaire
+  title: 'RATP : page projet « RER B Cité Universitaire » (et page enquête publique)'
+  url: https://www.ratp.fr/rer-b-cite-universitaire
+  format: PDF ou HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Non téléchargé : HTTP 403 au téléchargement (robots.txt autorise). Inscrit dans data/interim/document_campaign/a_telecharger.jsonl.'
+  expected_contribution: à lire après dépôt par l'utilisateur
+  useful_pages: []
+- id: ratp_livret_rer_b_par_station
+  title: 'RATP : « Site RER B, livret par station » (accessibilité, plans de gares probables)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1692617322/bonjour-web/Site-RER-B-LivretParStationDb.pdf
+  format: PDF ou HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Non téléchargé : HTTP 401. Inscrit dans data/interim/document_campaign/a_telecharger.jsonl.'
+  expected_contribution: à lire après dépôt par l'utilisateur
+  useful_pages: []
+- id: gpe_pm_arcueil_cachan_2022
+  title: 'Société du Grand Paris : fiches gares (pm_1_127_127269, pm_1_104_104726, pm_1_141_141874), dont Arcueil - Cachan (dénivelé RER B - L15
+    de 30 m annoncé)'
+  url: https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_127_127269-pk6d48r8sl-75.pdf
+  format: PDF ou HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Non téléchargé : robots.txt inaccessible (erreur de connexion). Inscrit dans data/interim/document_campaign/a_telecharger.jsonl.'
+  expected_contribution: à lire après dépôt par l'utilisateur
+  useful_pages: []
+- id: cgedd_bo_denfert_quai3_2013
+  title: 'Bulletin officiel MEDDE : décision au cas par cas, reconfiguration du quai 3 et de la voie 3 de Denfert-Rochereau (2013)'
+  url: https://www.bulletin-officiel.developpement-durable.gouv.fr/documents/Bulletinofficiel-0027064/met_20130015_0100_0013.pdf
+  format: PDF ou HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Non téléchargé : robots.txt inaccessible (délai dépassé). Inscrit dans data/interim/document_campaign/a_telecharger.jsonl.'
+  expected_contribution: à lire après dépôt par l'utilisateur
+  useful_pages: []
+- id: idfm_comite_ligne_rer_b_2017
+  title: 'IDFM : comité de ligne RER B du 28/06/2017, synthèse (étude de correspondance RER B - M4 à Saint-Michel possible)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/0fb9b52a-5fef-41c4-920b-64b2f6423756_STIF_Comit%C3%A9+de+ligne_RER+B_280617_Synth%C3%A8se.pdf
+  format: PDF ou HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Non téléchargé : robots.txt inaccessible (403). Inscrit dans data/interim/document_campaign/a_telecharger.jsonl.'
+  expected_contribution: à lire après dépôt par l'utilisateur
+  useful_pages: []
+- id: idfm_avp_l14n_16_17s_livret2
+  title: 'SGP : avant-projet du maître d''ouvrage lignes 14 Nord, 16, 17 Sud, livret 2 (gares, dont Sevran - Beaudottes et sa correspondance RER
+    B)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/a3baf592-3c9e-476e-9d6b-206b5d100018_170616_AVP_du_maitre_d%27ouvrage_Lignes_14_Nord__16__17_Sud_-_Livret_2-1-194.pdf
+  format: PDF ou HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Non téléchargé : robots.txt inaccessible (403). Inscrit dans data/interim/document_campaign/a_telecharger.jsonl.'
+  expected_contribution: à lire après dépôt par l'utilisateur
+  useful_pages: []
+- id: sceaux_expo_ligne_de_sceaux_2011
+  title: 'Ville de Sceaux : exposition « Ligne de Sceaux » (2011)'
+  url: https://tourisme.sceaux.fr/sites/default/files/publications/Expo ligne de sceaux 2011.pdf
+  format: PDF ou HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Non téléchargé : robots.txt inaccessible (403). Inscrit dans data/interim/document_campaign/a_telecharger.jsonl.'
+  expected_contribution: à lire après dépôt par l'utilisateur
+  useful_pages: []

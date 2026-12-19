@@ -1,0 +1,226 @@
+# Sources nouvelles déclarées par le documentaliste, lot « gare_de_lyon_equipements ». Consultation : 2026-12-13.
+# Question : équipements chiffrés (escaliers mécaniques, trottoirs roulants, couloirs, niveaux) du pôle Gare de Lyon
+# (M1, M14, RER A, RER D, gare de surface).
+# acces : ok / inaccessible (robots.txt, refus du serveur, défi anti-robot) / introuvable (lien mort) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, relus pour ce lot et non redéclarés : histolab_ratp_per001_196901, _197201, _197303, _197406,
+# _197411, _197611, _197709, _197711 (bulletins RATP), igedd_rer_d_chatelet_gdl_2006, wikipedia_fr (pages
+# « Paris-Gare-de-Lyon » et « Gare de Lyon (métro de Paris) » en cache), apport_sncfgc_gdl_concertation_2023,
+# sncfgc_casparcas_aile_bercy_gdl_2023, igedd_decision_requalif_gdl, region_idf_gdl_salle_echanges(_bercy),
+# paris_requalification_gdl_2022, structurae:gare-de-lyon-rer, web_bernardkohn_meteor, aftes_1977_gare_de_lyon (introuvable).
+sources:
+- id: prefidf_cp_sncfgc_gdl_cote_seine_2025
+  title: 'SNCF Gares & Connexions, communiqué « SNCF Gares & Connexions lance le chantier Côté Seine, la métamorphose de la Gare de Lyon » (daté 21 janvier 2025, publié le 27 novembre 2025 ; copie de la préfecture de région)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/irecontenu/telechargement/133019/975830/file/Communiqu%C3%A9%20de%20presse%20SNCF%20Gares%20%26%20Connexions_Gare%20de%20Lyon%20se%20m%C3%A9tamorphose%20c%C3%B4t%C3%A9%20Seine_27.11.pdf
+  format: PDF (5 p., texte)
+  license: inconnue (communiqué de presse ; images AREP / Faber Picturae)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 43a82b8bcb74833649b4b4966cf8ff7406e36dee3188cd194d41c732ecadfb4d
+  access: ok
+  access_state: ok
+  file: data/raw/prefidf_cp_sncfgc_gdl_cote_seine_2025/cp_gdl_cote_seine_27-11.pdf
+  layer: pedestrian
+  note: 'La même pièce existe sur garesetconnexions.sncf (défi anti-robot, non téléchargée). robots.txt de
+    www.prefectures-regions.gouv.fr : tout permis. Apport : les deux liaisons verticales gare de surface - salle
+    d''échange sont « un escalier fixe et un double escalier mécanique » ; espaces souterrains RATP réaménagés pour
+    2032, reliés à la rue de Bercy dès 2029 ; 2 000 m² de circulation nouvelle ; escalier vers l''allée de Bercy. Aucune cote.'
+  expected_contribution: texte descriptif (programme des liaisons verticales)
+  useful_pages:
+  - page_pdf: 1
+    nature: 'texte : 2 nouvelles entrées, 2 liaisons verticales (escalier fixe, double escalier mécanique)'
+  - page_pdf: 2
+    nature: 'texte : escalier vers l''allée de Bercy sur la dalle'
+  - page_pdf: 4
+    nature: 'texte : chiffres clés ; espaces souterrains RATP 2029-2032'
+  facts: [gdl_eq_031, gdl_eq_032, gdl_eq_033, gdl_eq_034]
+- id: paris_concertation_gdl_bercy_2019
+  title: 'SNCF Gares & Connexions, RATP, Ville de Paris : dépliant de concertation « Requalification de la gare de Lyon et de ses abords : secteur de la rue de Bercy » (27 mai - 8 juillet 2019)'
+  url: https://cdn.paris.fr/paris/2020/09/16/07a9f780aecc576d8799f00154565219.pdf
+  format: PDF (4 p., texte)
+  license: inconnue (document de concertation ; images non contractuelles)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 879601f0e4af78f93b1a451f77c9f7f8f2c7d8f734586ba09a91c6c7b49e650d
+  access: ok
+  access_state: ok
+  file: data/raw/paris_concertation_gdl_bercy_2019/07a9f780aecc576d8799f00154565219.pdf
+  layer: pedestrian
+  note: 'cdn.paris.fr ne sert pas de robots.txt (404) : accès permis. Projet de 2019, antérieur au projet « Côté Seine »
+    de 2023-2025 : deux nouveaux accès pour les circulations verticales, ouverture de deux trémies existantes, lumière
+    jusqu''à la salle d''échanges, galerie entre galerie Diderot et hall 3, passerelle face au hall 3. Aucune cote.'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 4
+    nature: 'texte et chiffres clés : circulations verticales, trémies, passerelle face au hall 3, 3 000 m² de circulation'
+  facts: [gdl_eq_035, gdl_eq_036, gdl_eq_037, gdl_eq_038, gdl_eq_039, gdl_eq_040]
+- id: bk_meteor_charte_architecturale
+  title: 'Atelier Bernard Kohn pour la RATP, « METEOR, charte architecturale et stylistique » (août 1990)'
+  url: https://bk.ecommunication.fr/wp-content/uploads/2024/05/8.2-meteor-charte-complet.pdf
+  format: PDF (76 p., image sans couche texte)
+  license: inconnue (droits de l'atelier)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 05775db2ce311f13fd93412619cf9a877f5e0afce3fa6868b8ebd8b81ef9814d
+  access: ok
+  access_state: ok
+  file: data/raw/bk_meteor_charte_architecturale/8.2-meteor-charte-complet.pdf
+  layer: pedestrian
+  note: 'Lien donné par la page web_bernardkohn_meteor ; robots.txt de bk.ecommunication.fr : tout permis, délai de
+    10 s respecté. Charte générale (sommaire lu sur l''image : thèmes transversaux, lieux spécifiques génériques : accès,
+    billetterie, circulations verticales et horizontales, quais). Aucune page propre à Gare de Lyon repérée sur la planche
+    des 76 pages ; aucun fait. Pas de couche texte, pas d''OCR disponible sur la machine.'
+  expected_contribution: texte descriptif (principes des mezzanines de la ligne 14) ; rien de chiffré pour Gare de Lyon
+  useful_pages:
+  - page_pdf: 6
+    nature: sommaire
+  facts: []
+- id: web_structurae_gdl_m14
+  title: 'Structurae : « Gare de Lyon Metro Station (Line 14) »'
+  url: https://structurae.net/en/structures/gare-de-lyon-metro-station-line-14
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: null
+  layer: pedestrian
+  note: 'Lue, non enregistrée : achèvement 19 juillet 1998, deux voies, un quai central, aucune dimension, aucune
+    bibliographie. Aucun fait.'
+  expected_contribution: aucun
+  useful_pages: []
+  facts: []
+- id: ratp_etat_equipement_m14_gdl
+  title: 'RATP, pages « État des ascenseurs du Métro 14 à la station Gare de Lyon » (ITIV_IDFM_C01384_A_1745407019, _R_2070939383, _A_-1213415320)'
+  url: https://www.ratp.fr/services/etat-equipement/metro/14/ITIV_IDFM_C01384_A_1745407019/ART_IDFM_43153
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Chemin permis par robots.txt, mais le serveur répond 403 aux quatre adresses essayées. Le résumé du moteur de
+    recherche parle d''un ascenseur dans la salle d''échange vers les voies RER A et D : non lu, non repris.'
+  expected_contribution: texte descriptif (emplacement et extrémités des ascenseurs)
+  useful_pages: []
+  facts: []
+- id: ratp_histoire_station_gdl
+  title: 'RATP, page « Histoire de la station Gare de Lyon »'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-gare-de-lyon
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: Réponse 403 du serveur.
+  expected_contribution: texte descriptif
+  useful_pages: []
+  facts: []
+- id: bonjour_ratp_gare_gdl
+  title: 'Bonjour RATP, fiche « Gare RER et Transilien Gare de Lyon »'
+  url: https://www.bonjour-ratp.fr/fr/gares/gare-de-lyon/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: robots.txt et page servis derrière un défi Cloudflare (403).
+  expected_contribution: texte descriptif (sorties, équipements)
+  useful_pages: []
+  facts: []
+- id: sncfgc_cp_gdl_cote_seine_2025
+  title: 'SNCF Gares & Connexions, même communiqué sur son propre site, et « book press v11 » (2024-02)'
+  url: https://garesetconnexions.sncf/sites/default/files/2025-12/Communique-de-presse-SNCF-Gares---Connexions_Gare-de-Lyon-se-metamorphose-cote-Seine_27.11.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'Hôte derrière un défi anti-robot (captcha-delivery) dès robots.txt. Communiqué obtenu par la copie de la
+    préfecture (prefidf_cp_sncfgc_gdl_cote_seine_2025). Autres pièces du même hôte non obtenues :
+    https://garesetconnexions.sncf/sites/default/files/2024-02/book-press-v11.pdf ;
+    https://garesetconnexions.sncf/sites/default/files/2024-02/decision-approbation-du-bilan-de-concertation-l103-2-gare-de-lyon-2.pdf'
+  expected_contribution: texte descriptif
+  useful_pages: []
+  facts: []
+- id: idfm_depliant_concertation_tripole
+  title: 'IDFM, dépliant de concertation « Tripôle Gare de Lyon - Bercy - Austerlitz » (2018)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/0c4eb228-dd7d-463d-b9e8-30c27e0b251c_depliant-concertation-tripole.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: robots.txt servi derrière un défi Cloudflare.
+  expected_contribution: texte descriptif (parcours piétons entre les trois gares)
+  useful_pages: []
+  facts: []
+- id: drieat_scdd_2024_181
+  title: 'DRIEAT Île-de-France, décision drieat-scdd-2024-181 (objet non vérifié, sortie dans une recherche sur la salle d''échanges)'
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/drieat-scdd-2024-181.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: Réponse 403 du serveur. Pertinence pour Gare de Lyon inconnue.
+  expected_contribution: inconnu
+  useful_pages: []
+  facts: []
+- id: trid_gare_de_lyon_project
+  title: 'TRB TRID, notice « Gare de Lyon project, France » (notice bibliographique n° 168528)'
+  url: https://trid.trb.org/view/168528
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: Connexion refusée deux fois (WebFetch puis curl). Notice d'un article de génie civil sur l'ouvrage, sans doute sans texte intégral.
+  expected_contribution: résumé et référence de l'article
+  useful_pages: []
+  facts: []
+- id: an_question_qanr5l14qe63144
+  title: 'Assemblée nationale, question écrite QANR5L14QE63144 (14e législature), sortie dans une recherche sur la ligne 14 à Gare de Lyon'
+  url: https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE63144.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Réponse 404.
+  expected_contribution: inconnu
+  useful_pages: []
+  facts: []

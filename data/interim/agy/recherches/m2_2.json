@@ -1,0 +1,792 @@
+{
+ "date": "2026-12-13T02:09:49",
+ "batch": "m2_2",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 2), en Île-de-France : Ménilmontant (M2) ; Philippe Auguste (M2) ; Pigalle (M2, M12) ; Place de Clichy (M2, M13) ; Porte Dauphine (M2) ; Père Lachaise (M2, M3) ; Rome (M2) ; Stalingrad (M2, M5, M7) ; Ternes (M2) ; Victor Hugo (M2) ; Villiers (M2, M3). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Plan_de_la_station_terminus_de_la_Porte_Dauphine.jpg",
+   "title": "Plan de la station terminus de la Porte Dauphine",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Porte Dauphine"
+   ],
+   "content": "Plan historique de la station terminus de la Porte Dauphine détaillant l'implantation de la boucle de retournement et la disposition des voies et des quais de la ligne 2.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://cartometro.com/cartes/metro-paris/",
+   "title": "Carte détaillée du métro de Paris (plans des voies et des quais)",
+   "publisher": "Cartometro",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Carte topologique et ferroviaire détaillée du réseau parisien représentant l'implantation exacte des voies, quais, boucles (Porte Dauphine, ancienne boucle de Villiers), raccordements, aiguillages, sections souterraines et viaduc aérien de la ligne 2 et des lignes en correspondance.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b52001087r",
+   "title": "Le chemin de fer métropolitain municipal de Paris. Ligne circulaire n° 2 (rive gauche), ligne n° 3, du Boulevard de Courcelles à Ménilmontant. Résultats de l'exploitation...",
+   "publisher": "Ch. Béranger / Bibliothèque nationale de France (Gallica)",
+   "year": "1908",
+   "type": "section",
+   "stations": [
+    "Villiers",
+    "Père Lachaise",
+    "Ménilmontant"
+   ],
+   "content": "Recueil de 58 planches techniques de Jules Hervieu comprenant des plans de stations, des profils en long et des coupes d'ouvrages pour la ligne 3 (du boulevard de Courcelles / Villiers à Ménilmontant / Père Lachaise) et ses correspondances avec la ligne 2.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k133122g",
+   "title": "Le chemin de fer métropolitain municipal de Paris (par Jules Hervieu, préface de Fulgence Bienvenüe)",
+   "publisher": "Ch. Béranger / Bibliothèque nationale de France (Gallica)",
+   "year": "1903",
+   "type": "plan",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Ouvrage d'ingénierie de référence décrivant l'infrastructure, les types de stations souterraines et aériennes, les coupes de tunnels et les plans d'ouvrages des premières lignes du métro de Paris, dont la ligne circulaire n° 2 Nord.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k132876m",
+   "title": "Le chemin de fer métropolitain municipal de Paris : Ligne circulaire n° 2, ligne n° 3, résultats de l'exploitation...",
+   "publisher": "Ch. Béranger / Bibliothèque nationale de France (Gallica)",
+   "year": "1908",
+   "type": "text",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Volume de texte de Jules Hervieu détaillant les dispositions constructives, les ouvrages d'art, les stations, les correspondances et les conditions d'exploitation des lignes circulaires n° 2 et de la ligne n° 3.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/cb344384696/date",
+   "title": "Le Génie civil : revue générale des industries françaises et étrangères (collection numérisée incluant les mémoires d'A. Dumas sur la circulaire Nord en 1903 et le Nord-Sud en 1910)",
+   "publisher": "Le Génie civil / Bibliothèque nationale de France (Gallica)",
+   "year": "1903-1910",
+   "type": "profile",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Collection de la revue contenant notamment l'article d'Albin Dumas du 28 mars 1903 (tome XLII, n° 1085, p. 337) sur la construction de la ligne circulaire Nord (profil en long, profondeurs, viaduc) et celui du 10 décembre 1910 (tome LVIII, n° 1487, p. 113-125) sur le Nord-Sud à Pigalle et Place de Clichy (croisements de lignes et collecteurs d'égouts).",
+   "values": [
+    "profondeur générale des sections souterraines de la ligne 2 : 5 à 8 m sous la voirie",
+    "portée des travées courantes du viaduc ligne 2 : 19 à 27 m",
+    "portée du franchissement de la rue d'Aubervilliers (secteur Stalingrad) : 43,47 m",
+    "déclivités du profil en long ligne 2 : à partir de 4 mm/m (0,4 %)"
+   ],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/cb343492000/date",
+   "title": "Revue générale des chemins de fer et des tramways (collection 1898-1924 incluant les études de R. Godfernaux sur le Métropolitain)",
+   "publisher": "Dunod / Bibliothèque nationale de France (Gallica)",
+   "year": "1903-1910",
+   "type": "text",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Revue ferroviaire numérisée contenant les synthèses techniques de l'ingénieur Raymond Godfernaux (notamment avril 1903 et 1909-1910) sur la construction et la mise en exploitation des lignes 2 et 3, leurs ouvrages d'art et leurs stations.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://archive.org/details/lemtropolitaind00bietgoog",
+   "title": "Le métropolitain de Paris",
+   "publisher": "Louis Biette / Internet Archive",
+   "year": "1906",
+   "type": "text",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Compilation d'articles de Louis Biette, ingénieur en chef des Ponts et Chaussées adjoint à Fulgence Bienvenüe, décrivant la conception technique, les méthodes d'exécution et les ouvrages du réseau métropolitain parisien de premier établissement.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b104841843",
+   "title": "Chemin de fer métropolitain municipal de Paris. Ligne circulaire nord 1900-1903. I",
+   "publisher": "École nationale des ponts et chaussées / Bibliothèque nationale de France (Gallica)",
+   "year": "1900-1903",
+   "type": "photo",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Premier tome de l'album photographique de chantier conservé par l'École des ponts et chaussées documentant l'exécution des tranchées, tunnels, stations et ouvrages d'art de la ligne circulaire nord (ligne 2).",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b104842223",
+   "title": "Construction du chemin de fer métropolitain municipal de Paris. Ligne circulaire nord 1900-1903. II",
+   "publisher": "École nationale des ponts et chaussées / Bibliothèque nationale de France (Gallica)",
+   "year": "1900-1903",
+   "type": "photo",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Second tome de l'album photographique de chantier documentant le percement des souterrains, les soutènements, les stations et les sections en viaduc de la ligne 2 Nord.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://tel.archives-ouvertes.fr/tel-01223241/document",
+   "title": "Approche topographique historique du sous-sol parisien : 1800-2000. La ville épaisse : genèse et évolutions morphologiques",
+   "publisher": "Conservatoire national des arts et métiers (CNAM) / HAL-TEL (Matteo Fernandez)",
+   "year": "2014",
+   "type": "section",
+   "stations": [
+    "Place de Clichy",
+    "Stalingrad",
+    "Villiers"
+   ],
+   "content": "Thèse de doctorat en libre accès analysant la morphologie verticale du sous-sol parisien à partir de coupes stratigraphiques et de niveaux de profondeur rattachés au NGF, incluant l'implantation des tunnels et stations de métro dans les secteurs de Stalingrad, Villiers et Clichy.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://hal.science/hal-01704730",
+   "title": "Experimental characterization of the constitutive materials of an old masonry vaulted tunnel of the Paris subway system",
+   "publisher": "HAL (Omar Moreno Regan et al.)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Article scientifique issu des travaux de thèse sur les tunnels en maçonnerie du métro parisien, caractérisant les matériaux constitutifs et le comportement structural des voûtes anciennes du réseau RATP.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://hal.science/hal-05752763",
+   "title": "Présentation de l'exposition et de son catalogue « Du premier métro au Grand Paris Express – Petite histoire de la géologie et grands travaux »",
+   "publisher": "Comité français d'Histoire de la Géologie (COFRHIGÉO) / HAL (Philippe Le Vigouroux)",
+   "year": "2025",
+   "type": "text",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Article retraçant les relations entre la géologie du sous-sol parisien et les travaux du métro depuis Fulgence Bienvenüe, en présentant notamment les relevés et profils géologiques établis par Auguste Dollot et Robert Soyer.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.apur.org/sites/default/files/documents/publication/etudes/paris_projet_03.pdf",
+   "title": "Paris Projet n° 3 - Le sous-sol de Paris et l'urbanisme",
+   "publisher": "Atelier parisien d'urbanisme (Apur)",
+   "year": "1970",
+   "type": "section",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Étude d'urbanisme souterrain analysant l'encombrement et la stratification du sous-sol parisien (réseaux, collecteurs, carrières et ouvrages du métro) avec schémas et coupes de référence.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.apur.org/fr/nos-travaux/espaces-publics-sous-metro-aerien-barbes-stalingrad",
+   "title": "Espaces publics sous le métro aérien, entre Barbès et Stalingrad",
+   "publisher": "Atelier parisien d'urbanisme (Apur)",
+   "year": "2015",
+   "type": "plan",
+   "stations": [
+    "Stalingrad"
+   ],
+   "content": "Étude urbaine et d'aménagement consacrée au viaduc aérien de la ligne 2 et aux espaces publics situés sous l'ouvrage entre Barbès-Rochechouart et Stalingrad.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.prefectures-regions.gouv.fr/ile-de-france/Region-et-institutions/L-action-de-l-Etat/Amenagement-et-infrastructures-du-territoire/Enquetes-publiques/Enquete-publique-relative-au-projet-d-extension-du-tramway-T3-de-porte-d-Asnieres-a-porte-Dauphine",
+   "title": "Enquête publique relative au projet d'extension du tramway T3 de porte d'Asnières à porte Dauphine",
+   "publisher": "Préfecture de la région d'Île-de-France, Préfecture de Paris",
+   "year": "2018",
+   "type": "text",
+   "stations": [
+    "Porte Dauphine"
+   ],
+   "content": "Page officielle de l'enquête publique unique (26 septembre – 31 octobre 2018) présentant la notice, l'étude d'impact et l'aménagement du pôle d'échanges de Porte Dauphine en correspondance avec le terminus de la ligne 2 et le RER C.",
+   "values": [
+    "longueur du prolongement T3b jusqu'à Porte Dauphine : 3,2 km (7 nouvelles stations)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.enquetes-publiques.com/Enquetes_WEB/FR/DOSSIER-D.awp?P1=EP18069",
+   "title": "Dossier d'enquête publique unique EP18069 – Extension du tramway T3b de Porte d'Asnières à Porte Dauphine",
+   "publisher": "Enquetes-publiques.com / Préfecture de Paris",
+   "year": "2018",
+   "type": "text",
+   "stations": [
+    "Porte Dauphine"
+   ],
+   "content": "Archive numérique du dossier d'enquête publique et des pièces associées décrivant l'insertion du terminus T3b, la réorganisation des accès de surface et les cheminements de correspondance avec la station Porte Dauphine (ligne 2).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/le-tramway-t3b-est-arrive-a-la-porte-dauphine",
+   "title": "Le tramway T3b est arrivé à la Porte Dauphine",
+   "publisher": "Île-de-France Mobilités",
+   "year": "2024",
+   "type": "text",
+   "stations": [
+    "Porte Dauphine"
+   ],
+   "content": "Page d'actualité institutionnelle présentant la mise en service en avril 2024 du prolongement du T3b jusqu'à Porte Dauphine et l'organisation du pôle multimodal avec la ligne 2 du métro et le RER C.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/patrimoine/un-jour-une-station-stalingrad",
+   "title": "Un jour, une station : Stalingrad",
+   "publisher": "RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Stalingrad"
+   ],
+   "content": "Fiche patrimoniale de la RATP décrivant les trois niveaux historiques de la station Stalingrad : quais aériens de la ligne 2 sur le viaduc Formigé (1903), quais souterrains de la ligne 7 (1910) et de la ligne 5 (1942), ainsi que la création en 1942 des couloirs et de la mezzanine de correspondance.",
+   "values": [
+    "hauteur du viaduc ligne 2 à Stalingrad : plus de 5 m au-dessus de la voirie"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/patrimoine/un-jour-une-station-victor-hugo-incarne-lhistoire-de-son-siecle",
+   "title": "Un jour, une station : Victor Hugo incarne l'histoire de son siècle",
+   "publisher": "RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Victor Hugo"
+   ],
+   "content": "Notice patrimoniale expliquant la configuration initiale en courbe de la station ouverte en 1900, son déplacement en 1931 en alignement droit pour accueillir des voitures Sprague-Thomson plus longues et la conservation de l'accès Guimard.",
+   "values": [
+    "longueur des anciennes voitures : 13,60 m",
+    "longueur des nouvelles voitures Sprague-Thomson (1931) : 14,20 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/patrimoine/une-ligne-une-histoire/ligne-2",
+   "title": "Une ligne, une histoire : la ligne 2 du métro",
+   "publisher": "RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Présentation historique et technique de la ligne 2 du métro de Paris, de sa mise en service entre 1900 et 1903, de sa section aérienne en viaduc (dont Stalingrad) et de ses terminus et stations remarquables.",
+   "values": [
+    "longueur de la section en viaduc de la ligne 2 : environ 2,2 km (près de 20 % de la ligne)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/metro-lautomatisation-de-la-ligne-13-votee",
+   "title": "Métro : l'automatisation de la ligne 13 votée",
+   "publisher": "Île-de-France Mobilités",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Place de Clichy"
+   ],
+   "content": "Dossier d'information sur la modernisation de la ligne 13 (arrivée du MF19, travaux d'adaptation des stations et des quais, portes palières et automatisation intégrale) concernant la station de correspondance Place de Clichy.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/mf19-le-metro-ferre-nouvelle-generation",
+   "title": "Le MF19, le métro ferré nouvelle génération",
+   "publisher": "Île-de-France Mobilités",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Pigalle",
+    "Place de Clichy",
+    "Père Lachaise",
+    "Stalingrad",
+    "Villiers"
+   ],
+   "content": "Présentation du programme MF19 déployé sur 8 lignes dont les lignes 3, 7, 12 et 13, détaillant les travaux d'adaptation des infrastructures, de la signalisation et des quais dans les stations de correspondance avec la ligne 2.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.clearsy.com/les-portes-palieres-de-la-ligne-13-de-paris-commandees-par-le-systeme-securitaire-de-clearsy/",
+   "title": "Les portes palières de la ligne 13 de Paris commandées par le système sécuritaire de CLEARSY",
+   "publisher": "CLEARSY",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Place de Clichy"
+   ],
+   "content": "Notice technique d'entreprise sur l'équipement en portes palières et le système sécuritaire de commande déployés sur les quais de la ligne 13, dont la station Place de Clichy.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/referentiel-des-arrets-acces/information/",
+   "title": "Référentiel des arrêts : accès",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Jeu de données ouvert recensant et géolocalisant l'ensemble des bouches d'entrée et sorties des stations du métro parisien, permettant d'inventorier les accès de chaque station de la ligne 2.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte",
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/gares-et-stations-du-reseau-ferre-dile-de-france-par-ligne/information/",
+   "title": "Gares et stations du réseau ferré d'Île-de-France (par ligne)",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Jeu de données ouvert listant les stations ferroviaires franciliennes par ligne avec leurs coordonnées géographiques et correspondances.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte",
+   "seen": "result"
+  },
+  {
+   "url": "https://opendata.paris.fr/explore/dataset/plan-de-voirie-acces-pietons-metro-et-parkings/information/",
+   "title": "Plan de voirie : accès piétons métro et parkings",
+   "publisher": "Ville de Paris (Open Data Paris)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Données cartographiques municipales donnant l'emprise physique exacte sur la voirie des accès piétons, trémies et escaliers des stations de métro à Paris.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/plan-de-quartier",
+   "title": "Plans de quartier des stations de métro",
+   "publisher": "RATP",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Ménilmontant",
+    "Philippe Auguste",
+    "Pigalle",
+    "Place de Clichy",
+    "Porte Dauphine",
+    "Père Lachaise",
+    "Rome",
+    "Stalingrad",
+    "Ternes",
+    "Victor Hugo",
+    "Villiers"
+   ],
+   "content": "Service officiel de la RATP permettant de consulter les plans de quartier détaillés de chaque station avec la numérotation et la localisation précise des sorties, accès et correspondances de surface.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086697",
+   "title": "Métropolitain, station Dauphine (Notice Mérimée PA00086697)",
+   "publisher": "Ministère de la Culture (POP / Base Mérimée)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Porte Dauphine"
+   ],
+   "content": "Notice monument historique décrivant l'édicule d'accès Guimard couvert de la station Porte Dauphine (ligne 2), sa localisation et sa protection patrimoniale.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086727",
+   "title": "Métropolitain, station Villiers (Notice Mérimée PA00086727)",
+   "publisher": "Ministère de la Culture (POP / Base Mérimée)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Villiers"
+   ],
+   "content": "Notice monument historique documentant l'accès Guimard du boulevard de Courcelles dessiné en 1900 et mis en place en 1902 pour la station Villiers.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086549",
+   "title": "Métropolitain, station Père-Lachaise (Notice Mérimée PA00086549)",
+   "publisher": "Ministère de la Culture (POP / Base Mérimée)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Père Lachaise"
+   ],
+   "content": "Notice monument historique répertoriant les entourages d'accès Guimard de la station Père Lachaise (boulevard de Ménilmontant et avenue de la République).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086753",
+   "title": "Métropolitain, station Place de Clichy (Notice Mérimée PA00086753)",
+   "publisher": "Ministère de la Culture (POP / Base Mérimée)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Place de Clichy"
+   ],
+   "content": "Notice monument historique relative à l'entourage d'accès Guimard protégé de la station Place de Clichy.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086752",
+   "title": "Métropolitain, station Pigalle (Notice Mérimée PA00086752)",
+   "publisher": "Ministère de la Culture (POP / Base Mérimée)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Pigalle"
+   ],
+   "content": "Notice monument historique documentant l'accès Guimard protégé de la station Pigalle sur le boulevard de Clichy.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086702",
+   "title": "Métropolitain, station Victor-Hugo (Notice Mérimée PA00086702)",
+   "publisher": "Ministère de la Culture (POP / Base Mérimée)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Victor Hugo"
+   ],
+   "content": "Notice monument historique de l'accès Guimard de la station Victor Hugo, conservé lors du déplacement des quais en 1931.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_de_Paris_-_Ligne_2_-_Victor_Hugo_-_Station_abandonnee_01.jpg",
+   "title": "Metro de Paris - Ligne 2 - Victor Hugo - Station abandonnee 01.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Victor Hugo"
+   ],
+   "content": "Photographie intérieure des anciens quais courbes de 1900 de la station Victor Hugo, désaffectés en 1931 et toujours visibles depuis les voies de la ligne 2.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_Paris_-_Ligne_3_-_station_Villiers_02.jpg",
+   "title": "Metro Paris - Ligne 3 - station Villiers 02.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Villiers"
+   ],
+   "content": "Vue intérieure des quais de la ligne 3 à Villiers illustrant la hauteur inhabituelle de la voûte due à l'abaissement du niveau de la station pour passer sous la ligne 2 lors du prolongement de 1910.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Station_Stalingrad_M%C3%A9tro_Paris_Ligne_2_-_Paris_XIX_(FR75)_-_2022-07-01_-_1.jpg",
+   "title": "Station Stalingrad Métro Paris Ligne 2 - Paris XIX (FR75) - 2022-07-01 - 1.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": "2022",
+   "type": "photo",
+   "stations": [
+    "Stalingrad"
+   ],
+   "content": "Photographie de la station aérienne Stalingrad (ligne 2) montrant sa structure métallique sur viaduc et son aménagement de quai en superstructure.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_de_Paris_-_Ligne_13_-_Place_de_Clichy_02.jpg",
+   "title": "Metro de Paris - Ligne 13 - Place de Clichy 02.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Place de Clichy"
+   ],
+   "content": "Vue intérieure de la station souterraine Place de Clichy sur la ligne 13 (niveau inférieur sous la ligne 2), montrant la voûte et l'équipement en portes palières.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Station_M%C3%A9tro_Pigalle_Ligne_12_-_Paris_IX_(FR75)_-_2022-06-01_-_2.jpg",
+   "title": "Station Métro Pigalle Ligne 12 - Paris IX (FR75) - 2022-06-01 - 2.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": "2022",
+   "type": "photo",
+   "stations": [
+    "Pigalle"
+   ],
+   "content": "Vue intérieure des quais de la ligne 12 à Pigalle (ancienne compagnie Nord-Sud), implantés en courbe sous la station de la ligne 2.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_de_Paris_-_Ligne_2_-_Rome_01.jpg",
+   "title": "Metro de Paris - Ligne 2 - Rome 01.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Rome"
+   ],
+   "content": "Photographie intérieure de la station souterraine Rome (ligne 2) montrant la voûte elliptique, les quais et la configuration des accès.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 658
+}

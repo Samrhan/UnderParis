@@ -1,0 +1,97 @@
+# Entités proposées par le lecteur de documents, lot apport_divers (apports de l'utilisateur, D-020 / D-022).
+# ENTITES.yaml ne couvre que le pôle Châtelet-Les Halles : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous, ou des identifiants déjà proposés par d'autres lots
+# (réemployés tels quels, non redéfinis ici) :
+#   mag_voute_rer_e, mag_niveau_n2, mag_paso            (lot eole_coupes)
+#   l15s_ligne, l15s_gare_arcueil_cachan, ex_arcueil_cachan_rer_b   (lot gpe_avp_l15sud_livret1)
+#   m1_terminus_raquette_porte_de_vincennes_1900        (lot hervieu_genie_civil_1900_m1)
+# `station` = identifiant de station du modèle (data/canonical/features.parquet ou campagne_documents/etat.json).
+batch: apport_divers
+proposed_entities:
+# ---- Haussmann-Saint-Lazare (RER E), brochure de Pantin 2002 ----
+- id: hsl_voutes_rer_e
+  display_name: Voûtes des quais de la gare RER E Haussmann-Saint-Lazare (trois voûtes juxtaposées, 225 m)
+  type: platform
+  alias: [voûtes de la gare Haussmann-Saint-Lazare, voûte centrale de la gare Haussmann-Saint-Lazare]
+  station: haussmann_saint_lazare
+  line: RER E
+- id: hsl_hall_caumartin
+  display_name: Hall Caumartin (grand hall du niveau intermédiaire)
+  type: hall
+  alias: [hall Caumartin]
+  station: haussmann_saint_lazare
+  line: RER E
+  see_also: [auber_couloir_havre_caumartin]
+  note: distinct a priori du couloir Havre-Caumartin d'Auber (autre lot) ; à rapprocher par le greffier si l'un débouche sur l'autre
+- id: hsl_hall_havre
+  display_name: Hall Havre (extrémité ouest de la gare, perpendiculaire aux voûtes, passerelles suspendues)
+  type: hall
+  alias: [hall Havre]
+  station: haussmann_saint_lazare
+  line: RER E
+- id: hsl_acces_rue_saint_lazare
+  display_name: Accès rue Saint-Lazare (galerie de raccordement coudée vers le hall Caumartin)
+  type: access
+  alias: [entrée de la rue Saint-Lazare]
+  station: haussmann_saint_lazare
+- id: hsl_acces_rue_du_havre
+  display_name: Accès rue du Havre (galerie de raccordement coudée vers le hall Havre)
+  type: access
+  alias: [entrée de la rue du Havre]
+  station: haussmann_saint_lazare
+- id: hsl_acces_georges_berry
+  display_name: Accès de l'immeuble d'angle de la place Georges-Berry
+  type: access
+  alias: [entrée de la place Georges Berry, immeuble d'angle de la place Georges Berry]
+  station: haussmann_saint_lazare
+  note: nom tel qu'écrit dans le document (« place Georges Berry ») ; vérifier le nom actuel de la place avant tout rapprochement OSM
+# ---- Magenta (RER E) ----
+- id: mag_hall_demarquay
+  display_name: Hall Demarquay de la gare Magenta (sous la rue Demarquay, au-dessus des trois voûtes)
+  type: hall
+  alias: [hall Demarquay]
+  station: magenta
+  line: RER E
+  note: le niveau (N-1 ou N-2 des lots eole_coupes / Taylor & Francis) n'est pas écrit dans la brochure
+- id: mag_galerie_ogivale_escaliers
+  display_name: Galerie à voûte ogivale des escaliers mécaniques (13 m à la clé, 5 m de portée), avec galeries escalier et ascenseur accolées
+  type: corridor
+  alias: [voûte ogivale traversée par les escaliers mécaniques]
+  station: magenta
+- id: mag_galerie_passerelle
+  display_name: Deuxième galerie voûtée à passerelle (10 m de haut, à l'aplomb des voies)
+  type: corridor
+  alias: [deuxième galerie voûtée, passerelle métallique légère]
+  station: magenta
+- id: mag_deambulatoires
+  display_name: Déambulatoires vers les quais (« chapelles » de 6 m, circulations mécaniques dans les culées)
+  type: corridor
+  alias: [déambulatoires, chapelles]
+  station: magenta
+# ---- Eole, ouvrages de ligne ----
+- id: eole_tunnels_inter_gares
+  display_name: Tunnels inter-gares d'Eole au tunnelier (deux, 1,7 km chacun, 6,4 m de diamètre)
+  type: tunnel
+  alias: [tunnels inter-gares]
+  station: null
+  line: RER E
+- id: eole_tunnel_tremie_magenta
+  display_name: Tunnel de 500 m entre la trémie de raccordement au réseau de surface et la gare Magenta
+  type: tunnel
+  alias: [tunnel de 500 m]
+  station: magenta
+  line: RER E
+- id: eole_entonnements
+  display_name: Entonnements d'Eole à l'approche des gares (200 à 300 m, aiguillages)
+  type: tunnel
+  alias: [entonnements, entonnement Nord, entonnement ferroviaire Est]
+  station: null
+  line: RER E
+# ---- Ligne 9 ----
+- id: m9_prolongement_boulogne_1934
+  display_name: Prolongement de la ligne 9 sous l'avenue Édouard-Vaillant (Boulogne-Billancourt, années 1930)
+  type: tunnel
+  alias: [prolongement de la ligne 9]
+  station: null
+  line: M9
+  note: stations probables Marcel Sembat et Billancourt (non écrites dans le texte)

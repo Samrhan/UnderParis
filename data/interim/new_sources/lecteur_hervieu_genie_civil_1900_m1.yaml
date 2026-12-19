@@ -1,0 +1,59 @@
+# Sources nouvelles du lot lecteur-documents « hervieu_genie_civil_1900_m1 » (2026-12-13).
+# Aucune source nouvelle : quatre images de page ajoutées au cache d'une source déjà au registre.
+
+- id: archiveorg_le-genie-civil-vol-37
+  title: A. Dumas, « Le Métropolitain de Paris », Le Génie civil, t. XXXVII (1900), p. 205 (complément de cache)
+  url: https://archive.org/details/le-genie-civil-vol-37
+  url_file: https://ia800602.us.archive.org/BookReader/BookReaderImages.php?id=le-genie-civil-vol-37&itemPath=%2F3%2Fitems%2Fle-genie-civil-vol-37&server=ia800602.us.archive.org&page=n277.jpg
+  format: image de page (JPEG)
+  license: domaine public probable (revue de 1900) ; aucune licence déclarée sur archive.org, traitée comme inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: a3be391be029eb9d6434a311de65978c785024122b34de38b026c62518d85b7f
+  access_state: ok (robots.txt autorise ; téléchargé par pipeline.adapters.download, une requête à la fois)
+  file: data/raw/archiveorg_le-genie-civil-vol-37/page_n277.jpg
+  useful_pages:
+  - page: 205
+    nature: décompte des 25 stations par type ; accès type
+- id: archiveorg_le-genie-civil-vol-37
+  title: A. Dumas, « Le Métropolitain de Paris », Le Génie civil, t. XXXVII (1900), p. 206 (complément de cache)
+  url: https://archive.org/details/le-genie-civil-vol-37
+  url_file: https://ia800602.us.archive.org/BookReader/BookReaderImages.php?id=le-genie-civil-vol-37&itemPath=%2F3%2Fitems%2Fle-genie-civil-vol-37&server=ia800602.us.archive.org&page=n278.jpg
+  format: image de page (JPEG)
+  license: domaine public probable (revue de 1900) ; aucune licence déclarée sur archive.org, traitée comme inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: f0d9e2c46fb4c38567425e3586d9e0955edb8dd3e0e1afad1ed371c0115fc8df
+  access_state: ok (robots.txt autorise ; téléchargé par pipeline.adapters.download, une requête à la fois)
+  file: data/raw/archiveorg_le-genie-civil-vol-37/page_n278.jpg
+  useful_pages:
+  - page: 206
+    nature: tableau des stations et de leur type (signes de répétition) ; coupes types écrites
+- id: archiveorg_le-genie-civil-vol-37
+  title: A. Dumas, « Le Métropolitain de Paris », Le Génie civil, t. XXXVII (1900), p. 207 (complément de cache)
+  url: https://archive.org/details/le-genie-civil-vol-37
+  url_file: https://ia800602.us.archive.org/BookReader/BookReaderImages.php?id=le-genie-civil-vol-37&itemPath=%2F3%2Fitems%2Fle-genie-civil-vol-37&server=ia800602.us.archive.org&page=n279.jpg
+  format: image de page (JPEG)
+  license: domaine public probable (revue de 1900) ; aucune licence déclarée sur archive.org, traitée comme inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 1e79a58af349efe9f1170e48e1b483b51858b2223f9e1f68be014e424f65587f
+  access_state: ok (robots.txt autorise ; téléchargé par pipeline.adapters.download, une requête à la fois)
+  file: data/raw/archiveorg_le-genie-civil-vol-37/page_n279.jpg
+  useful_pages:
+  - page: 207
+    nature: fig. 21, coupe cotée de la station double de la Gare de Lyon (« Rails 28.2? ») ; accès courants
+- id: archiveorg_le-genie-civil-vol-37
+  title: A. Dumas, « Le Métropolitain de Paris », Le Génie civil, t. XXXVII (1900), p. 208 (complément de cache)
+  url: https://archive.org/details/le-genie-civil-vol-37
+  url_file: https://ia800602.us.archive.org/BookReader/BookReaderImages.php?id=le-genie-civil-vol-37&itemPath=%2F3%2Fitems%2Fle-genie-civil-vol-37&server=ia800602.us.archive.org&page=n280.jpg
+  format: image de page (JPEG)
+  license: domaine public probable (revue de 1900) ; aucune licence déclarée sur archive.org, traitée comme inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 307539cc0092c91ce871b598586d6327db74aa62d1e41526a2db30b7c8900091
+  access_state: ok (robots.txt autorise ; téléchargé par pipeline.adapters.download, une requête à la fois)
+  file: data/raw/archiveorg_le-genie-civil-vol-37/page_n280.jpg
+  useful_pages:
+  - page: 208
+    nature: accès des terminus ; différences de niveau 0,79 et 2,03 m avec la Ceinture

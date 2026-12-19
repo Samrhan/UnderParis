@@ -39,6 +39,8 @@ export interface EltPoint {
 
 export interface Scene {
   lines: EltLine[];
+  /** small structures to show from afar (catacombs: 1,5 m gallery): stronger minimum width in pixels */
+  datums: EltLine[];
   /** secondary networks (sewers): thin lines, under the transport lines */
   fine: EltLine[];
   contours: EltLine[];
@@ -55,6 +57,8 @@ const DASHES: Record<string, [number, number]> = {full: [0, 0], dashes: [5, 2.5]
 const VOLUMES_LINEAR = new Set(['track', 'tunnel', 'corridor', 'stair', 'escalator', 'elevator']);
 
 function colorObject(o: MapObject): RGB {
+  // catacombs: the layer colour for all its objects (the gallery is not a « tunnel de liaison »)
+  if (o.layer === 'catacombs') return COLOR_LAYER.catacombs;
   if (o.layer === 'metro' || o.layer === 'rer') {
     if (o.t === 'platform') return [Math.round(o.color[0] * 0.6 + 100), Math.round(o.color[1] * 0.6 + 100), Math.round(o.color[2] * 0.6 + 100)];
     // paths: dark hues lightened to stay readable on the background (the badges keep the official colour)
@@ -72,8 +76,8 @@ export function buildScene(of: Data, state: State, visible: MapObject[], context
   const zr = (o: MapObject | null, z: number) => (z - zref) * state.exag + (o ? split * o.rank : 0);
   const methods = of.manifest.methods;
   const scene: Scene = {
-    lines: [], fine: [], contours: [], segments: [], polys: [], points: [],
-    stats: {metro: 0, rer: 0, pedestrian: 0, quarries: 0, sewers: 0},
+    lines: [], datums: [], fine: [], contours: [], segments: [], polys: [], points: [],
+    stats: emptyStats(),
     zr,
     byId: new Map()
   };
@@ -132,10 +136,13 @@ export function buildScene(of: Data, state: State, visible: MapObject[], context
           el.colors.push([ci[0], ci[1], ci[2], 255 * alpha * (attenuated ? attenuation(c[i], c[i + 1]) : 1)]);
         }
       }
-      (o.layer === 'sewers' ? scene.fine : scene.lines).push(el);
+      (o.layer === 'sewers' ? scene.fine : o.layer === 'catacombs' ? scene.datums : scene.lines).push(el);
       rec(o).lines.push(el);
       // faded neighbourhood: lines only (a volume cannot fade vertex by vertex)
-      if (state.volumes && !(ctx != null && attenuation) && VOLUMES_LINEAR.has(o.t) && o.la && o.ha && o.ha >= 1 && !o.aer && o.cl !== 'surface' && o.cl !== 'elevated') {
+      // catacomb gallery: line only (a translucent 1,5 m box would cover the line and dim it; its
+      // path is assumed); the stair shafts keep their column
+      const strokeOnly = o.layer === 'catacombs' && o.t === 'tunnel';
+      if (state.volumes && !strokeOnly && !(ctx != null && attenuation) && VOLUMES_LINEAR.has(o.t) && o.la && o.ha && o.ha >= 1 && !o.aer && o.cl !== 'surface' && o.cl !== 'elevated') {
         volumeLinear(scene, o, path, [base[0], base[1], base[2], 135 * alpha], state.exag);
       }
       continue;
@@ -315,6 +322,7 @@ export function buildLayers(of: Data, state: State, opt: OptionsLayers): Layer[]
     } as never);
   if (scene.fine.length) layers.push(layerPath('lignes-fines', scene.fine, overview ? 0.6 : 1.6));
   if (scene.lines.length) layers.push(layerPath('lines', scene.lines, overview ? 2.2 : 2.4));
+  if (scene.datums.length) layers.push(layerPath('lignes-reperes', scene.datums, overview ? 3.5 : 4));
   if (scene.contours.length) layers.push(layerPath('contours', scene.contours, 1.2));
   if (scene.points.length) {
     layers.push(

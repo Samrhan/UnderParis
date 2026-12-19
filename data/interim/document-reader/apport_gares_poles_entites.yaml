@@ -1,0 +1,112 @@
+# Entités proposées par le lecteur de documents, lot apport_gares_poles (apports de l'utilisateur, D-020, D-022) :
+#  dossier de concertation « Gare de Lyon côté Seine » (SNCF G&C, 2023) ; chapitre CRC Press « Bipôle Gare de l'Est -
+#  Gare du Nord » (2026) et sa page éditeur ; chapitre CRC Press « EOLE - Haussmann-Saint-Lazare western chamber » (2025) ;
+#  communiqué SNCF G&C sur Saint-Michel Notre-Dame (2022) ; avis RATP/Transilien sur le couloir Auber - Opéra (2019).
+# ENTITES.yaml ne couvre aucune de ces gares (seulement Châtelet-Les Halles) : il n'est pas modifié. Dans le .jsonl,
+# `entites` est vide et `entites_proposees` porte les identifiants ci-dessous ; `station` = identifiant de
+# data/interim/document_campaign/etat.json.
+# Identifiants déjà proposés par d'autres lots : repris tels quels (champ `deja_propose_par`), sans redéfinition.
+sources:
+- apport_sncfgc_gdl_concertation_2023
+- apport_10_1201_9781042001064_422_chapterpdf
+- apport_tf_bipole_gde_gdn_2025
+- apport_10_1201_9781003559047_313_chapterpdf
+- apport_garesetconnexions_cp_saint_michel_2022
+- apport_transilien_fermeture_couloir_auber_opera_2019
+entities_reused:
+- {id: gdl_allee_bercy_n38, proposed_already_by: rer_a_gare_de_lyon_val_de_fontenay, added_alias: [« L'allée de Bercy sur la dalle », balcon vert]}
+- {id: gdl_aile_bercy_n33, proposed_already_by: rer_a_gare_de_lyon_val_de_fontenay, added_alias: [niveau rue de Bercy, niveau rue, sous la dalle]}
+- {id: gdl_salle_echanges_n26, proposed_already_by: rer_a_gare_de_lyon_val_de_fontenay, added_alias: [salle d'échange RATP, zone RATP au sous-sol, Salle d'échange RATP]}
+- {id: mag_paso, proposed_already_by: eole_coupes, added_alias: [underground passage, underground pedestrian passage, Bipôle passage]}
+- {id: mag_niveau_n2, proposed_already_by: eole_coupes, added_alias: [level N-2 of Magenta station]}
+- {id: mag_voute_rer_e, proposed_already_by: eole_coupes}
+- {id: puits_saint_vincent, proposed_already_by: eole_coupes, added_alias: [Saint-Vincent Shaft, Puits St Vincent]}
+- {id: auber_couloir_opera, proposed_already_by: histolab_rer_a_coupes, added_alias: [couloir de correspondance Auber - Opéra, couloir de correspondance vers la station Opéra]}
+- {id: auber_couloir_havre_caumartin, proposed_already_by: histolab_rer_a_coupes, added_alias: [couloir de correspondance vers la station Havre-Caumartin]}
+proposed_entities:
+# ---- Gare de Lyon ----
+- id: gdl_escaliers_salle_rue
+  display_name: Nouvelles circulations verticales (escalier fixe et escaliers mécaniques) entre la salle d'échange RATP et le niveau rue de Bercy (projet 2025-2028)
+  type: escalator
+  alias: [Nouvel escalier fixe entre salle d'échange RATP et niveau rue, Nouveaux escalators montants depuis la salle d'échange RATP, deux nouvelles circulations verticales]
+  station: gare_de_lyon
+  state: projected
+- id: gdl_acces_galerie_diderot
+  display_name: Accès galerie Diderot (rue de Bercy, côté rue Van-Gogh)
+  type: access
+  alias: [Accès galerie Diderot, entrée galerie Diderot, Accès galerie commerçante Diderot]
+  station: gare_de_lyon
+- id: gdl_acces_hall3
+  display_name: Accès hall 3 (rue de Bercy - place Fresnay)
+  type: access
+  alias: [Accès Hall 3, entrée hall 3]
+  station: gare_de_lyon
+- id: gdl_quais_m14
+  display_name: Quais de la ligne 14 à Gare de Lyon
+  type: platform
+  alias: [quais de la ligne 14]
+  station: gare_de_lyon
+  line: M14
+# ---- Gare de l'Est / Magenta (Bipôle) ----
+- id: gde_hall_alsace
+  display_name: Hall et billetterie du bâtiment 50 rue d'Alsace (gare de l'Est), extrémité est du passage Magenta
+  type: hall
+  alias: [50 rue d'Alsace, HALL ALSACE, Bâtiment 50 rue d'Alsace, ground floor platform level]
+  station: gare_de_l_est
+  note: RDQ 45,62 NGF (texte p. 1) ou 45,75 NGF (figure 2) ; fondation 41,65 NGF (figure 2, lecture faible)
+- id: gde_puits_lafayette
+  display_name: Puits de chantier provisoire rue La Fayette (Bipôle)
+  type: zone
+  alias: [temporary shaft, Puits (Alsace)]
+  station: gare_de_l_est
+  note: ouvrage provisoire ; profondeur 11,90 m
+# ---- Haussmann-Saint-Lazare ----
+- id: hsl_gare_rer_e
+  display_name: Gare RER E Haussmann-Saint-Lazare (quatre voies, deux quais centraux)
+  type: rail_station
+  alias: [HSL, HSL underground station, Haussmann-Saint-Lazare station]
+  station: haussmann_saint_lazare
+  line: RER E
+- id: hsl_entonnement_ouest
+  display_name: Entonnement (chambre) ouest de Haussmann-Saint-Lazare, chambres A à E, chambre sous ligne 14 et chambre de démontage du tunnelier
+  type: tunnel
+  alias: [western chamber, entonnement Haussmann-St-Lazare, Chambre A, Chambre sous ligne 14, Chambre démontage tunnelier, Arrière gare HSL]
+  station: haussmann_saint_lazare
+  line: RER E
+  note: 173 m (p. 2) ou 180 m (résumé) ; excavation 6,8 à 20 m de large, 7,7 à 13,5 m de haut ; « Arrière gare HSL » est le libellé de la figure 3 pour la partie est, rapproché par le lecteur
+# ---- Saint-Michel Notre-Dame ----
+- id: smn_ascenseur_2023
+  display_name: Ascenseur de la gare RER C de Saint-Michel Notre-Dame (rénovation 2022-2023)
+  type: elevator
+  alias: [un ascenseur]
+  station: saint_michel_notre_dame
+  line: RER C
+  note: emplacement et niveaux desservis non écrits
+- id: smn_escaliers_mecaniques_2023
+  display_name: Deux escaliers mécaniques de la gare RER C de Saint-Michel Notre-Dame (rénovation 2022-2023)
+  type: escalator
+  alias: [deux escaliers mécaniques, 2 escaliers mécaniques]
+  station: saint_michel_notre_dame
+  line: RER C
+# ---- Auber ----
+- id: auber_quais_rer_a
+  display_name: Quais du RER A à Auber
+  type: platform
+  alias: [quais, 14 accès aux quais]
+  station: auber
+  line: RER A
+- id: auber_salle_echanges
+  display_name: Salle d'échanges d'Auber (sous voûte)
+  type: hall
+  alias: [salle d'échanges, immense voûte]
+  station: auber
+  line: RER A
+  see_also: [auber_salle_haussmann, auber_mezzanines]
+  note: peut recouvrir des entités du lot histolab_rer_a_coupes ; non fusionné
+- id: auber_correspondance_hsl
+  display_name: Correspondance Auber - Haussmann-Saint-Lazare (RER E)
+  type: corridor
+  alias: [correspondance vers la station Haussmann-Saint-Lazare]
+  station: auber
+  line: RER A, RER E
+  note: moyen non écrit (couloir supposé)

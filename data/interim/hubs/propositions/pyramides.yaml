@@ -1,0 +1,80 @@
+# Propositions pour le Modeleur : pôle pyramides (Pyramides, lignes 7 et 14).
+# Documentaliste, lot deux_lignes_b, 2026-12-14. Une entrée par salle ou liaison que les faits permettent de décrire :
+# ce qui est ÉCRIT (avec les faits), ce qui reste SUPPOSÉ, les désaccords (gardés), ce qu'OpenStreetMap décrit déjà.
+# Faits : data/interim/documentalist/deux_lignes_b_equipements_faits.jsonl (dlb_eq_028 à dlb_eq_037) et faits déjà au
+# dépôt : m7_043, m7_044 (Wikipédia), cma_eq_044 (issues de secours, rattaché à Madeleine). Aucune valeur mesurée sur un
+# dessin.
+#
+# Qui passe au-dessus de qui (écrit) : quais L14 « plus en profondeur sous la ligne 7 » (Wikipédia, m7_044) ; principe
+#   général de Météor : stations « situé[es] en-dessous des ouvrages actuels » (dlb_eq_034, phrase générale).
+# Profondeur écrite : station L14 « dans la nappe phréatique à 25 mètres de profondeur » (dlb_eq_030) ; tunnelier
+#   « 25 mètres sous l'avenue de l'Opéra » au tympan sud (dlb_eq_031, même source). Objet non précisé (radier, rail,
+#   quai ?) : sigma 2,5 m.
+# Dimensions écrites de l'ouvrage L14 : 120 m de long, 11 m de haut (dlb_eq_028, dlb_eq_029).
+# Hauteur entre les deux lignes : INTROUVABLE (aucune cote de la ligne 7 à Pyramides dans les sources lues ; aucune
+#   dénivelée d'escalier mécanique ni hauteur d'ascenseur écrite).
+# Escaliers mécaniques et ascenseurs : seuls des ascenseurs d'accès sont écrits (accès 1 et 2, dlb_eq_035, dlb_eq_036).
+# OSM : station absente de poles.json (aucun objet souterrain retenu, liste « pôles extraits sans intérieur exporté »).
+#   Rien à dédoubler. Les textes n'écrivent aucun niveau d'espace (salle, mezzanine) en mètres : la règle « reconstitué
+#   d'après des textes » (complément de D-026) n'est PAS remplie ; une salle seule ne crée pas d'intérieur.
+
+propositions:
+
+- id: pyr_station_m14
+  link_kind: hall
+  station: pyramides
+  display_name: station de la ligne 14 (Météor, 1998)
+  written:
+    - "longue de 120 m et haute de 11 m (dlb_eq_028, dlb_eq_029)"
+    - "dans la nappe à 25 m de profondeur ; tunnelier à 25 m sous l'avenue de l'Opéra (dlb_eq_030, dlb_eq_031)"
+    - "sous la ligne 7 (m7_044) ; 31 000 m3 de terrassements (dlb_eq_032)"
+  assumed: "objet exact de la profondeur ; cote des quais ; orientation (nord-ouest / sud-est, Wikipédia)"
+  osm: "Quais présents dans le modèle de lignes ; aucun intérieur OSM."
+  action: annoter
+  disagreements: []
+
+- id: pyr_salle_correspondance_1998
+  link_kind: hall
+  station: pyramides
+  display_name: salle de correspondance de 1998, côté sud, au-dessus des voies de la ligne 7
+  written:
+    - "nouvelle salle de correspondance côté sud, au-dessus des voies de la ligne 7 (m7_043)"
+    - "l'APD des zones publiques nomme un « niveau correspondance » et un « palier intermédiaire » (dlb_eq_033, plans non numérisés)"
+  assumed: "dimensions, niveau (non écrit en mètres), liaison avec les quais L7 et L14 (escaliers mécaniques, ascenseurs : non écrits)"
+  osm: "Rien dans OSM."
+  action: aucune_tant_que_pas_de_niveau_ecrit
+  disagreements: []
+
+- id: pyr_salle_billets_m14
+  link_kind: hall
+  station: pyramides
+  display_name: salle des billets de la ligne 14 (APD)
+  written:
+    - "plan de la salle des billets et coupe longitudinale de cette salle à l'APD (dlb_eq_033)"
+  assumed: "tout le reste (position, niveau, dimensions)"
+  osm: "Rien dans OSM."
+  action: aucune_tant_que_pas_de_niveau_ecrit
+  disagreements: []
+
+- id: pyr_ascenseurs_acces
+  link_kind: link
+  station: pyramides
+  display_name: ascenseurs des accès 1 (avenue de l'Opéra, côté impair) et 2 (rue de l'Échelle)
+  written:
+    - "accès 1 : escalier côté pair, ascenseur côté impair vers 9-11 avenue de l'Opéra (dlb_eq_036)"
+    - "accès 2 : un escalier et un ascenseur (dlb_eq_035)"
+  assumed: "niveaux reliés, hauteur"
+  osm: "Rien dans OSM."
+  action: annoter
+  disagreements: []
+
+- id: pyr_zone_hors_sinistre
+  link_kind: hall
+  station: pyramides
+  display_name: zone hors sinistre et espace d'attente sécurisé (adaptation de la ligne 14, 2013-2017)
+  written:
+    - "zone hors sinistre et EAS prévus à Pyramides (dlb_eq_037) ; deux issues vers l'extérieur, travaux dès janvier 2017 (cma_eq_044)"
+  assumed: "emplacement, niveau, achèvement"
+  osm: "Rien dans OSM."
+  action: aucune
+  disagreements: []

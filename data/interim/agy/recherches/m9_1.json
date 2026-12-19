@@ -1,0 +1,756 @@
+{
+ "date": "2026-12-13T02:15:59",
+ "batch": "m9_1",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 9), en Île-de-France : Alma-Marceau (M9) ; Billancourt (M9) ; Buzenval (M9) ; Charonne (M9) ; Croix de Chavaux (M9) ; Exelmans (M9) ; Iéna (M9) ; Jasmin (M9) ; La Muette (M9) ; Mairie de Montreuil (M9) ; Maraîchers (M9) ; Marcel Sembat (M9) ; Michel-Ange - Auteuil (M9, M10). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k64900865/f37.item",
+   "title": "Le Génie civil, tome LXXVIII, n° 13 (26 mars 1921) — Planche II : Chemin de fer métropolitain de Paris, ligne de la Porte de Saint-Cloud au Trocadéro et prolongement jusqu'à Opéra",
+   "publisher": "Le Génie civil / Bibliothèque nationale de France (Gallica)",
+   "year": 1921,
+   "type": "section",
+   "stations": [
+    "Alma-Marceau",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Planche technique hors-texte (Planche II) accompagnant l'étude de l'ingénieur Louis Biette sur la construction de la section occidentale de la ligne 9 entre la Porte de Saint-Cloud, le Trocadéro et l'Opéra. Elle rassemble des dessins d'ouvrages souterrains, plans et coupes d'infrastructure du tronçon inauguré en 1922-1923.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k64900724/f1.vertical.r=",
+   "title": "Le chemin de fer métropolitain de Paris. Ligne de la Porte de Saint-Cloud au Trocadéro et prolongement de cette ligne jusqu'à Opéra (1re partie) — Louis Biette, Le Génie civil, tome LXXVIII, n° 12, p. 245-251",
+   "publisher": "Le Génie civil / Bibliothèque nationale de France (Gallica)",
+   "year": 1921,
+   "type": "profile",
+   "stations": [
+    "Alma-Marceau",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Première partie de la monographie technique rédigée par Louis Biette (ingénieur en chef des Ponts et Chaussées) décrivant le tracé, la géologie, les difficultés de percement (notamment sous la place de l'Alma) et la conception des stations du tronçon ouest de la ligne 9.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6490073j/f3.vertical",
+   "title": "Le chemin de fer métropolitain de Paris. Ligne de la Porte de Saint-Cloud au Trocadéro et prolongement de cette ligne jusqu'à Opéra (2e partie) — Louis Biette, Le Génie civil, tome LXXVIII, n° 13, p. 267-271",
+   "publisher": "Le Génie civil / Bibliothèque nationale de France (Gallica)",
+   "year": 1921,
+   "type": "text",
+   "stations": [
+    "Alma-Marceau",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Seconde partie de l'étude de Louis Biette dans Le Génie civil détaillant les ouvrages d'art, les procédés de soutènement, les accès et les aménagements constructifs des stations entre la Porte de Saint-Cloud et le secteur Alma/Opéra.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000856049/0020/v0001",
+   "title": "Chemin de fer métropolitain. Coupes géologiques. Prolongement de la ligne n° 9, de la porte de Montreuil",
+   "publisher": "Bibliothèques spécialisées et patrimoniales de la Ville de Paris (BHVP)",
+   "year": 1937,
+   "type": "section",
+   "stations": [
+    "Croix de Chavaux",
+    "Mairie de Montreuil"
+   ],
+   "content": "Planche d'archive numérisée présentant les profils et coupes géologiques du prolongement oriental de la ligne 9 au-delà de la porte de Montreuil jusqu'à Mairie de Montreuil, ouvert le 14 octobre 1937. Elle documente les terrains traversés et l'implantation souterraine des ouvrages sous la rue de Paris.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://cdn.paris.fr/paris/2022/01/21/615cac4fd485249c96d63e9e8fef6531.pdf",
+   "title": "Travaux d'étanchéité RATP station « La Muette » – Ligne 9 du métro",
+   "publisher": "Ville de Paris / RATP",
+   "year": 2022,
+   "type": "section",
+   "stations": [
+    "La Muette"
+   ],
+   "content": "Dossier technique d'information sur la réfection de l'étanchéité en extrados de la station La Muette, implantée à fleur de sol sous l'avenue Mozart (entre les n° 2 et 12). Le document décrit précisément la structure de l'ouvrage en tranchée couverte : tablier métallique à poutres jumelées, entretoises et voûtains en maçonnerie reposant sur deux piédroits reliés par un radier incurvé en béton.",
+   "values": [
+    "longueur de l'ouvrage en tranchée couverte de la station La Muette : environ 81 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1342375c/f115",
+   "title": "Note sur l'exécution de la station « Pont de Sèvres » du prolongement de la ligne n° 9 du chemin de fer métropolitain de Paris — Georges Bardout, Annales des Ponts et Chaussées (1re partie, Mémoires et documents)",
+   "publisher": "Annales des Ponts et Chaussées / Bibliothèque nationale de France (Gallica)",
+   "year": 1934,
+   "type": "text",
+   "stations": [
+    "Billancourt",
+    "Marcel Sembat"
+   ],
+   "content": "Mémoire technique de l'ingénieur Georges Bardout consacré au génie civil du prolongement de la ligne 9 en banlieue ouest (Boulogne-Billancourt, ouvert le 3 février 1934), exposant les méthodes d'excavation à très faible couverture sous chaussée, le rabattement de nappe et les ouvrages du tronçon Porte de Saint-Cloud – Pont de Sèvres.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://cartometro.com/paris-metro/",
+   "title": "Carto.metro — Plan détaillé des voies du métro de Paris",
+   "publisher": "Carto.metro (Franklin Jarrier)",
+   "year": 2026,
+   "type": "plan",
+   "stations": [
+    "Alma-Marceau",
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Carte ferroviaire interactive détaillée de l'ensemble du réseau métropolitain parisien figurant la géométrie des quais, les croisements superposés, les raccordements de service (notamment le raccordement M9–M10 entre Jasmin et Michel-Ange - Auteuil via la voie H) et les trois voies de garage en arrière-gare de Mairie de Montreuil.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://cnum.cnam.fr/redir?8LE416",
+   "title": "Le métropolitain de Paris — Louis Biette",
+   "publisher": "Librairie de l'enseignement technique (Léon Eyrolles) / Conservatoire numérique des Arts et Métiers (Cnum)",
+   "year": 1922,
+   "type": "text",
+   "stations": [
+    "Alma-Marceau",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Ouvrage technique de synthèse rédigé par Louis Biette (adjoint à l'inspecteur général chef du Service technique du Métropolitain), exposant les profils types des tunnels et stations voûtées ou à tablier métallique, les méthodes de construction en souterrain et les aménagements du réseau parisien incluant la ligne 9 en cours d'achèvement.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://books.openedition.org/psorbonne/2415",
+   "title": "L'extension du métropolitain en banlieue — Chapitre consacré au prolongement de la ligne 9 vers Boulogne-Billancourt (Pont de Sèvres)",
+   "publisher": "Éditions de la Sorbonne (OpenEdition Books)",
+   "year": 2002,
+   "type": "text",
+   "stations": [
+    "Billancourt",
+    "Marcel Sembat"
+   ],
+   "content": "Étude historique et technique documentant les contraintes de génie civil du premier prolongement en banlieue de la ligne 9 sous l'axe Paris–Versailles (maintien du trafic de surface, pompages dans les alluvions et très faible couverture au-dessus des voûtes), avec renvois précis aux mémoires de L. Stahl (1934) et G. Bardout (1934, 1949).",
+   "values": [
+    "épaisseur de couverture au-dessus de l'extrados de la voûte sur le prolongement vers Pont de Sèvres : 0,60 m sous la chaussée"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/stations-rue-de-billancourt-et-place-marcel-sembat",
+   "title": "Article 3T65 — Stations Rue de Billancourt et Place Marcel Sembat (ouvrages souterrains endommagés par le bombardement aérien du 4 avril 1943)",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": "1942-1953",
+   "type": "plan",
+   "stations": [
+    "Billancourt",
+    "Marcel Sembat"
+   ],
+   "content": "Notice archivistique décrivant le dossier technique des dommages de guerre subis par les ouvrages souterrains et installations des stations Billancourt et Marcel Sembat lors du bombardement du 4 avril 1943, comprenant plans de situation, coupes et plans de remise en état.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/ligne-9-generalites-et-prolongements",
+   "title": "Article 6D25 — Ligne 9 : généralités et prolongements (1904-1951)",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": "1904-1951",
+   "type": "text",
+   "stations": [
+    "Alma-Marceau",
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Inventaire détaillé d'un fonds d'archives de la CMP/RATP couvrant l'établissement de la ligne 9 et ses prolongements : arrêtés préfectoraux pour six ouvrages d'aération entre Porte de Saint-Cloud et Pont de Sèvres, plans de tracé, procès-verbal de la commission de reconnaissance définitive Chaussée d'Antin – Porte de Montreuil, amélioration des accès en 1937 et arrêtés sur les ascenseurs (1933).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/ligne-9-6",
+   "title": "Article 12F5 — Plans itinéraires des lignes de métro : Ligne 9 (1950)",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": 1950,
+   "type": "plan",
+   "stations": [
+    "Alma-Marceau",
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Notice du plan itinéraire de la ligne 9 produit en 1950 par la RATP (série 12F, Réseau ferré), répertoriant l'ensemble du tracé et des stations de Pont de Sèvres à Mairie de Montreuil.",
+   "values": [
+    "format du plan itinéraire ligne 9 (1950) : 28 x 120 cm"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/4/f/0/4f0320eb176653004ef0054c1e8fef50e109a577f5de546355ca935812314e82/FRAHRATP_PER001_197306_brochure.pdf",
+   "title": "Brochure technique RATP sur le réseau métropolitain (juin 1973)",
+   "publisher": "Régie autonome des transports parisiens (RATP) / Archives historiques RATP",
+   "year": 1973,
+   "type": "text",
+   "stations": [
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat"
+   ],
+   "content": "Publication officielle numérisée de la RATP (cote PER001) présentant les caractéristiques d'infrastructure du métro parisien, notamment les normes dimensionnelles des stations souterraines (longueurs standard de 75 m, 90 m et 105 m).",
+   "values": [
+    "longueurs normalisées des stations souterraines du métro de Paris : 75 m, 90 m et 105 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://bibliotheques-specialisees.paris.fr/ark:/73873/FRCGMNOV-751045202-01A/BAP014773",
+   "title": "Prolongement de la ligne n° 9, de la porte de St-Cloud au pont de Sèvres",
+   "publisher": "Bibliothèques spécialisées et patrimoniales de la Ville de Paris",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Billancourt",
+    "Marcel Sembat"
+   ],
+   "content": "Notice catalographique des dossiers administratifs, cahiers des charges et documents de travaux relatifs à l'exécution du prolongement de la ligne 9 en banlieue ouest à travers Boulogne-Billancourt (stations Marcel Sembat, Billancourt et Pont de Sèvres).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://bibliotheques-specialisees.paris.fr/ark:/73873/FRCGMSUP-751045102-FG05C/B1969972",
+   "title": "Sondages géologiques exécutés place de l'Alma pour la ligne du métropolitain Porte de Saint-Cloud – Opéra (septembre-octobre 1912)",
+   "publisher": "Bibliothèques spécialisées et patrimoniales de la Ville de Paris (BHVP)",
+   "year": 1912,
+   "type": "data",
+   "stations": [
+    "Alma-Marceau",
+    "Iéna"
+   ],
+   "content": "Archive géotechnique recensant les campagnes de sondages exécutées en septembre-octobre 1912 autour de la place de l'Alma (foreurs Marion, Arrault, Brocher) en vue du tracé souterrain de la future ligne 9 dans les alluvions de la Seine.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/ACR0000726",
+   "title": "Notice Mérimée ACR0000726 — Station Alma-Marceau de la ligne 9 du métropolitain",
+   "publisher": "Ministère de la Culture (Plateforme ouverte du patrimoine — POP)",
+   "year": 2018,
+   "type": "text",
+   "stations": [
+    "Alma-Marceau"
+   ],
+   "content": "Fiche officielle du label Architecture contemporaine remarquable décrivant en détail l'aménagement intérieur « Motte-Andreu » réalisé dès 1974 par Paul Andreu et Joseph-André Motte à Alma-Marceau : conservation des carreaux biseautés sur la voûte, carreaux plats bleus sur les tympans et débouchés des couloirs d'accès, bandeau lumineux suspendu et banquettes maçonnées.",
+   "values": [
+    "format des carreaux de céramique biseautés d'origine conservés sur la voûte : 7,5 x 15 cm",
+    "format des carreaux plats de la rénovation Motte-Andreu (1974) : 10 x 20 cm"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.culture.gouv.fr/content/download/296668/pdf_file/Bilan%20ACR_BAT_24-08-2021.pdf?inLanguage=fre-FR&version=4",
+   "title": "Bilan du label Architecture contemporaine remarquable (ACR) en Île-de-France",
+   "publisher": "Ministère de la Culture (DRAC Île-de-France)",
+   "year": 2021,
+   "type": "text",
+   "stations": [
+    "Alma-Marceau"
+   ],
+   "content": "Rapport public du ministère de la Culture présentant les édifices labellisés ACR, incluant la station Alma-Marceau (ligne 9), distinguée en 2018 pour l'intégrité de sa rénovation intérieure de 1974 conçue par Paul Andreu et Joseph-André Motte.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086716",
+   "title": "Notice Mérimée PA00086716 — Sous-station Auteuil (2 bis rue Michel-Ange)",
+   "publisher": "Ministère de la Culture (Plateforme ouverte du patrimoine — POP)",
+   "year": 1992,
+   "type": "text",
+   "stations": [
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Notice Monument historique décrivant la sous-station électrique d'Auteuil construite en 1912 par l'architecte Paul Friesé au 2 bis rue Michel-Ange, immédiatement voisine de la station Michel-Ange - Auteuil et toujours exploitée par la RATP pour l'alimentation de traction du secteur.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/merimee/IA93000165",
+   "title": "Notice Mérimée IA93000165 — Place de la Croix-de-Chavaux, puis place Jacques-Duclos",
+   "publisher": "Ministère de la Culture / Région Île-de-France (Inventaire général du patrimoine culturel)",
+   "year": 2005,
+   "type": "text",
+   "stations": [
+    "Croix de Chavaux"
+   ],
+   "content": "Dossier de l'Inventaire général documentant l'opération de rénovation urbaine de la place de la Croix-de-Chavaux menée par l'architecte Claude Le Goas au-dessus et autour de la station de métro (centre urbain, commerces et espaces de circulation en surface).",
+   "values": [
+    "emprise de l'opération de rénovation urbaine de la Croix-de-Chavaux : 6,8 ha"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/acces/",
+   "title": "Référentiel des arrêts : Accès",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": 2026,
+   "type": "data",
+   "stations": [
+    "Alma-Marceau",
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Jeu de données géolocalisées officiel recensant l'ensemble des bouches et points d'accès (entrées/sorties, escaliers fixes, escaliers mécaniques, ascenseurs) des stations du métro francilien, mis à jour en continu.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "open"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/positionnement-dans-la-rame/",
+   "title": "Positionnement dans la rame",
+   "publisher": "Île-de-France Mobilités / RATP (Open Data)",
+   "year": 2025,
+   "type": "data",
+   "stations": [
+    "Alma-Marceau",
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Jeu de données RATP indiquant, quai par quai et par sens de circulation, la position longitudinale des accès de sortie et des couloirs de correspondance par rapport aux voitures et portes des rames.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "open"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/accessibilite-en-gare/",
+   "title": "Accessibilité en gare",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": 2026,
+   "type": "data",
+   "stations": [
+    "Alma-Marceau",
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Jeu de données ouvert décrivant le niveau d'accessibilité et les équipements de franchissement vertical (ascenseurs, notamment à Mairie de Montreuil, et cheminements PMR) des stations et gares d'Île-de-France.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "open"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/positions-geographiques-des-stations-du-reseau-ferre-ratp-idf",
+   "title": "Positions géographiques des stations du réseau ferré RATP",
+   "publisher": "Région Île-de-France / data.gouv.fr",
+   "year": 2016,
+   "type": "data",
+   "stations": [
+    "Alma-Marceau",
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Table géoréférencée publique des points d'arrêt du réseau ferré RATP issue de l'archive GTFS, fournissant les coordonnées exactes de chaque station de la ligne 9 et de la ligne 10.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte",
+   "seen": "open"
+  },
+  {
+   "url": "https://journals.openedition.org/acrh/7985",
+   "title": "Maîtriser l'espace public. Chrono-topographie anthropologique d'un affrontement, Charonne (8 février 1962) — Marie-Vic Ozouf-Marignier",
+   "publisher": "L'Atelier du Centre de recherches historiques (EHESS / OpenEdition Journals)",
+   "year": 2018,
+   "type": "plan",
+   "stations": [
+    "Charonne"
+   ],
+   "content": "Article scientifique analysant la topographie urbaine du carrefour boulevard Voltaire / rue de Charonne ainsi que la configuration spatiale de la bouche de métro, des grilles et de la volée de marches descendant vers la salle des billets lors du 8 février 1962, illustré de trois plans issus des travaux d'Alain Dewerpe.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://hal.science/hal-05752763",
+   "title": "Présentation de l'exposition et de son catalogue « Du premier métro au Grand Paris Express - Petite histoire de la géologie et grands travaux » — Philippe Le Vigouroux",
+   "publisher": "Travaux du Comité français d'Histoire de la Géologie (COFRHIGÉO) / Archive ouverte HAL",
+   "year": 2025,
+   "type": "text",
+   "stations": [
+    "Alma-Marceau",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Article en accès libre retraçant l'histoire des relevés stratigraphiques, puits de sondage et profils géologiques du métropolitain parisien (notamment les travaux d'Auguste Dollot dans les tranchées et souterrains des premières lignes) et les aléas géotechniques rencontrés dans le sous-sol francilien.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.montreuil.fr/services-et-demarches/urbanisme/reamenagement-de-la-croix-de-chavaux",
+   "title": "Réaménagement de la Croix-de-Chavaux",
+   "publisher": "Ville de Montreuil",
+   "year": 2026,
+   "type": "text",
+   "stations": [
+    "Croix de Chavaux"
+   ],
+   "content": "Page officielle de suivi du chantier de requalification de la place de la Croix-de-Chavaux (novembre 2024 – novembre 2025, inauguration le 6 décembre 2025, finitions en 2026), détaillant la réorganisation des abords immédiats, cheminements piétons et intermodalité bus autour des cinq accès de la station.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.montreuil.fr/sites/default/files/medias/document/2025/05/Presentation%20publique%203%20octobre%202023%20.pdf",
+   "title": "Réaménagement de la place de la Croix-de-Chavaux — Présentation publique du 3 octobre 2023",
+   "publisher": "Ville de Montreuil",
+   "year": 2023,
+   "type": "plan",
+   "stations": [
+    "Croix de Chavaux"
+   ],
+   "content": "Support officiel de réunion publique contenant les plans d'aménagement de surface de la place Jacques-Duclos / Croix-de-Chavaux, la localisation des accès au métro ligne 9, des arrêts de bus et des nouveaux espaces piétons.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.mrae.developpement-durable.gouv.fr/IMG/pdf/180412_mrae_avis_plu_montreuil_93_delibere.pdf",
+   "title": "Avis délibéré de la Mission régionale d'autorité environnementale d'Île-de-France sur la révision du PLU de Montreuil (93)",
+   "publisher": "Mission régionale d'autorité environnementale (MRAe) Île-de-France",
+   "year": 2018,
+   "type": "text",
+   "stations": [
+    "Croix de Chavaux",
+    "Mairie de Montreuil"
+   ],
+   "content": "Avis officiel de l'autorité environnementale portant sur le PLU de Montreuil, analysant notamment les secteurs d'aménagement de Croix de Chavaux et Mairie de Montreuil, la desserte par la ligne 9 et les risques géologiques liés au sous-sol (gypse et anciennes carrières).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.est-ensemble.fr/sites/default/files/carte_projets_transports_dc2020-avec_telepherique.pdf",
+   "title": "Carte des projets de transports en commun sur le territoire d'Est Ensemble",
+   "publisher": "Établissement public territorial Est Ensemble",
+   "year": 2020,
+   "type": "plan",
+   "stations": [
+    "Croix de Chavaux",
+    "Mairie de Montreuil"
+   ],
+   "content": "Carte institutionnelle présentant le maillage des transports lourds à Montreuil, dont la ligne 9 existante (Croix de Chavaux, Mairie de Montreuil) et le tracé envisagé de son prolongement vers l'est (Hauts-de-Montreuil / Murs à Pêches).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://amtuir.org/04_htu_metro_paris/cmp_1930_1939/images/815_cmp_1933_11_08_maraichers_9_ratp.htm",
+   "title": "Paris – Métro – Maraîchers – Ligne 9 – 1933 (archives photographiques RATP)",
+   "publisher": "AMTUIR (Musée des transports urbains, interurbains et ruraux)",
+   "year": 1933,
+   "type": "photo",
+   "stations": [
+    "Maraîchers"
+   ],
+   "content": "Photographie d'archive des quais neufs de la station Maraîchers peu avant sa mise en service de décembre 1933, accompagnée d'une notice expliquant la décision de la CMP de porter à 105 m la longueur de la quasi-totalité des nouvelles stations à partir de 1931 en vue de rames à 7 voitures.",
+   "values": [
+    "longueur des nouvelles stations CMP à partir de 1931 : 105 m (au lieu de 75 m, pour rames de 7 voitures)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://amtuir.org/04_htu_metro_paris/cmp_1939_1949/images/9606_1943_04_04_cmp_billancourt_9_ratp.htm",
+   "title": "Paris – Métro – Billancourt – Ligne 9 – 04/04/1943 (archives photographiques RATP)",
+   "publisher": "AMTUIR (Musée des transports urbains, interurbains et ruraux)",
+   "year": 1943,
+   "type": "photo",
+   "stations": [
+    "Billancourt"
+   ],
+   "content": "Photographie d'archive montrant la voûte de la station souterraine Billancourt percée de plein fouet lors des bombardements alliés visant les usines Renault, documentant la structure maçonnée et la faible épaisseur de recouvrement de la station.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.symbioz.net/index.php?id=42",
+   "title": "Le Renouveau du Métro — Tableau récapitulatif des rénovations de stations",
+   "publisher": "Symbioz",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Alma-Marceau",
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Tableau de suivi récapitulant station par station les dates précises de rénovation des couloirs et d'éclairage des quais dans le cadre du programme « Renouveau du métro » de la RATP (ex. Billancourt 2001, Jasmin 2005, Charonne, Iéna et Maraîchers 2006, Buzenval et Mairie de Montreuil 2008).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ligne_9_du_m%C3%A9tro_de_Paris",
+   "title": "Ligne 9 du métro de Paris",
+   "publisher": "Wikipédia",
+   "year": 2026,
+   "type": "text",
+   "stations": [
+    "Alma-Marceau",
+    "Billancourt",
+    "Buzenval",
+    "Charonne",
+    "Croix de Chavaux",
+    "Exelmans",
+    "Iéna",
+    "Jasmin",
+    "La Muette",
+    "Mairie de Montreuil",
+    "Maraîchers",
+    "Marcel Sembat",
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Notice encyclopédique détaillée sourcée par les ouvrages de Jean Robert, Jean Tricoire et Le Génie civil (1921), décrivant les ouvrages particuliers de la ligne : passage profond sous le collecteur Marceau place de l'Alma, plafond métallique de La Muette, raccordement M9–M10 entre Jasmin et Michel-Ange - Auteuil, longueurs de quais (75 m et 105 m) et arrière-gare à trois voies de garage de Mairie de Montreuil.",
+   "values": [
+    "profondeur du tunnel sous la place de l'Alma (passage sous le collecteur Marceau) : 14 m",
+    "longueur du prolongement Porte de Montreuil – Mairie de Montreuil (1937) : 2 570 m",
+    "longueur de l'interstation La Muette – Rue de la Pompe : 923 m",
+    "distance entre Robespierre et Croix de Chavaux : 900 m",
+    "longueur des quais sur la section 1922-1923 (Exelmans, Michel-Ange - Auteuil, Jasmin, La Muette, Iéna, Alma-Marceau) : 75 m",
+    "longueur des quais sur les prolongements 1933-1937 (Charonne, Buzenval, Marcel Sembat, Billancourt, Croix de Chavaux, Mairie de Montreuil) : 105 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Fontis_Place_de_l%27Alma_8_novembre_1915.jpg",
+   "title": "Fontis Place de l'Alma 8 novembre 1915 (Agence Rol)",
+   "publisher": "Agence Rol / Wikimedia Commons",
+   "year": 1915,
+   "type": "photo",
+   "stations": [
+    "Alma-Marceau"
+   ],
+   "content": "Photographie de presse historique documentant le fontis survenu le 8 novembre 1915 place de l'Alma lors du percement profond du tunnel de la ligne 9 dans la nappe phréatique sous le collecteur Marceau, qui imposa la reconstruction avec un profil renforcé à piédroits verticaux.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Jasmin_(m%C3%A9tro_Paris)_mezzanine_par_Cramos.JPG",
+   "title": "Jasmin (métro Paris) mezzanine",
+   "publisher": "Wikimedia Commons (Cramos)",
+   "year": 2014,
+   "type": "photo",
+   "stations": [
+    "Jasmin"
+   ],
+   "content": "Vue intérieure montrant la configuration rare de la station Jasmin : une salle de distribution en mezzanine située à l'extrémité nord, surplombant directement les deux voies et les quais de 75 m sous voûte elliptique.",
+   "values": [
+    "longueur des quais de Jasmin : 75 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 3.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:La_Muette_-_Ligne_9_-_2025_-_Hall_d%27accueil.jpg",
+   "title": "La Muette - Ligne 9 - 2025 - Hall d'accueil",
+   "publisher": "Wikimedia Commons (Métroën)",
+   "year": 2025,
+   "type": "photo",
+   "stations": [
+    "La Muette"
+   ],
+   "content": "Photographie intérieure récente du hall d'accueil en mezzanine de la station La Muette surplombant les voies au nord, rendant visibles les poutres métalliques et voûtains en briques du tablier couvrant la station à fleur de sol.",
+   "values": [
+    "longueur des quais de La Muette : 75 m"
+   ],
+   "access": "free",
+   "license": "CC0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Station_Michel_Ange_Auteuil_M%C3%A9tro_Paris_Ligne_10_-_Paris_XVI_(FR75)_-_2022-07-04_-_1.jpg",
+   "title": "Station Michel-Ange - Auteuil (Ligne 10) — quai central et raccordement M9–M10",
+   "publisher": "Wikimedia Commons (Chabe01)",
+   "year": 2022,
+   "type": "photo",
+   "stations": [
+    "Michel-Ange - Auteuil"
+   ],
+   "content": "Vue intérieure de la demi-station de la ligne 10 à Michel-Ange - Auteuil (boucle d'Auteuil), illustrant son unique quai central de 75 m en îlot bordé au sud par la voie voyageurs et au nord par la voie de raccordement de service avec la ligne 9 isolée derrière une grille.",
+   "values": [
+    "longueur du quai central de la ligne 10 à Michel-Ange - Auteuil : 75 m"
+   ],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Buzenval_-_Ligne_9_-_2026_-_Hall_d%27accueil_(1).jpg",
+   "title": "Buzenval - Ligne 9 - 2026 - Hall d'accueil",
+   "publisher": "Wikimedia Commons (Métroën)",
+   "year": 2026,
+   "type": "photo",
+   "stations": [
+    "Buzenval"
+   ],
+   "content": "Photographie intérieure récente de la salle de distribution souterraine de la station Buzenval, desservie par l'accès principal n° 1 intégré au rez-de-chaussée de l'immeuble Art déco du 35 rue de Buzenval.",
+   "values": [],
+   "access": "free",
+   "license": "CC0",
+   "seen": "open"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 1133
+}

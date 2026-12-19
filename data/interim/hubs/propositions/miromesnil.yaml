@@ -1,0 +1,87 @@
+# Propositions pour le Modeleur : pôle miromesnil (Miromesnil : M9, M13). Documentaliste, 2026-12-14, lot deux_lignes_a_equipements.
+# Faits : data/interim/documentalist/deux_lignes_a_equipements_faits.jsonl (dla_eq_024 à dla_eq_050) et faits plus
+# anciens (hl_069 à hl_073, m9_031, m9_032, v4_m13_f019, or_041). Cotes : lues sur la planche cotée du bulletin RATP de
+# mai-juillet 1973 (p. 10) : cotes ÉCRITES, repère non écrit, non converties ; seules leurs différences servent.
+#
+# Ce qu'OpenStreetMap décrit : pôle sans intérieur exporté (1 objet souterrain retenu). Diagnostic : quais M9 level -2,
+# quais M13 sans level ; 4 escaliers, aucun escalier mécanique.
+#
+# ORDRE VERTICAL : M13 sous la M9, perpendiculaire (hl_072, source de première main 1973 ; m9_031 et v4_m13_f019 Wikipédia).
+# HAUTEUR ENTRE LES DEUX LIGNES (planche de 1973, même repère) :
+#   quai M9 25,31 (coupe IJ) - quai M13 19,35 (coupe GH) = 5,96 m (dla_eq_045) ;
+#   rail M9 24,48 - rail M13 18,50 = 5,98 m (dla_eq_046, objets « rail » supposés) ;
+#   texte : salles d'échanges « au niveau » des quais M9 (25,60) et escaliers mécaniques de 6,25 m vers les quais M13
+#   (hl_070, hl_071) ; 25,60 - 19,35 = 6,25 : recoupement exact. Écart quai M9 25,31 / 25,60 : 0,29 m, gardé.
+# Ensemble à trois niveaux : salle des billets 28,60 ; salles d'échanges et quais M9 25,60 ; quais M13 19,35.
+
+propositions:
+
+- id: dla_mir_salle_billets_1973
+  link_kind: hall
+  station: miromesnil
+  display_name: salle des billets de 1973 (au-dessus de l'allongement de la station M9)
+  written:
+    - "niveau 28,60, au-dessus du prolongement de la station M9 (hl_069 ; cote de figure dla_eq_041)"
+    - "plafond 30,97, hauteur 2,37 m (dla_eq_042, dla_eq_047)"
+    - "deux débouchés aux angles de la rue La Boétie et des avenues Percier et Delcassé (dla_eq_034) = accès 1 et 2, escaliers en courbe (Wikipédia, dla_eq_029)"
+    - "rue La Boétie à 32,35 (dla_eq_043) : 3,75 m de la rue au sol de la salle (différence de deux cotes de la même coupe)"
+  assumed: "longueur et largeur (non écrites ; ne pas mesurer sur la planche), position exacte au-dessus de l'extrémité ouest de la M9"
+  osm: "Non décrite. Ajout possible : salle documentée, niveau relatif écrit (+3,00 m au-dessus des quais M9 selon le texte ; +3,29 m selon les cotes de figure)."
+  action: ajouter (salle documentée ; niveau relatif écrit, emprise supposée)
+
+- id: dla_mir_salles_echanges
+  link_kind: hall
+  station: miromesnil
+  display_name: deux salles d'échanges (« salles intermédiaires »), de part et d'autre de la M9, au-dessus de la station M13
+  written:
+    - "niveau 25,60, au niveau des quais M9, au-dessus de la station M13 (hl_070 ; cote de figure dla_eq_038)"
+    - "chacune reliée à un quai M9 par de courts couloirs à niveau (dla_eq_031)"
+    - "chacune reliée à la salle des billets par un escalier fixe et un escalier mécanique de 3 m (dla_eq_030)"
+    - "chacune reliée à chaque quai M13 par un escalier fixe (descente) et un escalier mécanique de 6,25 m (hl_071)"
+    - "six escaliers mécaniques au total (dla_eq_048)"
+  assumed: "dimensions des salles"
+  osm: "Non décrites. Ajouter deux salles au niveau des quais M9, une de chaque côté des voies M9, au-dessus de l'axe de la M13."
+  action: ajouter (deux salles documentées, niveau = quais M9)
+
+- id: dla_mir_em_echanges_quais_m13
+  link_kind: link
+  station: miromesnil
+  display_name: escaliers mécaniques (6,25 m) et escaliers fixes des salles d'échanges vers les quais M13
+  written:
+    - "élévation 6,25 m (hl_071) = 25,60 - 19,35 (dla_eq_038, dla_eq_036)"
+  assumed: "longueur en plan (à déduire de 6,25 m et d'une pente type de 30° : à étiqueter heuristique)"
+  osm: "Rien dans OSM. Quatre escaliers mécaniques montants (un par salle et par quai) et quatre escaliers fixes."
+  action: ajouter (dénivelée écrite)
+
+- id: dla_mir_em_billets_echanges
+  link_kind: link
+  station: miromesnil
+  display_name: escaliers mécaniques (3 m) et fixes entre la salle des billets et chaque salle d'échanges
+  written:
+    - "3 m d'élévation (dla_eq_030) = 28,60 - 25,60"
+  assumed: "position en plan"
+  osm: "Rien dans OSM."
+  action: ajouter (dénivelée écrite)
+
+- id: dla_mir_salle_recettes_1963
+  link_kind: hall
+  station: miromesnil
+  display_name: salle des recettes en mezzanine de 1963, côté rue de Miromesnil (accès d'origine de la M9)
+  written:
+    - "19,20 x 10,30 m, en mezzanine, contrôle unique (dla_eq_024, dla_eq_025) ; avant 1963 : 7,50 x 8,50 m (dla_eq_026)"
+    - "entrée de 3 m en pan coupé dans un immeuble à l'angle Miromesnil / La Boétie (dla_eq_027) ; deux escaliers spécialisés sur le trottoir impair de la rue La Boétie (dla_eq_028), probablement l'accès 3 actuel (dla_eq_029)"
+  disagreements: ["date des nouveaux accès : 1963 (bulletin 1963) ou « 1958 et 1960 » (bulletin 1974, dla_eq_049)"]
+  assumed: "niveau (mezzanine : entre la rue et les quais M9, au-dessus de l'extrémité est des quais), position, orientation (longueur supposée le long de la rue La Boétie)"
+  osm: "Non décrite. Ajout possible (dimensions écrites, niveau et position supposés)."
+  action: ajouter (salle documentée, dimensions écrites)
+
+- id: dla_mir_hauteur_m9_m13
+  link_kind: constraint
+  station: miromesnil
+  display_name: écart vertical entre les quais M9 et M13
+  written:
+    - "5,96 m entre les cotes des quais (dla_eq_045) ; 5,98 m entre les cotes de roulement (dla_eq_046) ; 6,25 m entre le niveau écrit des quais M9 (25,60) et le quai M13 (19,35)"
+  disagreements: ["5,96 m (cotes de figure) ou 6,25 m (niveau du texte) : garder les deux, médiane 6,1 m, sigma élargi à 0,3 m (règle de la section 5)"]
+  assumed: "rien d'autre"
+  osm: "Quais M13 sans level dans OSM : cette contrainte donne le niveau relatif des quais M13."
+  action: contrainte « M13 sous M9 de 5,96 à 6,25 m »

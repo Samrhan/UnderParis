@@ -1,0 +1,66 @@
+# Entités proposées par le lecteur de documents, lot apport_avp_l14n_livret2_a
+# (Société du Grand Paris, avant-projet du maître d'ouvrage des lignes 14 Nord, 16, 17 Sud, livret 2, pages 1 à 194, 16 juin 2017).
+# ENTITES.yaml ne couvre que Châtelet-Les Halles : aucune entité ne convient. Dans le .jsonl, `entites` reste vide et
+# `entites_proposees` porte les identifiants ci-dessous ; `station` = identifiant de
+# data/interim/document_campaign/stations_modele.txt. ENTITES.yaml n'est pas modifié.
+source_id: apport_170616_avp_du_maitre_d_ouvrage_lignes_14_sud_livret_2_1_194
+proposed_entities:
+- id: gpe_l16_l17_l14n_gares
+  display_name: Ensemble des neuf gares de l'opération lignes 14 Nord, 16, 17 Sud (règles de conception communes)
+  type: group
+  alias: [neuf gares des lignes 14 Nord, 16 et 17 Sud]
+  station: null
+  note: Groupe porteur des règles générales (largeur de quai, profondeur max des quais) ; pas un objet physique.
+- id: gpe_gare_saint_denis_pleyel
+  display_name: Gare Grand Paris Express Saint-Denis Pleyel (lignes 14, 15, 16, 17)
+  type: rail_station
+  alias: [Saint-Denis Pleyel, St Denis Pleyel, Saint-Denis-Pleyel]
+  station: saint_denis_pleyel
+- id: rerd_stade_de_france_saint_denis
+  display_name: Gare SNCF Stade de France - Saint-Denis (RER D)
+  type: rail_station
+  alias: [gare SNCF Stade de France St Denis]
+  station: null
+  note: Pas dans stations_modele.txt sous ce nom ; à rapprocher si la station existe dans le modèle.
+- id: l16_gare_sevran_livry
+  display_name: Gare ligne 16 de Sevran-Livry (Grand Paris Express)
+  type: rail_station
+  alias: [gare de Sevran-Livry, gare Grand Paris Express de Sevran Livry]
+  station: sevran_livry
+  floor_level: [RDC 57.15, N-1 50.70, N-2 43.90, N-3 quais 36.87]
+- id: rerb_gare_sevran_livry
+  display_name: Gare RER B de Sevran-Livry (existante, en surface)
+  type: rail_station
+  alias: [gare RER de Sevran-Livry, gare ferroviaire de Sevran-Livry, gare SNCF existante]
+  station: sevran_livry
+- id: rerb_sevran_livry_passage_souterrain_1
+  display_name: Passage souterrain 1 (existant, est) sous les voies de Sevran-Livry
+  type: corridor
+  alias: [passage sous voies RER existant, souterrain est existant, souterrain central, passage souterrain 1]
+  station: sevran_livry
+- id: rerb_sevran_livry_passage_souterrain_2
+  display_name: Passage souterrain 2 (créé, ouest) sous les voies de Sevran-Livry
+  type: corridor
+  alias: [passage souterrain ouest créé, nouveau souterrain, deuxième passage souterrain, passage souterrain 2]
+  station: sevran_livry
+- id: rerb_sevran_livry_emergence_nord
+  display_name: Émergence nord de Sevran-Livry (rue d'Estienne d'Orves, le long du quai 3)
+  type: access
+  alias: [Émergence Nord, émergence créée au nord du faisceau]
+  station: sevran_livry
+- id: l16_gare_sevran_beaudottes
+  display_name: Gare ligne 16 de Sevran-Beaudottes (Grand Paris Express)
+  type: rail_station
+  alias: [gare de Sevran-Beaudottes, gare de la ligne M16, gare du métro Grand Paris Express]
+  station: sevran_beaudottes
+  floor_level: [N0 56.30, N-1 49.40, N-2 42.76 ou 43.20, N-3 37.51 ou 37.90, N-4 32.61 ou 32.95, N-5 quais 26.81 ou 27.15]
+- id: rerb_gare_sevran_beaudottes
+  display_name: Gare RER B de Sevran-Beaudottes (existante, souterraine en ouvrage cadre)
+  type: rail_station
+  alias: [gare RER B existante, gare actuelle, ouvrage cadre]
+  station: sevran_beaudottes
+- id: rerb_sevran_beaudottes_paso
+  display_name: Passage souterrain sous l'ouvrage cadre du RER B à Sevran-Beaudottes (correspondance avec la ligne 16)
+  type: corridor
+  alias: [PaSo, passage sous voies, nouveau souterrain sous le cadre du RER B, passage SNCF, PASO sous le RER B]
+  station: sevran_beaudottes

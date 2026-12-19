@@ -1,0 +1,166 @@
+# Fiche de propositions pour le Modeleur : pôle gare_de_lyon (M1, M14, RER A, RER D, gare de surface).
+# Lot documentaliste « gare_de_lyon_equipements », 2026-12-13. Format inspiré des en-têtes de
+# data/interim/hubs/documented_halls.yaml et correspondances_documentees.yaml ; ce fichier n'est lu par aucun code.
+#
+# Pour chaque salle ou liaison : ce qui est ÉCRIT (avec les faits qui le portent), ce qui reste SUPPOSÉ, les désaccords
+# (gardés, non tranchés) et ce qu'OpenStreetMap semble déjà décrire (data/interim/parts/features_hubs.parquet,
+# reports/hub_interiors.md).
+#
+# Faits cités : gdl_eq_* (ce lot, data/interim/documentalist/gare_de_lyon_equipements_faits.jsonl) et faits antérieurs
+# (hl_*, hlra_*, campagne_rer_a_*, rer_de_*, rer_a_gdl_vdf_*, apport_gares_poles_gdl_*, v4_f_*, hgc1900_m1_*).
+#
+# Méthode « équipements → hauteurs » : AUCUNE hauteur d'élévation d'escalier mécanique, aucun nombre de marches, aucun
+# temps de parcours n'est écrit dans les documents trouvés pour ce pôle. Les écarts de hauteur ci-dessous viennent de
+# DIFFÉRENCES DE DEUX COTES ÉCRITES SUR UNE MÊME FIGURE (coupe du bulletin RATP de sept.-oct. 1977, PDF p. 18, faits
+# hlra_051 à hlra_058 ; ou PDF p. 87, hlra_044 à hlra_048), comme le permet niveau.relatif_quai. Repère des cotes :
+# « NGF probable » (non écrit sur la p. 18 ; écrit NGF dans le texte p. 86-87, hl_040 à hl_042).
+#
+# Échelle OSM du pôle (reports/hub_interiors.md) : level -2 = salle d'échanges (OSM : « Espace de correspondance RER &
+# Métro » et zones d'accès), level -3 = quais RER D, level -4 = quais RER A, level -1 = « Connexion espace RER - Métro
+# ligne 1 ». Le modèle met le level -2 à 27,4 m ; les cotes écrites du plancher de la salle sont 25,95 et 26,10.
+# OSM ne relie pas les quais de la M14 (« correspondance supposée M1/RER A/RER D - M14 » dans le modèle).
+
+hub: gare_de_lyon
+station: gare_de_lyon
+
+written_deviations:          # différences de deux cotes d'une même figure (aucune conversion de repère)
+- {from: quai RER A, to: quai RER D (SNCF banlieue), dz_m: 6.20, elevations: [14.90, 21.10], facts: [hlra_051, hlra_052], figure: "bulletin RATP 1977, PDF p. 18"}
+- {from: quai RER A, to: "sol de la salle des échanges", dz_m: 11.20, elevations: [14.90, 26.10], facts: [hlra_051, hlra_053], figure: "PDF p. 18"}
+- {from: quai RER D, to: "sol de la salle des échanges", dz_m: 5.00, elevations: [21.10, 26.10], facts: [hlra_052, hlra_053], figure: "PDF p. 18"}
+- {from: "sol de la salle des échanges", to: "sol du niveau technique", dz_m: 4.10, elevations: [26.10, 30.20], facts: [hlra_053, hlra_054], figure: "PDF p. 18"}
+- {from: "sol de la salle des échanges", to: "sol du hall d'arrivées (niveau rue de Bercy)", dz_m: 7.65, elevations: [26.10, 33.75], facts: [hlra_053, hlra_055], figure: "PDF p. 18"}
+- {from: "plancher de la salle d'échanges", to: "plancher du hall d'arrivées", dz_m: 7.60, elevations: [25.95, 33.55], facts: [hlra_047, hlra_045], figure: "PDF p. 87 (autre coupe)"}
+written_non:
+- "Écart parvis (38,65, gdl_eq_022, texte p. 85) - hall (33,75, coupe p. 18) : figures différentes, donc pas un écart écrit."
+- "Cote des quais de la M14 : non trouvée. Cote de la mezzanine de la ligne 1 : non trouvée."
+- "Hauteur d'élévation, nombre de marches et longueur d'aucun escalier mécanique : non trouvés."
+
+halls:
+
+- id: gdl_salle_echanges
+  proposed_entity: gdl_salle_echanges_n26
+  display_name: salle d'échanges RATP (RER A, RER D, M14 ; vers M1 et gare de surface)
+  state: existing
+  written:
+    - "existence, au-dessus du niveau SNCF (hl_036), troisième niveau de l'ouvrage (hl_038), « niveau 26 » (campagne_rer_a_021, rer_a_gdl_vdf_002, rer_a_gdl_vdf_006)"
+    - "plancher à 25,95 (hlra_047, coupe p. 87) ou sol à 26,10 (hlra_053, coupe p. 18) ; quai RER A + 11,20 m (écart écrit p. 18)"
+    - "escaliers mécaniques vers les deux stations (gdl_eq_013), vers le quai RER A (gdl_eq_016, gdl_eq_017)"
+    - "accès traversant la rue de Bercy en son milieu (gdl_eq_012 ; « Accès Bercy » sur la coupe, hlra_060)"
+    - "réaménagement RATP pour 2032, liaison à la rue de Bercy dès 2029 (gdl_eq_032, apport_gares_poles_gdl_014)"
+  assumed:
+    - "emprise : l'ouvrage commun (largeur intérieure 40,50 m, hlra_049 ; 41,70 m hors œuvre, hl_078) ; longueur de la salle non écrite"
+  disagreements:
+    - "cote du sol 25,95 (p. 87) ou 26,10 (p. 18) : écart 0,15 m, garder les deux (médiane 26,03, sigma 0,15)"
+    - "longueur : 315 m pour l'ouvrage (hl_078) ; 225 m inscrit sur le plan de 1974 sans objet lisible (gdl_eq_014)"
+  osm: "déjà décrite (salle level -2 « Espace de correspondance RER & Métro », zones d'accès RER D, RER A et D, M14, « Zone d'échange RER Galerie Diderot »). Ne pas doubler : annoter la salle OSM avec la cote écrite ; proposer niveau.relatif_quai {ligne: RER A, dz: 11.20, sigma_ecart: 0.15}."
+
+- id: gdl_gare_souterraine_banlieue
+  proposed_entity: gdl_quais_rer_d
+  display_name: gare SNCF souterraine de banlieue (quais RER D)
+  state: existing
+  written:
+    - "quatre voies, deux quais, au-dessus de la station RER (hl_035, v4_f_027) ; quai à 21,10 (hlra_052), plancher 19,70 (hl_041, hlra_056) ; quai RER A + 6,20 m"
+    - "onze appareils élévateurs reportés à 1981, à l'arrivée des lignes SNCF en souterrain (gdl_eq_019)"
+  assumed: ["nombre et place des escaliers mécaniques vers la salle"]
+  osm: "quais level -3 déjà décrits ; le modèle place le level -3 à 23,8 m, la cote écrite du quai est 21,10."
+
+- id: gdl_mezzanine_m1
+  proposed_entity: gdl_mezzanine_m1
+  display_name: mezzanine / salle des billets de la ligne 1 sous le terre-plein (parvis) de la gare
+  state: existant (projet 1974, présente sur la maquette de 1977)
+  written:
+    - "mezzanine d'accès formant salle de recettes et contrôle, près de la station de la ligne 1, sous le terre-plein (gdl_eq_007)"
+    - "exactement au-dessus de la station prévue (non construite) de la ligne 5 (gdl_eq_008)"
+    - "couloirs vers le fond de gare SNCF, les quais M1 et le parvis (gdl_eq_015) ; salle des billets et couloirs sous le fond de gare sur la maquette (gdl_eq_024)"
+  assumed: ["niveau (entre la rue et les quais M1, non écrit) ; emprise ; dimensions"]
+  osm: "probablement la salle level -1 « Connexion espace RER - Métro ligne 1 » : rapprochement supposé ; ne pas créer d'objet nouveau, annoter."
+
+- id: gdl_hall3
+  proposed_entity: gdl_hall3
+  display_name: hall 3 (ancienne salle Méditerranée)
+  state: existing
+  written:
+    - "relie la gare grandes lignes à la gare souterraine (gdl_eq_028)"
+    - "sous les voies du hall 1, perpendiculaire à elles, accès au début des voies du hall 2 (gdl_eq_029)"
+    - "accès hall 3 depuis la rue de Bercy (apport_gares_poles_gdl_003, apport_gares_poles_gdl_013) ; passerelle face au hall 3 (gdl_eq_039) ; galerie projetée entre galerie Diderot et hall 3 (gdl_eq_040)"
+  assumed:
+    - "niveau : niveau rue de Bercy (N33) probable, non écrit"
+    - "rapprochement avec la galerie « sous l'extrémité du bâtiment » du projet de 1974 (gdl_eq_011) : non écrit"
+  osm: "aucune salle « hall 3 » parmi les objets exportés : objet à proposer, emprise et niveau supposés."
+
+links:
+
+- id: gdl_rer_a_salle
+  from: quai RER A
+  to: salle d'échanges
+  state: existing
+  written: ["escaliers mécaniques directs (gdl_eq_016 chantier 1976, gdl_eq_017 photo 1977) ; dénivelée = 11,20 m (écart écrit, hlra_051/053)"]
+  assumed: ["nombre d'appareils, position, longueur en plan (non écrite)"]
+  osm: "20 escaliers mécaniques au level -4 et 17 au level -3 dans l'export : liaisons probablement déjà tracées ; contrôler que leur dénivelée totale vaut 11,20 m ± 0,2."
+
+- id: gdl_rer_a_rer_d
+  from: quai RER A
+  to: quais RER D
+  state: existing
+  written: ["« de nombreux » escaliers mécaniques (gdl_eq_005, projet 1973) ; échanges quai à quai verticaux (gdl_eq_025) ; dénivelée 6,20 m (hlra_051/052)"]
+  assumed: ["nombre, place"]
+  osm: "probablement tracé (escaliers level -4 → -3)."
+
+- id: gdl_salle_rue_bercy
+  from: salle d'échanges
+  to: niveau rue de Bercy (hall d'arrivées, N33)
+  state: "existant (escaliers mécaniques et ascenseurs, gdl_eq_018) ; projeté 2025-2029 (deux liaisons nouvelles)"
+  written:
+    - "dénivelée 7,65 m (hlra_053/055) ou 7,60 m (hlra_045/047)"
+    - "projet : un escalier fixe et un double escalier mécanique (gdl_eq_031) ; deux circulations verticales (apport_gares_poles_gdl_010), escalier fixe côté galerie Diderot (apport_gares_poles_gdl_011) ; deux escaliers (rer_de_040, campagne_rer_a_025) ; trémies (campagne_rer_a_029 ; deux trémies existantes ouvertes, gdl_eq_036)"
+  assumed: ["position en plan des liaisons existantes ; le niveau technique (30,20) est traversé sans arrêt (non écrit)"]
+  disagreements: ["7,65 (p. 18) ou 7,60 m (p. 87) : garder les deux"]
+  osm: "liaisons vers la surface présentes (46 débouchés) ; les liaisons projetées n'existent pas encore : etat projete, ne pas tracer comme existantes."
+
+- id: gdl_rer_m1
+  reference_table: gare_de_lyon_rer_m1 (correspondances_documentees.yaml, déjà tracée)
+  from: salle d'échanges du RER (sous la rue de Bercy, au sud-ouest)
+  to: mezzanine de la ligne 1 (sous le boulevard Diderot, au nord-est)
+  written:
+    - "sens de la traversée : M1 au nord-est, RER et M14 au sud-ouest (gdl_eq_030)"
+    - "deux galeries superposées en tête des quais SNCF : l'inférieure avec escaliers mécaniques et trottoir roulant de 70 m (hl_079) ; la supérieure large de 20 m (gdl_eq_009), reliée aux quais SNCF par des escaliers en tête des quais (gdl_eq_010)"
+    - "trois trottoirs roulants d'environ 80 m prévus (gdl_eq_020, hl_049)"
+    - "couloirs sous le fond de gare (gdl_eq_015, gdl_eq_024)"
+  assumed: ["tracé ; existence actuelle des trottoirs roulants (aucun texte récent trouvé) ; niveau des galeries"]
+  disagreements:
+    - "un trottoir de 70 m (1974) ou trois d'environ 80 m (1977) : borne basse de longueur 70 m, médiane 75 m déjà retenue"
+  osm: "le modèle trace une liaison de 20,6 m, très inférieure à la longueur d'équipement écrite (écart déjà signalé) : proposer longueur minimale 70 m."
+
+- id: gdl_m14_salle
+  from: quai M14 (milieu du quai central)
+  to: salle d'échanges du RER
+  state: existant (accès mis en service le 16 décembre 2011 selon Wikipédia)
+  written:
+    - "accès en milieu de quai rejoignant une passerelle au-dessus des voies de la M14, qui débouche dans la salle d'échanges (gdl_eq_026)"
+    - "projet RATP : trois séries d'escaliers et remplacement de l'ascenseur (apport_gares_poles_gdl_006)"
+    - "ordre vertical sur l'axonométrie AREP : salle d'échange, puis M14, puis RER D, puis RER A (rer_a_gdl_vdf_008)"
+  assumed: ["cote du quai M14 (non trouvée) ; la passerelle est-elle au niveau de la salle (26) ou en dessous : non écrit"]
+  osm: "OSM ne relie pas la M14 : liaison à tracer comme documentée (passerelle + escalier vers le quai), niveau supposé."
+
+- id: gdl_rue_allee_bercy
+  from: niveau rue de Bercy (N33)
+  to: allée de Bercy sur la dalle (N38 ; parvis à 38,65, gdl_eq_022)
+  state: projected
+  written: ["nouvel escalier (gdl_eq_034)"]
+  assumed: ["dénivelée (aucun écart écrit sur une même figure)"]
+  osm: "hors souterrain."
+
+- id: gdl_acces_van_gogh
+  from: rue de Bercy (203 et face au 205)
+  to: souterrain (niveau d'arrivée non écrit)
+  state: existing
+  written: ["un escalier mécanique montant, un descendant (gdl_eq_027)"]
+  assumed: ["niveau d'arrivée, hauteur"]
+
+other_facts_line_1:
+- "Quai direction Neuilly : 7 m avant élargissement (gdl_eq_002), élargi de 3,50 m en 1968 (gdl_eq_003) ; coupe de 1900 : quais de 6,00 m (hgc1900_m1_066) : désaccord gardé."
+- "Escalier de 4,5 m de large à l'extrémité aval du quai direction Neuilly (gdl_eq_001) ; passerelle et escalier vers ce quai (gdl_eq_004)."
+
+disagreements_general:
+- "Nombre de niveaux : 4 souterrains (gdl_eq_023), 5 (hl_038), 6 avec bâtiments éventuels (hl_078), six niveaux de sous-sol (campagne_rer_a_028) : décomptes différents, gardés."
+- "Surfaces de circulation nouvelles : 2 000 m² (2025, gdl_eq_033), 3 000 m² (2019, gdl_eq_038), 8 200 m² sous la dalle (2023, apport_gares_poles_gdl_008) : périmètres différents."

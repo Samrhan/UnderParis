@@ -1,0 +1,4092 @@
+[
+ {
+  "id": "cl_ap_0001",
+  "verdict": "agreement",
+  "rationale": "« 5,8 km de nouvelles voies » p1 : longueur de voies du prolongement Saint-Lazare – Mairie de Saint-Ouen (ouvert en décembre 2020), pas d’un tunnel.",
+  "correction": {},
+  "type": "length",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0002",
+  "verdict": "agreement",
+  "rationale": "Image p1 : Porte de Clichy porte RER C, Métro 13 et Tram 3b sur le plan.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0003",
+  "verdict": "agreement",
+  "rationale": "Image p1 : Clichy Saint-Ouen porte RER C sur le plan.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0004",
+  "verdict": "agreement",
+  "rationale": "Image p1 : Mairie de Saint-Ouen porte Métro 13.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0005",
+  "verdict": "agreement",
+  "rationale": "Image p1 : Pont Cardinet porte Train J et L.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0006",
+  "verdict": "agreement",
+  "rationale": "« 1,9 km de nouvelles voies » p1 : prolongement de M4 vers Bagneux (ouvert en 2022), longueur de voies.",
+  "correction": {},
+  "type": "length",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0007",
+  "verdict": "imprecise",
+  "rationale": "Image p1 : Métro 15 (2025) au terminus Bagneux, en projet. Mais station_id « bagneux » est la gare du RER B : la station de M4 est bagneux_lucie_aubrac.",
+  "correction": {
+   "station_id": "bagneux_lucie_aubrac"
+  },
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": "script",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0012",
+  "verdict": "agreement",
+  "rationale": "Image p2 (plan « Découpage du projet ») : « 4. Souterrain Château Landon », trait 4 le long de l’extrémité nord des quais. Projet (mise en service annoncée 2024, non attestée).",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0013",
+  "verdict": "agreement",
+  "rationale": "Image p2 (plan « Découpage du projet ») : « 5. Mise en accessibilité des quais 6 à 12 », traits 5 partant du souterrain 4 vers les quais (le texte p2 dit quais 5 à 12). Projet (mise en service annoncée 2024, non attestée).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0014",
+  "verdict": "agreement",
+  "rationale": "Image p2 (plan « Découpage du projet ») : « 9. Nouvel ouvrage souterrain », repère 9 entre la gare du Nord et le hall 8. Projet (mise en service annoncée 2024, non attestée).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0015",
+  "verdict": "agreement",
+  "rationale": "Image p2 (plan « Découpage du projet ») : « 10. Connexion Magenta », repère 10 côté Magenta. Projet (mise en service annoncée 2024, non attestée).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0016",
+  "verdict": "agreement",
+  "rationale": "Image p2 (plan « Découpage du projet ») : « 8. Bâtiment 50 Alsace – Hall voyageur », repère 8 entre l’ouvrage 9 et la remontée 6. Projet (mise en service annoncée 2024, non attestée).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0017",
+  "verdict": "agreement",
+  "rationale": "Image p2 (plan « Découpage du projet ») : « 6. Remontée Entre-Deux », repère 6 du hall 8 vers le souterrain 4. Projet (mise en service annoncée 2024, non attestée).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0018",
+  "verdict": "agreement",
+  "rationale": "Image p2 (plan « Découpage du projet ») : « 7. Cours Rez de quai », libellé seul, sans cote : niveau qualitatif. Projet (mise en service annoncée 2024, non attestée).",
+  "correction": {},
+  "type": "floor_level",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0019",
+  "verdict": "agreement",
+  "rationale": "Image p2 (plan « Découpage du projet ») : « 2. Mécanisation – Escalier Monumental », repère 2 sur le lien rue d’Alsace. Projet (mise en service annoncée 2024, non attestée).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0020",
+  "verdict": "agreement",
+  "rationale": "Image p2 (plan « Découpage du projet ») : « 3. Liaison Balcon Vert – Passerelle », repère 3 au nord du lien de surface. Projet (mise en service annoncée 2024, non attestée).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0032",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « designing the future La Défense station beneath the CNIT » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0011"
+ },
+ {
+  "id": "cl_ap_0042",
+  "verdict": "agreement",
+  "rationale": "« reliant Courbevoie à la gare Haussmann–Saint-Lazare » p1.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0050",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « hall reliant la gare au RER C et au Palais des Congrès » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0047"
+ },
+ {
+  "id": "cl_ap_0051",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « hall de correspondance entre la ligne 1 du métro, le RER C » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0048"
+ },
+ {
+  "id": "cl_ap_0054",
+  "verdict": "agreement",
+  "rationale": "SVG : 4 libellés de quais. Leur ordre réel sur le dessin (axe vertical) est quai 1, quai 3, quai 4, quai 2. La citation n’est pas dans cet ordre, ce que Claude signale.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0055",
+  "verdict": "agreement",
+  "rationale": "SVG : 7 voies. Ordre sur le dessin du nord au sud : 1A, 1B, 3, Z, 4, 2B, 2A, conforme au critère 6 du pilote. Claude n’en garantit pas l’ordre.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0056",
+  "verdict": "imprecise",
+  "rationale": "Doublon d’agy_ap_0053. Citation exacte en p25 (et p12 avec une césure), pas en p8 : Claude a donné un folio imprimé.",
+  "correction": {
+   "page": 25
+  },
+  "type": "depth",
+  "perimeter": [
+   "page"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0053"
+ },
+ {
+  "id": "cl_ap_0058",
+  "verdict": "imprecise",
+  "rationale": "« disposer les deux voies dans le même volume » est en p14, pas en p10. Avantage du monotube, solution réalisée depuis : état existant, comme le dit la note de Claude.",
+  "correction": {
+   "page": 14,
+   "state": "existing"
+  },
+  "type": "layout",
+  "perimeter": [
+   "new",
+   "page"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0059",
+  "verdict": "agreement",
+  "rationale": "Doublon. citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre ').",
+  "correction": {},
+  "type": "floor_level",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0071"
+ },
+ {
+  "id": "cl_ap_0060",
+  "verdict": "imprecise",
+  "rationale": "Doublon. citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). État : la gare RER E sous le CNIT est ouverte depuis 2024 (la note de Claude le dit). État existant, comme agy_ap_0083 retenu.",
+  "correction": {
+   "state": "existing",
+   "station_id": "la_defense_grande_arche"
+  },
+  "type": "layout",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": "reader_state",
+  "duplicate_of": "agy_ap_0083"
+ },
+ {
+  "id": "cl_ap_0061",
+  "verdict": "agreement",
+  "rationale": "Doublon. citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre ').",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0084"
+ },
+ {
+  "id": "cl_ap_0062",
+  "verdict": "imprecise",
+  "rationale": "citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). C’est une hypothèse du modèle de trafic RATP (2010), pas un emplacement arrêté.",
+  "correction": {
+   "state": "hypothese_etude"
+  },
+  "type": "layout",
+  "perimeter": [
+   "new",
+   "to_reread"
+  ],
+  "cause": "reader_state",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0065",
+  "verdict": "imprecise",
+  "rationale": "citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). 600 m justes pour la gare « Boulevard Circulaire ». C’est un des 9 emplacements étudiés en 2010 pour la gare du réseau Grand Paris, pas un projet arrêté.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "type": "length",
+  "perimeter": [
+   "new",
+   "to_reread"
+  ],
+  "cause": "reader_state",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0066",
+  "verdict": "imprecise",
+  "rationale": "citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). 300 m justes pour la gare « Division Leclerc ». C’est un des 9 emplacements étudiés en 2010 pour la gare du réseau Grand Paris, pas un projet arrêté.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "type": "length",
+  "perimeter": [
+   "new",
+   "to_reread"
+  ],
+  "cause": "reader_state",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0067",
+  "verdict": "imprecise",
+  "rationale": "citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). 600 m justes pour la gare « Gambetta ». C’est un des 9 emplacements étudiés en 2010 pour la gare du réseau Grand Paris, pas un projet arrêté.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "type": "length",
+  "perimeter": [
+   "new",
+   "to_reread"
+  ],
+  "cause": "reader_state",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0068",
+  "verdict": "imprecise",
+  "rationale": "citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). 400 m justes pour la gare « Général de Gaulle ». C’est un des 9 emplacements étudiés en 2010 pour la gare du réseau Grand Paris, pas un projet arrêté.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "type": "length",
+  "perimeter": [
+   "new",
+   "to_reread"
+  ],
+  "cause": "reader_state",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0069",
+  "verdict": "imprecise",
+  "rationale": "citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). 530 m justes pour la gare « Périphérique ». C’est un des 9 emplacements étudiés en 2010 pour la gare du réseau Grand Paris, pas un projet arrêté.",
+  "correction": {
+   "state": "variante_kept_non"
+  },
+  "type": "length",
+  "perimeter": [
+   "new",
+   "to_reread"
+  ],
+  "cause": "reader_state",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0072",
+  "verdict": "agreement",
+  "rationale": "« 1,7 km de nouvelles voies » p1 : prolongement Mairie de Saint-Ouen – Saint-Denis Pleyel (en service mi-2024).",
+  "correction": {},
+  "type": "length",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0073",
+  "verdict": "agreement",
+  "rationale": "« futur point d’interconnexion de trois lignes de métro et deux lignes de train » p1 ; le plan porte RER D, M15, M16, M17 (et H en études).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0074",
+  "verdict": "agreement",
+  "rationale": "Image p1 : Mairie de Saint-Ouen porte Métro 13.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0086",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « with central tracks and lateral platforms » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0088"
+ },
+ {
+  "id": "cl_ap_0087",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « extensive network of tunnels connecting to the neighbouring  » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0090"
+ },
+ {
+  "id": "cl_ap_0089",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « ASC.PMR 1012 ASA4 Accès rue de l'acqueduc / terrasse médiane » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0104"
+ },
+ {
+  "id": "cl_ap_0091",
+  "verdict": "imprecise",
+  "rationale": "Doublon (agy_ap_0103). L’ascenseur ASA3 dessert « Voies 52 et 54 » et l’ASA6 « Voies 51 et 53 » : un quai pour chaque paire, c’est déductible. « D’un côté, de l’autre » n’est pas écrit.",
+  "correction": {
+   "quantity": "voies 52 et 54 desservies par un même ascenseur (ASA3), voies 51 et 53 par un autre (ASA6)"
+  },
+  "type": "layout",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": "reader_object",
+  "duplicate_of": "agy_ap_0103"
+ },
+ {
+  "id": "cl_ap_0094",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « ESC.MEC E513 DCE1 (DCE1) Pôle Saint Denis » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0117"
+ },
+ {
+  "id": "cl_ap_0099",
+  "verdict": "imprecise",
+  "rationale": "Texte juste p1. La gare RER E est porte_maillot, pas neuilly_porte_maillot (RER C). Même faute d’appariement que pour agy_ap_0147.",
+  "correction": {
+   "station_id": "porte_maillot"
+  },
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": "script",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0103",
+  "verdict": "agreement",
+  "rationale": "Notice d’archive p1 : liste des plans (salle des billets, niveau correspondance, palier intermédiaire, quai). Quatre niveaux nommés ; leur ordre n’est pas écrit.",
+  "correction": {},
+  "type": "floor_level",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0109",
+  "verdict": "agreement",
+  "rationale": "Image p2 : « Passerelle d’union réalisée par la RATP (MOA), surplombant les voies du M8 ». État projet en 2023 (le câble C1 est ouvert depuis, hors corpus).",
+  "correction": {},
+  "type": "order_vertical",
+  "perimeter": [
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0155"
+ },
+ {
+  "id": "cl_ap_0111",
+  "verdict": "agreement",
+  "rationale": "Image p2 : « Vers le bâtiment de la station M8 », à l’ouest de la passerelle.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0157"
+ },
+ {
+  "id": "cl_ap_0112",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « liaison entre le quai 2 du RER A et les quais » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0161"
+ },
+ {
+  "id": "cl_ap_0113",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « nouvelle liaison entre le quai 1 du RER A et le sentier » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0160"
+ },
+ {
+  "id": "cl_ap_0117",
+  "verdict": "agreement",
+  "rationale": "Doublon. citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre ').",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0165"
+ },
+ {
+  "id": "cl_ap_0119",
+  "verdict": "agreement",
+  "rationale": "Doublon. citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre ').",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0168"
+ },
+ {
+  "id": "cl_ap_0120",
+  "verdict": "agreement",
+  "rationale": "« traitement d’étanchéité de la voûte et réaménagement des quais » p3 : gare RER A de Nation sous voûte, travaux de 2026.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0122",
+  "verdict": "agreement",
+  "rationale": "citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). Il s’agit d’une cavité de dissolution du gypse sous le mur de soutènement de Choisy-le-Roi (2019), pas d’un ouvrage : hors objet du modèle.",
+  "correction": {},
+  "type": "depth",
+  "perimeter": [
+   "new",
+   "to_reread"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0123",
+  "verdict": "agreement",
+  "rationale": "Image p42 (coupe CASTOR, tunnel rive gauche) : cote horizontale « 9.00 » entre les piédroits, à la naissance de la voûte.",
+  "correction": {},
+  "type": "width",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0124",
+  "verdict": "disagreement",
+  "rationale": "Image p42 rendue à fort grossissement : la cote est « env. 5.00 », pas 6.00. Elle va du dessus des traverses au fil de contact (« Caténaire »), ce n’est pas la hauteur intérieure du tunnel.",
+  "correction": {
+   "value": 5.0,
+   "quote": "env. 5.00",
+   "quantity": "hauteur approximative du dessus de rail au fil de contact (caténaire), coupe type du tunnel RER C rive gauche",
+   "measured_object": "catenaire"
+  },
+  "type": "height",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": "reader_value",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0125",
+  "verdict": "agreement",
+  "rationale": "Image p42 : « 3.50 m environ », longueur des colonnes de jet grouting inclinées sous les piédroits ; « 3.50 m » aussi sous la plateforme.",
+  "correction": {},
+  "type": "length",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0126",
+  "verdict": "agreement",
+  "rationale": "Image p41 (schéma) : tunnel V1-V2 sous le jardin et la chaussée, mur poids et quai côté Seine, égout côté riverains.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0131",
+  "verdict": "imprecise",
+  "rationale": "« quai Sud du RER A en provenance de Marne-la-Vallée » p6 : juste. station_id : val_de_fontenay_rer_a pour le RER A (correction déjà faite sur le lot Antigravity).",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": "script",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0132",
+  "verdict": "imprecise",
+  "rationale": "Image p5 : voies Est-Ouest entre deux branches de l’avenue du Val de Fontenay, flèche Marne-la-Vallée au nord, Paris au sud, salle des billets à l’est. station_id : val_de_fontenay_rer_a pour le RER A (correction déjà faite sur le lot Antigravity).",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "type": "layout",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": "script",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0133",
+  "verdict": "imprecise",
+  "rationale": "Image p5 : « nouvelle sortie » au sud des voies, entre Banque Palatine et BNP. station_id : val_de_fontenay_rer_a pour le RER A (correction déjà faite sur le lot Antigravity).",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "type": "layout",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": "script",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0134",
+  "verdict": "imprecise",
+  "rationale": "p21 : l’accès Ouest « sera situé au niveau du 10, avenue du Val-de-Fontenay » (réponse du maître d’ouvrage). station_id : val_de_fontenay_rer_a pour le RER A (correction déjà faite sur le lot Antigravity).",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": "script",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0135",
+  "verdict": "imprecise",
+  "rationale": "p21 : « la RATP a décidé de configurer le nouvel accès en entrée et en sortie ». station_id : val_de_fontenay_rer_a pour le RER A (correction déjà faite sur le lot Antigravity).",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": "script",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0136",
+  "verdict": "imprecise",
+  "rationale": "Doublon. citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). station_id : val_de_fontenay_rer_a pour le RER A (correction déjà faite sur le lot Antigravity).",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "type": "link",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": "script",
+  "duplicate_of": "agy_ap_0181"
+ },
+ {
+  "id": "cl_ap_0137",
+  "verdict": "imprecise",
+  "rationale": "p6, présentation du projet par le maître d’ouvrage (pas une question de participant). station_id : val_de_fontenay_rer_a pour le RER A (correction déjà faite sur le lot Antigravity).",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": "script",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0138",
+  "verdict": "imprecise",
+  "rationale": "Image p5 grossie : le passage part de l’allée des Sablons, passe sous les voies du RER A et débouche au nord (escaliers mécaniques et ascenseurs, vers RER A et E, M1 et M15). Il ne passe ni sous l’A86 ni sous le RER E : « sous l’A86 » est en trop. station_id : val_de_fontenay_rer_a pour le RER A (correction déjà faite sur le lot Antigravity).",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a",
+   "quantity": "Passage souterrain Est : de l’allée des Sablons, sous les voies du RER A, vers le côté nord (RER E, M1/M15)"
+  },
+  "type": "layout",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": "reader_object",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0139",
+  "verdict": "disagreement",
+  "rationale": "« 8 km de nouvelles infrastructures souterraines » p1, mais valeur 8 avec unité m : il faut 8000 m. La note dit aussi que le tronçon est ouvert depuis 2022 : c’est mai 2024.",
+  "correction": {
+   "value": 8000
+  },
+  "type": "length",
+  "perimeter": [
+   "new"
+  ],
+  "cause": "reader_value",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0140",
+  "verdict": "agreement",
+  "rationale": "« percer un tunnel de La Défense à Haussmann Saint-Lazare » p1. Ouvert en mai 2024 (la note dit 2022).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0147",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « accès dédiés via les nouveaux passages souterrains » p3 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0190"
+ },
+ {
+  "id": "cl_ap_0148",
+  "verdict": "agreement",
+  "rationale": "« permettra de rejoindre les métros M1 et M15 et le tramway T1 » p3.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0149",
+  "verdict": "imprecise",
+  "rationale": "« porte d’entrée pour accéder au nouveau passage souterrain Nord-Sud » p3. station_id : val_de_fontenay_rer_a pour le RER A (correction déjà faite sur le lot Antigravity).",
+  "correction": {
+   "station_id": "val_de_fontenay_rer_a"
+  },
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": "script",
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0153",
+  "verdict": "agreement",
+  "rationale": "« 6 000 utilisateurs quotidiens du tunnel de Château-Landon » p1 : le tunnel existe.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0154",
+  "verdict": "agreement",
+  "rationale": "Image p1 : tracé violet en pointillés « Prolongement du tunnel », de la gare du Nord à Magenta et aux voies de l’Est.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0156",
+  "verdict": "agreement",
+  "rationale": "Image p1 : pictogrammes d’escaliers mécaniques le long du tracé au-dessus des voies de l’Est, vers Château-Landon.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0193"
+ },
+ {
+  "id": "cl_ap_0157",
+  "verdict": "agreement",
+  "rationale": "Image p1 : pictogrammes d’ascenseurs près de Magenta et sur le tracé vers la gare de l’Est.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0194"
+ },
+ {
+  "id": "cl_ap_0158",
+  "verdict": "agreement",
+  "rationale": "p1 : « l’ajout d’un ascenseur et deux nouveaux escaliers mécaniques » (rénovation 2022-2023). Niveaux non dits.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0159",
+  "verdict": "agreement",
+  "rationale": "Même citation. Valeur 2 = un nombre d’escaliers, pas une mesure.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0160",
+  "verdict": "agreement",
+  "rationale": "p1 : « 28 baies vitrées anti-crues vers la Seine sur le quai du RER C ».",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0161",
+  "verdict": "agreement",
+  "rationale": "p1 : passerelles vitrées. Emplacement non dit.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0163",
+  "verdict": "agreement",
+  "rationale": "Doublon. « 1 av. du Trône » est lisible sur l’image du plan (encadré « Sorties »). La couche texte ne l’a pas : il faut dans=image.",
+  "correction": {
+   "inside": "image"
+  },
+  "type": "link",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": "metadonnee",
+  "duplicate_of": "agy_ap_0195"
+ },
+ {
+  "id": "cl_ap_0164",
+  "verdict": "agreement",
+  "rationale": "Doublon. « 2 av. Dorian » est lisible sur l’image du plan (encadré « Sorties »). La couche texte ne l’a pas : il faut dans=image.",
+  "correction": {
+   "inside": "image"
+  },
+  "type": "link",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": "metadonnee",
+  "duplicate_of": "agy_ap_0196"
+ },
+ {
+  "id": "cl_ap_0165",
+  "verdict": "agreement",
+  "rationale": "Doublon. « 3 bd Diderot » est lisible sur l’image du plan (encadré « Sorties »). La couche texte ne l’a pas : il faut dans=image.",
+  "correction": {
+   "inside": "image"
+  },
+  "type": "link",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": "metadonnee",
+  "duplicate_of": "agy_ap_0197"
+ },
+ {
+  "id": "cl_ap_0166",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « 4 bd Voltaire » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0198"
+ },
+ {
+  "id": "cl_ap_0167",
+  "verdict": "agreement",
+  "rationale": "Doublon. « 5 av. de Taillebourg » est lisible sur l’image du plan (encadré « Sorties »). La couche texte ne l’a pas : il faut dans=image.",
+  "correction": {
+   "inside": "image"
+  },
+  "type": "link",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": "metadonnee",
+  "duplicate_of": "agy_ap_0199"
+ },
+ {
+  "id": "cl_ap_0168",
+  "verdict": "agreement",
+  "rationale": "Doublon. « 6 av. du Bel Air » est lisible sur l’image du plan (encadré « Sorties »). La couche texte ne l’a pas : il faut dans=image.",
+  "correction": {
+   "inside": "image"
+  },
+  "type": "link",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": "metadonnee",
+  "duplicate_of": "agy_ap_0200"
+ },
+ {
+  "id": "cl_ap_0182",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Mezzanine Centre - Salle d'échange » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0219"
+ },
+ {
+  "id": "cl_ap_0201",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « en direction du RER A et RER D (voies 1 & 3) » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0238"
+ },
+ {
+  "id": "cl_ap_0203",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « quai RER B direction CDG/ Mitry Claye vers sortie 4 Boulevar » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0240"
+ },
+ {
+  "id": "cl_ap_0204",
+  "verdict": "agreement",
+  "rationale": "Situation « Étage 0 : quai RER B direction Robinson… », direction Sud : relevé comme liaison. Claude n’en tire pas un niveau 0, à la différence d’agy_ap_0242 (retiré).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "reprend_fact_rejete_or_exclu"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0206",
+  "verdict": "disagreement",
+  "rationale": "Reprend agy_ap_0247. Page RATP de vulgarisation, déjà retirée chez Antigravity. Elle contredit l’ancrage vérifié cn_063 et le modèle : rail de M5 à 38,0 NGF (sol 34,1), rail de M10 à 24,7 NGF, soit 13 m d’écart et non 30 ; la voie de M5 n’est pas à plus de 20 m au-dessus des voies SNCF. À retirer.",
+  "correction": {},
+  "type": "height_difference",
+  "perimeter": [
+   "reprend_fact_rejete_or_exclu"
+  ],
+  "cause": "source",
+  "duplicate_of": "agy_ap_0247"
+ },
+ {
+  "id": "cl_ap_0208",
+  "verdict": "disagreement",
+  "rationale": "Reprend agy_ap_0244. Page RATP de vulgarisation, déjà retirée chez Antigravity. Elle contredit l’ancrage vérifié cn_063 et le modèle : rail de M5 à 38,0 NGF (sol 34,1), rail de M10 à 24,7 NGF, soit 13 m d’écart et non 30 ; la voie de M5 n’est pas à plus de 20 m au-dessus des voies SNCF. À retirer.",
+  "correction": {},
+  "type": "height",
+  "perimeter": [
+   "reprend_fact_rejete_or_exclu"
+  ],
+  "cause": "source",
+  "duplicate_of": "agy_ap_0244"
+ },
+ {
+  "id": "cl_ap_0214",
+  "verdict": "agreement",
+  "rationale": "Doublon. citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre ').",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0252"
+ },
+ {
+  "id": "cl_ap_0217",
+  "verdict": "agreement",
+  "rationale": "p1 : voie sud, terminus provisoire de M5 du 1er août au 17 décembre 1906 (historique).",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0224",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Cette station, située au niveau de la rue de Rennes » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0262"
+ },
+ {
+  "id": "cl_ap_0225",
+  "verdict": "agreement",
+  "rationale": "p1 : buste exposé « dans la salle de distribution de la ligne 4 ».",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0227",
+  "verdict": "agreement",
+  "rationale": "p1 : « l’entrée qui permet l’accès au Bon Marché » (1923).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0234",
+  "verdict": "agreement",
+  "rationale": "Légende du livret L6 p32 : définition des catégories rue-quai (≤ 6 m). Définition générale, aucune station.",
+  "correction": {},
+  "type": "height_difference",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0235",
+  "verdict": "agreement",
+  "rationale": "Légende du livret L6 p32 : définition des catégories rue-quai (6 m, borne basse). Définition générale, aucune station.",
+  "correction": {},
+  "type": "height_difference",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0236",
+  "verdict": "agreement",
+  "rationale": "Légende du livret L6 p32 : définition des catégories rue-quai (7,5 m, borne haute). Définition générale, aucune station.",
+  "correction": {},
+  "type": "height_difference",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0246",
+  "verdict": "imprecise",
+  "rationale": "Doublon (agy_ap_0292). « Station peu profonde » p21 est juste, mais Corvisart est en viaduc : rail à 1,6 m au-dessus du sol dans le modèle (cote gc42_a_016). Le dénivelé de 6 m au plus se compte vers le haut ; ne pas le convertir en profondeur.",
+  "correction": {
+   "note": "station aérienne : dénivelé compté vers le haut"
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "reprend_fact_rejete_or_exclu"
+  ],
+  "cause": "reader_object",
+  "duplicate_of": "agy_ap_0292"
+ },
+ {
+  "id": "cl_ap_0260",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p6 du PDF. Claude a donné le folio imprimé (p10) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 6
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0308"
+ },
+ {
+  "id": "cl_ap_0261",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p6 du PDF. Claude a donné le folio imprimé (p10) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 6
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0308"
+ },
+ {
+  "id": "cl_ap_0262",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p20 du PDF. Claude a donné le folio imprimé (p38) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 20
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0310"
+ },
+ {
+  "id": "cl_ap_0263",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p20 du PDF. Claude a donné le folio imprimé (p38) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 20
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0310"
+ },
+ {
+  "id": "cl_ap_0264",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p21 du PDF. Claude a donné le folio imprimé (p40) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 21
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0311"
+ },
+ {
+  "id": "cl_ap_0265",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p21 du PDF. Claude a donné le folio imprimé (p40) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 21
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0311"
+ },
+ {
+  "id": "cl_ap_0266",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p22 du PDF. Claude a donné le folio imprimé (p42) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 22
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0312"
+ },
+ {
+  "id": "cl_ap_0267",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p22 du PDF. Claude a donné le folio imprimé (p42) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 22
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0312"
+ },
+ {
+  "id": "cl_ap_0268",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p24 du PDF. Claude a donné le folio imprimé (p46) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 24
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0314"
+ },
+ {
+  "id": "cl_ap_0269",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p24 du PDF. Claude a donné le folio imprimé (p46) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 24
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0314"
+ },
+ {
+  "id": "cl_ap_0270",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p27 du PDF. Claude a donné le folio imprimé (p52) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 27
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0316"
+ },
+ {
+  "id": "cl_ap_0271",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station de moyenne profondeur » est en p27 du PDF. Claude a donné le folio imprimé (p52) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 27
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0316"
+ },
+ {
+  "id": "cl_ap_0272",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Station très profonde (équivalent à 4 étages) » est en p31 du PDF. Claude a donné le folio imprimé (p60) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 31
+  },
+  "type": "height_difference",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0317"
+ },
+ {
+  "id": "cl_ap_0273",
+  "verdict": "agreement",
+  "rationale": "Légende du livret L8 p41 : « compris entre 6 et 7,5 m ».",
+  "correction": {},
+  "type": "height_difference",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0274",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Quai en courbe » est en p19 du PDF. Claude a donné le folio imprimé (p36) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 19
+  },
+  "type": "layout",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0309"
+ },
+ {
+  "id": "cl_ap_0275",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Quai en courbe » est en p23 du PDF. Claude a donné le folio imprimé (p44) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 23
+  },
+  "type": "layout",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0313"
+ },
+ {
+  "id": "cl_ap_0276",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Quai en courbe » est en p26 du PDF. Claude a donné le folio imprimé (p50) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 26
+  },
+  "type": "layout",
+  "perimeter": [
+   "sample_duplicates",
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0315"
+ },
+ {
+  "id": "cl_ap_0277",
+  "verdict": "imprecise",
+  "rationale": "Doublon. La citation « Ascenseur » est en p40 du PDF. Claude a donné le folio imprimé (p78) : la citation ne pouvait pas être vérifiée.",
+  "correction": {
+   "page": 40
+  },
+  "type": "layout",
+  "perimeter": [
+   "page_booklet_L8"
+  ],
+  "cause": "reader_page",
+  "duplicate_of": "agy_ap_0318"
+ },
+ {
+  "id": "cl_ap_0280",
+  "verdict": "agreement",
+  "rationale": "« 5 kilomètres de ligne nouvelle » p1 (prolongement de M1 à Val de Fontenay, projet).",
+  "correction": {},
+  "type": "length",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0285",
+  "verdict": "agreement",
+  "rationale": "p1 : « la ligne 5 (quais et voies) traverse ce mur » (contrescarpe de la Bastille).",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0289",
+  "verdict": "agreement",
+  "rationale": "p1 : traversée sous-fluviale de M14 en amont du pont de Tolbiac, quatre caissons immergés.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0293",
+  "verdict": "agreement",
+  "rationale": "p1 : bifurcation à La Fourche vers les branches de Porte de Saint-Ouen et de Porte de Clichy.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0296",
+  "verdict": "agreement",
+  "rationale": "Légende de photo p1 : « Partie aérienne de la ligne 13 … à l’approche de Châtillon–Montrouge » (1978).",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0298",
+  "verdict": "disagreement",
+  "rationale": "Reprend agy_ap_0342. Page RATP de vulgarisation, déjà retirée chez Antigravity. Elle contredit l’ancrage vérifié cn_063 et le modèle : rail de M5 à 38,0 NGF (sol 34,1), rail de M10 à 24,7 NGF, soit 13 m d’écart et non 30 ; la voie de M5 n’est pas à plus de 20 m au-dessus des voies SNCF. À retirer.",
+  "correction": {},
+  "type": "height_difference",
+  "perimeter": [
+   "reprend_fact_rejete_or_exclu"
+  ],
+  "cause": "source",
+  "duplicate_of": "agy_ap_0342"
+ },
+ {
+  "id": "cl_ap_0300",
+  "verdict": "disagreement",
+  "rationale": "Reprend agy_ap_0338. Page RATP de vulgarisation, déjà retirée chez Antigravity. Elle contredit l’ancrage vérifié cn_063 et le modèle : rail de M5 à 38,0 NGF (sol 34,1), rail de M10 à 24,7 NGF, soit 13 m d’écart et non 30 ; la voie de M5 n’est pas à plus de 20 m au-dessus des voies SNCF. À retirer.",
+  "correction": {},
+  "type": "height",
+  "perimeter": [
+   "reprend_fact_rejete_or_exclu"
+  ],
+  "cause": "source",
+  "duplicate_of": "agy_ap_0338"
+ },
+ {
+  "id": "cl_ap_0313",
+  "verdict": "agreement",
+  "rationale": "p1 : céramique « qui s’étire d’un quai à l’autre » ; quais latéraux sous une même voûte probables, non écrits (Claude le dit).",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0314",
+  "verdict": "agreement",
+  "rationale": "p1 : « faire station commune » (M10 et M12).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0323",
+  "verdict": "agreement",
+  "rationale": "p1 : renouvellement des escaliers mécaniques et des trottoirs roulants d’Auber, donc ils existent.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0324",
+  "verdict": "agreement",
+  "rationale": "Image du livret L11 : Pyrénées, « Quai en courbe ».",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0360"
+ },
+ {
+  "id": "cl_ap_0325",
+  "verdict": "agreement",
+  "rationale": "Image du livret L11 : Jourdain, « Quai en courbe ».",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0361"
+ },
+ {
+  "id": "cl_ap_0326",
+  "verdict": "agreement",
+  "rationale": "Image du livret L11 : Porte des Lilas, pictogramme « Ascenseur ».",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0327",
+  "verdict": "agreement",
+  "rationale": "Image du livret L11 : Mairie des Lilas, pictogramme « Ascenseur ».",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "image"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0338",
+  "verdict": "agreement",
+  "rationale": "Légende du livret L7 p51 : définition rue-quai (6 m, borne basse).",
+  "correction": {},
+  "type": "height_difference",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0339",
+  "verdict": "agreement",
+  "rationale": "Légende du livret L7 p51 : définition rue-quai (7,5 m, borne haute).",
+  "correction": {},
+  "type": "height_difference",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0340",
+  "verdict": "agreement",
+  "rationale": "Légende du livret L7 p51 : définition rue-quai (≤ 6 m).",
+  "correction": {},
+  "type": "height_difference",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0356",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Seulement vers Pré-Saint-Gervais » p48 soutient la reformulation.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0394"
+ },
+ {
+  "id": "cl_ap_0357",
+  "verdict": "agreement",
+  "rationale": "Doublon. citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre ').",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0390"
+ },
+ {
+  "id": "cl_ap_0365",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Quai en courbe » p30 soutient la reformulation.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0389"
+ },
+ {
+  "id": "cl_ap_0366",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Quai en courbe » p50 soutient la reformulation.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0395"
+ },
+ {
+  "id": "cl_ap_0372",
+  "verdict": "imprecise",
+  "rationale": "Doublon (agy_ap_0407). « Depuis le quai … direction St-Denis » : l’escalier mécanique de la sortie 3 part de ce quai. « uniquement » n’est pas écrit.",
+  "correction": {
+   "quantity": "escalier mécanique de la sortie 3 (rue Leibniz) depuis le quai direction St-Denis"
+  },
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": "reader_object",
+  "duplicate_of": "agy_ap_0407"
+ },
+ {
+  "id": "cl_ap_0374",
+  "verdict": "agreement",
+  "rationale": "Image p1 : « 2 av. de Saint-Ouen, Hôpital Bichat », case D3. La couche texte ne l’a pas : il faut dans=image.",
+  "correction": {
+   "inside": "image"
+  },
+  "type": "layout",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": "metadonnee",
+  "duplicate_of": "agy_ap_0406"
+ },
+ {
+  "id": "cl_ap_0375",
+  "verdict": "agreement",
+  "rationale": "Image p1 : « 3 r. Leibniz », case C4, avec escalier mécanique depuis le quai direction St-Denis : il faut dans=image.",
+  "correction": {
+   "inside": "image"
+  },
+  "type": "layout",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": "metadonnee",
+  "duplicate_of": "agy_ap_0407"
+ },
+ {
+  "id": "cl_ap_0380",
+  "verdict": "agreement",
+  "rationale": "Tiré du titre d’une publication (Travaux n°613, 1986) : les ouvrages de correspondance RER B, RER C et M10 existent. Aucune géométrie.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0389",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « connection was opened between the platforms of Lines 4 and L » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0418"
+ },
+ {
+  "id": "cl_ap_0397",
+  "verdict": "agreement",
+  "rationale": "p1 : « correspondances avec les lignes de métro 4 et 6 ».",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0399",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Ascenseur - 611 / Quai N / Salle d'échange / (5012) » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0439"
+ },
+ {
+  "id": "cl_ap_0408",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Voies 2 et 4 accès RER D / Plateforme d'échange RATP SNCF » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0449"
+ },
+ {
+  "id": "cl_ap_0418",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Galerie Diderot / Hall 1 (voies E et H) » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0478"
+ },
+ {
+  "id": "cl_ap_0433",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Voie 2 / Accès métro / RER E » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0493"
+ },
+ {
+  "id": "cl_ap_0442",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Esc mec - Accès quai B / Gare souterraine / EM n°8 » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0511"
+ },
+ {
+  "id": "cl_ap_0450",
+  "verdict": "agreement",
+  "rationale": "p1 : raccordement visible « en tête de quai, en direction de la station Odéon ».",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0457",
+  "verdict": "agreement",
+  "rationale": "Même texte sur la page jumelle.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "new"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0460",
+  "verdict": "agreement",
+  "rationale": "citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). Liaison La Motte-Picquet–Grenelle – Duroc (1937).",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "new",
+   "to_reread"
+  ],
+  "cause": null,
+  "duplicate_of": null
+ },
+ {
+  "id": "cl_ap_0462",
+  "verdict": "agreement",
+  "rationale": "citation exacte à la page dite ; « à relire » venait seulement de l’apostrophe typographique (’ contre '). Amorce de l’extension de M10 vers Gare de Lyon, encore visible.",
+  "correction": {},
+  "type": "layout",
+  "perimeter": [
+   "to_reread"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0531"
+ },
+ {
+  "id": "cl_ap_0464",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Situés à la sortie 1 (avenue du Président-Wilson) » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0532"
+ },
+ {
+  "id": "cl_ap_0470",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Au milieu du quai de la ligne 14 en direction d'Aéroport d'O » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0540"
+ },
+ {
+  "id": "cl_ap_0475",
+  "verdict": "agreement",
+  "rationale": "Doublon (échantillon) : « Étage -3 : quai M14 direction Saint Denis » p1 soutient la reformulation.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "sample_duplicates"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0548"
+ },
+ {
+  "id": "cl_ap_0486",
+  "verdict": "agreement",
+  "rationale": "Situation « Etage 0 : … après les portiques » relevée comme liaison vers M14, sans en tirer un niveau 0 (contrairement à agy_ap_0557, retiré). Doublon d’agy_ap_0558.",
+  "correction": {},
+  "type": "link",
+  "perimeter": [
+   "reprend_fact_rejete_or_exclu"
+  ],
+  "cause": null,
+  "duplicate_of": "agy_ap_0558"
+ },
+ {
+  "sample": {
+   "seed": 20261214,
+   "method": "Les faits nouveaux « liaison » et « disposition » ne sont que 57, en dessous des 50 demandés une fois retirés ceux déjà contrôlés : ils sont TOUS contrôlés (recensement, pas de tirage). En plus, 30 doublons liaison/disposition sont tirés au hasard (random.Random(20261214).sample sur les 248 doublons liaison/disposition non contrôlés par ailleurs) pour mesurer la fidélité des reformulations de Claude.",
+   "n": 57,
+   "errors": 0,
+   "taux": 0.0,
+   "new_census_link_layout": {
+    "n": 57,
+    "agreement": 45,
+    "imprecise": 12,
+    "disagreement": 0,
+    "errors": 0,
+    "taux": 0.0,
+    "reading_errors": 2,
+    "taux_errors_of_reading": 0.0351,
+    "imprecise_due_at_script": 9
+   },
+   "draw_duplicates_link_layout": {
+    "n": 30,
+    "agreement": 27,
+    "imprecise": 3,
+    "disagreement": 0,
+    "errors": 0,
+    "taux": 0.0,
+    "imprecise_reader": 3
+   }
+  }
+ },
+ {
+  "synthese": {
+   "batch": "apports_claude (Claude Opus 5.5 par l’API, second lecteur, D-031)",
+   "verifier": "Vérificateur (contexte neuf), 2026-12-14 ; aucun accès réseau ; pages rendues avec pymupdf hors dépôt",
+   "facts": 493,
+   "new": 80,
+   "duplicates": 413,
+   "missing_quotes_of_batch_antigravity_word_for_word": 237,
+   "checks": 155,
+   "verdicts_checks": {
+    "agreement": 109,
+    "imprecise": 40,
+    "disagreement": 6
+   },
+   "new_verdicts": {
+    "agreement": 61,
+    "imprecise": 17,
+    "disagreement": 2
+   },
+   "taux_new_disagreement": 0.025,
+   "errors_of_new_reading": {
+    "n": 4,
+    "taux": 0.05,
+    "ids": [
+     "cl_ap_0124",
+     "cl_ap_0139",
+     "cl_ap_0138",
+     "cl_ap_0058"
+    ]
+   },
+   "verdict_batch": "accepté avec corrections",
+   "to_remove": [
+    "cl_ap_0206",
+    "cl_ap_0208",
+    "cl_ap_0298",
+    "cl_ap_0300"
+   ],
+   "to_correct_before_usage": [
+    "cl_ap_0124 (valeur 5,0, caténaire)",
+    "cl_ap_0139 (8000 m)"
+   ],
+   "ranking": [
+    {
+     "id": "cl_ap_0001",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0002",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0003",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0004",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0005",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0006",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0007",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0008",
+     "duplicate_of": "agy_ap_0002"
+    },
+    {
+     "id": "cl_ap_0009",
+     "duplicate_of": "agy_ap_0003"
+    },
+    {
+     "id": "cl_ap_0010",
+     "duplicate_of": "agy_ap_0004"
+    },
+    {
+     "id": "cl_ap_0011",
+     "duplicate_of": "agy_ap_0005"
+    },
+    {
+     "id": "cl_ap_0012",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0013",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0014",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0015",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0016",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0017",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0018",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0019",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0020",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0021",
+     "duplicate_of": "agy_ap_0007"
+    },
+    {
+     "id": "cl_ap_0022",
+     "duplicate_of": "agy_ap_0008"
+    },
+    {
+     "id": "cl_ap_0023",
+     "duplicate_of": "agy_ap_0010"
+    },
+    {
+     "id": "cl_ap_0024",
+     "duplicate_of": "agy_ap_0009"
+    },
+    {
+     "id": "cl_ap_0025",
+     "duplicate_of": "agy_ap_0010"
+    },
+    {
+     "id": "cl_ap_0026",
+     "duplicate_of": "agy_ap_0010"
+    },
+    {
+     "id": "cl_ap_0027",
+     "duplicate_of": "agy_ap_0012"
+    },
+    {
+     "id": "cl_ap_0028",
+     "duplicate_of": "agy_ap_0016"
+    },
+    {
+     "id": "cl_ap_0029",
+     "duplicate_of": "agy_ap_0013"
+    },
+    {
+     "id": "cl_ap_0030",
+     "duplicate_of": "agy_ap_0013"
+    },
+    {
+     "id": "cl_ap_0031",
+     "duplicate_of": "agy_ap_0013"
+    },
+    {
+     "id": "cl_ap_0032",
+     "duplicate_of": "agy_ap_0011"
+    },
+    {
+     "id": "cl_ap_0033",
+     "duplicate_of": "agy_ap_0017",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0034",
+     "duplicate_of": "agy_ap_0018",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0035",
+     "duplicate_of": "agy_ap_0020",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0036",
+     "duplicate_of": "agy_ap_0019",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0037",
+     "duplicate_of": "agy_ap_0037"
+    },
+    {
+     "id": "cl_ap_0038",
+     "duplicate_of": "agy_ap_0037"
+    },
+    {
+     "id": "cl_ap_0039",
+     "duplicate_of": "agy_ap_0024"
+    },
+    {
+     "id": "cl_ap_0040",
+     "duplicate_of": "agy_ap_0038"
+    },
+    {
+     "id": "cl_ap_0041",
+     "duplicate_of": "agy_ap_0039"
+    },
+    {
+     "id": "cl_ap_0042",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0043",
+     "duplicate_of": "agy_ap_0040"
+    },
+    {
+     "id": "cl_ap_0044",
+     "duplicate_of": "agy_ap_0041"
+    },
+    {
+     "id": "cl_ap_0045",
+     "duplicate_of": "agy_ap_0042"
+    },
+    {
+     "id": "cl_ap_0046",
+     "duplicate_of": "agy_ap_0043"
+    },
+    {
+     "id": "cl_ap_0047",
+     "duplicate_of": "agy_ap_0044"
+    },
+    {
+     "id": "cl_ap_0048",
+     "duplicate_of": "agy_ap_0045"
+    },
+    {
+     "id": "cl_ap_0049",
+     "duplicate_of": "agy_ap_0046"
+    },
+    {
+     "id": "cl_ap_0050",
+     "duplicate_of": "agy_ap_0047"
+    },
+    {
+     "id": "cl_ap_0051",
+     "duplicate_of": "agy_ap_0048"
+    },
+    {
+     "id": "cl_ap_0052",
+     "duplicate_of": "agy_ap_0049"
+    },
+    {
+     "id": "cl_ap_0053",
+     "duplicate_of": "agy_ap_0050"
+    },
+    {
+     "id": "cl_ap_0054",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0055",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0056",
+     "duplicate_of": "agy_ap_0053"
+    },
+    {
+     "id": "cl_ap_0057",
+     "duplicate_of": "agy_ap_0051"
+    },
+    {
+     "id": "cl_ap_0058",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0059",
+     "duplicate_of": "agy_ap_0071"
+    },
+    {
+     "id": "cl_ap_0060",
+     "duplicate_of": "agy_ap_0083"
+    },
+    {
+     "id": "cl_ap_0061",
+     "duplicate_of": "agy_ap_0084"
+    },
+    {
+     "id": "cl_ap_0062",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0063",
+     "duplicate_of": "agy_ap_0080"
+    },
+    {
+     "id": "cl_ap_0064",
+     "duplicate_of": "agy_ap_0082"
+    },
+    {
+     "id": "cl_ap_0065",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0066",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0067",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0068",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0069",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0070",
+     "duplicate_of": "agy_ap_0086"
+    },
+    {
+     "id": "cl_ap_0071",
+     "duplicate_of": "agy_ap_0085"
+    },
+    {
+     "id": "cl_ap_0072",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0073",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0074",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0075",
+     "duplicate_of": "agy_ap_0093"
+    },
+    {
+     "id": "cl_ap_0076",
+     "duplicate_of": "agy_ap_0094"
+    },
+    {
+     "id": "cl_ap_0077",
+     "duplicate_of": "agy_ap_0095"
+    },
+    {
+     "id": "cl_ap_0078",
+     "duplicate_of": "agy_ap_0096"
+    },
+    {
+     "id": "cl_ap_0079",
+     "duplicate_of": "agy_ap_0097"
+    },
+    {
+     "id": "cl_ap_0080",
+     "duplicate_of": "agy_ap_0098"
+    },
+    {
+     "id": "cl_ap_0081",
+     "duplicate_of": "agy_ap_0089"
+    },
+    {
+     "id": "cl_ap_0082",
+     "duplicate_of": "agy_ap_0099"
+    },
+    {
+     "id": "cl_ap_0083",
+     "duplicate_of": "agy_ap_0102"
+    },
+    {
+     "id": "cl_ap_0084",
+     "duplicate_of": "agy_ap_0100"
+    },
+    {
+     "id": "cl_ap_0085",
+     "duplicate_of": "agy_ap_0101"
+    },
+    {
+     "id": "cl_ap_0086",
+     "duplicate_of": "agy_ap_0088"
+    },
+    {
+     "id": "cl_ap_0087",
+     "duplicate_of": "agy_ap_0090"
+    },
+    {
+     "id": "cl_ap_0088",
+     "duplicate_of": "agy_ap_0103"
+    },
+    {
+     "id": "cl_ap_0089",
+     "duplicate_of": "agy_ap_0104"
+    },
+    {
+     "id": "cl_ap_0090",
+     "duplicate_of": "agy_ap_0105"
+    },
+    {
+     "id": "cl_ap_0091",
+     "duplicate_of": "agy_ap_0103"
+    },
+    {
+     "id": "cl_ap_0092",
+     "duplicate_of": "agy_ap_0106"
+    },
+    {
+     "id": "cl_ap_0093",
+     "duplicate_of": "agy_ap_0130"
+    },
+    {
+     "id": "cl_ap_0094",
+     "duplicate_of": "agy_ap_0117"
+    },
+    {
+     "id": "cl_ap_0095",
+     "duplicate_of": "agy_ap_0137"
+    },
+    {
+     "id": "cl_ap_0096",
+     "duplicate_of": "agy_ap_0147"
+    },
+    {
+     "id": "cl_ap_0097",
+     "duplicate_of": "agy_ap_0148"
+    },
+    {
+     "id": "cl_ap_0098",
+     "duplicate_of": "agy_ap_0149"
+    },
+    {
+     "id": "cl_ap_0099",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0100",
+     "duplicate_of": "agy_ap_0146"
+    },
+    {
+     "id": "cl_ap_0101",
+     "duplicate_of": "agy_ap_0144"
+    },
+    {
+     "id": "cl_ap_0102",
+     "duplicate_of": "agy_ap_0145"
+    },
+    {
+     "id": "cl_ap_0103",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0104",
+     "duplicate_of": "agy_ap_0151"
+    },
+    {
+     "id": "cl_ap_0105",
+     "duplicate_of": "agy_ap_0152"
+    },
+    {
+     "id": "cl_ap_0106",
+     "duplicate_of": "agy_ap_0150"
+    },
+    {
+     "id": "cl_ap_0107",
+     "duplicate_of": "agy_ap_0154"
+    },
+    {
+     "id": "cl_ap_0108",
+     "duplicate_of": "agy_ap_0153"
+    },
+    {
+     "id": "cl_ap_0109",
+     "duplicate_of": "agy_ap_0155"
+    },
+    {
+     "id": "cl_ap_0110",
+     "duplicate_of": "agy_ap_0155"
+    },
+    {
+     "id": "cl_ap_0111",
+     "duplicate_of": "agy_ap_0157"
+    },
+    {
+     "id": "cl_ap_0112",
+     "duplicate_of": "agy_ap_0161"
+    },
+    {
+     "id": "cl_ap_0113",
+     "duplicate_of": "agy_ap_0160"
+    },
+    {
+     "id": "cl_ap_0114",
+     "duplicate_of": "agy_ap_0158"
+    },
+    {
+     "id": "cl_ap_0115",
+     "duplicate_of": "agy_ap_0162"
+    },
+    {
+     "id": "cl_ap_0116",
+     "duplicate_of": "agy_ap_0163"
+    },
+    {
+     "id": "cl_ap_0117",
+     "duplicate_of": "agy_ap_0165"
+    },
+    {
+     "id": "cl_ap_0118",
+     "duplicate_of": "agy_ap_0166"
+    },
+    {
+     "id": "cl_ap_0119",
+     "duplicate_of": "agy_ap_0168"
+    },
+    {
+     "id": "cl_ap_0120",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0121",
+     "duplicate_of": "agy_ap_0169"
+    },
+    {
+     "id": "cl_ap_0122",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0123",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0124",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0125",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0126",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0127",
+     "duplicate_of": "agy_ap_0172"
+    },
+    {
+     "id": "cl_ap_0128",
+     "duplicate_of": "agy_ap_0174"
+    },
+    {
+     "id": "cl_ap_0129",
+     "duplicate_of": "agy_ap_0177"
+    },
+    {
+     "id": "cl_ap_0130",
+     "duplicate_of": "agy_ap_0179"
+    },
+    {
+     "id": "cl_ap_0131",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0132",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0133",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0134",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0135",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0136",
+     "duplicate_of": "agy_ap_0181"
+    },
+    {
+     "id": "cl_ap_0137",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0138",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0139",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0140",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0141",
+     "duplicate_of": "agy_ap_0184"
+    },
+    {
+     "id": "cl_ap_0142",
+     "duplicate_of": "agy_ap_0185"
+    },
+    {
+     "id": "cl_ap_0143",
+     "duplicate_of": "agy_ap_0186"
+    },
+    {
+     "id": "cl_ap_0144",
+     "duplicate_of": "agy_ap_0187"
+    },
+    {
+     "id": "cl_ap_0145",
+     "duplicate_of": "agy_ap_0189"
+    },
+    {
+     "id": "cl_ap_0146",
+     "duplicate_of": "agy_ap_0188"
+    },
+    {
+     "id": "cl_ap_0147",
+     "duplicate_of": "agy_ap_0190"
+    },
+    {
+     "id": "cl_ap_0148",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0149",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0150",
+     "duplicate_of": "agy_ap_0186"
+    },
+    {
+     "id": "cl_ap_0151",
+     "duplicate_of": "agy_ap_0191"
+    },
+    {
+     "id": "cl_ap_0152",
+     "duplicate_of": "agy_ap_0192"
+    },
+    {
+     "id": "cl_ap_0153",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0154",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0155",
+     "duplicate_of": "agy_ap_0193"
+    },
+    {
+     "id": "cl_ap_0156",
+     "duplicate_of": "agy_ap_0193"
+    },
+    {
+     "id": "cl_ap_0157",
+     "duplicate_of": "agy_ap_0194"
+    },
+    {
+     "id": "cl_ap_0158",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0159",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0160",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0161",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0162",
+     "duplicate_of": "agy_ap_0201"
+    },
+    {
+     "id": "cl_ap_0163",
+     "duplicate_of": "agy_ap_0195"
+    },
+    {
+     "id": "cl_ap_0164",
+     "duplicate_of": "agy_ap_0196"
+    },
+    {
+     "id": "cl_ap_0165",
+     "duplicate_of": "agy_ap_0197"
+    },
+    {
+     "id": "cl_ap_0166",
+     "duplicate_of": "agy_ap_0198"
+    },
+    {
+     "id": "cl_ap_0167",
+     "duplicate_of": "agy_ap_0199"
+    },
+    {
+     "id": "cl_ap_0168",
+     "duplicate_of": "agy_ap_0200"
+    },
+    {
+     "id": "cl_ap_0169",
+     "duplicate_of": "agy_ap_0204"
+    },
+    {
+     "id": "cl_ap_0170",
+     "duplicate_of": "agy_ap_0205"
+    },
+    {
+     "id": "cl_ap_0171",
+     "duplicate_of": "agy_ap_0209"
+    },
+    {
+     "id": "cl_ap_0172",
+     "duplicate_of": "agy_ap_0210"
+    },
+    {
+     "id": "cl_ap_0173",
+     "duplicate_of": "agy_ap_0206"
+    },
+    {
+     "id": "cl_ap_0174",
+     "duplicate_of": "agy_ap_0207"
+    },
+    {
+     "id": "cl_ap_0175",
+     "duplicate_of": "agy_ap_0202"
+    },
+    {
+     "id": "cl_ap_0176",
+     "duplicate_of": "agy_ap_0203"
+    },
+    {
+     "id": "cl_ap_0177",
+     "duplicate_of": "agy_ap_0211"
+    },
+    {
+     "id": "cl_ap_0178",
+     "duplicate_of": "agy_ap_0213"
+    },
+    {
+     "id": "cl_ap_0179",
+     "duplicate_of": "agy_ap_0214"
+    },
+    {
+     "id": "cl_ap_0180",
+     "duplicate_of": "agy_ap_0216"
+    },
+    {
+     "id": "cl_ap_0181",
+     "duplicate_of": "agy_ap_0218"
+    },
+    {
+     "id": "cl_ap_0182",
+     "duplicate_of": "agy_ap_0219"
+    },
+    {
+     "id": "cl_ap_0183",
+     "duplicate_of": "agy_ap_0220"
+    },
+    {
+     "id": "cl_ap_0184",
+     "duplicate_of": "agy_ap_0221"
+    },
+    {
+     "id": "cl_ap_0185",
+     "duplicate_of": "agy_ap_0223"
+    },
+    {
+     "id": "cl_ap_0186",
+     "duplicate_of": "agy_ap_0225"
+    },
+    {
+     "id": "cl_ap_0187",
+     "duplicate_of": "agy_ap_0224"
+    },
+    {
+     "id": "cl_ap_0188",
+     "duplicate_of": "agy_ap_0226"
+    },
+    {
+     "id": "cl_ap_0189",
+     "duplicate_of": "agy_ap_0227"
+    },
+    {
+     "id": "cl_ap_0190",
+     "duplicate_of": "agy_ap_0226"
+    },
+    {
+     "id": "cl_ap_0191",
+     "duplicate_of": "agy_ap_0228"
+    },
+    {
+     "id": "cl_ap_0192",
+     "duplicate_of": "agy_ap_0229"
+    },
+    {
+     "id": "cl_ap_0193",
+     "duplicate_of": "agy_ap_0230"
+    },
+    {
+     "id": "cl_ap_0194",
+     "duplicate_of": "agy_ap_0231"
+    },
+    {
+     "id": "cl_ap_0195",
+     "duplicate_of": "agy_ap_0232"
+    },
+    {
+     "id": "cl_ap_0196",
+     "duplicate_of": "agy_ap_0233"
+    },
+    {
+     "id": "cl_ap_0197",
+     "duplicate_of": "agy_ap_0234"
+    },
+    {
+     "id": "cl_ap_0198",
+     "duplicate_of": "agy_ap_0236"
+    },
+    {
+     "id": "cl_ap_0199",
+     "duplicate_of": "agy_ap_0235"
+    },
+    {
+     "id": "cl_ap_0200",
+     "duplicate_of": "agy_ap_0237"
+    },
+    {
+     "id": "cl_ap_0201",
+     "duplicate_of": "agy_ap_0238"
+    },
+    {
+     "id": "cl_ap_0202",
+     "duplicate_of": "agy_ap_0238"
+    },
+    {
+     "id": "cl_ap_0203",
+     "duplicate_of": "agy_ap_0240"
+    },
+    {
+     "id": "cl_ap_0204",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0205",
+     "duplicate_of": "agy_ap_0246"
+    },
+    {
+     "id": "cl_ap_0206",
+     "duplicate_of": "agy_ap_0247",
+     "note": "reprend un fait d’Antigravity retiré par le Vérificateur"
+    },
+    {
+     "id": "cl_ap_0207",
+     "duplicate_of": "agy_ap_0248"
+    },
+    {
+     "id": "cl_ap_0208",
+     "duplicate_of": "agy_ap_0244",
+     "note": "reprend un fait d’Antigravity retiré par le Vérificateur"
+    },
+    {
+     "id": "cl_ap_0209",
+     "duplicate_of": "agy_ap_0245"
+    },
+    {
+     "id": "cl_ap_0210",
+     "duplicate_of": "agy_ap_0243"
+    },
+    {
+     "id": "cl_ap_0211",
+     "duplicate_of": "agy_ap_0251"
+    },
+    {
+     "id": "cl_ap_0212",
+     "duplicate_of": "agy_ap_0249"
+    },
+    {
+     "id": "cl_ap_0213",
+     "duplicate_of": "agy_ap_0250"
+    },
+    {
+     "id": "cl_ap_0214",
+     "duplicate_of": "agy_ap_0252"
+    },
+    {
+     "id": "cl_ap_0215",
+     "duplicate_of": "agy_ap_0254"
+    },
+    {
+     "id": "cl_ap_0216",
+     "duplicate_of": "agy_ap_0255"
+    },
+    {
+     "id": "cl_ap_0217",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0218",
+     "duplicate_of": "agy_ap_0256"
+    },
+    {
+     "id": "cl_ap_0219",
+     "duplicate_of": "agy_ap_0258"
+    },
+    {
+     "id": "cl_ap_0220",
+     "duplicate_of": "agy_ap_0260"
+    },
+    {
+     "id": "cl_ap_0221",
+     "duplicate_of": "agy_ap_0259"
+    },
+    {
+     "id": "cl_ap_0222",
+     "duplicate_of": "agy_ap_0257"
+    },
+    {
+     "id": "cl_ap_0223",
+     "duplicate_of": "agy_ap_0261"
+    },
+    {
+     "id": "cl_ap_0224",
+     "duplicate_of": "agy_ap_0262"
+    },
+    {
+     "id": "cl_ap_0225",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0226",
+     "duplicate_of": "agy_ap_0263"
+    },
+    {
+     "id": "cl_ap_0227",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0228",
+     "duplicate_of": "agy_ap_0267"
+    },
+    {
+     "id": "cl_ap_0229",
+     "duplicate_of": "agy_ap_0266"
+    },
+    {
+     "id": "cl_ap_0230",
+     "duplicate_of": "agy_ap_0265"
+    },
+    {
+     "id": "cl_ap_0231",
+     "duplicate_of": "agy_ap_0268"
+    },
+    {
+     "id": "cl_ap_0232",
+     "duplicate_of": "agy_ap_0264"
+    },
+    {
+     "id": "cl_ap_0233",
+     "duplicate_of": "agy_ap_0270"
+    },
+    {
+     "id": "cl_ap_0234",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0235",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0236",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0237",
+     "duplicate_of": "agy_ap_0273"
+    },
+    {
+     "id": "cl_ap_0238",
+     "duplicate_of": "agy_ap_0273"
+    },
+    {
+     "id": "cl_ap_0239",
+     "duplicate_of": "agy_ap_0274"
+    },
+    {
+     "id": "cl_ap_0240",
+     "duplicate_of": "agy_ap_0284"
+    },
+    {
+     "id": "cl_ap_0241",
+     "duplicate_of": "agy_ap_0286"
+    },
+    {
+     "id": "cl_ap_0242",
+     "duplicate_of": "agy_ap_0286"
+    },
+    {
+     "id": "cl_ap_0243",
+     "duplicate_of": "agy_ap_0287"
+    },
+    {
+     "id": "cl_ap_0244",
+     "duplicate_of": "agy_ap_0287"
+    },
+    {
+     "id": "cl_ap_0245",
+     "duplicate_of": "agy_ap_0290"
+    },
+    {
+     "id": "cl_ap_0246",
+     "duplicate_of": "agy_ap_0292"
+    },
+    {
+     "id": "cl_ap_0247",
+     "duplicate_of": "agy_ap_0301"
+    },
+    {
+     "id": "cl_ap_0248",
+     "duplicate_of": "agy_ap_0301"
+    },
+    {
+     "id": "cl_ap_0249",
+     "duplicate_of": "agy_ap_0303"
+    },
+    {
+     "id": "cl_ap_0250",
+     "duplicate_of": "agy_ap_0304"
+    },
+    {
+     "id": "cl_ap_0251",
+     "duplicate_of": "agy_ap_0277"
+    },
+    {
+     "id": "cl_ap_0252",
+     "duplicate_of": "agy_ap_0280"
+    },
+    {
+     "id": "cl_ap_0253",
+     "duplicate_of": "agy_ap_0297"
+    },
+    {
+     "id": "cl_ap_0254",
+     "duplicate_of": "agy_ap_0306"
+    },
+    {
+     "id": "cl_ap_0255",
+     "duplicate_of": "agy_ap_0271"
+    },
+    {
+     "id": "cl_ap_0256",
+     "duplicate_of": "agy_ap_0288"
+    },
+    {
+     "id": "cl_ap_0257",
+     "duplicate_of": "agy_ap_0296"
+    },
+    {
+     "id": "cl_ap_0258",
+     "duplicate_of": "agy_ap_0299"
+    },
+    {
+     "id": "cl_ap_0259",
+     "duplicate_of": "agy_ap_0305"
+    },
+    {
+     "id": "cl_ap_0260",
+     "duplicate_of": "agy_ap_0308"
+    },
+    {
+     "id": "cl_ap_0261",
+     "duplicate_of": "agy_ap_0308"
+    },
+    {
+     "id": "cl_ap_0262",
+     "duplicate_of": "agy_ap_0310"
+    },
+    {
+     "id": "cl_ap_0263",
+     "duplicate_of": "agy_ap_0310"
+    },
+    {
+     "id": "cl_ap_0264",
+     "duplicate_of": "agy_ap_0311"
+    },
+    {
+     "id": "cl_ap_0265",
+     "duplicate_of": "agy_ap_0311"
+    },
+    {
+     "id": "cl_ap_0266",
+     "duplicate_of": "agy_ap_0312"
+    },
+    {
+     "id": "cl_ap_0267",
+     "duplicate_of": "agy_ap_0312"
+    },
+    {
+     "id": "cl_ap_0268",
+     "duplicate_of": "agy_ap_0314"
+    },
+    {
+     "id": "cl_ap_0269",
+     "duplicate_of": "agy_ap_0314"
+    },
+    {
+     "id": "cl_ap_0270",
+     "duplicate_of": "agy_ap_0316"
+    },
+    {
+     "id": "cl_ap_0271",
+     "duplicate_of": "agy_ap_0316"
+    },
+    {
+     "id": "cl_ap_0272",
+     "duplicate_of": "agy_ap_0317"
+    },
+    {
+     "id": "cl_ap_0273",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0274",
+     "duplicate_of": "agy_ap_0309"
+    },
+    {
+     "id": "cl_ap_0275",
+     "duplicate_of": "agy_ap_0313"
+    },
+    {
+     "id": "cl_ap_0276",
+     "duplicate_of": "agy_ap_0315"
+    },
+    {
+     "id": "cl_ap_0277",
+     "duplicate_of": "agy_ap_0318"
+    },
+    {
+     "id": "cl_ap_0278",
+     "duplicate_of": "agy_ap_0319"
+    },
+    {
+     "id": "cl_ap_0279",
+     "duplicate_of": "agy_ap_0320"
+    },
+    {
+     "id": "cl_ap_0280",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0281",
+     "duplicate_of": "agy_ap_0322"
+    },
+    {
+     "id": "cl_ap_0282",
+     "duplicate_of": "agy_ap_0325"
+    },
+    {
+     "id": "cl_ap_0283",
+     "duplicate_of": "agy_ap_0326"
+    },
+    {
+     "id": "cl_ap_0284",
+     "duplicate_of": "agy_ap_0328"
+    },
+    {
+     "id": "cl_ap_0285",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0286",
+     "duplicate_of": "agy_ap_0323"
+    },
+    {
+     "id": "cl_ap_0287",
+     "duplicate_of": "agy_ap_0330"
+    },
+    {
+     "id": "cl_ap_0288",
+     "duplicate_of": "agy_ap_0329"
+    },
+    {
+     "id": "cl_ap_0289",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0290",
+     "duplicate_of": "agy_ap_0332"
+    },
+    {
+     "id": "cl_ap_0291",
+     "duplicate_of": "agy_ap_0333"
+    },
+    {
+     "id": "cl_ap_0292",
+     "duplicate_of": "agy_ap_0334"
+    },
+    {
+     "id": "cl_ap_0293",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0294",
+     "duplicate_of": "agy_ap_0336"
+    },
+    {
+     "id": "cl_ap_0295",
+     "duplicate_of": "agy_ap_0337"
+    },
+    {
+     "id": "cl_ap_0296",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0297",
+     "duplicate_of": "agy_ap_0341"
+    },
+    {
+     "id": "cl_ap_0298",
+     "duplicate_of": "agy_ap_0342",
+     "note": "reprend un fait d’Antigravity retiré par le Vérificateur"
+    },
+    {
+     "id": "cl_ap_0299",
+     "duplicate_of": "agy_ap_0343"
+    },
+    {
+     "id": "cl_ap_0300",
+     "duplicate_of": "agy_ap_0338",
+     "note": "reprend un fait d’Antigravity retiré par le Vérificateur"
+    },
+    {
+     "id": "cl_ap_0301",
+     "duplicate_of": "agy_ap_0340",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0302",
+     "duplicate_of": "agy_ap_0243",
+     "note": "même texte publié sous une autre adresse (apport_ratp_histoire_station_gare_austerlitz)"
+    },
+    {
+     "id": "cl_ap_0303",
+     "duplicate_of": "agy_ap_0346",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0304",
+     "duplicate_of": "agy_ap_0348",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0305",
+     "duplicate_of": "agy_ap_0344"
+    },
+    {
+     "id": "cl_ap_0306",
+     "duplicate_of": "agy_ap_0350",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0307",
+     "duplicate_of": "agy_ap_0351",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0308",
+     "duplicate_of": "agy_ap_0349",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0309",
+     "duplicate_of": "agy_ap_0261",
+     "note": "même texte publié sous une autre adresse (apport_ratp_histoire_station_montparnasse_bienvenue)"
+    },
+    {
+     "id": "cl_ap_0310",
+     "duplicate_of": "agy_ap_0262",
+     "note": "même texte publié sous une autre adresse (apport_ratp_histoire_station_montparnasse_bienvenue)"
+    },
+    {
+     "id": "cl_ap_0311",
+     "duplicate_of": "agy_ap_0352"
+    },
+    {
+     "id": "cl_ap_0312",
+     "duplicate_of": "agy_ap_0353"
+    },
+    {
+     "id": "cl_ap_0313",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0314",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0315",
+     "duplicate_of": "agy_ap_0357",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0316",
+     "duplicate_of": "agy_ap_0356"
+    },
+    {
+     "id": "cl_ap_0317",
+     "duplicate_of": "agy_ap_0358",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0318",
+     "duplicate_of": "agy_ap_0358",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0319",
+     "duplicate_of": "agy_ap_0355",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0320",
+     "duplicate_of": "agy_ap_0356"
+    },
+    {
+     "id": "cl_ap_0321",
+     "duplicate_of": "agy_ap_0354",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0322",
+     "duplicate_of": "agy_ap_0359",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0323",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0324",
+     "duplicate_of": "agy_ap_0360"
+    },
+    {
+     "id": "cl_ap_0325",
+     "duplicate_of": "agy_ap_0361"
+    },
+    {
+     "id": "cl_ap_0326",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0327",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0328",
+     "duplicate_of": "agy_ap_0369"
+    },
+    {
+     "id": "cl_ap_0329",
+     "duplicate_of": "agy_ap_0366"
+    },
+    {
+     "id": "cl_ap_0330",
+     "duplicate_of": "agy_ap_0365"
+    },
+    {
+     "id": "cl_ap_0331",
+     "duplicate_of": "agy_ap_0367"
+    },
+    {
+     "id": "cl_ap_0332",
+     "duplicate_of": "agy_ap_0368"
+    },
+    {
+     "id": "cl_ap_0333",
+     "duplicate_of": "agy_ap_0371"
+    },
+    {
+     "id": "cl_ap_0334",
+     "duplicate_of": "agy_ap_0372"
+    },
+    {
+     "id": "cl_ap_0335",
+     "duplicate_of": "agy_ap_0364"
+    },
+    {
+     "id": "cl_ap_0336",
+     "duplicate_of": "agy_ap_0370"
+    },
+    {
+     "id": "cl_ap_0337",
+     "duplicate_of": "agy_ap_0373"
+    },
+    {
+     "id": "cl_ap_0338",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0339",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0340",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0341",
+     "duplicate_of": "agy_ap_0374"
+    },
+    {
+     "id": "cl_ap_0342",
+     "duplicate_of": "agy_ap_0374"
+    },
+    {
+     "id": "cl_ap_0343",
+     "duplicate_of": "agy_ap_0376"
+    },
+    {
+     "id": "cl_ap_0344",
+     "duplicate_of": "agy_ap_0376"
+    },
+    {
+     "id": "cl_ap_0345",
+     "duplicate_of": "agy_ap_0377"
+    },
+    {
+     "id": "cl_ap_0346",
+     "duplicate_of": "agy_ap_0377"
+    },
+    {
+     "id": "cl_ap_0347",
+     "duplicate_of": "agy_ap_0383"
+    },
+    {
+     "id": "cl_ap_0348",
+     "duplicate_of": "agy_ap_0383"
+    },
+    {
+     "id": "cl_ap_0349",
+     "duplicate_of": "agy_ap_0385"
+    },
+    {
+     "id": "cl_ap_0350",
+     "duplicate_of": "agy_ap_0385"
+    },
+    {
+     "id": "cl_ap_0351",
+     "duplicate_of": "agy_ap_0386"
+    },
+    {
+     "id": "cl_ap_0352",
+     "duplicate_of": "agy_ap_0386"
+    },
+    {
+     "id": "cl_ap_0353",
+     "duplicate_of": "agy_ap_0396"
+    },
+    {
+     "id": "cl_ap_0354",
+     "duplicate_of": "agy_ap_0396"
+    },
+    {
+     "id": "cl_ap_0355",
+     "duplicate_of": "agy_ap_0397"
+    },
+    {
+     "id": "cl_ap_0356",
+     "duplicate_of": "agy_ap_0394"
+    },
+    {
+     "id": "cl_ap_0357",
+     "duplicate_of": "agy_ap_0390"
+    },
+    {
+     "id": "cl_ap_0358",
+     "duplicate_of": "agy_ap_0375"
+    },
+    {
+     "id": "cl_ap_0359",
+     "duplicate_of": "agy_ap_0378"
+    },
+    {
+     "id": "cl_ap_0360",
+     "duplicate_of": "agy_ap_0379"
+    },
+    {
+     "id": "cl_ap_0361",
+     "duplicate_of": "agy_ap_0381"
+    },
+    {
+     "id": "cl_ap_0362",
+     "duplicate_of": "agy_ap_0382"
+    },
+    {
+     "id": "cl_ap_0363",
+     "duplicate_of": "agy_ap_0387"
+    },
+    {
+     "id": "cl_ap_0364",
+     "duplicate_of": "agy_ap_0388"
+    },
+    {
+     "id": "cl_ap_0365",
+     "duplicate_of": "agy_ap_0389"
+    },
+    {
+     "id": "cl_ap_0366",
+     "duplicate_of": "agy_ap_0395"
+    },
+    {
+     "id": "cl_ap_0367",
+     "duplicate_of": "agy_ap_0399"
+    },
+    {
+     "id": "cl_ap_0368",
+     "duplicate_of": "agy_ap_0399"
+    },
+    {
+     "id": "cl_ap_0369",
+     "duplicate_of": "agy_ap_0402"
+    },
+    {
+     "id": "cl_ap_0370",
+     "duplicate_of": "agy_ap_0403"
+    },
+    {
+     "id": "cl_ap_0371",
+     "duplicate_of": "agy_ap_0404"
+    },
+    {
+     "id": "cl_ap_0372",
+     "duplicate_of": "agy_ap_0407"
+    },
+    {
+     "id": "cl_ap_0373",
+     "duplicate_of": "agy_ap_0405"
+    },
+    {
+     "id": "cl_ap_0374",
+     "duplicate_of": "agy_ap_0406"
+    },
+    {
+     "id": "cl_ap_0375",
+     "duplicate_of": "agy_ap_0407"
+    },
+    {
+     "id": "cl_ap_0376",
+     "duplicate_of": "agy_ap_0408"
+    },
+    {
+     "id": "cl_ap_0377",
+     "duplicate_of": "agy_ap_0409"
+    },
+    {
+     "id": "cl_ap_0378",
+     "duplicate_of": "agy_ap_0410"
+    },
+    {
+     "id": "cl_ap_0379",
+     "duplicate_of": "agy_ap_0411"
+    },
+    {
+     "id": "cl_ap_0380",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0381",
+     "duplicate_of": "agy_ap_0413"
+    },
+    {
+     "id": "cl_ap_0382",
+     "duplicate_of": "agy_ap_0412"
+    },
+    {
+     "id": "cl_ap_0383",
+     "duplicate_of": "agy_ap_0415"
+    },
+    {
+     "id": "cl_ap_0384",
+     "duplicate_of": "agy_ap_0415"
+    },
+    {
+     "id": "cl_ap_0385",
+     "duplicate_of": "agy_ap_0416"
+    },
+    {
+     "id": "cl_ap_0386",
+     "duplicate_of": "agy_ap_0417"
+    },
+    {
+     "id": "cl_ap_0387",
+     "duplicate_of": "agy_ap_0420"
+    },
+    {
+     "id": "cl_ap_0388",
+     "duplicate_of": "agy_ap_0421"
+    },
+    {
+     "id": "cl_ap_0389",
+     "duplicate_of": "agy_ap_0418"
+    },
+    {
+     "id": "cl_ap_0390",
+     "duplicate_of": "agy_ap_0419"
+    },
+    {
+     "id": "cl_ap_0391",
+     "duplicate_of": "agy_ap_0422"
+    },
+    {
+     "id": "cl_ap_0392",
+     "duplicate_of": "agy_ap_0427"
+    },
+    {
+     "id": "cl_ap_0393",
+     "duplicate_of": "agy_ap_0426"
+    },
+    {
+     "id": "cl_ap_0394",
+     "duplicate_of": "agy_ap_0434",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0395",
+     "duplicate_of": "agy_ap_0435",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0396",
+     "duplicate_of": "agy_ap_0436",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0397",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0398",
+     "duplicate_of": "agy_ap_0437"
+    },
+    {
+     "id": "cl_ap_0399",
+     "duplicate_of": "agy_ap_0439"
+    },
+    {
+     "id": "cl_ap_0400",
+     "duplicate_of": "agy_ap_0440"
+    },
+    {
+     "id": "cl_ap_0401",
+     "duplicate_of": "agy_ap_0441"
+    },
+    {
+     "id": "cl_ap_0402",
+     "duplicate_of": "agy_ap_0442"
+    },
+    {
+     "id": "cl_ap_0403",
+     "duplicate_of": "agy_ap_0443"
+    },
+    {
+     "id": "cl_ap_0404",
+     "duplicate_of": "agy_ap_0444"
+    },
+    {
+     "id": "cl_ap_0405",
+     "duplicate_of": "agy_ap_0445"
+    },
+    {
+     "id": "cl_ap_0406",
+     "duplicate_of": "agy_ap_0446"
+    },
+    {
+     "id": "cl_ap_0407",
+     "duplicate_of": "agy_ap_0448"
+    },
+    {
+     "id": "cl_ap_0408",
+     "duplicate_of": "agy_ap_0449"
+    },
+    {
+     "id": "cl_ap_0409",
+     "duplicate_of": "agy_ap_0463"
+    },
+    {
+     "id": "cl_ap_0410",
+     "duplicate_of": "agy_ap_0464"
+    },
+    {
+     "id": "cl_ap_0411",
+     "duplicate_of": "agy_ap_0471"
+    },
+    {
+     "id": "cl_ap_0412",
+     "duplicate_of": "agy_ap_0472"
+    },
+    {
+     "id": "cl_ap_0413",
+     "duplicate_of": "agy_ap_0456"
+    },
+    {
+     "id": "cl_ap_0414",
+     "duplicate_of": "agy_ap_0460"
+    },
+    {
+     "id": "cl_ap_0415",
+     "duplicate_of": "agy_ap_0461"
+    },
+    {
+     "id": "cl_ap_0416",
+     "duplicate_of": "agy_ap_0462"
+    },
+    {
+     "id": "cl_ap_0417",
+     "duplicate_of": "agy_ap_0476"
+    },
+    {
+     "id": "cl_ap_0418",
+     "duplicate_of": "agy_ap_0478"
+    },
+    {
+     "id": "cl_ap_0419",
+     "duplicate_of": "agy_ap_0480"
+    },
+    {
+     "id": "cl_ap_0420",
+     "duplicate_of": "agy_ap_0450"
+    },
+    {
+     "id": "cl_ap_0421",
+     "duplicate_of": "agy_ap_0483"
+    },
+    {
+     "id": "cl_ap_0422",
+     "duplicate_of": "agy_ap_0453"
+    },
+    {
+     "id": "cl_ap_0423",
+     "duplicate_of": "agy_ap_0451"
+    },
+    {
+     "id": "cl_ap_0424",
+     "duplicate_of": "agy_ap_0452"
+    },
+    {
+     "id": "cl_ap_0425",
+     "duplicate_of": "agy_ap_0485"
+    },
+    {
+     "id": "cl_ap_0426",
+     "duplicate_of": "agy_ap_0486"
+    },
+    {
+     "id": "cl_ap_0427",
+     "duplicate_of": "agy_ap_0455"
+    },
+    {
+     "id": "cl_ap_0428",
+     "duplicate_of": "agy_ap_0498"
+    },
+    {
+     "id": "cl_ap_0429",
+     "duplicate_of": "agy_ap_0502"
+    },
+    {
+     "id": "cl_ap_0430",
+     "duplicate_of": "agy_ap_0503"
+    },
+    {
+     "id": "cl_ap_0431",
+     "duplicate_of": "agy_ap_0505"
+    },
+    {
+     "id": "cl_ap_0432",
+     "duplicate_of": "agy_ap_0495"
+    },
+    {
+     "id": "cl_ap_0433",
+     "duplicate_of": "agy_ap_0493"
+    },
+    {
+     "id": "cl_ap_0434",
+     "duplicate_of": "agy_ap_0494"
+    },
+    {
+     "id": "cl_ap_0435",
+     "duplicate_of": "agy_ap_0515"
+    },
+    {
+     "id": "cl_ap_0436",
+     "duplicate_of": "agy_ap_0516"
+    },
+    {
+     "id": "cl_ap_0437",
+     "duplicate_of": "agy_ap_0506"
+    },
+    {
+     "id": "cl_ap_0438",
+     "duplicate_of": "agy_ap_0507"
+    },
+    {
+     "id": "cl_ap_0439",
+     "duplicate_of": "agy_ap_0508"
+    },
+    {
+     "id": "cl_ap_0440",
+     "duplicate_of": "agy_ap_0509",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0441",
+     "duplicate_of": "agy_ap_0510",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0442",
+     "duplicate_of": "agy_ap_0511",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0443",
+     "duplicate_of": "agy_ap_0512"
+    },
+    {
+     "id": "cl_ap_0444",
+     "duplicate_of": "agy_ap_0513",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0445",
+     "duplicate_of": "agy_ap_0514",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0446",
+     "duplicate_of": "agy_ap_0517"
+    },
+    {
+     "id": "cl_ap_0447",
+     "duplicate_of": "agy_ap_0518"
+    },
+    {
+     "id": "cl_ap_0448",
+     "duplicate_of": "agy_ap_0519"
+    },
+    {
+     "id": "cl_ap_0449",
+     "duplicate_of": "agy_ap_0520"
+    },
+    {
+     "id": "cl_ap_0450",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0451",
+     "duplicate_of": "agy_ap_0521"
+    },
+    {
+     "id": "cl_ap_0452",
+     "duplicate_of": "agy_ap_0521"
+    },
+    {
+     "id": "cl_ap_0453",
+     "duplicate_of": "agy_ap_0522"
+    },
+    {
+     "id": "cl_ap_0454",
+     "duplicate_of": "agy_ap_0523"
+    },
+    {
+     "id": "cl_ap_0455",
+     "duplicate_of": "agy_ap_0524",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0456",
+     "duplicate_of": "agy_ap_0525",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0457",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0458",
+     "duplicate_of": "agy_ap_0526",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0459",
+     "duplicate_of": "agy_ap_0527",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0460",
+     "duplicate_of": null
+    },
+    {
+     "id": "cl_ap_0461",
+     "duplicate_of": "agy_ap_0529"
+    },
+    {
+     "id": "cl_ap_0462",
+     "duplicate_of": "agy_ap_0531"
+    },
+    {
+     "id": "cl_ap_0463",
+     "duplicate_of": "agy_ap_0528"
+    },
+    {
+     "id": "cl_ap_0464",
+     "duplicate_of": "agy_ap_0532"
+    },
+    {
+     "id": "cl_ap_0465",
+     "duplicate_of": "agy_ap_0533"
+    },
+    {
+     "id": "cl_ap_0466",
+     "duplicate_of": "agy_ap_0535",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0467",
+     "duplicate_of": "agy_ap_0537",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0468",
+     "duplicate_of": "agy_ap_0538"
+    },
+    {
+     "id": "cl_ap_0469",
+     "duplicate_of": "agy_ap_0539",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0470",
+     "duplicate_of": "agy_ap_0540"
+    },
+    {
+     "id": "cl_ap_0471",
+     "duplicate_of": "agy_ap_0541"
+    },
+    {
+     "id": "cl_ap_0472",
+     "duplicate_of": "agy_ap_0536",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0473",
+     "duplicate_of": "agy_ap_0534"
+    },
+    {
+     "id": "cl_ap_0474",
+     "duplicate_of": "agy_ap_0547"
+    },
+    {
+     "id": "cl_ap_0475",
+     "duplicate_of": "agy_ap_0548"
+    },
+    {
+     "id": "cl_ap_0476",
+     "duplicate_of": "agy_ap_0546"
+    },
+    {
+     "id": "cl_ap_0477",
+     "duplicate_of": "agy_ap_0542"
+    },
+    {
+     "id": "cl_ap_0478",
+     "duplicate_of": "agy_ap_0545"
+    },
+    {
+     "id": "cl_ap_0479",
+     "duplicate_of": "agy_ap_0549"
+    },
+    {
+     "id": "cl_ap_0480",
+     "duplicate_of": "agy_ap_0550",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0481",
+     "duplicate_of": "agy_ap_0551"
+    },
+    {
+     "id": "cl_ap_0482",
+     "duplicate_of": "agy_ap_0552"
+    },
+    {
+     "id": "cl_ap_0483",
+     "duplicate_of": "agy_ap_0554"
+    },
+    {
+     "id": "cl_ap_0484",
+     "duplicate_of": "agy_ap_0556"
+    },
+    {
+     "id": "cl_ap_0485",
+     "duplicate_of": "agy_ap_0553"
+    },
+    {
+     "id": "cl_ap_0486",
+     "duplicate_of": "agy_ap_0558"
+    },
+    {
+     "id": "cl_ap_0487",
+     "duplicate_of": "agy_ap_0559"
+    },
+    {
+     "id": "cl_ap_0488",
+     "duplicate_of": "agy_ap_0562"
+    },
+    {
+     "id": "cl_ap_0489",
+     "duplicate_of": "agy_ap_0563"
+    },
+    {
+     "id": "cl_ap_0490",
+     "duplicate_of": "agy_ap_0560"
+    },
+    {
+     "id": "cl_ap_0491",
+     "duplicate_of": "agy_ap_0564"
+    },
+    {
+     "id": "cl_ap_0492",
+     "duplicate_of": "agy_ap_0565",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    },
+    {
+     "id": "cl_ap_0493",
+     "duplicate_of": "agy_ap_0566",
+     "note": "fait d’Antigravity écarté du fichier des retenus comme doublon (même station, même type, même citation)"
+    }
+   ]
+  }
+ }
+]

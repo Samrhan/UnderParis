@@ -1,0 +1,243 @@
+# Sources nouvelles déclarées par le documentaliste, lot « bastille_equipements ». Consultation : 2026-12-13 et 2026-12-14.
+# Question : équipements chiffrés (escaliers mécaniques, couloirs, salles, accès) du pôle Bastille (lignes 1, 5, 8).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, exploités sans redéclaration ni retéléchargement : histolab_ratp_per001_197401 (p. 8 et 33),
+# _197409 (p. 38), _197301 (p. 11), _197201 (p. 12-13), _197504 (p. 41-42), _197606 (p. 41), _196601_supplement2 (p. 5)
+# (bulletins RATP) ; archiveorg_geniecivil4819unse (p. 419, fig. 18) ; archiveorg_le-genie-civil-vol-37 (p. 203) ;
+# archiveorg_lechemindefermt01biengoog (p. 20, 52, 117, 119) ; archiveorg_mmoires92frangoog (p. 368, 395-396) ;
+# wikipedia_fr:Bastille (métro de Paris).
+# Relus sans fait nouveau sur la station : les autres bulletins RATP d'Histolab en cache où « Bastille » n'est qu'une
+# sous-station, une ligne d'autobus, la gare SNCF ou le puits du RER A (36 numéros) ; Génie civil vol. 33, 34, 42, 45, 86,
+# 91 (tramways, gare de la Bastille) ; archiveorg_lemtropolitaind00bietgoog, _lechemindefermt00biengoog,
+# _mmoires69frangoog (projet de 1898 : place agrandie d'une quarantaine de mètres), _comptesrendusde22sessgoog,
+# _cosmos-vol-50 ; structurae:bastille-metro-station (extrait de Wikipédia EN).
+sources:
+- id: wikipedia_de_bastille_metro
+  title: 'Wikipédia DE : Bastille (Métro Paris) (version 266998702, mai 2026)'
+  url: https://de.wikipedia.org/wiki/Bastille_(M%C3%A9tro_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (avec attribution)
+  date: '2026-12-13'
+  sha256: 543c616667f9c92d15c718572ab2ad5da0d8c58711aa91e5c5eb228fa263c051
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_de_bastille_metro/page.html
+  layer: pedestrian
+  note: 'Seul texte trouvé qui place les couloirs de correspondance (le plus long, M1-M8, côté est devant l''Opéra ; M1-M5 au sud de M5 et M5-M8 au nord de la colonne, tous deux au-dessus du canal) et l''ordre vertical M8 sous canal et M5. Sources citées par l''article (non consultées, sous droits) : Tricoire, Un siècle de métro en 14 lignes, p. 130 et 142 ; Hardy, Paris Metro Handbook ; Groneck, Metros in Frankreich. 14 faits (bas_eq_047 à bas_eq_060).'
+  expected_contribution: 'texte descriptif (disposition des trois stations, couloirs, longueurs et largeurs de quais)'
+  useful_pages:
+  - page_pdf: null
+    nature: 'sections « Lage », « Geschichte », « Beschreibung »'
+- id: paris_fr_escalier_bastille_arsenal
+  title: 'Ville de Paris, « Un escalier pour relier la Bastille au port de l''Arsenal », actualité mise à jour le 26/10/2020'
+  url: https://www.paris.fr/pages/un-escalier-pour-ouvrir-la-bastille-vers-le-port-de-l-arsenal-15488
+  format: HTML
+  license: inconnue (site de la Ville ; photos créditées)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 28d0c65e1b35234ef77384baa5fa2ff982329525de8af8ba85dec1e90fca3498
+  access: ok
+  access_state: ok
+  file: data/raw/paris_fr_escalier_bastille_arsenal/page.html
+  layer: pedestrian
+  note: 'Escalier PUBLIC (pas un accès du métro) de la place au port de l''Arsenal, sous la ligne 1 ; 8 m de haut, 55 marches, trois volées ; quai bas élargi de 1 m à 4 m sur une cinquantaine de mètres. 3 faits (bas_eq_061 à 063).'
+  expected_contribution: 'texte descriptif coté (hauteur, marches)'
+  useful_pages:
+  - page_pdf: null
+    nature: 'section « Quelles sont les caractéristiques de l''escalier ? »'
+- id: paris_cdn_bastille_arsenal_2020_09
+  title: 'Ville de Paris, lettre d''information de chantier « ouverture vers le port de l''Arsenal » (2019 ; fichier daté 2020/09/15 sur le serveur)'
+  url: https://cdn.paris.fr/paris/2020/09/15/4ca7b7ce6b74464a4ace934c9791cd42.pdf
+  format: PDF (2 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 06a685f067026e52c415f6dfca072a86be04a8b5f5fc70f29466cc5a8c1de59d
+  access: ok
+  access_state: ok
+  file: data/raw/paris_cdn_bastille_arsenal_2020_09/doc.pdf
+  layer: pedestrian
+  note: 'Cinq poutres du pont au-dessus du canal enlevées près de la station M1 « qui se situe en haut du port ». 1 fait (bas_eq_064).'
+  expected_contribution: 'texte descriptif (travaux 2019-2020)'
+  useful_pages:
+  - page_pdf: 1
+    nature: 'texte : enlèvement de poutres, escalier, rampes'
+- id: paris_cdn_bastille_2019_07_a7d3
+  title: 'Ville de Paris, Bilan de la concertation préalable, réaménagement de 7 places (annexe 2 à l''arrêté n° 18 645), synthèses par place'
+  url: https://cdn.paris.fr/paris/2019/07/24/a7d3427114e64ae01ef27760c8c349ac.pdf
+  format: PDF (52 p.)
+  license: inconnue (document administratif)
+  republishable: non
+  date: '2026-12-13'
+  sha256: ed63553a2d7d15f08145cc8d44bfcf3c78e822ac3216d410834f3e1028193e11
+  access: ok
+  access_state: ok
+  file: data/raw/paris_cdn_bastille_2019_07_a7d3/doc.pdf
+  layer: pedestrian
+  note: 'Qualitatif seulement (liaisons sous-sol - surface peu lisibles ; sortie de l''Opéra). 1 fait (bas_eq_065).'
+  expected_contribution: 'texte descriptif'
+  useful_pages:
+  - page_pdf: 9
+    nature: 'texte : transports en commun, sorties de métro'
+- id: paris_cdn_2020_09_16_5323
+  title: 'Ville de Paris, DHAAP, étude historique de la place de la Bastille (31 p.)'
+  url: https://cdn.paris.fr/paris/2020/09/16/5323005bdfd96b99c244afae43592865.pdf
+  format: PDF (31 p.)
+  license: inconnue (document administratif ; illustrations sous droits de tiers)
+  republishable: non
+  date: '2026-12-13'
+  sha256: ff57aef1be807ca56ca22e9499e9d7c18aea1c44359a01e85b74f6034a2d8728
+  access: ok
+  access_state: ok
+  file: data/raw/paris_cdn_2020_09_16_5323/doc.pdf
+  layer: pedestrian
+  note: 'Viaduc de la ligne 1 greffé contre le mur du fond du bassin ; liste des protections (accès côté ancienne gare SNCF inscrit le 29 mai 1978) ; bibliographie d''archives (ligne 1, 3e lot). 1 fait (bas_eq_066).'
+  expected_contribution: 'texte descriptif'
+  useful_pages:
+  - page_pdf: 20
+    nature: 'texte : le métro et la place'
+  - page_pdf: 26
+    nature: 'liste des protections MH'
+- id: cercleguimard_p16245
+  title: 'Le Cercle Guimard, article sur les accès de la station Tuileries (mentions de l''accès Bastille côté chemin de fer de Vincennes)'
+  url: https://lecercleguimard.fr/?p=16245
+  format: HTML
+  license: inconnue (site associatif ; images d'archives RATP, droits réservés)
+  republishable: non
+  date: '2026-12-13'
+  sha256: be48370b5f3c6d989289ea65dfbf10198730c05ba1e4a8789d9d1d73af71fda4
+  access: ok
+  access_state: ok
+  file: data/raw/cercleguimard_p16245/page.html
+  layer: pedestrian
+  note: 'Entourage de l''accès côté gare de Vincennes en place jusqu''en 1984, copie posée en 1985 boulevard Beaumarchais. 1 fait (bas_eq_067).'
+  expected_contribution: 'texte descriptif'
+  useful_pages:
+  - page_pdf: null
+    nature: 'note [4]'
+- id: cercleguimard_p16136
+  title: 'Le Cercle Guimard, article sur les types d''accès de la première ligne'
+  url: https://lecercleguimard.fr/?p=16136
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4f1781015d09fc7e6d11bec481beacf3d0701b4c006da3f40036c56c2e175e27
+  access: ok
+  access_state: ok
+  file: data/raw/cercleguimard_p16136/page.html
+  layer: pedestrian
+  note: 'Une seule mention (accès Bastille côté chemin de fer de Vincennes traité tardivement). Aucun fait.'
+  expected_contribution: 'texte descriptif'
+  useful_pages: []
+- id: paris_cdn_bastille_2019_07_65c2
+  title: 'Ville de Paris, place de la Bastille, support de la réunion publique du 18 décembre 2017'
+  url: https://cdn.paris.fr/paris/2019/07/24/65c294909428a79b535cbb023dc67717.pdf
+  format: PDF (42 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 79815c35756e81555b4cdc3b7c731097c4b8e0186d06ca9c226d224eff354176
+  access: ok
+  access_state: ok
+  file: data/raw/paris_cdn_bastille_2019_07_65c2/doc.pdf
+  layer: pedestrian
+  note: 'Planches d''esquisse ; légendes « Couloir de métro », « Passage de Métro Ligne 1, 1900 » sur des photos. Aucun fait chiffré.'
+  expected_contribution: 'plans (esquisses de surface) ; texte descriptif'
+  useful_pages:
+  - page_pdf: 11
+    nature: 'légendes de photos (couloir de métro, passage de la ligne 1)'
+- id: paris_cdn_bastille_2019_07_ef29
+  title: 'Ville de Paris, place de la Bastille, nouveau plan de circulation au 18 juin 2019'
+  url: https://cdn.paris.fr/paris/2019/07/24/ef29c6ac15dcb13fbb9cf36d04a0d061.pdf
+  format: PDF (2 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: c31e113a4b79a7e6f4e202c5e545993cb3c4eed3490e5a2dc89cb5fde27785db
+  access: ok
+  access_state: ok
+  file: data/raw/paris_cdn_bastille_2019_07_ef29/doc.pdf
+  layer: pedestrian
+  note: 'Circulation de surface seulement. Aucun fait.'
+  expected_contribution: 'texte descriptif'
+  useful_pages: []
+- id: paris_presse_2020_03_9623
+  title: 'Ville de Paris, dossier de presse « Le renouveau des grandes places parisiennes », juillet 2019'
+  url: https://cdn.paris.fr/presse/2020/03/23/96230953b1df97d468be7cea08ca82fc.pdf
+  format: PDF (54 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: c1441cda0349ed18916b64b9be2ecddbb42ae0bdea4a5bb69487af5ccf5f68ad
+  access: ok
+  access_state: ok
+  file: data/raw/paris_presse_2020_03_9623/doc.pdf
+  layer: pedestrian
+  note: 'p. 12 : ouverture vers le port de l''Arsenal « en passant sous la ligne du métro ligne 1 », été 2019 - été 2020 (même information que bas_eq_061, non redoublée). Aucun accès du métro nouveau.'
+  expected_contribution: 'texte descriptif'
+  useful_pages:
+  - page_pdf: 12
+    nature: 'texte : ouverture sur le canal'
+- id: paris_presse_2020_03_f759
+  title: 'Ville de Paris, communiqué de presse du 19 novembre 2017 « La place de la Bastille fait peau neuve ! »'
+  url: https://cdn.paris.fr/presse/2020/03/23/f75955efb2eb781797d4de4a30bc5e1c.pdf
+  format: PDF (1 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 846160494b13d4d29bb9b11964505f3c8c3626e54454b1fcb43b1dcb67865156
+  access: ok
+  access_state: ok
+  file: data/raw/paris_presse_2020_03_f759/doc.pdf
+  layer: pedestrian
+  note: 'Aucune mention du métro. Aucun fait.'
+  expected_contribution: 'texte descriptif'
+  useful_pages: []
+- id: ratp_patrimoine_histoire_bastille
+  title: 'RATP, « Histoire de la station Bastille » (page patrimoine)'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-bastille
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'robots.txt ne l''interdit pas, mais le serveur répond HTTP 403 au client du projet. Non contourné. Inscrit dans data/interim/document_campaign/a_telecharger_bastille.jsonl.'
+  expected_contribution: 'texte descriptif (historique des accès, de la salle de 1962, des couloirs)'
+  useful_pages: []
+- id: ratp_un_jour_une_station_bastille
+  title: 'RATP, « Un jour, une station : Bastille »'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/un-jour-une-station-bastille
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'HTTP 403 au client du projet. Non contourné.'
+  expected_contribution: 'texte descriptif (fonctionnement, peut-être nombre d''escaliers mécaniques et couloirs)'
+  useful_pages: []
+- id: bonjour_ratp_station_bastille
+  title: 'Bonjour RATP, fiche de la station Bastille'
+  url: https://www.bonjour-ratp.fr/stations-metro/bastille/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: 'HTTP 403 au client du projet (robots.txt lui-même refusé, 403). Non contourné.'
+  expected_contribution: 'liste des accès, escaliers mécaniques et ascenseurs de la station'
+  useful_pages: []

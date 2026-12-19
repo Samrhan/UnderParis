@@ -1,0 +1,141 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots m3_1, m3_2 et m3bis (stations des lignes 3 et 3 bis).
+# Consultation : 2026-12-13. acces : ok / inaccessible (robots.txt, 401, 403 ou hôte fermé) / introuvable (404, pas de copie en ligne).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Non redéclarées (déjà au registre) : wikipedia_fr (articles des stations et des lignes 3 et 3 bis, en cache dans data/raw/wikipedia/fr/)
+# et archiveorg_geniecivil4219unse (Le Génie civil t. XLII) dont ce lot a lu le TEXTE de l'article sur la ligne n° 3 (p. 377-385),
+# jusqu'ici exploité seulement pour la planche XXV (gc42_m3) et deux faits sur l'Opéra (vague3).
+sources:
+- id: archiveorg_le-genie-civil-vol-43
+  title: 'Le Génie civil, t. XLIII (novembre 1903 - avril 1904) ; correspondance de Boutillier, « Le Chemin de fer Métropolitain de Paris » (n° 3, p. 45-46)'
+  url: https://archive.org/details/le-genie-civil-vol-43
+  format: texte OCR (djvu.txt)
+  license: 'domaine public probable (revue de 1903-1904) ; aucune licence déclarée sur archive.org : traitée comme inconnue'
+  republishable: non
+  date: '2026-12-13'
+  sha256: 40ba9c534abc9306dfaa73b44af5d0bdf9b21c8eae8f42ba2018cdcf53f76628
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_le-genie-civil-vol-43/le-genie-civil-vol-43_djvu.txt
+  layer: interiors
+  note: 'Lettre d''un lecteur sur le projet de l''Opéra : gare « à triple étage », près de 130 marches de l''étage inférieur au sol, ascenseurs
+    réclamés ; renvoie à l''article de t. XLII n° 24 p. 377. Volume criblé pour la ligne 3 : rien d''autre (compte rendu d''ouvrage sur le
+    Métropolitain municipal, l. 92417 de l''OCR, sans détail de station).'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page: 45
+    nature: lettre Boutillier (Opéra, niveaux, escaliers)
+- id: archiveorg_geniecivil4519unse
+  title: 'Le Génie civil, t. XLV (mai - octobre 1904)'
+  url: https://archive.org/details/geniecivil4519unse
+  format: texte OCR (djvu.txt)
+  license: 'domaine public probable ; aucune licence déclarée : traitée comme inconnue'
+  republishable: non
+  date: '2026-12-13'
+  sha256: 2a1946e7529049fc6147b7d63b2c8104b1bad29a51ab6026ad788800c5c8ef88
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4519unse/geniecivil4519unse_djvu.txt
+  layer: null
+  note: 'Criblé (ligne n° 3, Opéra, Gambetta, Villiers, Père-Lachaise, Saint-Lazare, République) : aucun article sur la ligne 3 ; seulement une
+    légende de photo « chantier de dallage en granit asphalté (station du Métropolitain, à l''Opéra) » (article sur l''asphalte armé, l. 96203).
+    Aucun fait retenu. Les t. XLIV et XLVI (1903-1905) n''existent pas sur archive.org (identifiants geniecivil4419unse, geniecivil4619unse introuvables).'
+  expected_contribution: aucun
+- id: archiveorg_bulletindumuseu11muse
+  title: 'Bulletin du Muséum national d''histoire naturelle, 2e série, t. XI (1939) : liste des travaux du laboratoire de géologie pour 1938'
+  url: https://archive.org/details/bulletindumuseu11muse
+  format: texte OCR (djvu.txt)
+  license: CC BY-NC-SA 4.0 (déclarée sur archive.org, « In copyright, digitized with the permission of the rights holder »)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 2414c9b1d8238d9090e8dc0b2d4a6f42c7c534256fb4bf5f01cea16df49b446c
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_bulletindumuseu11muse/bulletindumuseu11muse_djvu.txt
+  layer: null
+  note: 'Référence seule (l. 2535 de l''OCR, p. 35-36 du fascicule) : R. Soyer, « Profil en long géologique du prolongement de la ligne n° 3 du
+    Métropolitain ; de la Porte Champerret au Pont de Levallois-Perret », Paris, 1938. Ce profil (qui donnerait le niveau du tunnel de Louise Michel,
+    Anatole France et Pont de Levallois) n''a pas de copie en ligne trouvée. Aucun fait.'
+  expected_contribution: profil en long (document cité, non en ligne)
+- id: soyer_1938_profil_l3_levallois
+  title: 'R. Soyer, « Profil en long géologique du prolongement de la ligne n° 3 du Métropolitain ; de la Porte Champerret au Pont de Levallois-Perret », Paris, 1938'
+  url: null
+  format: inconnu
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: metro
+  note: 'Cité dans archiveorg_bulletindumuseu11muse et dans la bibliographie de Soyer (biostor-271366, déjà au registre). Recherche plein texte
+    archive.org sans copie. Piste pour un Lecteur si un exemplaire numérisé apparaît (Muséum, BRGM).'
+  expected_contribution: profil en long
+- id: archiveorg_recherche:m3
+  title: Recherches plein texte archive.org de ce lot (fichiers data/raw/archiveorg_recherche/fts_m3_*.json)
+  url: https://archive.org/services/search/beta/page_production/
+  format: JSON
+  license: sans objet
+  republishable: non
+  date: '2026-12-13'
+  sha256: 'fts_m3_8078bb027d.json e7958c22ba909596625bc018634129e86e1db43c59d80441bbd768372e8d46bf ; fts_m3_9b4161c346.json 3ba79bd008f2fb39785a44d13376897efa5a98bb6f657c7ed34290daef9d4208 ; fts_m3_a94e2c35dd.json e6d0b38bc3449867c3ffda5c0d05085b7df166453f3868cd287166fcfa1b0726'
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_recherche/
+  layer: null
+  note: 'Requêtes : Saint-Fargeau / Pelleport / ascenseurs ; Pont de Levallois / ligne n° 3 / prolongement ; Porte de Champerret / boucle. Seul résultat
+    utile : la référence Soyer 1938. Les autres résultats sont des guides et des livres sous droits sans détail (Stations de métro 2008, Le patrimoine de la RATP 1996, prêt contrôlé).'
+  expected_contribution: aucun
+- id: web_ratp_histoire_ligne3
+  title: 'RATP, « Patrimoine : histoire de la ligne 3 » et « histoire de la ligne 3 bis »'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-metro-ligne-3
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: interiors
+  note: 'HTTP 403 au robot (robots.txt n''interdit pas le chemin, mais le serveur refuse). Également /decouvrir/sorties-et-visites/culture/histoire-metro-ligne-3bis. Ajoutées à a_telecharger.jsonl.'
+- id: web_ratp_histoire_gambetta
+  title: 'RATP, « Histoire de la station Gambetta » (patrimoine) et « Un jour, une station : Gambetta »'
+  url: https://www.ratp.fr/decouvrir/patrimoine/histoire-station-gambetta
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: interiors
+  note: 'Non tenté après trois 403 du même hôte (ratp.fr). D''après l''extrait d''un moteur de recherche : interstation Gambetta - Martin Nadaud de 235 m
+    et restructuration de 1969-1971 ; renvoie à un billet du blog Gallica (hôte fermé aux robots). Ajoutée à a_telecharger.jsonl.'
+- id: web_ratp_equipement_pelleport
+  title: 'RATP, « État des ascenseurs du métro 3 bis à la station Pelleport »'
+  url: https://www.ratp.fr/services/etat-equipement/metro/3b/ITIV_IDFM_C01386_A_-1146732694/ART_IDFM_45630
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: interiors
+  note: 'HTTP 403. D''après l''extrait d''un moteur de recherche (non lu, valeur non reprise) : l''ascenseur relierait le niveau -1 (salle d''échanges) au niveau 0. Ajoutée à a_telecharger.jsonl.'
+- id: web_ratp_travaux_republique
+  title: 'RATP, « Travaux station de métro République » (rénovation 2026-2034 : accès, couloirs de correspondance, quais des cinq lignes)'
+  url: https://www.ratp.fr/travaux-station-metro-republique
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: interiors
+  note: 'Hôte ratp.fr en 403 au robot : non tenté. Ajoutée à a_telecharger.jsonl.'

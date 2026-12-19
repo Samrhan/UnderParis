@@ -1,0 +1,180 @@
+# Propositions pour le Modeleur : pôle saint_michel_notre_dame (Saint-Michel - Notre-Dame RER B et C, Saint-Michel M4,
+# Cluny - La Sorbonne M10, Odéon). Documentaliste, 2026-12-14.
+# Une entrée par salle ou liaison que les faits permettent de décrire : ce qui est ÉCRIT (avec les faits), ce qui est
+# DÉDUIT (différence de deux cotes d'une même figure), ce qui reste SUPPOSÉ, les désaccords (gardés), et ce qu'OSM décrit.
+# Faits : data/interim/documentalist/saint_michel_notre_dame_equipements_faits.jsonl (smn_eq_001 à smn_eq_114) et faits
+# plus anciens cités par leur identifiant (hl_*, gc98_rerc_*, gc06_m4_*, rer_c_c_*, rer_b_c_*, apport_gares_poles_smn_*,
+# campagne_m4_*, campagne_m10_m11_*). Aucune valeur mesurée sur un dessin (D-015) ; les plans de 1987 ont été lus pour
+# comprendre, rien n'en est tracé.
+#
+# Cotes : l'article de 1987 (Études-Projets, C. Selosse) écrit « NGF » pour ses cotes de texte (étiage 26,50 NGF, crue
+# 29,00 NGF, marnes 20,00 NGF) ; ses figures portent les mêmes repères. Les cotes de figure non légendées sont données
+# avec l'objet supposé et une confiance basse. Ancienne cote de 1899-1906 (gc98_*, gc06_*) : jamais comparée à ces NGF.
+#
+# Ce qu'OpenStreetMap décrit (data/interim/hubs/hubs.json, modèle exporté) : 181 objets sur le pôle
+# (83 couloirs, 50 escaliers, 25 salles, 21 escaliers mécaniques, 2 ascenseurs). Quais RER B au level -6 (couloirs de
+# 219 et 217 m), quais RER C au level -2 (182 et 180 m), une salle (relation 13760536) au level -3, un couloir de 58 m au
+# level -4, un couloir de 155 m au level -1 rattaché à cluny_la_sorbonne, un couloir de 80 m au level -1 à saint_michel.
+# Deux escaliers OSM portent 92 et 61 marches (donnée OSM, aucun texte ne les confirme). Échelle des niveaux du pôle :
+# level -6 = 9,0 m et level -2 = 28,7 m. Le pôle est donc déjà bien décrit : la plupart des entrées ci-dessous sont des
+# ANNOTATIONS (dimensions, dénivelées, équipements écrits) sur des objets OSM existants, pas des ajouts.
+
+propositions:
+
+- id: smn_salle_echanges_b_c
+  link_kind: hall
+  station: saint_michel_notre_dame
+  display_name: salle des échanges RER B - RER C (salle d'échanges RATP-SNCF)
+  written:
+    - "sous la gare SNCF de la ligne C, directement sous ses quais et ses voies (smn_eq_003, smn_eq_011)"
+    - "22 m sur 10 m (smn_eq_010, smn_eq_011) ; « plus de 200 m2 » (smn_eq_067)"
+    - "à 13 m de profondeur environ (smn_eq_066)"
+    - "reliée aux quais B par deux gaines à escaliers mécaniques de 12,50 m (smn_eq_015, smn_eq_068) et à chaque quai C par deux gaines, dont une mécanisée de 6,70 m (smn_eq_018, smn_eq_069)"
+    - "salle des échanges B-C déjà notée : hl_099"
+  inferred: "cote portée (21.50) au niveau de la salle sur les figures 11 et 12 (smn_eq_046) ; sol du quai (35.15) sur la figure 12 (smn_eq_044) : écart 13,65 m, cohérent avec « 13 m environ »"
+  assumed: "objet exact de la cote (21.50) (sol de la salle ?) ; orientation des côtés 22 et 10 m (probablement le long de la Seine) ; hauteur sous plafond"
+  disagreements: []
+  osm: "Probablement la salle OSM relation 13760536 au level -3 (entre RER C level -2 et RER B level -6). À apparier, pas à ajouter."
+  action: annoter (dimensions 22 x 10 m, profondeur 13 m environ, sur la salle OSM existante)
+
+- id: smn_gaines_b_echanges
+  link_kind: link
+  station: saint_michel_notre_dame
+  display_name: deux gaines quais RER B - salle des échanges (l'une sous l'îlot Saint-Séverin, l'autre sous le petit bras de la Seine)
+  written:
+    - "deux gaines de 6,70 m d'ouverture, débouchant en bas dans un couloir horizontal relié aux quais par les passages de 3,50 m (smn_eq_012)"
+    - "dénivelée 12,50 m environ (smn_eq_015) ; escaliers mécaniques de 12,50 m d'élévation (smn_eq_068)"
+    - "1987 : par gaine, un escalier mécanique montant et un escalier fixe de 4,40 m ; place réservée pour un second escalier mécanique, l'escalier fixe passant alors à 2,25 m (smn_eq_016, smn_eq_017)"
+    - "la gaine Saint-Séverin se prolonge en haut par un couloir horizontal de 23 m sur 6 m ; la gaine sous la Seine débouche directement dans la salle (smn_eq_013, smn_eq_014)"
+    - "couverture de 2,50 m seulement sous le lit de la Seine (smn_eq_059)"
+  inferred: "(21.50) - (8.90) = 12,60 m sur la même figure (smn_eq_046, smn_eq_047), cohérent avec 12,50 m"
+  assumed: "nombre d'escaliers mécaniques posés aujourd'hui (un ou deux par gaine) ; position exacte des gaines le long des quais"
+  disagreements:
+    - "projet 1982 : deux escaliers mécaniques par gaine (smn_eq_081) contre un plus une réservation en 1987 (smn_eq_016)"
+  osm: "OSM a 21 escaliers mécaniques sur le pôle ; les gaines sont probablement décrites. Annoter la dénivelée (12,50 m) et la largeur, sans ajouter d'objet."
+  action: annoter
+
+- id: smn_gaines_c
+  link_kind: link
+  station: saint_michel_notre_dame
+  display_name: gaines salle des échanges - quais RER C (deux vers le quai Orsay, deux vers le quai Austerlitz)
+  written:
+    - "quai direction Orsay (au sud) : dénivelée 6,70 m ; une gaine parallèle au quai de 4 m avec escalier fixe de 2,10 m et escalier mécanique ; une gaine sous la rue Xavier-Privas de 3,10 m avec escalier fixe (smn_eq_018, smn_eq_019, smn_eq_020)"
+    - "quai direction Austerlitz (au nord, côté berge) : deux gaines de 3,20 m, dénivelée 6,60 m ; l'ouest à escalier fixe, l'est à escalier fixe de 1,30 m et escalier mécanique, prolongée par un couloir de 16 m le long du quai vers le Petit Pont (smn_eq_021, smn_eq_022)"
+    - "1988 : pour chaque quai deux gaines dont une mécanisée de 6,70 m (smn_eq_069)"
+  inferred: "(28.00) - (21.50) = 6,50 m sur la figure 12 (smn_eq_045, smn_eq_046) ; objet de (28.00) non légendé"
+  assumed: "position des gaines le long des quais C"
+  disagreements:
+    - "dénivelée côté Austerlitz : 6,60 m (1987, smn_eq_021) contre 6,70 m pour chaque quai (1988, smn_eq_069)"
+  osm: "Escaliers entre level -2 et -3 probablement présents. Annoter."
+  action: annoter
+
+- id: smn_quais_rer_b
+  link_kind: hall
+  station: saint_michel_notre_dame
+  display_name: gare RER B (deux demi-quais centraux dans deux tunnels à voie unique élargis)
+  written:
+    - "deux demi-quais centraux de 3,20 m sur 225 m, reliés par neuf passages voûtés de 3,50 m ; les trois du centre servent seulement à passer d'un quai à l'autre (smn_eq_062, smn_eq_063, smn_eq_064, smn_eq_001, smn_eq_002)"
+    - "profondeur 26 m (smn_eq_065) ; tunnels élargis à 8 m sur 225 m, profil horizontal (smn_eq_099, hl_043)"
+    - "ouverture au public le 17 février 1988 (smn_eq_076)"
+  inferred: "sol (35.15) - (8.90) = 26,25 m sur la figure 12 (smn_eq_044, smn_eq_047), cohérent avec 26 m ; échelle du pôle : level -6 = 9,0 m"
+  assumed: "repère exact de la profondeur de 26 m (sol à quai ou à rail)"
+  disagreements:
+    - "passages : cinq au projet 1982 (smn_eq_078) contre neuf réalisés (smn_eq_064)"
+  osm: "Quais au level -6 (219 et 217 m). Annoter la largeur 3,20 m et les neuf passages si absents."
+  action: annoter
+
+- id: smn_ouvrages_nord
+  link_kind: link
+  station: saint_michel_notre_dame
+  display_name: accès nord (parvis Notre-Dame, sous la Préfecture de police)
+  written:
+    - "en 1987 simple issue de secours à l'angle de la rue de la Cité et du parvis (smn_eq_004) ; ouverture définitive prévue en septembre 1988, escalier fixe et escalier mécanique vers le parvis (smn_eq_074)"
+    - "trémie de 4,80 m (2 m de large) vers la voirie ; gaine de 11,40 m (6,70 m) ; couloir en palier de 5 m sur 50 m ; gaine de 4,80 m (6,70 m) vers le bout nord du quai B (smn_eq_023 à smn_eq_026)"
+    - "accès nord sous la Préfecture déjà noté : hl_100"
+  inferred: "4,80 + 11,40 + 4,80 = 21 m de dénivelée totale écrite, pour sol (35.20) - quai B (8.90 environ) = 26,3 m : écart non expliqué (salle ou palier intermédiaire non chiffré)"
+  assumed: "cote du couloir en palier : (13.40) lue sur le profil (smn_eq_051) et (28.00) sur la coupe (smn_eq_049), incohérentes entre elles ; ne pas fixer de niveau à partir d'elles"
+  disagreements:
+    - "projet 1982 : quatre escaliers mécaniques deux à deux en série et deux débouchés dont un mécanisé (smn_eq_079, smn_eq_080), non réalisé tel quel"
+  osm: "Le couloir OSM de 58 m au level -4 est probablement le couloir en palier de 50 m. Annoter."
+  action: annoter
+
+- id: smn_acces_est_petit_pont
+  link_kind: hall
+  station: saint_michel_notre_dame
+  display_name: salle des billets de l'accès est « Petit Pont » (gare SNCF)
+  written:
+    - "salle des billets intégrée à la gare SNCF, seul ouvrage construit par la SNCF (smn_eq_006)"
+    - "10,50 m sur 9,70 m, au-dessus des voies (smn_eq_027, smn_eq_028)"
+    - "escaliers fixes vers le quai C : nord 2,30 m de large, 4,60 m ; sud 1,50 m, 4,80 m (smn_eq_029, smn_eq_030)"
+  inferred: "Billets (32.70) - Quai (28.25) = 4,45 m sur la figure 42 (smn_eq_054, smn_eq_052), cohérent avec 4,60 et 4,80 m ; rail (27.85)"
+  assumed: "orientation des côtés"
+  disagreements: []
+  osm: "À vérifier : une salle OSM au level -1 près du Petit Pont. Ajout seulement si absente."
+  action: annoter ou ajouter (salle documentée)
+
+- id: smn_acces_sud_couloir_harpe
+  link_kind: link
+  station: saint_michel_notre_dame
+  display_name: accès sud et couloir sous la rue de la Harpe vers Cluny - La Sorbonne (ligne 10)
+  written:
+    - "relie les quais B à la station Cluny par deux séries d'escaliers et un couloir sous la rue de la Harpe (smn_eq_005)"
+    - "deux gaines de 6,70 m, dénivelées 9 et 11,30 m (1987) ou 9,10 et 11,40 m (1988), séparées par un palier de 22 m (smn_eq_031, smn_eq_032, smn_eq_033, smn_eq_072, smn_eq_073)"
+    - "couloir de 100 m environ sur 6,10 m, équipé d'un trottoir roulant dans le sens de la pointe ; passage restant 4,30 m (smn_eq_070, smn_eq_071, smn_eq_034, smn_eq_035) ; trottoir posé à partir de mars 1987 (smn_eq_061)"
+    - "cadre de 5 m au débouché de la rue de la Harpe (smn_eq_036)"
+  inferred: "palier (20.50) sur le profil (smn_eq_048) : 20,50 - 9 = 11,50 et 20,50 + 11,30 = 31,80, cohérent avec quai B vers 9 et salle Cluny (31.70) ; couloir Harpe (29.70), sol (34.20) (smn_eq_056, smn_eq_057)"
+  assumed: "longueur du trottoir roulant (non écrite) ; ordre des gaines (9 m en bas, 11,30 m en haut, selon les cotes, non écrit)"
+  disagreements:
+    - "dénivelées 9 / 11,30 m (1987) contre 9,10 / 11,40 m (1988)"
+    - "longueur : « 100 m environ » (1988) contre couloir OSM de 155 m (level -1, cluny_la_sorbonne), qui inclut peut-être les gaines et le palier"
+  osm: "Couloir OSM de 155 m au level -1 rattaché à cluny_la_sorbonne. Annoter : largeur 6,10 m, trottoir roulant, longueur écrite 100 m environ."
+  action: annoter
+
+- id: smn_salle_billets_cluny
+  link_kind: hall
+  station: cluny_la_sorbonne
+  display_name: salle des billets « Cluny » sous le boulevard Saint-Germain
+  written:
+    - "18,80 m sur 8,50 m, au-dessus de l'avant-gare de la station Cluny (smn_eq_037, smn_eq_038)"
+    - "deux trémies non mécanisées de part et d'autre du boulevard (smn_eq_039)"
+    - "hauteur abaissée de 2,70 m à 2,10 m sous la multitubulaire PTT (smn_eq_040)"
+  inferred: "cote (31.70) sur la salle, sol (35.75), voies M10 (25.15) lues sur la figure 46 (smn_eq_041 à smn_eq_043) : salle 4 m sous le sol, 6,5 m au-dessus des voies"
+  assumed: "objet exact des cotes (31.70) et (25.15)"
+  disagreements:
+    - "18,80 x 8,50 m (texte) contre 21.00 et 17.00 portés sur le plan de la figure 46 (emprise de l'ouvrage ?)"
+  osm: "Probablement une des 25 salles OSM. Annoter les dimensions écrites."
+  action: annoter
+
+- id: smn_station_m4_saint_michel
+  link_kind: hall
+  station: saint_michel
+  display_name: station Saint-Michel (M4) dans ses caissons foncés, et sa liaison vers le RER C
+  written:
+    - "quais à près de 15 m sous le sol (1976, smn_eq_084) ; 15,50 m sous la chaussée au projet 1905 (smn_eq_105)"
+    - "trois caissons formant un ensemble de 118 m ; caisson central de 68 m (1905) ou 66 m (1975) sur 16,50 m ; puits d'accès elliptiques 18,50 x 26 m (smn_eq_101 à smn_eq_104, smn_eq_095, smn_eq_096)"
+    - "voûte en plein cintre de 6,25 m de rayon (1905), ouverture 12,50 m ; voûte de 12,5 m de haut (Wikipédia) ; quais de 3,50 m (smn_eq_107, smn_eq_109, smn_eq_110, smn_eq_108)"
+    - "ascenseurs côté place Saint-André-des-Arts dès 1910 ou 1911 ; côté place Saint-Michel escaliers fixes, 12 m entre quais et salle des billets (smn_eq_085, smn_eq_098, smn_eq_086)"
+    - "projet 1976 : palier de contrôle à 5,40 m au-dessus des voies, escaliers mécaniques quais - palier puis palier - salle des échanges en deux éléments de 4,33 et 3,35 m (smn_eq_092 à smn_eq_094)"
+    - "couloir M4 - gare SNCF de 2 m, à élargir à 4 m ; escalier direct quai C Orsay - salle (smn_eq_088, smn_eq_090, smn_eq_091)"
+  inferred: "5,40 + 4,33 + 3,35 = 13,08 m au-dessus des voies pour la salle des échanges M4 (somme de valeurs écrites, projet)"
+  assumed: "réalisation exacte du projet 1976 (non confirmée par un texte postérieur lu)"
+  disagreements:
+    - "caisson central 66 m (smn_eq_095) contre 68 m (smn_eq_102)"
+    - "quais 118 m (Wikipédia, smn_eq_111) contre ensemble des caissons 118 m (smn_eq_101)"
+    - "premiers ascenseurs 1910 (smn_eq_085) contre 1911 (smn_eq_098)"
+    - "quais à 15,50 m (1905) contre « près de 15 m » (1976)"
+  osm: "Quais M4 et couloir de 80 m au level -1 (saint_michel) présents. Annoter les escaliers mécaniques (4,33 et 3,35 m) et le palier."
+  action: annoter
+
+- id: smn_ascenseur_quai_saint_michel
+  link_kind: link
+  station: saint_michel_notre_dame
+  display_name: ascenseur pour personnes handicapées, quai Saint-Michel (angle rue Xavier-Privas) - quai central RER B
+  written:
+    - "relie la voie publique au quai central de la gare B, arrêt réservé au quai C Orsay (smn_eq_075, smn_eq_007)"
+    - "CP 2022 : un ascenseur et deux escaliers mécaniques ajoutés à la gare C (apport_gares_poles_smn_001 à 004)"
+  inferred: ""
+  assumed: "course : du sol (35.15 environ) au quai B (8.90 environ), soit 26 m environ, non écrite"
+  disagreements: []
+  osm: "Deux ascenseurs OSM sur le pôle. Apparier."
+  action: annoter

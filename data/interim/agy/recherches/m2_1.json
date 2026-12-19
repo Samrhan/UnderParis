@@ -1,0 +1,747 @@
+{
+ "date": "2026-12-13T01:58:51",
+ "batch": "m2_1",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 2), en Île-de-France : Alexandre Dumas (M2) ; Anvers (M2) ; Avron (M2) ; Barbès - Rochechouart (M2, M4) ; Belleville (M2, M11) ; Blanche (M2) ; Colonel Fabien (M2) ; Courcelles (M2) ; Couronnes (M2) ; Jaurès (M2, M5, M7bis) ; La Chapelle (M2) ; Monceau (M2). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6433288q",
+   "title": "Le Génie civil (Tome XLII, n° 22 / n° 1085, 28 mars 1903) — « Le Métropolitain de Paris. Construction de la circulaire Nord », par A. Dumas",
+   "publisher": "Le Génie civil / Bibliothèque nationale de France (Gallica)",
+   "year": 1903,
+   "type": "profile",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Étude technique de référence d'Albin Dumas sur la construction de la ligne circulaire Nord (actuelle ligne 2), accompagnée de profils en long, de plans de stations, de coupes d'ouvrages souterrains et d'une description des viaducs métalliques et stations aériennes le long des boulevards extérieurs.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k132876m",
+   "title": "Le chemin de fer métropolitain municipal de Paris. Description du réseau général, lignes en exploitation, type des ouvrages, usines et sous-stations électriques, par Jules Hervieu (préface de F. Bienvenüe)",
+   "publisher": "Librairie polytechnique Ch. Béranger / Bibliothèque nationale de France (Gallica)",
+   "year": 1903,
+   "type": "section",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Ouvrage technique d'ingénieur présentant la description détaillée des premières lignes du réseau parisien (dont la ligne circulaire n° 2), les types d'ouvrages souterrains et aériens, les profils, les coupes types de stations et les dispositions constructives des infrastructures.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k133122g",
+   "title": "Le chemin de fer métropolitain municipal de Paris (volume texte et planches d'infrastructure), par Jules Hervieu",
+   "publisher": "Librairie polytechnique Ch. Béranger / Bibliothèque nationale de France (Gallica)",
+   "year": 1903,
+   "type": "plan",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Volume et planches techniques de Jules Hervieu rassemblant plans d'infrastructure, tracés de voies et dispositifs constructifs des ouvrages du métropolitain municipal de Paris au moment de la mise en service de la ligne 2.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.apur.org/fr/nos-travaux/espaces-publics-sous-metro-aerien-entre-barbes-stalingrad",
+   "title": "Espaces publics sous le métro aérien, entre Barbès et Stalingrad",
+   "publisher": "Atelier parisien d'urbanisme (Apur)",
+   "year": 2015,
+   "type": "section",
+   "stations": [
+    "Barbès - Rochechouart",
+    "La Chapelle"
+   ],
+   "content": "Étude urbaine et technique portant sur le viaduc aérien de la ligne 2 entre Barbès - Rochechouart et Stalingrad (via La Chapelle), précisant les caractéristiques dimensionnelles de l'ouvrage métallique, sa hauteur libre sous tablier, le nombre et la portée des travées, ainsi que l'aménagement des terre-pleins et abords des stations.",
+   "values": [
+    "Hauteur libre sous tablier du viaduc de la ligne 2 : 5,20 m",
+    "Nombre total de travées métalliques du viaduc : 57",
+    "Portée de la travée franchissant le boulevard Barbès : 35,89 m",
+    "Portée de la travée franchissant les faisceaux des gares du Nord et de l'Est : 75,25 m"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://cartometro.com/metro-paris/",
+   "title": "Carte détaillée du métro de Paris (voies, quais, raccordements, sections aériennes et souterraines)",
+   "publisher": "CartoMetro (Franklin Jarrier)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Plan ferroviaire topographique détaillé représentant l'implantation réelle des voies, quais, appareils de voie, sections souterraines et viaducs aériens de la ligne 2, ainsi que la géométrie des correspondances à Barbès - Rochechouart (M4), Jaurès (M5, M7bis), Belleville (M11) et La Chapelle (Gare du Nord).",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/130515_RATP_STIF_ligne_11_avis_delibere.pdf",
+   "title": "Avis délibéré de l'Autorité environnementale sur le projet de prolongement de la ligne 11 du métro à l'est (de Châtelet à Rosny-Bois-Perrier) et l'adaptation des stations existantes (15 mai 2013)",
+   "publisher": "Autorité environnementale (CGEDD / IGEDD)",
+   "year": 2013,
+   "type": "text",
+   "stations": [
+    "Belleville"
+   ],
+   "content": "Avis réglementaire examinant le dossier d'enquête publique du prolongement de la ligne 11 et l'adaptation des stations existantes pour les rames MP14 à 5 voitures, incluant à Belleville la création ou modification d'accès secondaires, le redimensionnement des couloirs et dégagements d'évacuation et l'adaptation des quais.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/fileadmin/prod_2022/documents/Decisions/2013/Conseil_2013_025_annexe.pdf",
+   "title": "Délibération n° 2013/025 du Conseil du STIF (13 février 2013) — Approbation du schéma de principe et du dossier d'enquête d'utilité publique du prolongement de la ligne 11 à l'est et de l'adaptation des stations existantes (annexe)",
+   "publisher": "STIF / Île-de-France Mobilités",
+   "year": 2013,
+   "type": "text",
+   "stations": [
+    "Belleville"
+   ],
+   "content": "Annexe de délibération présentant le programme technique d'adaptation des stations existantes de la ligne 11, dont Belleville, portant sur la mise aux normes des ouvrages historiques, la refonte des accès et le renforcement des flux de correspondance avec la ligne 2.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "http://www.mrae.developpement-durable.gouv.fr/IMG/pdf/190904_mrae_avis_sur_projet_transformation_et_extension_gare_du_nord_paris_10_.pdf",
+   "title": "Avis délibéré de la MRAe d'Île-de-France sur le projet de transformation et d'extension de la Gare du Nord (Paris 10e) (4 septembre 2019)",
+   "publisher": "Mission régionale d'autorité environnementale (MRAe) d'Île-de-France",
+   "year": 2019,
+   "type": "text",
+   "stations": [
+    "La Chapelle"
+   ],
+   "content": "Avis environnemental analysant l'étude d'impact du réaménagement de la Gare du Nord, la superposition des niveaux souterrains et les liaisons piétonnes souterraines d'interconnexion avec les transports en commun du pôle, dont la station de métro La Chapelle (ligne 2).",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://cdn.paris.fr/paris/2022/07/15/a4773dbfca708764032d84ca53eb0d42.pdf",
+   "title": "Document municipal d'information et de concertation mentionnant l'accès aux quais de la station Belleville (ligne 11)",
+   "publisher": "Ville de Paris",
+   "year": 2022,
+   "type": "text",
+   "stations": [
+    "Belleville"
+   ],
+   "content": "Document public de la Ville de Paris relatif aux aménagements et à l'accessibilité dans le secteur de Belleville, précisant le dénivelé d'accès aux quais souterrains de la ligne 11 en nombre de marches dans le cadre de la modernisation de la ligne.",
+   "values": [
+    "Accès aux quais de la ligne 11 à Belleville : 65 marches"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.prefectures-regions.gouv.fr/content/download/31032/201202/file/DP_Ligne11_12122016.pdf",
+   "title": "Dossier de presse — Prolongement et modernisation de la ligne 11 du métro (12 décembre 2016)",
+   "publisher": "Préfecture de la région d'Île-de-France / STIF / RATP",
+   "year": 2016,
+   "type": "text",
+   "stations": [
+    "Belleville"
+   ],
+   "content": "Dossier de presse officiel détaillant le phasage des travaux de prolongement à l'est et d'adaptation des stations existantes de la ligne 11, incluant à Belleville l'adaptation des quais, l'amélioration des flux et la modernisation des équipements d'accès et de cheminement.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://cnum.cnam.fr/redir?4KY28.60",
+   "title": "La Nature (31e année, 1er semestre 1903, vol. 60) — « La ligne 2 du chemin de fer métropolitain », par C. Durand (p. 35), et article de R. Bonnin sur la ligne circulaire Nord",
+   "publisher": "Masson et Cie / Conservatoire numérique des arts et métiers (Cnum)",
+   "year": 1903,
+   "type": "text",
+   "stations": [
+    "Anvers",
+    "Barbès - Rochechouart",
+    "Blanche",
+    "Courcelles",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Articles techniques illustrés d'époque décrivant la construction des sections souterraines et aériennes de la ligne 2, les fondations sur puits profonds à travers les anciennes carrières de gypse (secteur d'Anvers et pied de Montmartre), ainsi que l'architecture métallique et les travées en treillis du viaduc.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://cnum.cnam.fr/CGI/fpage.cgi?4KY28.61/198/100/383/0/0",
+   "title": "La Nature (31e année, 2e semestre 1903, vol. 61, p. 190) — « La catastrophe du métropolitain », par Wilfrid de Fonvielle",
+   "publisher": "Masson et Cie / Conservatoire numérique des arts et métiers (Cnum)",
+   "year": 1903,
+   "type": "text",
+   "stations": [
+    "Barbès - Rochechouart",
+    "Couronnes"
+   ],
+   "content": "Compte rendu technique de l'incendie du 10 août 1903 sur la ligne 2 Nord, de l'avarie initiale à Barbès jusqu'à l'asphyxie des voyageurs sur les quais de la station souterraine de Couronnes, décrivant la configuration exiguë de la station, le manque d'issues et les réformes de sécurité décidées pour les stations.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://archive.org/details/lemtropolitaind00bietgoog",
+   "title": "Le métropolitain de Paris, par Louis Biette",
+   "publisher": "Revue de Paris / Internet Archive",
+   "year": 1906,
+   "type": "text",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Synthèse d'ingénierie rédigée par l'adjoint de Fulgence Bienvenüe décrivant le tracé de la ligne circulaire Nord (ligne 2), la typologie des stations souterraines (tranchées couvertes, voûtes) et aériennes, ainsi que les choix constructifs et calculs des viaducs métalliques.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6473911x",
+   "title": "Le Génie civil (Tome XXXVII, n° 12, 1900) — « Le Métropolitain de Paris », par A. Dumas",
+   "publisher": "Le Génie civil / Bibliothèque nationale de France (Gallica)",
+   "year": 1900,
+   "type": "plan",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Étude fondatrice d'Albin Dumas présentant le plan général des premières lignes du réseau (incluant la ligne 2 Nord), les plans types de stations souterraines et les méthodes constructives retenues pour le réseau municipal.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/cb343492000/date",
+   "title": "Revue générale des chemins de fer et des tramways (collection numérisée, incluant l'étude de R. Godfernaux d'avril 1903 sur le métropolitain et la ligne 2 Nord)",
+   "publisher": "Dunod / Bibliothèque nationale de France (Gallica)",
+   "year": 1903,
+   "type": "text",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Collection numérisée donnant libre accès aux livraisons de 1903 (notamment le mémoire de Raymond Godfernaux d'avril 1903) consacré à l'infrastructure, aux ouvrages d'art et à la mise en service de la ligne 2 (circulaire Nord).",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b104841843",
+   "title": "Chemin de fer métropolitain municipal de Paris. Ligne circulaire nord 1900-1903. I",
+   "publisher": "Ville de Paris / École nationale des ponts et chaussées / Bibliothèque nationale de France (Gallica)",
+   "year": 1903,
+   "type": "photo",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Premier volume de l'album officiel de chantier (1900-1903) documentant par photographies légendées et repères topographiques les percements souterrains, la construction des stations, les accès et les ouvrages d'art de la ligne circulaire Nord.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b104842223",
+   "title": "Construction du chemin de fer métropolitain municipal de Paris. Ligne circulaire nord 1900-1903. II",
+   "publisher": "Ville de Paris / École nationale des ponts et chaussées / Bibliothèque nationale de France (Gallica)",
+   "year": 1903,
+   "type": "photo",
+   "stations": [
+    "Alexandre Dumas",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Colonel Fabien",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle"
+   ],
+   "content": "Second volume de l'album de chantier de la ligne circulaire Nord (1900-1903), consacré au suivi des travaux de génie civil, à l'édification des viaducs métalliques, des stations aériennes et des ouvrages souterrains des boulevards nord et est.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://structurae.net/fr/ouvrages/ligne-2-du-metro-de-paris",
+   "title": "Ligne 2 du métro de Paris",
+   "publisher": "Structurae",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Fiche d'ouvrage d'art synthétisant les caractéristiques d'infrastructure de la ligne 2, ses 25 stations (dont 4 aériennes sur viaduc), la section aérienne conçue par Jean-Camille Formigé (1902-1903) et ses sections souterraines.",
+   "values": [
+    "Longueur totale de la ligne 2 : environ 12,4 km (11,95 km d'infrastructure)",
+    "Longueur de la section aérienne en viaduc : 2 à 2,2 km"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/patrimoine/une-ligne-une-histoire-la-ligne-2-du-metro",
+   "title": "Une ligne, une histoire : la ligne 2 du métro",
+   "publisher": "RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Dossier patrimonial de l'exploitant présentant l'architecture du viaduc aérien conçu par Jean-Camille Formigé (1902-1903, structure métallique rivetée, brique et pierre taillée), ses 4 stations aériennes (dont Barbès - Rochechouart, La Chapelle et Jaurès) et les données générales de la ligne 2.",
+   "values": [
+    "Longueur totale de la ligne 2 : environ 12,4 km (11,952 km)",
+    "Longueur de la section en viaduc : près de 2 km (environ 2,2 km)"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/patrimoine/un-jour-une-station-barbes-rochechouart-la-resistance-en-action",
+   "title": "Un jour, une station : Barbès - Rochechouart, la Résistance en action",
+   "publisher": "RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Barbès - Rochechouart",
+    "Colonel Fabien"
+   ],
+   "content": "Notice patrimoniale de la RATP décrivant la double configuration de Barbès - Rochechouart (quais aériens sur viaduc métallique de la ligne 2 ouverts en mars 1903 et quais souterrains en courbe prononcée de la ligne 4 ouverts en avril 1908) et évoquant le renommage de la station Combat en Colonel Fabien.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/stations/belleville",
+   "title": "Station Belleville (lignes 2 et 11) — Accès et informations pratiques",
+   "publisher": "RATP",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Belleville"
+   ],
+   "content": "Fiche officielle de la station Belleville recensant ses correspondances (lignes 2 et 11) et la liste numérotée et adressée de ses 9 accès de surface répartis autour du carrefour (boulevard de Belleville, boulevard de la Villette, rue du Faubourg-du-Temple et rue Louis-Bonnet).",
+   "values": [
+    "Nombre d'accès de surface à la station Belleville : 9"
+   ],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/metro-la-ligne-4-est-100-automatisee",
+   "title": "Métro : la ligne 4 est 100 % automatisée",
+   "publisher": "Île-de-France Mobilités",
+   "year": 2023,
+   "type": "text",
+   "stations": [
+    "Barbès - Rochechouart"
+   ],
+   "content": "Communiqué officiel dressant le bilan des travaux d'automatisation intégrale de la ligne 4 (rehaussement et renforcement des quais, modernisation des stations et installation des portes palières), opération ayant concerné les quais souterrains de Barbès - Rochechouart.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/group/news/la-ligne-11-est-prolongee-jusqu-rosny-bois-perrier",
+   "title": "La ligne 11 est prolongée jusqu'à Rosny-Bois-Perrier",
+   "publisher": "Groupe RATP",
+   "year": 2024,
+   "type": "text",
+   "stations": [
+    "Belleville"
+   ],
+   "content": "Communiqué de presse du Groupe RATP présentant la mise en service du prolongement de la ligne 11 à l'est ainsi que les travaux d'adaptation et de modernisation conduits dans les stations existantes (dont Belleville) pour accueillir les nouvelles rames MP14.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.paris.fr/lieux/la-promenade-urbaine-une-remontee-de-barbes-a-stalingrad-via-la-chapelle-5737",
+   "title": "La Promenade urbaine : une remontée de Barbès à Stalingrad via La Chapelle",
+   "publisher": "Ville de Paris",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Barbès - Rochechouart",
+    "La Chapelle"
+   ],
+   "content": "Présentation municipale du réaménagement du terre-plein central et des cheminements sous le viaduc aérien de la ligne 2 entre Barbès - Rochechouart et Stalingrad en passant sous la station La Chapelle.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/acces",
+   "title": "Référentiel des arrêts : Accès",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Jeu de données ouvert recensant et géolocalisant tous les points d'entrée et de sortie des stations du réseau francilien, permettant d'inventorier précisément les accès de surface des 12 stations de la ligne 2.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/positions-geographiques-des-stations-du-reseau-ferre-ratp-idf",
+   "title": "Positions géographiques des stations du réseau ferré RATP",
+   "publisher": "RATP / data.gouv.fr",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Alexandre Dumas",
+    "Anvers",
+    "Avron",
+    "Barbès - Rochechouart",
+    "Belleville",
+    "Blanche",
+    "Colonel Fabien",
+    "Courcelles",
+    "Couronnes",
+    "Jaurès",
+    "La Chapelle",
+    "Monceau"
+   ],
+   "content": "Jeu de données géographiques ouvert localisant l'ensemble des stations du réseau ferré RATP, couvrant toutes les stations de la ligne 2 et leurs pôles de correspondance (M4, M5, M7bis, M11).",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00086750",
+   "title": "Métropolitain, station Barbès - Rochechouart (notice Mérimée PA00086750)",
+   "publisher": "Ministère de la Culture (POP — Plateforme ouverte du patrimoine)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Barbès - Rochechouart"
+   ],
+   "content": "Notice patrimoniale des Monuments historiques relative à l'accès conçu par Hector Guimard pour la station Barbès - Rochechouart (entourage d'origine ultérieurement déplacé vers la station Bolivar), documentant l'histoire architecturale des accès de la station.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00086770",
+   "title": "Métropolitain, station Jaurès (notice Mérimée PA00086770)",
+   "publisher": "Ministère de la Culture (POP — Plateforme ouverte du patrimoine)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Jaurès"
+   ],
+   "content": "Notice de la base Mérimée décrivant l'entourage d'accès dessiné par Hector Guimard à la station Jaurès (ligne 2) et sa protection au titre des Monuments historiques.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00086749",
+   "title": "Métropolitain, station Anvers (notice Mérimée PA00086749)",
+   "publisher": "Ministère de la Culture (POP — Plateforme ouverte du patrimoine)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Anvers"
+   ],
+   "content": "Notice de la base Mérimée documentant l'accès Art nouveau dessiné par Hector Guimard en 1900 pour la station souterraine Anvers (ligne 2) et son arrêté de protection patrimoniale.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00086751",
+   "title": "Métropolitain, station Blanche (notice Mérimée PA00086751)",
+   "publisher": "Ministère de la Culture (POP — Plateforme ouverte du patrimoine)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Blanche"
+   ],
+   "content": "Notice de la base Mérimée recensant l'entourage d'accès d'Hector Guimard à la station souterraine Blanche (ligne 2) et ses éléments de protection au titre des Monuments historiques.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00086724",
+   "title": "Métropolitain, station Monceau (notice Mérimée PA00086724)",
+   "publisher": "Ministère de la Culture (POP — Plateforme ouverte du patrimoine)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Monceau"
+   ],
+   "content": "Notice de la base Mérimée documentant l'accès Guimard protégé de la station souterraine Monceau (ligne 2) sur le boulevard de Courcelles.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00086509",
+   "title": "Métropolitain, station Colonel Fabien (notice Mérimée PA00086509)",
+   "publisher": "Ministère de la Culture (POP — Plateforme ouverte du patrimoine)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Colonel Fabien"
+   ],
+   "content": "Notice de la base Mérimée consacrée à l'accès Guimard protégé de la station Colonel Fabien (anciennement Combat, ligne 2), située à la transition entre la section souterraine et la rampe vers le viaduc.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00086784",
+   "title": "Métropolitain, station Alexandre-Dumas (notice Mérimée PA00086784)",
+   "publisher": "Ministère de la Culture (POP — Plateforme ouverte du patrimoine)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Alexandre Dumas"
+   ],
+   "content": "Notice de la base Mérimée documentant l'entourage d'accès d'Hector Guimard protégé au titre des Monuments historiques à la station souterraine Alexandre Dumas (ligne 2).",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00086785",
+   "title": "Métropolitain, station Avron (notice Mérimée PA00086785)",
+   "publisher": "Ministère de la Culture (POP — Plateforme ouverte du patrimoine)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Avron"
+   ],
+   "content": "Notice de la base Mérimée recensant l'entourage d'accès conçu par Hector Guimard à la station souterraine Avron (ligne 2) et son inscription aux Monuments historiques.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Plan_g%C3%A9n%C3%A9ral_de_la_partie_du_m%C3%A9tro_de_Paris_mise_en_service_en_1900.jpg",
+   "title": "Plan général de la partie du métro de Paris mise en service en 1900 (extrait du Génie civil)",
+   "publisher": "Wikimedia Commons (source : Le Génie civil)",
+   "year": 1903,
+   "type": "plan",
+   "stations": [
+    "Courcelles",
+    "Monceau"
+   ],
+   "content": "Plan historique tiré du Génie civil montrant le tracé d'ensemble des premières sections du réseau parisien en 1900 et l'amorce occidentale de la ligne 2 Nord.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:M%C3%A9trepolitain_Viaduc_ligne_N%C2%B02,_Bd_Barbes.jpg",
+   "title": "Métropolitain — Viaduc ligne n° 2, boulevard Barbès",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Barbès - Rochechouart"
+   ],
+   "content": "Photographie ancienne documentant l'architecture d'origine du viaduc métallique de la ligne 2, ses piles, son tablier et les abords de la station aérienne Barbès - Rochechouart au début du XXe siècle.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_de_Paris_-_Ligne_2_-_La_Chapelle_02.jpg",
+   "title": "Métro de Paris — Ligne 2 — Station aérienne La Chapelle",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "La Chapelle"
+   ],
+   "content": "Photographie documentaire montrant l'aménagement intérieur de la station aérienne La Chapelle sur viaduc (quais latéraux, charpente métallique et verrière de couverture).",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Viaduc_Ligne_2_M%C3%A9tro_Boulevard_Chapelle_Paris_13.jpg",
+   "title": "Viaduc de la ligne 2 du métro, boulevard de la Chapelle",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Barbès - Rochechouart",
+    "La Chapelle"
+   ],
+   "content": "Photographie détaillée de la superstructure métallique rivetée, des poutres à treillis et des appuis du viaduc de la ligne 2 le long du boulevard de la Chapelle entre Barbès - Rochechouart et La Chapelle.",
+   "values": [],
+   "access": "free",
+   "license": "",
+   "seen": "result"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 701
+}

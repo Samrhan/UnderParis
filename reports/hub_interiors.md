@@ -2,7 +2,7 @@
 
 Produit par `uv run python -m pipeline.export.hub_interiors` (rejouable ; les altitudes des quais sont relues dans `data/canonical/` à chaque exécution). Source de la géométrie : OpenStreetMap (ODbL), `osm_poles_<pôle>` pour les douze grands pôles extraits un par un, `osm_poles_lot_<nn>` pour les stations extraites par lots. Objets présents dans plusieurs emprises : 5578, gardés une fois (pôle dont l'emprise les contient, puis station la plus proche, distance prise au point de station ou à ses quais du modèle). Objets déjà modélisés par le pilote Châtelet-Les Halles, retirés des pôles (le pilote garde la priorité) : cite 1.
 
-**193 pôles ou stations ont un intérieur exporté** (12 grands pôles, 181 autres) : 32 « complet », 116 « accès et liaisons seulement », 45 « fragments » ; 204 pôles extraits n'ont aucun intérieur (règle d'existence ci-dessous). Objets exportés : 6166 (couloir 3349, escalier 1361, escalier_mecanique 667, salle 544, ascenseur 245), dont 447 supposés.
+**196 pôles ou stations ont un intérieur exporté** (12 grands pôles, 184 autres) : 31 « complet », 114 « accès et liaisons seulement », 48 « fragments » ; 201 pôles extraits n'ont aucun intérieur (règle d'existence ci-dessous). Objets exportés : 6326 (couloir 3424, escalier 1403, escalier_mecanique 685, salle 566, ascenseur 248), dont 590 supposés.
 
 ## Règle d'existence et qualité
 
@@ -23,247 +23,249 @@ Produit par `uv run python -m pipeline.export.hub_interiors` (rejouable ; les al
 
 | pôle | qualité | salles | couloirs | escaliers | esc. méca. | ascenseurs | supposés (objets) | supposés (m) | échelle | composantes (≥ 2 nœuds) | lignes reliées entre elles |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| gare_de_lyon | complet | 10 | 117 | 44 | 52 | 7 | 42 (18.3%) | 768 (14.7%) | commune (une seule station ; points fixes triés) | 1 | M1, M14, RER A, RER D |
-| gare_du_nord | complet | 30 | 362 | 90 | 86 | 29 | 13 (2.2%) | 218 (2.2%) | commune au pôle | 4 | M2, M4, M5, RER B, RER D, RER E |
-| saint_lazare_auber_opera | complet | 106 | 393 | 123 | 103 | 19 | 36 (4.8%) | 916 (8.8%) | par station | 8 | M12, M13, M14, M3, M7, M8, M9, RER A, RER E |
-| montparnasse_bienvenue | complet | 36 | 79 | 53 | 17 | 8 | 7 (3.6%) | 64 (3.9%) | commune au pôle | 3 | M12, M13, M4, M6 |
-| gare_de_l_est | complet | 38 | 95 | 42 | 10 | 4 | 6 (3.2%) | 68 (4.2%) | commune au pôle | 4 | M4, M5, M7 |
-| la_defense | complet | 48 | 316 | 74 | 102 | 35 | 21 (3.7%) | 475 (5.5%) | commune (une seule station ; points fixes triés) | 1 | M1, RER A, RER E |
-| nation | fragments | 0 | 14 | 3 | 0 | 1 | 5 (27.8%) | 141 (33.2%) | commune au pôle | 10 | M9, RER A |
-| republique | complet | 37 | 47 | 21 | 1 | 0 | 5 (4.7%) | 62 (3.8%) | commune au pôle | 2 | M11, M3, M5, M8, M9 |
-| charles_de_gaulle_etoile | fragments | 0 | 14 | 6 | 0 | 0 | 12 (60.0%) | 291 (48.0%) | commune au pôle | 4 | M1, M2, M6, RER A |
-| saint_michel_notre_dame | complet | 25 | 83 | 50 | 21 | 2 | 10 (5.5%) | 166 (6.2%) | par station | 2 | M10, M4, RER B, RER C |
-| bibliotheque_francois_mitterrand | complet | 13 | 281 | 47 | 25 | 7 | 4 (1.1%) | 40 (1.0%) | commune au pôle | 1 | M14, RER C |
-| invalides | complet | 14 | 49 | 19 | 16 | 8 | 20 (18.9%) | 389 (18.8%) | commune (une seule station ; points fixes triés) | 1 | M13, M8, RER C |
+| gare_de_lyon | complet | 10 | 118 | 45 | 52 | 7 | 32 (13.8%) | 638 (11.9%) | commune (une seule station ; points fixes triés) | 1 | M1, M14, RER A, RER D |
+| gare_du_nord | complet | 29 | 364 | 91 | 88 | 29 | 15 (2.5%) | 248 (2.5%) | commune au pôle | 4 | M2, M4, M5, RER B, RER D, RER E |
+| saint_lazare_auber_opera | complet | 112 | 408 | 135 | 106 | 21 | 70 (9.0%) | 1453 (13.5%) | par station | 8 | M12, M13, M14, M3, M7, M8, M9, RER A, RER E |
+| montparnasse_bienvenue | complet | 36 | 79 | 53 | 17 | 8 | 18 (9.3%) | 215 (12.2%) | commune au pôle | 3 | M12, M13, M4, M6 |
+| gare_de_l_est | complet | 38 | 95 | 42 | 10 | 4 | 9 (4.8%) | 92 (5.6%) | commune au pôle | 4 | M4, M5, M7 |
+| la_defense | complet | 48 | 316 | 74 | 102 | 35 | 18 (3.1%) | 427 (5.1%) | commune (une seule station ; points fixes triés) | 1 | M1, RER A, RER E |
+| nation | fragments | 2 | 20 | 8 | 1 | 1 | 19 (59.4%) | 359 (55.9%) | commune au pôle | 10 | M9, RER A |
+| republique | accès et liaisons seulement | 37 | 51 | 21 | 3 | 0 | 12 (10.7%) | 130 (7.7%) | commune au pôle | 2 | M11, M3, M5, M8, M9 |
+| charles_de_gaulle_etoile | fragments | 3 | 24 | 11 | 0 | 0 | 30 (78.9%) | 790 (71.5%) | commune au pôle | 2 | M1, M2, M6, RER A |
+| saint_michel_notre_dame | complet | 25 | 83 | 50 | 21 | 2 | 11 (6.1%) | 167 (6.1%) | par station | 2 | M10, M4, RER B, RER C |
+| bibliotheque_francois_mitterrand | complet | 11 | 280 | 47 | 25 | 7 | 3 (0.8%) | 38 (0.9%) | commune au pôle | 1 | M14, RER C |
+| invalides | complet | 14 | 49 | 19 | 16 | 8 | 6 (5.7%) | 144 (7.6%) | commune au pôle | 1 | M13, M8, RER C |
 
 ## gare_de_lyon (Gare de Lyon)
 
-Stations : gare_de_lyon ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 2767 ; objets exportés : 230 (ascenseur 7, couloir 117, escalier 44, escalier_mecanique 52, salle 10) ; nœuds 398, arcs 731.
+Stations : gare_de_lyon ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 2767 ; objets exportés : 232 (ascenseur 7, couloir 118, escalier 45, escalier_mecanique 52, salle 10) ; nœuds 400, arcs 733.
 
-**Échelle des niveaux : commune (une seule station ; points fixes triés).** Raisons : points fixes non monotones à l'échelle du pôle : level -5 (M14, 18.6 m), level -2 (M1, 27.0 m).
+**Échelle des niveaux : commune (une seule station ; points fixes triés).** Raisons : points fixes non monotones à l'échelle du pôle : level -5 (M14, 19.8 m).
 
-Échelle commune au pôle gare_de_lyon (stations gare_de_lyon) : sol de référence 34.8 m ; points fixes : level -3 = 26.5 m (RER D, sigma quai 2.9), level -4 = 15.8 m (RER A, sigma quai 9.2) ; écartés (non monotones) : level -5 (M14, 18.6 m), level -2 (M1, 27.0 m).
+Échelle commune au pôle gare_de_lyon (stations gare_de_lyon) : sol de référence 34.8 m ; points fixes : level -2 = 27.3 m (M1, sigma quai 2.3), level -3 = 22.3 m (RER D, sigma quai 1.3), level -4 = 15.3 m (RER A, sigma quai 1.1) ; écartés (non monotones) : level -5 (M14, 19.8 m).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -0.5 | 31.8 | 3.0 | niveau_converti | 5.4 |
-| -1 | 31.3 | 3.5 | niveau_converti | 5.4 |
-| -1.5 | 30.7 | 4.2 | niveau_converti | 5.4 |
-| -2 | 29.3 | 5.6 | niveau_converti | 5.4 |
-| -3 | 26.5 | 8.4 | niveau_converti | 5.4 |
-| -4 | 15.8 | 19.0 | niveau_converti | 11.7 |
-| -5 | 10.8 | 24.0 | heuristique | 13.7 |
-
-Planchers de plain-pied avec un quai : level -3 (gare_de_lyon) quai(s) osm:way:406470899 à 15.9 m, échelle 26.5 m, retenu : echelle (quai hors des niveaux voisins).
+| -0.5 | 31.8 | 3.0 | niveau_converti | 4.8 |
+| -1 | 31.1 | 3.8 | niveau_converti | 4.8 |
+| -1.5 | 29.2 | 5.6 | niveau_converti | 4.8 |
+| -2 | 27.3 | 7.5 | niveau_converti | 4.8 |
+| -3 | 22.3 | 12.5 | niveau_converti | 3.8 |
+| -4 | 15.3 | 19.6 | niveau_converti | 3.6 |
 
 Graphe : 1 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
-- composante de 398 nœuds : quais M1, M14, RER A, RER D ; 39 accès (entrées du modèle) ; 46 débouchés en surface (nœuds de level 0).
+- composante de 400 nœuds : quais M1, M14, RER A, RER D ; 39 accès (entrées du modèle) ; 45 débouchés en surface (nœuds de level 0).
 
-Pièges et écarts : 2 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 9 ascenseurs sans deux arrêts exploitables; 223 cheminements de surface écartés; 37 volées trop raides pour leur tracé, supposées; 1 planchers abaissés pour rester sous le relief; 1 raccords supposés vers un quai (< 15 m); 1 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 44 bouts de liaison sans espace d'arrivée.
+Pièges et écarts : 2 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 9 ascenseurs sans deux arrêts exploitables; 223 cheminements de surface écartés; 25 volées trop raides pour leur tracé, supposées; 1 planchers abaissés pour rester sous le relief; 1 raccords supposés vers un quai (< 15 m); 44 bouts de liaison sans espace d'arrivée.
 
 ## gare_du_nord (Gare du Nord - Magenta - La Chapelle)
 
-Stations : gare_du_nord, paris_gare_du_nord, magenta, la_chapelle ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 4910 ; objets exportés : 597 (ascenseur 29, couloir 362, escalier 90, escalier_mecanique 86, salle 30) ; nœuds 904, arcs 1700.
+Stations : gare_du_nord, paris_gare_du_nord, magenta, la_chapelle ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 4906 ; objets exportés : 601 (ascenseur 29, couloir 364, escalier 91, escalier_mecanique 88, salle 29) ; nœuds 909, arcs 1705.
 
 **Échelle des niveaux : commune au pôle.** Quais d'un même level concordants et points fixes monotones.
 
-Échelle commune au pôle gare_du_nord (stations gare_du_nord, la_chapelle, magenta, paris_gare_du_nord) : sol de référence 52.7 m ; points fixes : level -2 = 48.2 m (M4, sigma quai 4.1), level -3 = 42.1 m (M5/RER D, sigma quai 4.0, écart 0.7 m), level -7 = 27.5 m (RER E, sigma quai 2.1, écart 0.2 m).
+Échelle commune au pôle gare_du_nord (stations gare_du_nord, la_chapelle, magenta, paris_gare_du_nord) : sol de référence 52.7 m ; points fixes : level -2 = 48.0 m (M4, sigma quai 2.4), level -3 = 41.7 m (M5/RER B;RER D, sigma quai 4.2, écart 0.4 m), level -7 = 26.8 m (RER E, sigma quai 3.5).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 49.2 | 3.5 | niveau_converti | 6.6 |
-| -1.5 | 48.7 | 4.0 | niveau_converti | 6.6 |
-| -2 | 48.2 | 4.6 | niveau_converti | 6.6 |
-| -3 | 42.1 | 10.7 | niveau_converti | 6.8 |
-| -4 | 38.4 | 14.3 | niveau_converti | 6.8 |
-| -5 | 34.8 | 17.9 | niveau_converti | 6.8 |
-| -7 | 27.5 | 25.2 | niveau_converti | 4.7 |
-
-Planchers de plain-pied avec un quai : level -3 (gare_du_nord) quai(s) osm:way:588798748 à 41.4 m, échelle 42.1 m, retenu : quai.
+| -1 | 49.2 | 3.5 | niveau_converti | 4.9 |
+| -1.5 | 48.7 | 4.0 | niveau_converti | 4.9 |
+| -2 | 48.0 | 4.7 | niveau_converti | 4.9 |
+| -3 | 41.7 | 11.0 | niveau_converti | 6.9 |
+| -4 | 38.0 | 14.8 | niveau_converti | 6.9 |
+| -5 | 34.3 | 18.5 | niveau_converti | 6.9 |
+| -7 | 26.8 | 25.9 | niveau_converti | 6.0 |
 
 Graphe : 4 composantes d'au moins 2 nœuds, plus 1 espaces isolés (volume exporté, aucun passage tracé vers eux).
-- composante de 897 nœuds : quais M2, M4, M5, RER B, RER D, RER E ; 15 accès (entrées du modèle) ; 117 débouchés en surface (nœuds de level 0).
+- composante de 902 nœuds : quais M2, M4, M5, RER B, RER D, RER E ; 15 accès (entrées du modèle) ; 116 débouchés en surface (nœuds de level 0).
 
-Pièges et écarts : 2 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 5 escaliers à level unique non déductibles, écartés; 21 ascenseurs sans deux arrêts exploitables; 145 cheminements de surface écartés; 10 volées trop raides pour leur tracé, supposées; 5 planchers abaissés pour rester sous le relief; 3 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 14 bouts de liaison sans espace d'arrivée.
-
-Contrôles internes (règles du pilote, par station) : niveaux_qui_se_recouvrent 1.
+Pièges et écarts : 2 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 5 escaliers à level unique non déductibles, écartés; 21 ascenseurs sans deux arrêts exploitables; 145 cheminements de surface écartés; 10 volées trop raides pour leur tracé, supposées; 5 planchers abaissés pour rester sous le relief; 3 raccords supposés vers un quai (< 15 m); 3 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 15 bouts de liaison sans espace d'arrivée.
 
 ## saint_lazare_auber_opera (Saint-Lazare - Haussmann - Auber - Opéra)
 
-Stations : saint_lazare, haussmann_saint_lazare, auber, opera, havre_caumartin, saint_augustin ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 4405 ; objets exportés : 744 (ascenseur 19, couloir 393, escalier 123, escalier_mecanique 103, salle 106) ; nœuds 1160, arcs 2029.
+Stations : saint_lazare, haussmann_saint_lazare, auber, opera, havre_caumartin, saint_augustin ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 4356 ; objets exportés : 782 (ascenseur 21, couloir 408, escalier 135, escalier_mecanique 106, salle 112) ; nœuds 1190, arcs 2059.
 
-**Échelle des niveaux : par station.** Raisons : level -5 : quais de M14, M8, RER A (auber, opera, saint_lazare) à 12.0 m d'écart ; level -3 : quais de M12, M7 (opera, saint_lazare) à 4.7 m d'écart ; points fixes non monotones à l'échelle du pôle : level -4 (M13, 22.7 m).
+**Échelle des niveaux : par station.** Raisons : level -5 : quais de M14, M8, RER A (auber, opera, saint_lazare) à 15.6 m d'écart ; level -3 : quais de M12, M7 (opera, saint_lazare) à 4.8 m d'écart ; points fixes non monotones à l'échelle du pôle : level -5 (M14/M8/RER A, 12.9 m).
 
-Échelle de la station auber (stations auber) : sol de référence 33.7 m ; points fixes : level -5 = 8.3 m (RER A, sigma quai 3.6).
-
-| level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
-|---|---|---|---|---|
-| -1 | 28.7 | 5.1 | niveau_converti | 6.1 |
-| -2 | 23.6 | 10.2 | niveau_converti | 6.1 |
-| -2.5 | 21.0 | 12.7 | niveau_converti | 6.1 |
-| -3 | 18.5 | 15.2 | niveau_converti | 6.1 |
-| -4 | 13.4 | 20.3 | niveau_converti | 6.1 |
-| -5 | 8.3 | 25.4 | niveau_converti | 6.1 |
-| -6 | 3.3 | 30.4 | heuristique | 8.1 |
-| -7 | -1.7 | 35.4 | heuristique | 8.9 |
-
-Échelle de la station haussmann_saint_lazare (stations haussmann_saint_lazare) : sol de référence 32.6 m ; points fixes : level -7 = -0.4 m (RER E, sigma quai 2.0).
+Échelle de la station auber (stations auber) : sol de référence 33.7 m ; points fixes : level -5 = 3.8 m (RER A, sigma quai 1.3).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 27.9 | 4.7 | niveau_converti | 4.5 |
-| -2 | 23.2 | 9.4 | niveau_converti | 4.5 |
-| -2.5 | 20.8 | 11.8 | niveau_converti | 4.5 |
-| -3 | 18.5 | 14.1 | niveau_converti | 4.5 |
-| -4 | 13.8 | 18.8 | niveau_converti | 4.5 |
-| -5 | 9.1 | 23.5 | niveau_converti | 4.5 |
-| -6 | 4.3 | 28.3 | niveau_converti | 4.5 |
-| -7 | -0.4 | 33.0 | niveau_converti | 4.5 |
+| -1 | 27.7 | 6.0 | niveau_converti | 3.8 |
+| -2 | 21.7 | 12.0 | niveau_converti | 3.8 |
+| -2.5 | 18.7 | 15.0 | niveau_converti | 3.8 |
+| -3 | 15.7 | 18.0 | niveau_converti | 3.8 |
+| -4 | 9.7 | 24.0 | niveau_converti | 3.8 |
+| -4.25 | 8.3 | 25.5 | niveau_converti | 3.8 |
+| -5 | 3.8 | 30.0 | niveau_converti | 3.8 |
+| -6 | -1.2 | 35.0 | heuristique | 5.8 |
+| -7 | -6.2 | 40.0 | heuristique | 6.6 |
 
-Échelle commune au pôle saint_lazare_auber_opera (stations havre_caumartin, saint_augustin) : sol de référence 32.2 m ; points fixes : level -2 = 29.4 m (M3, sigma quai 0.7, écart 2.4 m), level -3 = 22.5 m (M12/M7, sigma quai 3.6, écart 4.7 m), level -5 = 7.6 m (M14/M8/RER A, sigma quai 6.6, écart 12.0 m), level -7 = -0.4 m (RER E, sigma quai 2.0) ; écartés (non monotones) : level -4 (M13, 22.7 m).
+Échelle de la station haussmann_saint_lazare (stations haussmann_saint_lazare) : sol de référence 32.6 m ; points fixes : level -7 = 2.9 m (RER E, sigma quai 2.6).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 29.7 | 2.5 | niveau_converti | 4.4 |
-| -2 | 29.4 | 2.8 | niveau_converti | 4.4 |
-| -2.5 | 26.0 | 6.2 | niveau_converti | 8.4 |
-| -3 | 22.5 | 9.7 | niveau_converti | 8.4 |
-| -4 | 15.1 | 17.1 | niveau_converti | 15.1 |
-| -5 | 7.6 | 24.6 | niveau_converti | 15.1 |
-| -6 | 3.6 | 28.6 | niveau_converti | 15.1 |
-| -7 | -0.4 | 32.6 | niveau_converti | 4.5 |
+| -1 | 28.4 | 4.2 | niveau_converti | 5.1 |
+| -2 | 24.1 | 8.5 | niveau_converti | 5.1 |
+| -2.5 | 22.0 | 10.6 | niveau_converti | 5.1 |
+| -3 | 19.9 | 12.7 | niveau_converti | 5.1 |
+| -4 | 15.6 | 17.0 | niveau_converti | 5.1 |
+| -4.25 | 14.6 | 18.0 | niveau_converti | 5.1 |
+| -5 | 11.4 | 21.2 | niveau_converti | 5.1 |
+| -6 | 7.2 | 25.4 | niveau_converti | 5.1 |
+| -7 | 2.9 | 29.7 | niveau_converti | 5.1 |
 
-Échelle de la station opera (stations opera) : sol de référence 35.5 m ; points fixes : level -2 = 30.6 m (M3, sigma quai 0.5), level -3 = 24.9 m (M7, sigma quai 1.2), level -5 = 19.0 m (M8, sigma quai 0.5).
+Échelle commune au pôle saint_lazare_auber_opera (stations havre_caumartin, saint_augustin) : sol de référence 32.2 m ; points fixes : level -2 = 28.8 m (M3, sigma quai 0.9, écart 3.6 m), level -3 = 22.5 m (M12/M7, sigma quai 1.7, écart 4.8 m), level -4 = 21.3 m (M13, sigma quai 1.2), level -4.25 = 12.8 m (M14, sigma quai 1.9), level -7 = 2.9 m (RER E, sigma quai 2.6) ; écartés (non monotones) : level -5 (M14/M8/RER A, 12.9 m).
+
+| level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
+|---|---|---|---|---|
+| -1 | 29.1 | 3.1 | niveau_converti | 5.2 |
+| -2 | 28.8 | 3.4 | niveau_converti | 5.2 |
+| -2.5 | 25.7 | 6.5 | niveau_converti | 6.6 |
+| -3 | 22.5 | 9.7 | niveau_converti | 6.6 |
+| -4 | 21.3 | 10.9 | niveau_converti | 3.7 |
+| -4.25 | 12.8 | 19.4 | niveau_converti | 4.4 |
+| -5 | 10.1 | 22.1 | niveau_converti | 5.1 |
+| -6 | 6.5 | 25.7 | niveau_converti | 5.1 |
+| -7 | 2.9 | 29.3 | niveau_converti | 5.1 |
+
+Échelle de la station opera (stations opera) : sol de référence 35.5 m ; points fixes : level -2 = 30.6 m (M3, sigma quai 0.5), level -3 = 25.0 m (M7, sigma quai 1.7), level -5 = 19.3 m (M8, sigma quai 1.6).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
 | -1 | 32.0 | 3.5 | niveau_converti | 3.0 |
-| -2 | 30.6 | 4.8 | niveau_converti | 3.0 |
-| -2.5 | 27.7 | 7.7 | niveau_converti | 3.7 |
-| -3 | 24.9 | 10.6 | niveau_converti | 3.7 |
-| -4 | 21.9 | 13.5 | niveau_converti | 3.7 |
-| -5 | 19.0 | 16.5 | niveau_converti | 3.0 |
-| -6 | 14.0 | 21.5 | heuristique | 5.0 |
-| -7 | 9.0 | 26.5 | heuristique | 5.9 |
+| -2 | 30.6 | 4.9 | niveau_converti | 3.0 |
+| -2.5 | 27.8 | 7.7 | niveau_converti | 4.2 |
+| -3 | 25.0 | 10.5 | niveau_converti | 4.2 |
+| -4 | 22.1 | 13.3 | niveau_converti | 4.2 |
+| -4.25 | 21.4 | 14.0 | niveau_converti | 4.2 |
+| -5 | 19.3 | 16.1 | niveau_converti | 4.1 |
+| -6 | 14.3 | 21.1 | heuristique | 6.1 |
+| -7 | 9.3 | 26.1 | heuristique | 7.0 |
 
-Échelle de la station saint_lazare (stations saint_lazare) : sol de référence 32.0 m ; points fixes : level -2 = 28.2 m (M3, sigma quai 0.7), level -3 = 20.1 m (M12, sigma quai 3.6), level -5 = 6.9 m (M14, sigma quai 6.6) ; écartés (non monotones) : level -4 (M13, 22.7 m).
+Échelle de la station saint_lazare (stations saint_lazare) : sol de référence 32.0 m ; points fixes : level -2 = 27.0 m (M3, sigma quai 0.9), level -4 = 21.3 m (M13, sigma quai 1.2), level -4.25 = 12.8 m (M14, sigma quai 1.9) ; écartés (non monotones) : level -5 (M14, 12.9 m), level -3 (M12, 20.1 m).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 28.5 | 3.5 | niveau_converti | 3.2 |
-| -2 | 28.2 | 3.8 | niveau_converti | 3.2 |
-| -2.5 | 24.2 | 7.8 | niveau_converti | 6.1 |
-| -3 | 20.1 | 11.9 | niveau_converti | 6.1 |
-| -4 | 13.5 | 18.5 | niveau_converti | 9.1 |
-| -5 | 6.9 | 25.1 | niveau_converti | 9.1 |
-| -6 | 1.9 | 30.1 | heuristique | 11.1 |
-| -7 | -3.1 | 35.1 | heuristique | 11.9 |
+| -1 | 28.5 | 3.5 | niveau_converti | 3.4 |
+| -2 | 27.0 | 5.0 | niveau_converti | 3.4 |
+| -2.5 | 25.6 | 6.4 | niveau_converti | 3.7 |
+| -3 | 24.2 | 7.8 | niveau_converti | 3.7 |
+| -4 | 21.3 | 10.7 | niveau_converti | 3.7 |
+| -4.25 | 12.8 | 19.2 | niveau_converti | 4.4 |
+| -5 | 9.0 | 23.0 | heuristique | 6.1 |
+| -6 | 4.0 | 28.0 | heuristique | 7.0 |
+| -7 | -1.0 | 33.0 | heuristique | 7.7 |
 
-Planchers de plain-pied avec un quai : level -2 (saint_lazare) quai(s) osm:way:350327540 à 28.2 m, échelle 28.2 m, retenu : echelle (quai hors des niveaux voisins); level -2 (saint_lazare) quai(s) osm:way:350327546 à 28.2 m, échelle 28.2 m, retenu : echelle (quai hors des niveaux voisins); level -4 (saint_lazare) quai(s) osm:way:348035135, osm:way:680572855 à 14.7 m, échelle 13.5 m, retenu : quai; level -4 (saint_lazare) quai(s) osm:way:680572853 à 6.8 m, échelle 13.5 m, retenu : echelle (quai hors des niveaux voisins); level -4 (saint_lazare) quai(s) osm:way:348035136 à 22.7 m, échelle 13.5 m, retenu : echelle (quai hors des niveaux voisins).
+Planchers de plain-pied avec un quai : level -3 (saint_lazare) quai(s) osm:way:348035133 à 20.1 m, échelle 24.2 m, retenu : echelle (quai hors des niveaux voisins); level -3 (saint_lazare) quai(s) osm:way:348035134 à 20.1 m, échelle 24.2 m, retenu : echelle (quai hors des niveaux voisins).
 
 Graphe : 8 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
-- composante de 1127 nœuds : quais M12, M13, M14, M3, M7, M8, M9, RER A, RER E ; 25 accès (entrées du modèle) ; 69 débouchés en surface (nœuds de level 0).
+- composante de 1156 nœuds : quais M12, M13, M14, M3, M7, M8, M9, RER A, RER E ; 26 accès (entrées du modèle) ; 71 débouchés en surface (nœuds de level 0).
 
-Pièges et écarts : 1 escaliers à level unique ou absent complétés par les cheminements raccordés; 3 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 20 escaliers à level unique non déductibles, écartés; 1 ascenseurs complétés par les cheminements raccordés; 2 ascenseurs sans deux arrêts exploitables; 1 objets à level aberrant (valeurs ignorées); 87 cheminements de surface écartés; 26 volées trop raides pour leur tracé, supposées; 6 planchers abaissés pour rester sous le relief; 11 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 26 bouts de liaison sans espace d'arrivée.
+Pièges et écarts : 1 escaliers à level unique ou absent complétés par les cheminements raccordés; 3 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 20 escaliers à level unique non déductibles, écartés; 1 ascenseurs complétés par les cheminements raccordés; 2 ascenseurs sans deux arrêts exploitables; 1 objets à level aberrant (valeurs ignorées); 87 cheminements de surface écartés; 1 volées dont le sens OSM contredit les altitudes (retournées); 22 volées trop raides pour leur tracé, supposées; 3 planchers abaissés pour rester sous le relief; 4 planchers placés au-dessus d'un sous-niveau bas (surplomb écrit) : level -3 (saint_lazare) abaissé de 6.37 m sur le sous-niveau -4.25, level -3 (saint_lazare) abaissé de 6.37 m sur le sous-niveau -4.25, level -3 (saint_lazare) abaissé de 6.37 m sur le sous-niveau -4.25, level -3 (saint_lazare) abaissé de 6.37 m sur le sous-niveau -4.25; 22 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 26 bouts de liaison sans espace d'arrivée.
 
-Contrôles internes (règles du pilote, par station) : espace_traverse_le_plancher_du_dessus 10.
+Contrôles internes (règles du pilote, par station) : espace_traverse_le_plancher_du_dessus 12; niveaux_qui_se_recouvrent 1.
 
 ## montparnasse_bienvenue (Montparnasse-Bienvenüe)
 
-Stations : montparnasse_bienvenue ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 2508 ; objets exportés : 193 (ascenseur 8, couloir 79, escalier 53, escalier_mecanique 17, salle 36) ; nœuds 311, arcs 455.
+Stations : montparnasse_bienvenue ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 2496 ; objets exportés : 193 (ascenseur 8, couloir 79, escalier 53, escalier_mecanique 17, salle 36) ; nœuds 311, arcs 455.
 
 **Échelle des niveaux : commune au pôle.** Quais d'un même level concordants et points fixes monotones.
 
-Échelle commune au pôle montparnasse_bienvenue (stations montparnasse_bienvenue) : sol de référence 48.5 m ; points fixes : level -2 = 42.9 m (M4/M6, sigma quai 2.8), level -3 = 41.0 m (M12/M13, sigma quai 3.1, écart 2.0 m).
+Échelle commune au pôle montparnasse_bienvenue (stations montparnasse_bienvenue) : sol de référence 48.5 m ; points fixes : level -2 = 43.5 m (M4/M6, sigma quai 1.8, écart 3.5 m), level -3 = 35.9 m (M12/M13, sigma quai 5.2, écart 3.6 m).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 45.0 | 3.5 | niveau_converti | 5.3 |
-| -1.5 | 44.3 | 4.2 | niveau_converti | 5.3 |
-| -2 | 42.9 | 5.6 | niveau_converti | 5.3 |
-| -3 | 41.0 | 7.5 | niveau_converti | 6.7 |
-| -4 | 36.0 | 12.5 | heuristique | 8.7 |
+| -1 | 45.0 | 3.5 | niveau_converti | 6.0 |
+| -1.5 | 44.5 | 4.0 | niveau_converti | 6.0 |
+| -2 | 43.5 | 5.0 | niveau_converti | 6.0 |
+| -3 | 35.9 | 12.6 | niveau_converti | 9.5 |
+| -4 | 30.9 | 17.6 | heuristique | 11.5 |
 
-Planchers de plain-pied avec un quai : level -3 (montparnasse_bienvenue) quai(s) osm:way:679436663 à 42.0 m, échelle 41.0 m, retenu : quai; level -3 (montparnasse_bienvenue) quai(s) osm:way:679493907 à 40.0 m, échelle 41.0 m, retenu : quai.
+Planchers de plain-pied avec un quai : level -3 (montparnasse_bienvenue) quai(s) osm:way:679436663 à 34.1 m, échelle 35.9 m, retenu : quai; level -2 (montparnasse_bienvenue) quai(s) osm:way:679756931 à 45.3 m, échelle 43.5 m, retenu : echelle (quai hors des niveaux voisins); level -2 (montparnasse_bienvenue) quai(s) osm:way:679756930 à 45.3 m, échelle 43.5 m, retenu : echelle (quai hors des niveaux voisins); level -2 (montparnasse_bienvenue) quai(s) osm:way:681558870 à 41.8 m, échelle 43.5 m, retenu : quai; level -2 (montparnasse_bienvenue) quai(s) osm:way:681558871 à 41.8 m, échelle 43.5 m, retenu : quai; level -3 (montparnasse_bienvenue) quai(s) osm:way:679493907 à 37.7 m, échelle 35.9 m, retenu : quai.
 
 Graphe : 3 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
 - composante de 295 nœuds : quais M12, M13, M4, M6 ; 2 accès (entrées du modèle) ; 35 débouchés en surface (nœuds de level 0).
 
-Pièges et écarts : 4 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 10 escaliers à level unique non déductibles, écartés; 5 ascenseurs sans deux arrêts exploitables; 1 objets à level aberrant (valeurs ignorées); 229 cheminements de surface écartés; 3 volées trop raides pour leur tracé, supposées; 1 planchers abaissés pour rester sous le relief; 2 raccords supposés vers un quai (< 15 m); 7 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 13 bouts de liaison sans espace d'arrivée.
+Pièges et écarts : 4 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 10 escaliers à level unique non déductibles, écartés; 5 ascenseurs sans deux arrêts exploitables; 1 objets à level aberrant (valeurs ignorées); 229 cheminements de surface écartés; 14 volées trop raides pour leur tracé, supposées; 4 planchers abaissés pour rester sous le relief; 2 raccords supposés vers un quai (< 15 m); 3 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 13 bouts de liaison sans espace d'arrivée.
 
-Contrôles internes (règles du pilote, par station) : espace_traverse_le_plancher_du_dessus 6.
+Contrôles internes (règles du pilote, par station) : espace_traverse_le_plancher_du_dessus 4.
 
 ## gare_de_l_est (Gare de l'Est)
 
-Stations : gare_de_l_est ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 1667 ; objets exportés : 189 (ascenseur 4, couloir 95, escalier 42, escalier_mecanique 10, salle 38) ; nœuds 289, arcs 453.
+Stations : gare_de_l_est ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 1618 ; objets exportés : 189 (ascenseur 4, couloir 95, escalier 42, escalier_mecanique 10, salle 38) ; nœuds 289, arcs 453.
 
 **Échelle des niveaux : commune au pôle.** Quais d'un même level concordants et points fixes monotones.
 
-Échelle commune au pôle gare_de_l_est (stations gare_de_l_est) : sol de référence 44.1 m ; points fixes : level -2 = 39.5 m (M5/M7, sigma quai 4.3, écart 0.6 m), level -3 = 33.3 m (M4, sigma quai 6.0).
+Échelle commune au pôle gare_de_l_est (stations gare_de_l_est) : sol de référence 44.1 m ; points fixes : level -1 = 42.1 m (M7 + 4,25 m écrits, sigma quai 2.0), level -2 = 38.4 m (M5/M7, sigma quai 1.5, écart 1.2 m), level -3 = 33.3 m (M4, sigma quai 1.2).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 40.6 | 3.5 | niveau_converti | 7.1 |
-| -1.5 | 40.1 | 4.0 | niveau_converti | 7.1 |
-| -2 | 39.5 | 4.6 | niveau_converti | 7.1 |
-| -2.5 | 36.4 | 7.7 | niveau_converti | 8.5 |
-| -3 | 33.3 | 10.9 | niveau_converti | 8.5 |
-| -4 | 28.3 | 15.9 | heuristique | 10.5 |
+| -1 | 42.1 | 2.1 | niveau_converti | 2.0 |
+| -1.5 | 40.2 | 3.9 | niveau_converti | 4.6 |
+| -2 | 38.4 | 5.7 | niveau_converti | 4.6 |
+| -2.5 | 35.8 | 8.3 | niveau_converti | 4.6 |
+| -3 | 33.3 | 10.8 | niveau_converti | 3.7 |
+| -4 | 28.3 | 15.8 | heuristique | 5.7 |
+
+Planchers de plain-pied avec un quai : level -2 (gare_de_l_est) quai(s) osm:way:453091690 à 39.0 m, échelle 38.4 m, retenu : quai; level -2 (gare_de_l_est) quai(s) osm:way:453091692 à 37.8 m, échelle 38.4 m, retenu : quai.
 
 Graphe : 4 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
 - composante de 239 nœuds : quais M4, M5, M7 ; 5 accès (entrées du modèle) ; 24 débouchés en surface (nœuds de level 0).
 
-Pièges et écarts : 2 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 6 escaliers à level unique non déductibles, écartés; 2 ascenseurs sans deux arrêts exploitables; 47 cheminements de surface écartés; 3 volées trop raides pour leur tracé, supposées; 4 planchers abaissés pour rester sous le relief; 1 raccords supposés vers un quai (< 15 m); 7 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 21 bouts de liaison sans espace d'arrivée.
+Pièges et écarts : 2 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 6 escaliers à level unique non déductibles, écartés; 2 ascenseurs sans deux arrêts exploitables; 41 cheminements de surface écartés; 6 volées trop raides pour leur tracé, supposées; 1 raccords supposés vers un quai (< 15 m); 9 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 21 bouts de liaison sans espace d'arrivée.
 
-Contrôles internes (règles du pilote, par station) : espace_traverse_le_plancher_du_dessus 5; marche_hors_14_18_cm 6.
+Contrôles internes (règles du pilote, par station) : plafond_au_dessus_du_relief 1.
 
 ## la_defense (La Défense)
 
 Stations : la_defense_grande_arche ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 2000 ; objets exportés : 575 (ascenseur 35, couloir 316, escalier 74, escalier_mecanique 102, salle 48) ; nœuds 833, arcs 1599.
 
-**Échelle des niveaux : commune (une seule station ; points fixes triés).** Raisons : points fixes non monotones à l'échelle du pôle : level -1 (M1/RER A, 24.8 m).
+**Échelle des niveaux : commune (une seule station ; points fixes triés).** Raisons : points fixes non monotones à l'échelle du pôle : level -1 (RER A, 37.9 m).
 
-Échelle commune au pôle la_defense (stations la_defense_grande_arche) : sol de référence 52.6 m ; points fixes : level -3 = 46.6 m (M1, sigma quai 6.3), level -4 = 35.5 m (RER A, sigma quai 8.2), level -7 = 24.3 m (RER E, sigma quai 0.5) ; écartés (non monotones) : level -1 (M1/RER A, 24.8 m).
+Échelle commune au pôle la_defense (stations la_defense_grande_arche) : sol de référence 52.6 m ; points fixes : level -3 = 48.6 m (M1, sigma quai 2.9), level -4 = 37.9 m (RER A, sigma quai 0.5), level -7 = 28.5 m (RER E, sigma quai 2.9) ; écartés (non monotones) : level -1 (RER A, 37.9 m).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 49.1 | 3.5 | niveau_converti | 8.8 |
-| -1.5 | 48.6 | 4.0 | niveau_converti | 8.8 |
-| -2 | 48.1 | 4.5 | niveau_converti | 8.8 |
-| -3 | 46.6 | 6.0 | niveau_converti | 8.8 |
-| -4 | 35.5 | 17.1 | niveau_converti | 10.7 |
-| -5 | 31.8 | 20.8 | niveau_converti | 10.7 |
-| -6 | 28.0 | 24.6 | niveau_converti | 10.7 |
-| -7 | 24.3 | 28.3 | niveau_converti | 3.0 |
+| -1 | 49.2 | 3.4 | niveau_converti | 5.4 |
+| -1.5 | 49.1 | 3.5 | niveau_converti | 5.4 |
+| -2 | 48.9 | 3.7 | niveau_converti | 5.4 |
+| -3 | 48.6 | 4.0 | niveau_converti | 5.4 |
+| -4 | 37.9 | 14.7 | niveau_converti | 3.0 |
+| -5 | 34.8 | 17.8 | niveau_converti | 5.4 |
+| -6 | 31.7 | 21.0 | niveau_converti | 5.4 |
+| -7 | 28.5 | 24.1 | niveau_converti | 5.4 |
 
-Planchers de plain-pied avec un quai : level -1 (la_defense_grande_arche) quai(s) osm:relation:13729137 à 24.8 m, échelle 49.1 m, retenu : echelle (quai hors des niveaux voisins); level -1 (la_defense_grande_arche) quai(s) osm:relation:13729138 à 25.4 m, échelle 49.1 m, retenu : echelle (quai hors des niveaux voisins); level -1 (la_defense_grande_arche) quai(s) osm:relation:13729139 à 24.4 m, échelle 49.1 m, retenu : echelle (quai hors des niveaux voisins).
+Planchers de plain-pied avec un quai : level -1 (la_defense_grande_arche) quai(s) osm:relation:13729137 à 37.9 m, échelle 49.2 m, retenu : echelle (quai hors des niveaux voisins); level -1 (la_defense_grande_arche) quai(s) osm:relation:13729138 à 37.9 m, échelle 49.2 m, retenu : echelle (quai hors des niveaux voisins); level -1 (la_defense_grande_arche) quai(s) osm:relation:13729139 à 28.6 m, échelle 49.2 m, retenu : echelle (quai hors des niveaux voisins); level -3 (la_defense_grande_arche) quai(s) osm:way:643773671, osm:way:643773675 à 48.6 m, échelle 48.6 m, retenu : echelle (quai hors des niveaux voisins).
 
 Graphe : 1 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
 - composante de 833 nœuds : quais M1, RER A, RER E ; 28 accès (entrées du modèle) ; 45 débouchés en surface (nœuds de level 0).
 
-Pièges et écarts : 1 escaliers à level unique ou absent complétés par les cheminements raccordés; 17 escaliers à level unique non déductibles, écartés; 13 ascenseurs sans deux arrêts exploitables; 1 objets à level aberrant (valeurs ignorées); 40 cheminements de surface écartés; 21 volées trop raides pour leur tracé, supposées; 1 planchers abaissés pour rester sous le relief; 10 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 18 bouts de liaison sans espace d'arrivée.
+Pièges et écarts : 1 escaliers à level unique ou absent complétés par les cheminements raccordés; 17 escaliers à level unique non déductibles, écartés; 13 ascenseurs sans deux arrêts exploitables; 1 objets à level aberrant (valeurs ignorées); 40 cheminements de surface écartés; 18 volées trop raides pour leur tracé, supposées; 3 planchers abaissés pour rester sous le relief; 4 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 18 bouts de liaison sans espace d'arrivée.
 
-Contrôles internes (règles du pilote, par station) : espace_traverse_le_plancher_du_dessus 11.
+Contrôles internes (règles du pilote, par station) : espace_traverse_le_plancher_du_dessus 2; marche_hors_14_18_cm 15.
 
 ## nation (Nation)
 
-Stations : nation ; groupe de l'audit : modélisable en partie (accès et liaisons seulement). Objets OSM du pôle : 407 ; objets exportés : 18 (ascenseur 1, couloir 14, escalier 3) ; nœuds 34, arcs 22.
+Stations : nation ; groupe de l'audit : modélisable en partie (accès et liaisons seulement). Objets OSM du pôle : 407 ; objets exportés : 32 (ascenseur 1, couloir 20, escalier 8, escalier_mecanique 1, salle 2) ; nœuds 43, arcs 33.
 
 **Échelle des niveaux : commune au pôle.** Quais d'un même level concordants et points fixes monotones.
 
-Échelle commune au pôle nation (stations nation) : sol de référence 50.2 m ; points fixes : level -2 = 42.3 m (M1/M2/M6, sigma quai 2.9, écart 1.3 m), level -7 = 25.9 m (RER A, sigma quai 2.1).
+Échelle commune au pôle nation (stations nation) : sol de référence 50.2 m ; points fixes : level -2 = 42.4 m (M1/M2/M6, sigma quai 4.7, écart 3.4 m), level -7 = 26.1 m (RER A, sigma quai 0.9).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 46.2 | 4.0 | niveau_converti | 6.0 |
-| -2 | 42.3 | 8.0 | niveau_converti | 6.0 |
-| -7 | 25.9 | 24.4 | niveau_converti | 4.6 |
+| -1 | 46.3 | 3.9 | niveau_converti | 8.9 |
+| -2 | 42.4 | 7.9 | niveau_converti | 8.9 |
+| -3 | 39.1 | 11.1 | niveau_converti | 8.9 |
+| -4 | 35.9 | 14.4 | niveau_converti | 8.9 |
+| -7 | 26.1 | 24.2 | niveau_converti | 3.4 |
 
-Planchers de plain-pied avec un quai : level -2 (nation) quai(s) osm:way:804580153 à 41.1 m, échelle 42.3 m, retenu : quai.
+Planchers de plain-pied avec un quai : level -2 (nation) quai(s) osm:way:804580152 à 45.3 m, échelle 42.4 m, retenu : quai; level -2 (nation) quai(s) osm:way:804580153 à 45.3 m, échelle 42.4 m, retenu : quai.
 
 Graphe : 10 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
-- composante de 5 nœuds : quais M9, RER A ; 0 accès (entrées du modèle) ; 0 débouchés en surface (nœuds de level 0).
-- composante de 2 nœuds : quais M1, M2 ; 0 accès (entrées du modèle) ; 0 débouchés en surface (nœuds de level 0).
+- composante de 13 nœuds : quais M9, RER A ; 0 accès (entrées du modèle) ; 0 débouchés en surface (nœuds de level 0).
+- composante de 3 nœuds : quais M1, M2 ; 0 accès (entrées du modèle) ; 0 débouchés en surface (nœuds de level 0).
 - lignes sans quai relié au graphe : M6 (quai sans polygone OSM à level, ou sans liaison qui l'atteigne).
 - correspondances non tracées dans OSM entre composantes : laissées non connexes (aucune liaison inventée).
 
@@ -271,131 +273,129 @@ Pièges et écarts : 1 escaliers d'accès sans level (un bout sur un couloir sou
 
 ## republique (République)
 
-Stations : republique ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 840 ; objets exportés : 106 (couloir 47, escalier 21, escalier_mecanique 1, salle 37) ; nœuds 183, arcs 252.
+Stations : republique ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 829 ; objets exportés : 112 (couloir 51, escalier 21, escalier_mecanique 3, salle 37) ; nœuds 188, arcs 258.
 
 **Échelle des niveaux : commune au pôle.** Quais d'un même level concordants et points fixes monotones.
 
-Échelle commune au pôle republique (stations republique) : sol de référence 35.6 m ; points fixes : level -2 = 29.5 m (M5/M9, sigma quai 5.1, écart 2.8 m), level -3 = 22.5 m (M3, sigma quai 0.8), level -4 = 20.3 m (M11, sigma quai 1.9, écart 0.8 m).
+Échelle commune au pôle republique (stations republique) : sol de référence 35.6 m ; points fixes : level -2 = 31.3 m (M5/M9, sigma quai 3.8, écart 2.0 m), level -3 = 24.0 m (M3, sigma quai 1.2), level -4 = 20.9 m (M11, sigma quai 0.5).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 32.1 | 3.5 | niveau_converti | 9.0 |
-| -1.5 | 31.0 | 4.5 | niveau_converti | 9.0 |
-| -2 | 29.5 | 6.0 | niveau_converti | 9.0 |
-| -3 | 22.5 | 13.1 | niveau_converti | 3.3 |
-| -4 | 20.3 | 15.2 | niveau_converti | 4.8 |
+| -1 | 32.1 | 3.5 | niveau_converti | 7.3 |
+| -1.5 | 31.6 | 4.0 | niveau_converti | 7.3 |
+| -2 | 31.3 | 4.2 | niveau_converti | 7.3 |
+| -3 | 24.0 | 11.6 | niveau_converti | 3.7 |
+| -4 | 20.9 | 14.7 | niveau_converti | 3.0 |
 
-Planchers de plain-pied avec un quai : level -2 (republique) quai(s) osm:way:313420195 à 32.3 m, échelle 29.5 m, retenu : echelle (quai hors des niveaux voisins); level -2 (republique) quai(s) osm:way:313420200 à 32.3 m, échelle 29.5 m, retenu : echelle (quai hors des niveaux voisins).
+Planchers de plain-pied avec un quai : level -2 (republique) quai(s) osm:way:313420195 à 32.2 m, échelle 31.3 m, retenu : echelle (quai hors des niveaux voisins); level -2 (republique) quai(s) osm:way:313420200 à 32.2 m, échelle 31.3 m, retenu : echelle (quai hors des niveaux voisins); level -2 (republique) quai(s) osm:way:313420198 à 30.3 m, échelle 31.3 m, retenu : quai; level -2 (republique) quai(s) osm:way:313667931 à 30.3 m, échelle 31.3 m, retenu : quai.
 
 Graphe : 2 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
-- composante de 180 nœuds : quais M11, M3, M5, M8, M9 ; 9 accès (entrées du modèle) ; 3 débouchés en surface (nœuds de level 0).
+- composante de 185 nœuds : quais M11, M3, M5, M8, M9 ; 9 accès (entrées du modèle) ; 3 débouchés en surface (nœuds de level 0).
 
-Pièges et écarts : 4 escaliers à level unique ou absent complétés par les cheminements raccordés; 3 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 17 cheminements de surface écartés; 2 volées trop raides pour leur tracé, supposées; 1 planchers abaissés pour rester sous le relief; 4 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 18 bouts de liaison sans espace d'arrivée.
+Pièges et écarts : 4 escaliers à level unique ou absent complétés par les cheminements raccordés; 3 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 17 cheminements de surface écartés; 2 volées trop raides pour leur tracé, supposées; 1 planchers abaissés pour rester sous le relief; 1 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 18 bouts de liaison sans espace d'arrivée.
+
+Contrôles internes (règles du pilote, par station) : espace_traverse_le_plancher_du_dessus 3; marche_hors_14_18_cm 2; niveaux_qui_se_recouvrent 1.
 
 ## charles_de_gaulle_etoile (Charles de Gaulle - Étoile)
 
-Stations : charles_de_gaulle_etoile ; groupe de l'audit : modélisable en partie (accès et liaisons seulement). Objets OSM du pôle : 439 ; objets exportés : 20 (couloir 14, escalier 6) ; nœuds 25, arcs 21.
+Stations : charles_de_gaulle_etoile ; groupe de l'audit : modélisable en partie (accès et liaisons seulement). Objets OSM du pôle : 439 ; objets exportés : 38 (couloir 24, escalier 11, salle 3) ; nœuds 39, arcs 36.
 
 **Échelle des niveaux : commune au pôle.** Quais d'un même level concordants et points fixes monotones.
 
-Échelle commune au pôle charles_de_gaulle_etoile (stations charles_de_gaulle_etoile) : sol de référence 55.6 m ; points fixes : level -2 = 48.1 m (M1/M6, sigma quai 2.3, écart 1.8 m), level -3 = 41.4 m (M2, sigma quai 0.9), level -5 = 30.8 m (RER A, sigma quai 6.2).
+Échelle commune au pôle charles_de_gaulle_etoile (stations charles_de_gaulle_etoile) : sol de référence 55.6 m ; points fixes : level -2 = 48.6 m (M1/M6, sigma quai 0.9, écart 0.4 m), level -3 = 42.3 m (M2, sigma quai 1.0), level -5 = 32.7 m (RER A, sigma quai 1.2).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 51.8 | 3.7 | niveau_converti | 5.7 |
-| -2 | 48.1 | 7.5 | niveau_converti | 5.7 |
-| -3 | 41.4 | 14.1 | niveau_converti | 3.4 |
-| -5 | 30.8 | 24.8 | niveau_converti | 8.7 |
+| -1 | 52.1 | 3.5 | niveau_converti | 3.6 |
+| -2 | 48.6 | 7.0 | niveau_converti | 3.6 |
+| -3 | 42.3 | 13.3 | niveau_converti | 3.5 |
+| -5 | 32.7 | 22.8 | niveau_converti | 3.7 |
 
-Planchers de plain-pied avec un quai : level -2 (charles_de_gaulle_etoile) quai(s) osm:way:680326906 à 47.2 m, échelle 48.1 m, retenu : quai; level -2 (charles_de_gaulle_etoile) quai(s) osm:way:680326910 à 47.2 m, échelle 48.1 m, retenu : quai; level -2 (charles_de_gaulle_etoile) quai(s) osm:way:680326914 à 49.0 m, échelle 48.1 m, retenu : quai; level -2 (charles_de_gaulle_etoile) quai(s) osm:way:680326919 à 49.0 m, échelle 48.1 m, retenu : quai.
+Graphe : 2 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
+- composante de 29 nœuds : quais M1, M2, M6, RER A ; 3 accès (entrées du modèle) ; 4 débouchés en surface (nœuds de level 0).
 
-Graphe : 4 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
-- composante de 11 nœuds : quais M1, M2, M6, RER A ; 0 accès (entrées du modèle) ; 0 débouchés en surface (nœuds de level 0).
-- composante de 3 nœuds : quais M1, M6 ; 0 accès (entrées du modèle) ; 0 débouchés en surface (nœuds de level 0).
-- correspondances non tracées dans OSM entre composantes : laissées non connexes (aucune liaison inventée).
-
-Pièges et écarts : 1 ascenseurs sans deux arrêts exploitables; 1 objets à level aberrant (valeurs ignorées); 1 planchers abaissés pour rester sous le relief; 8 bouts de liaison sans espace d'arrivée.
+Pièges et écarts : 1 ascenseurs sans deux arrêts exploitables; 1 objets à level aberrant (valeurs ignorées); 2 planchers abaissés pour rester sous le relief; 8 bouts de liaison sans espace d'arrivée.
 
 ## saint_michel_notre_dame (Saint-Michel - Notre-Dame)
 
-Stations : saint_michel, saint_michel_notre_dame, cluny_la_sorbonne, odeon ; groupe de l'audit : modélisable en partie (accès et liaisons seulement). Objets OSM du pôle : 1945 ; objets exportés : 181 (ascenseur 2, couloir 83, escalier 50, escalier_mecanique 21, salle 25) ; nœuds 263, arcs 454.
+Stations : saint_michel, saint_michel_notre_dame, cluny_la_sorbonne, odeon ; groupe de l'audit : modélisable en partie (accès et liaisons seulement). Objets OSM du pôle : 1953 ; objets exportés : 181 (ascenseur 2, couloir 83, escalier 50, escalier_mecanique 21, salle 25) ; nœuds 263, arcs 454.
 
-**Échelle des niveaux : par station.** Raisons : level -2 : quais de M4, RER C (odeon, saint_michel, saint_michel_notre_dame) à 9.4 m d'écart.
+**Échelle des niveaux : par station.** Raisons : level -2 : quais de M4, RER C (odeon, saint_michel, saint_michel_notre_dame) à 10.3 m d'écart.
 
-Échelle commune au pôle saint_michel_notre_dame (stations cluny_la_sorbonne) : sol de référence 33.0 m ; points fixes : level -2 = 21.7 m (M4/RER C, sigma quai 4.5, écart 9.4 m), level -3 = 18.2 m (M4, sigma quai 1.4), level -6 = 10.4 m (RER B, sigma quai 9.5).
-
-| level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
-|---|---|---|---|---|
-| -0.5 | 30.0 | 3.0 | niveau_converti | 11.7 |
-| -1 | 27.4 | 5.7 | niveau_converti | 11.7 |
-| -2 | 21.7 | 11.3 | niveau_converti | 11.7 |
-| -2.5 | 19.9 | 13.1 | niveau_converti | 11.7 |
-| -3 | 18.2 | 14.8 | niveau_converti | 3.9 |
-| -4 | 15.6 | 17.4 | niveau_converti | 12.0 |
-| -6 | 10.4 | 22.7 | niveau_converti | 12.0 |
-
-Échelle de la station odeon (stations odeon) : sol de référence 35.1 m ; points fixes : level -2 = 21.7 m (M4, sigma quai 2.8).
+Échelle commune au pôle saint_michel_notre_dame (stations cluny_la_sorbonne) : sol de référence 33.0 m ; points fixes : level -2 = 21.5 m (M4/RER C, sigma quai 2.7, écart 10.3 m), level -3 = 18.2 m (M4, sigma quai 1.1), level -6 = 8.9 m (RER B, sigma quai 1.4).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -0.5 | 31.7 | 3.3 | niveau_converti | 5.3 |
-| -1 | 28.4 | 6.7 | niveau_converti | 5.3 |
-| -2 | 21.7 | 13.4 | niveau_converti | 5.3 |
-| -2.5 | 19.2 | 15.9 | heuristique | 6.7 |
-| -3 | 16.7 | 18.4 | heuristique | 7.3 |
-| -4 | 11.7 | 23.4 | heuristique | 8.1 |
-| -6 | 1.7 | 33.4 | heuristique | 9.3 |
+| -0.5 | 30.0 | 3.0 | niveau_converti | 10.4 |
+| -1 | 27.3 | 5.8 | niveau_converti | 10.4 |
+| -2 | 21.5 | 11.5 | niveau_converti | 10.4 |
+| -2.5 | 19.9 | 13.2 | niveau_converti | 10.4 |
+| -3 | 18.2 | 14.8 | niveau_converti | 3.6 |
+| -4 | 15.1 | 17.9 | niveau_converti | 3.9 |
+| -6 | 8.9 | 24.1 | niveau_converti | 3.9 |
 
-Échelle de la station saint_michel (stations saint_michel) : sol de référence 33.4 m ; points fixes : level -3 = 18.2 m (M4, sigma quai 1.4) ; écartés (non monotones) : level -2 (M4, 18.4 m).
-
-| level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
-|---|---|---|---|---|
-| -0.5 | 30.4 | 3.0 | niveau_converti | 3.9 |
-| -1 | 28.3 | 5.1 | niveau_converti | 3.9 |
-| -2 | 23.3 | 10.1 | niveau_converti | 3.9 |
-| -2.5 | 20.7 | 12.6 | niveau_converti | 3.9 |
-| -3 | 18.2 | 15.2 | niveau_converti | 3.9 |
-| -4 | 13.2 | 20.2 | heuristique | 5.9 |
-| -6 | 3.2 | 30.2 | heuristique | 7.4 |
-
-Échelle de la station saint_michel_notre_dame (stations saint_michel_notre_dame) : sol de référence 32.7 m ; points fixes : level -2 = 27.8 m (RER C, sigma quai 4.5), level -6 = 10.4 m (RER B, sigma quai 9.5).
+Échelle de la station odeon (stations odeon) : sol de référence 35.1 m ; points fixes : level -2 = 21.5 m (M4, sigma quai 2.7).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -0.5 | 29.7 | 3.0 | niveau_converti | 7.0 |
-| -1 | 29.2 | 3.5 | niveau_converti | 7.0 |
-| -2 | 27.8 | 4.9 | niveau_converti | 7.0 |
-| -2.5 | 25.6 | 7.1 | niveau_converti | 12.0 |
-| -3 | 23.4 | 9.3 | niveau_converti | 12.0 |
-| -4 | 19.1 | 13.6 | niveau_converti | 12.0 |
-| -6 | 10.4 | 22.3 | niveau_converti | 12.0 |
+| -0.5 | 31.7 | 3.4 | niveau_converti | 5.2 |
+| -1 | 28.3 | 6.8 | niveau_converti | 5.2 |
+| -2 | 21.5 | 13.5 | niveau_converti | 5.2 |
+| -2.5 | 19.0 | 16.0 | heuristique | 6.6 |
+| -3 | 16.5 | 18.5 | heuristique | 7.2 |
+| -4 | 11.5 | 23.5 | heuristique | 8.0 |
+| -6 | 1.5 | 33.5 | heuristique | 9.2 |
+
+Échelle de la station saint_michel (stations saint_michel) : sol de référence 33.4 m ; points fixes : level -3 = 18.2 m (M4, sigma quai 1.1) ; écartés (non monotones) : level -2 (M4, 18.4 m).
+
+| level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
+|---|---|---|---|---|
+| -0.5 | 30.4 | 3.0 | niveau_converti | 3.6 |
+| -1 | 28.3 | 5.0 | niveau_converti | 3.6 |
+| -2 | 23.3 | 10.1 | niveau_converti | 3.6 |
+| -2.5 | 20.8 | 12.6 | niveau_converti | 3.6 |
+| -3 | 18.2 | 15.1 | niveau_converti | 3.6 |
+| -4 | 13.2 | 20.1 | heuristique | 5.6 |
+| -6 | 3.2 | 30.1 | heuristique | 7.0 |
+
+Échelle de la station saint_michel_notre_dame (stations saint_michel_notre_dame) : sol de référence 35.1 m ; points fixes : level -2 = 28.7 m (RER C, sigma quai 0.5), level -3 = 21.4 m (RER B + 12,5 m écrits, sigma quai 1.9), level -6 = 8.9 m (RER B, sigma quai 1.4).
+
+| level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
+|---|---|---|---|---|
+| -0.5 | 32.1 | 3.0 | niveau_converti | 3.0 |
+| -1 | 31.6 | 3.5 | niveau_converti | 3.0 |
+| -2 | 28.7 | 6.4 | niveau_converti | 3.0 |
+| -2.5 | 25.1 | 10.1 | niveau_converti | 4.4 |
+| -3 | 21.4 | 13.7 | niveau_converti | 1.9 |
+| -4 | 17.2 | 17.9 | niveau_converti | 4.4 |
+| -6 | 8.9 | 26.2 | niveau_converti | 3.9 |
 
 Graphe : 2 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
 - composante de 238 nœuds : quais M10, M4, RER B, RER C ; 11 accès (entrées du modèle) ; 15 débouchés en surface (nœuds de level 0).
 
-Pièges et écarts : 1 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 3 escaliers à level unique non déductibles, écartés; 8 ascenseurs sans deux arrêts exploitables; 1 cheminements de surface écartés; 6 volées trop raides pour leur tracé, supposées; 3 planchers abaissés pour rester sous le relief; 2 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 10 bouts de liaison sans espace d'arrivée.
+Pièges et écarts : 1 escaliers d'accès sans level (un bout sur un couloir souterrain, l'autre sur la voirie ou une entrée) placés entre ce level et la surface; 3 escaliers à level unique non déductibles, écartés; 8 ascenseurs sans deux arrêts exploitables; 1 cheminements de surface écartés; 5 volées dont le sens OSM contredit les altitudes (retournées); 7 volées trop raides pour leur tracé, supposées; 5 planchers abaissés pour rester sous le relief; 2 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 10 bouts de liaison sans espace d'arrivée.
 
-Contrôles internes (règles du pilote, par station) : espace_traverse_le_plancher_du_dessus 2; marche_hors_14_18_cm 4.
+Contrôles internes (règles du pilote, par station) : marche_hors_14_18_cm 3; niveaux_qui_se_recouvrent 1.
 
 ## bibliotheque_francois_mitterrand (Bibliothèque François-Mitterrand)
 
-Stations : bibliotheque_francois_mitterrand ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 1991 ; objets exportés : 373 (ascenseur 7, couloir 281, escalier 47, escalier_mecanique 25, salle 13) ; nœuds 443, arcs 876.
+Stations : bibliotheque_francois_mitterrand ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 1991 ; objets exportés : 370 (ascenseur 7, couloir 280, escalier 47, escalier_mecanique 25, salle 11) ; nœuds 442, arcs 875.
 
 **Échelle des niveaux : commune au pôle.** Quais d'un même level concordants et points fixes monotones.
 
-Échelle commune au pôle bibliotheque_francois_mitterrand (stations bibliotheque_francois_mitterrand) : sol de référence 44.0 m ; points fixes : level -1 = 38.0 m (RER C, sigma quai 0.9), level -3 = 24.5 m (M14, sigma quai 7.0).
+Échelle commune au pôle bibliotheque_francois_mitterrand (stations bibliotheque_francois_mitterrand) : sol de référence 44.0 m ; points fixes : level -1 = 38.0 m (RER C, sigma quai 0.7), level -3 = 24.2 m (M14, sigma quai 6.8).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -0.5 | 41.0 | 3.0 | niveau_converti | 3.4 |
-| -1 | 38.0 | 5.9 | niveau_converti | 3.4 |
-| -1.5 | 34.7 | 9.3 | niveau_converti | 9.5 |
-| -2 | 31.3 | 12.7 | niveau_converti | 9.5 |
-| -2.5 | 27.9 | 16.1 | niveau_converti | 9.5 |
-| -3 | 24.5 | 19.5 | niveau_converti | 9.5 |
+| -0.5 | 41.0 | 3.0 | niveau_converti | 3.2 |
+| -1 | 38.0 | 6.0 | niveau_converti | 3.2 |
+| -1.5 | 34.5 | 9.4 | niveau_converti | 9.3 |
+| -2 | 31.1 | 12.9 | niveau_converti | 9.3 |
+| -2.5 | 27.6 | 16.3 | niveau_converti | 9.3 |
+| -3 | 24.2 | 19.8 | niveau_converti | 9.3 |
 
 Graphe : 1 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
-- composante de 443 nœuds : quais M14, RER C ; 5 accès (entrées du modèle) ; 35 débouchés en surface (nœuds de level 0).
+- composante de 442 nœuds : quais M14, RER C ; 5 accès (entrées du modèle) ; 35 débouchés en surface (nœuds de level 0).
 
 Pièges et écarts : 5 ascenseurs sans deux arrêts exploitables; 15 cheminements de surface écartés; 3 volées trop raides pour leur tracé, supposées; 1 planchers abaissés pour rester sous le relief; 2 salles dont la hauteur bornée tombait sous 2,5 m (ramenée à 2,5 m : niveaux trop serrés); 2 bouts de liaison sans espace d'arrivée.
 
@@ -403,23 +403,22 @@ Contrôles internes (règles du pilote, par station) : niveaux_qui_se_recouvrent
 
 ## invalides (Invalides)
 
-Stations : invalides ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 493 ; objets exportés : 106 (ascenseur 8, couloir 49, escalier 19, escalier_mecanique 16, salle 14) ; nœuds 167, arcs 278.
+Stations : invalides ; groupe de l'audit : modélisable comme le pilote. Objets OSM du pôle : 492 ; objets exportés : 106 (ascenseur 8, couloir 49, escalier 19, escalier_mecanique 16, salle 14) ; nœuds 167, arcs 278.
 
-**Échelle des niveaux : commune (une seule station ; points fixes triés).** Raisons : level -2 : quais de M13, M8 (invalides) à 9.6 m d'écart.
+**Échelle des niveaux : commune au pôle.** Quais d'un même level concordants et points fixes monotones.
 
-Échelle commune au pôle invalides (stations invalides) : sol de référence 31.2 m ; points fixes : level -1 = 28.9 m (RER C, sigma quai 1.8), level -2 = 17.1 m (M13/M8, sigma quai 6.0, écart 9.6 m).
+Échelle commune au pôle invalides (stations invalides) : sol de référence 31.2 m ; points fixes : level -1 = 28.8 m (RER C, sigma quai 1.7), level -2 = 22.4 m (M13, sigma quai 0.9), level -2.25 = 13.5 m (M8, sigma quai 4.4).
 
 | level | altitude (m) | profondeur sous le sol de réf. (m) | méthode | sigma (m) |
 |---|---|---|---|---|
-| -1 | 28.9 | 2.3 | niveau_converti | 4.3 |
-| -2 | 17.1 | 14.2 | niveau_converti | 13.3 |
-
-Planchers de plain-pied avec un quai : level -2 (invalides) quai(s) osm:way:661689885 à 21.8 m, échelle 17.1 m, retenu : quai; level -2 (invalides) quai(s) osm:way:135681358 à 12.3 m, échelle 17.1 m, retenu : echelle (quai hors des niveaux voisins); level -2 (invalides) quai(s) osm:way:661689888 à 12.3 m, échelle 17.1 m, retenu : echelle (quai hors des niveaux voisins); level -2 (invalides) quai(s) osm:way:661689887 à 21.8 m, échelle 17.1 m, retenu : quai.
+| -1 | 28.8 | 2.4 | niveau_converti | 4.2 |
+| -2 | 22.4 | 8.8 | niveau_converti | 3.4 |
+| -2.25 | 13.5 | 17.8 | niveau_converti | 6.9 |
 
 Graphe : 1 composantes d'au moins 2 nœuds, plus 0 espaces isolés (volume exporté, aucun passage tracé vers eux).
 - composante de 167 nœuds : quais M13, M8, RER C ; 7 accès (entrées du modèle) ; 8 débouchés en surface (nœuds de level 0).
 
-Pièges et écarts : 5 escaliers à level unique non déductibles, écartés; 1 ascenseurs complétés par les cheminements raccordés; 20 volées trop raides pour leur tracé, supposées; 3 planchers abaissés pour rester sous le relief; 7 bouts de liaison sans espace d'arrivée.
+Pièges et écarts : 5 escaliers à level unique non déductibles, écartés; 1 ascenseurs complétés par les cheminements raccordés; 6 volées trop raides pour leur tracé, supposées; 3 planchers abaissés pour rester sous le relief; 7 bouts de liaison sans espace d'arrivée.
 
 ## Autres stations : synthèse
 
@@ -427,15 +426,15 @@ Une ligne par pôle (une station, ou quelques stations en correspondance regroup
 
 | pôle | nom | qualité | objets OSM sout. | sal/cou/esc/méca/asc | supposés (objets) | supposés (m) | composantes | quais reliés à la surface | liaisons tracées / refusées |
 |---|---|---|---|---|---|---|---|---|---|
-| porte_maillot | Neuilly - Porte Maillot - Porte Maillot | complet | 138 | 31/60/29/29/8 | 9 (6%) | 54 (2%) | 2 | M1, RER C, RER E / M1, RER C, RER E | 3 / 0 |
-| porte_de_clichy | Porte de Clichy | complet | 102 | 3/65/22/20/5 | 9 (8%) | 183 (12%) | 2 | M13, M14, RER C / M13, M14, RER C | 2 / 0 |
+| porte_maillot | Neuilly - Porte Maillot - Porte Maillot | complet | 138 | 31/60/28/29/8 | 7 (4%) | 64 (3%) | 2 | M1, RER C, RER E / M1, RER C, RER E | 3 / 0 |
+| porte_de_clichy | Porte de Clichy | complet | 102 | 3/66/23/20/5 | 15 (13%) | 338 (19%) | 1 | M13, M14, RER C / M13, M14, RER C | 3 / 0 |
 | nanterre_universite | Nanterre - Université | complet | 97 | 1/75/19/11/7 | 0 (0%) | 0 (0%) | 1 | RER A / RER A | 0 / 0 |
-| saint_ouen | Saint-Ouen | complet | 83 | 13/34/12/17/12 | 2 (2%) | 44 (4%) | 1 | M14, RER C / M14, RER C | 0 / 0 |
-| gare_d_austerlitz | Gare d'Austerlitz - Paris Austerlitz RER | complet | 58 | 3/44/8/6/6 | 4 (6%) | 250 (17%) | 2 | M10, M5, RER C / M10, RER C | 2 / 0 |
+| saint_ouen | Saint-Ouen | complet | 83 | 13/34/12/17/12 | 2 (2%) | 42 (4%) | 1 | M14, RER C / M14, RER C | 0 / 0 |
+| gare_d_austerlitz | Gare d'Austerlitz - Paris Austerlitz RER | complet | 58 | 4/46/10/6/6 | 9 (12%) | 303 (20%) | 1 | M10, M5, RER C / M10, RER C | 4 / 0 |
 | musee_d_orsay | Musée d'Orsay | complet | 56 | 7/32/7/6/6 | 0 (0%) | 0 (0%) | 1 | RER C / RER C | 0 / 0 |
-| jussieu | Jussieu | complet | 44 | 0/30/13/1/0 | 4 (9%) | 37 (7%) | 2 | M10, M7 / M10, M7 | 0 / 0 |
-| val_de_fontenay_rer_a | Val de Fontenay - Val-de-Fontenay (RER A) | complet | 44 | 3/23/11/9/3 | 3 (6%) | 14 (2%) | 2 | RER A, RER E / RER A | 1 / 0 |
-| luxembourg | Luxembourg | complet | 43 | 2/25/10/6/0 | 6 (14%) | 88 (24%) | 1 | RER B / RER B | 0 / 0 |
+| jussieu | Jussieu | complet | 44 | 0/30/13/1/0 | 4 (9%) | 36 (7%) | 2 | M10, M7 / M10, M7 | 0 / 0 |
+| val_de_fontenay_rer_a | Val de Fontenay - Val-de-Fontenay (RER A) | complet | 44 | 3/23/11/9/3 | 3 (6%) | 16 (2%) | 2 | RER A, RER E / RER A | 1 / 0 |
+| luxembourg | Luxembourg | complet | 43 | 2/25/10/6/0 | 8 (19%) | 130 (34%) | 1 | RER B / RER B | 0 / 0 |
 | aulnay_sous_bois | Aulnay-sous-Bois | complet | 38 | 7/10/17/5/4 | 0 (0%) | 0 (0%) | 2 | – / aucune (surface) | 0 / 0 |
 | esplanade_de_la_defense | Esplanade de La Défense | complet | 35 | 17/0/10/6/2 | 0 (0%) | 0 (0%) | 1 | M1 / M1 | 0 / 0 |
 | le_bourget | Le Bourget | complet | 32 | 3/20/12/1/4 | 0 (0%) | 0 (0%) | 2 | – / aucune (surface) | 0 / 0 |
@@ -444,41 +443,39 @@ Une ligne par pôle (une station, ou quelques stations en correspondance regroup
 | bondy | Bondy | complet | 28 | 2/16/11/0/4 | 0 (0%) | 0 (0%) | 2 | – / aucune (surface) | 0 / 0 |
 | sevran_livry | Sevran Livry | complet | 28 | 5/15/9/0/3 | 1 (3%) | 9 (3%) | 3 | – / aucune (surface) | 0 / 0 |
 | epinay_sur_seine | Épinay-sur-Seine | complet | 24 | 1/19/6/0/3 | 4 (14%) | 51 (16%) | 1 | RER C / aucune (surface) | 1 / 0 |
-| tolbiac | Tolbiac | complet | 24 | 6/10/8/1/0 | 2 (8%) | 28 (11%) | 1 | M7 / M7 | 0 / 0 |
+| tolbiac | Tolbiac | complet | 24 | 6/10/8/1/0 | 2 (8%) | 27 (11%) | 1 | M7 / M7 | 0 / 0 |
 | cite | Cité | complet | 23 | 3/12/8/0/0 | 2 (9%) | 32 (13%) | 1 | M4 / M4 | 0 / 0 |
 | houilles_carrieres_sur_seine | Houilles Carrières-sur-Seine | complet | 21 | 5/7/9/1/4 | 0 (0%) | 0 (0%) | 1 | – / aucune (surface) | 0 / 0 |
 | nanterre_la_folie | Nanterre La Folie | complet | 20 | 0/23/4/8/4 | 3 (8%) | 44 (19%) | 1 | RER E / aucune (surface) | 3 / 0 |
-| pereire | Pereire - Pereire - Levallois | complet | 20 | 1/15/10/1/2 | 5 (17%) | 128 (30%) | 3 | M3, RER C / M3, RER C | 1 / 0 |
-| pigalle | Pigalle | accès et liaisons seulement | 60 | 10/36/20/2/0 | 23 (34%) | 193 (39%) | 1 | M12, M2 / M12, M2 | 0 / 0 |
+| pereire | Pereire - Pereire - Levallois | complet | 20 | 1/15/10/1/2 | 3 (10%) | 82 (22%) | 3 | M3, RER C / M3, RER C | 1 / 0 |
+| pigalle | Pigalle | accès et liaisons seulement | 60 | 10/36/20/2/0 | 23 (34%) | 192 (39%) | 1 | M12, M2 / M12, M2 | 0 / 0 |
 | bourse | Bourse | accès et liaisons seulement | 30 | 0/22/12/1/0 | 11 (31%) | 47 (24%) | 1 | M3 / M3 | 0 / 0 |
-| chateau_landon | Château Landon | accès et liaisons seulement | 27 | 1/26/11/1/0 | 0 (0%) | 0 (0%) | 1 | – / M7 | 0 / 0 |
+| chateau_landon | Château Landon | accès et liaisons seulement | 28 | 1/27/12/1/0 | 0 (0%) | 0 (0%) | 1 | – / M7 | 0 / 0 |
 | hopital_bicetre | Hôpital Bicêtre | accès et liaisons seulement | 22 | 0/9/7/6/0 | 0 (0%) | 0 (0%) | 3 | – / M14 | 0 / 0 |
-| chateau_rouge | Château Rouge | accès et liaisons seulement | 20 | 0/15/6/1/0 | 9 (41%) | 103 (44%) | 2 | M4 / M4 | 0 / 0 |
+| chateau_rouge | Château Rouge | accès et liaisons seulement | 20 | 0/15/6/1/0 | 8 (36%) | 70 (34%) | 2 | M4 / M4 | 0 / 0 |
 | la_courneuve_8_mai_1945 | La Courneuve - 8 mai 1945 | accès et liaisons seulement | 19 | 0/9/6/4/0 | 0 (0%) | 0 (0%) | 1 | – / M7 | 0 / 0 |
 | noisy_le_sec | Noisy-le-Sec | accès et liaisons seulement | 19 | 1/14/5/0/5 | 0 (0%) | 0 (0%) | 1 | – / aucune (surface) | 0 / 0 |
-| pont_de_l_alma | Pont de l'Alma | accès et liaisons seulement | 19 | 0/18/6/0/4 | 4 (14%) | 21 (4%) | 1 | RER C / RER C | 1 / 0 |
-| la_muette | Boulainvilliers - La Muette | accès et liaisons seulement | 18 | 0/17/5/3/2 | 3 (11%) | 73 (16%) | 1 | RER C / M9, RER C | 0 / 0 |
+| pont_de_l_alma | Pont de l'Alma | accès et liaisons seulement | 19 | 0/18/6/0/4 | 4 (14%) | 22 (4%) | 1 | RER C / RER C | 1 / 0 |
+| la_muette | Boulainvilliers - La Muette | accès et liaisons seulement | 18 | 0/17/5/3/2 | 3 (11%) | 70 (16%) | 1 | RER C / M9, RER C | 0 / 0 |
 | bobigny_pablo_picasso | Bobigny - Pablo Picasso | accès et liaisons seulement | 17 | 2/5/8/2/0 | 0 (0%) | 0 (0%) | 2 | M5 / M5 | 0 / 0 |
-| reaumur_sebastopol | Réaumur - Sébastopol | accès et liaisons seulement | 17 | 6/1/12/0/0 | 3 (16%) | 50 (36%) | 1 | M3, M4 / M3, M4 | 1 / 0 |
-| stade_de_france_saint_denis | Stade de France - Saint-Denis | accès et liaisons seulement | 17 | 0/24/3/2/4 | 3 (9%) | 32 (5%) | 1 | M14, RER D / aucune (surface) | 2 / 0 |
+| reaumur_sebastopol | Réaumur - Sébastopol | accès et liaisons seulement | 17 | 6/1/12/0/0 | 3 (16%) | 49 (36%) | 1 | M3, M4 / M3, M4 | 1 / 1 |
+| stade_de_france_saint_denis | Stade de France - Saint-Denis | accès et liaisons seulement | 17 | 0/23/2/2/4 | 1 (3%) | 15 (2%) | 1 | RER D / aucune (surface) | 1 / 0 |
 | villejuif_louis_aragon | Villejuif - Louis Aragon | accès et liaisons seulement | 17 | 0/11/3/3/2 | 1 (5%) | 8 (4%) | 1 | – / M7 | 0 / 0 |
 | choisy_le_roi | Choisy-le-Roi | accès et liaisons seulement | 16 | 1/9/8/1/0 | 0 (0%) | 0 (0%) | 1 | – / aucune (surface) | 0 / 0 |
 | ledru_rollin | Ledru-Rollin | accès et liaisons seulement | 16 | 0/9/7/0/0 | 0 (0%) | 0 (0%) | 2 | – / M8 | 0 / 0 |
-| bastille | Bastille | accès et liaisons seulement | 15 | 1/9/8/1/0 | 4 (21%) | 210 (32%) | 5 | – / M5, M8 | 2 / 0 |
-| belleville | Belleville | accès et liaisons seulement | 15 | 1/8/7/1/0 | 7 (41%) | 82 (26%) | 3 | – / M11, M2 | 1 / 0 |
+| belleville | Belleville | accès et liaisons seulement | 15 | 1/8/7/1/0 | 7 (41%) | 83 (26%) | 3 | – / M11, M2 | 1 / 0 |
 | montreuil_hopital | Montreuil - Hôpital | accès et liaisons seulement | 15 | 0/8/5/1/1 | 1 (7%) | 16 (9%) | 4 | – / M11 | 0 / 0 |
 | sentier | Sentier | accès et liaisons seulement | 15 | 2/7/6/0/0 | 1 (7%) | 9 (5%) | 2 | M3 / M3 | 0 / 0 |
-| grands_boulevards | Grands Boulevards | accès et liaisons seulement | 14 | 0/8/4/3/0 | 3 (20%) | 26 (9%) | 3 | – / M8, M9 | 1 / 0 |
-| jules_joffrin | Jules Joffrin | accès et liaisons seulement | 14 | 0/10/5/1/0 | 7 (44%) | 68 (39%) | 1 | M12 / M12 | 0 / 0 |
+| grands_boulevards | Grands Boulevards | accès et liaisons seulement | 14 | 0/8/5/3/0 | 4 (25%) | 44 (14%) | 3 | – / M8, M9 | 1 / 0 |
 | porte_de_la_villette | Porte de la Villette | accès et liaisons seulement | 14 | 0/8/4/2/0 | 0 (0%) | 0 (0%) | 2 | – / M7 | 0 / 0 |
-| saint_georges | Saint-Georges | accès et liaisons seulement | 14 | 0/11/5/0/0 | 3 (19%) | 37 (22%) | 1 | M12 / M12 | 0 / 0 |
-| volontaires | Volontaires | accès et liaisons seulement | 14 | 4/5/5/0/0 | 4 (29%) | 21 (41%) | 1 | M12 / M12 | 0 / 0 |
+| saint_georges | Saint-Georges | accès et liaisons seulement | 14 | 0/11/5/0/0 | 3 (19%) | 36 (22%) | 1 | M12 / M12 | 0 / 0 |
+| volontaires | Volontaires | accès et liaisons seulement | 14 | 4/5/5/0/0 | 4 (29%) | 28 (48%) | 1 | M12 / M12 | 0 / 0 |
 | javel | Javel - Javel - André Citroën | accès et liaisons seulement | 13 | 0/15/5/1/4 | 3 (12%) | 96 (14%) | 2 | M10, RER C / M10, RER C | 1 / 0 |
 | serge_gainsbourg | Serge Gainsbourg | accès et liaisons seulement | 13 | 0/6/5/1/1 | 2 (15%) | 30 (12%) | 2 | – / M11 | 0 / 0 |
 | avenue_henri_martin | Avenue Henri Martin | accès et liaisons seulement | 12 | 0/13/2/2/2 | 0 (0%) | 0 (0%) | 1 | RER C / RER C | 0 / 0 |
 | barbara | Barbara | accès et liaisons seulement | 12 | 2/0/4/4/2 | 0 (0%) | 0 (0%) | 1 | M4 / M4 | 0 / 0 |
-| bonne_nouvelle | Bonne Nouvelle | accès et liaisons seulement | 12 | 0/7/6/0/0 | 1 (8%) | 0 (0%) | 3 | – / M8, M9 | 1 / 0 |
-| duroc | Duroc | accès et liaisons seulement | 12 | 2/0/9/1/0 | 2 (17%) | 14 (16%) | 1 | M10, M13 / M10, M13 | 0 / 0 |
+| bonne_nouvelle | Bonne Nouvelle | accès et liaisons seulement | 12 | 0/6/6/0/0 | 0 (0%) | 0 (0%) | 2 | – / M8, M9 | 0 / 1 |
+| thiais_orly | Pont de Rungis Aéroport d'Orly - Thiais - Orly | accès et liaisons seulement | 12 | 2/15/2/2/0 | 0 (0%) | 0 (0%) | 1 | – / M14 | 0 / 0 |
 | viroflay_rive_gauche | Viroflay Rive Gauche | accès et liaisons seulement | 12 | 0/14/4/3/3 | 3 (12%) | 16 (11%) | 1 | RER C / RER C | 2 / 0 |
 | basilique_de_saint_denis | Basilique de Saint-Denis | accès et liaisons seulement | 11 | 1/3/5/2/0 | 0 (0%) | 0 (0%) | 1 | M13 / M13 | 0 / 0 |
 | charenton_ecoles | Charenton - Écoles | accès et liaisons seulement | 11 | 4/1/6/1/0 | 1 (8%) | 8 (14%) | 2 | M8 / M8 | 1 / 0 |
@@ -486,7 +483,6 @@ Une ligne par pôle (une station, ou quelques stations en correspondance regroup
 | ourcq | Ourcq | accès et liaisons seulement | 11 | 0/8/3/0/0 | 1 (9%) | 7 (6%) | 5 | – / M5 | 0 / 0 |
 | porte_de_vanves | Porte de Vanves | accès et liaisons seulement | 11 | 0/11/0/0/0 | 0 (0%) | 0 (0%) | 9 | – / M13 | 0 / 0 |
 | saint_ambroise | Saint-Ambroise | accès et liaisons seulement | 11 | 0/6/5/0/0 | 0 (0%) | 0 (0%) | 4 | – / M9 | 0 / 0 |
-| thiais_orly | Pont de Rungis Aéroport d'Orly - Thiais - Orly | accès et liaisons seulement | 11 | 1/16/3/2/0 | 6 (27%) | 208 (26%) | 1 | M14, RER C / M14, RER C | 1 / 0 |
 | croix_de_chavaux | Croix de Chavaux | accès et liaisons seulement | 10 | 0/7/4/0/0 | 0 (0%) | 0 (0%) | 1 | – / M9 | 0 / 0 |
 | gabriel_peri | Gabriel Péri | accès et liaisons seulement | 10 | 1/0/8/1/0 | 1 (10%) | 7 (12%) | 1 | M13 / M13 | 0 / 0 |
 | goncourt | Goncourt | accès et liaisons seulement | 10 | 0/5/5/0/0 | 0 (0%) | 0 (0%) | 1 | – / M11 | 0 / 0 |
@@ -496,14 +492,14 @@ Une ligne par pôle (une station, ou quelques stations en correspondance regroup
 | gaite | Gaîté | accès et liaisons seulement | 9 | 0/5/4/0/0 | 0 (0%) | 0 (0%) | 1 | – / M13 | 0 / 0 |
 | mairie_d_ivry | Mairie d'Ivry | accès et liaisons seulement | 9 | 0/5/4/0/0 | 2 (22%) | 18 (7%) | 3 | – / M7 | 0 / 0 |
 | porte_de_pantin | Porte de Pantin | accès et liaisons seulement | 9 | 0/4/4/1/0 | 0 (0%) | 0 (0%) | 5 | – / M5 | 0 / 0 |
-| stalingrad | Stalingrad | accès et liaisons seulement | 9 | 0/4/4/1/0 | 1 (11%) | 9 (6%) | 3 | – / M5, M7 | 0 / 3 |
 | vavin | Vavin | accès et liaisons seulement | 9 | 0/4/4/1/0 | 0 (0%) | 0 (0%) | 1 | – / M4 | 0 / 0 |
 | berault | Bérault | accès et liaisons seulement | 8 | 3/2/4/1/0 | 3 (30%) | 40 (41%) | 2 | M1 / M1 | 1 / 0 |
 | cite_universitaire | Cité Universitaire | accès et liaisons seulement | 8 | 0/6/1/1/1 | 0 (0%) | 0 (0%) | 1 | – / aucune (surface) | 0 / 0 |
 | cour_saint_emilion | Cour Saint-Émilion | accès et liaisons seulement | 8 | 0/4/2/1/1 | 0 (0%) | 0 (0%) | 1 | – / M14 | 0 / 0 |
 | meudon_val_fleury | Meudon Val Fleury | accès et liaisons seulement | 8 | 0/8/2/2/2 | 0 (0%) | 0 (0%) | 1 | RER C / aucune (surface) | 0 / 0 |
 | pantin | Pantin | accès et liaisons seulement | 8 | 0/10/3/2/2 | 3 (18%) | 30 (25%) | 1 | RER E / aucune (surface) | 2 / 0 |
-| porte_de_saint_ouen | Porte de Saint-Ouen | accès et liaisons seulement | 8 | 0/4/4/0/0 | 0 (0%) | 0 (0%) | 1 | – / M13 | 0 / 0 |
+| place_de_clichy | Place de Clichy | accès et liaisons seulement | 8 | 0/4/3/1/0 | 1 (12%) | 12 (15%) | 3 | – / M13, M2 | 0 / 1 |
+| porte_de_saint_ouen | Porte de Saint-Ouen | accès et liaisons seulement | 8 | 0/4/4/0/0 | 3 (38%) | 31 (40%) | 1 | – / M13 | 0 / 0 |
 | sevran_beaudottes | Sevran - Beaudottes | accès et liaisons seulement | 8 | 0/3/3/3/2 | 1 (9%) | 18 (20%) | 1 | RER B / RER B | 1 / 0 |
 | villejuif_leo_lagrange | Villejuif - Léo Lagrange | accès et liaisons seulement | 8 | 0/4/4/0/0 | 0 (0%) | 0 (0%) | 1 | – / M7 | 0 / 0 |
 | aubervilliers_pantin_quatre_chemins | Aubervilliers - Pantin - Quatre Chemins | accès et liaisons seulement | 7 | 0/3/3/1/0 | 0 (0%) | 0 (0%) | 1 | – / M7 | 0 / 0 |
@@ -512,7 +508,7 @@ Une ligne par pôle (une station, ou quelques stations en correspondance regroup
 | eglise_de_pantin | Église de Pantin | accès et liaisons seulement | 7 | 0/4/2/1/0 | 0 (0%) | 0 (0%) | 2 | – / M5 | 0 / 0 |
 | faidherbe_chaligny | Faidherbe — Chaligny | accès et liaisons seulement | 7 | 0/3/4/0/0 | 3 (43%) | 26 (27%) | 2 | – / M8 | 0 / 0 |
 | front_populaire | Front Populaire | accès et liaisons seulement | 7 | 0/4/3/0/0 | 0 (0%) | 0 (0%) | 2 | – / M12 | 0 / 0 |
-| guy_moquet | Guy Môquet | accès et liaisons seulement | 7 | 0/3/4/0/0 | 1 (14%) | 7 (8%) | 3 | – / M13 | 0 / 0 |
+| guy_moquet | Guy Môquet | accès et liaisons seulement | 7 | 0/3/4/0/0 | 3 (43%) | 32 (32%) | 3 | – / M13 | 0 / 0 |
 | jacques_bonsergent | Jacques Bonsergent | accès et liaisons seulement | 7 | 0/5/2/0/0 | 0 (0%) | 0 (0%) | 1 | – / M5 | 0 / 0 |
 | le_kremlin_bicetre | Le Kremlin-Bicêtre | accès et liaisons seulement | 7 | 0/3/3/1/0 | 0 (0%) | 0 (0%) | 2 | – / M7 | 0 / 0 |
 | mairie_d_aubervilliers | Mairie d'Aubervilliers | accès et liaisons seulement | 7 | 0/4/3/0/0 | 0 (0%) | 0 (0%) | 2 | – / M12 | 0 / 0 |
@@ -540,7 +536,7 @@ Une ligne par pôle (une station, ou quelques stations en correspondance regroup
 | alesia | Alésia | accès et liaisons seulement | 4 | 0/4/0/0/0 | 0 (0%) | 0 (0%) | 1 | – / M4 | 0 / 0 |
 | bercy | Bercy | accès et liaisons seulement | 4 | 0/0/3/1/0 | 0 (0%) | 0 (0%) | 4 | – / M14, M6 | 0 / 1 |
 | bobigny_pantin_raymond_queneau | Bobigny - Pantin - Raymond Queneau | accès et liaisons seulement | 4 | 0/2/2/0/0 | 0 (0%) | 0 (0%) | 1 | – / M5 | 0 / 0 |
-| brochant | Brochant | accès et liaisons seulement | 4 | 0/2/2/0/0 | 0 (0%) | 0 (0%) | 1 | – / M13 | 0 / 0 |
+| brochant | Brochant | accès et liaisons seulement | 4 | 0/2/2/0/0 | 2 (50%) | 19 (38%) | 1 | – / M13 | 0 / 0 |
 | chemin_vert | Chemin Vert | accès et liaisons seulement | 4 | 0/2/2/0/0 | 0 (0%) | 0 (0%) | 1 | – / M8 | 0 / 0 |
 | dugommier | Dugommier | accès et liaisons seulement | 4 | 1/0/3/0/0 | 1 (25%) | 6 (30%) | 1 | M6 / M6 | 0 / 0 |
 | filles_du_calvaire | Filles du Calvaire | accès et liaisons seulement | 4 | 0/2/2/0/0 | 0 (0%) | 0 (0%) | 1 | – / M8 | 0 / 0 |
@@ -557,7 +553,7 @@ Une ligne par pôle (une station, ou quelques stations en correspondance regroup
 | chemin_d_antony | Chemin d'Antony | accès et liaisons seulement | 3 | 0/2/2/0/0 | 0 (0%) | 0 (0%) | 1 | – / aucune (surface) | 0 / 0 |
 | corentin_celton | Corentin Celton | accès et liaisons seulement | 3 | 0/3/0/0/0 | 0 (0%) | 0 (0%) | 1 | – / M12 | 0 / 0 |
 | ecole_veterinaire_de_maisons_alfort | École Vétérinaire de Maisons-Alfort | accès et liaisons seulement | 3 | 0/1/2/0/0 | 0 (0%) | 0 (0%) | 2 | – / M8 | 0 / 0 |
-| louis_blanc | Louis Blanc | accès et liaisons seulement | 3 | 0/2/1/0/0 | 1 (33%) | 9 (21%) | 1 | – / M7, M7bis | 0 / 1 |
+| louis_blanc | Louis Blanc | accès et liaisons seulement | 3 | 0/2/1/0/0 | 1 (33%) | 9 (22%) | 1 | – / M7, M7bis | 0 / 1 |
 | maisons_alfort_les_juilliottes | Maisons-Alfort — Les Juilliottes | accès et liaisons seulement | 3 | 0/3/0/0/0 | 0 (0%) | 0 (0%) | 2 | – / M8 | 0 / 0 |
 | pont_de_levallois_becon | Pont de Levallois - Bécon | accès et liaisons seulement | 3 | 0/3/0/0/0 | 0 (0%) | 0 (0%) | 2 | – / M3 | 0 / 0 |
 | porte_d_ivry | Porte d'Ivry | accès et liaisons seulement | 3 | 0/3/0/0/0 | 0 (0%) | 0 (0%) | 1 | – / M7 | 0 / 0 |
@@ -565,37 +561,43 @@ Une ligne par pôle (une station, ou quelques stations en correspondance regroup
 | riquet | Riquet | accès et liaisons seulement | 3 | 0/2/1/0/0 | 0 (0%) | 0 (0%) | 1 | – / M7 | 0 / 0 |
 | saint_maur_champigny | Saint-Maur – Champigny | accès et liaisons seulement | 3 | 0/3/0/0/0 | 0 (0%) | 0 (0%) | 2 | – / aucune (surface) | 0 / 0 |
 | simplon | Simplon | accès et liaisons seulement | 3 | 0/1/2/0/0 | 0 (0%) | 0 (0%) | 1 | – / M4 | 0 / 0 |
-| pont_cardinet | Pont Cardinet | fragments | 48 | 3/29/7/11/2 | 4 (8%) | 38 (6%) | 2 | – / M14 | 0 / 0 |
+| champs_elysees_clemenceau | Champs-Élysées - Clemenceau | reconstitué d'après des textes, positions supposées | 2 | 2/8/3/3/0 | 14 (88%) | 167 (82%) | 2 | M1, M13 / M1, M13 | 5 / 3 |
+| place_d_italie | Place d'Italie | reconstitué d'après des textes, positions supposées | 2 | 2/5/4/1/0 | 10 (83%) | 83 (84%) | 3 | – / M5, M6, M7 | 3 / 4 |
+| miromesnil | Miromesnil | reconstitué d'après des textes, positions supposées | 1 | 5/11/4/3/0 | 22 (96%) | 218 (100%) | 1 | M13, M9 / M13, M9 | 9 / 1 |
+| pont_cardinet | Pont Cardinet | fragments | 48 | 3/29/7/11/2 | 3 (6%) | 27 (4%) | 2 | – / M14 | 0 / 0 |
 | gambetta | Gambetta | fragments | 21 | 0/16/5/1/0 | 5 (23%) | 184 (44%) | 6 | – / M3, M3bis | 1 / 0 |
-| mairie_de_saint_ouen | Mairie de Saint-Ouen | fragments | 18 | 0/13/9/2/0 | 5 (21%) | 149 (54%) | 6 | M13, M14 / M13, M14 | 3 / 1 |
-| billancourt | Billancourt | fragments | 17 | 0/11/6/0/0 | 5 (29%) | 44 (16%) | 2 | – / M9 | 0 / 0 |
+| mairie_de_saint_ouen | Mairie de Saint-Ouen | fragments | 18 | 0/13/9/2/0 | 6 (25%) | 155 (56%) | 6 | M13, M14 / M13, M14 | 3 / 1 |
+| billancourt | Billancourt | fragments | 17 | 0/11/6/0/0 | 4 (24%) | 34 (13%) | 2 | – / M9 | 0 / 0 |
 | carrefour_pleyel | Carrefour Pleyel | fragments | 16 | 1/9/5/1/0 | 0 (0%) | 0 (0%) | 4 | – / M13 | 0 / 0 |
-| mairie_de_montrouge | Mairie de Montrouge | fragments | 16 | 0/10/6/0/0 | 2 (12%) | 25 (16%) | 6 | – / M4 | 0 / 0 |
+| mairie_de_montrouge | Mairie de Montrouge | fragments | 16 | 0/10/6/0/0 | 0 (0%) | 0 (0%) | 6 | – / M4 | 0 / 0 |
+| bastille | Bastille | fragments | 15 | 1/11/9/1/0 | 7 (32%) | 461 (50%) | 5 | – / M5, M8 | 3 / 0 |
+| jules_joffrin | Jules Joffrin | fragments | 14 | 0/10/5/1/0 | 8 (50%) | 102 (50%) | 1 | M12 / M12 | 0 / 0 |
 | maison_blanche | Maison Blanche | fragments | 14 | 0/9/7/0/0 | 2 (12%) | 129 (35%) | 3 | – / M14, M7 | 1 / 0 |
 | palais_royal_musee_du_louvre | Palais Royal - Musée du Louvre | fragments | 13 | 0/9/5/1/0 | 2 (13%) | 62 (19%) | 4 | – / M1, M7 | 1 / 0 |
+| duroc | Duroc | fragments | 12 | 2/0/9/1/0 | 6 (50%) | 63 (57%) | 1 | M10, M13 / M10, M13 | 0 / 0 |
 | richelieu_drouot | Richelieu - Drouot | fragments | 12 | 0/13/1/0/0 | 2 (14%) | 51 (22%) | 5 | – / M8, M9 | 1 / 0 |
 | poissonniere | Poissonnière | fragments | 11 | 0/7/3/1/0 | 0 (0%) | 0 (0%) | 1 | – / M7 | 0 / 0 |
 | saint_mande | Saint-Mandé | fragments | 11 | 0/4/6/1/0 | 4 (36%) | 38 (25%) | 3 | – / M1 | 0 / 0 |
 | hotel_de_ville | Hôtel de Ville | fragments | 10 | 0/8/1/1/0 | 0 (0%) | 0 (0%) | 4 | – / M1, M11 | 0 / 1 |
 | porte_de_bagnolet | Porte de Bagnolet | fragments | 10 | 0/10/0/0/0 | 0 (0%) | 0 (0%) | 2 | – / M3 | 0 / 0 |
 | pont_neuf | Pont Neuf | fragments | 9 | 0/4/5/0/0 | 3 (33%) | 25 (38%) | 1 | – / M7 | 0 / 0 |
+| stalingrad | Stalingrad | fragments | 9 | 1/7/6/2/0 | 8 (50%) | 475 (78%) | 4 | – / M5, M7 | 3 / 0 |
 | gallieni | Gallieni | fragments | 8 | 0/8/0/0/0 | 0 (0%) | 0 (0%) | 1 | – / M3 | 0 / 0 |
-| marcadet_poissonniers | Marcadet - Poissonniers | fragments | 8 | 0/5/4/0/0 | 3 (33%) | 87 (51%) | 3 | – / M12, M4 | 1 / 0 |
-| place_de_clichy | Place de Clichy | fragments | 8 | 0/5/4/1/0 | 3 (30%) | 104 (61%) | 4 | – / M13, M2 | 1 / 0 |
+| marcadet_poissonniers | Marcadet - Poissonniers | fragments | 8 | 0/5/5/0/0 | 4 (40%) | 90 (52%) | 3 | – / M12, M4 | 1 / 0 |
 | concorde | Concorde | fragments | 7 | 0/3/4/0/0 | 0 (0%) | 0 (0%) | 2 | – / M1, M12, M8 | 0 / 3 |
-| madeleine | Madeleine | fragments | 7 | 0/9/4/0/0 | 7 (54%) | 288 (60%) | 3 | – / M12, M14, M8 | 3 / 8 |
+| madeleine | Madeleine | fragments | 7 | 2/18/7/2/0 | 23 (79%) | 492 (72%) | 2 | M12, M14, M8 / M12, M14, M8 | 9 / 2 |
 | pont_de_neuilly | Pont de Neuilly | fragments | 7 | 0/3/2/2/0 | 0 (0%) | 0 (0%) | 4 | – / M1 | 0 / 0 |
 | assemblee_nationale | Assemblée Nationale | fragments | 6 | 0/6/0/0/0 | 0 (0%) | 0 (0%) | 2 | – / M12 | 0 / 0 |
 | chaussee_d_antin_la_fayette | Chaussée d'Antin - La Fayette | fragments | 6 | 0/6/0/0/0 | 0 (0%) | 0 (0%) | 1 | – / M7, M9 | 0 / 1 |
-| commerce | Commerce | fragments | 6 | 3/0/2/1/0 | 3 (50%) | 36 (100%) | 2 | – / M8 | 0 / 1 |
-| franklin_d_roosevelt | Franklin D. Roosevelt | fragments | 6 | 0/7/1/0/0 | 2 (25%) | 193 (66%) | 4 | – / M1, M9 | 1 / 0 |
+| commerce | Commerce | fragments | 6 | 3/0/2/1/0 | 3 (50%) | 38 (100%) | 2 | – / M8 | 0 / 1 |
+| franklin_d_roosevelt | Franklin D. Roosevelt | fragments | 6 | 0/7/1/0/0 | 2 (25%) | 195 (66%) | 4 | – / M1, M9 | 1 / 0 |
 | pont_de_sevres | Pont de Sèvres | fragments | 6 | 0/3/3/0/0 | 0 (0%) | 0 (0%) | 1 | – / M9 | 0 / 0 |
 | trocadero | Trocadéro | fragments | 6 | 0/6/2/0/0 | 3 (38%) | 117 (24%) | 2 | – / M6, M9 | 1 / 0 |
-| denfert_rochereau | Denfert-Rochereau | fragments | 5 | 0/6/1/0/0 | 2 (29%) | 80 (18%) | 3 | – / M4, M6, RER B | 1 / 2 |
-| pasteur | Pasteur | fragments | 5 | 4/2/3/0/0 | 4 (44%) | 50 (85%) | 2 | – / M12, M6 | 2 / 3 |
-| strasbourg_saint_denis | Strasbourg - Saint-Denis | fragments | 5 | 0/7/1/0/0 | 3 (38%) | 34 (11%) | 2 | – / M4, M8, M9 | 2 / 0 |
-| vaugirard | Vaugirard | fragments | 5 | 1/0/3/1/0 | 1 (20%) | 9 (26%) | 2 | – / M12 | 0 / 1 |
-| barbes_rochechouart | Barbès - Rochechouart | fragments | 4 | 0/3/3/0/0 | 2 (33%) | 77 (63%) | 2 | – / M4 | 1 / 0 |
+| denfert_rochereau | Denfert-Rochereau | fragments | 5 | 0/6/1/0/1 | 3 (38%) | 86 (19%) | 3 | – / M4, M6, RER B | 1 / 2 |
+| pasteur | Pasteur | fragments | 5 | 4/2/2/0/0 | 3 (38%) | 39 (82%) | 2 | – / M12, M6 | 2 / 2 |
+| strasbourg_saint_denis | Strasbourg - Saint-Denis | fragments | 5 | 0/7/1/0/0 | 3 (38%) | 54 (16%) | 2 | – / M4, M8, M9 | 2 / 0 |
+| vaugirard | Vaugirard | fragments | 5 | 1/0/3/1/0 | 2 (40%) | 19 (52%) | 2 | – / M12 | 0 / 1 |
+| barbes_rochechouart | Barbès - Rochechouart | fragments | 4 | 0/3/3/0/0 | 2 (33%) | 77 (65%) | 2 | – / M4 | 1 / 0 |
 | boulogne_pont_de_saint_cloud | Boulogne - Pont de Saint-Cloud | fragments | 4 | 0/4/0/0/0 | 0 (0%) | 0 (0%) | 2 | – / M10 | 0 / 0 |
 | etienne_marcel | Étienne Marcel | fragments | 4 | 1/0/3/0/0 | 2 (50%) | 14 (67%) | 1 | M4 / M4 | 0 / 0 |
 | felix_faure | Félix Faure | fragments | 4 | 0/4/0/0/0 | 0 (0%) | 0 (0%) | 1 | – / M8 | 0 / 0 |
@@ -606,31 +608,35 @@ Une ligne par pôle (une station, ou quelques stations en correspondance regroup
 | chateau_de_vincennes | Château de Vincennes | fragments | 3 | 0/3/0/0/0 | 0 (0%) | 0 (0%) | 3 | – / M1 | 0 / 0 |
 | convention | Convention | fragments | 3 | 3/0/0/0/0 | 0 (0%) | 0 (0%) | 2 | – / M12 | 0 / 1 |
 | kleber | Kléber | fragments | 3 | 1/0/2/0/0 | 0 (0%) | 0 (0%) | 1 | – / M6 | 0 / 1 |
-| porte_d_auteuil | Porte d'Auteuil | fragments | 3 | 0/1/2/0/0 | 2 (67%) | 23 (14%) | 1 | – / M10 | 0 / 0 |
+| porte_d_auteuil | Porte d'Auteuil | fragments | 3 | 0/1/2/0/0 | 2 (67%) | 22 (14%) | 1 | – / M10 | 0 / 0 |
 | porte_de_champerret | Porte de Champerret | fragments | 3 | 0/3/0/0/0 | 0 (0%) | 0 (0%) | 1 | – / M3 | 0 / 0 |
 
-Liaisons supposées tracées hors grands pôles : 56, 2676 m en plan ; preuves : regle:correspondance_supposee 50, apur_station_transport 6 ; les plus longues : franklin_d_roosevelt M1 - M9 193 m; gare_d_austerlitz M10/M5 - RER C 170 m; gambetta M3bis - M3 129 m; bastille M1 - M5/M8 126 m; maison_blanche M7 - M14 126 m; trocadero M6 - M9 103 m.
+Liaisons supposées tracées hors grands pôles : 82, 4004 m en plan ; preuves : regle:correspondance_supposee 44, histolab_ratp_per001_197305 7, apur_station_transport 5, histolab_ratp_per001_197501 3, histolab_ratp_per001_197104 3, histolab_ratp_per001_197701 2, histolab_ratp_per001_197111 2, histolab_ratp_per001_196309 2, tekla_bim_awards_place_d_italie;paris_pit_mecanisation_comite_2023 2, wikipedia_fr:Stalingrad (métro de Paris) 2, wikipedia_de_bastille_metro;histolab_ratp_per001_197606;wikipedia_fr:Bastille (métro de Paris) 1, wikipedia_de_bastille_metro;archiveorg_geniecivil4819unse;wikipedia_fr:Bastille (métro de Paris) 1, wikipedia_de_bastille_metro 1, histolab_ratp_per001_197501;histolab_ratp_per001_197409 1, histolab_ratp_per001_197104;histolab_ratp_per001_196903 1, wikipedia_fr;wikipedia_fr:Madeleine (métro de Paris);web_pop_merimee_acr0000727 1, wikipedia_fr 1, tekla_bim_awards_place_d_italie;paris_pit_mecanisation_comite_2023;wikipedia_fr:Place d'Italie (métro de Paris) 1, icop_travaux_2015_pcy;web_chroniques_azc_l14 1, histolab_ratp_per001_197201;wikipedia_fr:Stalingrad (métro de Paris) 1 ; les plus longues : stalingrad salle de distribution souterraine (1942) - M7 234 m; franklin_d_roosevelt M1 - M9 193 m; bastille M1 - M8 176 m; gare_d_austerlitz RER C - M10/M5 157 m; stalingrad salle de distribution souterraine (1942) - M5 135 m; gambetta M3 - M3bis 129 m.
 
-Liaisons attestées refusées hors grands pôles : 29 (27 couperaient une voie à niveau, 2 trop longues) : bercy M6 - M14; chaussee_d_antin_la_fayette M7 - M9; commerce M8 - M8; concorde M12 - M8; concorde M1 - M12; concorde M1 - M8; convention M12 - M12; denfert_rochereau M4 - M6; denfert_rochereau M4 - M6/RER B; hotel_de_ville M1 - M11; kleber M6 - M6; louis_blanc M7 - M7bis; madeleine M12 - M12; madeleine M8 - M8; madeleine M14 - M14; madeleine M14/M8 - M8; madeleine M14/M8 - M14; madeleine M12/M14/M8 - M12; madeleine M12/M14/M8 - M8; madeleine M12 - M8; mairie_de_saint_ouen M14 - M14; pasteur M12 - M12; pasteur M6 - M6; pasteur M12/M6 - M12; stalingrad M2 - M5; stalingrad M2 - M7; stalingrad M7 - M5; vaugirard M12 - M12; villiers M2 - M3.
+Liaisons attestées refusées hors grands pôles : 30 (23 couperaient une voie à niveau, 0 trop longues) : bercy M6 - M14; bonne_nouvelle M8 - M9; champs_elysees_clemenceau salle intermédiaire d'échanges (lignes 1 et 13) - M1; champs_elysees_clemenceau salle intermédiaire d'échanges (lignes 1 et 13) - M13; champs_elysees_clemenceau M1/M13 - M1; chaussee_d_antin_la_fayette M7 - M9; commerce M8 - M8; concorde M8 - M12; concorde M1 - M12; concorde M1 - M8; convention M12 - M12; denfert_rochereau M4 - M6; denfert_rochereau M4 - M6/RER B; hotel_de_ville M1 - M11; kleber M6 - M6; louis_blanc M7 - M7bis; madeleine M8 - sortie 1 Place de la Madeleine; madeleine M12/M14/M8 - M8; mairie_de_saint_ouen M14 - M14; miromesnil salle des billets de 1973 (au-dessus du prolongement de la station de la ligne 9) - salle d'échanges nord (au-dessus de la station de la ligne 13); pasteur M12 - M12; pasteur M12/M6 - M12; place_d_italie salle des billets SA 220 (ligne 5, accès Blanqui) - couloir de correspondance L7/L6 (CR 218), partie sous les quais de la ligne 6; place_d_italie M5 - M7; place_d_italie M6 - M5; place_d_italie M6 - M7; place_de_clichy M2 - M13; reaumur_sebastopol M3 - M4; vaugirard M12 - M12; villiers M2 - M3.
 
-Contrôles internes (règles du pilote, par station ; signalés, non bloquants) hors grands pôles : bastille : niveaux_qui_se_recouvrent 1; bir_hakeim : plafond_au_dessus_du_relief 1; bobigny_pablo_picasso : marche_hors_14_18_cm 1; charenton_ecoles : marche_hors_14_18_cm 1; saint_ouen : espace_traverse_le_plancher_du_dessus 2; stade_de_france_saint_denis : niveaux_qui_se_recouvrent 1.
+Contrôles internes (règles du pilote, par station ; signalés, non bloquants) hors grands pôles : bastille : niveaux_qui_se_recouvrent 1; bir_hakeim : plafond_au_dessus_du_relief 1; porte_maillot : espace_traverse_le_plancher_du_dessus 1; saint_ouen : espace_traverse_le_plancher_du_dessus 2.
 
 ## Pôles extraits sans intérieur exporté
 
-204 pôles : OSM n'y décrit pas au moins 3 objets voyageurs souterrains exploitables (souvent : entrées et quais seulement, gare de surface ou aérienne, ou quelques objets à level négatif sans liaison). Entre parenthèses, les objets souterrains retenus quand il y en a.
+201 pôles : OSM n'y décrit pas au moins 3 objets voyageurs souterrains exploitables (souvent : entrées et quais seulement, gare de surface ou aérienne, ou quelques objets à level négatif sans liaison). Entre parenthèses, les objets souterrains retenus quand il y en a.
 
-abbesses, alexandre_dumas, alma_marceau, anatole_france (2), anvers, arcueil_cachan, argentine (1), avenue_du_president_kennedy_maison_de_radio_france, avenue_emile_zola, avron, bagneux (1), bagneux_lucie_aubrac, balard (1), bel_air (2), blanche, boissiere (1), bolivar, botzaris (1), boucicaut, boulogne_jean_jaures, bourg_la_reine (1), breguet_sabin, bry_sur_marne, buttes_chaumont, buzenval, cadet, cambronne, campo_formio, cardinal_lemoine, censier_daubenton, champs_elysees_clemenceau (2), chardon_lagache, charles_michels, chateau_d_eau, chatillon_montrouge (1), chaville_velizy, chevaleret, chevilly_larue, colonel_fabien, corentin_cariou (1), corvisart, coteaux_beauclair, courcelles, couronnes, creteil_l_echat, creteil_pompadour, creteil_prefecture, creteil_universite (1), danube, drancy, dupleix, ecole_militaire (1), edgar_quinet, eglise_d_auteuil, europe, exelmans, falguiere (2), fontaine_michalon (1), fontenay_aux_roses, gagny, gennevilliers, gentilly, george_v, glaciere, iena (2), issy, issy_val_de_seine, jasmin, jaures, joinville_le_pont, jourdain, l_hay_les_roses, la_courneuve_aubervilliers, la_croix_de_berny, la_dhuys, la_fourche (2), la_motte_picquet_grenelle, la_plaine_stade_de_france, la_tour_maubourg, la_varenne_chennevieres (1), lamarck_caulaincourt (1), laplace, le_chenay_gagny, le_peletier, le_raincy_villemomble_montfermeil, le_vert_de_maisons, les_agnettes, les_ardoines, les_baconnet, les_boullereaux_champigny, les_courtilles, les_gobelins, les_gresillons, les_sablons, les_saules, liege, lourmel, louvre_rivoli (2), mabillon, mairie_d_issy (2), mairie_de_montreuil, maisons_alfort_alfortville (1), malakoff_plateau_de_vanves (1), malakoff_rue_etienne_dolet, malesherbes, maraichers, marcel_sembat (2), maubert_mutualite, menilmontant, michel_ange_auteuil, michel_ange_molitor, michel_bizot, mirabeau, miromesnil (1), monceau (1), montgallet (1), nanterre_prefecture, nanterre_ville (2), nationale, neuilly_plaisance, nogent_le_perreux, noisy_le_grand_mont_dest, notre_dame_de_lorette, notre_dame_des_champs, oberkampf, olympiades, parc_de_sceaux, passy, pelleport, pere_lachaise (2), pernety (1), philippe_auguste, picpus, pierrefitte_stains, place_d_italie (2), place_des_fetes, place_monge, pointe_du_lac, pont_du_garigliano, pont_marie (2), port_royal, porte_d_italie, porte_de_charenton, porte_de_saint_cloud, porte_de_versailles, porte_de_vincennes, porte_des_lilas, porte_doree, pre_saint_gervais, pyramides, pyrenees, quai_de_la_gare, quai_de_la_rapee, quatre_septembre, ranelagh, raspail, rennes, reuilly_diderot, richard_lenoir, robespierre, robinson, rome, rosa_parks (1), rosny_bois_perrier, rosny_sous_bois, rue_de_la_pompe, rue_des_boulets, rue_du_bac, rueil_malmaison, rungis_la_fraternelle, saint_denis_l_ile_saint_denis, saint_denis_pleyel (1), saint_denis_universite, saint_fargeau, saint_francois_xavier, saint_germain_des_pres, saint_jacques, saint_maur_creteil, saint_paul (2), saint_philippe_du_roule, saint_placide, saint_sulpice, sceaux, segur, sevres_babylone, sevres_lecourbe, solferino, sucy_bonneuil, sully_morland, telegraphe, temple, ternes, trinite_d_estienne_d_orves, tuileries, vaneau, varenne, vert_galant, victor_hugo, villejuif_gustave_roussy, villeneuve_triage, villiers_sur_marne_le_plessis_trevise, vincennes (1), vitry_sur_seine, wagram.
+abbesses, alexandre_dumas, alma_marceau, anatole_france (2), anvers, arcueil_cachan, argentine (1), avenue_du_president_kennedy_maison_de_radio_france, avenue_emile_zola, avron, bagneux (1), bagneux_lucie_aubrac, balard (1), bel_air (2), blanche, boissiere (1), bolivar, botzaris (1), boucicaut, boulogne_jean_jaures, bourg_la_reine (1), breguet_sabin, bry_sur_marne, buttes_chaumont, buzenval, cadet, cambronne, campo_formio, cardinal_lemoine, censier_daubenton, chardon_lagache, charles_michels, chateau_d_eau, chatillon_montrouge (1), chaville_velizy, chevaleret, chevilly_larue, colonel_fabien, corentin_cariou (1), corvisart, coteaux_beauclair, courcelles, couronnes, creteil_l_echat, creteil_pompadour, creteil_prefecture, creteil_universite (1), danube, drancy, dupleix, ecole_militaire (1), edgar_quinet, eglise_d_auteuil, europe, exelmans, falguiere (2), fontaine_michalon (1), fontenay_aux_roses, gagny, gennevilliers, gentilly, george_v, glaciere, iena (2), issy, issy_val_de_seine, jasmin, jaures, joinville_le_pont, jourdain, l_hay_les_roses, la_courneuve_aubervilliers, la_croix_de_berny, la_dhuys, la_fourche (2), la_motte_picquet_grenelle, la_plaine_stade_de_france, la_tour_maubourg, la_varenne_chennevieres (1), lamarck_caulaincourt (1), laplace, le_chenay_gagny, le_peletier, le_raincy_villemomble_montfermeil, le_vert_de_maisons, les_agnettes, les_ardoines, les_baconnet, les_boullereaux_champigny, les_courtilles, les_gobelins, les_gresillons, les_sablons, les_saules, liege, lourmel, louvre_rivoli (2), mabillon, mairie_d_issy (2), mairie_de_montreuil, maisons_alfort_alfortville (1), malakoff_plateau_de_vanves (1), malakoff_rue_etienne_dolet, malesherbes, maraichers, marcel_sembat (2), maubert_mutualite, menilmontant, michel_ange_auteuil, michel_ange_molitor, michel_bizot, mirabeau, monceau (1), montgallet (1), nanterre_prefecture, nanterre_ville (2), nationale, neuilly_plaisance, nogent_le_perreux, noisy_le_grand_mont_dest, notre_dame_de_lorette, notre_dame_des_champs, oberkampf, olympiades, parc_de_sceaux, passy, pelleport, pere_lachaise (2), pernety (1), philippe_auguste, picpus, pierrefitte_stains, place_des_fetes, place_monge, pointe_du_lac, pont_du_garigliano, pont_marie (2), port_royal, porte_d_italie, porte_de_charenton, porte_de_saint_cloud, porte_de_versailles, porte_de_vincennes, porte_des_lilas, porte_doree, pre_saint_gervais, pyramides, pyrenees, quai_de_la_gare, quai_de_la_rapee, quatre_septembre, ranelagh, raspail, rennes, reuilly_diderot, richard_lenoir, robespierre, robinson, rome, rosa_parks (1), rosny_bois_perrier, rosny_sous_bois, rue_de_la_pompe, rue_des_boulets, rue_du_bac, rueil_malmaison, rungis_la_fraternelle, saint_denis_l_ile_saint_denis, saint_denis_pleyel (1), saint_denis_universite, saint_fargeau, saint_francois_xavier, saint_germain_des_pres, saint_jacques, saint_maur_creteil, saint_paul (2), saint_philippe_du_roule, saint_placide, saint_sulpice, sceaux, segur, sevres_babylone, sevres_lecourbe, solferino, sucy_bonneuil, sully_morland, telegraphe, temple, ternes, trinite_d_estienne_d_orves, tuileries, vaneau, varenne, vert_galant, victor_hugo, villejuif_gustave_roussy, villeneuve_triage, villiers_sur_marne_le_plessis_trevise, vincennes (1), vitry_sur_seine, wagram.
 
 ## Étages dédoublés (sous-niveaux)
 
 Dans une station, les quais d'un même `level` sont regroupés par ligne (ligne effective pour un quai partagé : celle dont les quais à ligne unique de la station ont l'altitude de modèle la plus proche). Des groupes distants de plus de 4 m dédoublent le level : le groupe haut garde le level, chaque groupe plus bas devient le sous-niveau L - 0,25 k, avec ses quais pour point fixe ; le level OSM d'origine reste dans la colonne `level_osm`. Les planchers se rattachent au sous-niveau du quai relié à plat, sinon au quai le plus proche en plan ; à égale distance, sous-niveau haut, `heuristic`, sigma élargi de la demi-différence. Un groupe dont la ligne est placée par OSM à un autre level (quai ou voie) n'est pas dédoublé : le quai est écarté des points fixes de ce level (ligne mal attribuée par le modèle). Une ligne sans quai à level négatif s'appuie sur les voies du modèle de même level (rail + 1,0 m).
 
-Ordres connus (garde-fou, jamais une cote) : gare_de_lyon : RER A sous RER D (constat de l'utilisateur, 2026-12-12 : la A est un étage au-dessous, environ 10 m).
+Ordres connus (garde-fou, jamais une cote) : gare_de_lyon : RER A sous RER D (constat de l'utilisateur, 2026-12-12 : la A est un étage au-dessous, environ 10 m); madeleine : M12 sous M8 (la ligne 12 passe sous la ligne 8 : bulletins RATP 1971 et 1969, projet de 1905, Wikipédia (cma_eq_011, cma_eq_018, cma_eq_038, v4_f020)); denfert_rochereau : M6 sous M4 (la ligne 4 passe au-dessus de la ligne 2 Sud (M6), station M6 plus profonde : Génie civil 1906, Wikipédia (fr, de, en) (gc06_m4_074, den_eq_030, campagne_m4_077, den_eq_036, den_eq_038)); denfert_rochereau : M4 sous RER B (gare de Sceaux en tranchée couverte presque au niveau du sol, la ligne 6 passe sous la ligne 4 puis sous la gare ; ordre rue, mezzanine, quais M4, quais M6 (den_eq_027, den_eq_025, den_eq_038)); invalides : M8 sous M13 (station de la ligne 8 à un niveau inférieur à celle de la ligne 14 (auj. 13), « légèrement plus bas » : bulletin RATP 1975, Wikipédia (hl_089, ist_eq_037)); champs_elysees_clemenceau : M13 sous M1 (« la ligne n° 13 passant sous la ligne n° 1 » : bulletin RATP 1975-01 ; « la station de la ligne 13, plus profonde » : Wikipédia (hl_086, campagne_m1_063)); miromesnil : M13 sous M9 (station de la ligne 13 « perpendiculairement à la station de la ligne n° 9 et au-dessous d'elle » : bulletin RATP 1973, Wikipédia (hl_072, m9_031, v4_m13_f019)); reaumur_sebastopol : M3 sous M4 (rails de la ligne 4 au-dessus de ceux de la ligne 3, écart de 4,50 m au croisement : Hervieu 1908, Génie civil 1903 ; « station de la ligne 4, plus haute » : Wikipédia (bvd_eq_030, gc03_m3m6_026, gc03_m3m6_027, bvd_eq_031)); strasbourg_saint_denis : M9 sous M8 (« Line 8 is on the higher level and Line 9 in the lower level », stations superposées à l'aplomb : Wikipédia (en, de, fr) (bvd_eq_009, bvd_eq_012, bvd_eq_014)); strasbourg_saint_denis : M8 sous M4 (ligne 4 presque à fleur de sol, « passant au-dessus des lignes 8, 9 puis 3 » : Wikipédia (campagne_m4_074, v4_f015)); arts_et_metiers : M11 sous M3 (niveaux B2 quais L3, B3 quais L11 (Wikipédia en, tableau sans référence, bvd_eq_036) ; raccordement sous la ligne 3 et au-dessus de la ligne 11 (bvd_eq_033 à bvd_eq_035, m3_107) : composition de deux relations écrites); pigalle : M12 sous M2 (station de la ligne 12 « en courbe sous la ligne 2 », croisée presque à angle droit : Wikipédia (fr, réf. Tricoire 1999 ; de) ; le Nord-Sud s'enfonce place Pigalle pour passer sous la ligne 2 : projets de 1905-1906 (dla_eq_005, dla_eq_006, m2_057, dla_eq_002, dla_eq_004)); sevres_babylone : M10 sous M12 (la ligne 12 « au-dessus de la ligne 10 », la ligne 10 passe dessous presque à angle droit : Wikipédia fr et de, sans référence (v4_f_034, dla_eq_019)); la_defense : RER E sous RER A (gare RER E « beneath the A14 motorway, the metro and RER A » : architizer, lu par Antigravity, vérifié (agy_ap_0013)); la_defense : RER E sous M1 (gare RER E « beneath the A14 motorway, the metro and RER A » : architizer, lu par Antigravity, vérifié (agy_ap_0013)); saint_lazare_auber_opera : RER A sous M3 (ascenseur pour « descendre au RER A depuis le quai M3 direction Levallois » : fiche d'ascenseurs RATP d'Auber, lu par Antigravity, vérifié (agy_ap_0211, agy_ap_0212)); saint_lazare_auber_opera : M14 sous M13 (« ligne 13, ce dernier passant au-dessus de celui de la ligne 14 » : Wikipédia, ligne 3 du métro (m3_112)).
 
-- gare_de_lyon : level -3 (gare_de_lyon) : RER D (26.5 m, sigma 2.9) et RER A (15.9 m, sigma 9.1) ; les quais osm:way:406470899 sont calés par le modèle sur la RER A, qu'OSM place à un autre level (voies ou quais) : écartés des points fixes de ce level (attribution de ligne du modèle douteuse)
-- gare_de_lyon : ordre connu RER A sous RER D (constat de l'utilisateur, 2026-12-12 : la A est un étage au-dessous, environ 10 m) : respecté par les points fixes (RER A 15.8-15.8 m, RER D 26.5-26.5 m)
-- saint_lazare_auber_opera : level -4 (saint_lazare) : M13 (22.7 m, sigma 4.8) et M14 (6.8 m, sigma 7.2) ; les quais osm:way:680572853, osm:way:680572855 sont calés par le modèle sur la M14, qu'OSM place à un autre level (voies ou quais) : écartés des points fixes de ce level (attribution de ligne du modèle douteuse)
-- invalides : level -2 (invalides) : M13 (21.8 m, sigma 4.2) et M8 (12.3 m, sigma 6.0) ; écart 9.6 m inférieur à la somme des sigmas (10.3 m) : groupes non séparés, un seul niveau à la médiane
+- gare_de_lyon : ordre connu RER A sous RER D (constat de l'utilisateur, 2026-12-12 : la A est un étage au-dessous, environ 10 m) : respecté par les points fixes (RER A 15.3-15.3 m, RER D 22.3-22.3 m)
+- saint_lazare_auber_opera : level -4 (saint_lazare) : M13 (21.3 m, sigma 1.2) et M14 (12.8 m, sigma 1.9) ; dédoublé d'après les altitudes du modèle, ordre confirmé par KNOWN_ORDERS (« ligne 13, ce dernier passant au-dessus de celui de la ligne 14 » : Wikipédia, ligne 3 du métro (m3_112)) : aucune altitude n'en est tirée
+- saint_lazare_auber_opera : ordre connu M14 sous M13 (« ligne 13, ce dernier passant au-dessus de celui de la ligne 14 » : Wikipédia, ligne 3 du métro (m3_112)) : respecté par les points fixes (M14 12.8-12.9 m, M13 21.3-21.3 m)
+- la_defense : level -1 (la_defense_grande_arche) : RER A (37.9 m, sigma 0.5) et M1 (28.6 m, sigma 0.9) ; les quais osm:relation:13729139 sont calés par le modèle sur la M1, qu'OSM place à un autre level (voies ou quais) : écartés des points fixes de ce level (attribution de ligne du modèle douteuse)
+- la_defense : ordre connu RER E sous RER A (gare RER E « beneath the A14 motorway, the metro and RER A » : architizer, lu par Antigravity, vérifié (agy_ap_0013)) : respecté par les points fixes (RER E 28.5-28.5 m, RER A 37.9-37.9 m)
+- la_defense : ordre connu RER E sous M1 (gare RER E « beneath the A14 motorway, the metro and RER A » : architizer, lu par Antigravity, vérifié (agy_ap_0013)) : respecté par les points fixes (RER E 28.5-28.5 m, M1 48.6-48.6 m)
+- invalides : level -2 (invalides) : M13 (22.4 m, sigma 0.9) et M8 (13.5 m, sigma 4.4) ; dédoublé d'après les altitudes du modèle, ordre confirmé par KNOWN_ORDERS (station de la ligne 8 à un niveau inférieur à celle de la ligne 14 (auj. 13), « légèrement plus bas » : bulletin RATP 1975, Wikipédia (hl_089, ist_eq_037)) : aucune altitude n'en est tirée
+- invalides : ordre connu M8 sous M13 (station de la ligne 8 à un niveau inférieur à celle de la ligne 14 (auj. 13), « légèrement plus bas » : bulletin RATP 1975, Wikipédia (hl_089, ist_eq_037)) : respecté par les points fixes (M8 13.5-13.5 m, M13 22.4-22.4 m)
 
 ## Plafonnement au sol, sigmas des planchers, composantes isolées
 
@@ -638,26 +644,24 @@ Aucun sommet d'objet n'est au-dessus du sol IGN à son aplomb (relief interpolé
 
 | pôle | sommets plafonnés (objets) | dépassement max avant (m) | sigma max des planchers (m) | limite = (sol - quai le plus bas) / 2 (m) | planchers au-delà |
 |---|---|---|---|---|---|
-| gare_de_lyon | 12 | 0.70 | 11.7 | 9.5 | 2 |
-| gare_du_nord | 29 | 3.75 | 10.3 | 12.6 | 0 |
-| saint_lazare_auber_opera | 8 | 0.01 | 11.1 | 16.5 | 0 |
-| montparnasse_bienvenue | 11 | 0.43 | 8.7 | 3.8 | 88 |
-| gare_de_l_est | 6 | 0.01 | 10.5 | 5.4 | 101 |
-| la_defense | 18 | 0.95 | 10.7 | 14.2 | 0 |
-| nation | 1 | 0.00 | 7.3 | 12.2 | 0 |
-| republique | 1 | 0.00 | 10.1 | 7.6 | 46 |
-| charles_de_gaulle_etoile | 0 | 0.00 | 10.2 | 12.4 | 0 |
-| saint_michel_notre_dame | 6 | 0.03 | 13.7 | 11.4 | 43 |
-| bibliotheque_francois_mitterrand | 8 | 0.03 | 11.5 | 9.7 | 1 |
-| invalides | 1 | 0.02 | 13.3 | 7.1 | 34 |
+| gare_de_lyon | 17 | 0.87 | 10.0 | 9.8 | 1 |
+| gare_du_nord | 29 | 3.74 | 8.5 | 12.9 | 0 |
+| saint_lazare_auber_opera | 9 | 0.01 | 9.0 | 14.8 | 0 |
+| montparnasse_bienvenue | 11 | 0.47 | 11.5 | 6.3 | 16 |
+| gare_de_l_est | 5 | 0.01 | 6.0 | 5.4 | 5 |
+| la_defense | 18 | 0.62 | 7.2 | 12.0 | 0 |
+| nation | 1 | 0.00 | 13.9 | 12.1 | 2 |
+| republique | 1 | 0.00 | 8.4 | 7.3 | 28 |
+| charles_de_gaulle_etoile | 3 | 0.14 | 8.6 | 11.4 | 0 |
+| saint_michel_notre_dame | 5 | 0.02 | 12.4 | 12.6 | 0 |
+| bibliotheque_francois_mitterrand | 8 | 0.03 | 9.3 | 9.9 | 0 |
+| invalides | 1 | 0.02 | 6.9 | 8.9 | 0 |
 
-- gare_de_lyon : 2 planchers au-delà de la limite, niveaux -4 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
-- montparnasse_bienvenue : 88 planchers au-delà de la limite, niveaux -4, -3, -2, -1.5, -1 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
-- gare_de_l_est : 101 planchers au-delà de la limite, niveaux -4, -3, -2.5, -2, -1.5, -1 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
-- republique : 46 planchers au-delà de la limite, niveaux -2, -1.5, -1 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
-- saint_michel_notre_dame : 43 planchers au-delà de la limite, niveaux -6, -4, -3, -1 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
-- bibliotheque_francois_mitterrand : 1 planchers au-delà de la limite, niveaux -3 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
-- invalides : 34 planchers au-delà de la limite, niveaux -2 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
+- gare_de_lyon : 1 planchers au-delà de la limite, niveaux -2 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
+- montparnasse_bienvenue : 16 planchers au-delà de la limite, niveaux -4, -3, -2 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
+- gare_de_l_est : 5 planchers au-delà de la limite, niveaux -4, -2 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
+- nation : 2 planchers au-delà de la limite, niveaux -4 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
+- republique : 28 planchers au-delà de la limite, niveaux -2, -1 ; sigma d'un plancher = demi-hauteur d'étage (2,5 m, place du plancher par rapport au quai) + sigma du quai point fixe + demi-écart des quais du level (+ élargissements de plain-pied, d'interpolation ou d'heuristique sous le dernier point fixe). Aucun mélange de lignes à l'origine ; à un pôle peu profond, cette somme dépasse la demi-profondeur : la limite n'est pas tenable sans cote mesurée des quais.
 
 Composantes sans quai : écartées si aucun de leurs objets ne porte de tag de transport public (`railway`, `public_transport`, `station`, `subway`, `train`, `network`…), gardées sinon. Règle générale, aucun identifiant.
 
@@ -665,11 +669,8 @@ Composantes sans quai : écartées si aucun de leurs objets ne porte de tag de t
 - gare_de_lyon : écartée (sans quai, aucun tag de transport) ; 8 nœuds, 9 objets OSM, centre (654233, 6860699) (L93) ; noms : Parking dépose-minute ; levels -1, -1;0 ; tags de transport : aucun ; autres : amenity=parking, highway=elevator, highway=footway, highway=steps, indoor=area, indoor=room, indoor=yes
 - gare_de_lyon : écartée (sans quai, aucun tag de transport) ; 2 nœuds, 3 objets OSM, centre (654021, 6860579) (L93) ; noms : aucun ; levels aucun ; tags de transport : aucun ; autres : highway=footway, layer=-1, tunnel=yes
 - gare_du_nord : écartée (sans quai, aucun tag de transport) ; 43 nœuds, 55 objets OSM, centre (652629, 6864711) (L93) ; noms : aucun ; levels -1, -1;-2, -1;0, -2, -2;-1, 0, 0;-1;-2 ; tags de transport : aucun ; autres : highway=elevator, highway=footway, highway=steps, indoor=corridor, indoor=door, indoor=room, indoor=yes, layer=-1
-- gare_du_nord : écartée (sans quai, aucun tag de transport) ; 13 nœuds, 23 objets OSM, centre (653088, 6864587) (L93) ; noms : aucun ; levels -1, 0, 0;-1 ; tags de transport : aucun ; autres : highway=footway, highway=steps, indoor=yes, layer=-1
+- gare_du_nord : écartée (sans quai, aucun tag de transport) ; 11 nœuds, 19 objets OSM, centre (653087, 6864589) (L93) ; noms : aucun ; levels -1, 0, 0;-1 ; tags de transport : aucun ; autres : highway=footway, highway=steps, indoor=yes, layer=-1
 - gare_du_nord : écartée (sans quai, aucun tag de transport) ; 2 nœuds, 3 objets OSM, centre (652632, 6864717) (L93) ; noms : aucun ; levels -2;0 ; tags de transport : aucun ; autres : highway=steps, indoor=yes
-- gare_du_nord : écartée (sans quai, aucun tag de transport) ; 2 nœuds, 3 objets OSM, centre (652703, 6864639) (L93) ; noms : aucun ; levels -2;-1 ; tags de transport : aucun ; autres : highway=steps, indoor=yes, tunnel=yes
-- gare_du_nord : écartée (sans quai, aucun tag de transport) ; 2 nœuds, 3 objets OSM, centre (652703, 6864637) (L93) ; noms : aucun ; levels -2;-1 ; tags de transport : aucun ; autres : highway=steps, indoor=yes, tunnel=yes
-- gare_du_nord : écartée (sans quai, aucun tag de transport) ; 2 nœuds, 3 objets OSM, centre (652703, 6864635) (L93) ; noms : aucun ; levels -2;-1 ; tags de transport : aucun ; autres : highway=steps, indoor=yes, tunnel=yes
 - saint_lazare_auber_opera : gardée (sans quai mais tag de transport) ; 9 nœuds, 15 objets OSM, centre (650829, 6863835) (L93) ; noms : Rue des Mathurins ; levels -1, 0 ; tags de transport : railway=subway_entrance ; autres : highway=elevator, highway=footway, layer=-1, tunnel=building_passage, tunnel=yes
 - saint_lazare_auber_opera : écartée (sans quai, aucun tag de transport) ; 2 nœuds, 3 objets OSM, centre (650781, 6863610) (L93) ; noms : Passage Caumartin ; levels aucun ; tags de transport : aucun ; autres : highway=footway, layer=-1, tunnel=yes
 - saint_lazare_auber_opera : gardée (sans quai mais tag de transport) ; 14 nœuds, 20 objets OSM, centre (650651, 6864130) (L93) ; noms : Passage du Havre ; levels -1, -1;0, 0, 0;-1 ; tags de transport : railway=subway_entrance ; autres : highway=footway, highway=steps, indoor=corridor, indoor=yes, layer=-1, tunnel=yes
@@ -734,90 +735,532 @@ Preuve d'existence exigée avant tout tracé : (a) même station du modèle dess
 
 | pôle | lignes par composante avant | après | liaisons ajoutées | longueur en plan (m) |
 |---|---|---|---|---|
-| gare_de_lyon | RER A/RER D ; M1 ; M14 | M1/M14/RER A/RER D | 2 | 58 |
-| gare_du_nord | M4/M5/RER D/RER E ; M2 ; RER B | M2/M4/M5/RER B/RER D/RER E | 2 | 63 |
-| saint_lazare_auber_opera | M12/M13/M14/M3/RER E ; RER A ; M3/M7/M8 ; M3 ; RER A ; M9 | M12/M13/M14/M3/M7/M8/M9/RER A/RER E | 5 | 538 |
+| gare_de_lyon | RER D ; M1 ; M14 ; RER A | M1/M14/RER A/RER D | 3 | 156 |
+| gare_du_nord | M4/M5/RER B/RER D/RER E ; M2 | M2/M4/M5/RER B/RER D/RER E | 1 | 61 |
+| saint_lazare_auber_opera | M12/M13/M14/M3/RER E ; RER A ; M3/M7/M8 ; M3 ; RER A ; M9 | M12/M13/M14/M3/M7/M8/M9/RER A/RER E | 14 | 935 |
 | montparnasse_bienvenue | M12/M13/M6 ; M4 | M12/M13/M4/M6 | 1 | 24 |
 | gare_de_l_est | M4/M5/M7 ; M4 | M4/M5/M7 | 1 | 20 |
 | la_defense | M1/RER A/RER E | M1/RER A/RER E | 0 | 0 |
-| nation | RER A ; RER A ; M6 ; M1 ; M1 ; M2 ; M2 ; M9 | M9/RER A ; M6 ; M1 ; M1/M2 ; M2 | 3 | 134 |
-| republique | M11/M3/M5/M9 ; M3 ; M8 | M11/M3/M5/M8/M9 | 2 | 35 |
-| charles_de_gaulle_etoile | M2 ; M2 ; RER A ; RER A ; M1 ; M1 ; M6 ; M6 | M1/M2/M6/RER A ; M1/M6 | 6 | 277 |
+| nation | RER A ; RER A ; M6 ; M1 ; M1 ; M2 ; M2 ; M9 | M9/RER A ; M6 ; M1 ; M1/M2 ; M2 | 7 | 337 |
+| republique | M11/M3/M5/M9 ; M3 ; M8 | M11/M3/M5/M8/M9 | 4 | 100 |
+| charles_de_gaulle_etoile | M2 ; M2 ; RER A ; RER A ; M1 ; M1 ; M6 ; M6 | M1/M2/M6/RER A | 13 | 764 |
 | saint_michel_notre_dame | RER B/RER C ; M10 ; M4 | M10/M4/RER B/RER C | 2 | 87 |
-| bibliotheque_francois_mitterrand | RER C ; M14 | M14/RER C | 1 | 3 |
+| bibliotheque_francois_mitterrand | M14/RER C | M14/RER C | 0 | 0 |
 | invalides | M13/M8/RER C | M13/M8/RER C | 0 | 0 |
 
-- gare_de_lyon : RER A/RER D - M14 : 38 m en plan entre composantes, dénivelé 18.7 m ; preuve : même station gare_de_lyon desservie par RER A et M14 (modèle canonique)
-- gare_de_lyon : M14/RER A/RER D - M1 : 21 m en plan entre composantes, dénivelé 5.0 m ; preuve : même station gare_de_lyon desservie par M14 et M1 (modèle canonique)
-- gare_de_lyon : ligne M1 absente du graphe OSM, appui sur le quai du modèle osm:way:756383638 (gare_de_lyon, 29.5 m)
-- gare_de_lyon : ligne M14 absente du graphe OSM, appui sur le voie du modèle osm:way:1229873150:2 (gare_de_lyon, 18.6 m)
-- gare_du_nord : RER B - M4/M5/RER D/RER E : 2 m en plan entre composantes, dénivelé 0.2 m ; preuve : référentiel Apur : station « Gare du Nord » (gare_du_nord, M4) annoncée en correspondance avec RER B
-- gare_du_nord : M2 - M4/M5/RER B/RER D/RER E : 61 m en plan entre composantes, dénivelé 11.0 m ; preuve : Wikipédia (fr), article « La Chapelle (métro de Paris) » : correspondance écrite (mot-clé « couloir de correspondance » relu dans le cache)
+- gare_de_lyon : M14 - zone d'accès de la ligne 14 (salle d'échanges) : 56 m en plan entre composantes, dénivelé -7.1 m ; preuve : tracé supposé ; existence d'après Wikipédia (fr), axonométrie AREP lue en mots, projet RATP
+- gare_de_lyon : M14/RER D - RER A : 8 m en plan entre composantes, dénivelé 11.6 m ; preuve : même station gare_de_lyon desservie par M14 et RER A (modèle canonique)
+- gare_de_lyon : M14/RER A/RER D - M1 : 58 m en plan entre composantes, dénivelé 7.7 m ; preuve : même station gare_de_lyon desservie par M14 et M1 (modèle canonique)
+- gare_de_lyon : liaison attestée NON tracée RER A - M1 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:756383640:1 (M1;M5, -1.1 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:756383640:1 (M1;M5, -1.1 m)
+- gare_de_lyon : ligne M1 absente du graphe OSM, appui sur le quai du modèle osm:way:756383638 (gare_de_lyon, 27.2 m)
+- gare_de_lyon : ligne M14 absente du graphe OSM, appui sur le voie du modèle osm:way:1229873150:2 (gare_de_lyon, 19.8 m)
+- gare_de_lyon : ligne RER A absente du graphe OSM, appui sur le voie du modèle osm:way:1316012379:0 (gare_de_lyon, 15.3 m)
+- gare_du_nord : M2 - RER B/RER D : 61 m en plan entre composantes, dénivelé 11.0 m ; preuve : tracé supposé ; longueur 155 m, largeur 4,75 m d'après bulletins RATP 1976-1982, étude Ville de Paris 2020
 - gare_du_nord : ligne M2 absente du graphe OSM, appui sur le quai du modèle osm:way:334709729 (la_chapelle, 57.5 m)
-- gare_du_nord : ligne RER B absente du graphe OSM, appui sur le quai du modèle osm:way:111413901 (paris_gare_du_nord, 42.2 m)
-- saint_lazare_auber_opera : M3 - M3/M7/M8 : 2 m en plan entre composantes, dénivelé 16.6 m ; preuve : deux quais de la M3 dans la même station opera : passage entre quais supposé
-- saint_lazare_auber_opera : M9 - M12/M13/M14/M3/RER E : 126 m en plan entre composantes, dénivelé 14.3 m ; preuve : Wikipédia (fr), article « Havre - Caumartin (métro de Paris) » : correspondance écrite (mot-clé « Auber » relu dans le cache)
-- saint_lazare_auber_opera : M3/M7/M8 - RER A : 135 m en plan entre composantes, dénivelé 5.6 m ; preuve : référentiel Apur : station « Auber » (auber, RER A) annoncée en correspondance avec M3
-- saint_lazare_auber_opera : M3/M7/M8/RER A - RER A : 17 m en plan entre composantes, dénivelé 5.6 m ; preuve : référentiel Apur : station « Auber » (auber, RER A) annoncée en correspondance avec M3
-- saint_lazare_auber_opera : M12/M13/M14/M3/M9/RER E - M3/M7/M8/RER A : 201 m en plan entre composantes, dénivelé 15.0 m ; preuve : Wikipédia (fr), article « Opéra (métro de Paris) » : correspondance écrite (mot-clé « Auber » relu dans le cache)
-- saint_lazare_auber_opera : liaison attestée NON tracée RER A - RER A : couperait à niveau la voie osm:way:1153299771:1 (RER A, +1.1 m par rapport au rail), osm:way:680119414:2 (RER A, +1.1 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- saint_lazare_auber_opera : ligne M9 absente du graphe OSM, appui sur le voie du modèle osm:way:142160901:62 (havre_caumartin, 23.3 m)
-- montparnasse_bienvenue : M4 - M12/M13/M6 : 24 m en plan entre composantes, dénivelé 2.9 m ; preuve : même station montparnasse_bienvenue desservie par M12 et M4 (modèle canonique)
-- gare_de_l_est : M4/M5/M7 - M4 : 20 m en plan entre composantes, dénivelé 5.9 m ; preuve : deux quais de la M4 dans la même station gare_de_l_est : passage entre quais supposé
-- nation : M1 - M2 : 12 m en plan entre composantes, dénivelé 0.1 m ; preuve : même station nation desservie par M1 et M2 (modèle canonique)
-- nation : M9 - RER A : 81 m en plan entre composantes, dénivelé 13.6 m ; preuve : même station nation desservie par RER A et M9 (modèle canonique)
-- nation : M9/RER A - RER A : 40 m en plan entre composantes, dénivelé 13.6 m ; preuve : même station nation desservie par M9 et RER A (modèle canonique)
-- nation : liaison attestée NON tracée M1 - M1 : couperait à niveau la voie osm:way:209249680:1 (M1, +0.8 m par rapport au rail), osm:way:1020660165:12 (M1, +0.8 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- nation : liaison attestée NON tracée M1 - M1/M2 : couperait à niveau la voie osm:way:209249680:1 (M1, +0.8 m par rapport au rail), osm:way:1020660165:12 (M1, +0.8 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 2 paires de nœuds les plus proches ne passe
-- nation : liaison attestée NON tracée M1/M2 - M2 : couperait à niveau la voie osm:way:432809563:2 (M2, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 2 paires de nœuds les plus proches ne passe
-- nation : liaison attestée NON tracée M2 - RER A : couperait à niveau la voie osm:way:366385024:1 (M2, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- nation : liaison attestée NON tracée RER A - RER A : couperait à niveau la voie osm:way:616349846:1 (RER A, +1.1 m par rapport au rail), osm:way:616555547:1 (RER A, +1.1 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- nation : liaison attestée NON tracée M1/M2 - RER A : couperait à niveau la voie osm:way:432809563:2 (M2, +0.9 m par rapport au rail), osm:way:366385024:1 (M2, +0.2 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 2 paires de nœuds les plus proches ne passe
-- nation : liaison attestée NON tracée M1 - M2 : couperait à niveau la voie osm:way:209249680:1 (M1, +0.8 m par rapport au rail), osm:way:1020660165:12 (M1, +0.8 m par rapport au rail), osm:way:432809563:2 (M2, +1.0 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- nation : liaison attestée NON tracée M1 - M6 : couperait à niveau la voie osm:way:834252719:6 (M6, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- nation : liaison attestée NON tracée M1/M2 - M6 : couperait à niveau la voie osm:way:834252719:6 (M6, +0.9 m par rapport au rail), osm:way:209249680:1 (M1, +0.6 m par rapport au rail), osm:way:1020660165:12 (M1, +0.6 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 2 paires de nœuds les plus proches ne passe
-- nation : liaison attestée NON tracée M6 - M2 : couperait à niveau la voie osm:way:834252719:6 (M6, +0.8 m par rapport au rail), osm:way:209249680:1 (M1, +0.4 m par rapport au rail), osm:way:1020660165:12 (M1, +0.4 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- nation : liaison attestée NON tracée M1 - RER A : couperait à niveau la voie osm:way:209249680:1 (M1, +0.8 m par rapport au rail), osm:way:1020660165:12 (M1, +0.8 m par rapport au rail), osm:way:695892764:0 (M2, -0.0 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- nation : liaison attestée NON tracée M6 - RER A : couperait à niveau la voie osm:way:834252719:6 (M6, +0.8 m par rapport au rail), osm:way:209249680:1 (M1, +0.4 m par rapport au rail), osm:way:1020660165:12 (M1, +0.4 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- nation : liaison attestée NON tracée M2 - M9/RER A : couperait à niveau la voie osm:way:366385024:1 (M2, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 5 paires de nœuds les plus proches ne passe
-- nation : liaison attestée NON tracée M1/M2 - M9/RER A : couperait à niveau la voie osm:way:432809563:2 (M2, +0.9 m par rapport au rail), osm:way:366385024:1 (M2, +0.2 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 10 paires de nœuds les plus proches ne passe
-- nation : liaison attestée NON tracée M1 - M9/RER A : couperait à niveau la voie osm:way:209249680:1 (M1, +0.8 m par rapport au rail), osm:way:1020660165:12 (M1, +0.8 m par rapport au rail), osm:way:695892764:0 (M2, -0.0 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 5 paires de nœuds les plus proches ne passe
-- nation : liaison attestée NON tracée M6 - M9/RER A : couperait à niveau la voie osm:way:834252719:6 (M6, +0.8 m par rapport au rail), osm:way:209249680:1 (M1, +0.4 m par rapport au rail), osm:way:1020660165:12 (M1, +0.4 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 5 paires de nœuds les plus proches ne passe
+- saint_lazare_auber_opera : RER A - M7/M8 : 225 m en plan entre composantes, dénivelé -15.6 m ; preuve : tracé supposé ; extrémité est (auber), longueur des trottoirs roulants 77 m, niveau d'après bulletins RATP 1971-1977, blog RER A 2019-2021
+- saint_lazare_auber_opera : RER A - M7/M8 : 132 m en plan entre composantes, dénivelé -15.6 m ; preuve : tracé supposé ; extrémité est (auber), longueur des trottoirs roulants 77 m, niveau d'après bulletins RATP 1971-1972, blog RER A 2021
+- saint_lazare_auber_opera : salle d'échanges d'Auber - RER A : 8 m en plan entre composantes, dénivelé 5.2 m ; preuve : tracé supposé ; existence d'après bulletin et brochure RATP 1971
+- saint_lazare_auber_opera : salle d'échanges d'Auber - RER A : 8 m en plan entre composantes, dénivelé 5.2 m ; preuve : tracé supposé ; existence d'après bulletin et brochure RATP 1971
+- saint_lazare_auber_opera : mezzanine centrale d'Auber - salle d'échanges d'Auber : 0 m en plan entre composantes, dénivelé 3.5 m ; preuve : tracé supposé ; liaison déduite des deux bouts d'après bulletin RATP 1971, Airparif 2009
+- saint_lazare_auber_opera : mezzanine ouest d'Auber - salle d'échanges d'Auber : 98 m en plan entre composantes, dénivelé 3.5 m ; preuve : tracé supposé ; liaison déduite des deux bouts d'après bulletin RATP 1971, Airparif 2009
+- saint_lazare_auber_opera : mezzanine est d'Auber - salle d'échanges d'Auber : 98 m en plan entre composantes, dénivelé 3.5 m ; preuve : tracé supposé ; liaison déduite des deux bouts d'après bulletin RATP 1971, Airparif 2009
+- saint_lazare_auber_opera : RER A - M3 : 53 m en plan entre composantes, dénivelé -15.0 m ; preuve : tracé supposé ; extrémité ouest (auber), niveau d'après plan RATP 1966 (HAL), bulletin RATP 1971
+- saint_lazare_auber_opera : RER A - M9 : 108 m en plan entre composantes, dénivelé -9.2 m ; preuve : tracé supposé ; extrémité nord (auber), longueur 40 m d'après bulletin RATP nov.-déc. 1971
+- saint_lazare_auber_opera : hall Caumartin - M9 : 154 m en plan entre composantes, dénivelé -1.8 m ; preuve : tracé supposé ; existence d'après Construction moderne 2000 (plan lu, non mesuré), Wikipédia (fr, en), Time Out, stephanelarue.com, CNews et ICI 2026, affiche Transilien 2019
+- saint_lazare_auber_opera : salle des billets de la ligne 12 côté rue Caumartin (1974) - M12 : 42 m en plan entre composantes, dénivelé 4.3 m ; preuve : tracé supposé ; extrémité est (saint_lazare) d'après bulletin RATP septembre 1974
+- saint_lazare_auber_opera : salle des billets de la ligne 12 côté rue Caumartin (1974) - sortie 10 Rue de Caumartin : 12 m en plan entre composantes, dénivelé -4.3 m ; preuve : tracé supposé ; existence d'après bulletin RATP septembre 1974
+- saint_lazare_auber_opera : M3 - M3/M7/M8/M9/RER A : 2 m en plan entre composantes, dénivelé 21.3 m ; preuve : deux quais de la M3 dans la même station opera : passage entre quais supposé
+- saint_lazare_auber_opera : M3/M7/M8/M9/RER A - M12/M13/M14/M3/RER E : 9 m en plan entre composantes, dénivelé 18.8 m ; preuve : Wikipédia (fr), article « Opéra (métro de Paris) » : correspondance écrite (mot-clé « Auber » relu dans le cache)
+- saint_lazare_auber_opera : ligne M9 absente du graphe OSM, appui sur le voie du modèle osm:way:142160901:60 (havre_caumartin, 21.7 m)
+- saint_lazare_auber_opera : ligne M3 absente du graphe OSM, appui sur le voie du modèle osm:way:1432363830:1 (havre_caumartin, 27.5 m)
+- montparnasse_bienvenue : M4 - M12/M13/M6 : 24 m en plan entre composantes, dénivelé 5.8 m ; preuve : même station montparnasse_bienvenue desservie par M12 et M4 (modèle canonique)
+- gare_de_l_est : M4/M5/M7 - M4 : 20 m en plan entre composantes, dénivelé 4.5 m ; preuve : deux quais de la M4 dans la même station gare_de_l_est : passage entre quais supposé
+- nation : salle de contrôle d'entrée du RER A (salle supérieure) - RER A : 8 m en plan entre composantes, dénivelé 13.0 m ; preuve : tracé supposé ; existence d'après bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)
+- nation : salle de contrôle d'entrée du RER A (salle supérieure) - RER A : 10 m en plan entre composantes, dénivelé 13.0 m ; preuve : tracé supposé ; existence d'après bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)
+- nation : salle de contrôle de sortie et de correspondance du RER A (salle inférieure) - RER A : 2 m en plan entre composantes, dénivelé 9.8 m ; preuve : tracé supposé ; existence d'après bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)
+- nation : salle de contrôle de sortie et de correspondance du RER A (salle inférieure) - RER A : 6 m en plan entre composantes, dénivelé 9.8 m ; preuve : tracé supposé ; existence d'après bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)
+- nation : salle de contrôle d'entrée du RER A (salle supérieure) - M9 : 89 m en plan entre composantes, dénivelé -1.4 m ; preuve : tracé supposé ; existence d'après bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)
+- nation : salle de contrôle de sortie et de correspondance du RER A (salle inférieure) - M9 : 89 m en plan entre composantes, dénivelé -4.7 m ; preuve : tracé supposé ; existence d'après bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)
+- nation : M2 - M1 : 12 m en plan entre composantes, dénivelé 2.9 m ; preuve : même station nation desservie par M1 et M2 (modèle canonique)
+- nation : liaison attestée NON tracée M9 - M2/M1/M6 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m)
+- nation : liaison attestée NON tracée salle de contrôle d'entrée du RER A (salle supérieure) - M1/M2/M6 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +1.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +1.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +1.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +1.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m)
+- nation : liaison attestée NON tracée salle de contrôle de sortie et de correspondance du RER A (salle inférieure) - M1/M2/M6 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, -1.6 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, -1.6 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, -1.6 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, -1.6 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m)
+- nation : liaison attestée NON tracée M1 - M1 : couperait à niveau la voie osm:way:209249680:1 (M1, +0.9 m par rapport au rail), osm:way:1020660165:12 (M1, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
+- nation : liaison attestée NON tracée M1 - M1/M2 : couperait à niveau la voie osm:way:209249680:1 (M1, +0.9 m par rapport au rail), osm:way:1020660165:12 (M1, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 3 paires de nœuds les plus proches ne passe
+- nation : liaison attestée NON tracée M1/M2 - M2 : couperait à niveau la voie osm:way:432809563:2 (M2, +0.8 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 3 paires de nœuds les plus proches ne passe
+- nation : liaison attestée NON tracée M2 - M9/RER A : couperait à niveau la voie osm:way:366385024:1 (M2, +3.0 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 13 paires de nœuds les plus proches ne passe
+- nation : liaison attestée NON tracée M1/M2 - M9/RER A : couperait à niveau la voie osm:way:432809563:2 (M2, +0.8 m par rapport au rail), osm:way:366385024:1 (M2, -0.8 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 39 paires de nœuds les plus proches ne passe
+- nation : liaison attestée NON tracée M2 - M1 : couperait à niveau la voie osm:way:1020660165:12 (M1, +3.7 m par rapport au rail), osm:way:432809563:2 (M2, +0.8 m par rapport au rail), osm:way:209249680:1 (M1, +2.2 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
+- nation : liaison attestée NON tracée M1 - M6 : couperait à niveau la voie osm:way:834252719:6 (M6, +1.0 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
+- nation : liaison attestée NON tracée M1/M2 - M6 : couperait à niveau la voie osm:way:209249680:1 (M1, +3.7 m par rapport au rail), osm:way:1020660165:12 (M1, +3.7 m par rapport au rail), osm:way:834252719:6 (M6, +3.8 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 3 paires de nœuds les plus proches ne passe
+- nation : liaison attestée NON tracée M2 - M6 : couperait à niveau la voie osm:way:209249680:1 (M1, +3.7 m par rapport au rail), osm:way:1020660165:12 (M1, +3.7 m par rapport au rail), osm:way:432809563:2 (M2, +0.8 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
+- nation : liaison attestée NON tracée M1 - M9/RER A : couperait à niveau la voie osm:way:209249680:1 (M1, +0.9 m par rapport au rail), osm:way:1020660165:12 (M1, +0.9 m par rapport au rail), osm:way:366385024:1 (M2, +0.8 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 13 paires de nœuds les plus proches ne passe
+- nation : liaison attestée NON tracée M6 - M9/RER A : couperait à niveau la voie osm:way:834252719:6 (M6, +0.9 m par rapport au rail), osm:way:209249680:1 (M1, +0.4 m par rapport au rail), osm:way:1020660165:12 (M1, +0.4 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 13 paires de nœuds les plus proches ne passe
 - nation : lignes restées dans des composantes distinctes faute de preuve écrite : M9/RER A ; M6 ; M1 ; M1/M2 ; M2
-- nation : ligne M9 absente du graphe OSM, appui sur le quai du modèle osm:way:1467716319 (nation, 39.4 m)
-- republique : M11/M3/M5/M9 - M3 : 5 m en plan entre composantes, dénivelé 7.0 m ; preuve : même station republique desservie par M11 et M3 (modèle canonique)
-- republique : M8 - M11/M3/M5/M9 : 10 m en plan entre composantes, dénivelé 0.1 m ; preuve : même station republique desservie par M11 et M8 (modèle canonique)
-- republique : ligne M8 absente du graphe OSM, appui sur le voie du modèle osm:way:756780046:3 (republique, 32.4 m)
-- charles_de_gaulle_etoile : M6 - M1 : 10 m en plan entre composantes, dénivelé 1.8 m ; preuve : même station charles_de_gaulle_etoile desservie par M1 et M6 (modèle canonique)
-- charles_de_gaulle_etoile : M6 - RER A : 32 m en plan entre composantes, dénivelé 18.2 m ; preuve : même station charles_de_gaulle_etoile desservie par RER A et M6 (modèle canonique)
-- charles_de_gaulle_etoile : M1 - M2 : 44 m en plan entre composantes, dénivelé 5.8 m ; preuve : même station charles_de_gaulle_etoile desservie par M2 et M1 (modèle canonique)
-- charles_de_gaulle_etoile : M1/M2 - M2 : 14 m en plan entre composantes, dénivelé 5.8 m ; preuve : même station charles_de_gaulle_etoile desservie par M2 et M1 (modèle canonique)
-- charles_de_gaulle_etoile : M1/M2 - M6/RER A : 94 m en plan entre composantes, dénivelé 10.7 m ; preuve : même station charles_de_gaulle_etoile desservie par M1 et M6 (modèle canonique)
-- charles_de_gaulle_etoile : M1/M2/M6/RER A - RER A : 8 m en plan entre composantes, dénivelé 10.7 m ; preuve : même station charles_de_gaulle_etoile desservie par M1 et RER A (modèle canonique)
-- charles_de_gaulle_etoile : liaison attestée NON tracée M1 - M1 : couperait à niveau la voie osm:way:531016424:1 (M1, +0.9 m par rapport au rail), osm:way:525012821:32 (M1, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- charles_de_gaulle_etoile : liaison attestée NON tracée M2 - M2 : couperait à niveau la voie osm:way:1432363828:0 (M2, +0.9 m par rapport au rail), osm:way:366385022:9 (M2, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- charles_de_gaulle_etoile : liaison attestée NON tracée M1/M6 - M1 : couperait à niveau la voie osm:way:531016424:1 (M1, +0.9 m par rapport au rail), osm:way:525012821:32 (M1, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 3 paires de nœuds les plus proches ne passe
-- charles_de_gaulle_etoile : liaison attestée NON tracée M1/M6 - M6 : couperait à niveau la voie osm:way:680326926:1 (M6, +0.8 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 3 paires de nœuds les plus proches ne passe
-- charles_de_gaulle_etoile : liaison attestée NON tracée RER A - RER A : couperait à niveau la voie osm:way:1153299774:1 (RER A, +1.1 m par rapport au rail), osm:way:1153299773:1 (RER A, +1.1 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- charles_de_gaulle_etoile : liaison attestée NON tracée M6 - M1 : couperait à niveau la voie osm:way:680326926:1 (M6, +0.8 m par rapport au rail), osm:way:531016424:1 (M1, +2.6 m par rapport au rail), osm:way:525012821:32 (M1, +2.6 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- charles_de_gaulle_etoile : liaison attestée NON tracée M6 - RER A : couperait à niveau la voie osm:way:680335008:2 (M2, +3.0 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus)
-- charles_de_gaulle_etoile : liaison attestée NON tracée M6/RER A - M1/M6 : couperait à niveau la voie osm:way:680326926:1 (M6, +0.8 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 9 paires de nœuds les plus proches ne passe
-- charles_de_gaulle_etoile : liaison attestée NON tracée RER A - M6/RER A : couperait à niveau la voie osm:way:1153299774:1 (RER A, +1.1 m par rapport au rail), osm:way:1153299773:1 (RER A, +1.1 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 3 paires de nœuds les plus proches ne passe
-- charles_de_gaulle_etoile : liaison attestée NON tracée M6/RER A - M1 : couperait à niveau la voie osm:way:680326926:1 (M6, +0.8 m par rapport au rail), osm:way:531016424:1 (M1, +2.6 m par rapport au rail), osm:way:525012821:32 (M1, +2.6 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 3 paires de nœuds les plus proches ne passe
-- charles_de_gaulle_etoile : liaison attestée NON tracée M1/M6 - RER A : couperait à niveau la voie osm:way:680335008:2 (M2, +4.3 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 3 paires de nœuds les plus proches ne passe
-- charles_de_gaulle_etoile : liaison attestée NON tracée M1/M2 - M1/M6 : couperait à niveau la voie osm:way:531016424:1 (M1, +0.9 m par rapport au rail), osm:way:525012821:32 (M1, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 9 paires de nœuds les plus proches ne passe
-- charles_de_gaulle_etoile : liaison attestée NON tracée M1/M2/M6/RER A - M1/M6 : couperait à niveau la voie osm:way:531016424:1 (M1, +0.9 m par rapport au rail), osm:way:525012821:32 (M1, +0.9 m par rapport au rail) : passage dessus ou dessous inconnu, non tracée (garde : 3.1 m sous le rail, 4.4 m au-dessus) ; aucune des 33 paires de nœuds les plus proches ne passe
-- charles_de_gaulle_etoile : lignes restées dans des composantes distinctes faute de preuve écrite : M1/M2/M6/RER A ; M1/M6
-- saint_michel_notre_dame : RER B/RER C - M4 : 2 m en plan entre composantes, dénivelé 16.2 m ; preuve : référentiel Apur : station « Saint-Michel Notre-Dame » (saint_michel_notre_dame, RER B) annoncée en correspondance avec M4
-- saint_michel_notre_dame : M4/RER B/RER C - M10 : 31 m en plan entre composantes, dénivelé 4.3 m ; preuve : Wikipédia (fr), article « Cluny - La Sorbonne (métro de Paris) » : correspondance écrite (mot-clé « Saint-Michel » relu dans le cache)
-- saint_michel_notre_dame : ligne M10 absente du graphe OSM, appui sur le voie du modèle osm:way:49482893:33 (cluny_la_sorbonne, 23.1 m)
+- nation : ligne M9 absente du graphe OSM, appui sur le quai du modèle osm:way:1467716319 (nation, 40.5 m)
+- republique : salle de correspondance sous les voies de la ligne 5 - M5 : 4 m en plan entre composantes, dénivelé -5.1 m ; preuve : tracé supposé ; niveau d'après bulletins RATP 1967, 1968 et 1974
+- republique : salle de correspondance sous les voies de la ligne 5 - M9 : 51 m en plan entre composantes, dénivelé -4.1 m ; preuve : tracé supposé ; niveau d'après bulletins RATP 1968 et 1974
+- republique : M11/M3/M5/M9 - M8 : 1 m en plan entre composantes, dénivelé 0.0 m ; preuve : même station republique desservie par M11 et M8 (modèle canonique)
+- republique : M11/M3/M5/M8/M9 - M3 : 5 m en plan entre composantes, dénivelé 7.3 m ; preuve : même station republique desservie par M11 et M3 (modèle canonique)
+- republique : liaison attestée NON tracée salle de correspondance sous les voies de la ligne 5 - M11 : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:313420330:0 (M3;M5, +0.2 m), osm:way:1449404789:0 (M11, +2.0 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:313420330:0 (M3;M5, +0.2 m), osm:way:1449404789:0 (M11, +2.0 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:756780027:3 (M11, +0.8 m), osm:way:1449404789:0 (M11, +0.9 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:756780027:3 (M11, +0.9 m), osm:way:1449404789:0 (M11, +0.9 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:313420330:0 (M3;M5, +0.2 m), osm:way:1449404789:0 (M11, +2.0 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:313420330:0 (M3;M5, +0.2 m), osm:way:1449404789:0 (M11, +2.0 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:756780027:3 (M11, +0.8 m), osm:way:1449404789:0 (M11, +0.9 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:756780027:3 (M11, +0.9 m), osm:way:1449404789:0 (M11, +0.9 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:756780049:0 (M3;M5, +0.2 m), osm:way:313420330:1 (M3;M5, +0.2 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:756780049:0 (M3;M5, +0.2 m), osm:way:313420330:1 (M3;M5, +0.2 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1449404789:1 (M11, +0.9 m), osm:way:756780027:2 (M11, +0.8 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1449404789:1 (M11, +0.9 m), osm:way:756780027:2 (M11, +0.8 m) ; sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; avec côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; avec côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m
+- republique : ligne M8 absente du graphe OSM, appui sur le quai du modèle osm:way:313420195 (republique, 32.2 m)
+- charles_de_gaulle_etoile : M6 - M1 : 10 m en plan entre composantes, dénivelé 0.4 m ; preuve : tracé supposé ; niveau d'après Bienvenüe 1903, Wikipédia (fr)
+- charles_de_gaulle_etoile : M2 - M1/M6 : 44 m en plan entre composantes, dénivelé -6.1 m ; preuve : tracé supposé ; dénivelée d'équipement 3,2 m (non imposée), dénivelée d'équipement 3,5 m (non imposée) d'après Bienvenüe 1903, Mémoires 1905, bulletins RATP 1967-1968
+- charles_de_gaulle_etoile : salle Carnot - RER A : 101 m en plan entre composantes, dénivelé 19.3 m ; preuve : tracé supposé ; existence d'après page RATP de 2026
+- charles_de_gaulle_etoile : salle Wagram - M2 : 52 m en plan entre composantes, dénivelé 9.8 m ; preuve : tracé supposé ; existence d'après page RATP de 2026
+- charles_de_gaulle_etoile : salle Wagram - RER A : 46 m en plan entre composantes, dénivelé 19.3 m ; preuve : tracé supposé ; existence d'après page RATP de 2026
+- charles_de_gaulle_etoile : salle Friedland - RER A : 125 m en plan entre composantes, dénivelé 19.3 m ; preuve : tracé supposé ; existence d'après bulletin RATP janv. 1971, page RATP de 2026
+- charles_de_gaulle_etoile : salle Friedland - sortie 2 Avenue de Friedland : 31 m en plan entre composantes, dénivelé 0.1 m ; preuve : tracé supposé ; existence d'après bulletin RATP janv. 1971, page RATP de 2026
+- charles_de_gaulle_etoile : salle Carnot - sortie 5 Avenue Carnot : 55 m en plan entre composantes, dénivelé -2.1 m ; preuve : tracé supposé ; liaison déduite des deux bouts d'après bulletins RATP 1970-1971, pages RATP de 2026
+- charles_de_gaulle_etoile : sortie 3 Avenue Hoche - sortie 2 Avenue de Friedland : 94 m en plan entre composantes, dénivelé 4.2 m ; preuve : tracé supposé ; existence d'après page RATP de 2026 (services de la gare)
+- charles_de_gaulle_etoile : M2/RER A - M1/M6 : 13 m en plan entre composantes, dénivelé 3.3 m ; preuve : même station charles_de_gaulle_etoile desservie par M2 et M1 (modèle canonique)
+- charles_de_gaulle_etoile : M1/M2/M6/RER A - M1/M2 : 6 m en plan entre composantes, dénivelé 3.7 m ; preuve : deux quais de la M1 dans la même station charles_de_gaulle_etoile : passage entre quais supposé
+- charles_de_gaulle_etoile : M1/M2/M6/RER A - M6 : 38 m en plan entre composantes, dénivelé 3.3 m ; preuve : même station charles_de_gaulle_etoile desservie par M1 et M6 (modèle canonique)
+- charles_de_gaulle_etoile : RER A - M1/M2/M6/RER A : 22 m en plan entre composantes, dénivelé 7.8 m ; preuve : même station charles_de_gaulle_etoile desservie par M1 et RER A (modèle canonique)
+- charles_de_gaulle_etoile : liaison attestée NON tracée RER A - M1/M6 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531016424:1 (M1, -0.2 m), osm:way:680326926:1 (M6, +0.9 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016424:1 (M1, -0.2 m), osm:way:680326926:1 (M6, +0.9 m)
+- charles_de_gaulle_etoile : liaison attestée NON tracée salle Carnot - RER A : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +1.6 m), osm:way:1153299774:2 (RER A, +3.7 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +1.6 m), osm:way:1153299774:2 (RER A, +3.7 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +3.6 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +3.3 m), osm:way:531016424:0 (M1, -1.1 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +1.6 m), osm:way:1153299774:2 (RER A, +3.7 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +1.6 m), osm:way:1153299774:2 (RER A, +3.7 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +3.6 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +3.3 m), osm:way:531016424:0 (M1, -1.1 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +2.8 m), osm:way:1153299774:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +3.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +2.8 m), osm:way:1153299774:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +3.2 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1153299773:1 (RER A, +1.1 m), osm:way:1153299774:2 (RER A, +1.1 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299773:1 (RER A, +1.1 m), osm:way:1153299774:2 (RER A, +1.1 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1153299774:1 (RER A, +1.1 m), osm:way:1153299773:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299774:1 (RER A, +1.1 m), osm:way:1153299773:1 (RER A, +1.1 m)
+- charles_de_gaulle_etoile : liaison attestée NON tracée salle Carnot - M1 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +4.2 m), osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +4.2 m), osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531016424:0 (M1, +2.5 m), osm:way:680326930:0 (M6, +0.5 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +0.7 m), osm:way:432807835:2 (M6, +0.5 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +4.2 m), osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +4.2 m), osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016424:0 (M1, +2.5 m), osm:way:680326930:0 (M6, +0.5 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +0.7 m), osm:way:432807835:2 (M6, +0.5 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531016424:0 (M1, +1.2 m), osm:way:680434142:0 (M1, +1.3 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016424:0 (M1, +1.2 m), osm:way:680434142:0 (M1, +1.3 m)
+- charles_de_gaulle_etoile : liaison attestée NON tracée salle Friedland - RER A : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326934:0 (M6, +3.5 m), osm:way:678369244:0 (M6, +4.0 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1153299773:3 (RER A, +4.2 m), osm:way:1153299774:1 (RER A, +2.3 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531016422:0 (M1, +1.1 m), osm:way:525012821:31 (M1, +3.2 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1153299773:3 (RER A, +1.1 m), osm:way:1153299774:1 (RER A, +1.1 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326934:0 (M6, +3.5 m), osm:way:678369244:0 (M6, +4.0 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299773:3 (RER A, +4.2 m), osm:way:1153299774:1 (RER A, +2.3 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016422:0 (M1, +1.1 m), osm:way:525012821:31 (M1, +3.2 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299773:3 (RER A, +1.1 m), osm:way:1153299774:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326926:0 (M6, +4.1 m), osm:way:1432363827:0 (M2, -1.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326926:0 (M6, +4.1 m), osm:way:1432363827:0 (M2, -1.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326923:0 (M1;M6, -3.0 m), osm:way:531016422:0 (M1, +3.3 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:525012821:31 (M1, +4.1 m), osm:way:1153299774:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326926:0 (M6, +4.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326926:0 (M6, +4.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016422:0 (M1, +1.2 m), osm:way:525012821:31 (M1, +3.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299774:1 (RER A, +1.1 m), osm:way:1153299773:1 (RER A, +1.1 m) ; avec côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; avec côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m
+- saint_michel_notre_dame : RER B/RER C - M4 : 2 m en plan entre composantes, dénivelé 16.1 m ; preuve : référentiel Apur : station « Saint-Michel Notre-Dame » (saint_michel_notre_dame, RER B) annoncée en correspondance avec M4
+- saint_michel_notre_dame : M4/RER B/RER C - M10 : 31 m en plan entre composantes, dénivelé 1.4 m ; preuve : Wikipédia (fr), article « Cluny - La Sorbonne (métro de Paris) » : correspondance écrite (mot-clé « Saint-Michel » relu dans le cache)
+- saint_michel_notre_dame : ligne M10 absente du graphe OSM, appui sur le voie du modèle osm:way:49482893:34 (cluny_la_sorbonne, 25.9 m)
 - saint_michel_notre_dame : ligne M4 absente du graphe OSM, appui sur le quai du modèle osm:way:330978946 (saint_michel, 18.2 m)
-- bibliotheque_francois_mitterrand : RER C - M14 : 3 m en plan entre composantes, dénivelé 0.0 m ; preuve : même station bibliotheque_francois_mitterrand desservie par RER C et M14 (modèle canonique)
-- bibliotheque_francois_mitterrand : ligne M14 absente du graphe OSM, appui sur le voie du modèle osm:way:1229873153:0 (bibliotheque_francois_mitterrand, 24.5 m)
+
+## Correspondances documentées
+
+Table versionnée `data/interim/hubs/documented_connections.yaml` : 104 couloirs décrits par des textes publics (campagne de nuit, D-021 ; documents sous droits : faits seulement, aucun plan recopié, aucune valeur mesurée sur un dessin). Chaque entrée cite ses faits d'origine (contrôlés au chargement). Ces couloirs sont tracés AVANT les liaisons génériques : la table suffit comme preuve d'existence, le bout dit (« bout est de la salle ») place le départ à l'extrémité correspondante du quai du modèle (raccord supposé le long du quai), le niveau n'est posé que s'il est écrit sans conversion de repère (écart de deux cotes d'une même figure, profondeur sous le sol, plain-pied). Le tracé en plan reste supposé (`assumed` vrai, `existence` « supposé », `evidence` « tracé supposé ; … d'après … ») ; les gardes (300 m, voie coupée à niveau) s'appliquent, avec repli sur des variantes moins contraintes. La longueur tracée n'est jamais ajustée : un écart de plus de 30% à la longueur écrite est signalé (la longueur d'un équipement, trottoirs roulants, n'est qu'une borne basse). Attributs portés par les objets : `doc_id`, `doc_text`, `doc_part` (ce qui vient du texte, ce qui est supposé), `written_length`, `written_width` ; la largeur écrite remplace le gabarit sur le palier du couloir.
+
+| couloir | pôle | écrit | état | statut | tracé : couloir / total en plan (m) | écart |
+|---|---|---|---|---|---|---|
+| auber_opera | saint_lazare_auber_opera | trottoirs roulants : 77 m (70 à 78 m selon les sources); niveau écrit (bulletins RATP 1971-1977, blog RER A 2019-2021) ; apports : « tunnels connecting to the neighbouring Métro stations Opéra, and Saint-Lazare » (apport_everything_explained_today, p. 1, agy_ap_0090, lu par Antigravity, vérifié) ; niveau : part du niveau de la salle d'échanges : salle (8,00) et quai (2,80) sur la même figure d'Auber, repère local ; galeries à 8,50 et 12,50 sur le schéma d'Opéra (autre figure, repère non dit) | existant | tracé (supposé) d'après la table | 132 / 243 | — |
+| auber_opera_galerie_superieure | saint_lazare_auber_opera | trottoirs roulants : 77 m (70 à 78 m selon les sources); niveau écrit (bulletins RATP 1971-1972, blog RER A 2021) ; niveau : galerie supérieure « VERS R.E.R » cotée 12.50, galerie inférieure « DU R.E.R » 8.50 sur le même schéma d'Opéra (repère non dit) : seul l'écart de 4,00 m est repris, au-dessus de la galerie inférieure posée au niveau de la salle d'échanges (5,20 m au-dessus des quais d'Auber) | existant | tracé (supposé) d'après la table | 132 / 132 | — |
+| auber_salle_quai_a | saint_lazare_auber_opera | existence écrite (bulletin et brochure RATP 1971) ; apports : « abutment of concrete which contains escalators linking the two levels. » (apport_everything_explained_today, p. 1, agy_ap_0102, lu par Antigravity, accepté par échantillon) ; niveau : salle 5,20 m au-dessus des quais (coupe) | existant | tracé (supposé) d'après la table | 21 / 24 | — |
+| auber_salle_quai_b | saint_lazare_auber_opera | existence écrite (bulletin et brochure RATP 1971) ; apports : « abutment of concrete which contains escalators linking the two levels. » (apport_everything_explained_today, p. 1, agy_ap_0102, lu par Antigravity, accepté par échantillon) ; niveau : salle 5,20 m au-dessus des quais (coupe) | existant | tracé (supposé) d'après la table | 20 / 24 | — |
+| auber_mezzanine_centre_salle | saint_lazare_auber_opera | liaison déduite (non écrite) : la mezzanine est un plancher partiel de la même halle que la salle (1971, Airparif 2009) et la montée salle -> rue se fait en deux étages d'escaliers mécaniques passant par le niveau mezzanine : l'emplacement de la liaison n'est pas écrit (bulletin RATP 1971, Airparif 2009) ; apports : « Mezzanine Centre - Salle d'échange » (apport_ratp_etat_ascenseurs_rer_a_auber, p. 1, agy_ap_0219, lu par Antigravity, accepté par échantillon) ; niveau : mezzanine 3,50 m au-dessus de la salle ((8,00) et (11,50), même coupe) | existant | tracé (supposé) d'après la table | 13 / 13 | — |
+| auber_mezzanine_ouest_salle | saint_lazare_auber_opera | liaison déduite (non écrite) : la mezzanine est un plancher partiel de la même halle que la salle (1971, Airparif 2009) et la montée salle -> rue se fait en deux étages d'escaliers mécaniques passant par le niveau mezzanine : l'emplacement de la liaison n'est pas écrit (bulletin RATP 1971, Airparif 2009) ; niveau : mezzanine 3,50 m au-dessus de la salle ((8,00) et (11,50), même coupe) | existant | tracé (supposé) d'après la table | 11 / 11 | — |
+| auber_mezzanine_est_salle | saint_lazare_auber_opera | liaison déduite (non écrite) : la mezzanine est un plancher partiel de la même halle que la salle (1971, Airparif 2009) et la montée salle -> rue se fait en deux étages d'escaliers mécaniques passant par le niveau mezzanine : l'emplacement de la liaison n'est pas écrit (bulletin RATP 1971, Airparif 2009) ; niveau : mezzanine 3,50 m au-dessus de la salle ((8,00) et (11,50), même coupe) | existant | tracé (supposé) d'après la table | 11 / 11 | — |
+| auber_havre_caumartin | saint_lazare_auber_opera | niveau écrit (plan RATP 1966 (HAL), bulletin RATP 1971) ; niveau : deux galeries superposées prolongeant la salle d'échanges (8,00) et la mezzanine extrême ; aucune cote de couloir | existant | tracé (supposé) d'après la table | 42 / 53 | — |
+| auber_mathurins_havre_m9 | saint_lazare_auber_opera | longueur écrite : 40 m (bulletin RATP nov.-déc. 1971) ; niveau : galerie oblique de 40 m présentant une dénivellation de 14 m ; aucun niveau absolu | existant | tracé (supposé) d'après la table | 92 / 95 | +131% SIGNALÉ |
+| auber_opera_m3 | saint_lazare_auber_opera | existence écrite (bulletins RATP 1971-1972) | existant | déjà relié (OSM ou couloir documenté tracé avant) : aucun tracé ajouté | — | — |
+| auber_haussmann_direct | saint_lazare_auber_opera | couloir dit inexistant (Wikipédia (fr), blog RER A 2021) ; apports : « Saint-Lazare, as well as on RER E. » (apport_everything_explained_today, p. 1, agy_ap_0091, lu par Antigravity, accepté par échantillon) | inexistant | couloir dit inexistant : rien tracé | — | — |
+| haussmann_havre_caumartin_m9 | saint_lazare_auber_opera | existence écrite (Construction moderne 2000 (plan lu, non mesuré), Wikipédia (fr, en), Time Out, stephanelarue.com, CNews et ICI 2026, affiche Transilien 2019) ; niveau : aucun ; le couloir aboutit au niveau de la ligne 9 | existant | tracé (supposé) d'après la table | 128 / 128 | — |
+| etoile_m1_m6 | charles_de_gaulle_etoile | niveau écrit (Bienvenüe 1903, Wikipédia (fr)) ; niveau : de plain-pied (ouvertures entre les deux quais) | existant | tracé (supposé) d'après la table | 10 / 10 | — |
+| etoile_rer_m1_m6 | charles_de_gaulle_etoile | existence écrite (Wikipédia (fr), Sortiraparis 2026) ; niveau : aucun ; gare RER plus bas que le métro | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| etoile_m2_m1_m6 | charles_de_gaulle_etoile | dénivelée écrite des escaliers mécaniques : 3,2 m, 3,5 m (Bienvenüe 1903, Mémoires 1905, bulletins RATP 1967-1968) ; niveau : ligne 2 au niveau inférieur (ordre seulement) ; escaliers mécaniques de 3,20 m (côté Nation) et 3,50 m (côté Dauphine) réduisant « à peu près de moitié » la dénivellation (total non écrit) | existant | tracé (supposé) d'après la table | 44 / 44 | — |
+| etoile_carnot_rer_proche | charles_de_gaulle_etoile | existence écrite (page RATP de 2026) | existant | tracé (supposé) d'après la table | 52 / 150 | — |
+| etoile_carnot_rer_oppose | charles_de_gaulle_etoile | existence écrite (page RATP de 2026) ; niveau : aucun ; passage dessus ou dessous les voies non écrit | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| etoile_carnot_m1 | charles_de_gaulle_etoile | existence écrite (blog RER A, bulletin RATP 1970, page RATP de 2026) | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| etoile_wagram_m2 | charles_de_gaulle_etoile | existence écrite (page RATP de 2026) | existant | tracé (supposé) d'après la table | 39 / 39 | — |
+| etoile_wagram_rer_oppose | charles_de_gaulle_etoile | existence écrite (page RATP de 2026) ; niveau : aucun ; passage dessus ou dessous les voies non écrit | existant | tracé (supposé) d'après la table | 73 / 109 | — |
+| etoile_wagram_rer_proche | charles_de_gaulle_etoile | existence écrite (page RATP de 2026) | existant | non tracé (entrée d'annotation) | — | — |
+| etoile_friedland_rer_proche | charles_de_gaulle_etoile | existence écrite (bulletin RATP janv. 1971, page RATP de 2026) ; niveau : palier intermédiaire entre le niveau des quais et la salle (non chiffré) | existant | tracé (supposé) d'après la table | 67 / 177 | — |
+| etoile_friedland_rer_oppose | charles_de_gaulle_etoile | existence écrite (blog RER A, bulletin RATP 1971, page RATP de 2026) ; niveau : palier intermédiaire entre le niveau des quais et la salle (non chiffré) | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| etoile_friedland_sortie2 | charles_de_gaulle_etoile | existence écrite (bulletin RATP janv. 1971, page RATP de 2026) | existant | tracé (supposé) d'après la table | 16 / 16 | — |
+| etoile_carnot_sortie5 | charles_de_gaulle_etoile | liaison déduite (non écrite) : la salle Carnot sert d'entrée et de sortie et est sous l'avenue Carnot (1970-1971) ; la sortie 5 s'appelle Avenue Carnot et l'on y franchit une ligne de valideurs en venant de l'extérieur (2026) : que cette sortie débouche dans cette salle n'est pas écrit (bulletins RATP 1970-1971, pages RATP de 2026) | existant | tracé (supposé) d'après la table | 37 / 37 | — |
+| etoile_hoche_friedland | charles_de_gaulle_etoile | existence écrite (page RATP de 2026 (services de la gare)) | existant | tracé (supposé) d'après la table | 94 / 94 | — |
+| etoile_friedland_hors_controle | charles_de_gaulle_etoile | existence écrite (bulletin RATP janv. 1971, page RATP de 2026) | existant | non tracé (entrée d'annotation) | — | — |
+| nation_m9_m1_m2_m6 | nation | longueur écrite : 100 m; largeur écrite : 4 m (bulletins RATP 1969 et 1975) ; niveau : aucun ; la ligne 9 est plus basse que les autres (ordre seulement) ; escaliers aux deux bouts du second couloir (quai central M2, quais M9) | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| nat_entree_rer_quai_a | nation | existence écrite (bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)) ; niveau : aucun ; dénivelées des escaliers mécaniques non écrites | existant | tracé (supposé) d'après la table | 50 / 56 | — |
+| nat_entree_rer_quai_b | nation | existence écrite (bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)) ; niveau : aucun ; dénivelées des escaliers mécaniques non écrites | existant | tracé (supposé) d'après la table | 48 / 52 | — |
+| nat_sortie_rer_quai_a | nation | existence écrite (bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)) ; niveau : aucun ; dénivelées des escaliers mécaniques non écrites | existant | tracé (supposé) d'après la table | 40 / 40 | — |
+| nat_sortie_rer_quai_b | nation | existence écrite (bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)) ; niveau : aucun ; dénivelées des escaliers mécaniques non écrites | existant | tracé (supposé) d'après la table | 38 / 38 | — |
+| nat_entree_metro_m1_m2_m6 | nation | existence écrite (bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)) ; niveau : aucun ; dénivelées des escaliers mécaniques non écrites | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| nat_entree_metro_m9 | nation | existence écrite (bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)) ; niveau : aucun ; dénivelées des escaliers mécaniques non écrites | existant | tracé (supposé) d'après la table | 69 / 69 | — |
+| nat_sortie_metro_m1_m2_m6 | nation | existence écrite (bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)) ; niveau : aucun ; dénivelées des escaliers mécaniques non écrites | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| nat_sortie_metro_m9 | nation | existence écrite (bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)) ; niveau : aucun ; dénivelées des escaliers mécaniques non écrites | existant | tracé (supposé) d'après la table | 69 / 69 | — |
+| rep_salle_quai_l5_pantin | republique | niveau écrit (bulletins RATP 1967, 1968 et 1974) ; niveau : escalier mécanique de 5,12 m d'élévation aboutissant au quai direction Pantin (1974) | existant | tracé (supposé) d'après la table | 18 / 20 | — |
+| rep_salle_quai_l9_pont_de_sevres | republique | niveau écrit (bulletins RATP 1968 et 1974) ; niveau : escalier mécanique de 4,16 m d'élévation, « aboutissement au quai direction Pont de Sèvres des correspondances des lignes 3, 5, 8 et 11 » (1974) | existant | tracé (supposé) d'après la table | 47 / 53 | — |
+| rep_couloir_l11_mairie_des_lilas | republique | longueur écrite : 80 m; largeur écrite : 4 m (bulletins RATP 1967 et 1968) ; niveau : aucun ; la ligne 11 est la plus profonde (ordre seulement) | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| rep_escalier_l11_1935 | republique | dénivelée écrite des escaliers mécaniques : 7,68 m (Revue générale des chemins de fer, 1935) ; niveau : un escalier mécanique de 7,68 m d'élévation à République pour la ligne 11 (1935, tableau de la RGCF, lot du Chasseur cp_m10m14_f075) | existant | non tracé (entrée d'annotation) | — | — |
+| pit_sa220_cr218 | place_d_italie | existence écrite (fiche du projet de mécanisation (Tekla BIM Awards), comité des transports de Paris 2023) ; niveau : salle +56,77 NGF, couloir +47,85 NGF (écrits) : 8,92 m ; légende « Dénivelé : 9 m » | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| pit_cr218_quai_m6_etoile | place_d_italie | liaison déduite (non écrite) : le couloir CR 218 est le « couloir de correspondance L7/L6 » (nom écrit) et les escaliers projetés descendent de chaque quai M6 vers lui : la liaison existante quai - couloir (escalier actuel) n'est pas décrite (fiche du projet de mécanisation (Tekla BIM Awards), comité des transports de Paris 2023) ; niveau : couloir +47,85 NGF (écrit) ; escalier mécanique projeté de 5 m depuis ce quai vers le couloir | existant | tracé (supposé) d'après la table | 23 / 25 | — |
+| pit_cr218_quai_m6_nation | place_d_italie | liaison déduite (non écrite) : le couloir CR 218 est le « couloir de correspondance L7/L6 » (nom écrit) et les escaliers projetés descendent de chaque quai M6 vers lui : la liaison existante quai - couloir (escalier actuel) n'est pas décrite (fiche du projet de mécanisation (Tekla BIM Awards), comité des transports de Paris 2023) ; niveau : couloir +47,85 NGF (écrit) ; escalier mécanique projeté de 5 m depuis ce quai vers le couloir | existant | tracé (supposé) d'après la table | 23 / 26 | — |
+| pit_sa220_acces_blanqui | place_d_italie | existence écrite (fiche du projet, comité des transports 2023, Wikipédia (fr)) ; niveau : salle +56,77 NGF, voirie du débouché +60,20 NGF (écrits) : 3,43 m ; légende « Dénivelé : 4 m » | existant | tracé (supposé) d'après la table | 27 / 27 | — |
+| pit_cr218_m7 | place_d_italie | existence écrite (comité des transports de Paris 2023) ; niveau : aucun : profondeur des quais M7 et liaison au couloir non écrites | existant | non tracé (entrée d'annotation) | — | — |
+| bas_couloir_1_8 | bastille | existence écrite (Wikipédia (de, fr), bulletin RATP 1976) ; niveau : aucun ; M8 est la plus profonde (ordre seulement) | existant | tracé (supposé) d'après la table | 193 / 248 | — |
+| bas_couloir_1_5 | bastille | existence écrite (Wikipédia (de, fr), Génie civil 1906) ; niveau : aucun ; passe au-dessus du canal Saint-Martin souterrain ; M5 passe sous M1 sous le boulevard Bourdon (ordre) | existant | tracé (supposé) d'après la table | 126 / 126 | — |
+| bas_couloir_5_8 | bastille | existence écrite (Wikipédia (de)) ; niveau : aucun ; passe au-dessus du canal ; M8 passe sous le canal puis sous le tunnel M5 (ordre) | existant | tracé (supposé) d'après la table | 81 / 81 | — |
+| aus_salle_m10_quai | gare_d_austerlitz | existence écrite (bulletin RATP 1977) ; niveau : salle (28.55) et quai 1 (21.70) sur le même croquis : 6,85 m ; tête d'escalier du quai 2 (28.57) | existant | tracé (supposé) d'après la table | 42 / 42 | — |
+| aus_salle_m10_acces_hopital | gare_d_austerlitz | dénivelée écrite des escaliers mécaniques : 5,82 m (bulletin RATP 1977) ; niveau : têtes des escaliers du boulevard (34.27, 34.47) et salle (28.55) sur le même croquis : 5,72 à 5,92 m | existant | tracé (supposé) d'après la table | 20 / 20 | — |
+| gare_de_lyon_rer_m1 | gare_de_lyon | existence écrite (bulletins RATP 1974-1977, Wikipédia (fr)) ; niveau : deux galeries superposées perpendiculaires aux voies SNCF (projet 1974) ; aucune cote de couloir | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| gdl_m14_passerelle | gare_de_lyon | existence écrite (Wikipédia (fr), axonométrie AREP lue en mots, projet RATP) ; niveau : aucun ; passerelle au-dessus des voies de la ligne 14 (cote non trouvée) ; ordre vertical salle d'échanges, ligne 14, RER D, RER A (axonométrie, lue en mots) | existant | tracé (supposé) d'après la table | 56 / 56 | — |
+| gare_du_nord_la_chapelle | gare_du_nord | longueur écrite : 140 ou 170 m selon les sources (médiane retenue : 155 m); largeur écrite : 3,5 ou 6 m selon les sources (médiane retenue : 4,75 m) (bulletins RATP 1976-1982, étude Ville de Paris 2020) ; niveau : premier palier à -3,5 m sous la salle d'échanges de La Chapelle (rez-de-voirie) ; mezzanine de la gare du Nord à la cote (45,46), repère non dit ; franchissement de 7 m à la ligne de contrôle | existant | tracé (supposé) d'après la table | 61 / 61 | -61% SIGNALÉ |
+| montparnasse_nord_sud | montparnasse_bienvenue | longueur écrite : 185 ou 210 m selon les sources (médiane retenue : 197,5 m); trottoirs roulants : 183 m (180 à 185 m selon les sources); largeur écrite : 10 ou 11 m selon les sources (médiane retenue : 10,5 m) (bulletins RATP 1968-1977, Apur 2005, avis de marché 2018) ; niveau : aucun (couloir voûté construit en grande partie à ciel ouvert le long de la rue de l'Arrivée) | existant | déjà relié par OSM : aucun tracé ajouté | — | — |
+| invalides_rer_c_metro | invalides | longueur écrite : 200 m; trottoir roulant : 171 m (168 à 174 m selon les sources); largeur écrite : 9,9 m (bulletins RATP juillet 1977 (avant-projet) et 1980 (mise en service)) ; niveau : avant-projet 1977 : galerie en pente de 1,8 %, puis gaine inclinée de 9 m pour 7,75 m de dénivelée, puis couloir de 15 m x 4,50 m | existant | déjà relié par OSM : aucun tracé ajouté | — | — |
+| chatelet_les_halles_rer_m1 | pilote | longueur écrite : 165 m; trottoirs roulants : 154 m; largeur écrite : 8,5 m; niveau écrit (bulletins RATP 1974 et 1977) ; niveau : à 18 m sous le niveau du sol (projet 1974) | existant | pilote (pipeline/export/pilot_interior.py) : non modifié | — | — |
+| chatelet_m1_m4_m7_m11 | pilote | deux trottoirs roulants de 0,92 m : 131 m (bulletin RATP 1977) | existant | pilote (pipeline/export/pilot_interior.py) : non modifié | — | — |
+| mad_sortie_m12_ouest | madeleine | largeur écrite : 2,5 m (bulletin RATP avril 1971) ; niveau : escalier mécanique de 7,55 m d'élévation du quai au niveau de la salle des billets (1971) | existant | tracé (supposé) d'après la table | 30 / 33 | — |
+| mad_sortie_m12_est | madeleine | largeur écrite : 2,5 m (bulletin RATP avril 1971) ; niveau : escalier mécanique de 7,95 m d'élévation du quai au niveau de la salle des billets (1971) | existant | tracé (supposé) d'après la table | 27 / 30 | — |
+| mad_salle_m12_acces_1 | madeleine | dénivelée écrite des escaliers mécaniques : 3 m (bulletins RATP mars 1969 et avril 1971) ; niveau : couloir d'accès élargi et approfondi ; projet de 1969 : escaliers mécaniques aboutissant à 3 m sous la chaussée | existant | tracé (supposé) d'après la table | 6 / 6 | — |
+| mad_galerie_tronchet | madeleine | largeur écrite : 5,5 m; niveau écrit; dénivelée écrite des escaliers mécaniques : 4,4 m (bulletin RATP novembre 1971) ; niveau : galerie de 5,5 m de large sous les chaussées ; escalier mécanique de 4,40 m d'élévation vers le trottoir côté pair | existant | tracé (supposé) d'après la table | 20 / 20 | — |
+| mad_tronchet_m12 | madeleine | liaison déduite (non écrite) : le bulletin titre « accès côté rue Tronchet de la station Madeleine, ligne 12 » et l'accès remplace un accès supplémentaire de la ligne 12 ; le couloir entre la salle et les quais n'est pas décrit (bulletin RATP novembre 1971) | existant | tracé (supposé) d'après la table | 52 / 88 | — |
+| mad_couloir_m12_m14 | madeleine | existence écrite (Wikipédia (fr), notice Mérimée) ; apports : « le puits de correspondance de Madeleine » (apport_ratp_patrimoine_lignes, p. 1, agy_ap_0331, lu par Antigravity, vérifié) ; « Etage -2 : Depuis M12, séparation M14 direction Aéroport d'Orly » (apport_www_ratp_fr_services_etat_equipement_met_7019_art_idfm_43898, p. 1, agy_ap_0553, lu par Antigravity, vérifié) ; « Direction : Mairie de Saint-Ouen » (apport_www_ratp_fr_services_etat_equipement_met_7019_art_idfm_43898, p. 1, agy_ap_0554, lu par Antigravity, vérifié) ; « Direction : Olympiades » (apport_www_ratp_fr_services_etat_equipement_met_7019_art_idfm_43898, p. 1, agy_ap_0556, lu par Antigravity, accepté par échantillon) ; niveau : aucun ; le couloir débouche sur la mezzanine au bas des escaliers mécaniques (niveau non écrit) | existant | tracé (supposé) d'après la table | 89 / 89 | — |
+| mad_couloirs_m8_m14 | madeleine | existence écrite (Wikipédia (fr)) | existant | tracé (supposé) d'après la table | 85 / 85 | — |
+| mad_couloirs_sortie_m8 | madeleine | largeur écrite : 3 m (bulletin RATP avril 1971) | existant | tracé (supposé) d'après la table | 84 / 84 | — |
+| mad_couloir_sortie_m8_second_quai | madeleine | largeur écrite : 3 m (bulletin RATP avril 1971) | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| con_correspondance_m1_m12 | concorde | existence écrite (Génie civil (projet du Nord-Sud, 1905), Wikipédia (fr), plan Wuhrer de 1910) ; niveau : ordre seulement : la ligne 1 passe au-dessus des lignes 8 et 12 ; station du Nord-Sud « tout près » de la station de la ligne 1, sous elle (projet 1905) | existant | non tracé (entrée d'annotation) | — | — |
+| con_acces_rue_royale_ouest | concorde | existence écrite (bulletin RATP juin 1972) | existant | non tracé (entrée d'annotation) | — | — |
+| sta_salle_m2 | stalingrad | existence écrite (Wikipédia (fr)) ; apports : « un escalier central, qui bifurque pour accéder à chaque quai » (apport_ratp_histoire_station_stalingrad, p. 1, agy_ap_0270, lu par Antigravity, vérifié) ; niveau : série d'escaliers fixes doublée d'un escalier mécanique montant ; dénivelée non écrite | existant | tracé (supposé) d'après la table | 113 / 113 | — |
+| sta_salle_m5 | stalingrad | liaison déduite (non écrite) : la salle est « à proximité de l'extrémité occidentale des quais » de la ligne 5 et les couloirs de 1942 réunissent les trois stations ; la liaison salle - quais n'est pas décrite (Wikipédia (fr)) | existant | tracé (supposé) d'après la table | 124 / 124 | — |
+| sta_couloir_sous_m7 | stalingrad | largeur écrite : 3 m; niveau écrit (bulletin RATP janvier 1972, Wikipédia (fr)) ; niveau : galerie rectiligne de près de 100 m contournant les quais M5 par le sud, puis couloir de 60 m x 3 m sous la ligne 7 (1972 ; 50 m selon Wikipédia), escalier mécanique de 5,30 m d'élévation vers le quai direction Mairie d'Ivry | existant | tracé (supposé) d'après la table | 223 / 223 | — |
+| den_m4_m6 | denfert_rochereau | largeur écrite : 3 m; dénivelée écrite des escaliers mécaniques : 7,2 m (Le chemin de fer métropolitain (1906), Génie civil, Wikipédia (de)) ; niveau : galerie de 5 m, passerelle de 3,50 m au-dessus de la ligne 4, puis volées vers la passerelle de la ligne 6 ; couloir de 3 m réservé à l'intercommunication des deux stations (1906) | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| den_sup_metro | denfert_rochereau | existence écrite (bulletins RATP) | existant | aucun quai, voie, salle placée ni sortie du modèle pour un des bouts : non tracé | — | — |
+| den_sup_rerb | denfert_rochereau | existence écrite (bulletins RATP) | existant | aucun quai, voie, salle placée ni sortie du modèle pour un des bouts : non tracé | — | — |
+| den_inf_rerb | denfert_rochereau | existence écrite (bulletins RATP) | existant | aucun quai, voie, salle placée ni sortie du modèle pour un des bouts : non tracé | — | — |
+| den_inf_metro | denfert_rochereau | existence écrite (bulletins RATP) | existant | aucun quai, voie, salle placée ni sortie du modèle pour un des bouts : non tracé | — | — |
+| cec_salle_quai_l1_vincennes | champs_elysees_clemenceau | existence écrite (bulletin RATP janvier 1975) ; niveau : salle 23,82, quais L1 27,05 (même article) ; escaliers mécaniques de 3,20 m environ | existant | tracé (supposé) d'après la table | 10 / 45 | — |
+| cec_salle_quai_l1_neuilly | champs_elysees_clemenceau | niveau écrit (bulletin RATP janvier 1975) ; niveau : « des couloirs au niveau de la salle passant sous la ligne » (1975) ; salle 3,23 m sous les quais L1 | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| cec_salle_quai_l13_ouest | champs_elysees_clemenceau | existence écrite (bulletin RATP janvier 1975) ; niveau : salle 23,82, quais L13 20,05 (même article) : 3,77 m | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| cec_salle_quai_l13_est | champs_elysees_clemenceau | existence écrite (bulletin RATP janvier 1975) ; niveau : salle 23,82, quais L13 20,05 (même article) : 3,77 m | existant | tracé (supposé) d'après la table | 22 / 53 | — |
+| cec_salle_intermediaire_superieure | champs_elysees_clemenceau | existence écrite (bulletin RATP janvier 1975) ; niveau : salle intermédiaire 23,82, salle des contrôles 29,05 (même article) : 5,23 m | existant | tracé (supposé) d'après la table | 19 / 19 | — |
+| cec_salle_superieure_sortie_1 | champs_elysees_clemenceau | existence écrite (bulletins RATP septembre 1974 et janvier 1975) ; niveau : aucune dénivelée écrite pour l'escalier mécanique compact du débouché | existant | tracé (supposé) d'après la table | 15 / 15 | — |
+| cec_entree_directe_quai_l1_vincennes | champs_elysees_clemenceau | existence écrite (bulletin RATP janvier 1975) | existant | non tracé (entrée d'annotation) | — | — |
+| mir_echanges_nord_quai_m9 | miromesnil | existence écrite (bulletin RATP mai-juillet 1973) ; niveau : « de courts couloirs à niveau » vers les quais de la ligne 9 (1973) | existant | tracé (supposé) d'après la table | 6 / 12 | — |
+| mir_billets_echanges_nord | miromesnil | existence écrite (bulletin RATP mai-juillet 1973) ; niveau : salle des billets 28,60, salles d'échanges 25,60 ; escalier mécanique de 3 m d'élévation | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| mir_echanges_nord_m13 | miromesnil | existence écrite (bulletin RATP mai-juillet 1973) ; niveau : salles 25,60, quai M13 19,35 ; escalier mécanique de 6,25 m d'élévation (1973) | existant | tracé (supposé) d'après la table | 24 / 24 | — |
+| mir_echanges_sud_quai_m9 | miromesnil | existence écrite (bulletin RATP mai-juillet 1973) ; niveau : « de courts couloirs à niveau » vers les quais de la ligne 9 (1973) | existant | tracé (supposé) d'après la table | 8 / 26 | — |
+| mir_billets_echanges_sud | miromesnil | existence écrite (bulletin RATP mai-juillet 1973) ; niveau : salle des billets 28,60, salles d'échanges 25,60 ; escalier mécanique de 3 m d'élévation | existant | tracé (supposé) d'après la table | 15 / 15 | — |
+| mir_echanges_sud_m13 | miromesnil | existence écrite (bulletin RATP mai-juillet 1973) ; niveau : salles 25,60, quai M13 19,35 ; escalier mécanique de 6,25 m d'élévation (1973) | existant | tracé (supposé) d'après la table | 21 / 21 | — |
+| mir_billets_sortie_1 | miromesnil | existence écrite (bulletin RATP mai-juillet 1973) ; niveau : rue La Boétie 32,35, sol de la salle 28,60 (même coupe) : 3,75 m | existant | tracé (supposé) d'après la table | 20 / 20 | — |
+| mir_billets_sortie_2 | miromesnil | existence écrite (bulletin RATP mai-juillet 1973) ; niveau : rue La Boétie 32,35, sol de la salle 28,60 (même coupe) : 3,75 m | existant | tracé (supposé) d'après la table | 16 / 16 | — |
+| mir_recettes_1963_sortie_3 | miromesnil | existence écrite (bulletin RATP septembre 1963) | existant | tracé (supposé) d'après la table | 12 / 12 | — |
+| mir_recettes_1963_quai_m9 | miromesnil | liaison déduite (non écrite) : la salle des recettes est « en mezzanine » de la station de la ligne 9 : la liaison aux quais n'est pas décrite (bulletin RATP septembre 1963) | existant | tracé (supposé) d'après la table | 64 / 64 | — |
+| pcy_couloir_tgi | porte_de_clichy | existence écrite (revue Travaux 2015, chroniques du prolongement de la ligne 14) ; niveau : aucune cote ; le couloir d'accès au puits TGI passe sous la boucle de la ligne 13 (écrit) ; level -4 des deux bouts (OSM) | existant | tracé (supposé) d'après la table | 6 / 6 | — |
+| pcy_escalier_balzac | porte_de_clichy | dénivelée écrite des escaliers mécaniques : 7,78 m (bulletin RATP septembre 1976) ; niveau : escalier mécanique de 7,78 m de hauteur (8 septembre 1976) | existant | non tracé (entrée d'annotation) | — | — |
+| ode_palier_quais_m4 | saint_michel_notre_dame | dénivelée écrite des escaliers mécaniques : 4,83 m (bulletin RATP juin-juillet 1972) ; niveau : escaliers de 22 et 27 marches vers les deux quais M4 (attribution non écrite) ; quais M4 11,20 m et M10 6,37 m sous le sol : 4,83 m | existant | non tracé (entrée d'annotation) | — | — |
+| ode_couloir_1972 | saint_michel_notre_dame | longueur écrite : 65 m; dénivelée écrite des escaliers mécaniques : 5,44 m (bulletins RATP novembre 1970 et juin-juillet 1972) ; niveau : couloir d'environ 65 m puis escalier mécanique de sortie de 5,44 m d'élévation (15 mai 1972) | existant | non tracé (entrée d'annotation) | — | — |
+| sl_caumartin_quai_m12 | saint_lazare_auber_opera | existence écrite (bulletin RATP septembre 1974) ; niveau : aucun : salle « en haut des escaliers existants » | existant | tracé (supposé) d'après la table | 15 / 47 | — |
+| sl_caumartin_sortie_10 | saint_lazare_auber_opera | existence écrite (bulletin RATP septembre 1974) | existant | tracé (supposé) d'après la table | 15 / 15 | — |
+| rs_couloir_m3_lilas_m4_orleans | reaumur_sebastopol | niveau écrit (bulletins RATP juillet 1966 et octobre 1967) ; niveau : descente de deux volées pour passer sous la ligne 3, puis escalier mécanique de 6,15 m d'élévation (remplaçant les trois premiers escaliers fixes, 38 marches) et escalier fixe de 15 marches jusqu'au quai L4 (1967) | existant | tracé documenté refusé par les gardes ; la boucle générique peut relier ces lignes (preuve : la table) | — | — |
+| ssd_couloir_m8m9_quai_m4 | strasbourg_saint_denis | largeur écrite : 4 m (bulletin RATP mai 1966 ; Wikipédia) ; niveau : aucune cote ; la ligne 4 est au-dessus des lignes 8 et 9 (écrit) : le couloir descend vers les lignes 8 et 9 (déduit) | existant | non tracé (entrée d'annotation) | — | — |
+| aem_escalier_mecanique_l11 | arts_et_metiers | existence écrite (bulletin RATP novembre 1963 ; RGCF 1935 ; Wikipédia) ; niveau : escalier mécanique de la ligne 11 de 4,40 m d'élévation (tableau RGCF 1935, fait cp_m10m14_f074 du lot du Chasseur de profondeurs) ; équipé de cellules en 1963 (même appareil supposé) ; niveaux nommés B1 mezzanine, B2 quais L3, B3 quais L11 | existant | non tracé (entrée d'annotation) | — | — |
+| fdr_couloir_l1_l9 | franklin_d_roosevelt | existence écrite (Wikipédia ; Génie civil 1921) ; niveau : aucune cote ni dénivelée ; la ligne 9 passe sous la ligne 1 au croisement du rond-point (ordre des tunnels, pas des stations) | existant | non tracé (entrée d'annotation) | — | — |
+| pso_quai_saint_denis_sortie_3 | porte_de_saint_ouen | existence écrite (plan des accès RATP de Porte de Saint-Ouen) ; apports : « 3 r. Leibniz Depuis le quai M 13 direction St-Denis » (apport_stations_metro_porte_de_saint_ouen_acces_plan_pdf_8b951ff107, p. 1, agy_ap_0407, lu par Antigravity, vérifié) ; « Services Tickets 1 bd Bessières » (apport_stations_metro_porte_de_saint_ouen_acces_plan_pdf_8b951ff107, p. 1, agy_ap_0405, lu par Antigravity, vérifié) ; « 2 av. de Saint-Ouen Hôpital Bichat » (apport_stations_metro_porte_de_saint_ouen_acces_plan_pdf_8b951ff107, p. 1, agy_ap_0406, lu par Antigravity, vérifié) | existant | non tracé (entrée d'annotation) | — | — |
+
+- auber_opera : bout dit appliqué : départ oui, arrivée non ; niveau écrit appliqué : oui (palier à 8.9 m) ; objets poles:saint_lazare_auber_opera:supp:couloir:doc:auber_opera:1, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_opera:2, poles:saint_lazare_auber_opera:supp:couloir:doc:auber_opera:3, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_opera:4, poles:saint_lazare_auber_opera:supp:escalier_mecanique:doc:auber_opera:extremite:1, poles:saint_lazare_auber_opera:supp:escalier_mecanique:doc:auber_opera:extremite:2, poles:saint_lazare_auber_opera:supp:escalier_mecanique:doc:auber_opera:extremite:3 ; niveau écrit : quai RER A de auber + 5,2 m (écart de deux cotes écrites sur une même figure (8,00 - 2,80)) ; désaccord gardé : longueur des trottoirs : 77 m (bulletin RATP nov.-déc. 1971), 78 m (bulletins 1972 et 1977), 70 m (brochure 1971), 75 m (blog RER A 2021) : médiane 77 m, écart 70-78 m ; désaccord gardé : ligne 3 d'Opéra : citée par le plan de 1966, absente des textes de 2019-2021 (desservie à part, voir auber_opera_m3) ; désaccord gardé : un commentaire d'usager parle de « 100 m de couloir » (confiance 0,2, non repris) ; Cette entrée trace la galerie inférieure (« DU R.E.R », 8.50 sur le schéma d'Opéra, repère non dit), partant du niveau de la salle d'échanges ; la galerie supérieure (« VERS R.E.R », 12.50) est l'entrée auber_opera_galerie_superieure. Les trois escaliers montants de l'extrémité Opéra sont dessinés au bout de la galerie, en position supposée.
+- auber_opera_galerie_superieure : bout dit appliqué : départ oui, arrivée non ; niveau écrit appliqué : oui (palier à 12.9 m) ; objets poles:saint_lazare_auber_opera:supp:escalier:doc:auber_opera_galerie_superieure:1, poles:saint_lazare_auber_opera:supp:couloir:doc:auber_opera_galerie_superieure:2, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_opera_galerie_superieure:3 ; niveau écrit : quai RER A de auber + 9,2 m (niveau de la salle d'échanges (8,00 - 2,80 = 5,20, coupe d'Auber) + écart de deux cotes d'une même figure d'Opéra (12,50 - 8,50 = 4,00)) ; désaccord gardé : longueur des trottoirs : 77 m (1971), 78 m (1972, 1977), 70 m (brochure 1971), 75 m (blog RER A 2021) : non tranché, médiane 77 m reprise en annotation ; désaccord gardé : les galeries d'accès et de correspondance arrivent sur les mezzanines (8,70 m au-dessus des quais, hl_006 et coupe d'Auber) ; la galerie supérieure tracée à 9,20 m (salle + 4,00 m du schéma d'Opéra) : écart de 0,50 m non tranché
+- auber_salle_quai_a : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:saint_lazare_auber_opera:supp:couloir:doc:auber_salle_quai_a:1, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_salle_quai_a:2, poles:saint_lazare_auber_opera:supp:couloir:doc:auber_salle_quai_a:3 ; quai « proche » de la salle : osm:relation:20380451 ; La salle est au-dessus des deux quais : « proche » / « oppose » ne servent ici qu'à relier chacun des deux quais ; une seule volée tracée pour les douze escaliers d'un côté, en position supposée.
+- auber_salle_quai_b : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:saint_lazare_auber_opera:supp:couloir:doc:auber_salle_quai_b:1, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_salle_quai_b:2, poles:saint_lazare_auber_opera:supp:couloir:doc:auber_salle_quai_b:3 ; quai « oppose » de la salle : osm:way:680119413
+- auber_mezzanine_centre_salle : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:saint_lazare_auber_opera:supp:couloir:doc:auber_mezzanine_centre_salle:1, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_mezzanine_centre_salle:2
+- auber_mezzanine_ouest_salle : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:saint_lazare_auber_opera:supp:couloir:doc:auber_mezzanine_ouest_salle:1, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_mezzanine_ouest_salle:2
+- auber_mezzanine_est_salle : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:saint_lazare_auber_opera:supp:couloir:doc:auber_mezzanine_est_salle:1, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_mezzanine_est_salle:2
+- auber_havre_caumartin : bout dit appliqué : départ oui, arrivée non ; niveau écrit appliqué : oui (palier à 8.9 m) ; objets poles:saint_lazare_auber_opera:supp:couloir:doc:auber_havre_caumartin:1, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_havre_caumartin:2, poles:saint_lazare_auber_opera:supp:couloir:doc:auber_havre_caumartin:3, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_havre_caumartin:4 ; niveau écrit : quai RER A de auber + 5,2 m (niveau de la salle d'échanges : écart de deux cotes écrites sur une même figure (8,00 - 2,80)) ; désaccord gardé : nombre d'escaliers mécaniques : 12 (bulletin 1971) ou 16 (brochure 1971)
+- auber_mathurins_havre_m9 : bout dit appliqué : départ oui, arrivée non ; niveau écrit appliqué : non ; objets poles:saint_lazare_auber_opera:supp:couloir:doc:auber_mathurins_havre_m9:1, poles:saint_lazare_auber_opera:supp:escalier:doc:auber_mathurins_havre_m9:2, poles:saint_lazare_auber_opera:supp:couloir:doc:auber_mathurins_havre_m9:3 ; La longueur écrite (40 m) est celle de la galerie oblique seule, pas du cheminement complet depuis le quai d'Auber.
+- auber_haussmann_direct : Pas de couloir direct Auber - Haussmann : le cheminement traverse la zone métro de Havre-Caumartin (niveau de la ligne 9).
+- haussmann_havre_caumartin_m9 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:saint_lazare_auber_opera:supp:escalier:doc:haussmann_havre_caumartin_m9:1, poles:saint_lazare_auber_opera:supp:couloir:doc:haussmann_havre_caumartin_m9:2 ; désaccord gardé : date de mise en service : 14 juillet 1999 (Wikipédia (fr), Construction moderne 2000) ou 12 juillet 1999 (Wikipédia (en)) ; désaccord gardé : ICI parle de la « gare Saint-Lazare » là où les autres sources disent Haussmann - Saint-Lazare (imprécision probable) ; Maillon du parcours Auber -> Havre-Caumartin -> Haussmann - Saint-Lazare : les deux gares RER communiquent « par l'intermédiaire d'un espace de la station Havre - Caumartin » (hsl_j_031) ; pas de couloir direct (auber_haussmann_direct). Départ écrit en mots (hsl_j_012, plan de la revue lu sans mesure) : côté sud de la gare, au droit de la rue de Caumartin, puis vers le sud sous la rue de Caumartin, croisant la rue de Provence, jusqu'au boulevard Haussmann ; pôle Haussmann dans la partie centrale-est de la gare, pas à l'extrémité est des quais (hsl_j_016). Tracé supposé (plus court chemin depuis le bord du hall Caumartin) ; longueur, largeur et niveau non écrits.
+- etoile_m1_m6 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : oui (palier à 48.8 m) ; objets poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_m1_m6:1 ; niveau écrit : de plain-pied
+- etoile_rer_m1_m6 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531016424:1 (M1, -0.2 m), osm:way:680326926:1 (M6, +0.9 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016424:1 (M1, -0.2 m), osm:way:680326926:1 (M6, +0.9 m)
+- etoile_m2_m1_m6 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:charles_de_gaulle_etoile:supp:escalier:doc:etoile_m2_m1_m6:1, poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_m2_m1_m6:2 ; « à peu près de moitié » : la dénivelée totale M2 - M1/M6 serait de l'ordre de 6,4 m (côté Nation) à 7 m (côté Dauphine) ; déduction, pas une valeur écrite : non imposée au tracé, comparée au rapport.
+- etoile_carnot_rer_proche : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:charles_de_gaulle_etoile:supp:escalier:doc:etoile_carnot_rer_proche:1, poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_carnot_rer_proche:2, poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_carnot_rer_proche:3 ; quai « proche » de la salle : osm:way:680326848 ; descente d'abord : volée dans l'emprise de la salle (grand axe, pied du côté du quai), puis palier au niveau du quai ; emplacement, sens et pente de la volée supposés ; variante écartée : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +4.3 m), osm:way:432807835:2 (M6, +4.2 m) ; variante écartée : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +4.3 m) ; variante écartée : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +3.5 m), osm:way:1153299773:1 (RER A, +1.1 m) ; variante écartée : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +3.1 m), osm:way:531016424:0 (M1, -2.3 m) ; variante écartée : avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +4.3 m), osm:way:432807835:2 (M6, +4.2 m) ; variante écartée : avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +4.3 m) ; variante écartée : avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +3.5 m), osm:way:1153299773:1 (RER A, +1.1 m) ; variante écartée : avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +3.1 m), osm:way:531016424:0 (M1, -2.3 m) ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +4.2 m) ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +3.1 m), osm:way:531016424:0 (M1, -2.6 m) ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +3.4 m), osm:way:1153299774:1 (RER A, +1.1 m) ; variante écartée : sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +4.2 m) ; variante écartée : sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +3.1 m), osm:way:531016424:0 (M1, -2.6 m) ; variante écartée : sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +3.4 m), osm:way:1153299774:1 (RER A, +1.1 m)
+- etoile_carnot_rer_oppose : quai « oppose » de la salle : osm:way:680326902 ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +1.6 m), osm:way:1153299774:2 (RER A, +3.7 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +3.6 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +3.3 m), osm:way:531016424:0 (M1, -1.1 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +1.6 m), osm:way:1153299774:2 (RER A, +3.7 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +3.6 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +3.3 m), osm:way:531016424:0 (M1, -1.1 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +2.8 m), osm:way:1153299774:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:432807835:2 (M6, +3.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +2.8 m), osm:way:1153299774:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:432807835:2 (M6, +3.2 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1153299773:1 (RER A, +1.1 m), osm:way:1153299774:2 (RER A, +1.1 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299773:1 (RER A, +1.1 m), osm:way:1153299774:2 (RER A, +1.1 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1153299774:1 (RER A, +1.1 m), osm:way:1153299773:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299774:1 (RER A, +1.1 m), osm:way:1153299773:1 (RER A, +1.1 m)
+- etoile_carnot_m1 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +4.2 m), osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531016424:0 (M1, +2.5 m), osm:way:680326930:0 (M6, +0.5 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326930:0 (M6, +0.7 m), osm:way:432807835:2 (M6, +0.5 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +4.2 m), osm:way:432807835:2 (M6, +4.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016424:0 (M1, +2.5 m), osm:way:680326930:0 (M6, +0.5 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326930:0 (M6, +0.7 m), osm:way:432807835:2 (M6, +0.5 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531016424:0 (M1, +1.2 m), osm:way:680434142:0 (M1, +1.3 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016424:0 (M1, +1.2 m), osm:way:680434142:0 (M1, +1.3 m) ; La fiche de 1970 dit « correspondance lignes 1 et 6 » ; seul le couloir vers le quai M1 est décrit (le quai précis n'est pas identifié dans le modèle : quai M1 le plus proche).
+- etoile_wagram_m2 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_wagram_m2:1, poles:charles_de_gaulle_etoile:supp:escalier:doc:etoile_wagram_m2:2 ; Un seul couloir est tracé pour les trois dessinés (nombre gardé en annotation).
+- etoile_wagram_rer_oppose : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_wagram_rer_oppose:1, poles:charles_de_gaulle_etoile:supp:escalier:doc:etoile_wagram_rer_oppose:2, poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_wagram_rer_oppose:3 ; quai « oppose » de la salle : osm:way:680326902 ; variante écartée : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326926:1 (M6, +4.2 m), osm:way:1153299774:1 (RER A, +2.6 m)
+- etoile_wagram_rer_proche : désaccord gardé : le texte de 2026 dit l'accès M2 - quais est et ouest (etnav_023) ; le schéma ne dessine aucun escalier de l'ensemble Wagram le long du quai est (etnav_014) : liaison non explicite, non tracée
+- etoile_friedland_rer_proche : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_friedland_rer_proche:1, poles:charles_de_gaulle_etoile:supp:escalier:doc:etoile_friedland_rer_proche:2, poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_friedland_rer_proche:3 ; quai « proche » de la salle : osm:way:680326848 ; désaccord gardé : 1971 : 4 escaliers mécaniques entre « le niveau des deux quais » et le palier (etoile_cotes_f027) ; schéma de 2026 : aucun escalier de l'ensemble Friedland le long du quai est, seulement un couloir qui le longe (etnav_016). Gardés tous deux.
+- etoile_friedland_rer_oppose : quai « oppose » de la salle : osm:way:680326902 ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326934:0 (M6, +3.5 m), osm:way:678369244:0 (M6, +4.0 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1153299773:3 (RER A, +4.2 m), osm:way:1153299774:1 (RER A, +2.3 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531016422:0 (M1, +1.1 m), osm:way:525012821:31 (M1, +3.2 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1153299773:3 (RER A, +1.1 m), osm:way:1153299774:1 (RER A, +1.1 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326934:0 (M6, +3.5 m), osm:way:678369244:0 (M6, +4.0 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299773:3 (RER A, +4.2 m), osm:way:1153299774:1 (RER A, +2.3 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016422:0 (M1, +1.1 m), osm:way:525012821:31 (M1, +3.2 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299773:3 (RER A, +1.1 m), osm:way:1153299774:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326926:0 (M6, +4.1 m), osm:way:1432363827:0 (M2, -1.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:680326923:0 (M1;M6, -3.0 m), osm:way:531016422:0 (M1, +3.3 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:525012821:31 (M1, +4.1 m), osm:way:1153299774:1 (RER A, +1.1 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:680326926:0 (M6, +4.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531016422:0 (M1, +1.2 m), osm:way:525012821:31 (M1, +3.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1153299774:1 (RER A, +1.1 m), osm:way:1153299773:1 (RER A, +1.1 m) ; avec côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; avec côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m
+- etoile_friedland_sortie2 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_friedland_sortie2:1 ; Second débouché de 1971 (avenue des Champs-Élysées, ouvert en mai 1971) : non relié à une sortie du modèle (non écrit qu'il s'agit de la sortie 1 actuelle).
+- etoile_carnot_sortie5 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:charles_de_gaulle_etoile:supp:escalier:doc:etoile_carnot_sortie5:1, poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_carnot_sortie5:2
+- etoile_hoche_friedland : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : oui (palier à 52.1 m) ; objets poles:charles_de_gaulle_etoile:supp:escalier:doc:etoile_hoche_friedland:1, poles:charles_de_gaulle_etoile:supp:couloir:doc:etoile_hoche_friedland:2 ; niveau supposé : level -1 (aucun niveau écrit ; couloir sous la place entre deux sorties voisines ; OSM met au level -1 les passages souterrains et l'entrée de l'avenue de Friedland : level -1 supposé) ; level OSM -1 : réparti entre le level 0 (sol IGN, 55.6 m) et le level -2 (quais M1/M6, 48.6 m) ; échelle commune au pôle charles_de_gaulle_etoile ; Rapprochement possible avec l'accès du terre-plein Hoche - Friedland de 1967 (etb67_010, etb67_017 ; couloirs passant par-dessus les voies M1/M6, etb67_018), non écrit.
+- etoile_friedland_hors_controle : Les « salles d'accès au métropolitain » de 1971 ne sont pas des objets du modèle : couloir non tracé, gardé en annotation.
+- nation_m9_m1_m2_m6 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; « une centaine de mètres » : valeur approchée, non imposée. Le second couloir (3 m, sens unique) complète cette entrée : un seul tracé pour les deux galeries (nombre gardé en annotation), pas d'entrée doublon.
+- nat_entree_rer_quai_a : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:nation:supp:couloir:doc:nat_entree_rer_quai_a:1, poles:nation:supp:escalier:doc:nat_entree_rer_quai_a:2, poles:nation:supp:couloir:doc:nat_entree_rer_quai_a:3 ; quai « proche » de la salle : osm:way:616349053 ; désaccord gardé : 28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total ; Une volée tracée pour le circuit d'entrée vers ce quai, nature et dénivelée non écrites.
+- nat_entree_rer_quai_b : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:nation:supp:couloir:doc:nat_entree_rer_quai_b:1, poles:nation:supp:escalier:doc:nat_entree_rer_quai_b:2, poles:nation:supp:couloir:doc:nat_entree_rer_quai_b:3 ; quai « oppose » de la salle : osm:way:616349054 ; désaccord gardé : 28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total ; La salle est placée au-dessus des quais (supposé) : « proche » / « oppose » ne servent qu'à relier chacun des deux quais.
+- nat_sortie_rer_quai_a : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:nation:supp:couloir:doc:nat_sortie_rer_quai_a:1, poles:nation:supp:escalier:doc:nat_sortie_rer_quai_a:2 ; quai « proche » de la salle : osm:way:616349053 ; désaccord gardé : 28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total ; Une volée tracée pour le circuit de sortie depuis ce quai, nature et dénivelée non écrites.
+- nat_sortie_rer_quai_b : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:nation:supp:couloir:doc:nat_sortie_rer_quai_b:1, poles:nation:supp:escalier:doc:nat_sortie_rer_quai_b:2 ; quai « oppose » de la salle : osm:way:616349054 ; désaccord gardé : 28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total ; La salle est placée au-dessus des quais (supposé) : « proche » / « oppose » ne servent qu'à relier chacun des deux quais.
+- nat_entree_metro_m1_m2_m6 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +1.7 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +1.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; désaccord gardé : 28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total ; Un tracé vers le quai M1/M2/M6 le plus proche ; le départ au milieu du quai central M2 (escalier de 3 m) n'est pas positionné.
+- nat_entree_metro_m9 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:nation:supp:escalier:doc:nat_entree_metro_m9:1, poles:nation:supp:couloir:doc:nat_entree_metro_m9:2 ; désaccord gardé : 28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total ; Tracé supposé.
+- nat_sortie_metro_m1_m2_m6 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, -1.6 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, -1.6 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:366385024:1 (M2, +3.7 m) ; désaccord gardé : 28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total ; Tracé vers le quai M1/M2/M6 le plus proche, supposé.
+- nat_sortie_metro_m9 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:nation:supp:escalier:doc:nat_sortie_metro_m9:1, poles:nation:supp:couloir:doc:nat_sortie_metro_m9:2 ; désaccord gardé : 28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total ; Tracé supposé.
+- rep_salle_quai_l5_pantin : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : oui (palier à 26.2 m) ; objets poles:republique:supp:couloir:doc:rep_salle_quai_l5_pantin:1, poles:republique:supp:escalier_mecanique:doc:rep_salle_quai_l5_pantin:2, poles:republique:supp:couloir:doc:rep_salle_quai_l5_pantin:3 ; quai précis osm:way:313420199 (direction écrite) ; arrivée au bord le plus proche de la salle ; niveau écrit : quai M5 osm:way:313420199 de republique - 5,12 m (dénivelée écrite de l'escalier mécanique (1974)) ; volée de dénivelée écrite 5,12 m (escalier mécanique compact, 21 novembre 1974) : 5.12 m au tracé ; désaccord gardé : projet 1967 : couloir de 3 m sur 14 m vers ce quai (rep_eq_019) ; bilan 1968 : deux escaliers de 3 m (rep_eq_030) : objets peut-être successifs, gardés
+- rep_salle_quai_l9_pont_de_sevres : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : oui (palier à 26.1 m) ; objets poles:republique:supp:couloir:doc:rep_salle_quai_l9_pont_de_sevres:1, poles:republique:supp:escalier_mecanique:doc:rep_salle_quai_l9_pont_de_sevres:2, poles:republique:supp:couloir:doc:rep_salle_quai_l9_pont_de_sevres:3 ; quai précis osm:way:313667931 (direction écrite) ; arrivée au bord le plus proche de la salle ; niveau écrit : quai M9 osm:way:313667931 de republique - 4,16 m (dénivelée écrite de l'escalier mécanique (1974)) ; volée de dénivelée écrite 4,16 m (escalier mécanique compact, 29 octobre 1974) : 4.16 m au tracé ; désaccord gardé : le palier au pied de l'escalier (quai L9 - 4,16 m) et la salle (quai L5 - 5,12 m) ne sont pas au même niveau au modèle (0,82 m) : volée de raccord supposée, dénivelée non écrite ; Quel quai M9 du modèle va vers Pont de Sèvres n'est pas écrit : l'autre quai de la ligne 9 porte dans OSM le nom « Métro 9 - Mairie de Montreuil » ; quai retenu par élimination (supposé).
+- rep_couloir_l11_mairie_des_lilas : quai précis osm:way:313667978 (direction écrite) ; arrivée au bord le plus proche de la salle ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:313420330:0 (M3;M5, +0.2 m), osm:way:1449404789:0 (M11, +2.0 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:756780027:3 (M11, +0.8 m), osm:way:1449404789:0 (M11, +0.9 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:756780027:3 (M11, +0.9 m), osm:way:1449404789:0 (M11, +0.9 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:313420330:0 (M3;M5, +0.2 m), osm:way:1449404789:0 (M11, +2.0 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:756780027:3 (M11, +0.8 m), osm:way:1449404789:0 (M11, +0.9 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:756780027:3 (M11, +0.9 m), osm:way:1449404789:0 (M11, +0.9 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:756780049:0 (M3;M5, +0.2 m), osm:way:313420330:1 (M3;M5, +0.2 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1449404789:1 (M11, +0.9 m), osm:way:756780027:2 (M11, +0.8 m) ; sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; avec côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; avec côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; Départ : la zone de convergence sous la ligne 5 où se rejoignent les files vers Pantin et vers Mairie des Lilas (1967) ; un seul tracé (le couloir de 80 m) ; l'ancien couloir de 3 m n'est pas tracé. Longueur écrite imposée, forme du détour supposée ; dénivelée non écrite.
+- rep_escalier_l11_1935 : Trajet non écrit (ni départ ni arrivée) : non tracé, gardé en annotation. La valeur 7,68 m est dans le lot du Chasseur (cp_m10m14_f075), hors des dossiers de faits lus par ce module.
+- pit_sa220_cr218 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1159249102:0 (M5, +3.5 m), osm:way:1123450008:0 (M5, +3.5 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1159249102:0 (M5, +2.3 m), osm:way:1123450002:3 (M7, +2.0 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1123450009:1 (M5, +0.3 m), osm:way:1123450003:1 (M7, +1.6 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1159249102:0 (M5, +3.5 m), osm:way:1123450008:0 (M5, +3.5 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1159249102:0 (M5, +2.3 m), osm:way:1123450002:3 (M7, +2.0 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1123450009:1 (M5, +0.3 m), osm:way:1123450003:1 (M7, +1.6 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1123450009:1 (M5, -0.8 m), osm:way:1123450003:1 (M7, +2.0 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1123450009:1 (M5, -0.8 m), osm:way:1123450003:1 (M7, +2.0 m) ; désaccord gardé : 9 m (légende arrondie, pit_eq_014) contre 8,92 m (différence de deux altitudes NGF écrites) : accord à l'arrondi près ; le flux de la légende (« entrant vers L6 et L7 ») contre « à la montée » dans le texte : non tranché
+- pit_cr218_quai_m6_etoile : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:place_d_italie:supp:escalier:doc:pit_cr218_quai_m6_etoile:1, poles:place_d_italie:supp:couloir:doc:pit_cr218_quai_m6_etoile:2, poles:place_d_italie:supp:couloir:doc:pit_cr218_quai_m6_etoile:3 ; quai précis osm:way:1123450011 (direction écrite) ; arrivée au bord le plus proche de la salle ; variante écartée : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1123450014:3 (M6, +0.8 m) ; volée de dénivelée écrite 5 m (escalier mécanique descendant du quai direction Charles de Gaulle - Étoile (projet 2021-2023, mise en service prévue début 2024), projet) : 6.65 m au tracé (écart +1.65 m : rapporté, non corrigé ; couloir +47,85 + 5 m = 52,85 m NGF pour le quai, contre le quai M6 du modèle)
+- pit_cr218_quai_m6_nation : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:place_d_italie:supp:escalier:doc:pit_cr218_quai_m6_nation:1, poles:place_d_italie:supp:couloir:doc:pit_cr218_quai_m6_nation:2, poles:place_d_italie:supp:couloir:doc:pit_cr218_quai_m6_nation:3 ; quai précis osm:way:1123450012 (direction écrite) ; arrivée au bord le plus proche de la salle ; variante écartée : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1123450014:2 (M6, +0.8 m), osm:way:1123450013:3 (M6, +0.8 m) ; volée de dénivelée écrite 5 m (escalier mécanique descendant du quai direction Nation (projet 2021-2023, mise en service prévue début 2024), projet) : 6.65 m au tracé (écart +1.65 m : rapporté, non corrigé ; couloir +47,85 + 5 m = 52,85 m NGF pour le quai, contre le quai M6 du modèle)
+- pit_sa220_acces_blanqui : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:place_d_italie:supp:escalier:doc:pit_sa220_acces_blanqui:1, poles:place_d_italie:supp:couloir:doc:pit_sa220_acces_blanqui:2 ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1159249102:0 (M5, +3.6 m) ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1159249102:0 (M5, +3.0 m) ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1159249102:0 (M5, +3.1 m) ; désaccord gardé : dénivelée : 4 m (légende) contre 3,43 m (altitudes NGF écrites) ; désaccord gardé : mise en service : 2023 (Wikipédia) contre début 2024 prévu (comité) ; Relie la salle au pied de l'escalier mécanique décrit par OSM (nœud d'accès de la sortie 1) : raccord supposé.
+- pit_cr218_m7 : Le nom « couloir de correspondance L7/L6 » écrit l'existence d'une liaison vers la ligne 7, mais ni son tracé, ni ses escaliers, ni le niveau des quais M7 : non tracé.
+- bas_couloir_1_8 : bout dit appliqué : départ oui, arrivée non ; niveau écrit appliqué : non ; objets poles:bastille:supp:couloir:doc:bas_couloir_1_8:1, poles:bastille:supp:couloir:doc:bas_couloir_1_8:2, poles:bastille:supp:escalier:doc:bas_couloir_1_8:3 ; « le plus long couloir piéton est sur le côté est de la place, devant l'Opéra Bastille » (Wikipédia DE) ; tracé supposé depuis le côté est de la station M1.
+- bas_couloir_1_5 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:bastille:supp:escalier:doc:bas_couloir_1_5:1, poles:bastille:supp:couloir:doc:bas_couloir_1_5:2 ; côté « sud » de bastille non appliqué : aucun quai du modèle ; désaccord gardé : côté de la station M5 : ouest (Wikipédia FR, plan de 1906) contre est (Wikipédia DE) ; Le passage au-dessus du canal n'est pas imposé au tracé (le canal n'est pas un objet du modèle).
+- bas_couloir_5_8 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:bastille:supp:couloir:doc:bas_couloir_5_8:1, poles:bastille:supp:escalier:doc:bas_couloir_5_8:2 ; côté « nord » de bastille non appliqué : aucun quai du modèle ; Couloir distinct, écrit à part (« Verbindung 5/8 ») : tracé même si M5 et M8 sont déjà reliées par la ligne 1.
+- aus_salle_m10_quai : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:gare_d_austerlitz:supp:couloir:doc:aus_salle_m10_quai:1, poles:gare_d_austerlitz:supp:escalier:doc:aus_salle_m10_quai:2 ; quai « proche » non distingué (un seul quai de la ligne dans le graphe) ; volée de dénivelée écrite 6,85 m (escaliers quai -> salle de distribution (croquis de 1977)) : 6.85 m au tracé
+- aus_salle_m10_acces_hopital : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:gare_d_austerlitz:supp:couloir:doc:aus_salle_m10_acces_hopital:1, poles:gare_d_austerlitz:supp:escalier:doc:aus_salle_m10_acces_hopital:2 ; désaccord gardé : 5,72 m (tête à 34.27) contre 5,92 m (tête à 34.47) : deux escaliers, gardés
+- gare_de_lyon_rer_m1 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:756383640:1 (M1;M5, -1.1 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:756383640:1 (M1;M5, -1.1 m) ; désaccord gardé : trottoir roulant de la galerie inférieure : 70 m (juin-août 1974) ou environ 80 m, trois appareils (sept.-oct. 1977) : valeurs d'un projet, gardées en annotation ; aucun texte récent ne dit qu'il existe, il ne sert pas de borne de longueur ; Existence : couloirs de liaison sous le fond de gare (maquette de 1977) ; sens : ligne 1 au nord-est, RER et ligne 14 au sud-ouest. Le texte de 1974 parle des lignes 1 et 5 : seule la ligne 1 est reprise. Le trottoir roulant projeté n'est pas tracé comme existant.
+- gdl_m14_passerelle : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:gare_de_lyon:supp:escalier:doc:gdl_m14_passerelle:1, poles:gare_de_lyon:supp:couloir:doc:gdl_m14_passerelle:2 ; OSM ne relie pas la ligne 14 (quai absent d'OSM : appui sur la voie du modèle). Le bout « salle d'échanges » est la zone d'accès de la ligne 14 décrite par OSM dans la salle (rapprochement par le nom, supposé). Passerelle supposée au niveau de la salle.
+- gare_du_nord_la_chapelle : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:gare_du_nord:supp:couloir:doc:gare_du_nord_la_chapelle:1, poles:gare_du_nord:supp:escalier:doc:gare_du_nord_la_chapelle:2 ; variante écartée : avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:539777606:0 (RER B, +1.3 m) ; variante écartée : avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:539777606:0 (RER B, +1.3 m) ; variante écartée : sans côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; désaccord gardé : longueur : 170 m (1976, 1982) contre 140 m (étude Ville de Paris 2020) : médiane 155 m (sigma 15 m) ; la partie principale en souterrain fait 120 m (1981), autre objet ; désaccord gardé : largeur : 3,50 m de passage (1976), 6,25 m d'ouverture de génie civil (1981), 6 m (2020) : objets différents (passage contre ouvrage) ; désaccord gardé : date d'ouverture : 1981 (bulletin 1982) contre « depuis 1993 » et « depuis les années 1990 » (Wikipédia) ; Le palier à -3,5 m n'est pas posé comme niveau du couloir : le texte ne dit pas que tout le couloir est à ce niveau. Le tracé reste le plus court chemin admissible : il n'est pas allongé pour atteindre la longueur écrite (le parcours réel n'est pas écrit) ; l'écart est rapporté.
+- montparnasse_nord_sud : désaccord gardé : couloir de 210 m x 10 à 11 m (bulletin RATP 1968) contre « couloir long de 185 m » (Apur 2005, sans doute la longueur des trottoirs) : médiane 197,5 m, écart 185-210 m ; désaccord gardé : trottoirs de 1968 : 185 m (textes RATP, Apur) contre 183 m (plan et rapport 1968, bulletin 1969) contre 180 m (avis de marché 2018) : médiane 183 m ; Décrit par OSM (surface de couloir et trottoir roulant au level -3) : annoté par mpb_galerie_trottoirs (annotations_documentees.yaml), rien tracé en plus.
+- invalides_rer_c_metro : désaccord gardé : longueur : « voisine de 200 m » (1980) contre 185 + 9 + 15 = 209 m (avant-projet 1977) ; désaccord gardé : longueur du trottoir : 168 m (prévision) ou 3 x 174 m (première version) ; TRAX de 175 m abandonné ; Décrit par OSM (trottoirs roulants, gaine) : déjà relié, rien n'est tracé par la table.
+- chatelet_les_halles_rer_m1 : désaccord gardé : trottoirs : 3 x 125 m (projet 1974) ou 154 m (1977) ; Pilote (pipeline/export/pilot_interior.py) : le couloir à trottoirs roulants est décrit par OSM ; non modifié.
+- chatelet_m1_m4_m7_m11 : désaccord gardé : largeur des trottoirs : 0,92 m (1977) ou 1 m (1968) ; Pilote : décrit par OSM (trottoirs roulants), non modifié.
+- mad_sortie_m12_ouest : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:madeleine:supp:couloir:doc:mad_sortie_m12_ouest:1, poles:madeleine:supp:escalier_mecanique:doc:mad_sortie_m12_ouest:2, poles:madeleine:supp:couloir:doc:mad_sortie_m12_ouest:3 ; quai précis osm:way:678701613 (direction écrite) ; arrivée au bord le plus proche de la salle ; volée de dénivelée écrite 7,55 m (escalier mécanique de sortie ouest de la ligne 12 (1971)) : 7.75 m au tracé (écart +0.20 m : rapporté, non corrigé) ; désaccord gardé : quel quai porte l'appareil de 7,55 m : « côté ouest (église) » lu en mots sur le plan de 1971 (cma_eq_016) ; rapprochement avec le quai ouest du modèle supposé
+- mad_sortie_m12_est : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:madeleine:supp:couloir:doc:mad_sortie_m12_est:1, poles:madeleine:supp:escalier_mecanique:doc:mad_sortie_m12_est:2, poles:madeleine:supp:couloir:doc:mad_sortie_m12_est:3 ; quai précis osm:way:678701606 (direction écrite) ; arrivée au bord le plus proche de la salle ; volée de dénivelée écrite 7,95 m (escalier mécanique de sortie est de la ligne 12 (1971)) : 7.75 m au tracé (écart -0.20 m : rapporté, non corrigé) ; désaccord gardé : 7,95 m (est) contre 7,55 m (ouest) pour le même niveau d'arrivée écrit : écart de 0,40 m non expliqué, gardé
+- mad_salle_m12_acces_1 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:madeleine:supp:couloir:doc:mad_salle_m12_acces_1:1 ; Rapprochement entre le débouché commun écrit et la sortie 1 Place de la Madeleine du modèle : supposé.
+- mad_galerie_tronchet : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : oui (palier à 30.0 m) ; objets poles:madeleine:supp:couloir:doc:mad_galerie_tronchet:1, poles:madeleine:supp:escalier:doc:mad_galerie_tronchet:2 ; niveau écrit : 4,4 m sous le sol (sol IGN au milieu) ; Longueur non écrite (largeur de la rue) ; rapprochement avec la sortie 5 Rue Tronchet du modèle supposé.
+- mad_tronchet_m12 : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:madeleine:supp:couloir:doc:mad_tronchet_m12:1, poles:madeleine:supp:escalier:doc:mad_tronchet_m12:2, poles:madeleine:supp:couloir:doc:mad_tronchet_m12:3 ; quai « proche » de la salle : osm:way:678701613
+- mad_couloir_m12_m14 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:madeleine:supp:couloir:doc:mad_couloir_m12_m14:1, poles:madeleine:supp:escalier:doc:mad_couloir_m12_m14:2
+- mad_couloirs_m8_m14 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:madeleine:supp:couloir:doc:mad_couloirs_m8_m14:1, poles:madeleine:supp:escalier:doc:mad_couloirs_m8_m14:2 ; Tracé depuis le réglage D-030 (2026-12-14) : les voies de la ligne 8 du modèle sont désormais au-dessus de la ligne 12, comme l'écrivent les textes (ordre or_001 tenu). Jusque-là non tracé (ligne 8 sous la ligne 12 au modèle).
+- mad_couloirs_sortie_m8 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:madeleine:supp:escalier:doc:mad_couloirs_sortie_m8:1, poles:madeleine:supp:couloir:doc:mad_couloirs_sortie_m8:2 ; Tracé depuis le réglage D-030 (2026-12-14) : la ligne 8 du modèle est désormais au-dessus de la ligne 12, comme l'écrivent quatre textes. Un seul couloir tracé pour les deux galeries écrites (une par quai) ; la salle des billets de la ligne 8 n'a ni niveau ni position écrits : palier et tracé supposés. Rapprochement entre le débouché commun écrit et la sortie 1 du modèle supposé.
+- mad_couloir_sortie_m8_second_quai : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:313420254:2 (M8, +2.9 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:313420254:1 (M8, +2.9 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:313420254:2 (M8, +0.8 m) ; Second couloir écrit de mad_couloirs_sortie_m8 (« un par quai ») : le quai osm:way:678701620 du modèle restait seul dans sa composante (passage entre les deux quais de la ligne 8 refusé par les gardes). Quel quai est lequel n'est pas écrit : rapprochement par élimination, supposé ; tracé et palier supposés (D-030, 2026-12-14).
+- con_correspondance_m1_m12 : Longueur, tracé et marches non écrits : non tracé. La liaison générique M1 - M12 reste refusée par les gardes (passage dessus ou dessous la voie M1 non tranché par le tracé).
+- con_acces_rue_royale_ouest : Rapprochement avec la sortie 7 Avenue Gabriel (Wikipédia) supposé ; rien à tracer.
+- sta_salle_m2 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:stalingrad:supp:escalier:doc:sta_salle_m2:1, poles:stalingrad:supp:couloir:doc:sta_salle_m2:2
+- sta_salle_m5 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:stalingrad:supp:couloir:doc:sta_salle_m5:1, poles:stalingrad:supp:escalier:doc:sta_salle_m5:2
+- sta_couloir_sous_m7 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:stalingrad:supp:couloir:doc:sta_couloir_sous_m7:1, poles:stalingrad:supp:escalier_mecanique:doc:sta_couloir_sous_m7:2 ; variante écartée : sans côté, avec niveau, bouts quais : couperait à niveau la voie osm:way:134764716:3 (M5, +1.9 m) ; variante écartée : sans côté, avec niveau, bouts composante : couperait à niveau la voie osm:way:134764716:3 (M5, +1.9 m) ; volée de dénivelée écrite 5,3 m (escalier mécanique perpendiculaire à l'axe de la station, couloir sous la ligne 7 -> quai direction Mairie d'Ivry (8 février 1972)) : 4.18 m au tracé (écart -1.12 m : rapporté, non corrigé) ; désaccord gardé : longueur du couloir sous la ligne 7 : 60 m (1972) contre 50 m (Wikipédia) ; médiane 55 m ; la galerie de 100 m environ s'y ajoute ; aucune des deux n'est imposée (tracé entre deux points du modèle) ; désaccord gardé : élévation de l'escalier : 5,30 m (1968, 1972) contre 5,27 m (1970) ; Le quai M7 direction Mairie d'Ivry n'existe pas dans le modèle : arrivée à l'appui M7 (voie). Parcours en plan (galerie au sud des quais M5) supposé.
+- den_m4_m6 : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:1244163539:8 (M4, +1.0 m), osm:way:677923266:10 (M6, +4.1 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:1244163539:8 (M4, +1.0 m), osm:way:677923266:10 (M6, +4.1 m) ; Ordre écrit appliqué au tracé : la liaison passe au-dessus des voies de la ligne 6 qu'elle croise en plan. Les 7,20 m ne sont pas imposés (somme déduite, état de 1906).
+- den_sup_metro : Le texte écrit « le métropolitain » sans ligne : rapprochement avec la ligne 4 (la plus haute des deux) supposé.
+- den_inf_metro : Rapprochement avec la ligne 4 supposé.
+- cec_salle_quai_l1_vincennes : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:champs_elysees_clemenceau:supp:escalier_mecanique:doc:cec_salle_quai_l1_vincennes:1, poles:champs_elysees_clemenceau:supp:couloir:doc:cec_salle_quai_l1_vincennes:2, poles:champs_elysees_clemenceau:supp:couloir:doc:cec_salle_quai_l1_vincennes:3 ; quai précis osm:way:394652532 (direction écrite) ; arrivée au bord le plus proche de la salle ; volée de dénivelée écrite 3,2 m (escalier mécanique montant vers le quai L1 (« 3,20 d'élévation environ », 1975)) : 3.23 m au tracé ; désaccord gardé : 3,20 m environ (élévation) contre 3,23 m (cotes) : accord à l'arrondi près ; Deux passages par quai écrits ; un seul tracé. Quel quai du modèle va vers Vincennes n'est pas écrit : quai sud, par la circulation à droite du métro (déduction).
+- cec_salle_quai_l1_neuilly : quai précis osm:way:394652539 (direction écrite) ; arrivée au bord le plus proche de la salle ; avec côté, avec niveau, bouts quais : couperait à niveau la voie osm:way:531017871:1 (M1, -2.4 m), osm:way:525012821:24 (M1, -0.8 m) ; avec côté, avec niveau, bouts composante : couperait à niveau la voie osm:way:531017871:1 (M1, -2.4 m), osm:way:525012821:24 (M1, -0.8 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531017871:1 (M1, -0.2 m), osm:way:525012821:24 (M1, +0.8 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531017871:1 (M1, +0.8 m), osm:way:525012821:24 (M1, +0.8 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531017871:1 (M1, -1.0 m), osm:way:525012821:24 (M1, +0.8 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531017871:1 (M1, -0.2 m), osm:way:525012821:24 (M1, +0.8 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531017871:1 (M1, +0.8 m), osm:way:525012821:24 (M1, +0.8 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531017871:1 (M1, -1.0 m), osm:way:525012821:24 (M1, +0.8 m) ; sans côté, avec niveau, bouts quais : couperait à niveau la voie osm:way:531017871:1 (M1, -2.4 m), osm:way:525012821:24 (M1, -2.4 m) ; sans côté, avec niveau, bouts composante : couperait à niveau la voie osm:way:531017871:1 (M1, -2.4 m), osm:way:525012821:24 (M1, -2.4 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531017871:1 (M1, +0.8 m), osm:way:525012821:24 (M1, +0.8 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531017871:1 (M1, -1.2 m), osm:way:525012821:24 (M1, +0.5 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531017871:1 (M1, +0.8 m), osm:way:525012821:24 (M1, +0.8 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:531017871:1 (M1, -1.2 m), osm:way:525012821:24 (M1, +0.5 m) ; Le passage sous les voies est écrit ; la garde type (3,1 m sous le rail) peut le refuser si le modèle n'en laisse pas la place : refus dit, jamais forcé.
+- cec_salle_quai_l13_ouest : quai précis osm:way:394652585 (direction écrite) ; arrivée au bord le plus proche de la salle ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:30097441:5 (M13, +1.9 m), osm:way:982027029:0 (M13, +4.2 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:30097441:5 (M13, +0.9 m), osm:way:982027029:0 (M13, +0.9 m) ; avec côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:30097441:4 (M13, +0.9 m), osm:way:982027029:1 (M13, +0.9 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:30097441:5 (M13, +1.9 m), osm:way:982027029:0 (M13, +4.2 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:30097441:5 (M13, +0.9 m), osm:way:982027029:0 (M13, +0.9 m) ; avec côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:30097441:4 (M13, +0.9 m), osm:way:982027029:1 (M13, +0.9 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:30097441:5 (M13, +2.4 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:30097441:5 (M13, +0.9 m), osm:way:982027029:0 (M13, +0.9 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:30097441:5 (M13, +2.4 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:30097441:5 (M13, +0.9 m), osm:way:982027029:0 (M13, +0.9 m) ; désaccord gardé : la salle est tenue à 3,23 m sous le quai L1 : avec le modèle des voies, son écart au quai L13 n'est pas 3,77 m (rapporté au tracé)
+- cec_salle_quai_l13_est : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:champs_elysees_clemenceau:supp:couloir:doc:cec_salle_quai_l13_est:1, poles:champs_elysees_clemenceau:supp:escalier_mecanique:doc:cec_salle_quai_l13_est:2, poles:champs_elysees_clemenceau:supp:couloir:doc:cec_salle_quai_l13_est:3 ; quai précis osm:way:394652586 (direction écrite) ; arrivée au bord le plus proche de la salle ; volée de dénivelée écrite 3,77 m (escaliers fixes et mécaniques quai L13 - salle (dénivelée = différence des cotes 23,82 - 20,05)) : 4.02 m au tracé (écart +0.25 m : rapporté, non corrigé) ; désaccord gardé : la salle est tenue à 3,23 m sous le quai L1 : avec le modèle des voies, son écart au quai L13 n'est pas 3,77 m (rapporté au tracé)
+- cec_salle_intermediaire_superieure : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:champs_elysees_clemenceau:supp:escalier_mecanique:doc:cec_salle_intermediaire_superieure:1, poles:champs_elysees_clemenceau:supp:couloir:doc:cec_salle_intermediaire_superieure:2 ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:531017871:0 (M1, +1.6 m), osm:way:531017871:0 (M1, +2.8 m) ; volée de dénivelée écrite 5,23 m (escalier mécanique de montée salle intermédiaire - salle des contrôles (dénivelée = différence des cotes 29,05 - 23,82)) : 5.23 m au tracé
+- cec_salle_superieure_sortie_1 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:champs_elysees_clemenceau:supp:escalier:doc:cec_salle_superieure_sortie_1:1, poles:champs_elysees_clemenceau:supp:couloir:doc:cec_salle_superieure_sortie_1:2
+- cec_entree_directe_quai_l1_vincennes : Départ non écrit : non tracé, gardé en annotation.
+- mir_echanges_nord_quai_m9 : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:miromesnil:supp:couloir:doc:mir_echanges_nord_quai_m9:1, poles:miromesnil:supp:couloir:doc:mir_echanges_nord_quai_m9:2 ; quai précis osm:way:885893840 (direction écrite) ; arrivée au bord le plus proche de la salle
+- mir_billets_echanges_nord : sans côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:142160901:53 (M9, +1.2 m) ; sans côté, sans niveau, bouts composante : couperait à niveau la voie osm:way:142160901:53 (M9, +1.2 m)
+- mir_echanges_nord_m13 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:miromesnil:supp:escalier_mecanique:doc:mir_echanges_nord_m13:1, poles:miromesnil:supp:couloir:doc:mir_echanges_nord_m13:2 ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:142160901:53 (M9, +1.2 m), osm:way:982027027:1 (M13, +3.8 m) ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:142160901:53 (M9, +1.2 m) ; variante écartée : sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:982027027:1 (M13, +3.4 m), osm:way:982027027:1 (M13, +1.0 m) ; volée de dénivelée écrite 6,25 m (escalier mécanique de 6,25 m d'élévation quai M13 - salle d'échanges (1973)) : 5.91 m au tracé (écart -0.34 m : rapporté, non corrigé) ; désaccord gardé : 5,96 m (quais), 5,98 m (rails) et 6,25 m (salle - quai M13) écrits entre les deux lignes ; le modèle des voies en met environ 1 m (rapporté) ; Deux quais M13 écrits, aucun dans le modèle : un seul tracé par salle, vers la voie M13 (appui supposé). L'écart du modèle à 6,25 m est rapporté au tracé, non corrigé.
+- mir_echanges_sud_quai_m9 : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:miromesnil:supp:couloir:doc:mir_echanges_sud_quai_m9:1, poles:miromesnil:supp:couloir:doc:mir_echanges_sud_quai_m9:2 ; quai précis osm:way:887606814 (direction écrite) ; arrivée au bord le plus proche de la salle
+- mir_billets_echanges_sud : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:miromesnil:supp:escalier_mecanique:doc:mir_billets_echanges_sud:1, poles:miromesnil:supp:couloir:doc:mir_billets_echanges_sud:2 ; descente d'abord : volée dans l'emprise de la salle (grand axe, pied du côté du quai), puis palier au niveau du quai ; emplacement, sens et pente de la volée supposés ; variante écartée : sans côté, sans niveau, bouts quais : place insuffisante ou plus de 300 m ; variante écartée : sans côté, sans niveau, bouts composante : place insuffisante ou plus de 300 m ; volée de dénivelée écrite 3 m (escalier mécanique de 3 m d'élévation salle d'échanges - salle des billets (1973)) : 3.00 m au tracé
+- mir_echanges_sud_m13 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:miromesnil:supp:couloir:doc:mir_echanges_sud_m13:1, poles:miromesnil:supp:escalier_mecanique:doc:mir_echanges_sud_m13:2 ; volée de dénivelée écrite 6,25 m (escalier mécanique de 6,25 m d'élévation quai M13 - salle d'échanges (1973)) : 5.91 m au tracé (écart -0.34 m : rapporté, non corrigé) ; désaccord gardé : 5,96 m (quais), 5,98 m (rails) et 6,25 m (salle - quai M13) écrits entre les deux lignes ; le modèle des voies en met environ 1 m (rapporté) ; Deux quais M13 écrits, aucun dans le modèle : un seul tracé par salle, vers la voie M13 (appui supposé). L'écart du modèle à 6,25 m est rapporté au tracé, non corrigé.
+- mir_billets_sortie_1 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:miromesnil:supp:escalier:doc:mir_billets_sortie_1:1, poles:miromesnil:supp:couloir:doc:mir_billets_sortie_1:2 ; volée de dénivelée écrite 3,75 m (escalier en courbe salle des billets - rue (dénivelée = différence des cotes 32,35 - 28,60)) : 5.06 m au tracé (écart +1.31 m : rapporté, non corrigé) ; La dénivelée au tracé suit le relief IGN au débouché : l'écart à 3,75 m est rapporté.
+- mir_billets_sortie_2 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:miromesnil:supp:escalier:doc:mir_billets_sortie_2:1, poles:miromesnil:supp:couloir:doc:mir_billets_sortie_2:2 ; volée de dénivelée écrite 3,75 m (escalier en courbe salle des billets - rue (dénivelée = différence des cotes 32,35 - 28,60)) : 4.68 m au tracé (écart +0.93 m : rapporté, non corrigé) ; La dénivelée au tracé suit le relief IGN au débouché : l'écart à 3,75 m est rapporté.
+- mir_recettes_1963_sortie_3 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:miromesnil:supp:escalier:doc:mir_recettes_1963_sortie_3:1, poles:miromesnil:supp:couloir:doc:mir_recettes_1963_sortie_3:2
+- mir_recettes_1963_quai_m9 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:miromesnil:supp:couloir:doc:mir_recettes_1963_quai_m9:1, poles:miromesnil:supp:escalier:doc:mir_recettes_1963_quai_m9:2
+- pcy_couloir_tgi : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:porte_de_clichy:supp:couloir:doc:pcy_couloir_tgi:1 ; désaccord gardé : six niveaux (chroniques) contre sept (Wikipédia) pour la station de la ligne 14 : le rang du niveau d'arrivée n'est pas tranché ; OSM dessine le couloir de l'accès Tribunal au level -4 jusque sous la boucle M13 (composante isolée « Tribunal de Paris ») ; il lui manque le raccord au level -4 de la station (deux nœuds OSM à 6,4 m l'un de l'autre). Ce raccord est le seul tracé ajouté (supposé) ; il doit passer sous les voies M13 avec la garde, sinon il est refusé. Le rameau de 19 m traité par congélation (écrit) est un tronçon du couloir dont la place n'est pas écrite : longueur non imposée.
+- pcy_escalier_balzac : Aucun escalier mécanique OSM n'a été rapproché avec sûreté de celui-ci ; existence actuelle non écrite : annotation seulement.
+- ode_palier_quais_m4 : désaccord gardé : 22 marches pour 4,83 m : marche de 22 cm ; 27 marches : 18 cm ; gardés ; Le modèle n'a aucun quai à Odéon et OSM n'y décrit aucun espace intérieur : non tracé.
+- ode_couloir_1972 : désaccord gardé : 6,37 m (quai M10 sous le sol) contre 5,44 m (escalier) : 0,93 m à rattraper entre le palier et le pied de l'escalier, non écrit ; Aucun quai d'Odéon dans le modèle ni aucun espace OSM : non tracé ; longueur et dénivelée gardées.
+- sl_caumartin_quai_m12 : bout dit appliqué : départ non, arrivée oui ; niveau écrit appliqué : non ; objets poles:saint_lazare_auber_opera:supp:couloir:doc:sl_caumartin_quai_m12:1, poles:saint_lazare_auber_opera:supp:escalier:doc:sl_caumartin_quai_m12:2, poles:saint_lazare_auber_opera:supp:couloir:doc:sl_caumartin_quai_m12:3
+- sl_caumartin_sortie_10 : bout dit appliqué : départ non, arrivée non ; niveau écrit appliqué : non ; objets poles:saint_lazare_auber_opera:supp:escalier:doc:sl_caumartin_sortie_10:1, poles:saint_lazare_auber_opera:supp:couloir:doc:sl_caumartin_sortie_10:2
+- rs_couloir_m3_lilas_m4_orleans : sans côté, avec niveau, bouts quais : couperait à niveau la voie osm:way:483666085:0 (M3, -2.3 m) ; sans côté, sans niveau, bouts quais : couperait à niveau la voie osm:way:483666085:0 (M3, +4.0 m), osm:way:483666081:0 (M3, +4.3 m) ; désaccord gardé : 6 + 16 + 16 + 15 = 53 marches montantes écrites ; à 0,16 m (6,15 / 38 marches, calcul), environ 8,5 m de montée, moins la descente initiale : valeurs déduites, non écrites ; désaccord gardé : 4,50 m écrits entre les rails L4 et L3 au croisement (bvd_eq_030) ; écart du modèle des voies rapporté, non corrigé ; Le palier passe sous les voies de la ligne 3 (écrit), avec la garde ; s'il ne trouve pas de place, il est refusé et la liaison générique reste.
+- ssd_couloir_m8m9_quai_m4 : désaccord gardé : projet de 1966 : largeur portée à 6 m, longueur augmentée de 16 m, nouveau débouché sur le quai L4 (bvd_eq_002, bvd_eq_003, bvd_eq_004) : projet, achèvement non écrit, non tracé comme existant ; la largeur reprise est celle de l'état existant (4 m) ; désaccord gardé : ordre écrit (ligne 4 au-dessus) contre le modèle des voies (ligne 4 sous les lignes 8 et 9) : rapporté au Modélisateur, non corrigé ; Le quai L4 direction Clignancourt n'est pas distingué ici. La liaison générique M8/M9 - M4 du modèle reste (tracé supposé, dénivelée du modèle, sens contraire à l'écrit).
+- aem_escalier_mecanique_l11 : désaccord gardé : aucune cote des lignes 3 et 11 sur une même figure (27,40 et 22,50 : deux figures, deux repères) : non soustraites ; Départ et arrivée non écrits, aucun escalier mécanique dans OSM ici : annotation seulement ; la liaison générique M3 - M11 reste.
+- fdr_couloir_l1_l9 : désaccord gardé : points d'arrêt « distants d'environ 200 m » (campagne_m1_074) : distance entre stations, pas une longueur de couloir ; non imposée ; désaccord gardé : dénivelée de la liaison générique du modèle sans appui écrit ; l'ordre écrit au croisement suggère la ligne 9 plus basse, sans valeur ; Aucune valeur à appliquer : la liaison générique M1 - M9 du modèle reste (tracé et dénivelée supposés).
+- pso_quai_saint_denis_sortie_3 : Liaison écrite non tracée : OSM ne décrit aucun quai de la ligne 13 ici (quais types supposés, D-029) et les liaisons ne s'appuient pas sur un quai supposé (D-029.3) ; liaison manquante rapportée.
+
+Écarts de longueur de plus de 30% (tracé non déformé) : auber_mathurins_havre_m9 : tracé 92 m pour 40 m écrits (+131%) ; gare_du_nord_la_chapelle : tracé 61 m pour 155 m écrits (-61%).
+
+## Salles documentées par des textes
+
+Table versionnée `data/interim/hubs/documented_halls.yaml` : 28 salles nommées par des textes publics et absentes d'OSM. Existence, nom, date (et dimensions ou niveau relatif au quai quand ils sont écrits) : documentés. Position, orientation, emprise type et niveau : supposés sauf mention, étiquetés dans `doc_part` (« écrit : … ; supposé : … »), objet `assumed`. La position vient seulement de faits écrits ou observés en mots (sortie du même nom, côté et ordre le long des quais) ; aucun schéma recopié ni mesuré. Les salles sont ajoutées après la règle d'existence (elles ne créent pas un intérieur).
+
+| salle | pôle | statut | emprise | plancher (m) | ordre écrit | notes |
+|---|---|---|---|---|---|---|
+| etoile_salle_carnot | charles_de_gaulle_etoile | placée (position, emprise et niveau supposés) | 68 m x 36 m (écrites) | 52.07 | respecté | — |
+| etoile_salle_wagram | charles_de_gaulle_etoile | placée (position, emprise et niveau supposés) | 30 m x 20 m | 52.07 | respecté | plancher +4.2 m par rapport au rail de la voie osm:way:680326926:1 (M6) sous son emprise : moins que la garde (4.4 m), position ou niveau supposés à revoir |
+| etoile_salle_friedland | charles_de_gaulle_etoile | placée (position, emprise et niveau supposés) | 30 m x 20 m (écrites) | 52.07 | respecté | salle sur l'axe de la bande ; côté nord = côté de la sortie |
+| auber_salle_echanges | saint_lazare_auber_opera | placée (emprise des quais et niveau relatif écrits ; forme exacte supposée) | 222,8 m x 22,3 m | 8.95 | — | — |
+| auber_mezzanine_centre | saint_lazare_auber_opera | placée (emprise des quais et niveau relatif écrits ; forme exacte supposée) | 26 m x 17 m | 12.45 | — | — |
+| auber_mezzanine_ouest | saint_lazare_auber_opera | placée (emprise des quais et niveau relatif écrits ; forme exacte supposée) | 26 m x 17 m | 12.45 | — | — |
+| auber_mezzanine_est | saint_lazare_auber_opera | placée (emprise des quais et niveau relatif écrits ; forme exacte supposée) | 26 m x 17 m | 12.45 | — | — |
+| haussmann_hall_caumartin | saint_lazare_auber_opera | placée (au-dessus des quais, écrit ; position en long, forme et plancher supposés) | 50,6 m x 47,4 m | 19.92 | — | — |
+| nat_salle_entree_rer | nation | placée (position, emprise et niveau supposés) | 43 m x 36 m (écrites) | 39.11 | — | — |
+| nat_salle_sortie_rer | nation | placée (position, emprise et niveau supposés) | 43 m x 36 m (écrites) | 35.85 | — | — |
+| rep_salle_correspondance_1968 | republique | placée (emprise des quais et niveau relatif écrits ; forme exacte supposée) | 10 m x 6,6 m (écrites) | 26.20 | — | — |
+| pit_salle_billets_sa220 | place_d_italie | placée (altitude NGF écrite ; position et emprise supposées) | 18 m x 10 m | 56.77 | — | — |
+| pit_couloir_cr218 | place_d_italie | placée (altitude NGF écrite ; position et emprise supposées) | 73,2 m x 4 m | 47.85 | — | — |
+| aus_salle_distribution_m10 | gare_d_austerlitz | placée (niveau écrit relativement à un quai ; position et emprise supposées) | 20 m x 10 m | 31.59 | — | — |
+| mad_salle_billets_m12 | madeleine | placée (niveau écrit relativement à un quai ; position et emprise supposées) | 20 m x 10 m | 24.12 | — | salles placées de côtés différents de la bande : à revoir |
+| mad_salle_controle_tronchet | madeleine | placée (plancher écrit sous le sol ; position et emprise supposées) | 8 m x 8 m (écrites) | 29.97 | — | salles placées de côtés différents de la bande : à revoir |
+| sta_salle_1942 | stalingrad | placée (position, emprise et niveau supposés) | 20 m x 10 m | 46.48 | — | — |
+| den_salle_corresp_sup | denfert_rochereau | non placée : toutes ses liaisons (vers le RER B, vers le métro) coupent à niveau une voie du modèle, où les rails du RER B (environ 56,8 m) et de la ligne 4 (55,3 m) ne sont qu'à 1,5 m l'un de l'autre ; une salle sans liaison ne se dessine pas ; à placer quand les voies auront l'écart écrit | — | — | — | — |
+| den_salle_corresp_inf | denfert_rochereau | non placée : toutes ses liaisons (vers le RER B, vers le métro) coupent à niveau une voie du modèle, où les rails du RER B (environ 56,8 m) et de la ligne 4 (55,3 m) ne sont qu'à 1,5 m l'un de l'autre ; une salle sans liaison ne se dessine pas ; à placer quand les voies auront l'écart écrit | — | — | — | — |
+| cec_salle_intermediaire_echanges | champs_elysees_clemenceau | placée (niveau écrit relativement à un quai ; position et emprise supposées) | 20 m x 10 m | 23.45 | — | — |
+| cec_salle_superieure_controles | champs_elysees_clemenceau | placée (niveau écrit relativement à un quai ; position et emprise supposées) | 20 m x 10 m | 28.68 | — | — |
+| mir_salle_billets_1973 | miromesnil | placée (niveau écrit relativement à un quai ; position et forme supposées) | 20 m x 11,5 m | 27.88 | — | salles placées de côtés différents de la bande : à revoir |
+| mir_salle_echanges_nord | miromesnil | placée (niveau écrit relativement à un quai ; position et emprise supposées) | 15 m x 8 m | 24.88 | — | au droit du croisement des voies M13 du modèle avec l'axe des quais M9 (écrit en mots ; position exacte supposée) ; salles placées de côtés différents de la bande : à revoir |
+| mir_salle_echanges_sud | miromesnil | placée (niveau écrit relativement à un quai ; position et emprise supposées) | 15 m x 8 m | 24.88 | — | au droit du croisement des voies M13 du modèle avec l'axe des quais M9 (écrit en mots ; position exacte supposée) ; salles placées de côtés différents de la bande : à revoir |
+| mir_salle_recettes_1963 | miromesnil | placée (position, emprise et niveau supposés) | 19,2 m x 10,3 m (écrites) | 28.65 | — | salles placées de côtés différents de la bande : à revoir |
+| ode_palier_commun | saint_michel_notre_dame | non placée : le modèle n'a aucun quai à Odéon (ni M4 ni M10) et OSM n'y décrit aucun espace intérieur : aucune bande de référence pour placer le palier, aucun bout pour ses liaisons ; à placer quand les quais d'Odéon seront dans le modèle | — | — | — | — |
+| sl_salle_caumartin_m12 | saint_lazare_auber_opera | placée (position, emprise et niveau supposés) | 20 m x 10 m | 28.51 | — | salle sur l'axe de la bande ; côté sud = côté de la sortie |
+| rs_salle_billets_1904 | reaumur_sebastopol | non placée : position le long de la rue Réaumur non écrite (entrée rue de Palestro) et niveau non écrit (seulement « au-dessus du souterrain ») ; les salles du level -1 d'OSM ne sont rapprochées avec sûreté ni par leur position (l'une est au pied des escaliers de la sortie Rue Saint-Denis) ni par leurs dimensions (15 x 14 m et 47 x 23 m contre 17,20 x 8 m) ; identité avec la salle actuelle non écrite : entrée gardée pour ce qui est écrit, rien n'est dessiné | — | — | — | — |
+
+## Objets OSM annotés par des textes
+
+Table versionnée `data/interim/hubs/documented_annotations.yaml` : 43 entrées. Les objets sont dessinés par OSM : ils reçoivent le nom écrit (s'ils n'en ont pas), le texte court, la rubrique « écrit / supposé » et les faits ; rien n'est ajouté ni déplacé. Le rapprochement entre l'objet OSM et l'objet du texte est supposé sauf mention. Les hauteurs écrites (écart de deux cotes d'une même figure, dénivelée écrite d'escalier) et les longueurs écrites sont des CONTRÔLES : écart rapporté, jamais corrigé.
+
+| annotation | pôle | objets annotés | contrôle de hauteur (écrit / modèle / écart, m) | cote écrite (écrit / modèle / écart, m) | longueur (objet / écrite, m) |
+|---|---|---|---|---|---|
+| gdl_salle_echanges | gare_de_lyon | 1 | plancher de osm:relation:9996533 (modèle) - quai supposé RER A du modèle (2 quai(s)) : 11,2 / 11.53 / +0.33<br>plancher de osm:relation:9996533 (modèle) - quai RER D du modèle (2 quai(s)) : 5 / 4.56 / -0.44<br>quai RER D du modèle (2 quai(s)) - quai supposé RER A du modèle (2 quai(s)) : 6,2 / 6.97 / +0.77 | — | — |
+| mpb_galerie_trottoirs | montparnasse_bienvenue | 2 | — | — | osm:way:679262559 (grand côté du rectangle minimal de la surface OSM) : 281 / 210 (+34%)<br>osm:way:679474667 (longueur du tracé OSM) : 186 / 183 (+2%) |
+| mpb_salle_echange_gare | montparnasse_bienvenue | 1 | plancher de osm:way:1063659669 (modèle) - plancher de osm:way:679262559 (modèle) : 4,5 / 9.08 / +4.58 | — | — |
+| gdn_mezzanine_rer | gare_du_nord | 1 | plancher de osm:relation:10172956 (modèle) - quai RER B du modèle (2 quai(s)) : 5 / 4.75 / -0.25 | — | osm:relation:10172956 (grand côté du rectangle minimal de la surface OSM) : 345 / 320 (+8%) |
+| gdn_salles_acces_sud | gare_du_nord | 2 | plancher de osm:relation:13852076 (modèle) - plancher de osm:relation:6109148 (modèle) : 3,64 / 2.79 / -0.85 | — | — |
+| ldf_salle_echanges | la_defense | 1 | — | — | osm:relation:13748517 (grand côté du rectangle minimal de la surface OSM) : 264 / 225 (+18%) |
+| ldf_faille | la_defense | 8 | haut de osm:way:1318134668 (modèle) - plancher de osm:relation:18082729 (modèle) : 20,55 / 16.97 / -3.58 | — | — |
+| ldf_emergence_grande_arche | la_defense | 4 | haut de osm:way:1317834399 (modèle) - pied de osm:way:1317834399 (modèle) : 24,73 / 17.57 / -7.16<br>haut de osm:way:1317834399 (modèle) - pied de osm:way:1317834399 (modèle) : 25 / 17.57 / -7.43 | — | — |
+| ldf_corr_rer_a | la_defense | 7 | haut de osm:way:1317834393 (modèle) - plancher de osm:way:1364246578 (modèle) : 5,67 / 6.25 / +0.58 | — | — |
+| ldf_corr_ouest | la_defense | 9 | haut de osm:way:1317846916 (modèle) - pied de osm:way:1317834380 (modèle) : 17,71 / 16.97 / -0.74 | — | — |
+| nat_ascenseur_bel_air | nation | 1 | — | — | — |
+| rep_reseau_correspondance_niveau_3 | republique | 1 | quai M5 du modèle (2 quai(s)) - plancher de osm:relation:6705357 (modèle) : 5,12 / 7.34 / +2.22 | — | — |
+| pit_escalier_sortie_blanqui | place_d_italie | 1 | haut de osm:way:1327071343 (modèle) - pied de osm:way:1327071343 (modèle) : 3,43 / 3.89 / +0.46 | — | — |
+| smn_salle_echanges | saint_michel_notre_dame | 1 | plancher de osm:relation:13760536 (modèle) - quai RER B du modèle (2 quai(s)) : 12,5 / 12.50 / +0.00<br>quai osm:way:421837409 du modèle - plancher de osm:relation:13760536 (modèle) : 6,7 / 7.31 / +0.61<br>plancher de osm:way:421837408 (modèle) - plancher de osm:relation:13760536 (modèle) : 6,6 / 5.47 / -1.13 | plancher de osm:relation:13760536 (modèle) : 21,5 / 21.42 / -0.08<br>quai RER B du modèle (2 quai(s)) : 8,9 / 8.92 / +0.02<br>quai osm:way:421837409 du modèle : 28,25 / 28.72 / +0.47<br>plancher de osm:way:421837408 (modèle) : 28,25 / 26.89 / -1.36<br>sol de référence de l'échelle (saint_michel_notre_dame, relief IGN) : 35,15 / 35.15 / +0.00 | osm:relation:13760536 (grand côté du rectangle minimal de la surface OSM) : 28 / 22 (+27%) |
+| smn_gaines_b_salle | saint_michel_notre_dame | 6 | haut de osm:way:597763138 (modèle) - pied de osm:way:597763138 (modèle) : 12,5 / 12.50 / +0.00 | — | — |
+| smn_palier_acces_sud | saint_michel_notre_dame | 2 | plancher de osm:way:602251056 (modèle) - quai RER B du modèle (2 quai(s)) : 11,3 / 12.50 / +1.20 | plancher de osm:way:602251056 (modèle) : 20,5 / 21.42 / +0.92 | osm:way:602251056 (grand côté du rectangle minimal de la surface OSM) : 23 / 22 (+2%)<br>osm:way:787482187 (longueur du tracé OSM) : 22 / 22 (+0%) |
+| smn_couloir_harpe | saint_michel_notre_dame | 2 | plancher de osm:way:1488525718 (modèle) - plancher de osm:way:602251056 (modèle) : 9 / 5.86 / -3.14 | plancher de osm:way:1488525718 (modèle) : 29,7 / 27.27 / -2.43 | osm:way:1488525718 (grand côté du rectangle minimal de la surface OSM) : 129 / 100 (+29%)<br>osm:way:1028124968 (longueur du tracé OSM) : 155 / 100 (+55%) |
+| smn_salle_cluny | saint_michel_notre_dame | 1 | — | plancher de osm:way:1028124969 (modèle) : 31,7 / 27.27 / -4.43 | osm:way:1028124969 (grand côté du rectangle minimal de la surface OSM) : 22 / 18,8 (+19%) |
+| smn_salle_petit_pont | saint_michel_notre_dame | 1 | plancher de osm:way:421837399 (modèle) - quai osm:way:421837409 du modèle : 4,45 / 1.71 / -2.74 | plancher de osm:way:421837399 (modèle) : 32,7 / 30.43 / -2.27 | osm:way:421837399 (grand côté du rectangle minimal de la surface OSM) : 19 / 10,5 (+78%) |
+| smn_acces_nord | saint_michel_notre_dame | 2 | plancher de osm:way:1182269307 (modèle) - quai RER B du modèle (2 quai(s)) : 4,8 / 8.33 / +3.53<br>plancher de osm:way:1182269304 (modèle) - plancher de osm:way:1182269307 (modèle) : 11,4 / 11.47 / +0.07 | plancher de osm:way:1182269307 (modèle) : 13,4 / 17.25 / +3.85 | osm:way:1182269307 (longueur du tracé OSM) : 58 / 50 (+16%)<br>osm:way:1028125006 (grand côté du rectangle minimal de la surface OSM) : 45 / 50 (-9%) |
+| smn_ascenseur_xavier_privas | saint_michel_notre_dame | 2 | — | — | — |
+| smn_salle_billets_m4 | saint_michel_notre_dame | 1 | plancher de osm:way:597725691 (modèle) - quai M4 du modèle (2 quai(s)) : 12 / 10.09 / -1.91 | — | — |
+| gde_salle_pas_perdus | gare_de_l_est | 3 | plancher de osm:relation:6037971 (modèle) - quai M7 du modèle (2 quai(s)) : 4,25 / 4.25 / +0.00<br>plancher de osm:relation:6037971 (modèle) - quai M4 du modèle (2 quai(s)) : 10,25 / 8.74 / -1.51<br>haut de osm:way:402515948 (modèle) - pied de osm:way:402515948 (modèle) : 3,7 / 3.75 / +0.05 | — | — |
+| gde_escaliers_m4_m7 | gare_de_l_est | 2 | quai M7 du modèle (2 quai(s)) - quai M4 du modèle (2 quai(s)) : 6 / 4.49 / -1.51<br>quai M7 du modèle (2 quai(s)) - quai M4 du modèle (2 quai(s)) : 5,65 / 4.49 / -1.16 | — | — |
+| gde_galerie_sncf | gare_de_l_est | 2 | haut de osm:way:453109411 (modèle) - quai M7 du modèle (2 quai(s)) : 4,5 / 4.25 / -0.25 | — | — |
+| bas_quai_m1_2 | bastille | 1 | — | — | — |
+| aus_salle_echanges_rer_c | gare_d_austerlitz | 2 | — | — | — |
+| ist_inv_escalier_constantine | invalides | 1 | haut de osm:way:672842295 (modèle) - pied de osm:way:672842295 (modèle) : 5,37 / 3.79 / -1.58 | — | — |
+| ist_inv_gaine | invalides | 3 | haut de osm:way:670419290 (modèle) - pied de osm:way:670419290 (modèle) : 7,75 / 4.87 / -2.88 | — | — |
+| ist_inv_galerie_trottoirs | invalides | 2 | — | — | osm:way:670419288 (longueur du tracé OSM) : 148 / 171 (-13%)<br>osm:way:670419289 (longueur du tracé OSM) : 148 / 171 (-13%) |
+| ist_inv_corresp_m8_m13 | invalides | 1 | quai M13 du modèle (2 quai(s)) - quai M8 du modèle (2 quai(s)) : 4,74 / 8.93 / +4.19 | — | — |
+| pm_salle_neuilly | porte_maillot | 2 | haut de osm:way:1318511012 (modèle) - pied de osm:way:1318511012 (modèle) : 6,2 / 7.25 / +1.05 | — | — |
+| pm_gare_rer_e | porte_maillot | 9 | quai M1 du modèle (4 quai(s)) - quai RER E du modèle (2 quai(s)) : 16,36 / 16.29 / -0.07<br>plancher de osm:relation:18092971 (modèle) - quai RER E du modèle (2 quai(s)) : 18,03 / 18.03 / +0.00 | quai RER E du modèle (2 quai(s)) : 11,77 / 11.78 / +0.01<br>plancher de osm:relation:18092971 (modèle) : 29,8 / 29.81 / +0.01<br>quai M1 du modèle (4 quai(s)) : 28,13 / 28.07 / -0.06 | — |
+| op_escaliers_m8_m3 | saint_lazare_auber_opera | 2 | haut de osm:way:1319689526 (modèle) - quai M8 du modèle (2 quai(s)) : 11,6 / 11.26 / -0.34<br>haut de osm:way:475595396 (modèle) - quai M8 du modèle (2 quai(s)) : 11,9 / 11.26 / -0.64<br>quai M3 du modèle (2 quai(s)) - quai M8 du modèle (2 quai(s)) : 10 / 11.26 / +1.26 | — | — |
+| op_sorties_m7 | saint_lazare_auber_opera | 2 | haut de osm:way:475595289 (modèle) - pied de osm:way:475595289 (modèle) : 6,05 / 6.80 / +0.75<br>haut de osm:way:475595391 (modèle) - pied de osm:way:475595391 (modèle) : 6,55 / 6.80 / +0.25 | — | — |
+| op_sortie_m3 | saint_lazare_auber_opera | 1 | haut de osm:way:475595405 (modèle) - pied de osm:way:475595405 (modèle) : 3,1 / 1.14 / -1.96 | — | — |
+| sl_couloir_bas_m12 | saint_lazare_auber_opera | 3 | haut de osm:way:701578849 (modèle) - pied de osm:way:701578849 (modèle) : 5,3 / 2.86 / -2.44 | — | — |
+| sl_escaliers_pas_perdus | saint_lazare_auber_opera | 2 | plancher de osm:way:348035138 (modèle) - plancher de osm:way:729008386 (modèle) : 4,4 / -1.48 / -5.88 | — | — |
+| jus_passages_piedroit | jussieu | 4 | quai osm:way:406229053 du modèle - quai osm:way:406229060 du modèle : 0 / 3.25 / +3.25 | — | — |
+| dur_salle_recette | duroc | 1 | — | — | — |
+| so_ascenseurs_quais | saint_ouen | 4 | sol de référence de l'échelle (saint_ouen, relief IGN) - quai M14 du modèle (2 quai(s)) : 18,3 / 18.42 / +0.12 | sol de référence de l'échelle (saint_ouen, relief IGN) : 31 / 30.67 / -0.33 | — |
+| pc_ascenseurs_quais | pont_cardinet | 2 | sol de référence de l'échelle (pont_cardinet, relief IGN) - quai M14 du modèle (2 quai(s)) : 20 / 20.67 / +0.67 | — | — |
+| sl_salle_m14 | saint_lazare_auber_opera | 1 | — | — | — |
+
+- gdl_salle_echanges : désaccord gardé : cote du sol de la salle : 25,95 (plancher, coupe p. 87, hlra_047) ou 26,10 (sol, coupe p. 18, hlra_053) : écart de 0,15 m, gardé ; les contrôles utilisent la coupe p. 18, seule à donner aussi les quais ; désaccord gardé : nombre de niveaux souterrains : 4, 5 ou 6 selon les textes (décomptes différents) ; Les deux écarts écrits (11,20 et 5,00 m) ne peuvent pas être tenus ensemble par le modèle : ses quais RER A et RER D sont à 9,1 m l'un de l'autre contre 6,20 m écrits. Aucun quai n'est déplacé ; le plancher de la salle reste celui de l'échelle (level -2, tenu aussi par le quai M1) : écarts rapportés, non corrigés.
+- mpb_galerie_trottoirs : désaccord gardé : longueur des trottoirs de 1968 : 185 m (textes RATP 1968-1977, Apur) contre 183 m (légende du plan et rapport annuel 1968, bulletin 1969) contre 180 m (avis de marché 2018) : médiane 183 m, gardés tous trois ; désaccord gardé : longueur du couloir : 210 m (bulletin RATP 1968) contre « couloir long de 185 m » (Apur 2005, sans doute la longueur des trottoirs) ; désaccord gardé : mise en service : 25 juillet 1968 (bulletin) contre 27 juillet 1968 (rapport annuel) ; désaccord gardé : démontage du trottoir rapide : septembre 2009 ou mars 2011 ; La disposition actuelle (deux files de deux trottoirs de 90 m) est une lecture probable des avis de marché, non écrite : non dessinée.
+- mpb_salle_echange_gare : désaccord gardé : hauteur des trois escaliers : 4,50 m (légende du plan de 1968, ouvrage en construction) contre « trois escaliers mécaniques de 1,50 m » (mars 1969, grandeur non dite) : non tranché, le contrôle utilise 4,50 m
+- gdn_mezzanine_rer : désaccord gardé : deux batteries de deux trottoirs mécaniques de 74 m puis 80 m le long de la paroi est (avant-projet 1976, gdn_eq_005, gdn_eq_006) : aucune source de 1981-2020 ne les cite, aucun trottoir roulant dans OSM : projet, non tracé ; désaccord gardé : surface commerciale : 3 000 m², 3 500 m² ou 4 000 m² selon les sources (objets voisins) ; désaccord gardé : accès au nord des quais : inexistants selon la FNAUT, existants mais sous-utilisés selon le maître d'ouvrage
+- gdn_salles_acces_sud : désaccord gardé : dimensions : 70 m sur 24 m écrits ; les salles OSM rapprochées font 90 m sur 39 m et 89 m sur 18 m (rectangles minimaux du modèle, pas des mesures)
+- ldf_salle_echanges : désaccord gardé : plancher : cote « (51,50) » sur la coupe de 1965 (repère non écrit) ; écart de 1,35 m avec le niveau C du CNIT (+53,14 m NGF) après réaménagement, sens non écrit : aucune des deux ne fixe le plancher ; le level -2 de l'échelle vaut 48,9 m (sol IGN de référence 52,6 m, levels -1 à -3 tassés entre le sol et les quais M1) ; Le balcon du niveau 4 n'est rapproché d'aucun objet OSM (aucune surface nommée ; emprise non écrite) : non annoté.
+- ldf_faille : désaccord gardé : largeur : 8 m (étude d'impact), espace libre minimal 7,50 m, « 80 mètres sur 10 » (presse)
+- ldf_emergence_grande_arche : désaccord gardé : niveau A : +57,74 (tableau), +57,47 (texte), +57,81 (plan) m NGF ; le contrôle utilise +57,47 (même page que +32,74)
+- ldf_corr_rer_a : désaccord gardé : point de départ : « niveau du quai de la gare CNIT » (presse) contre +32,34 m NGF, proche de la mezzanine J (+32,59) ; désaccord gardé : projet : la ligne 15 réutiliserait ce couloir avec un trottoir roulant par sens (longueur non écrite) : projet, non tracé
+- rep_reseau_correspondance_niveau_3 : La salle de correspondance documentée (salles_documentees.yaml) est placée à quai - 5,12 m ; cette surface OSM reste à son level -3 (rien n'est déplacé) : les deux sont gardés, l'écart est rapporté.
+- smn_salle_echanges : désaccord gardé : dénivelée vers le quai C Austerlitz : 6,60 m (1987) contre 6,70 m « pour chaque quai » (1988) ; désaccord gardé : profondeur « 13 m environ » (1988) contre sol (35.15) - salle (21.50) = 13,65 m (même figure) ; Les deux quais RER C sont à 1,76 m l'un de l'autre au modèle (28,65 m pour le quai du modèle, 26,89 m pour la surface OSM « Quai A », plancher abaissé sous le relief de la berge) ; le texte les met au même niveau.
+- smn_gaines_b_salle : désaccord gardé : projet 1982 : deux escaliers mécaniques par gaine ; 1987 : un, plus une place réservée ; 1988 : nombre non écrit
+- smn_palier_acces_sud : désaccord gardé : dénivelées 9 / 11,30 m (1987) contre 9,10 / 11,40 m (1988)
+- smn_couloir_harpe : désaccord gardé : longueur : « 100 m environ » contre 129 m (surface OSM) et 155 m (cheminement OSM), qui comprennent peut-être d'autres ouvrages
+- smn_salle_cluny : désaccord gardé : 18,80 x 8,50 m (texte) contre 21.00 et 17.00 portés sur le plan de la figure 46
+- smn_salle_petit_pont : désaccord gardé : dénivelée salle - quai : 4,45 m (cotes) contre escaliers de 4,60 et 4,80 m (texte)
+- smn_acces_nord : désaccord gardé : cote du couloir : (13.40) sur le profil contre (28.00) sur la coupe ; désaccord gardé : somme des dénivelées écrites (21 m) contre sol (35.20) - quai B (8.90) = 26,3 m ; désaccord gardé : projet 1982 : quatre escaliers mécaniques deux à deux en série, non réalisé tel quel
+- smn_ascenseur_xavier_privas : désaccord gardé : OSM arrête l'ascenseur au level -3 (salle) ; le texte de 1988 le fait descendre au quai central B
+- gde_salle_pas_perdus : désaccord gardé : salle des billets RATP 1,60 m sous les pas perdus (texte, gde_eq_011) contre 1 en valeurs rondes ((40) et (41) du schéma)
+- gde_escaliers_m4_m7 : désaccord gardé : 6 m côté Clignancourt contre 5,65 m côté Orléans : deux quais M4 à deux hauteurs, ou départs différents ; non tranché
+- gde_galerie_sncf : désaccord gardé : élévation 4,50 m (1975) contre 4,55 m (1970, 1972) ; désaccord gardé : date : 1970 (article de 1975) contre 29 janvier 1972 (bulletin de 1972) ; désaccord gardé : OSM : volées de 10 marches ; texte : 17 marches vers le passage métro, escaliers mécaniques vers le passage SNCF
+- bas_quai_m1_2 : Correction proposée, non faite (elle toucherait 16 objets de 10 pôles) : ne jamais classer en salle un objet railway=platform ; le rattacher aux quais du modèle.
+- ist_inv_gaine : désaccord gardé : 9 m de longueur pour 7,75 m de dénivelée contre des escaliers à 30°, qui demandent environ 13,4 m en plan : la grandeur « 9 m » n'est peut-être pas la longueur en plan ; désaccord gardé : valeurs d'avant-projet (1977) ; l'ouvrage mis en service en 1979 n'est pas chiffré
+- ist_inv_galerie_trottoirs : désaccord gardé : longueur du trottoir : 3 x 174 m (première version) contre 168 m (prévision « probable ») : valeurs de projet, médiane 171 m ; aucune longueur écrite pour l'appareil posé ; désaccord gardé : TRAX de 175 m (marché passé en 1979, projet abandonné) : autre équipement, non retenu ; désaccord gardé : un seul trottoir roulant écrit en 1979, un second de 168 m installé à partir de 1988 (lu par Opus) ; OSM en dessine deux d'environ 148 m
+- ist_inv_corresp_m8_m13 : désaccord gardé : le modèle met 9,1 m entre les quais M13 et M8 ; les textes écrivent « légèrement plus bas » et un seul escalier de 4,74 m : écart des voies du modèle, rapporté au Modélisateur (voies non touchées)
+- pm_salle_neuilly : Les levels -3 (quais M1) et -1 (quai RER C) sont tenus par des quais du modèle : aucun calage possible ; l'écart à 6,20 m est rapporté. Le second escalier mécanique écrit (de l'autre côté) n'a pas été rapproché.
+- pm_gare_rer_e : désaccord gardé : profondeur des quais RER E : « -29,23 environ du TN » (étude d'impact), 30 m (Wikipédia), « plus de 30 mètres » (presse) ; profondeur de l'ouvrage : 30 m (AFGC 2020) contre 35 m (AFGC 2021) : toutes gardées, aucune imposée ; désaccord gardé : huit escaliers par quai dont cinq mécaniques (écrit) contre quatre grands escaliers mécaniques par quai dans OSM
+- op_escaliers_m8_m3 : désaccord gardé : quais M8 - M3 : 10 m par les niveaux ronds du schéma de 1972 contre 11,60 à 11,90 m par les escaliers (la correspondance arrive peut-être sur un palier au-dessus des quais M3, non écrit) : gardés
+- op_sorties_m7 : désaccord gardé : 4,78 m (1971) contre 4,80 m (1972) pour l'escalier vers la ligne 3
+- op_sortie_m3 : désaccord gardé : schéma de 1972 : quais M3 (30), salle de contrôle (32), soit 2 en valeurs rondes, contre 3,10 m
+- sl_couloir_bas_m12 : désaccord gardé : escalier vers la rue d'Amsterdam : 8 m (projet 1971) contre 7,80 m (1974)
+- sl_escaliers_pas_perdus : OSM met la « Salle des Pas Perdus » au level -2, sous le centre commercial (level -1) ; les textes la mettent au-dessus (niveau des quais SNCF) : écart rapporté, rien corrigé.
+- jus_passages_piedroit : désaccord gardé : nombre de passages : trois (m7_023) ou quatre (dla_eq_012) ; OSM en dessine quatre : gardé, non tranché ; Le modèle des voies met les quais M10 environ 2,9 m au-dessus des quais M7, contre « au même niveau » écrit : rapporté au Modélisateur, aucun quai déplacé.
+- dur_salle_recette : Les voies M10 passent sous les voies M13 au croisement de 1937 (dlc_eq_028) : ordre des voies, pas des quais (stations en L) ; non ajouté aux ordres connus.
+- so_ascenseurs_quais : désaccord gardé : boîte de 20 m de profondeur (l14_eq_025, l14_eq_029) et station « creusée à 25 m » (l14_eq_039) : objets différents probables (quai, fond de fouille) ; non comparés ; désaccord gardé : « tunnel de correspondance » de 26 m (Wikipédia) contre ouvrage cadre de la ligne de 26 m (articles techniques) : non tracé ; La profondeur écrite du quai concerne les voies (lot du Modélisateur) : contrôle rapporté, aucun quai déplacé.
+- pc_ascenseurs_quais : désaccord gardé : boîte étanche de 21 m de profondeur (l14_eq_064) : fond de l'ouvrage, pas le quai ; non comparée ; Les trois « salles » OSM du level -1 nommées « Voie B », « Voies C et D », « Voies E et F » sont les quais de la gare SNCF : signalé, non corrigé.
+- sl_salle_m14 : désaccord gardé : la même page est publiée sous une seconde adresse (agy_ap_0534, agy_ap_0538, agy_ap_0540, agy_ap_0541) : comptée une seule fois, non citée ; Les ascenseurs M14 écrits (quai, salle -4, Cour de Rome) ne sont pas dessinés par OSM près des quais : liaison manquante, non inventée (le mécanisme des correspondances documentées ne trace pas d'ascenseur).
+
+## Contrôles écrits (dénivelées, profondeurs, ordres, niveaux nommés)
+
+Table versionnée `data/interim/hubs/written_checks.yaml` : 57 contrôles. Écart = modèle - écrit (0 dans une plage ou au-delà d'une borne tenue) ; désaccord au-delà de 1 m, ou ordre non tenu. Rien n'est corrigé.
+
+| contrôle | pôle | type | bouts ou objet | écrit | modèle | écart / verdict |
+|---|---|---|---|---|---|---|
+| sl_m14_niveau_rue | saint_lazare_auber_opera | niveau (sl_m14) | sol de référence de l'échelle (saint_lazare, relief IGN) | 0 | 32.01 m, level OSM 0 | rapporté |
+| sl_m14_niveau_salle | saint_lazare_auber_opera | niveau (sl_m14) | plancher de osm:way:683348985 (modèle) | -4 | 17.80 m, level OSM -3, 14,21 m sous la rue, 3,55 m par niveau | rapporté |
+| sl_m14_niveau_quais | saint_lazare_auber_opera | niveau (sl_m14) | quai osm:way:680572853 du modèle | -5 | 12.80 m, level OSM -4, 19,21 m sous la rue, 3,84 m par niveau | rapporté |
+| sl_m14_ordre_salle_quais | saint_lazare_auber_opera | ordre | plancher de osm:way:683348985 (modèle) au-dessus de quai osm:way:680572853 du modèle | au-dessus | +5.00 | tenu |
+| auber_ordre_rer_a_m3 | saint_lazare_auber_opera | ordre | quai M3 du modèle (2 quai(s)) au-dessus de quai RER A du modèle (2 quai(s)) | au-dessus | +26.85 | tenu |
+| auber_ordre_salle_quai | saint_lazare_auber_opera | ordre | plancher de doc:salle:auber_salle_echanges (modèle) au-dessus de quai RER A du modèle (2 quai(s)) | au-dessus | +5.20 | tenu |
+| auber_profondeur_rer_a | saint_lazare_auber_opera | dénivelée | sol de référence de l'échelle (auber, relief IGN) - quai RER A du modèle (2 quai(s)) | 30 | 29.99 | -0.01 |
+| pc_niveau_rue | pont_cardinet | niveau (pc_ascenseurs) | sol de référence de l'échelle (pont_cardinet, relief IGN) | 0 | 35.67 m, level OSM 0 | rapporté |
+| pc_niveau_salle | pont_cardinet | niveau (pc_ascenseurs) | haut de osm:node:8238115763 (modèle) | -1 | 25.33 m, level OSM -2, 10,34 m sous la rue, 10,34 m par niveau | rapporté |
+| pc_niveau_quais | pont_cardinet | niveau (pc_ascenseurs) | quai M14 du modèle (2 quai(s)) | -3 | 15.00 m, level OSM -2, 20,67 m sous la rue, 6,89 m par niveau | rapporté |
+| pc_ordre_salle_quais | pont_cardinet | ordre | haut de osm:node:8238115763 (modèle) au-dessus de quai M14 du modèle (2 quai(s)) | au-dessus | +10.33 | tenu |
+| ldf_ordre_rer_a_rer_e | la_defense | ordre | quai RER A du modèle (4 quai(s)) au-dessus de quai RER E du modèle (1 quai(s)) | au-dessus | +9.38 | tenu |
+| ldf_ordre_m1_rer_e | la_defense | ordre | quai M1 du modèle (3 quai(s)) au-dessus de quai RER E du modèle (1 quai(s)) | au-dessus | +20.10 | tenu |
+| ldf_profondeur_rer_e | la_defense | dénivelée | sol de référence de l'échelle (la_defense_grande_arche, relief IGN) - quai RER E du modèle (1 quai(s)) | 36 à … | 24.09 | -11.91 **désaccord** |
+| ldf_ordre_salle_sous_dalle | la_defense | ordre | sol de référence de l'échelle (la_defense_grande_arche, relief IGN) au-dessus de plancher de osm:relation:13748517 (modèle) | au-dessus | +3.74 | tenu |
+| pm_profondeur_rer_e_min | porte_maillot | dénivelée | sol de référence de l'échelle (porte_maillot, relief IGN) - quai RER E du modèle (2 quai(s)) | 30 à … | 27.68 | -2.32 **désaccord** |
+| pm_profondeur_rer_e_max | porte_maillot | dénivelée | sol de référence de l'échelle (porte_maillot, relief IGN) - quai RER E du modèle (2 quai(s)) | … à 35 | 27.68 | +0.00 |
+| gdl_fouille_rer_d | gare_de_lyon | dénivelée | sol de référence de l'échelle (gare_de_lyon, relief IGN) - quai RER D du modèle (2 quai(s)) | … à 23 | 12.49 | +0.00 |
+| aus_profondeur_m10 | gare_d_austerlitz | dénivelée | sol de référence de l'échelle (gare_d_austerlitz, relief IGN) - quai M10 du modèle (2 quai(s)) | 10 | 9.16 | -0.84 |
+| aus_ordre_m5_m10 | gare_d_austerlitz | ordre | quai M5 du modèle (2 quai(s)) au-dessus de quai M10 du modèle (2 quai(s)) | au-dessus | +14.14 | tenu |
+| sta_viaduc_m2 | stalingrad | dénivelée | quai M2 du modèle (2 quai(s)) - sol de référence de l'échelle (stalingrad, relief IGN) | 5 à … | 4.79 | -0.21 |
+| sta_ordre_m2_m5 | stalingrad | ordre | quai M2 du modèle (2 quai(s)) au-dessus de quai supposé M5 du modèle (2 quai(s)) | au-dessus | +19.60 | tenu |
+| sta_ordre_m2_m7 | stalingrad | ordre | quai M2 du modèle (2 quai(s)) au-dessus de quai supposé M7 du modèle (2 quai(s)) | au-dessus | +13.31 | tenu |
+| bas_ordre_m1_m5 | bastille | ordre | quai M1 du modèle (1 quai(s)) au-dessus de quai supposé M5 du modèle (2 quai(s)) | au-dessus | +5.67 | tenu |
+| livret_kleber_m6 | kleber | dénivelée | sol de référence de l'échelle (kleber, relief IGN) - quai M6 du modèle (2 quai(s)) | 6 à 7,5 | 7.13 | +0.00 |
+| livret_pasteur_m6 | pasteur | dénivelée | sol de référence de l'échelle (pasteur, relief IGN) - quai M6 du modèle (2 quai(s)) | … à 6 | 1.82 | +0.00 |
+| livret_dugommier_m6 | dugommier | dénivelée | sol de référence de l'échelle (dugommier, relief IGN) - quai M6 du modèle (2 quai(s)) | 6 à 7,5 | 7.09 | +0.00 |
+| livret_felix_faure_m8 | felix_faure | dénivelée | sol de référence de l'échelle (felix_faure, relief IGN) - quai M8 du modèle (2 quai(s)) | 6 à 7,5 | 13.58 | +6.08 **désaccord** |
+| livret_filles_du_calvaire_m8 | filles_du_calvaire | dénivelée | sol de référence de l'échelle (filles_du_calvaire, relief IGN) - quai supposé M8 du modèle (2 quai(s)) | 6 à 7,5 | 7.71 | +0.21 |
+| livret_saint_sebastien_froissart_m8 | saint_sebastien_froissart | dénivelée | sol de référence de l'échelle (saint_sebastien_froissart, relief IGN) - quai supposé M8 du modèle (2 quai(s)) | 6 à 7,5 | 8.42 | +0.92 |
+| livret_chemin_vert_m8 | chemin_vert | dénivelée | sol de référence de l'échelle (chemin_vert, relief IGN) - quai supposé M8 du modèle (2 quai(s)) | 6 à 7,5 | 11.01 | +3.51 **désaccord** |
+| livret_ledru_rollin_m8 | ledru_rollin | dénivelée | sol de référence de l'échelle (ledru_rollin, relief IGN) - quai supposé M8 du modèle (2 quai(s)) | 6 à 7,5 | 12.14 | +4.64 **désaccord** |
+| livret_jacques_bonsergent_m5 | jacques_bonsergent | dénivelée | sol de référence de l'échelle (jacques_bonsergent, relief IGN) - quai supposé M5 du modèle (2 quai(s)) | … à 6 | 5.05 | +0.00 |
+| livret_saint_marcel_m5 | saint_marcel | dénivelée | sol de référence de l'échelle (saint_marcel, relief IGN) - quai M5 du modèle (1 quai(s)) | … à 6 | 3.62 | +0.00 |
+| livret_pont_neuf_m7 | pont_neuf | dénivelée | sol de référence de l'échelle (pont_neuf, relief IGN) - quai M7 du modèle (2 quai(s)) | 6 à 7,5 | 10.67 | +3.17 **désaccord** |
+| gde_cotes_pas_perdus_1931 | gare_de_l_est | dénivelée | sol de référence de l'échelle (gare_de_l_est, relief IGN) - plancher de osm:relation:6037970 (modèle) | 3,6 | 2.07 | -1.53 **désaccord** |
+| gde_ordre_pas_perdus_m7 | gare_de_l_est | ordre | plancher de osm:relation:6037970 (modèle) au-dessus de quai M7 du modèle (2 quai(s)) | au-dessus | +4.25 | tenu |
+| gde_ordre_m5_m4 | gare_de_l_est | ordre | quai M5 du modèle (2 quai(s)) au-dessus de quai M4 du modèle (2 quai(s)) | au-dessus | +5.66 | tenu |
+| gde_ordre_m7_m4 | gare_de_l_est | ordre | quai M7 du modèle (2 quai(s)) au-dessus de quai M4 du modèle (2 quai(s)) | au-dessus | +4.49 | tenu |
+| gdn_niveau_rue | gare_du_nord | niveau (gdn) | sol de référence de l'échelle (paris_gare_du_nord, relief IGN) | 0 | 52.74 m, level OSM 0 | rapporté |
+| gdn_niveau_quais_rer | gare_du_nord | niveau (gdn) | quai RER B du modèle (2 quai(s)) | -3 | 41.70 m, level OSM -3, 11,04 m sous la rue, 3,68 m par niveau | rapporté |
+| gdn_niveau_quais_m5 | gare_du_nord | niveau (gdn) | quai M5 du modèle (1 quai(s)) | -3 | 41.28 m, level OSM -3, 11,46 m sous la rue, 3,82 m par niveau | rapporté |
+| vdf_cotes_rer_e_rer_a | val_de_fontenay_rer_a | dénivelée | aucun quai RER E du modèle - quai RER A du modèle (2 quai(s)) | 6,5 | — | non contrôlé |
+| vdf_ordre_rer_e_rer_a | val_de_fontenay_rer_a | ordre | aucun quai RER E du modèle au-dessus de quai RER A du modèle (2 quai(s)) | au-dessus | — | non contrôlé |
+| pc_profondeur_quai_m14 | pont_cardinet | dénivelée | sol de référence de l'échelle (pont_cardinet, relief IGN) - quai M14 du modèle (2 quai(s)) | 20 | 20.67 | +0.67 |
+| pdc_profondeur_quai_m14 | porte_de_clichy | dénivelée | sol de référence de l'échelle (porte_de_clichy, relief IGN) - quai M14 du modèle (2 quai(s)) | 26 | 24.63 | -1.37 **désaccord** |
+| so_profondeur_quai_m14 | saint_ouen | dénivelée | sol de référence de l'échelle (saint_ouen, relief IGN) - quai M14 du modèle (2 quai(s)) | 18,3 | 18.42 | +0.12 |
+| mso_profondeur_quai_m14 | mairie_de_saint_ouen | dénivelée | sol de référence de l'échelle (mairie_de_saint_ouen, relief IGN) - quai M14 du modèle (2 quai(s)) | 21 | 20.32 | -0.68 |
+| pds_denivele_voirie_quai | pont_de_sevres | dénivelée | sol de référence de l'échelle (pont_de_sevres, relief IGN) - quai M9 du modèle (2 quai(s)) | 7 | 6.97 | -0.03 |
+| vla_denivele_voirie_quai | villejuif_louis_aragon | dénivelée | sol de référence de l'échelle (villejuif_louis_aragon, relief IGN) - quai supposé M7 du modèle (2 quai(s)) | 8 | 9.09 | +1.09 **désaccord** |
+| auber_fouille_rer_a | saint_lazare_auber_opera | dénivelée | sol de référence de l'échelle (auber, relief IGN) - quai RER A du modèle (2 quai(s)) | … à 36 | 29.99 | +0.00 |
+| hdv_ordre_m1_m11 | hotel_de_ville | ordre | quai M1 du modèle (2 quai(s)) au-dessus de quai supposé M11 du modèle (2 quai(s)) | au-dessus | +5.92 | tenu |
+| rep_ordre_m3_m11 | republique | ordre | quai M3 du modèle (2 quai(s)) au-dessus de quai M11 du modèle (2 quai(s)) | au-dessus | +3.11 | tenu |
+| rep_ordre_m5_m11 | republique | ordre | quai M5 du modèle (2 quai(s)) au-dessus de quai M11 du modèle (2 quai(s)) | au-dessus | +10.44 | tenu |
+| rep_ordre_m8_m11 | republique | ordre | quai M8 du modèle (2 quai(s)) au-dessus de quai M11 du modèle (2 quai(s)) | au-dessus | +11.37 | tenu |
+| rep_ordre_m9_m11 | republique | ordre | quai M9 du modèle (4 quai(s)) au-dessus de quai M11 du modèle (2 quai(s)) | au-dessus | +10.39 | tenu |
+| cda_ordre_m7_m9 | chaussee_d_antin_la_fayette | ordre | quai M7 du modèle (2 quai(s)) au-dessus de quai supposé M9 du modèle (2 quai(s)) | au-dessus | +5.83 | tenu |
+
+## Liaisons verticales écrites absentes d'OSM
+
+Table versionnée `data/interim/hubs/vertical_links_written.yaml` : 14 ascenseurs ou escaliers mécaniques nommés par un document et absents d'OSM. Dessin supposé (position dite, dénivelée du modèle), sans nœud ni arc ; refusé si un bout est un quai supposé (D-029.3).
+
+| liaison | pôle | type | position | bas | dénivelée du modèle | statut |
+|---|---|---|---|---|---|---|
+| sl_m14_ascenseur_quai_1 | saint_lazare_auber_opera | ascenseur | au milieu du quai osm:way:680572853 (écrit : « milieu du quai » ; point intérieur du quai OSM) | quai osm:way:680572853 du modèle | 20,59 m | tracée (supposée : position et dénivelée) |
+| sl_m14_ascenseur_quai_2 | saint_lazare_auber_opera | ascenseur | au milieu du quai osm:way:680572855 (écrit : « milieu du quai » ; point intérieur du quai OSM) | quai osm:way:680572855 du modèle | 20,47 m | tracée (supposée : position et dénivelée) |
+| den_ascenseur_quai_nord_sortie_4 | denfert_rochereau | ascenseur | au droit de l'accès OSM osm:node:3694768615 « 4 Boulevard Saint-Jacques (Les Catacombes) » (le plus proche du bas parmi 3 accès de ce nom) | quai RER B du modèle (4 quai(s)) | 5,39 m | tracée (supposée : position et dénivelée) |
+| nat_escalier_mecanique_sortie_4 | nation | escalier_mecanique | au droit de l'accès OSM osm:node:1286575311 « 4 Boulevard Voltaire » (le plus proche du bas parmi 3 accès de ce nom) | level -1 de l'échelle de nation (modèle) | 3,69 m | tracée (supposée : position et dénivelée) |
+| pso_escalier_mecanique_quai_saint_denis_sortie_3 | porte_de_saint_ouen | escalier_mecanique | — | — | — | refusée : le bas est un quai supposé (D-029.3 : aucune liaison ne s'appuie sur un quai type, dont la position et l'altitude sont une règle) |
+| vla_ascenseurs_salle_quais | villejuif_louis_aragon | ascenseur | — | — | — | refusée : le bas est un quai supposé (D-029.3 : aucune liaison ne s'appuie sur un quai type, dont la position et l'altitude sont une règle) |
+| vla_escalier_mecanique_quai_salle | villejuif_louis_aragon | escalier_mecanique | — | — | — | refusée : le bas est un quai supposé (D-029.3 : aucune liaison ne s'appuie sur un quai type, dont la position et l'altitude sont une règle) |
+| pds_escaliers_mecaniques | pont_de_sevres | escalier_mecanique | — | — | — | refusée : position non écrite (ni accès nommé ni extrémité de quai) : « 1 à la montée quai / salle d'accueil » et « salle d'accueil / gare routière » ; rien dessiné |
+| opera_acces_mecanise_quai_m7 | saint_lazare_auber_opera | escalier_mecanique | — | — | — | refusée : position non écrite (« accès mécanisé de sortie du quai Mairie d'Ivry-Villejuif », 1988) ; OSM décrit déjà 18 escaliers mécaniques à Opéra, dont peut-être celui-ci : rien ajouté (pas de doublon) |
+| mag_ascenseur_acces_aqueduc | gare_du_nord | ascenseur | — | — | — | refusée : niveau d'arrivée non écrit (l'accès rue de l'Aqueduc double son escalier d'un ascenseur, sans dire où il descend) et accès « Aqueduc » non nommé dans OSM à Magenta : rien dessiné |
+| smn_rer_c_ascenseur_ajoute | saint_michel_notre_dame | ascenseur | — | — | — | refusée : niveaux reliés et position non écrits (« l'ajout d'un ascenseur ») ; OSM décrit déjà 2 ascenseurs au pôle, dont peut-être celui-ci : rien ajouté (pas de doublon) |
+| smn_rer_c_escaliers_mecaniques_ajoutes | saint_michel_notre_dame | escalier_mecanique | — | — | — | refusée : niveaux reliés, dénivelée et position non écrits (« deux nouveaux escaliers mécaniques ») ; OSM décrit déjà 21 escaliers mécaniques au pôle : rien ajouté (pas de doublon) |
+| den_ascenseur_quai_sud | denfert_rochereau | ascenseur | — | — | — | refusée : seul le bas est écrit (« Étage 0 : quai RER B direction Robinson/Antony/St-Rémy ») ; l'autre extrémité ne l'est pas, et « étage 0 » n'est pas un niveau absolu : rien dessiné |
+| mdl_ascenseur_m11 | mairie_des_lilas | ascenseur | — | — | — | refusée : niveaux desservis et position non écrits (pictogramme « Ascenseur » d'un livret par station) ; OSM n'en décrit aucun au pôle : liaison manquante, non inventée |
 
 ## Effet du dédoublonnage sur les douze grands pôles
 
-Objets voyageurs (couloirs, escaliers, ascenseurs, espaces) listés dans l'emprise d'un grand pôle mais rattachés à une station voisine désormais extraite, plus proche (point de station ou quai) : gare_du_nord -> chateau_landon : 47; saint_lazare_auber_opera -> madeleine : 16; saint_lazare_auber_opera -> chaussee_d_antin_la_fayette : 13; saint_lazare_auber_opera -> trinite_d_estienne_d_orves : 8; montparnasse_bienvenue -> falguiere : 4; montparnasse_bienvenue -> vavin : 4; montparnasse_bienvenue -> gaite : 1. Ces objets sont modélisés dans le pôle de la station voisine s'il passe la règle d'existence, sinon nulle part.
+Objets voyageurs (couloirs, escaliers, ascenseurs, espaces) listés dans l'emprise d'un grand pôle mais rattachés à une station voisine désormais extraite, plus proche (point de station ou quai) : gare_du_nord -> chateau_landon : 55; saint_lazare_auber_opera -> madeleine : 16; saint_lazare_auber_opera -> chaussee_d_antin_la_fayette : 13; saint_lazare_auber_opera -> trinite_d_estienne_d_orves : 8; gare_de_l_est -> chateau_landon : 6; montparnasse_bienvenue -> falguiere : 4; montparnasse_bienvenue -> vavin : 4; montparnasse_bienvenue -> gaite : 1. Ces objets sont modélisés dans le pôle de la station voisine s'il passe la règle d'existence, sinon nulle part.
+
+## Accès : apports ouverts (IDFM, Plan de voirie de Paris)
+
+Module `pipeline/export/contributed_accesses.py`, appelé ici ; détail et contrôle à la main : `reports/interior-modeler/contributed_accesses.md`. Les accès restent des objets de la partie réseau (OSM) ; leurs attributs ajoutés et leur forme sont dans `data/interim/hubs/access_contributions.parquet`, appliqué par `pipeline.export.tiles`, et les accès ajoutés dans `data/interim/parts/features_access_idfm.parquet` (sans nœud ni arc).
+- Accès IDFM (`apport_idfm_acces+apport_idfm_relations-acces`, Licence Ouverte v2.0) : 1468 rattachés aux stations du modèle, 1292 à 15 m au plus d'un accès OSM de la carte ; 1248 accès OSM « confirmés par IDFM » (nom déclaré ; 65 portent plusieurs noms) dont 115 en sortie seule et 6 en entrée seule.
+- Accès IDFM sans accès OSM à 15 m : 176 ; décisions : doublon_idfm 20, doublon_osm 64, doublon_osm_meme_nom 15, gare_voisine 1, hors_controle 62, manquant 14. Ajoutés comme points « déclaré par IDFM, non relié aux espaces intérieurs » : 14 (aucun escalier, couloir ni arc). Détail : `data/interim/interior-modeler/contributions_access_check.csv`.
+- Emprises du Plan de voirie (`apport_paris_plan-de-voirie-acces-pietons-metro-et-parkings`, ODbL) : 1151 ; données comme forme au sol à 715 accès (624 point dans l'emprise, 91 seule emprise à moins de 15 m) ; non attribuées : 48 accès entre plusieurs emprises, 1 accès dont le point tombe dans plusieurs emprises, 81 accès écartés d'une emprise revendiquée deux fois. Altitude des accès inchangée ; emprises non appariées non ajoutées.
+- Cheminements et temps de correspondance du GTFS non employés (longueurs calculées à vol d'oiseau).
+- Attribution : Accès (noms, sens d'usage, accès ajoutés) : Île-de-France Mobilités, référentiel des arrêts, jeux « Accès » et « Relations accès », Licence Ouverte v2.0 (Etalab) ; Emprises des escaliers d'accès : Ville de Paris, Plan de voirie, « Accès piétons Métro et Parkings », ODbL.
 
 ## Limites
 

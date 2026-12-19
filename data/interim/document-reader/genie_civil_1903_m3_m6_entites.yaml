@@ -1,0 +1,40 @@
+# Entités proposées par le lecteur de documents, lot genie_civil_1903_m3_m6
+# (Le Génie civil t. XLII : p. 363-364, Circulaire Sud ; p. 377-385, ligne n° 3).
+# ENTITES.yaml ne couvre que le pôle Châtelet-Les Halles : `entites` est vide dans tous les faits et `station_id` porte
+# l'identifiant de data/interim/document_campaign/etat.json (convention des lots voisins). ENTITES.yaml n'est pas modifié.
+sources:
+- archiveorg_geniecivil4219unse
+entities_used: []
+stations_id: [passy, saint_jacques, corvisart, opera, reaumur_sebastopol, villiers, pere_lachaise, gambetta]
+proposed_entities:
+- id: opera_ouvrage_commun_3_7_8
+  display_name: Ouvrage commun aux lignes 3, 7 et 8 sous la place de l'Opéra (projet 1903)
+  type: structure
+  alias: [Ouvrage de superposition des trois lignes à la place de l'Opéra, ouvrage commun aux trois lignes, ouvrage de croisement]
+  station: opera
+  note: fig. 5 à 8 ; piliers a à f, trois massifs de fondation (cote 15, arase 24,10) ; deux planchers métalliques
+- id: m8_tetes_opera_1903
+  display_name: Têtes de souterrain de la ligne Auteuil - Opéra dans l'ouvrage commun (murs pignons entre piliers b-c et e-f)
+  type: structure
+  alias: [murs pignons de la ligne Auteuil-Opéra]
+  station: opera
+  part_of: opera_ouvrage_commun_3_7_8
+  note: intrados des voûtes 33,00, 18,00 et 28,03 (texte p. 381) ; la ligne 7 a une seule voûte de tête, intrados 33,18
+- id: m3_m4_croisement_sebastopol
+  display_name: Traversée de la ligne 4 par la ligne 3 au boulevard de Sébastopol (planchers métalliques)
+  type: structure
+  alias: [Traversée de la ligne n° 4, passage sous la Transversale Nord-Sud]
+  station: reaumur_sebastopol
+  note: fig. 16 à 18 ; sol 35,63, rail M4 28,78, rail M3 24,28
+- id: m3_traversee_collecteur_clichy
+  display_name: Traversée du collecteur de Clichy par la ligne 3, carrefour Auber - Scribe
+  type: structure
+  alias: [Traversée du collecteur de Clichy]
+  station: null
+  note: fig. 13 à 15 ; interstation Havre-Caumartin - Opéra ; aucune station_id
+- id: m3_gambetta_stations_1905
+  display_name: Stations terminus « départ » et « arrivée » de la place Gambetta (boucle de 1905)
+  type: platform
+  alias: [STATION (DÉPART), STATION (ARRIVÉE), stations terminus de la place Gambetta]
+  station: gambetta
+  note: fig. 24, plan sans cote ; la demi-station nord devenue terminus 3 bis (voir campagne_m3)

@@ -1,0 +1,38 @@
+# Entités : lot histolab_m7_villejuif (lecteur de documents, 2026-12-13).
+# Revues RATP du portail ratp.histolab.fr, sous droits : seuls des faits sont repris, aucune image.
+# ENTITES.yaml ne couvre que le pôle Châtelet-Les Halles : `entites` reste vide et `station_id` donne l'identifiant
+# de data/interim/document_campaign/etat.json, comme dans les lots voisins. ENTITES.yaml n'est pas modifié.
+sources:
+- histolab_ratp_per001_198207
+- histolab_ratp_per003_198407
+- histolab_ratp_per003_198504   # lu, aucun fait nouveau (pas de plan coté)
+entities_used: []
+station_ids_used:
+- le_kremlin_bicetre
+- villejuif_leo_lagrange
+- villejuif_paul_vaillant_couturier
+- villejuif_louis_aragon
+- maison_blanche
+- pre_saint_gervais
+observed_alias:
+- station_id: villejuif_leo_lagrange
+  alias: ["Villejuif I", "VILLEJUIF I"]
+- station_id: villejuif_paul_vaillant_couturier
+  alias: ["Villejuif II", "VILLEJUIF II"]
+- station_id: villejuif_louis_aragon
+  alias: ["Villejuif III", "VILLEJUIF III"]
+- station_id: le_kremlin_bicetre
+  alias: ["Kremlin-Bicêtre", "Kremlin - Bicêtre"]
+proposed_entities:
+- id: m7_ouvrage_babeuf
+  display_name: Ventilation et ouvrage d'épuisement « Babeuf » (tunnel de garage au sud du Kremlin-Bicêtre)
+  type: structure_annexe
+  alias: [BABEUF]
+  station: le_kremlin_bicetre
+  note: illustration 17 du numéro de 1982 (PDF p. 15) ; puits de 13,60 m coté
+- id: m7_debranchement_maison_blanche
+  display_name: Ouvrages de débranchement des voies 1 et 2 au sud de Maison Blanche (saut-de-mouton)
+  type: tunnel
+  alias: [ouvrage de débranchement voie 1, ouvrage de débranchement voie 2]
+  station: maison_blanche
+  note: illustrations 12 et 13 du numéro de 1982 (PDF p. 13), cotes de rail 40.63 et 35.88

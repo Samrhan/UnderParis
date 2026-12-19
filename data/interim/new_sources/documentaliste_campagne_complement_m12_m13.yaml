@@ -1,0 +1,147 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lot de complément complement_m12_m13
+# (stations des lignes 12 et 13 non traitées par le lot m12_m13_m14, et rattrapage des pistes Antigravity m2_1, m2_2, m3_1).
+# Consultation : 2026-12-13. acces : ok / inaccessible (robots.txt, 403, compte exigé) / introuvable (404).
+# republiable porte sur le DOCUMENT (D-016) ; licence inconnue = non.
+# Déjà au registre et réutilisés sans retéléchargement : wikipedia_fr (pages en cache dans data/raw/wikipedia/fr/),
+# histolab_ratp_per001_197309, _197411, _197609, _197611, _197704, _198007 (PDF en cache, articles sur les prolongements de la
+# ligne 13 lus par ce lot), archiveorg_travauxpublicsch00vanb (Van Bonn 1910, traversée sous la Seine : déjà entièrement exploité
+# par vague3 et chasseur v4, rien ajouté), vie_publique_cgedd_loti_m13 (relu : rien sur l'intérieur des stations de 2008).
+sources:
+- id: archiveorg_electrical-magazine-vol-12
+  title: 'The Electrical Magazine and Engineering Monthly, vol. XII (juillet-décembre 1909), « The Paris Metropolitan Railway » (p. 23-29 et suite p. 66 : tubes du Nord-Sud sous la Seine)'
+  url: https://archive.org/details/electrical-magazine-and-engineering-monthly-vol-12
+  format: texte OCR djvu (numérisation Google)
+  license: inconnue (revue londonienne de 1909, aucune licence indiquée sur archive.org)
+  republishable: non
+  date: '2026-12-13'
+  sha256: b45aeeade63d0e06b56c2ef1b90109684497d7406fe2db55057c385030f866cd
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_electrical-magazine-vol-12/djvu.txt
+  expected_contribution: texte descriptif
+  useful_pages: '28 (station de la rue d''Amsterdam en béton armé), 66 (tubes : entraxe 7 à 13 m, longueurs 538 et 548 m, diamètres 5,00 et 5,24 m, pentes)'
+  note: Trouvé par la recherche plein texte d'archive.org. 5 faits. Le PDF (66 Mo) n'a pas été téléchargé ; le plan et le profil des tubes (fig. 13-14) y sont.
+- id: archiveorg_sim_scientific-american-supplement_1910-02-05
+  title: 'Scientific American Supplement, vol. 69, n° 1779 (5 février 1910) : article sur les tubes du Nord-Sud sous la Seine, avec profil'
+  url: https://archive.org/details/sim_scientific-american-supplement_1910-02-05_69_1779
+  format: texte OCR djvu
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: a8a96dcb117f227050a3ae7de9117acc0538dcc9b3c2f39d61827bb469b88792
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_sim_scientific-american-supplement_1910-02-05/djvu.txt
+  expected_contribution: profil en long
+  note: 'Criblé : légende « distance between centers of the two tubes varies from 23 to 43 feet », concordante avec Electrical Magazine (7 à 13 m). Aucun fait ajouté. Un profil d''un tube figure dans le PDF (non téléchargé).'
+- id: archiveorg_recherche_fts_complement_m12_m13
+  title: 'archive.org : recherches plein texte (service_backend=fts) sur le Nord-Sud (Seine, La Fourche, ascenseurs)'
+  url: https://archive.org/services/search/beta/page_production/
+  format: JSON
+  license: sans objet
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_recherche/
+  note: 'Fichiers fts_complement_m12_m13_<hash>.json (5 requêtes). Aucun volume du Génie civil 1909-1913 ni de La Nature 1910-1912 sur archive.org (identifiants geniecivil* et le-genie-civil-vol-* listés : rien entre les t. 53 et 86).'
+- id: apur_paris_projet_03
+  title: 'Apur, Paris Projet n° 3, « Le sous-sol de Paris et l''urbanisme » (vers 1970)'
+  url: https://www.apur.org/sites/default/files/documents/publication/etudes/paris_projet_03.pdf
+  format: PDF (98 p., texte)
+  license: inconnue (droits réservés Apur)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 538b3e81b92ec67ba8f41d09954ed93f8768d01713168a87ffee41ffeb19a430
+  access: ok
+  access_state: ok
+  file: data/raw/apur_paris_projet_03/paris_projet_03.pdf
+  expected_contribution: texte descriptif
+  useful_pages: 'PDF p. 34 (antenne de Villiers à 3-9 m ; gabarit type George V, déjà connu), p. 35 (RER : déjà connu)'
+  note: Piste Antigravity m2_2. 1 fait (Villiers).
+- id: hal_tel_01223241
+  title: 'Thèse HAL tel-01223241, « Approche topographique historique du sous-sol parisien : 1800-2000. La ville épaisse »'
+  url: https://theses.hal.science/tel-01223241/document
+  format: PDF (415 p.)
+  license: inconnue (thèse déposée sur HAL, licence non relevée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: f92035b21dda55a39b452565b3d30a9c1f81f286531d9bc94e95250193a9687f
+  access: ok
+  access_state: ok
+  file: data/raw/hal_tel_01223241/document.pdf
+  expected_contribution: texte descriptif
+  note: 'Piste Antigravity m2_2. Criblée par mots-clés (stations des lignes 2 et 3 + profondeur/cote) : relief et remblais, rien sur les stations. Aucun fait.'
+- id: pop_merimee_metro_stations
+  title: 'POP (Mérimée) : notices des stations protégées (PA00086750 Barbès-Rochechouart et 14 autres notices des pistes m2_1, m2_2, m3_1)'
+  url: https://pop.culture.gouv.fr/notice/merimee/PA00086750
+  format: HTML
+  license: Etalab 2.0 (contenus du site, sauf mention contraire)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 0cf58f757c92fa0f3645f3365492dbd32ad8a65fc4627ef576429caf6e6e07f8
+  access: ok
+  access_state: ok
+  file: data/raw/pop_merimee/PA00086750.html
+  note: Une notice téléchargée (les 15 répondent 200). Les notices reprennent l'arrêté de protection des accès (édicules Guimard) ; rien sur l'intérieur. Aucun fait.
+- id: web_structurae_ligne2
+  title: 'Structurae : fiche « Ligne 2 du Métro de Paris »'
+  url: https://structurae.net/fr/ouvrages/ligne-2-du-metro-de-paris
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: b43e0a1cbe55f0d47ccf18ad5463fec3624ab972069e60a867494725e5f75cb8
+  access: ok
+  access_state: ok
+  file: data/raw/web_structurae_ligne2/page.html
+  note: Piste m2_1. Fiche générique (date, arrondissements, photos). Aucun fait.
+- id: hal_05752763
+  title: 'HAL hal-05752763 : présentation de l''exposition « Du premier métro au Grand Paris Express »'
+  url: https://hal.science/hal-05752763
+  format: HTML (notice)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: ec24ed919b79d41dd52aeefdf0b8f8ede68fdcb665a514bf05c4bf33c372045c
+  access: ok
+  access_state: ok
+  file: data/raw/hal_05752763/notice.html
+  note: Pistes m2_2 et m3_1 (annoncée comme « profils géologiques historiques des lignes »). Notice d'une présentation de catalogue, pas de profils. Aucun fait.
+- id: hal_01704730
+  title: 'HAL hal-01704730 : « Experimental characterization of the constitutive materials of an old masonry vaulted tunnel of the Paris subway system »'
+  url: https://hal.science/hal-01704730
+  format: HTML (notice)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: e141591f8be3f432d69dc5b64ee2188a4ec20956db1c4b70127bb98ec1ff2f56
+  access: ok
+  access_state: ok
+  file: data/raw/hal_01704730/notice.html
+  note: Piste m2_2. Matériaux de maçonnerie, sans station ni profondeur. Aucun fait.
+- id: histolab_7T267
+  title: 'Archives RATP, cote 7T267 : accès aux stations de la ligne 3 (1953-1975), notice archivistique'
+  url: https://ratp.histolab.fr/index.php/anatole-france-arts-et-metiers-bourse-europe-gallieni-gambetta-havre-caumartin
+  format: HTML (notice)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4aedb14c14394558f11700cd6ccab2c93717f36988654021ab6a89797263dd1b
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_7T267/notice.html
+  note: Piste m3_1. Boîte d'archives non numérisée (consultation sur place). Aucun fait.
+- id: pref_idf_dp_l11_2016
+  title: 'Préfecture IDF : dossier de presse « Prolongement et modernisation de la ligne 11 » (12/12/2016)'
+  url: https://www.prefectures-regions.gouv.fr/content/download/31032/201202/file/DP_Ligne11_12122016.pdf
+  format: null
+  license: null
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'Piste m2_1. La page renvoie « Accès refusé » avec formulaire d''identification (compte exigé) : non contourné. La réponse HTML est gardée dans data/raw/pref_idf_dp_l11_2016/reponse.html (sha256 57d3ddc9c9483436858df5e541ed43846ea5a8bfaeb926947f9a2606eb1bc32f).'

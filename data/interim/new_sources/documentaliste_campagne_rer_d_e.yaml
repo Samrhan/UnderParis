@@ -1,0 +1,371 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots rer_d, rer_e_1 et rer_e_2
+# (nom de livrable : rer_d_e). Consultation : 2026-12-13.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable / bloque.
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Documents déjà déclarés par d'autres lots et relus ici (pas redéclarés, leurs id sont repris dans les faits) :
+#   igedd_ae_eole_defense_2015 (documentaliste_poles ; copie locale supplémentaire data/raw/igedd_ae_eole_ladefense_2015/avis.pdf,
+#     SHA-256 c008208e…860d), pref_idf_eole_dp_tunnelier (documentaliste_poles), igedd_decision_porte_maillot_eole_2018 et
+#     afgc_porte_maillot_2021 (documentaliste_campagne_rer_c ; copies locales data/raw/igedd_decision_porte_maillot_2018/ et
+#     data/raw/docs/afgc_porte_maillot_2021/11-Gare-de-la-Porte-Maillot.pdf, même SHA-256), igedd_decision_requalif_gdl et
+#     igedd_ae_pole_vdf_2021 (documentaliste_campagne_rer_a ; copies data/raw/docs/igedd_decision_requalification_gdl/ et
+#     data/raw/docs/igedd_ae_val_de_fontenay_2021/), iesf_eole_2020 (SOURCES.yaml : relu, coupe p. 15 exploitée),
+#     web_structurae_hsl et web_structurae_magenta (SOURCES.yaml ; recopiés par erreur sous data/raw/docs/structurae_hsl/ et
+#     data/raw/docs/structurae_magenta/, sans apport).
+sources:
+- id: igedd_decision_eole_ladefense_2014
+  title: 'Autorité environnementale (CGEDD) : décision n° 009481-01 du 16 janvier 2014 après examen au cas par cas, permis de construire
+    de la gare « EOLE La Défense » (5 p.)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/140116_decision_EOLE_-_La_Defense_validee_cle6d6e47.pdf
+  format: PDF (5 p., texte)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: dc9ec29778243bf1c5990a3755173d6d1c8967a22468d9c5c60d64edd21a3ad4
+  access: ok
+  access_state: ok
+  file: data/raw/igedd_decision_eole_ladefense_2014/decision.pdf
+  note: 'Seule profondeur des quais avec objet et référence explicites pour La Défense : quais « à -37 mètres » sous le parvis (p. 3).'
+  expected_contribution: texte descriptif (profondeur des quais)
+  useful_pages:
+  - page_pdf: 3
+    nature: quais à -37 m sous le parvis de La Défense
+- id: igedd_ae_eole_2016
+  title: 'Autorité environnementale (CGEDD) : avis délibéré du 23 novembre 2016, RER E Eole 2e section (loi sur l''eau, DUP modificative),
+    75-78-92 (28 p.)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/161123_-_rer_e_eole_2eme_section_loi_sur_l_eau_et_modification_de_dup_75-78-92_-_delibere_cle0e1555.pdf
+  format: PDF (28 p., texte)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 89988260574c675bebdece214005e633ce9eb8eefe734ae7a46c93c57a07df39
+  access: ok
+  access_state: ok
+  file: data/raw/igedd_ae_eole_2016/avis.pdf
+  note: Porte sur la section Nanterre - Mantes (surface, Seine, saut-de-mouton). Aucune donnée sur les gares souterraines. Sans apport.
+  expected_contribution: aucun
+- id: jngg2026_paso_magenta
+  title: 'Djebroun et al. (SNCF Réseau), « Investigations géotechniques et géophysiques du projet de passage souterrain entre la Gare
+    Magenta et la Gare de l''Est », 13es JNGG, Grenoble, avril 2026 (8 p.)'
+  url: https://jngg2026.sciencesconf.org/667833/document
+  format: PDF (8 p., texte et coupes)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4dbbfeae0265e185a92f91982df6552addf040ee70eb7b346af1765d32a13a81
+  access: ok
+  access_state: ok
+  file: data/raw/docs/jngg2026_667833/document.pdf
+  note: 'Passage souterrain (PaSo) du niveau -2 de Magenta au 50 rue d''Alsace : 50 m, pente 3,9 %, couverture 5 à 7 m. Puits de
+    reconnaissance Saint-Vincent (1990) : 33,60 m. Coupe de synthèse (fig. 8) avec cotes NGF, niveaux N-1 à N-3 de Magenta au-dessus de
+    la voûte du RER E (image basse définition).'
+  expected_contribution: coupe cotée (partielle) et texte descriptif
+  useful_pages:
+  - page_pdf: 2
+    nature: implantation, niveaux N-1 (50 Alsace) et -2 (Magenta)
+  - page_pdf: 3
+    nature: description du PaSo, coupe longitudinale (fig. 2)
+  - page_pdf: 6
+    nature: puits Saint-Vincent, galeries haute et basse
+  - page_pdf: 8
+    nature: coupe de synthèse cotée NGF (fig. 8)
+- id: paris_lettre_riverain_magenta_2025
+  title: 'SNCF Gares & Connexions : lettre riverain n° 1, gare de Magenta, création d''un passage souterrain Gare du Nord - Gare de l''Est
+    (mars 2025, 2 p.)'
+  url: https://cdn.paris.fr/paris/2025/03/28/lettre-au-riverain-magentav6-XKFG.pdf
+  format: PDF (2 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: fed6d2290f00fd43b749594f8d25adf2482d29048f5a2b84bc57238fda418018
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_lettre_riverain_magenta_2025/lettre-au-riverain-magentav6-XKFG.pdf
+  note: Nouvel accès par le 50 rue d'Alsace, ouverture visée en 2027. Aucune cote. Faits non relevés (le JNGG 2026 dit plus).
+  expected_contribution: texte descriptif
+- id: defense92_eole_gare_cathedrale_2020
+  title: 'Defense-92.fr, 14/12/2020 : « Chantier Eole : la gare cathédrale de La Défense prend forme sous le Cnit »'
+  url: https://www.defense-92.fr/chantier/chantier-eole-la-gare-cathedrale-de-la-defense-prend-forme-sous-le-cnit-67268
+  format: HTML
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0deb7b0a1b20d3f813f84bd9bfaefcb0bc175c18e63bf22d8aed7ba4fc45992c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/defense92_eole_gare_cathedrale/page.html
+  note: Mezzanine autour de la partie centrale, couloir vers L, U, T2, accès aux quais du RER A, faille vers la salle d'échanges. Volume
+    15 x 121 x 33 m (écart avec 108 m de l'Ae). « Une quarantaine de mètres » de profondeur (ordre de grandeur).
+  expected_contribution: texte descriptif (intérieur)
+- id: defense92_eole_cnit_2018
+  title: 'Defense-92.fr, 29/10/2018 : « Sous le Cnit on se prépare à creuser la gare cathédrale d''Eole »'
+  url: https://www.defense-92.fr/?p=58731
+  format: HTML
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3ebde29a2ef40fb1586dc4ba17f7b36aad1f09444655a6dfb044a3b897e7cc4a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/defense92_eole_cnit_58731/page.html
+  note: Faille vers la salle d'échanges, correspondances RER A et Transilien, parallélépipède d'une centaine de mètres x 26 x 23 m, 61 piliers
+    de 23 m.
+  expected_contribution: texte descriptif
+- id: parisladefense_gare_grande_arche
+  title: 'Paris La Défense : page du projet « Gare La Défense Grande Arche RER E » (nouvelle adresse de web_parisladefense_eole)'
+  url: https://www.parisladefense.com/en/district/projects/gare-defense-grande-arche-rer-e
+  format: HTML (anglais)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: beacd35d3ccd9319e99e0f9294efd4ca8ebb251ac02345021b2de44b89c3bb3f
+  access: ok
+  access_state: ok
+  file: data/raw/docs/parisladefense_gare_grande_arche/page.html
+  note: 'Remplace l''adresse morte web_parisladefense_eole. Vérifie la valeur « 32 meters below ground level » (objet non précisé) et
+    décrit une mezzanine dominant le quai qui sert de salle d''échanges.'
+  expected_contribution: texte descriptif
+- id: bybeton_eole_cnit_2017
+  title: 'ByBéton, 13/05/2017 : « Un nœud multimodal au cœur du Grand Paris » (gare Eole sous le CNIT)'
+  url: https://bybeton.fr/?p=6414
+  format: HTML
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-13'
+  sha256: a031e76aa3ef5ed0371ce3233521f38fca5cce9eafcfade50161ee0d238acccd
+  access: ok
+  access_state: ok
+  file: data/raw/docs/bybeton_6414/page.html
+  note: Faille de 80 x 10 m jusqu'au futur sol de la gare, « soit 30 mètres environ » ; poteaux du niveau F du parking repris.
+  expected_contribution: texte descriptif
+- id: paris_requalification_gdl_2022
+  title: 'SNCF Gares & Connexions / Ville de Paris : brochure « Requalification de la gare de Lyon, rue de Bercy » (juin 2022, 7 p.)'
+  url: https://cdn.paris.fr/paris/2022/06/15/eaea8b3f749ed442ea8d37121caab5e4.pdf
+  format: PDF (7 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 63093cd63869786f27468a77797507319ad12a25106cf06370e2b4b80b7d6500
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_pdf_eaea8b3f_2022/eaea8b3f749ed442ea8d37121caab5e4.pdf
+  note: Salle d'échanges RATP (RER A, RER D, M14, M1) réorganisée, deux trémies nouvelles et deux revues, restructuration sur 4 niveaux côté
+    rue de Bercy. Aucune cote.
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 4
+    nature: grands axes, liaisons verticales, salle d'échanges
+- id: igedd_ae_noisy_le_sec_pole
+  title: 'Autorité environnementale (IGEDD) : avis délibéré sur le réaménagement du pôle gare de Noisy-le-Sec (23 p.)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/reamenagement_pole_noisy_le_sec_delibere_cle733824.pdf
+  format: PDF (23 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: caffc610d616905ef027a4e60b554207731df9476e1c2c1b449a5feccefdd294
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_noisy_le_sec_pole/avis.pdf
+  note: Gare de surface sur deux niveaux (passerelle et passage souterrain) ; nouvelle passerelle de 60 m avec escalier, escalier mécanique
+    et ascenseur par quai.
+  expected_contribution: texte descriptif
+- id: paris_lettre_rosa_parks_2020
+  title: 'Projet Eole : lettre riverains Rosa Parks, Paris 19e (novembre 2020, 4 p.)'
+  url: https://cdn.paris.fr/paris/2020/11/25/532f0017b1df5ef1d40852ef2ac9a718.pdf
+  format: PDF (4 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9e3881eca09ed86b3c5d548332730f549b41d6d1d076e9139d2ddceaeedb3d80
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_pdf_532f0017_2020/532f0017b1df5ef1d40852ef2ac9a718.pdf
+  note: Voies de retournement, pont-rail élargi. Gare en surface, rien sur l'intérieur.
+  expected_contribution: aucun (voies)
+- id: paris_eole_calendrier_2019_paris9
+  title: 'Projet Eole : calendrier des travaux 2019 (affiche, mairie du 9e)'
+  url: https://www.api-site.paris.fr/mairies/public/assets/2019%2F0%2FEole_calendrier_2019_01_des_travaux_PARIS_NEUF.pdf
+  format: PDF (1 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: d0f408c2a4c2eaf9536200ac5445b66cea37b9a367d6d67595314e358deb63b9
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_eole_calendrier_2019_paris9/Eole_calendrier_2019_01_des_travaux_PARIS_NEUF.pdf
+  note: Liste des puits (Pasquier, Messine, Carnot, Friedland) et du rameau vers l'entonnement d'Haussmann - Saint-Lazare. Sans cote. Sans
+    apport.
+  expected_contribution: aucun
+- id: paris_lettre_puits_friedland_2019
+  title: 'Projet Eole : lettre riverains, travaux du puits Friedland, Paris 8e (février 2019, 2 p.)'
+  url: https://cdn.paris.fr/paris/2020/09/10/3645ccf78f01625d9789bbbf51c70673.pdf
+  format: PDF (2 p.)
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: ea4794307acd96fb272ab8809fcde26192efa557bed0efaf594c08d762c44db4
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_pdf_3645ccf7_2020/3645ccf78f01625d9789bbbf51c70673.pdf
+  note: Puits de secours Friedland (parois moulées, rameau). Aucune profondeur. Sans apport.
+  expected_contribution: aucun
+- id: paris_page_rosa_parks_3198
+  title: 'Ville de Paris : page « Rosa-Parks : une nouvelle gare au nord de Paris »'
+  url: https://www.paris.fr/pages/rosa-parks-une-nouvelle-gare-parisienne-au-nord-de-paris-3198
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 42ba8ecf88541b84d741f09bc31bcabcefd574571e8008eedc7b63d5917877c3
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_page_rosa_parks_3198/page.html
+  note: Contenu chargé par script, texte utile absent de la page téléchargée. Sans apport.
+  expected_contribution: aucun
+- id: terrasol_ts56_eole
+  title: 'Terrasol : fiche de référence TS56 « Eole La Défense, St Lazare - Nanterre la Folie »'
+  url: https://www.terrasol.fr/wp-content/uploads/2020/12/TS56_10324%20Eole%20La%20D%C3%A9fense%20St%20Lazare-Nanterre%20la%20Folie.pdf
+  format: PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: a83321b9ede3056717aa7dd37d0b80669058b815950fb4020ecfb93d1230ab7e
+  access: not_found
+  access_state: not_found
+  file: data/raw/docs/terrasol_ts56_eole/TS56_10324.pdf
+  note: L'adresse renvoie la page d'accueil du site convertie en PDF (8 p.), pas la fiche. Fichier conservé, sans valeur.
+  expected_contribution: aucun
+- id: pref_idf_dp_eole_inauguration_2024
+  title: 'Préfecture d''Île-de-France : dossier de presse, inauguration du prolongement du RER E jusqu''à Nanterre (3 mai 2024)'
+  url: https://www.prefectures-regions.gouv.fr/ile-de-france/ile-de-france/irecontenu/telechargement/116355/868035/file/03.05.2024%20-%20DP%20EOLE.pdf
+  format: PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: HTTP 404 (2 essais).
+  expected_contribution: texte descriptif (chiffres clés des gares)
+- id: eole_eia_2018_chap2
+  title: 'SNCF Réseau : étude d''impact actualisée d''Eole (2018), chapitre 2 « Présentation du projet »'
+  url: https://s3-eu-west-3.amazonaws.com/rer-eole-fr-uploads/app/uploads/2018/09/04150455/EOLE-EIA-Chapitre2.pdf
+  format: PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: robots.txt de s3-eu-west-3.amazonaws.com répond 403 (hôte considéré fermé). Ajouté à a_telecharger.jsonl. Contient d'après l'Ae la
+    coupe longitudinale de la gare La Défense (p. 66) et la description des gares.
+  expected_contribution: coupes cotées, profil en long
+- id: eole_eia_2018_chap3_rnt
+  title: 'SNCF Réseau : étude d''impact actualisée d''Eole (2018), chapitre 3, résumé non technique'
+  url: https://s3-eu-west-3.amazonaws.com/rer-eole-fr-uploads/app/uploads/2018/09/04150456/EOLE-EIA-Chapitre3_Rsum-non-technique.pdf
+  format: PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: Même hôte fermé. Ajouté à a_telecharger.jsonl.
+  expected_contribution: texte descriptif
+- id: tf_zampieri_2025_hsl_chambre_ouest
+  title: 'Zampieri et Bertrand, « EOLE - Construction in a complex environment: Haussmann-Saint-Lazare western chamber », in Tunnelling
+    into a Sustainable Future, CRC Press, 2025 (chapitre en accès ouvert, 8 p.)'
+  url: https://www.taylorfrancis.com/chapters/oa-edit/10.1201/9781003559047-313/eole-construction-complex-environment-haussmann-saint-lazare-western-chamber-zampieri-bertrand
+  format: HTML (résumé) ; PDF via api.taylorfrancis.com
+  license: accès ouvert (licence non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'Page de résumé lisible (chambre ouest de 180 m, 2019-2021, sous nappe rabattue) ; le PDF est servi par api.taylorfrancis.com dont
+    robots.txt répond 403. Ajouté à a_telecharger.jsonl. Meilleure piste pour la géométrie de l''arrière-gare d''Haussmann - Saint-Lazare.'
+  expected_contribution: coupes cotées (chambre ouest d'Haussmann - Saint-Lazare)
+- id: tf_bipole_gde_gdn_2025
+  title: 'Rich, Lahmadi, Benziane et al., « Bipôle Gare de l''Est - Gare du Nord: excavation of a shallow underground connection in a
+    constrained urban environment » (CRC Press, chapitre en accès ouvert)'
+  url: https://www.taylorfrancis.com/chapters/oa-edit/10.1201/9781042001064-422/bip%C3%B4le-gare-de-est-gare-du-nord-excavation-shallow-underground-connection-constrained-urban-environment-rich-lahmadi-benziane-martin-marir-mazuy
+  format: PDF via api.taylorfrancis.com
+  license: accès ouvert (licence non affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: Même blocage (api.taylorfrancis.com, robots.txt 403). Passage Magenta - gare de l'Est. Ajouté à a_telecharger.jsonl.
+  expected_contribution: coupe du passage souterrain de Magenta
+- id: sncf_gc_gdl_concertation_2023
+  title: 'SNCF Gares & Connexions : dossier de concertation « Gare de Lyon côté Seine » (mai 2023)'
+  url: https://garesetconnexions.sncf/sites/default/files/2023-05/sncf-gdl-dossierconcertation-230512-sp-web-pages.pdf
+  format: PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: robots.txt de garesetconnexions.sncf répond 403. Ajouté à a_telecharger.jsonl. Décrit la salle d'échanges RER A, RER D, M14 et les
+    nouvelles liaisons verticales.
+  expected_contribution: plans et texte descriptif (salle d'échanges)
+- id: fntp_travaux_souterrains_985
+  title: 'FNTP : publication « Travaux souterrains » (985)'
+  url: https://www.fntp.fr/sites/default/files/content/publication/985-travaux_souterrains_site_light.pdf
+  format: PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: Interdit par robots.txt. Contenu Eole incertain. Ajouté à a_telecharger.jsonl.
+  expected_contribution: inconnu
+- id: bouygues_eole
+  title: 'Bouygues Construction : page de référence Eole (tunnel de 6,1 km, profondeur jusqu''à 43 m selon le moteur de recherche)'
+  url: https://www.bouygues-construction.com/activites/mobilite/metros/eole
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: blocked
+  access_state: blocked
+  file: null
+  note: HTTP 429 (trop de requêtes) aux 2 essais. Valeur « 43 m » non vérifiée, non retenue.
+  expected_contribution: texte
+- id: groupe_sncf_eole_defi_technique
+  title: 'Groupe SNCF : page « EOLE: how SNCF rose to this technical challenge »'
+  url: https://www.groupe-sncf.com/en/group/about-us/companies/sncf-reseau/eole-technical-challenge
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: robots.txt de groupe-sncf.com répond 403. Non ajouté à la liste (page de communication).
+  expected_contribution: texte
+- id: enpc_journee_pedagogique_2017
+  title: 'ENPC, journée pédagogique du 11/12/2017 (diaporama mentionnant Eole et l''arrière-gare d''Haussmann - Saint-Lazare)'
+  url: https://educnet-rec.enpc.fr/pluginfile.php/50400/mod_resource/content/1/ENPC%202017-12-11%20Journ%C3%A9e%20p%C3%A9dagogique.pdf
+  format: PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: robots.txt en délai dépassé (hôte considéré fermé) ; plateforme pédagogique, accès probablement réservé. Non ajouté à la liste.
+  expected_contribution: inconnu

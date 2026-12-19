@@ -1,0 +1,51 @@
+# Entités proposées par le lecteur de documents, lot etoile_navigateur (trois pages web sur la gare RER A de
+# Charles de Gaulle - Étoile, obtenues par le navigateur intégré, D-025).
+# ENTITES.yaml ne contient aucune entité d'Étoile : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous ; `station_id` = charles_de_gaulle_etoile.
+# Identifiants déjà proposés par les lots etoile_interieur (documentaliste) et etoile_bulletins_1967_1968 : repris
+# tels quels (champ `deja_employe_par`), sans redéfinition.
+sources:
+- navigateur_ratp_renouveau_etoile
+- navigateur_ratp_ascenseurs_etoile
+- navigateur_bonjour_ratp_gare_etoile
+entities_reused:
+- {id: etoile_pole, already_used_by: etoile_interieur}
+- {id: etoile_gare_rer_a, already_used_by: etoile_interieur, added_alias: [Charles de Gaulle–Étoile (gare du RER A), Gare RER Charles de Gaulle - Étoile]}
+- {id: etoile_quai_rer_a_est, already_used_by: etoile_interieur, added_alias: ["QUAI EST DIRECTION Boissy-Saint-Léger Marne-la-Vallée Chessy", "quai du RER A direction Boissy-St-Léger/Marne-La-Vallée"]}
+- {id: etoile_quai_rer_a_ouest, already_used_by: etoile_interieur, added_alias: ["QUAI OUEST DIRECTION Saint-Germain-en-Laye Cergy Poissy", "quai du RER A direction Saint-Germain/Cergy"]}
+- {id: etoile_salle_carnot, already_used_by: etoile_interieur, added_alias: [SALLE CARNOT, salle des échanges Carnot]}
+- {id: etoile_salle_friedland, already_used_by: etoile_interieur, added_alias: [SALLE FRIEDLAND]}
+- {id: etoile_salle_echanges_rer, already_used_by: etoile_interieur, note: "« salle d'échange entre les différents quais du RER A » (page des ascenseurs). Peut être l'une des trois salles du schéma (Carnot, Wagram, Friedland) : la page de rénovation dit « salle des échanges Carnot », un blog « salle des échanges Friedland ». Non fusionné."}
+- {id: etoile_couloir_urbain, already_used_by: etoile_interieur, note: "nom absent du schéma ; voir etoile_couloir_peripherique_schema"}
+- {id: etoile_couloirs_rer_m1_m6, already_used_by: etoile_interieur, added_alias: [principaux couloirs de correspondance vers les lignes 1 et 6]}
+- {id: etoile_quais_m1, already_used_by: etoile_interieur}
+- {id: etoile_quais_m2, already_used_by: etoile_interieur, added_alias: [Quais M2]}
+- {id: etoile_quais_m6, already_used_by: etoile_interieur}
+- {id: etoile_ascenseur_rer_est_avant, already_used_by: etoile_interieur}
+- {id: etoile_ascenseur_salle_echanges, already_used_by: etoile_interieur, added_alias: [ascenseur à côté de « Croquemie »]}
+- {id: etoile_ascenseur_carnot, already_used_by: etoile_interieur}
+- {id: etoile_ascenseur_rer_ouest_milieu, already_used_by: etoile_interieur}
+- {id: etoile_acces_carnot, already_used_by: etoile_interieur, added_alias: [sortie 5 Avenue Carnot]}
+- {id: etoile_acces_friedland, already_used_by: etoile_interieur, added_alias: [sortie 2 Avenue de Friedland]}
+proposed_entities:
+- id: etoile_salle_wagram
+  display_name: Étoile, salle Wagram de la gare RER A
+  type: hall
+  alias: [SALLE WAGRAM, espace Wagram]
+  station: charles_de_gaulle_etoile
+  see_also: [etoile_salle_billets_wagram, etoile_salle_billets_1900]
+  note: "Salle reliée aux quais de la ligne 2 et aux quais du RER (schéma RATP, texte 2025). Le documentaliste attendait une source pour « etoile_espace_wagram » : cet identifiant n'a pas été créé, on retient etoile_salle_wagram. Distincte a priori de la salle des billets de l'avenue de Wagram de 1962-1967 (reliée à M1/M6) : non fusionnée."
+- id: etoile_couloir_peripherique_schema
+  display_name: Étoile, long couloir périphérique du schéma RATP (salle Carnot - salle Friedland)
+  type: corridor
+  alias: []
+  station: charles_de_gaulle_etoile
+  see_also: [etoile_couloir_urbain]
+  note: "Couloir non nommé sur le schéma, de la salle Carnot à la salle Friedland par le haut du dessin, prolongé au-delà de Carnot vers le bord du dessin. Identité avec le « couloir urbain » plausible, non écrite."
+- {id: etoile_acces_champs_elysees, display_name: "Étoile, sortie 1 Champs-Élysées", type: access, alias: [sortie 1 Champs-Élysées, Sortie avenue des Champs-Elysées], station: charles_de_gaulle_etoile}
+- {id: etoile_acces_hoche, display_name: "Étoile, sortie 3 Avenue Hoche", type: access, alias: [sortie 3 Avenue Hoche], station: charles_de_gaulle_etoile, see_also: [etoile_acces_hoche_friedland]}
+- {id: etoile_acces_wagram, display_name: "Étoile, sortie 4 Avenue de Wagram", type: access, alias: [sortie 4 Avenue de Wagram], station: charles_de_gaulle_etoile, see_also: [etoile_acces_wagram_carnot, etoile_acces_1900_wagram_macmahon]}
+- {id: etoile_acces_grande_armee, display_name: "Étoile, sortie 6 Avenue de la Grande Armée", type: access, alias: [sortie 6 Avenue de la Grande Armée], station: charles_de_gaulle_etoile}
+- {id: etoile_acces_presbourg, display_name: "Étoile, sortie 7 Rue de Presbourg", type: access, alias: [sortie 7 Rue de Presbourg], station: charles_de_gaulle_etoile}
+- {id: etoile_acces_foch, display_name: "Étoile, sortie 8 Avenue Foch", type: access, alias: [sortie 8 Avenue Foch], station: charles_de_gaulle_etoile}
+- {id: etoile_acces_beaujon, display_name: "Étoile, sortie 9 Rue Beaujon", type: access, alias: [sortie 9 Rue Beaujon], station: charles_de_gaulle_etoile}

@@ -1,0 +1,30 @@
+# Entités proposées par le lecteur de documents, lot genie_civil_1906_m4
+# (Le Génie civil t. XLVIII, n° 25, 21 avril 1906 : p. 415-417 et planches XXVI et XXVII).
+# ENTITES.yaml ne couvre que le pôle Châtelet-Les Halles : seules clh_metro_m4 (Châtelet) et clh_metro_m4_les_halles
+# (Les Halles) sont employées. Ailleurs `entites` est vide et `station_id` porte l'identifiant de
+# data/interim/document_campaign/etat.json (convention des lots voisins). ENTITES.yaml n'est pas modifié.
+# Identifiants employés hors etat.json : chatelet et les_halles (comme les lots agy et relevé), barbes_rochechouart,
+# denfert_rochereau, bastille, republique (présents dans etat.json, autres lots).
+sources:
+- archiveorg_geniecivil4819unse
+entities_used:
+- clh_metro_m4
+- clh_metro_m4_les_halles
+proposed_entities:
+- id: m5_arsenal_station_1906
+  display_name: Station « L'Arsenal » de la ligne 5 (boulevard Bourdon, fermée en 1939)
+  type: platform
+  alias: [L'ARSENAL, Arsenal, station Arsenal]
+  station: null
+  note: profil en long pl. XXVII, axe K 4,062.50 ; aucune station_id dans etat.json (station fantôme)
+- id: m4_profil_en_long_1906
+  display_name: Profil en long de la ligne 4 (projet 1906), ordonnées du rail et du terrain
+  type: profile
+  alias: [Profil en long de la ligne N°4, pl. XXVI]
+  station: null
+  note: 26 stations ; un palier « 0 » encadre chaque station ; échelles 1/12 500 et 1/500 ; plan de comparaison 20 m
+- id: m5_profil_en_long_1906
+  display_name: Profil en long de la ligne 5 (projet 1906), Gare du Nord - Place d'Italie
+  type: profile
+  alias: [Profil en long de la ligne N°5, pl. XXVII]
+  station: null

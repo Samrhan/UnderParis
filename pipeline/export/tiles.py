@@ -37,6 +37,7 @@ import yaml
 from pyproj import Transformer
 
 from pipeline import schema
+from pipeline.export import contributed_accesses
 
 ROOT = Path(__file__).resolve().parents[2]
 CANON = ROOT / "data/canonical"
@@ -199,6 +200,9 @@ def _sources() -> dict:
         lines = s.to_dict("records")
     elif (ROOT / "SOURCES.yaml").exists():
         lines = yaml.safe_load((ROOT / "SOURCES.yaml").read_text()).get("sources") or []
+    # sources declared by the apports_acces batch (open datasets submitted by the user, missing from SOURCES.yaml)
+    known = {_txt(r.get("id")) for r in lines}
+    lines = list(lines) + [r for r in contributed_accesses.sources_annexes() if r.get("id") not in known]
     out = {}
     for r in lines:
         i = _txt(r.get("id"))
@@ -310,6 +314,9 @@ def export_layers(f, z, registry, ground: Ground, republishable_only: bool):
             discarded["geometrie_vide"] += 1
             continue
         src = _txt(getattr(r, "source_id", None))
+        shape = _txt(getattr(r, "shape_source", None))
+        if shape and typ == "access":
+            src = f"{src}+{shape}" if src else shape      # position and existence: OSM; ground shape: Plan de voirie
         fid = str(r.id)
         # altitude: method, sigma, rule, source
         sl = zpar.get(fid)
@@ -354,8 +361,22 @@ def export_layers(f, z, registry, ground: Ground, republishable_only: bool):
             "m": methods(getattr(r, "method", None) or (glob["method"] if by_vertex is None else None)),
             "s": _num(getattr(r, "sigma", None)), "cl": _txt(getattr(r, "category", None)),
             "display_name": _txt(getattr(r, "display_name", None)), "rep": 1 if rep else 0,
+            # documented interchange (table data/interim/hubs/documented_connections.yaml): what the text says
+            "doc": _txt(getattr(r, "doc_text", None)),
+            # what comes from the text and what is assumed (documented halls and corridors)
+            "dp": _txt(getattr(r, "doc_part", None)),
+            # method label specific to the feature (e.g. floor written relative to the platform), instead of the generic label
+            "ml": _txt(getattr(r, "method_caption", None)),
+            # entrances enriched by the open contributions (pipeline.export.contributed_accesses): name and direction declared by IDFM,
+            # source of these attributes, source and rule of the ground shape, mention of an added entrance
+            "ni": _txt(getattr(r, "name_idfm", None)), "se": _txt(getattr(r, "sens_idfm", None)),
+            "sa": _txt(getattr(r, "src_attributes", None)), "fs": shape if typ == "access" else None,
+            "fr": _txt(getattr(r, "shape_rule", None)) if typ == "access" else None,
+            "na": _txt(getattr(r, "note_access", None)),
         }
-        if larg is None or top is None:
+        if base["fs"]:
+            base["la"] = None       # the shape is that of the footprint: no display width
+        if (larg is None or top is None) and not base["fs"]:
             base["sd"] = 1  # default display cross-section (width or height missing from the canonical model)
         # compact files: null keys are omitted (the browser reads them back as null), `rep` is always written
         base = {k: v for k, v in base.items() if v is not None and not (k in ("sup", "aer") and v == 0)}
@@ -607,6 +628,11 @@ def _hub_map(p: dict) -> dict:
         # share of assumed routes (links and flights added by the model, not in OpenStreetMap)
         "assumed": q.get("assumed"), "assumed_part_objects": q.get("assumed_part_objects"),
         "assumed_part_meters": q.get("assumed_part_meters"),
+        # origin of assumed routes: attested by texts (assumed route) or generic links; cited texts
+        "assumed_documented": q.get("assumed_documented"), "assumed_generic": q.get("assumed_generic"),
+        "texts": q.get("texts") or [], "texts_annotations": q.get("texts_annotations") or [],
+        # nature of the hub's altitudes (written elevation, height written relative to a platform, OSM floors, typical value)
+        "sentence_altitudes": q.get("sentence_altitudes"),
     }
 
 
@@ -638,6 +664,13 @@ def export(republishable_only=True, step_terrain=100.0):
     z = _read("z_values.parquet")
     n = _read("topology_nodes.parquet")
     e = _read("topology_edges.parquet")
+    f = contributed_accesses.enrich(f)       # without data/interim/hubs/access_contributions.parquet: f unchanged
+    contributions = None
+    if "name_idfm" in f:
+        ac = f[f["type"] == "access"]
+        contributions = {"confirmed": int((ac.name_idfm.notna() & ac.note_access.isna()).sum()),
+                   "footprints": int(ac.shape_source.notna().sum()), "added": int(ac.note_access.notna().sum()),
+                   "attributions": contributed_accesses.ATTRIBUTIONS}
     registry = _sources()
     facts = _facts()
     ground = Ground(DEM)
@@ -716,6 +749,7 @@ def export(republishable_only=True, step_terrain=100.0):
         "gauges": gauges_resume(),
         "discarded": dict(discarded), "republishable_only": republishable_only,
         "hubs": [p["id"] for p in hubs],
+        "contributed_accesses": contributions,
         "files": sizes,
     }
     sizes["manifest.json"] = _write("manifest.json", manifest)

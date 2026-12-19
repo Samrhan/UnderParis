@@ -1,0 +1,88 @@
+# Sources nouvelles déclarées par le documentaliste, lot « concorde_madeleine_equipements ». Consultation : 2026-12-14.
+# Question : équipements chiffrés (escaliers mécaniques, couloirs, salles) et niveaux des pôles Concorde (M1, M8, M12) et
+# Madeleine (M8, M12, M14).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre ou déclarées par d'autres lots, relues pour ce lot, non redéclarées :
+#   histolab_ratp_per001_196901, _196903, _197104, _197111, _197206, _197604 (et tous les bulletins PER001 en cache,
+#   balayés par recherche de « Concorde » et « Madeleine ») ; histolab_ratp_per003_198701, _198801 (rien sur ces pôles) ;
+#   archiveorg_le-genie-civil-vol-37, archiveorg_geniecivil4819unse, archiveorg_mmoires92frangoog,
+#   archiveorg_travauxpublicsch00vanb, archiveorg_lechemindefermt01biengoog (textes OCR en cache) ;
+#   wikipedia_fr:Concorde (métro de Paris), web_pop_merimee_acr0000727, adlfi_169535_madeleine,
+#   igedd_ae_l14_adaptation_stations_2013, bk_meteor_charte_architecturale (image sans couche texte, rien de propre à
+#   Madeleine), web_bernardkohn_meteor, paris_concorde_expertise_patrimoniale_2024.
+# Portail Histolab : robots.txt sans règle active (lignes commentées) ; aucune licence de réutilisation affichée ->
+#   droits réservés, non republiable. Recherches du portail : « Madeleine » (40 résultats), « Concorde », « PER003 »
+#   (revue Études-Projets, 1983-1991, numérisée jusqu'au 3e trimestre 1991 ; aucun numéro après 1991, donc rien sur la
+#   construction de Météor).
+sources:
+- id: histolab_ratp_per003_199101
+  title: 'RATP, revue « Études-Projets », 1er trimestre 1991, cote FRAHRATP_PER003_199101 : « Rénovation des stations « Concorde » et « Cité » » (revue p. 33)'
+  url: https://ratp.histolab.fr/uploads/r/null/5/f/5/5f5c5a403fa3a767bd50eeda1c7330254c9ab2300746743a1a8a914385dc307d/FRAHRATP_PER003_199101.pdf
+  format: PDF (48 p.)
+  license: droits réservés (archives RATP, aucune licence affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 5f5c5a403fa3a767bd50eeda1c7330254c9ab2300746743a1a8a914385dc307d
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per003_199101/FRAHRATP_PER003_199101.pdf
+  layer: pedestrian
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1991
+  note: Article sur le décor de 1991 des quais M12 de Concorde (Déclaration des droits de l'homme, F. Schein). Aucune
+    dimension, aucun niveau, aucun équipement chiffré. Aucun fait retenu.
+  expected_contribution: texte descriptif (décor) ; rien de géométrique
+  useful_pages:
+  - page_pdf: 35
+    nature: 'texte : rénovation des quais M12 de Concorde (décor seulement)'
+- id: histolab_ratp_per003_199007
+  title: 'RATP, revue « Études-Projets », 3e trimestre 1990, cote FRAHRATP_PER003_199007 (« Création d''accès supplémentaires sur le réseau du métro »)'
+  url: https://ratp.histolab.fr/uploads/r/null/e/5/c/e5c120882181384d9b575617252ba0a33320c4bca954e3f927393f4ab16efa1b/FRAHRATP_PER003_199007.pdf
+  format: PDF (44 p.)
+  license: droits réservés (archives RATP, aucune licence affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: e5c120882181384d9b575617252ba0a33320c4bca954e3f927393f4ab16efa1b
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per003_199007/FRAHRATP_PER003_199007.pdf
+  layer: pedestrian
+  page_notice: https://ratp.histolab.fr/index.php/juillet-aout-septembre-1990
+  note: Téléchargé pour l'article sur les accès supplémentaires du métro ; il ne cite ni Concorde ni Madeleine. Aucun fait.
+  expected_contribution: aucun pour ces pôles
+  useful_pages: []
+- id: pma_l14_mso_mag_4_2016
+  title: 'RATP / IDFM, « Prolongement de la ligne 14 », magazine n° 4, décembre 2016 (copie Paris et Métropole Aménagement)'
+  url: https://archive-clichy-batignolles.parisetmetropole-amenagement.fr/sites/default/files/l14_mso_mag_4_12-2016.pdf
+  format: PDF (16 p.)
+  license: inconnue (publication d'information du maître d'ouvrage)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 302d5847486927dad856dea811b58633f9390405487f831ba731e8e41266b627
+  access: ok
+  access_state: ok
+  file: data/raw/pma_l14_mso_mag_4_2016/l14_mso_mag_4_12-2016.pdf
+  layer: pedestrian
+  note: robots.txt de l'hôte en 404 (aucune règle). Une phrase sur les zones hors sinistre de Saint-Lazare, Madeleine et
+    Pyramides (deux issues vers l'extérieur ; issues de Madeleine commencées en janvier 2017). Fait cma_eq_044.
+  expected_contribution: texte descriptif (projet de zone hors sinistre, sans position ni niveau)
+  useful_pages:
+  - page_pdf: 5
+    nature: 'texte : zones hors sinistre et issues de secours de la ligne 14'
+- id: wikipedia_fr:Madeleine (métro de Paris)
+  title: 'Wikipédia FR, « Madeleine (métro de Paris) »'
+  url: https://fr.wikipedia.org/wiki/Madeleine_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage dans les mêmes conditions)
+  date: '2026-12-12'
+  sha256: 516b4e6236e329f6f8e67987468a97180846f3fe3a6e624cb05b24ac51984333
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Madeleine (métro de Paris).html
+  layer: pedestrian
+  note: Page déjà en cache (citée jusqu'ici sous l'identifiant générique wikipedia_fr par le lot campagne_m8). Déclarée
+    ici sous son nom propre pour les faits cma_eq_033 à cma_eq_037 (position des quais M12 et M14, ouverture 1998,
+    couloir M12 débouchant sur la mezzanine M14, accès rue Duphot).
+  expected_contribution: texte descriptif (situation des quais, accès, correspondances)
+  useful_pages: []

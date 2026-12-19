@@ -1,0 +1,56 @@
+# Documents publics téléchargés par l'utilisateur lui-même dans son navigateur et déposés dans
+# data/raw/apport_utilisateur/ (D-020). L'hôte www.iledefrance-mobilites.fr refuse les robots : l'agent ne les a pas
+# téléchargés. Documents sous droits : lecture seule, faits cités seulement, aucun tracé recopié, jamais dans le dépôt.
+sources:
+- id: apport_sgp_avp_l15sud_livret1
+  title: 'Société du Grand Paris : ligne 15 Sud, avant-projet du maître d''ouvrage, livret 1 sur 5 (chapitres 1 à 4.1.1), version du 7 mars 2016 (51 p.)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/9ed52c3d-64e3-4254-9e4e-8ebe4f749298_160412_AVP_MOA_L15S_CH_1_a_4_1_1_Livret_1.pdf
+  format: PDF
+  license: 'Sous droits : « Ce document est la propriété de la Société du Grand Paris », diffusion et reproduction soumises à autorisation'
+  republishable: non
+  date: '2026-12-13'
+  sha256: 11617c46c7f2e55bbe5272a26fd0c8725cf2d5f3923335c3f993c576afb7c5d5
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/160412_AVP_MOA_L15S_CH_1_a_4_1_1_Livret_1.pdf
+  layer: null
+  note: 'Fourni par l''utilisateur (téléchargé dans son navigateur). Texte extractible. Présentation générale de la ligne et des gares.'
+- id: apport_sgp_avpm_l18_livret2
+  title: 'Société du Grand Paris : ligne 18 Versailles-Chantiers - Aéroport d''Orly, avant-projet modificatif du maître d''ouvrage, livret 2 « Description du projet : gares », mars 2022 (220 p.)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/cd58ed7b-6007-46ff-a947-b58d84be343c_Livret+2_AVPm+1.2.pdf
+  format: PDF
+  license: Non précisée (document du maître d'ouvrage publié par Île-de-France Mobilités)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4a9af61ea40abeb67ffb59bfbfa33dbd96d794490c41406e3ae22a40e6b55b3d
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/Livret 2_AVPm 1.2.pdf
+  layer: null
+  note: 'Fourni par l''utilisateur. Concerne la ligne 18 (et non la ligne 15 Sud, comme l''agent l''avait supposé). Seule la gare Aéroport d''Orly touche le modèle (terminus de la ligne 14).'
+- id: apport_sgp_portfolio_gares_2021
+  title: 'Société du Grand Paris : portfolio des gares du Grand Paris Express, édition 2, septembre 2021 (20 p.)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/1c442d6f-3321-4a0f-b89f-37192e1efb41_SGP_PORTFOLIO-DES-GARES+L18_2021.pdf
+  format: PDF
+  license: Non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 58a4c3b5bd3aec47e740e23890db7a38880d82ea468dddc9e28fb7fee4acc141
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/SGP_PORTFOLIO-DES-GARES L18_2021.pdf
+  layer: null
+  note: 'Fourni par l''utilisateur. Texte extractible.'
+- id: apport_sgp_plaquette_villejuif_gustave_roussy_2020
+  title: 'Société du Grand Paris : plaquette de la gare Villejuif - Institut Gustave Roussy (lignes 14 sud et 15 Sud), janvier 2020 (2 p.)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/b2290af5-686c-48e0-8917-502dccb88686_PlaquetteGare_VLA.pdf
+  format: PDF
+  license: Non précisée (Société du Grand Paris ; conception QUAI#3)
+  republishable: non
+  date: '2026-12-13'
+  sha256: dbc4866daf1832f9eefe4773b9112bbcdd5808cb2473c0efc61a6e1d94550a8d
+  access: ok
+  access_state: ok
+  file: data/raw/apport_utilisateur/PlaquetteGare_VLA.pdf
+  layer: null
+  note: 'Fourni par l''utilisateur. Remplace, pour ce fichier, l''entrée idfm_plaquettes_gares_m14 notée inaccessible aux robots.'

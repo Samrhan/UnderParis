@@ -1,0 +1,676 @@
+{
+ "date": "2026-12-13T02:06:38",
+ "batch": "m7_3",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 7), en Île-de-France : Porte d'Ivry (M7) ; Porte de Choisy (M7) ; Porte de la Villette (M7) ; Pyramides (M7, M14) ; Riquet (M7) ; Sully - Morland (M7) ; Tolbiac (M7) ; Villejuif - Louis Aragon (M7) ; Villejuif - Léo Lagrange (M7) ; Villejuif - Paul Vaillant-Couturier (M7). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://www.enquetepubliqueuniqueligne15sud.fr",
+   "title": "Enquête publique unique (Loi sur l'Eau et construction des gares) – Ligne 15 Sud : Dossier d'information et Étude d'impact (Pièce B.2)",
+   "publisher": "Société du Grand Paris / Préfecture de la région d'Île-de-France",
+   "year": 2015,
+   "type": "section",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Dossier d'enquête publique et étude d'impact (pièce B.2) décrivant l'implantation de la gare Villejuif - Louis Aragon avec coupes transversale et longitudinale, profil longitudinal, organisation des 5 niveaux (dont 4 souterrains) et couloir de correspondance directe avec la ligne 7 au niveau -2.",
+   "values": [
+    "profondeur des quais L15 : 28,6 m (arrondie à 29 m dans les synthèses)",
+    "nombre de niveaux : 5 (niveau 0 surface/T7, niveau -1 accueil/contrôle, niveau -2 correspondance M7, niveau -3 mezzanine, niveau -4 quais L15)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.grandparisexpress.fr/ligne-15-sud/gare-villejuif-louis-aragon",
+   "title": "La gare Villejuif Louis-Aragon – Grand Paris Express (Ligne 15 Sud)",
+   "publisher": "Société des grands projets (Grand Paris Express)",
+   "year": 2026,
+   "type": "text",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Fiche officielle de la gare conçue par l'architecte Philippe Gazeau précisant la profondeur des quais de la ligne 15 Sud, la grande halle rectangulaire vitrée en surface, le volume de terres excavées et la correspondance avec la ligne 7 et le tramway T7.",
+   "values": [
+    "profondeur des quais L15 : 29 m",
+    "volume de terres excavées : 143 000 m³"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.enquetepubliquelignerouge15sud.fr",
+   "title": "Enquête publique préalable à la Déclaration d'Utilité Publique (DUP) – Ligne 15 Sud (Ligne Rouge Sud)",
+   "publisher": "Société du Grand Paris",
+   "year": 2013,
+   "type": "text",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Dossier d'enquête préalable à la DUP et étude d'impact du tronçon Pont de Sèvres – Noisy-Champs présentant l'analyse multicritères des variantes d'implantation de la gare Villejuif - Louis Aragon et son raccordement au terminus de la ligne 7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/130710-_GPE_ligne_rouge_sud_avis_delibere.pdf",
+   "title": "Avis délibéré n° 2013-64 de l'Autorité environnementale sur le tronçon Pont de Sèvres – Noisy-Champs (Ligne rouge sud)",
+   "publisher": "Autorité environnementale (CGEDD / IGEDD)",
+   "year": 2013,
+   "type": "text",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Avis délibéré du 10 juillet 2013 évaluant l'étude d'impact du projet de la ligne 15 Sud, incluant la réalisation de la gare souterraine de Villejuif - Louis Aragon et ses correspondances avec la ligne 7 et le tramway T7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/140528_Grand_Paris_Express_L14-16-17_-_avis_delibere.pdf",
+   "title": "Avis délibéré de l'Autorité environnementale sur le Grand Paris Express – Lignes 14, 16 et 17",
+   "publisher": "Autorité environnementale (CGEDD / IGEDD)",
+   "year": 2014,
+   "type": "text",
+   "stations": [
+    "Pyramides (M7, M14)"
+   ],
+   "content": "Avis délibéré du 28 mai 2014 examinant les prolongements de la ligne 14 et les travaux d'adaptation des stations existantes (dont Pyramides) pour la sécurité, les cheminements et le passage aux rames longues à 8 voitures.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/9/0/1/901d4a3c88146aec235e12a0d6bf5cedf89e9c3b5121ff162464035df8877d83/FRAHRATP_PER003_198504.pdf",
+   "title": "Études et Projets (avril-mai-juin 1985) – Le nouveau prolongement à Villejuif de la ligne 7 du métro",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 1985,
+   "type": "text",
+   "stations": [
+    "Villejuif - Léo Lagrange (M7)",
+    "Villejuif - Paul Vaillant-Couturier (M7)",
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Numéro numérisé de la revue technique RATP documentant l'achèvement de la deuxième étape du prolongement sud de la ligne 7 vers Villejuif et la conception des trois stations Villejuif - Léo Lagrange, Villejuif - Paul Vaillant-Couturier et Villejuif - Louis Aragon.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/f/e/f/fefd221310fd834f1ff4d5f8b9c27aa9c76764fc3d2d6032cd5e89aa6cf03e95/FRAHRATP_PER003_198301.jpg",
+   "title": "Études et Projets (janvier 1983) – Travaux de génie civil de la seconde étape du prolongement à Villejuif de la ligne 7",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 1983,
+   "type": "photo",
+   "stations": [
+    "Villejuif - Léo Lagrange (M7)",
+    "Villejuif - Paul Vaillant-Couturier (M7)",
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Document iconographique numérisé des archives RATP illustrant le chantier de génie civil de la seconde étape du prolongement de la ligne 7 à Villejuif.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/sation-pyramides",
+   "title": "Station Pyramides (Cote 4N8-4N11) – Opération METEOR, Avant-Projet Détaillé des zones publiques",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Pyramides (M7, M14)"
+   ],
+   "content": "Notice descriptive du dossier d'archives d'Avant-Projet Détaillé (APD) de la station Pyramides (Service des Travaux neufs, opération Météor) recensant les plans d'ensemble, de la salle des billets, du niveau correspondance avec la ligne 7, du palier intermédiaire, du niveau quai et des coupes longitudinales.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://bernardkohn.org/metro-line-14-meteor/",
+   "title": "Ligne 14 du métro parisien / Projet Météor – Charte architecturale et volumétries des stations",
+   "publisher": "Bernard Kohn Architecte",
+   "year": 1998,
+   "type": "text",
+   "stations": [
+    "Pyramides (M7, M14)"
+   ],
+   "content": "Présentation par l'architecte Bernard Kohn de la charte architecturale, de l'étude des volumétries de génie civil, des accès, des équipements électromécaniques et des aménagements intérieurs de six stations de la ligne 14 dont Pyramides.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://cartometro.com/cartes/paris-multi/",
+   "title": "Carte détaillée du métro de Paris (voies, quais, aiguillages et ateliers)",
+   "publisher": "Carto.metro (Franklin Jarrier)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Porte d'Ivry (M7)",
+    "Porte de Choisy (M7)",
+    "Porte de la Villette (M7)",
+    "Pyramides (M7, M14)",
+    "Riquet (M7)",
+    "Sully - Morland (M7)",
+    "Tolbiac (M7)",
+    "Villejuif - Louis Aragon (M7)",
+    "Villejuif - Léo Lagrange (M7)",
+    "Villejuif - Paul Vaillant-Couturier (M7)"
+   ],
+   "content": "Plan schématique détaillé des voies du métro de Paris montrant l'exacte configuration des quais, tiroirs, boucles et raccordements aux ateliers : deux demi-stations à quatre voies et boucle à Porte de la Villette, configuration à trois voies et raccordement vers l'atelier de Choisy à Porte d'Ivry, superposition M7/M14 à Pyramides et arrière-gare du terminus Villejuif - Louis Aragon.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/cb34348662d/date",
+   "title": "Le Génie civil : revue générale des industries françaises et étrangères (collection numérisée, incluant 1910-1912 et 1930-1931)",
+   "publisher": "Bibliothèque nationale de France (Gallica)",
+   "year": 1931,
+   "type": "profile",
+   "stations": [
+    "Porte de Choisy (M7)",
+    "Porte d'Ivry (M7)",
+    "Sully - Morland (M7)",
+    "Tolbiac (M7)",
+    "Porte de la Villette (M7)",
+    "Riquet (M7)"
+   ],
+   "content": "Collection numérisée en accès libre de la revue technique Le Génie civil comprenant notamment l'article de Marcel Fauconnier sur les nouveaux ateliers de la Porte de Choisy (17 janvier 1931, t. XCVIII, n° 3, pp. 53-76) et la synthèse de Jean Ott sur les extensions et traversées sous-fluviales du métropolitain (8 août 1931, t. XCIX, n° 6), illustrés de plans, coupes et profils.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k64898517",
+   "title": "Le Génie civil, Tome LXII, n° 2 (9 novembre 1912)",
+   "publisher": "Bibliothèque nationale de France (Gallica)",
+   "year": 1912,
+   "type": "text",
+   "stations": [
+    "Porte de la Villette (M7)",
+    "Riquet (M7)"
+   ],
+   "content": "Numéro numérisé de la revue technique Le Génie civil documentant les grands travaux d'infrastructure et l'état d'avancement du chemin de fer métropolitain de Paris à la suite de l'ouverture du tronçon initial de la ligne 7 vers la Porte de la Villette.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://archive.org/details/lemetropolitaind00bietuoft",
+   "title": "Le métropolitain de Paris (Louis Biette)",
+   "publisher": "Internet Archive (extrait de la Revue de Paris)",
+   "year": 1906,
+   "type": "text",
+   "stations": [
+    "Porte de la Villette (M7)",
+    "Riquet (M7)",
+    "Pyramides (M7, M14)"
+   ],
+   "content": "Étude technique de l'ingénieur Louis Biette décrivant la conception des ouvrages souterrains, les méthodes de creusement et le programme des lignes du métropolitain parisien au moment des travaux de la ligne 7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.apur.org/fr/nos-travaux/quartier-gare-villejuif-louis-aragon",
+   "title": "Quartier de gare de Villejuif - Louis Aragon (Observatoire des quartiers de gare du Grand Paris Express)",
+   "publisher": "Atelier parisien d'urbanisme (Apur)",
+   "year": 2025,
+   "type": "text",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Monographie de l'Observatoire des quartiers de gare analysant le pôle d'échanges multimodal de Villejuif - Louis Aragon et l'insertion urbaine de la gare de la ligne 15 Sud en interconnexion avec la ligne 7 et le tramway T7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://fnau.org/ressource/observatoire-des-quartiers-de-gare-du-grand-paris-express-quartier-de-gare-de-villejuif-louis-aragon/",
+   "title": "Observatoire des quartiers de gare du Grand Paris Express – Quartier de gare de Villejuif - Louis Aragon",
+   "publisher": "Fédération nationale des agences d'urbanisme (Fnau) / Apur",
+   "year": 2025,
+   "type": "text",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Fiche ressource présentant la monographie du pôle de correspondance Villejuif - Louis Aragon (métro ligne 7, tramway T7 et ligne 15 Sud) et ses aménagements d'accès et d'intermodalité.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://chroniques-architecture.com/gares-du-grand-paris-lavenir-en-marche/",
+   "title": "Gares du Grand Paris : l'avenir en marche",
+   "publisher": "Chroniques d'architecture",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Article d'architecture consacré à la conception spatiale et aux émergences des gares du Grand Paris Express, dont la gare Villejuif - Louis Aragon conçue par Philippe Gazeau en lien avec la station de la ligne 7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/decouvrir/projets/tram-t9-paris-orly-ville",
+   "title": "Tram T9 : Paris Porte de Choisy – Orly-Ville",
+   "publisher": "Île-de-France Mobilités",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Porte de Choisy (M7)"
+   ],
+   "content": "Page projet officielle détaillant le pôle multimodal de la Porte de Choisy et la mise en correspondance du tramway T9 avec le tramway T3a et la station souterraine de la ligne 7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/decouvrir/projets/tram-t7-prolongement",
+   "title": "Prolongement du Tram T7 (pôle Villejuif - Louis Aragon)",
+   "publisher": "Île-de-France Mobilités",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Présentation officielle du tramway T7 et de son prolongement, décrivant l'articulation avec le pôle d'échanges de Villejuif - Louis Aragon et le terminus de la ligne 7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/actualites/travaux-ete-2023-sur-les-lignes-de-metro",
+   "title": "Travaux été 2023 sur les lignes de métro",
+   "publisher": "Île-de-France Mobilités",
+   "year": 2023,
+   "type": "text",
+   "stations": [
+    "Porte de la Villette (M7)"
+   ],
+   "content": "Point d'information sur les chantiers d'infrastructure du métro parisien, mentionnant les travaux de renouvellement des appareils de voie (aiguillages) au niveau de la station Porte de la Villette sur la ligne 7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.villejuif.fr/fileadmin/user_upload/Villejuif/VNV/VNV_302_web.pdf",
+   "title": "Villejuif Notre Ville #302 – Dossier sur le prolongement de la ligne 7",
+   "publisher": "Ville de Villejuif",
+   "year": 2025,
+   "type": "text",
+   "stations": [
+    "Villejuif - Léo Lagrange (M7)",
+    "Villejuif - Paul Vaillant-Couturier (M7)",
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Magazine municipal incluant un dossier rétrospectif sur le prolongement de la ligne 7 du métro à Villejuif et la mise en service en 1985 des trois stations villejuifoises.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.villejuif.fr/fileadmin/user_upload/Villejuif/VNV/VNV_312_web.pdf",
+   "title": "Villejuif Notre Ville #312",
+   "publisher": "Ville de Villejuif",
+   "year": 2026,
+   "type": "text",
+   "stations": [
+    "Villejuif - Paul Vaillant-Couturier (M7)",
+    "Villejuif - Léo Lagrange (M7)",
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Publication municipale revenant sur l'arrivée des stations de la ligne 7 à Villejuif et l'aménagement intérieur et artistique de la station Villejuif - Paul Vaillant-Couturier.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.villejuif.fr/demarches-services-infos-pratiques/urbanisme-et-habitat/les-projets-urbains/quartier-louis-aragon",
+   "title": "Quartier Louis-Aragon – Les projets urbains",
+   "publisher": "Ville de Villejuif",
+   "year": 2025,
+   "type": "text",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Page municipale présentant la restructuration du secteur et du pôle multimodal de Villejuif - Louis Aragon autour du terminus de la ligne 7 (ouvert en 1985), du tramway T7 et de la gare de la ligne 15 Sud.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/6d18-prolongement-de-la-ligne-7-au-nord-fort-d-aubervilliers-la-courneuve",
+   "title": "Prolongement de la ligne 7 au nord – Fort d'Aubervilliers – La Courneuve (Cote 6D18)",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 1979,
+   "type": "plan",
+   "stations": [
+    "Porte de la Villette (M7)"
+   ],
+   "content": "Notice d'archives répertoriant les schémas de principe, déclarations d'utilité publique et plans d'architecte relatifs au franchissement de la Porte de la Villette et à la modification de l'ancien terminus lors du prolongement nord de 1979.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/porte-de-la-villette-entourage-guimard-correspondances-1910-1912-entourage-en-fer-forge-candelabre-val-d-osne-plans-1910-entourage-en-fer-forge-totem-inox-m-plans-1956",
+   "title": "Porte de la Villette – Entourage Guimard, entourage en fer forgé, candélabre Val d'Osne et totem Inox M : plans (Cote 11T123)",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 1956,
+   "type": "plan",
+   "stations": [
+    "Porte de la Villette (M7)"
+   ],
+   "content": "Notice d'archives (1910-1956) recensant les plans successifs des accès de la station Porte de la Villette (entourages Guimard, ferronneries, candélabre Val d'Osne et totem Inox).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/porte-de-choisy-entourage-en-fer-forge-candelabre-dervaux-plans-notice",
+   "title": "Porte de Choisy – Entourage en fer forgé, candélabre Dervaux : plans, notice (Cote 11T122)",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 1956,
+   "type": "plan",
+   "stations": [
+    "Porte de Choisy (M7)"
+   ],
+   "content": "Notice d'archives (1927-1956) répertoriant les plans et notices d'aménagement des accès en surface, entourages en fer forgé et candélabres Dervaux de la station Porte de Choisy.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/porte-d-ivry-entourage-en-fer-forge-candelabre-dervaux-plans",
+   "title": "Porte d'Ivry – Entourage en fer forgé, candélabre Dervaux : plans (Cote 11T125)",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 1928,
+   "type": "plan",
+   "stations": [
+    "Porte d'Ivry (M7)"
+   ],
+   "content": "Notice d'archives (1928) répertoriant les plans des accès de la station Porte d'Ivry (entourages en fer forgé et candélabres Dervaux) réalisés dans le cadre du prolongement de la ligne 7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/11t129-sully-morland-entourage-en-fer-forge-candelabre-dervaux-plans",
+   "title": "Sully - Morland – Entourage en fer forgé, candélabre Dervaux : plans (Cote 11T129)",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 1928,
+   "type": "plan",
+   "stations": [
+    "Sully - Morland (M7)"
+   ],
+   "content": "Notice d'archives (1928) décrivant les plans techniques des accès, entourages en fer forgé et candélabres Dervaux établis pour la construction de la station Sully - Morland.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/riquet-edicule-plans-correspondances-acte-de-cession",
+   "title": "Riquet – Édicule : plans, correspondances, acte de cession (Cote 11T127)",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 1910,
+   "type": "plan",
+   "stations": [
+    "Riquet (M7)"
+   ],
+   "content": "Notice d'archives (1908-1910) recensant les plans de l'édicule d'accès, les correspondances et l'acte de cession foncière documentant l'insertion singulière de l'accès de la station Riquet.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/stations-symboles-villejuif-leo-lagrange-bilan-financier-et-mediathique",
+   "title": "Stations symboles : Villejuif - Léo Lagrange (Cotes 4C38-4C39)",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 2000,
+   "type": "text",
+   "stations": [
+    "Villejuif - Léo Lagrange (M7)"
+   ],
+   "content": "Notice d'archives (1988-2000) relative au programme d'aménagement culturel et de décoration intérieure sur le thème du sport dans la station Villejuif - Léo Lagrange.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/reglement-interieur-du-pole-multimodal-de-villejuif-louis-aragon-rapport-de-visite-comptes-rendus-de-reunion-devis-diagnostics-amiante-plans-notes-correspondance",
+   "title": "Pôle multimodal de Villejuif - Louis Aragon : plans, rapports de visite et diagnostics (Cote 8R208)",
+   "publisher": "RATP (Archives historiques du Groupe RATP)",
+   "year": 2009,
+   "type": "plan",
+   "stations": [
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Notice d'archives (1997-2009) inventoriant des plans, rapports de visite, diagnostics et comptes rendus portant sur la configuration et la gestion du pôle multimodal de Villejuif - Louis Aragon.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://opendata.paris.fr/explore/dataset/plan-de-voirie-acces-pietons-metro-et-parkings/",
+   "title": "Plan de voirie – Accès piétons Métro et Parkings",
+   "publisher": "Ville de Paris (Paris Data)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Porte d'Ivry (M7)",
+    "Porte de Choisy (M7)",
+    "Porte de la Villette (M7)",
+    "Pyramides (M7, M14)",
+    "Riquet (M7)",
+    "Sully - Morland (M7)",
+    "Tolbiac (M7)"
+   ],
+   "content": "Jeu de données géographiques ouvertes du plan de voirie de Paris localisant les emprises au sol des bouches et escaliers d'accès piétons aux stations de métro parisiennes.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://prim.iledefrance-mobilites.fr/datasets/etat-des-ascenseurs",
+   "title": "État des ascenseurs (Gares et stations d'Île-de-France)",
+   "publisher": "Île-de-France Mobilités (PRIM)",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Pyramides (M7, M14)",
+    "Villejuif - Louis Aragon (M7)"
+   ],
+   "content": "Jeu de données ouvertes recensant les appareils élévateurs reliant voirie, salles d'échanges et quais dans les stations équipées, notamment pour l'accessibilité de la station Pyramides (ligne 14).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/positions-geographiques-des-stations-du-reseau-ferre-ratp-idf/",
+   "title": "Positions géographiques des stations du réseau ferré RATP",
+   "publisher": "RATP / data.gouv.fr",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "Porte d'Ivry (M7)",
+    "Porte de Choisy (M7)",
+    "Porte de la Villette (M7)",
+    "Pyramides (M7, M14)",
+    "Riquet (M7)",
+    "Sully - Morland (M7)",
+    "Tolbiac (M7)",
+    "Villejuif - Louis Aragon (M7)",
+    "Villejuif - Léo Lagrange (M7)",
+    "Villejuif - Paul Vaillant-Couturier (M7)"
+   ],
+   "content": "Jeu de données ouvertes publiant les coordonnées géographiques officielles des stations du réseau ferré RATP en Île-de-France, couvrant les dix stations étudiées de la ligne 7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/coulisses/une-ligne-une-histoire/une-ligne-une-histoire-la-ligne-7-du-metro",
+   "title": "Une ligne, une histoire : la ligne 7 du métro",
+   "publisher": "RATP",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Porte d'Ivry (M7)",
+    "Porte de Choisy (M7)",
+    "Porte de la Villette (M7)",
+    "Pyramides (M7, M14)",
+    "Riquet (M7)",
+    "Sully - Morland (M7)",
+    "Tolbiac (M7)",
+    "Villejuif - Louis Aragon (M7)",
+    "Villejuif - Léo Lagrange (M7)",
+    "Villejuif - Paul Vaillant-Couturier (M7)"
+   ],
+   "content": "Dossier historique officiel de l'exploitant retraçant les étapes de construction, les ouvertures de tronçons (1910, 1916, 1930-1931, 1979, 1982-1985) et les ouvrages majeurs de la ligne 7.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Plan_Lin%C3%A9aire_M%C3%A9tro_Paris_Ligne_7_-_2024.svg",
+   "title": "Plan linéaire du métro de Paris – Ligne 7 (2024)",
+   "publisher": "Wikimedia Commons",
+   "year": 2024,
+   "type": "plan",
+   "stations": [
+    "Porte d'Ivry (M7)",
+    "Porte de Choisy (M7)",
+    "Porte de la Villette (M7)",
+    "Pyramides (M7, M14)",
+    "Riquet (M7)",
+    "Sully - Morland (M7)",
+    "Tolbiac (M7)",
+    "Villejuif - Louis Aragon (M7)",
+    "Villejuif - Léo Lagrange (M7)",
+    "Villejuif - Paul Vaillant-Couturier (M7)"
+   ],
+   "content": "Schéma linéaire vectoriel de la ligne 7 figurant l'architecture en fourche des deux branches sud et l'ensemble des pôles de correspondance avec le métro et le tramway.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Pyramides_(Paris_Metro)",
+   "title": "Catégorie Wikimedia Commons : Pyramides (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Pyramides (M7, M14)"
+   ],
+   "content": "Collection photographique librement consultable documentant les volumes intérieurs de la station Pyramides : quais historiques de la ligne 7, mezzanine et quais à façades palières de la ligne 14, couloirs de correspondance et accès de surface.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Porte_de_la_Villette_(Paris_Metro)",
+   "title": "Catégorie Wikimedia Commons : Porte de la Villette (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Porte de la Villette (M7)"
+   ],
+   "content": "Collection photographique montrant la configuration particulière en deux demi-stations parallèles (quatre voies et deux quais centraux), les salles de distribution et les accès en surface près du tramway T3b.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Porte_d'Ivry_(Paris_Metro)",
+   "title": "Catégorie Wikimedia Commons : Porte d'Ivry (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Porte d'Ivry (M7)"
+   ],
+   "content": "Collection photographique illustrant les aménagements intérieurs, les quais de l'ancien terminus de 1931 et les accès de voirie en lien avec le tramway T3a.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Sully_-_Morland_(Paris_Metro)",
+   "title": "Catégorie Wikimedia Commons : Sully - Morland (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Sully - Morland (M7)"
+   ],
+   "content": "Collection photographique des quais voûtés, couloirs et entourages d'accès de la station Sully - Morland (ouverte en 1930 en rive droite avant la plongée sous la Seine).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Tolbiac_(Paris_Metro)",
+   "title": "Catégorie Wikimedia Commons : Tolbiac (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": null,
+   "type": "photo",
+   "stations": [
+    "Tolbiac (M7)"
+   ],
+   "content": "Collection photographique documentant les quais latéraux, la voûte et les accès de surface de la station Tolbiac sous l'avenue d'Italie.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 825
+}

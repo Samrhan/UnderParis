@@ -1,0 +1,201 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots m7_1, m7_2, m7_3 et m7bis (stations des lignes 7 et 7 bis).
+# Consultation : 2026-12-13. acces : ok / inaccessible (robots.txt, 401, 403) / introuvable (404).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Les articles Wikipédia FR des stations (source wikipedia_fr, déjà en cache dans data/raw/wikipedia/fr/) ne sont pas redéclarés.
+# Histolab : les numéros téléchargés sont hors de la série PER001 1965-1980 (dépouillée par un autre agent).
+# Le chemin de fichier sur ratp.histolab.fr contient le SHA-256 du PDF : il correspond à celui calculé ici.
+sources:
+- id: histolab_ratp_per003_198504
+  title: 'RATP, revue « Études-Projets », 2e trimestre 1985 (avril-mai-juin), cote FRAHRATP_PER003_198504 : « Le nouveau prolongement à Villejuif de la ligne 7 du métro »'
+  url: https://ratp.histolab.fr/uploads/r/null/9/0/1/901d4a3c88146aec235e12a0d6bf5cedf89e9c3b5121ff162464035df8877d83/FRAHRATP_PER003_198504.pdf
+  page_notice: https://ratp.histolab.fr/index.php/avril-mai-juin-1985
+  format: PDF (48 pages, texte OCR)
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 901d4a3c88146aec235e12a0d6bf5cedf89e9c3b5121ff162464035df8877d83
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per003_198504/FRAHRATP_PER003_198504.pdf
+  layer: interiors
+  expected_contribution: texte descriptif coté
+  useful_pages:
+  - page_pdf: 7-11
+    nature: tracé, trois stations de Villejuif (dimensions, mezzanine, accès), profondeurs de la voie, travaux
+  note: 'Piste Antigravity m7_3 confirmée (adresse exacte). Léo Lagrange 79 x 13 m, quais latéraux de 4 m, salle des billets en mezzanine,
+    quatre escaliers fixes ; voie à 14 m sous le sol entre Léo Lagrange et Paul Vaillant-Couturier ; profil remontant à 9 m de profondeur
+    vers Louis Aragon ; garage à 3 voies de 453 m. Plan des trois stations en p. 8 (non reproduit).'
+- id: histolab_ratp_per001_198207
+  title: 'RATP, Bulletin d''information et de documentation, 3e trimestre 1982, cote FRAHRATP_PER001_198207 : « Prolongement de la ligne 7 vers Villejuif - 1re étape : de Maison-Blanche au Kremlin-Bicêtre »'
+  url: https://ratp.histolab.fr/uploads/r/null/1/1/4/114f926c8f893cb602e9951347a8be59ec500539993dc9116c282ed8d15cfd4e/FRAHRATP_PER001_198207.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juillet-aout-septembre-1982
+  format: PDF (100 pages, texte OCR)
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 114f926c8f893cb602e9951347a8be59ec500539993dc9116c282ed8d15cfd4e
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_198207/FRAHRATP_PER001_198207.pdf
+  layer: interiors
+  expected_contribution: texte descriptif coté, coupe en travers
+  useful_pages:
+  - page_pdf: 8-9
+    nature: profil du prolongement (saut-de-mouton à Maison Blanche, radier à 19 m, 10 m, 14 m, 9 m, 11 m)
+  - page_pdf: 14-15
+    nature: station Kremlin-Bicêtre (cadre 13,33 m, quais 84 m, mezzanine) ; illustration n° 16 (p. 15), coupe en travers de la station
+  - page_pdf: 22
+    nature: structures (portiques du débranchement, cadre fermé de la station)
+  note: 'Série PER001 hors des années 1965-1980. Illustration n° 16 (coupe en travers de Kremlin-Bicêtre) : à lire par un Lecteur
+    (cotes éventuelles). Aussi : rénovation de La Chapelle et mécanisation des stations en viaduc (hors lot).'
+- id: histolab_ratp_per003_198407
+  title: 'RATP, revue « Études-Projets », 3e trimestre 1984, cote FRAHRATP_PER003_198407 : « Les travaux de génie civil de la seconde étape du prolongement à Villejuif de la ligne 7 »'
+  url: https://ratp.histolab.fr/uploads/r/null/6/a/e/6ae829d6bfeeef032be8554f277a06e47113fdeef3dcb32debdf4da47760345f/FRAHRATP_PER003_198407.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juillet-aout-septembre-1984
+  format: PDF (80 pages, texte OCR)
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6ae829d6bfeeef032be8554f277a06e47113fdeef3dcb32debdf4da47760345f
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per003_198407/FRAHRATP_PER003_198407.pdf
+  layer: interiors
+  expected_contribution: profils en long géologiques des lots 3, 4 et 5, texte coté
+  useful_pages:
+  - page_pdf: 7-10
+    nature: lot 3, station Villejuif I (Léo Lagrange) ; profil en long géologique du lot 3 (illustration 3) ; fouille de 11,50 m
+  - page_pdf: 10-12
+    nature: lot 4, station Villejuif II (Paul Vaillant-Couturier) ; profil en long géologique du lot 4 (illustration 8, une cote de nappe lisible « 93.680 »)
+  - page_pdf: 14-15
+    nature: lot 5, station Villejuif III (Louis Aragon) ; couverture à 1-3 m sous la chaussée
+  note: 'Les trois profils en long géologiques (ill. 3, 8 et 11) portent probablement des altitudes NGF du rail : lecture complète
+    par un Lecteur recommandée (cotes sur plan).'
+- id: histolab_ratp_per003_198707
+  title: 'RATP, revue « Études-Projets », 3e trimestre 1987, cote FRAHRATP_PER003_198707 : « Inauguration du prolongement de la ligne 7 du métro à La Courneuve »'
+  url: https://ratp.histolab.fr/uploads/r/null/9/4/d/94da4313de8310bc2a62b0ee24aa563b3bb9ef369f4f7dc2384a8d4c07a64bf2/FRAHRATP_PER003_198707.pdf
+  page_notice: https://ratp.histolab.fr/index.php/juillet-aout-septembre
+  format: PDF (90 pages, texte OCR)
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 94da4313de8310bc2a62b0ee24aa563b3bb9ef369f4f7dc2384a8d4c07a64bf2
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per003_198707/FRAHRATP_PER003_198707.pdf
+  layer: interiors
+  expected_contribution: texte descriptif coté
+  useful_pages:
+  - page_pdf: 8-10
+    nature: station La Courneuve - 8 Mai 1945 (78 m, deux îlots de 4,30 m, mezzanine, 4 accès, 3 escaliers par quai), arrière-gare, géologie
+  note: 'Aucune profondeur chiffrée de la station (vides de dissolution du gypse entre 35 et 50 m). PDF p. 26 : étude « Station 2000 »
+    citant Chaussée d''Antin, Fort d''Aubervilliers et Villejuif - Louis Aragon (sans dimension).'
+- id: histolab_ratp_per003_198301
+  title: 'RATP, revue « Études-Projets », 1er trimestre 1983, cote FRAHRATP_PER003_198301 : « Inauguration de la section Maison Blanche - Kremlin Bicêtre de la ligne 7 »'
+  url: https://ratp.histolab.fr/uploads/r/null/f/e/f/fefd221310fd834f1ff4d5f8b9c27aa9c76764fc3d2d6032cd5e89aa6cf03e95/FRAHRATP_PER003_198301.pdf
+  page_notice: https://ratp.histolab.fr/index.php/janvier-fevrier-mars-1983
+  format: PDF
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: null
+  layer: interiors
+  expected_contribution: texte descriptif
+  note: 'Piste Antigravity m7_3 (adresse donnée en .jpg, vignette existante ; le PDF est sur la notice). Non téléchargé : article
+    d''inauguration qui recoupe le n° 1982-07, plus détaillé.'
+- id: histolab_ratp_per002_198504_n82
+  title: 'RATP, journal interne « Entre les lignes », avril 1985 (n° 82), cote FRAHRATP_PER002_198504_n82 : « Villejuif : les coulisses d''un prolongement »'
+  url: https://ratp.histolab.fr/uploads/r/null/1/9/c/19c4cddcc32f1a71584048d53acedebd2c3468d29feb2188239ee3e31d1d2d85/FRAHRATP_PER002_198504_n82.pdf
+  page_notice: https://ratp.histolab.fr/index.php/avril-1985-n-82
+  format: PDF (26 Mo)
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: null
+  layer: interiors
+  expected_contribution: texte descriptif (grand public)
+  note: Non téléchargé (journal du personnel ; la revue technique du même trimestre a été lue).
+- id: histolab_ratp_per002_198211_n57
+  title: 'RATP, journal interne, novembre 1982 (n° 57), cote FRAHRATP_PER002_198211_n57 : « Le prolongement de la ligne 7 au Kremlin-Bicêtre »'
+  url: https://ratp.histolab.fr/uploads/r/null/f/f/1/ff147ac8c08f73ab1175b045e7c2950c1e13b4b55f6b4381f99ebb63b58497a2/FRAHRATP_PER002_198211_n57.pdf
+  page_notice: https://ratp.histolab.fr/index.php/novembre-n-57
+  format: PDF (24 Mo)
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: null
+  layer: interiors
+  expected_contribution: texte descriptif (grand public)
+  note: Non téléchargé (doublon probable du bulletin technique 1982-07).
+- id: histolab_archive_apd_pyramides_meteor
+  title: 'Archives RATP (Histolab), notice « Station Pyramides » : APD de l''aménagement des zones publiques (opération Météor), plans de la salle des billets, du niveau correspondance, du palier intermédiaire, du quai, coupe longitudinale'
+  url: https://ratp.histolab.fr/index.php/sation-pyramides
+  format: notice d'archive (HTML), document non numérisé
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: notice seule
+  file: null
+  layer: interiors
+  expected_contribution: plans et coupe (consultation sur place uniquement)
+  note: 'Piste Antigravity m7_3. La notice confirme l''organisation de Pyramides M14 en quatre niveaux nommés : salle des billets,
+    niveau correspondance, palier intermédiaire, quai. Aucun fichier en ligne.'
+- id: web_villejuif_vnv_302
+  title: 'Ville de Villejuif, « Villejuif Notre Ville » n° 302 et n° 312 (pistes Antigravity)'
+  url: https://www.villejuif.fr/fileadmin/user_upload/Villejuif/VNV/VNV_302_web.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: HTTP 404 pour les deux numéros (302 et 312). Pistes probablement inventées ou déplacées.
+- id: igedd_ae_gpe_l14_16_17_2014_piste
+  title: 'Avis Ae sur le Grand Paris Express, lignes 14, 16 et 17 (piste Antigravity pour Pyramides)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/140528_Grand_Paris_Express_L14-16-17_-_avis_delibere.pdf
+  format: PDF
+  license: etalab-2.0 (site IGEDD)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  note: HTTP 404 ; Pyramides n'est d'ailleurs pas concernée par ces lignes.
+- id: ratp_etat_ascenseurs_m7bis_m14
+  title: 'RATP, pages « État des ascenseurs » (Buttes Chaumont, Pré-Saint-Gervais, Maison Blanche)'
+  url: https://www.ratp.fr/services/etat-equipement/metro/7b/ITIV_IDFM_C01387_R_-1936377335/ART_IDFM_45609
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: HTTP 403 au robot. Ajouté à a_telecharger.jsonl.
+- id: idfm_etat_des_ascenseurs
+  title: 'Île-de-France Mobilités, jeu de données « État des ascenseurs »'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/etat-des-ascenseurs/
+  format: jeu de données (Opendatasoft)
+  license: inconnue ici (non consultée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: robots.txt interdit /api/ et les téléchargements. Ajouté à a_telecharger.jsonl.

@@ -1,7 +1,7 @@
 // Loading of the static files produced by `uv run python -m pipeline.export.tiles`.
 import type {FeatureCollection} from 'geojson';
 
-export const LAYERS = ['metro', 'rer', 'pedestrian', 'quarries', 'sewers'] as const;
+export const LAYERS = ['metro', 'rer', 'pedestrian', 'quarries', 'sewers', 'catacombs'] as const;
 export type LayerName = (typeof LAYERS)[number];
 export type RGB = [number, number, number];
 
@@ -10,14 +10,17 @@ export const CAPTION_LAYER: Record<LayerName, string> = {
   rer: 'RER',
   pedestrian: 'Espaces voyageurs',
   quarries: 'Quarries',
-  sewers: 'Sewers'
+  sewers: 'Sewers',
+  catacombs: 'Catacombs (public route)'
 };
 export const COLOR_LAYER: Record<LayerName, RGB> = {
   metro: [150, 170, 195],
   rer: [200, 150, 160],
   pedestrian: [64, 196, 170],
   quarries: [196, 150, 92],
-  sewers: [120, 150, 110]
+  sewers: [120, 150, 110],
+  // ivory: distinct from the brown of the quarries
+  catacombs: [226, 214, 186]
 };
 
 /** Rendering colours by object type (except metro and RER tracks, which take the colour of their line). */
@@ -86,10 +89,24 @@ interface RawObject {
   cl: string | null;
   display_name: string | null;
   rep: 0 | 1;
+  /** documented interchange: written length, width and sources (short text) */
+  doc?: string | null;
+  dp?: string | null;
+  /** method label specific to the object (e.g. floor written relative to the platform) */
+  ml?: string | null;
   sd?: 1;
   pa?: number;
   /** anchor index (manifeste.ancrages) per vertex or for the whole object; -1 = none */
   an?: number | number[] | null;
+  /** entrance: name declared by IDFM, direction (« sortie seule »…), source of these attributes */
+  nor?: string | null;
+  se?: string | null;
+  sa?: string | null;
+  /** entrance: source and rule of the ground shape (footprint from the Plan de voirie of the Ville de Paris) */
+  fs?: string | null;
+  fr?: string | null;
+  /** entrance added from IDFM: « déclaré par IDFM, non relié aux espaces intérieurs » */
+  na?: string | null;
 }
 
 export interface MapObject extends RawObject {
@@ -157,12 +174,19 @@ export interface Hub {
   objects_osm?: number;
   objects_models: number;
   types: Record<string, number>;
-  /** « complet », « accès et liaisons seulement » or « fragments » */
+  /** « complete », « access_links_only », « fragments » or QUALITY_RECONSTRUCTED (D-026) */
   quality: string;
   /** assumed paths (links added by the model): number, share of the objects, share of the length */
   assumed?: number | null;
   assumed_part_objects?: number | null;
   assumed_part_meters?: number | null;
+  /** assumed paths attested by texts (documented halls and links) and generic links; texts cited */
+  assumed_documented?: number | null;
+  assumed_generic?: number | null;
+  texts?: string[];
+  /** texts that annotate OpenStreetMap objects (OSM path, not assumed) */
+  texts_annotations?: string[];
+  sentence_altitudes?: string | null;
   scale_floor_levels?: string;
   source_id?: string;
   prefix_ids: string;
@@ -203,6 +227,10 @@ export interface Manifest {
   pilot: {id: string; present: boolean; objects: number; tracks: string[]};
   /** identifiers of the large hubs exported in poles.json (optional) */
   hubs?: string[];
+  /** entrances enriched by the open contributions (null if the extracts were missing at export) */
+  contributed_accesses?: {confirmed: number; footprints: number; added: number; attributions: string[]} | null;
+  /** names of the Paris streets above the rails, for the profile (pipeline.export.street_profile; null without inputs) */
+  street_profile?: {file: string; method: string; attributions: string[]} | null;
   gauges: Record<string, {value: number; sigma: number; status: string}>;
   files: Record<string, number>;
 }
@@ -414,10 +442,14 @@ export function duplicateOfLargeHub(of: Data, s: Station): boolean {
   return isLargeHub(p) && norme(p!.display_name) === norme(s.display_name);
 }
 
+/** Quality of a hub with no OSM interior, reconstructed from texts (D-026, supplement of 2026-12-14). */
+export const QUALITY_RECONSTRUCTED = "reconstructed";
+
 /** Short marker of a hub's interior, for the list and the search. */
 export function datumInterior(p: Hub | undefined): string {
   if (!p) return '';
-  return p.quality === 'complete' ? 'interior' : p.quality === 'fragments' ? 'fragmentary interior' : 'partial interior';
+  return p.quality === 'complete' ? 'interior' : p.quality === 'fragments' ? 'fragmentary interior'
+    : p.quality === QUALITY_RECONSTRUCTED ? 'reconstructed interior (texts)' : 'partial interior';
 }
 
 /** Is the model station `st` part of the station (or composed hub) `s`? */

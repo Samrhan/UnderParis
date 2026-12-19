@@ -1,0 +1,141 @@
+# Propositions pour le Modeleur : pôle denfert_rochereau (Denfert-Rochereau : M4, M6, RER B). Documentaliste, 2026-12-14.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/denfert_rochereau_equipements_faits.jsonl (den_eq_001 à den_eq_038) et faits plus
+# anciens cités par leur identifiant (m6_089 à m6_092, gc06_m4_047, gc06_m4_048, gc06_m4_058, gc06_m4_074, campagne_m4_077,
+# rer_b_c_023 à rer_b_c_025). Aucune valeur mesurée sur un dessin.
+#
+# Ce qu'OpenStreetMap décrit (extrait data/raw/osm/poles_lot_06.json, emprise du pôle) : AUCUNE salle ; voies M4 au
+# level -2, voies RER B (ligne de Sceaux) au level -1 ; quais RER B (dont « Voie 3 ») ; 7 entrées métro (refs 1 à 5) ;
+# deux ascenseurs level « -1;0 » et un escalier indoor level « -1;0 » (côté gare RER B, sans quai relié) ; des footways
+# indoor layer -2 (accès Leclerc / Daguerre) et layer -1 (accès René Coty). Le modèle exporte 7 objets (6 couloirs, 1
+# escalier), dont une liaison supposée RER B - M6 de 78 m (règle générique) ; la liaison M4 - M6 a été REFUSÉE parce que
+# « passage dessus ou dessous inconnu ». Les textes l'écrivent : la ligne 4 passe AU-DESSUS de la ligne 6 (voir den_m4_m6).
+#
+# Niveaux écrits : aucune cote NGF. Seuls chiffres verticaux : volées de l'escalier entre les passerelles de 1906 (3,68 et
+# 3,52 m ; 2,88, 0,80 et 3,52 m ; somme 7,20 m, déduite : m6_091) ; bornes de 1906 « sol - quai > 12 m » et « plancher de
+# la salle des recettes - quai > 8 m » pour la station 2 Sud (M6) (den_eq_031, den_eq_032) ; profil de 1906 de la ligne 4
+# (rail 55,60, terrain 62,89, rail 2 Sud croisé 48,50 : repère non écrit, différences seules : gc06_m4_047, _048, _058).
+# Différence sur la même figure : rail M4 - rail 2 Sud = 55,60 - 48,50 = 7,10 m (profil PROJETÉ de 1906 ; valeur déduite).
+
+propositions:
+
+- id: den_m4_m6
+  link_kind: connection
+  station: denfert_rochereau
+  display_name: liaison entre les stations M4 et M6 (passerelles de 1906 et couloir d'intercommunication)
+  written:
+    - "la ligne 4 passe au-dessus de la ligne 2 Sud (M6) (gc06_m4_074, den_eq_030 ; « en rampe passe au-dessus » : campagne_m4_077) ; la M6 passe sous la M4 puis sous la gare de Sceaux (den_eq_025) ; station M6 plus profonde que M4 (den_eq_036) ; quais M6 en partie sous la M4 (den_eq_033)"
+    - "accès de 1906 : galerie de 5 m, passerelle de 3,50 m jetée sur le souterrain de la ligne 4, escalier de 3 m de large, seconde passerelle de 4,50 m au-dessus des quais M6 (m6_090)"
+    - "escalier entre les deux passerelles : volées de 3,68 + 3,52 m (départ) et 2,88 + 0,80 + 3,52 m (arrivée), le courant d'entrée passant au-dessus du courant de sortie (m6_091, den_eq_024)"
+    - "couloir de 3 m de large réservé à l'intercommunication des deux stations, juxtaposé au couloir de sortie direction pont d'Austerlitz (m6_092)"
+    - "mezzanine de correspondance au-dessus des quais M4, eux-mêmes au-dessus des quais M6 (den_eq_038, Wikipédia EN non sourcé)"
+  inferred: "écart passerelle sur M4 - passerelle sur M6 = 7,20 m (somme des volées écrites, m6_091 : valeur déduite, pas citée). Écart rail M4 - rail M6 au croisement = 7,10 m (différence de deux cotes du même profil projeté de 1906 : déduite)."
+  assumed: "tracé et longueur du couloir de 3 m (non écrits), position de la mezzanine, état actuel des passerelles de 1906 (aucun texte récent)"
+  disagreements: []
+  osm: "Non décrit. Le modèle a refusé la liaison M4 - M6 faute d'ordre vertical : l'ordre est écrit (M4 dessus, M6 dessous), la liaison peut passer AU-DESSUS de la voie M6 et sous ou au niveau de la M4 selon le palier."
+  action: tracer la liaison M4 - M6 avec ordre écrit (M4 au-dessus de M6) ; dénivelé 7,2 m entre paliers comme valeur DÉDUITE ; longueur et tracé supposés
+
+- id: den_salle_billets_m6
+  link_kind: hall
+  station: denfert_rochereau
+  display_name: salle de distribution des billets de la station 2 Sud (M6) de 1906, côté rue Froidevaux
+  written:
+    - "salle de 12,50 m sur 9,30 m, hauteur libre 2,20 m, partie sous le trottoir de la place, partie sous le jardin du pavillon de la Ville (m6_089)"
+    - "escalier d'accès de 5 m de large sur le trottoir pair de la place, près du pavillon, côté rue Froidevaux (m6_089)"
+    - "deux couloirs au fond : l'un (escalier de 2 m puis galerie de 3 m de plain-pied avec le quai direction pont d'Austerlitz), l'autre (galerie de 5 m puis passerelles) (den_eq_023, m6_090)"
+    - "plancher de la salle des recettes à plus de 8 m au-dessus du quai M6 (borne, prescription de 1906 : den_eq_032)"
+  assumed: "position exacte (sous le trottoir côté pavillon Ledoux ouest : à apparier avec l'accès 1 « Place Denfert-Rochereau » du modèle, supposition) ; état actuel (salle de 1906 peut-être remaniée) ; niveau"
+  disagreements: []
+  osm: "Non décrite. L'entrée « Place Denfert-Rochereau » (ref 1) existe dans OSM."
+  action: ajouter (salle documentée, dimensions écrites de 1906, position et niveau supposés, mention « état 1906 »)
+
+- id: den_salle_corresp_sup
+  link_kind: hall
+  station: denfert_rochereau
+  display_name: salle supérieure de correspondance du métro vers la ligne de Sceaux (RER B)
+  written:
+    - "salle de contrôle de la correspondance dédoublée sur deux niveaux en 1956, un niveau par sens (den_eq_007)"
+    - "salle supérieure = sens métro vers ligne de Sceaux ; 19 tourniquets et deux bureaux en 1975 (den_eq_010)"
+    - "couloirs de sortie de cette salle vers la ligne de Sceaux élargis pour douze postes de contrôle (1968) (den_eq_008)"
+  assumed: "position en plan, dimensions, niveau (entre les couloirs du métro et les quais RER B), hauteur ; aucun chiffre écrit"
+  disagreements: []
+  osm: "Non décrite."
+  action: ajouter (salle documentée, sans dimension écrite ; position et niveau supposés ; au-dessus de den_salle_corresp_inf)
+
+- id: den_salle_corresp_inf
+  link_kind: hall
+  station: denfert_rochereau
+  display_name: salle inférieure de sortie de la ligne de Sceaux vers le métro
+  written:
+    - "salle inférieure = sens ligne de Sceaux vers métro ; 13 tourniquets et un bureau en 1975 (den_eq_009)"
+    - "superposée à la salle supérieure depuis 1956 (den_eq_007)"
+  assumed: "position, dimensions, niveau ; écart de hauteur avec la salle supérieure non écrit"
+  disagreements: []
+  osm: "Non décrite."
+  action: ajouter (salle documentée, sous den_salle_corresp_sup ; tout le reste supposé)
+
+- id: den_rerb_metro
+  link_kind: connection
+  station: denfert_rochereau
+  display_name: couloirs et escaliers entre les quais RER B et le métro (via les salles de correspondance)
+  written:
+    - "couloirs d'intercommunication construits (avant 1938) entre la gare de Sceaux et les stations des lignes 4 et 5 (M6), avec bureaux de billets (den_eq_020)"
+    - "quai direction banlieue : un couloir vers le métro et trois couloirs venant du métro, débouchés largement espacés (1963-1964) (den_eq_005) ; nouveau couloir vers la tête du quai, débouché de 5 m, (den_eq_012) ; couloir existant allongé vers l'arrière (même paragraphe de 1963, sans fait séparé)"
+    - "quai direction Luxembourg (Paris) : un escalier venant du métro et quatre escaliers vers le métro (1968) (den_eq_006)"
+  assumed: "tracés, longueurs, dénivelés (aucun chiffre écrit) ; rattachement de chaque couloir à l'une des deux salles"
+  disagreements:
+    - "quai banlieue : trois couloirs (bilan 1963, den_eq_014) contre quatre (1 + 3, bulletin 1969, den_eq_005)"
+    - "date d'un passage métro - gare de Sceaux : construit avant 1938 selon la RGCF (den_eq_020) ; Wikipédia DE écrit un passage « depuis 1906 » (non repris en fait ; le couloir de 1906 relie les deux stations de métro, m6_092)"
+  osm: "Non décrit. Le modèle trace une liaison supposée RER B - M6 de 78 m (règle générique, dénivelé 7,2 m) : à annoter avec ces faits, sans doubler."
+  action: annoter la liaison supposée existante (nombre de couloirs et d'escaliers écrits) ; ne rien tracer de plus sans position
+
+- id: den_quai_rerb_banlieue
+  link_kind: annotation
+  station: denfert_rochereau
+  display_name: quai RER B direction banlieue (partie élargie)
+  written:
+    - "largeur portée de 5 à 10 m sur 102 m au centre de la gare (1966-1969) (den_eq_001, den_eq_002 ; projet de 1963 : den_eq_013)"
+    - "file de piliers à 5 m du bord du quai portant le tablier sous chaussée (den_eq_003)"
+    - "quais allongés à 225 m (projet 1976, den_eq_019) ; partie souterraine prolongée sous l'avenue Denfert-Rochereau (projet, den_eq_018)"
+  assumed: "position de la partie élargie le long du quai (« au centre » seulement)"
+  disagreements: []
+  osm: "Quais RER B décrits (ways 1174568199, 1174568202, 596120887 « Voie 3 »)."
+  action: annoter (dimensions écrites), pas d'objet nouveau
+
+- id: den_gare_rerb_disposition
+  link_kind: annotation
+  station: denfert_rochereau
+  display_name: disposition de la gare RER B et de la station M6 au-dessous
+  written:
+    - "gare en tranchée couverte, tablier métallique presque au niveau du sol (1906) (den_eq_027) ; en partie en tranchée ouverte, en partie couverte (1976) (den_eq_017) ; non couverte dans sa partie centrale (square) (den_eq_004) ; quais souterrains sur les trois quarts de leur longueur (1971) (den_eq_015)"
+    - "le souterrain M6 croise obliquement sous la gare sur 43,50 m (courbe de 250 m) (den_eq_026) ; l'égout d'entrevoie de la gare touche l'extrados du souterrain M6 (den_eq_028, den_eq_029)"
+    - "bâtiment voyageurs de surface : salle de recette, tourniquets d'entrée et de sortie (den_eq_011, den_eq_016)"
+  assumed: "aucune cote : l'écart rail RER B - rail M6 n'est pas écrit"
+  disagreements: []
+  osm: "Voies RER B au level -1 ; voies M6 sans level dans l'extrait."
+  action: garde-fou d'ordre vertical (M6 sous RER B, au contact de son radier) ; pas d'objet nouveau
+
+- id: den_escaliers_mecaniques
+  link_kind: annotation
+  station: denfert_rochereau
+  display_name: escaliers mécaniques écrits
+  written:
+    - "escalier mécanique compact de sortie du quai M6 direction Charles de Gaulle-Étoile, 16 janvier 1975 ; aucune hauteur écrite (den_eq_021)"
+    - "un des deux premiers escaliers mécaniques du métro (avant 1914), en service jusqu'en 1962, emplacement non écrit (den_eq_022) : supprimé"
+  assumed: "dénivelée et palier d'arrivée de l'appareil de 1975"
+  disagreements: []
+  osm: "Aucun escalier mécanique (conveying) dans l'extrait."
+  action: annoter seulement (aucune dénivelée écrite)
+
+- id: den_acces
+  link_kind: annotation
+  station: denfert_rochereau
+  display_name: accès du métro
+  written:
+    - "cinq accès en sept bouches, toutes en escaliers fixes ; accès 4 depuis la gare RER ; accès 5 René Coty en sortie seule (den_eq_035)"
+  assumed: "rien"
+  disagreements:
+    - "infobox Wikipédia FR : 3 bouches, contre 7 dans le texte (den_eq_035)"
+  osm: "Les 7 entrées (refs 1 à 5) sont dans OSM."
+  action: aucune (déjà décrit)

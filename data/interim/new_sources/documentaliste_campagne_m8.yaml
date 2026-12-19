@@ -1,0 +1,397 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots m8_1, m8_2 et m8_3 (stations de la ligne 8).
+# Consultation : 2026-12-13. acces : ok / inaccessible (robots.txt, 401, 403 ou hôte fermé) / introuvable (404, pas de copie en ligne).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Les articles Wikipédia FR des stations (source wikipedia_fr, déjà en cache dans data/raw/wikipedia/fr/) et la notice
+# Mérimée ACR0000727 (web_pop_merimee_acr0000727) ne sont pas redéclarés : ils sont déjà au registre.
+sources:
+- id: igedd_bilan_loti_m8_pointe_du_lac
+  title: 'IGEDD, rapport n° 015448-01 (mai 2025) : avis sur le bilan socio-économique du prolongement de la ligne 8 à Créteil Pointe du Lac et du TCSP 393'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/015448-01_rapport_publie_cle51f8d7.pdf
+  format: PDF (42 pages, texte)
+  license: Licence Ouverte etalab-2.0 (mention du site de l'IGEDD)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 980ba96366ae7edec9925f73d6cc018c018db51df6510c4a52c06e14a29dddc9
+  access: ok
+  access_state: ok
+  file: data/raw/igedd_bilan_loti_m8_pointe_du_lac/rapport.pdf
+  files_annexes:
+  - file: data/raw/igedd_bilan_loti_m8_pointe_du_lac/page.html
+    sha256: 910f243297415b8120519474740473149f26f8202b3dd79c4ea3bb11e71b2202
+    nature: page de présentation (licence etalab-2.0)
+  layer: interiors
+  note: 'Page 13 : prolongement de 1 800 m entièrement aérien, interstation de 1 240 m, arrière-gare de 500 m, garage de 24 positions ;
+    station Pointe du Lac aérienne sur trois niveaux, deux quais de 80 m (extension possible à 110 m), passerelle d''échange avec le TCSP 393 ;
+    escalier au sud du viaduc du stade et passage piéton vers le parc des sports abandonnés en AVP. Aucune altitude.'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page: 13
+    nature: description de la station et du prolongement réalisé
+- id: web_anma_creteil_echat
+  title: 'ANMA (agence Nicolas Michelin & associés) : fiche projet « Gare de Créteil-L''Échat » (ligne 15 Sud, correspondance ligne 8)'
+  url: https://anma.fr/projets/gare-de-creteil-lechat/
+  format: HTML
+  license: inconnue (droits réservés de l'agence)
+  republishable: non
+  date: '2026-12-13'
+  sha256: a33b14b12ae08e53e3c762e5ed1b4ef039b67927b93fa6b307fb745185caf822
+  access: ok
+  access_state: ok
+  file: data/raw/web_anma_creteil_echat/page.html
+  layer: interiors
+  note: 'Gare M15 en trois volumes (galerie, descente, boîte quai), cheminement jusqu''aux quais aériens de la ligne 8, passage au rez-de-chaussée
+    sous la butte de la ligne 8 (prolongement de la rue Leonhard-Euler), hall en galerie de liaison entre les deux gares. La piste Antigravity
+    annonçait « quais à 21 m », « 3 niveaux », surfaces : rien de cela dans la page lue (valeurs non reprises).'
+  expected_contribution: texte descriptif
+- id: web_creteil_echat_renovee
+  title: 'Ville de Créteil : « La station de métro Créteil - L''Échat rénovée » (2021)'
+  url: https://www.ville-creteil.fr/la-station-de-metro-creteil-lechat-renovee
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9903aa9116c54e8831becb8eee15a4ca953feb03e184e07e062fd8005ce6bc0b
+  access: ok
+  access_state: ok
+  file: data/raw/web_creteil_echat_renovee/page.html
+  layer: interiors
+  note: 'Passage sous les voies de la ligne 8 vers les sorties, accès direct à la future ligne 15, second quai (un par direction), salle des
+    billets remise à neuf ; en service le 12 février 2021. L''adresse donnée par la piste Antigravity (…creteil-l-echat-renovee) répond 404 ;
+    la bonne adresse vient des références de Wikipédia FR.'
+  expected_contribution: texte descriptif
+- id: structurae_creteil_echat
+  title: 'Structurae : Créteil - L''Échat Metro Station (texte repris de Wikipédia EN, CC BY-SA 4.0)'
+  url: https://structurae.net/en/structures/creteil-l-echat-metro-station
+  format: HTML
+  license: CC BY-SA 4.0 pour le texte importé de Wikipédia EN (mention de la page)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: d680462253b3948a14bac15a5ccc966928945bf8ee61e9fc3e37a7cfe7daf2af
+  access: ok
+  access_state: ok
+  file: data/raw/structurae_creteil_echat/page.html
+  layer: interiors
+  note: 'Corrobore le second quai central (12 février 2021) et une nouvelle salle des billets. Source secondaire.'
+  expected_contribution: texte descriptif
+- id: aphp_chenevier_cle_cheminements_2021
+  title: 'Grand Paris Express, ligne 15 Sud : « Modification du cheminement piéton entre la rue Gustave Eiffel et la station de métro de la ligne 8 » (15 janvier 2021), hébergé par l''hôpital Albert-Chenevier'
+  url: https://hopital-albertchenevier.aphp.fr/sites/hopital-albert-chenevier/files/migrated_wp_attachments/210113_GC_CLE_IF22_cheminements-pietons-modifies_GP12.01.2021.pdf
+  format: PDF (1 page)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3ddc923c6bf9d98e3bd8a7f96beb5661bb4c961cba03403b8bfc8bb974682e94
+  access: ok
+  access_state: ok
+  file: data/raw/aphp_chenevier_cle_cheminements_2021/cheminements.pdf
+  layer: null
+  note: 'Galerie piétonne provisoire de chantier (2021) : aucun fait durable, aucun fait retenu.'
+  expected_contribution: texte descriptif
+- id: web_parisunplugged_stations_jumelles
+  title: 'Paris Unplugged : « Paris 02 – Les stations jumelles des Grands Boulevards »'
+  url: https://www.paris-unplugged.fr/paris-02-les-stations-jumelles-des-grands-boulevards/
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: 19841cbfa3afae6226602de3269f2c0e8a7150f872a2bdc126a3d72da27553b2
+  access: ok
+  access_state: ok
+  file: data/raw/web_parisunplugged_stations_jumelles/page.html
+  layer: null
+  note: 'Vulgarisation : ligne 8 au-dessus, ligne 9 au-dessous, mur central. Rien de plus que Wikipédia ; aucun fait retenu.'
+  expected_contribution: texte descriptif
+# --- inaccessibles ou introuvables ---
+- id: ratp_livret_accessibilite_l8
+  title: 'RATP, mission accessibilité : « L8 - livret par station » (circulations, ascenseurs, escaliers de chaque station de la ligne 8)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1686302016/bonjour-web/L8-LivretParStationDb.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (HTTP 401)
+  file: null
+  layer: interiors
+  note: 'Ajouté à a_telecharger.jsonl. Probablement le meilleur document pour l''intérieur des 29 stations (cheminements quai - sortie).'
+- id: ratp_plan_acces_creteil_echat
+  title: 'RATP : plan d''accès de la station Créteil - L''Échat (PDF bonjour-ratp)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1727183951/bonjour-cms/stations_metro_creteil_l_echat_access_Plan_Pdf_176d5dbee9.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (HTTP 401)
+  file: null
+  layer: interiors
+  note: Ajouté à a_telecharger.jsonl.
+- id: ratp_l8_creteil_echat_2021
+  title: 'RATP : « Ligne 8 : du nouveau à Créteil l''Échat » (avril 2021)'
+  url: https://www.ratp.fr/decouvrir/coulisses/au-quotidien/ligne-8-du-nouveau-a-creteil-lechat
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (HTTP 403 ; copie web.archive.org non utilisée)
+  file: null
+  layer: interiors
+  note: Ajouté à a_telecharger.jsonl.
+- id: gpe_creteil_echat
+  title: 'Grand Paris Express : page de la gare Créteil - L''Échat, fiche gare (2023) et dépliant sectoriel Créteil (2021)'
+  url: https://www.grandparisexpress.fr/gare/creteil-lechat
+  format: HTML et PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (robots.txt de l'hôte injoignable, hôte considéré fermé)
+  file: null
+  layer: interiors
+  note: 'PDF annoncés par la piste Antigravity : sites/default/files/2023-01/Fiche gare_Créteil l''Échat.pdf et 2021-07/Depliantsect_Créteil_A4_BD.pdf.
+    Valeurs annoncées (quais M15 à 21 m, boîte de 111-117 m × 33 m, parois de 35 m) non vérifiées. Wikipédia FR dit 16 m, Wikipédia EN 21 m
+    (déjà relevés : m05_m09_f046, f047). Ajouté à a_telecharger.jsonl.'
+- id: gpsea_fiches_echat
+  title: 'Grand Paris Sud Est Avenir : fiches « Créteil Échat synthèse » (2019) et « GPSEA Créteil » (2021)'
+  url: https://sudestavenir.fr/wp-content/uploads/2019/02/GPSEA-Fiche-Echat-synthese-Hdef.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (robots.txt en 403)
+  file: null
+  layer: null
+  note: 'Seconde adresse : https://sudestavenir.fr/wp-content/uploads/2021/11/GPSEA-CRETEIL.pdf. Ajoutées à a_telecharger.jsonl.'
+- id: idfm_c1_info_riverains_pdl_2023
+  title: 'Île-de-France Mobilités, Câble C1 : information riverains Créteil - Pointe du Lac (août 2023 ; accès au quai M8 par la mezzanine du bâtiment voyageurs, passerelle sur la voie)'
+  url: https://iledefrance-mobilites.fr/medias/portail-idfm-projets/fb1543ca-a8f4-435e-9722-a6e4de835fa3_IDFM_C1_230822_IR+Cr%C3%A9teil-PDL_A5+EXE+BD+PAP.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (robots.txt en 403)
+  file: null
+  layer: interiors
+  note: Ajouté à a_telecharger.jsonl.
+- id: igedd_bilan_loti_t2_porte_versailles
+  title: 'IGEDD, rapport n° 015101-01 (2024) : avis sur le bilan LOTI du prolongement du T2 à Porte de Versailles (accessibilité et liaison avec Balard)'
+  url: https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0013274/015101-01_rapport-publie.pdf
+  format: PDF
+  license: inconnue (probablement etalab-2.0)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: 'inaccessible (hôte de documentation noté fermé, robots.txt en ConnectTimeout)'
+  file: null
+  layer: interiors
+  note: 'Escalier mécanique de Balard différé ; ambitions d''accessibilité réduites. Ajouté à a_telecharger.jsonl.'
+- id: stif_256_l15s_del_avp_ratp
+  title: 'STIF : délibération n° 256 (avant-projet RATP des adaptations de stations en correspondance avec la ligne 15 Sud, dont Créteil - L''Échat)'
+  url: http://www.stif.org/IMG/pdf/256-l15s-del-avp-ratp.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: introuvable (domaine stif.org fermé ; seule une copie dans le cache wikiwix, non utilisée)
+  file: null
+  layer: interiors
+  note: Cité par Wikipédia FR (Créteil - L'Échat). Ajouté à a_telecharger.jsonl.
+- id: commons_m8_traversee_sous_fluviale
+  title: 'Wikimedia Commons : « Metro de Paris - Traversée sous-fluviale ligne 8 - Profil en plan » (plan d''ingénieur vers 1905, domaine public)'
+  url: https://commons.wikimedia.org/wiki/File:Metro_de_Paris_-_Traversee_sous-fluviale_ligne_8_-_Profil_en_plan.jpg
+  format: page HTML ; image JPEG 2 742 × 999 non téléchargée
+  license: domaine public (Public Domain Mark 1.0, page Commons)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: b1ef486166407823de35dfa647b82d937268fc10d467af5db6abddc2ef54f04f
+  access: blocked
+  access_state: 'bloque (page lue ; image refusée trois fois : HTTP 429 puis 400 sur les vignettes)'
+  file: data/raw/commons_m8_traversee_sous_fluviale/page.html
+  layer: tracks
+  note: 'Piste Antigravity m8_2. Traversée de la Seine entre Concorde et Invalides ; hors stations du lot. Image ajoutée à a_telecharger.jsonl.'
+- id: cnum_8LE416
+  title: 'Cnum : L. Biette, Le métropolitain de Paris (Eyrolles, 1922)'
+  url: https://cnum.cnam.fr/redir?8LE416
+  format: notice HTML (images et texte OCR dans la visionneuse)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: b321d426beec4fa53ca6dfbf19d3085043d49016fac49c8579f5cbd4eea67099
+  access: inaccessible
+  access_state: 'inaccessible (notice lue ; visionneuse et texte non consultés, même lecture prudente du robots.txt que cnum_cnam)'
+  file: data/raw/cnum_8LE416/redir.html
+  layer: null
+  note: 'Édition de 1922 (celle de 1906 est au registre : archiveorg_lemtropolitaind00bietgoog). La piste Antigravity lui prête un rail
+    de la ligne 7 à 11 m à Opéra au-dessus de la ligne 8 : non vérifié, non repris. Ajouté à a_telecharger.jsonl.'
+- id: cnum_4KY28_90
+  title: 'Cnum : La Nature, 1916, 1er semestre (article « Récents travaux du métropolitain »)'
+  url: https://cnum.cnam.fr/redir?4KY28.90
+  format: notice HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: c54eeaa53d3103dcfe8ca7e8acf3ed4142a7829dec7410f559e72072bff08384
+  access: inaccessible
+  access_state: inaccessible (même raison que cnum_8LE416)
+  file: data/raw/cnum_4KY28_90/redir.html
+  layer: null
+  note: Ajouté à a_telecharger.jsonl.
+- id: web_bernardkohn_meteor
+  title: 'Bernard Kohn architecte : page « Metro Line 14 (Météor) »'
+  url: https://bernardkohn.org/metro-line-14-meteor/
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: a78705a776e5478a15dc691ce4fff38fefb5f2cfa488fd8782128458ae6e2867
+  access: ok
+  access_state: ok
+  file: data/raw/web_bernardkohn_meteor/page.html
+  layer: null
+  note: 'Piste m8_2. Rien sur Madeleine dans le texte de la page : aucun fait.'
+- id: adlfi_169535_madeleine
+  title: 'ADLFI : L. Guyard, « Paris (8e) – Place de la Madeleine » (notice archéologique, 2024)'
+  url: https://journals.openedition.org/adlfi/169535
+  format: HTML
+  license: inconnue (OpenEdition ; licence non relevée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7d6a24f93c4f8c21569c79f56263a078bb80a574f19f35692b4d1b3a77cab477
+  access: ok
+  access_state: ok
+  file: data/raw/adlfi_169535_madeleine/page.html
+  layer: null
+  note: 'Piste m8_2. Fouille d''un local de la Ville (4,5 m) et puits de 7 m ; exhaussement de la place d''environ 2 m au XIXe s. Rien sur le métro : aucun fait.'
+- id: web_maisons_alfort_metro8
+  title: 'Ville de Maisons-Alfort : « Métro 8 : des progrès notables qui restent à amplifier »'
+  url: https://maisons-alfort.fr/actualites/metro-8-des-progres-notables-qui-restent-a-amplifier/
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: f82b0f21e388445efdb1bec7f6d21c23248a39ce9196b998489f2165c256bd78
+  access: ok
+  access_state: ok
+  file: data/raw/web_maisons_alfort_metro8/page.html
+  layer: null
+  note: 'Piste m8_2. Exploitation et matériel roulant ; rien sur les stations : aucun fait.'
+# --- pistes Antigravity m8_3 (arrivées en fin de travail) ---
+- id: histolab_ratp_per001_197303
+  title: 'RATP, périodique interne (Bulletin d''information et de documentation), mars 1973, cote FRAHRATP_PER001_197303 (Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/6/6/9/669d3bfb521960197d79bac6a7c3a4b40aeefd574e4a98958c9153b974dc41a2/FRAHRATP_PER001_197303.pdf
+  format: PDF (44 pages, texte OCR)
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 669d3bfb521960197d79bac6a7c3a4b40aeefd574e4a98958c9153b974dc41a2
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197303/FRAHRATP_PER001_197303.pdf
+  layer: interiors
+  note: 'PDF p. 17-18 (bulletin p. 15-16) : Richelieu - Drouot, quais M8 et M9 au même niveau, à 10 m de profondeur moyenne sous la voie
+    publique ; galerie sous la rue Le Peletier à 3 m au-dessus des quais ; escalier mécanique de 7,21 m d''élévation (1973). Faidherbe -
+    Chaligny : premier escalier mécanique compact, hauteur de 4 m (février 1973). Aussi : lot de génie civil RER gare de Lyon (hors lot).'
+  expected_contribution: texte descriptif coté
+  useful_pages:
+  - page_pdf: 17-18
+    nature: Faidherbe - Chaligny et Richelieu - Drouot
+- id: histolab_ratp_per001_197301
+  title: 'RATP, périodique interne, janvier 1973, cote FRAHRATP_PER001_197301 (Histolab)'
+  url: https://ratp.histolab.fr/uploads/r/null/f/4/b/f4b16234f31364b4f2730e98aecbfd831640aba02f042e696fa9aebd5d1b8a58/FRAHRATP_PER001_197301.pdf
+  format: PDF (36 pages, texte OCR)
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: f4b16234f31364b4f2730e98aecbfd831640aba02f042e696fa9aebd5d1b8a58
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per001_197301/FRAHRATP_PER001_197301.pdf
+  layer: interiors
+  note: 'PDF p. 12-13 (bulletin p. 10-11) : remaniement d''École Militaire (salle des billets doublée, second couloir en passerelle au-dessus
+    des voies, suppression de dix marches) avec deux plans schématiques avant/après. PDF p. 9-10 : marché de la station Créteil - Préfecture,
+    calendrier des stations de Créteil (sans description).'
+  expected_contribution: plans schématiques ; texte descriptif
+  useful_pages:
+  - page_pdf: 12-13
+    nature: École Militaire, texte et plans avant/après
+- id: web_laviedurail_m8_53ans
+  title: 'La Vie du Rail : « Il était une fois dans La Vie du Rail – 83) Métro ligne 8. 53 ans d''exploitation » (reprise du n° 1262, 18 octobre 1970)'
+  url: https://www.laviedurail.com/actualites/etait-vie-rail-83-metro-ligne-8-53-ans-dexploitation/
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: b374545490f5f1363b807e4923348b043bd1a9f5dd183b16d790999bddd7c5d3
+  access: ok
+  access_state: ok
+  file: data/raw/web_laviedurail_m8_53ans/page.html
+  layer: interiors
+  note: 'Historique : Richelieu - Drouot première station à 105 m ; Porte de Charenton à quatre voies et deux quais sous une même voûte ;
+    ouvrage commun des lignes 3, 7 et 8 sous le boulevard des Capucines ; traversée de la Concorde (rayon 250 m, tube de 7,236 m).'
+  expected_contribution: texte descriptif
+- id: structurae_pont_metro_charenton
+  title: 'Structurae : Pont-métro de Charenton-Maisons-Alfort (1970)'
+  url: https://structurae.net/fr/ouvrages/pont-metro-de-charenton-maisons-alfort
+  format: HTML
+  license: 'données Structurae : inconnue ; extrait de Wikipédia : CC BY-SA'
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3a1612923d9816ff72bb6a4de09d057cdc8380315b39c35bede93e53b7f35386
+  access: ok
+  access_state: ok
+  file: data/raw/structurae_pont_metro_charenton/page.html
+  layer: tracks
+  note: 'Rail à 15,05 m en moyenne au-dessus des eaux ; pente de 41 mm/m (Wikipédia : 40,14 ‰, déjà relevé) ; travées 33 - 55 - 55 - 33 m
+    (Structurae) contre 30 - 55,5 - 55,5 - 30 m (Wikipédia) : désaccord noté.'
+  expected_contribution: texte descriptif
+- id: mrae_cable_c1_2018
+  title: 'MRAe Île-de-France : avis délibéré sur le projet de Câble A - Téléval (17 octobre 2018)'
+  url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/avis_mrae_projet_de_realisation_de_la_ligne_cable_a_televal_entre_creteil_et_villeneuve-saint-georges_94__17_octobre_2018.pdf
+  format: PDF (20 pages)
+  license: inconnue (probablement Licence Ouverte)
+  republishable: non
+  date: '2026-12-13'
+  sha256: b9704d219d7dde715f0fc53ffa86e63e01e851ecee4fd351f1b6580e4e5fe54c
+  access: ok
+  access_state: ok
+  file: data/raw/mrae_cable_c1_2018/avis.pdf
+  layer: null
+  note: 'Rien sur la station M8 de Pointe du Lac (nappe alluviale peu profonde aux stations du câble) : aucun fait.'
+- id: web_atelierschall_pdl
+  title: 'Atelier Schall : station Créteil Pointe du Lac du Câble C1'
+  url: https://www.atelierschall.com/projets/station-creteil-pointe-du-lac
+  format: HTML
+  license: droits réservés
+  republishable: non
+  date: '2026-12-13'
+  sha256: ace93c00ac6759c4813bbb3aac30fb217dc20c9d1e5daa5c04268792d78e9cde
+  access: ok
+  access_state: ok
+  file: data/raw/web_atelierschall_pdl/page.html
+  layer: null
+  note: 'Emprise de 4 847 m², livraison 2025 ; rien sur la passerelle ni la station M8 : aucun fait.'
+- id: idfm_c1_pdl
+  title: 'IDFM, Câble C1 : page de la station Créteil - Pointe du Lac (passerelle de 80 m vers le métro 8 annoncée par Antigravity)'
+  url: https://www.iledefrance-mobilites.fr/le-reseau/projets/cablec1/creteil--pointe-du-lac
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (robots.txt en 403)
+  file: null
+  layer: interiors
+  note: Ajouté à a_telecharger.jsonl.

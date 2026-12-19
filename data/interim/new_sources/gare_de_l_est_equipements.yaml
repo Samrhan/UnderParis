@@ -1,0 +1,258 @@
+# Sources nouvelles déclarées par le documentaliste, lot « gare_de_l_est_equipements ». Consultation : 2026-12-14.
+# Question : équipements chiffrés, salles et couloirs du pôle Gare de l'Est (M4, M5, M7, gare de Paris-Est).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, non redéclarées (faits gde_eq_*) : histolab_ratp_per001_197001, 197009, 197201, 197206, 197501,
+# 197507, 197509, 197601, 197606, 197609 ; wikipedia_fr:Gare de l'Est (métro de Paris) ; archiveorg_la-revue-electrique-vol-14
+# (la note du registre « rien d'utile » est à corriger : deux phrases sur Gare de l'Est, gde_eq_050 et 051) ;
+# apport_sncf_etat-fonctionnement-elevatique-gare (gare Paris-Est = gareid 5dd4fb9f-a6f3-4107-a7cf-e198e3d3b169) ;
+# paris_lettre_riverain_magenta_2025 (déclarée par le lot campagne_rer_d_e).
+# Lus sans fait nouveau : archiveorg_geniecivil4819unse (déjà exploité, campagne_m4 et gc06_m4), le Chemin de fer
+# métropolitain 1931, wikipedia_en:Gare de l'Est (Paris Metro).
+sources:
+- id: wikipedia_fr:Gare de Paris-Est
+  title: 'Wikipédia FR : Gare de Paris-Est'
+  url: https://fr.wikipedia.org/wiki/Gare_de_Paris-Est
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-14'
+  sha256: 4320e5aa95ad67da73e6725300b2fb3b5507611f7bfd7755bb6520e0c4d6a0bb
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de Paris-Est.html
+  layer: pedestrian
+  note: Cœur de gare (ancien espace des bagages) devenu passerelle intermodale en 2007 ; altitude 46 m ; cour souterraine. Cite la plaquette de 1931 sur Gallica (fermé aux robots).
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Liaison Gare du Nord – Gare de l'Est
+  title: 'Wikipédia FR : Liaison Gare du Nord – Gare de l''Est'
+  url: https://fr.wikipedia.org/wiki/Liaison_Gare_du_Nord_–_Gare_de_l'Est
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-14'
+  sha256: bfac9b750439390c2b865c4e8484e9c8ee5966bf5bf2797b65f1170ccd455521
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Liaison Gare du Nord – Gare de l'Est.html
+  layer: pedestrian
+  note: Le tunnel prolonge le passage souterrain de Château-Landon ; en queue des trains ; balcon vert (escalier mécanique et ascenseur).
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_fr:Château-Landon (métro de Paris)
+  title: 'Wikipédia FR : Château-Landon (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Château-Landon_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-14'
+  sha256: c41ef32a639828a8bd5e69e344f6d0b929aa9d73029e42fe57d5802d701c1462
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Château-Landon (métro de Paris).html
+  layer: pedestrian
+  note: Page déjà en cache (citée « wikipedia_fr » par le lot m7, fait m7_013) ; identifiant précis déclaré ici. Galerie longitudinale sous le quai n° 10, deux étages.
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: wikipedia_en:Gare de l'Est
+  title: 'Wikipedia EN : Gare de l''Est'
+  url: https://en.wikipedia.org/wiki/Gare_de_l'Est
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-14'
+  sha256: 84b2e3ed33b0dd2222ed4e542113ad9e80a95a96dc2f772422a06e3d2300d88a
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/en/Gare de l'Est.html
+  layer: null
+  note: Lu ; rien de plus que la page FR.
+  expected_contribution: aucun fait
+  useful_pages: []
+- id: archive_garelest_free_fr
+  title: 'Site « la gare de l''Est en 1931 » (garelest.free.fr, d''après la plaquette de la Compagnie de l''Est, 1931), copie web.archive.org de 2006'
+  url: https://web.archive.org/web/20061124051512/http://garelest.free.fr/page4.htm
+  format: HTML (9 pages)
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 73a9a388a34d37a42c5018e953cb0d001019db355193efa8da8d3f77cc4683ee
+  access: ok
+  access_state: ok
+  file: data/raw/archive_garelest_free_fr/
+  layer: pedestrian
+  note: 'Site disparu (compte free.fr suspendu, 403 le 2026-12-14) : lecture par web.archive.org admise par D-010. Empreinte ci-dessus = page4.htm ; autres pages : index c16be0e9…, page1 5aa5f0d6…, page2 354d1598…, page3 8eaaa806…, page5 f2a33b8d…, page6 e6fa7679…, page7 6a6e3929…, page8 fa3fbb3c… (fichiers .sha256 à côté). Source de la référence Wikipédia sur les galeries des bagages. Images non téléchargées.'
+  expected_contribution: texte descriptif (vestibule de 150 m, escaliers quai de tête - métro, galeries des bagages)
+  useful_pages:
+  - page_pdf: page4.htm
+    nature: 'texte : la gare de 1931, vestibule, quai de tête, escaliers vers le métro'
+  - page_pdf: page6.htm
+    nature: 'texte : circuit souterrain des bagages, double galerie sous le quai 10'
+  - page_pdf: page8.htm
+    nature: 'texte : état actuel (cour souterraine devenue parking, souterrain devenu couloir de correspondance)'
+- id: batiweb_tunnel_gde_gdn
+  title: 'Batiweb, « Gare du Nord-Gare de l''Est : le tunnel du bipôle Magenta lancé », 2025'
+  url: https://www.batiweb.com/actualites/urbanisme/tunnel-gare-du-nord-gare-de-lest-bipole-magenta-48893
+  format: HTML
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 161f513fd7c70d3e0b51923d8b1e8c1ff31b5376d87ed7f4aefc2688c48703fb
+  access: ok
+  access_state: ok
+  file: data/raw/docs/batiweb_tunnel_gde_gdn/page.html
+  layer: pedestrian
+  note: Modernisation du tunnel de Château-Landon en février 2027 ; 56 m (déjà au dépôt).
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: leparisien_escalators_alsace_2023
+  title: 'Le Parisien, 2 novembre 2023, « Paris : entre la gare de l''Est et la gare du Nord, « les escalators, ça soulage ! » »'
+  url: https://www.leparisien.fr/paris-75/paris-entre-la-gare-de-lest-et-la-gare-du-nord-les-escalators-ca-soulage-02-11-2023-ZYO7SVRWIJFQDL5AFGSSNDY64U.php
+  format: HTML (début d'article, suite réservée aux abonnés)
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-14'
+  sha256: d030a051766719a66e7bf63a91870f532644bc3d6b5847601f4c0fd1a93584da
+  access: ok
+  access_state: ok
+  file: data/raw/docs/leparisien_escalators_alsace_2023/page.html
+  layer: pedestrian
+  note: Deux escaliers mécaniques de 8 m de hauteur (légende de photo) ; 50 marches du grand escalier de la rue d'Alsace.
+  expected_contribution: texte descriptif chiffré
+  useful_pages: []
+- id: leparisien_tunnel_gde_gdn_2026
+  title: 'Le Parisien, 5 juin 2026, « Paris : 56 m de long, gain de 5 à 7 minutes… Le tunnel piéton entre la Gare de l''Est et la Gare du Nord est creusé »'
+  url: https://www.leparisien.fr/paris-75/paris-56-m-de-long-gain-de-5-a-7-minutes-le-tunnel-pieton-entre-la-gare-de-lest-et-la-gare-du-nord-est-creuse-05-06-2026-BIDNJPEZZJGRRBWQNMOEVKPX2Y.php
+  format: HTML (chapeau seul, suite réservée aux abonnés ; pas de connexion tentée)
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 7bad80fee3fdbb4ec60ff38b7c8115cfb31732429c66f874800ddc02f15cd245
+  access: ok
+  access_state: ok
+  file: data/raw/docs/leparisien_tunnel_gde_gdn_2026/page.html
+  layer: pedestrian
+  note: 'Gros œuvre lancé en septembre 2024, mise en service en mars 2027 ; 56 m (déjà gdn_eq_071). Aucun fait nouveau.'
+  expected_contribution: aucun fait
+  useful_pages: []
+- id: pariszigzag_tunnel_gde_gdn_50m
+  title: 'Paris Zigzag, « Un tunnel de 50 mètres se creuse pour relier la gare du Nord à la gare de l''Est » (2025)'
+  url: https://www.pariszigzag.fr/?p=246004
+  format: HTML
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 7b30b7518fe42393ccd007a7a6251c827324a82b3e635d3864229cace8eb7e04
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pariszigzag_tunnel_gde_gdn_50m/page.html
+  layer: null
+  note: 50 m (même valeur que gdn_eq_075) ; aucun fait nouveau.
+  expected_contribution: aucun fait
+  useful_pages: []
+- id: pariszigzag_tunnel_gde_gdn_2026
+  title: 'Paris Zigzag, « Un tunnel reliera bientôt la gare du Nord et la gare de l''Est à Paris » (2026)'
+  url: https://www.pariszigzag.fr/?p=260383
+  format: HTML
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 5e105ee3488246499426f599b848344f79c48d6373364242eab59d36e953ca32
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pariszigzag_tunnel_gde_gdn_2026/page.html
+  layer: null
+  note: 56 m x 5,5 m, niveau -2 de Magenta, 50 rue d'Alsace (déjà gdn_eq_071 à 073). Aucun fait nouveau.
+  expected_contribution: aucun fait
+  useful_pages: []
+- id: technoscience_chateau_landon
+  title: 'Techno-Science.net, « Château-Landon (métro de Paris) » (copie d''une version de Wikipédia)'
+  url: https://www.techno-science.net/fr/definitions/chateau-landon-metro-de-paris
+  format: HTML
+  license: CC BY-SA (reprise de Wikipédia)
+  republishable: yes
+  date: '2026-12-14'
+  sha256: cfaf394289e4c4563f4c72f27f28733b273bf887851a3ddfa37abe0af06b8d86
+  access: ok
+  access_state: ok
+  file: data/raw/docs/technoscience_chateau_landon/page.html
+  layer: null
+  note: Copie de Wikipédia ; les faits sont cités sur la page Wikipédia en cache.
+  expected_contribution: aucun fait
+  useful_pages: []
+- id: acceslibre_gare_de_l_est
+  title: 'Acceslibre (beta.gouv.fr), fiche « Gare de l''Est »'
+  url: https://acceslibre.beta.gouv.fr/app/75-paris/a/gare-sans-desserte-train-a-grande-vitesse-tagv/erp/gare-de-lest/
+  format: HTML
+  license: inconnue sur la page (plateforme publique)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 1e2d9c1949ddb1bd6de11293331966cf8dfb7c63f21ee5601456285616f1541a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/acceslibre_gare_de_l_est/page.html
+  layer: null
+  note: Aucune cote ni équipement chiffré. Aucun fait.
+  expected_contribution: aucun fait
+  useful_pages: []
+- id: mairie10_balcon_vert
+  title: 'Mairie du 10e, « Le balcon vert : au cœur du quartier des gares, un jardin suspendu rue d''Alsace »'
+  url: https://mairie10.paris.fr/pages/le-balcon-vert-au-c-ur-du-quartier-des-gares-un-jardin-suspendu-rue-d-alsace-14857
+  format: HTML (contenu chargé par script, texte absent du fichier)
+  license: non précisée
+  republishable: non
+  date: '2026-12-14'
+  sha256: 9726132305a916b74841252766f2dc3a91c425e5281cf5218d3f11de3481c3fa
+  access: ok
+  access_state: ok
+  file: data/raw/docs/mairie10_balcon_vert/page.html
+  layer: null
+  note: Le fichier ne contient que l'habillage du site. Aucun fait.
+  expected_contribution: aucun fait
+  useful_pages: []
+- id: idfm_docp_lgne_2015
+  title: 'STIF, Dossier d''objectifs et de caractéristiques principales « Liaison Gare du Nord - Gare de l''Est », octobre 2015'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/7e4068d5-cf50-4386-975a-d673cd41cf08_DOCP-LGNE-STIF-2015.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: null
+  note: Domaine fermé aux automates (robots.txt en 403, déjà noté par le lot gare_du_nord). Non tenté. Inscrit sur a_telecharger_gare_de_l_est.jsonl.
+  expected_contribution: plans et texte du programme (tunnel, ascenseurs, escaliers mécaniques, niveaux de la gare de l'Est)
+  useful_pages: []
+- id: gallica_plaquette_gare_est_1931
+  title: 'Compagnie des chemins de fer de l''Est, « La gare de l''Est » (plaquette), Paris, Dewambez, 1931 (Gallica)'
+  url: https://gallica.bnf.fr/ark:/12148/bpt6k5759348q
+  format: images de pages
+  license: inconnue (domaine public probable)
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: null
+  note: 'Gallica fermé aux robots (robots.txt en 403). Adresse relevée dans la note de la page Wikipédia « Gare de Paris-Est » qui cite cette plaquette. Coupes de 1931 (salle des pas perdus, galeries des bagages).'
+  expected_contribution: coupes et plans de 1931 (sous-sol de la gare, liaisons avec le métro)
+  useful_pages: []
+- id: actu_tunnel_gde_gdn_2025
+  title: 'Actu.fr, 17 décembre 2025, « À Paris, le tunnel pour relier en quelques minutes à pied les gares de l''Est et du Nord avance bon train »'
+  url: https://actu.fr/ile-de-france/paris_75056/a-paris-le-tunnel-pour-relier-en-quelques-minutes-a-pied-les-gares-de-l-est-et-du-nord-avance-bon-train_63585667.html
+  format: HTML
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: null
+  note: robots.txt en 403 (hôte considéré fermé). Non tenté.
+  expected_contribution: texte descriptif du chantier
+  useful_pages: []

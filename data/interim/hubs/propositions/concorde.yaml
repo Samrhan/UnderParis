@@ -1,0 +1,117 @@
+# Propositions pour le Modeleur : pôle concorde (Concorde M1, M8, M12). Documentaliste, 2026-12-14.
+# Lot commun avec Madeleine : data/interim/documentalist/concorde_madeleine_equipements_faits.jsonl (ici les faits
+# station_id = concorde : cma_eq_030, cma_eq_032, cma_eq_039, cma_eq_045 à cma_eq_052). Faits plus anciens cités par
+# leur identifiant : campagne_m1_010, _043, _069 à _073, _113, _121 ; hgc1900_m1_012 ; m01_m04_f082 ; v4_f_001, v4_f_004,
+# v4_f_020, v4_x_003 (Nord-Sud, 1910) ; rel_h_006, agy_pl_001 (Hervieu 1900, fig. 25) ; m01_m04_a035, m01_m04_a036 ;
+# apport_divers_035 à _037 (plan Wuhrer 1910) ; l14n_034 à l14n_040 (raccordement M8 - M1).
+# Aucune valeur mesurée sur un dessin (D-015).
+#
+# Bilan : AUCUN équipement chiffré trouvé pour Concorde (ni escalier mécanique avec dénivelée, ni longueur de couloir de
+# correspondance, ni nombre de marches, ni salle des billets décrite). Les bulletins RATP 1963-1982 et Études-Projets
+# 1983-1991 en cache ne parlent de Concorde que pour la ventilation (1967), les tourniquets, le décor (1976, 1991) et un
+# accès partagé avec le parc de stationnement (1972). Ce pôle reste décrit par ses niveaux relatifs et ses accès.
+#
+# Repères des cotes : rail M1 27,36 / 27,38 (Hervieu 1900, nivellement de l'époque, non converti) ; sol 32,28 et radier
+# (19,32) sur le profil du Nord-Sud de 1910 (même figure : l'écart seul peut servir). Jamais de comparaison entre ces
+# deux documents.
+#
+# Ce qu'OpenStreetMap décrit (data/interim/hubs/hubs.json) : qualité « fragments ». 7 objets OSM au level -1
+# (couloirs de 28, 35 et 9 m ; 4 escaliers de 5 à 7 m), tous dans la composante M12 ; aucune salle, aucun escalier
+# mécanique ; les quais M1 et M8 ne sont reliés à rien. Liaisons supposées refusées : M12 - M8, M1 - M12, M1 - M8
+# (couperaient une voie à niveau). Deux composantes isolées : accès « Musée de l'Orangerie / Jardin des Tuileries »
+# (level -1) et « Jeu de Paume / rue Saint-Florentin ».
+
+propositions:
+
+- id: con_ordre_vertical
+  link_kind: annotation
+  station: concorde
+  display_name: ordre vertical des trois stations
+  written:
+    - "station Nord-Sud (M12) plus basse que la station M1, en communication souterraine avec elle (v4_f_001 ; projet 1905 : cma_eq_039 ; v4_f_020)"
+    - "ligne 1 au-dessus des lignes 8 et 12 (campagne_m1_113)"
+    - "station M8 « également à fleur de sol » (campagne_m1_071) ; plafond métallique de la station M1 (m01_m04_f082, campagne_m1_010)"
+    - "profil du Nord-Sud (1910, même figure) : sol (32.28) (v4_f_004), radier (19.32) au raccordement de la gare (v4_x_003)"
+  inferred: "écart sol - radier du Nord-Sud au raccordement de la gare : 32,28 - 19,32 = 12,96 m (deux cotes de la même figure)"
+  assumed: "ordre M8 / M12 (aucun texte trouvé : M8 « à fleur de sol » laisse penser M8 au-dessus de M12) ; profondeur des quais M8"
+  disagreements: []
+  osm: "Le modèle refuse les liaisons M1 - M12, M1 - M8 et M8 - M12 parce qu'il ne sait pas si elles passent dessus ou dessous les voies."
+  action: annoter ; l'ordre M1 au-dessus de M12 (écrit) peut lever le refus de la liaison M1 - M12 (passage sous la M1)
+
+- id: con_correspondance_m1_m12
+  link_kind: link
+  station: concorde
+  display_name: correspondance M1 - M12 (Nord-Sud), 1910
+  written:
+    - "« en communication souterraine » avec la station M1, « située à une cote supérieure » (v4_f_001)"
+    - "projet 1905 : station du Nord-Sud « tout près » de la station M1, sous la ligne 1 (cma_eq_039)"
+    - "plan de 1910 : les deux lignes se croisent au droit de la station M1, niveau relatif non indiqué (apport_divers_036)"
+  inferred: null
+  assumed: "longueur, tracé, nombre de marches ; aucun escalier mécanique écrit"
+  disagreements: []
+  osm: "Non décrite ; liaison supposée refusée par le modèle."
+  action: "ajouter une liaison supposée attestée (existence écrite), descendant de la M1 vers la M12 ; longueur non écrite"
+
+- id: con_correspondance_m8
+  link_kind: link
+  station: concorde
+  display_name: correspondances M8 - M1 et M8 - M12
+  written:
+    - "aucune phrase trouvée sur ces couloirs ; seule l'existence de la station de correspondance (lignes 1, 8, 12)"
+  inferred: null
+  assumed: "tout"
+  disagreements: []
+  osm: "Non décrites."
+  action: rien de nouveau (liaisons génériques déjà refusées ; aucun texte pour les débloquer)
+
+- id: con_acces_rue_royale_ouest
+  link_kind: link
+  station: concorde
+  display_name: accès ouest de la rue Royale (stations M8 et M1) et liaison avec le parc de stationnement
+  written:
+    - "débouché sur le trottoir de la place, à l'ouest de la rue Royale, devant les façades de Gabriel (cma_eq_046)"
+    - "les couloirs piétons du parc souterrain de la place aboutissent dans cet accès (1972) (cma_eq_047)"
+  inferred: null
+  assumed: "rapprochement avec l'accès 7 « Avenue Gabriel » (Wikipédia) ; tracé"
+  disagreements: []
+  osm: "Accès OSM probablement présent (sorties du modèle)."
+  action: annoter l'accès (lien avec le parc de stationnement)
+
+- id: con_acces_tuileries_1900
+  link_kind: link
+  station: concorde
+  display_name: accès de 1900 de la station M1 (sous la terrasse des Tuileries)
+  written:
+    - "entrée à l'extrémité de la station côté porte Maillot ; escalier sous la terrasse des Tuileries (campagne_m1_043)"
+  inferred: null
+  assumed: "existence actuelle"
+  disagreements: []
+  osm: "Composante isolée OSM « Musée de l'Orangerie / Jardin des Tuileries » (level -1) : peut-être cet accès."
+  action: annoter seulement
+
+- id: con_quais
+  link_kind: annotation
+  station: concorde
+  display_name: longueur et position des quais
+  written:
+    - "M1 : 90 m (campagne_m1_069), en légère courbe sous le débouché de la rue de Rivoli (cma_eq_048)"
+    - "M8 : 75 m (cma_eq_051 ; 75 m en 1969 : cma_eq_030), axe de la rue Royale (cma_eq_049)"
+    - "M12 : 75 m (cma_eq_052), axe de la rue Saint-Florentin, le long du jardin des Tuileries (cma_eq_050)"
+  inferred: null
+  assumed: null
+  disagreements:
+    - "avant-projet de 1969 d'allonger les quais M8 de Concorde (vers 105 m) (cma_eq_032), non confirmé : Wikipédia écrit 75 m"
+  osm: "Quais OSM présents."
+  action: annoter
+
+- id: con_tunnel_m1_collecteur
+  link_kind: annotation
+  station: concorde
+  display_name: ligne 1 sous le collecteur d'Asnières (pleine voie à l'ouest de la station)
+  written:
+    - "fond de fouille à 11,50 m sous la chaussée (cma_eq_045) ; rail à 11,43 m sous la chaussée (m01_m04_a036) ; rail à la cote 21,73, ancienne (m01_m04_a035)"
+  inferred: null
+  assumed: null
+  disagreements: []
+  osm: "Hors intérieur."
+  action: rapport seulement (point bas de la voie M1 entre Concorde et Champs-Élysées - Clemenceau, déjà connu)

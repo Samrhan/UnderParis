@@ -1,0 +1,147 @@
+# Sources nouvelles déclarées par le documentaliste, lot « deux_lignes_b_equipements ». Consultation : 2026-12-14.
+# Pôles : franklin_d_roosevelt (M1, M9), champs_elysees_clemenceau (M1, M13), pyramides (M7, M14),
+#   palais_royal_musee_du_louvre (M1, M7).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Téléchargements : client générique du projet (pipeline/adapters/download.py), robots.txt lu, une requête à la fois.
+# Déjà au registre ou déclarées par un autre lot, non redéclarées ici : histolab_ratp_per001_197501,
+#   histolab_ratp_per001_197409, histolab_ratp_per001_197601, histolab_ratp_per001_197606, histolab_ratp_per001_197701,
+#   apport_le_g_nie_civil_revue_bpt6k64900724 (Génie civil 1921, apport de l'utilisateur), wikipedia_fr,
+#   archiveorg_lechemindefermt01biengoog (Hervieu, t. I), igedd_ae_l14_adaptation_stations_2013,
+#   pma_l14_mso_mag_4_2016, bk_meteor_charte_architecturale, web_bernardkohn_meteor, sika_sortie_metro_champs_elysees.
+# Consultées sans apport nouveau pour ces quatre pôles : les 111 numéros Histolab en cache (bulletins 1963-1982,
+#   « Études-Projets » 1984-1991), volumes du Génie civil en cache (vol. 30, 33, 34, 37, 41, 42, 43, 45, 47, 48, 53, 86,
+#   91), Hervieu t. I et II, Biette 1906, Mémoires des ingénieurs civils (1905), brochure de 1931, documents de
+#   data/raw/docs (Mérimée, Sika, CRAUP), Entre les lignes avril 1997 (data/raw/docs/histolab_ratp_per002_199704_n70).
+# Recherches gardées en cache (pages de résultats, pas des documents ; non déclarées comme sources) :
+#   data/raw/histolab_recherche/browse_dlb_*.html et notice_dlb_*.html ; data/raw/archiveorg_recherche/adv_dlb_*.json.
+sources:
+- id: histolab_ratp_per002_199503
+  title: 'RATP, journal interne « Entre les lignes » n° 50, mars 1995 (cote FRAHRATP_PER002_199503_n50) : « Sandrine à Pyramides »'
+  url: https://ratp.histolab.fr/uploads/r/null/1/9/6/196e31762c2c523fc4ffe7ef27eac1859ef42bbd40197c7d0cf18ce2a136ed7d/FRAHRATP_PER002_199503_n50.pdf
+  notice: https://ratp.histolab.fr/index.php/mars-1995-n-50
+  format: PDF (32 p., texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 196e31762c2c523fc4ffe7ef27eac1859ef42bbd40197c7d0cf18ce2a136ed7d
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per002_199503/FRAHRATP_PER002_199503_n50.pdf
+  layer: pedestrian
+  note: Arrivée du tunnelier de Météor dans la station Pyramides (17 janvier 1995). Longueur, hauteur et profondeur de la
+    station écrites (faits dlb_eq_028 à dlb_eq_032). Page 8, panneau de faïence offert par Lisbonne pour la salle des
+    billets de Champs-Élysées - Clemenceau (non retenu comme fait).
+  expected_contribution: 'texte descriptif chiffré (dimensions et profondeur de la station Pyramides de la ligne 14)'
+  useful_pages:
+  - page_pdf: 24
+    nature: 'texte : tunnelier à 25 m sous l''avenue de l''Opéra, tympan sud de la station'
+  - page_pdf: 25
+    nature: 'texte : station de 120 m de long et 11 m de haut, dans la nappe à 25 m de profondeur'
+- id: histolab_ratp_per002_199511
+  title: 'RATP, journal interne « Entre les lignes » n° 56, novembre 1995 (cote FRAHRATP_PER002_199511_n56) : réfection des couvertures de quatre stations de la ligne 1 sous la rue de Rivoli'
+  url: https://ratp.histolab.fr/uploads/r/null/a/b/8/ab88d813f50c915354c6ccf5080a53228390beccb4e3fe385bbdfde3777e22e4/FRAHRATP_PER002_199511_n56.pdf
+  notice: https://ratp.histolab.fr/index.php/novembre-1995-n-56
+  format: PDF (32 p., texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: ab88d813f50c915354c6ccf5080a53228390beccb4e3fe385bbdfde3777e22e4
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per002_199511/FRAHRATP_PER002_199511_n56.pdf
+  layer: metro
+  note: Poutres de couverture de 13,50 m (Louvre-Rivoli, Palais-Royal, Tuileries, Concorde), chantier de juillet 1995 à
+    juin 1996 sur 1 380 m (fait dlb_eq_038).
+  expected_contribution: 'texte descriptif (structure de couverture de la station ligne 1)'
+  useful_pages:
+  - page_pdf: 10
+    nature: 'encadré : poutres métalliques de 13,50 m, entretoises, voûtains en brique'
+  - page_pdf: 11
+    nature: 'texte : phasage du chantier sur 1 380 m'
+- id: histolab_ratp_per002_199310
+  title: 'RATP, journal interne « Entre les lignes » n° 35, octobre 1993 (cote FRAHRATP_PER002_199310_n35) : dossier « Météor au service des voyageurs »'
+  url: https://ratp.histolab.fr/uploads/r/null/f/b/c/fbc44ed11ba6cc4bb2c9b3375f225b2bf9690db1a1816aa581d91dda5e0c4843/FRAHRATP_PER002_199310_n35.pdf
+  notice: https://ratp.histolab.fr/index.php/octobre-1993-n-35
+  format: PDF (32 p., texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: fbc44ed11ba6cc4bb2c9b3375f225b2bf9690db1a1816aa581d91dda5e0c4843
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per002_199310/FRAHRATP_PER002_199310_n35.pdf
+  layer: pedestrian
+  note: Principes des stations Météor (sous les ouvrages existants, circulations verticales en volumes « puits »). Rien de
+    propre à Pyramides (fait général dlb_eq_034).
+  expected_contribution: 'texte descriptif général (organisation des stations de la ligne 14)'
+  useful_pages:
+  - page_pdf: 19
+    nature: 'texte : quatre typologies d''espace, circulations verticales sous les ouvrages actuels'
+- id: histolab_ratp_per002_199810
+  title: 'RATP, journal interne « Entre les lignes » n° 84, octobre 1998 (cote FRAHRATP_PER002_199810_n84)'
+  url: https://ratp.histolab.fr/uploads/r/null/6/6/0/6602b03669c1ec553f88401a395b77c7b1970f52fd36bb6c5345c3f7deb1e89c/FRAHRATP_PER002_199810_n84.pdf
+  notice: https://ratp.histolab.fr/index.php/octobre-1998-n-84
+  format: PDF (32 p., texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 6602b03669c1ec553f88401a395b77c7b1970f52fd36bb6c5345c3f7deb1e89c
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per002_199810/FRAHRATP_PER002_199810_n84.pdf
+  layer: null
+  note: Numéro de l'ouverture de la ligne 14. Lu en entier (texte) ; rien sur les espaces de Pyramides (seulement le nom
+    des stations). Aucun fait.
+  expected_contribution: 'aucun pour ces pôles'
+  useful_pages: []
+- id: histolab_ratp_per002_199811
+  title: 'RATP, journal interne « Entre les lignes » n° 85, novembre 1998 (cote FRAHRATP_PER002_199811_n85)'
+  url: https://ratp.histolab.fr/uploads/r/null/6/4/0/640083ae8550ceae0981b92864538dd5c19539ef82ba4a64db1e2f90183f230b/FRAHRATP_PER002_199811_n85.pdf
+  notice: https://ratp.histolab.fr/index.php/novembre-1998-n-85
+  format: PDF (32 p., texte OCR)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 640083ae8550ceae0981b92864538dd5c19539ef82ba4a64db1e2f90183f230b
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_ratp_per002_199811/FRAHRATP_PER002_199811_n85.pdf
+  layer: null
+  note: Lu en entier (texte) ; rien sur les quatre pôles. Aucun fait.
+  expected_contribution: 'aucun pour ces pôles'
+  useful_pages: []
+- id: histolab_notice_station_pyramides_apd
+  title: 'Archives RATP (Histolab), notice du sous-groupe d''articles 4N8-4N11 « Sation Pyramides » : avant-projet détaillé de l''aménagement des zones publiques de la station Pyramides (ligne 14)'
+  url: https://ratp.histolab.fr/index.php/sation-pyramides
+  format: page HTML de notice (le dossier lui-même n'est pas numérisé)
+  license: droits réservés (archives RATP, licence de réutilisation non affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: cb172d4f3c14565e6ec0d9574248f4a89fdd2141ff7fcb9e23e308a2c29bd5de
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_recherche/notice_dlb_sation-pyramides.html
+  layer: pedestrian
+  note: La notice énumère les plans de l'APD (salle des billets, niveau correspondance, palier intermédiaire, niveau du
+    quai, coupe longitudinale de la salle des billets). Fait dlb_eq_033. Les plans eux-mêmes ne sont pas en ligne.
+  expected_contribution: 'texte descriptif (liste des niveaux de la station ligne 14)'
+  useful_pages:
+  - page_pdf: null
+    nature: 'champ « Portée et contenu » de la notice'
+- id: vie_publique_rapport_034000193
+  title: 'Conseil général des ponts et chaussées, « Effondrement sur le chantier Météor », rapport du 4 avril 2003 (mission 2003-0054-01)'
+  url: https://www.vie-publique.fr/files/rapport/pdf/034000193.pdf
+  format: PDF (22 p.)
+  license: inconnue (rapport administratif public)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 92da535165de71f50d8c5841179f4e88919ed136fcf3f61f3d26496ed6f9f3f0
+  access: ok
+  access_state: ok
+  file: data/raw/vie_publique_rapport_034000193/034000193.pdf
+  layer: null
+  note: Trouvé par une recherche sur la ligne 14 ; porte sur l'effondrement de 2003 au nord de Saint-Lazare. Rien sur
+    Pyramides. Aucun fait.
+  expected_contribution: 'aucun pour ces pôles'
+  useful_pages: []

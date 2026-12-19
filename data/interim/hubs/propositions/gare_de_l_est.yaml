@@ -1,0 +1,164 @@
+# Propositions pour le Modeleur : pôle gare_de_l_est (stations M4, M5, M7 ; gare de Paris-Est ; galerie nord vers
+# Château-Landon et Magenta). Documentaliste, 2026-12-14.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/gare_de_l_est_equipements_faits.jsonl (gde_eq_001 à gde_eq_078) et faits plus
+# anciens cités par leur identifiant (hl_087, hl_088, campagne_m4_058 à 062 et 078, gc06_m4_*, apport_gares_poles_bip_*,
+# gdn_eq_071 à 075, m7_013, m7_016). Aucune valeur mesurée sur un dessin. Les cotes anciennes ne sont jamais converties.
+#
+# Échelle des niveaux du schéma RATP de 1975 (bulletin janv.-mars 1975, PDF p. 20 ; étiquettes rondes, repère non écrit) :
+#   (31) quais M4 (gde_eq_031) ; (37) quais M5 et M7 (gde_eq_030) ; (40) salle des billets RATP (gde_eq_029) ;
+#   (41) salle des pas perdus SNCF (gde_eq_028) ; (45) quais SNCF (gde_eq_027).
+#   Écarts (différences d'étiquettes rondes, calcul du Documentaliste, à ±1 m) : M4 -> M5/M7 6 ; M5/M7 -> salle des
+#   billets 3 ; M5/M7 -> pas perdus 4 ; pas perdus -> quais SNCF 4 ; M4 -> quais SNCF 14.
+# Hauteurs d'escaliers mécaniques ÉCRITES (même article, 1975) qui recoupent ces écarts :
+#   quai M4 Clignancourt -> couloir de sortie (niveau des quais M5/M7) 6 m (gde_eq_019) ; quai M4 Orléans -> même
+#   couloir 5,65 m (gde_eq_020) ; couloir -> salle des pas perdus 4,25 m (gde_eq_021) ; quais M5 Pantin et M7 Villette ->
+#   galerie SNCF (niveau des pas perdus) 4,50 m (gde_eq_015) ou 4,55 m (gde_eq_036, gde_eq_033) ; pas perdus -> quais de
+#   banlieue 3,7 m (gde_eq_017) ; quais M4 -> sortie boulevard de Strasbourg 5,67 m (gde_eq_014) ; salle des billets
+#   1,60 m sous les pas perdus (gde_eq_011).
+#   Somme écrite quai M4 -> quais SNCF par la chaîne Clignancourt : 6 + 4,25 + 3,7 = 13,95 m (somme du Documentaliste).
+# Génie civil 1906 (même figure, différences seules) : rail M5/M7 37,00 - rail M4 31,00 = 6,00 m (campagne_m4_060,
+#   gc06_m4_013) ; quai M5/M7 37,85 - quai M4 31,85 = 6,00 m (campagne_m4_059, campagne_m4_058). Accord avec 5,65-6 m.
+# Échelle OSM du pôle (reports/hub_interiors.md) : level -2 = M5/M7 à 39,0 m, level -3 = M4 à 32,7 m, soit 6,3 m :
+#   accord avec 6,00 m écrit (contrôle possible). Le level -1 (salles sans nom, 1 653 et 1 174 m²) serait le niveau de
+#   la salle des billets et de la salle des pas perdus (+3 à +4 m au-dessus des quais M5/M7) : supposé.
+
+propositions:
+
+- id: gde_salle_pas_perdus
+  link_kind: hall
+  station: gare_de_l_est
+  display_name: salle des pas perdus souterraine de la gare (« cœur de gare » ?), niveau -1 SNCF
+  written:
+    - "construite vers 1930 en sous-sol, entre la façade nouvelle et le quai transversal (gde_eq_012)"
+    - "niveau (41) du schéma de 1975, soit 4 au-dessus des quais M5/M7 en valeurs rondes (gde_eq_028)"
+    - "reliée aux quais de banlieue par des escaliers mécaniques de 3,7 m (gde_eq_017)"
+    - "reçoit les deux escaliers mécaniques de 4,25 m du couloir de sortie, à droite de la salle des billets (gde_eq_021)"
+    - "jeu SNCF 2026 : 5 escaliers mécaniques « cœur de gare » entre la gare et le métro 4, 5, 7 (gde_eq_069) ; 1 entre « Niveau -1 » et la gare (gde_eq_070)"
+    - "le cœur de gare, ancien espace des bagages, devient en 2007 une passerelle intermodale avec le métro (gde_eq_054)"
+  assumed: "identité entre la salle des pas perdus de 1930 et le « cœur de gare » / niveau -1 actuel ; emprise et forme"
+  disagreements:
+    - "le texte de 1975 met la salle des billets 1,60 m sous les pas perdus (gde_eq_011) ; le schéma dit (40) et (41), soit 1 m en valeurs rondes"
+  osm: "Décrite : aires indoor de level -1 sans nom (relations 6037970, 6037971, 6037972 : 1 653, 313, 1 174 m²), « Boutique RATP », « Consignes », « Objets trouvés », commerces de level -1, entrée « Galerie marchande » (ref 2). NE PAS DOUBLER : annoter seulement (nom, écart écrit avec les quais)."
+  action: annoter
+
+- id: gde_salle_billets_ratp
+  link_kind: hall
+  station: gare_de_l_est
+  display_name: salle des billets RATP dans l'emprise de la gare (entrée seule depuis le 16 décembre 1974)
+  written:
+    - "18 m sur 25 m (gde_eq_009, gde_eq_010), construite vers 1930 dans l'emprise de la salle des pas perdus"
+    - "1,60 m sous la salle des pas perdus (gde_eq_011) ; niveau (40) du schéma (gde_eq_029)"
+    - "28 tourniquets d'entrée (gde_eq_016) ; entrée seule à partir du 16 décembre 1974 (PDF p. 20)"
+    - "prolongée au-dessus des lignes 5 et 7 par le couloir d'entrée à sens unique (galerie RATP de 6 m, gde_eq_024)"
+  assumed: "orientation ; position exacte (au contact de la salle des pas perdus, côté banlieue) ; existence actuelle sous cette forme"
+  osm: "Probablement une partie des aires de level -1 (Boutique RATP au level -1). À vérifier ; annoter seulement si une aire de cette taille existe."
+  action: annoter_ou_ajouter_apres_verification
+
+- id: gde_salle_billets_strasbourg
+  link_kind: hall
+  station: gare_de_l_est
+  display_name: salle des billets du boulevard de Strasbourg (1907-1910, encore existante en 1975)
+  written:
+    - "près de l'extrémité du boulevard de Strasbourg, à 80 m devant la façade de la gare (gde_eq_005)"
+    - "reçoit l'escalier mécanique de 5,67 m de la sortie des quais M4 (1953) d'après le schéma (gde_eq_014, lecture du schéma)"
+  assumed: "dimensions, niveau (entre les quais M4 et la rue)"
+  osm: "Le modèle a des salles de level -1 et -2 au sud-ouest du pôle (vers le boulevard de Strasbourg) ; l'une d'elles est probablement cette salle. Annoter seulement."
+  action: annoter_apres_verification
+
+- id: gde_galeries_transversales
+  link_kind: link
+  station: gare_de_l_est
+  display_name: deux passages transversaux au-dessus des lignes 5 et 7 (galerie RATP de 6 m, galerie SNCF de 8 m)
+  written:
+    - "deux passages transversaux, l'un RATP, l'autre SNCF, au-dessus des lignes 5 et 7, aboutissant à la salle du sous-sol de la gare (gde_eq_037)"
+    - "galerie RATP : 6 m de large, au-dessus de la ligne 7 puis de la ligne 5 (gde_eq_007) ; entrée seule depuis 1975 (gde_eq_024)"
+    - "galerie SNCF : 8 m de large, perpendiculaire à la façade, sous la cour (gde_eq_013) ; sortie de M5 et M7 Villette (gde_eq_024)"
+    - "quais M5 Pantin et M7 Villette -> passage métro : escaliers fixes de 17 marches (gde_eq_035)"
+    - "bout des quais M5 Pantin et M7 Villette -> passage SNCF : deux escaliers mécaniques de 4,55 m (gde_eq_036) ou 4,50 m (gde_eq_015)"
+  assumed: "longueurs (non écrites) ; tracé exact ; le passage métro est moins haut que le passage SNCF (17 marches contre 4,55 m), ce qui reste une lecture"
+  disagreements:
+    - "élévation 4,50 m (1975) contre 4,55 m (1970, 1972) ; date 1970 (1975, schéma) contre 29 janvier 1972 (bulletin de 1972)"
+  osm: "Le modèle a 95 couloirs dans le pôle, dont des levels -1 et -1,5 ; vérifier si certains suivent ces deux galeries (non contrôlé par le Documentaliste). Ajouter seulement l'annotation (largeur écrite)."
+  action: annoter (largeurs écrites)
+
+- id: gde_couloir_sortie_facade
+  link_kind: link
+  station: gare_de_l_est
+  display_name: couloir de sortie le long de la façade (1974-1975) et couloir d'entrée superposé vers la M4
+  written:
+    - "environ 120 m, le long de la façade (hl_087), au niveau du quai M7 direction Ivry, raccordé en son milieu (gde_eq_018)"
+    - "relié au quai M4 Clignancourt par deux escaliers mécaniques accolés de 6 m (gde_eq_019 ; mis en service le 12 avril 1975, gde_eq_042) et au quai M4 Orléans par un appareil de 5,65 m (gde_eq_020)"
+    - "se termine par deux escaliers mécaniques de 4,25 m dans la salle des pas perdus (gde_eq_021 ; 16 décembre 1974)"
+    - "deux escaliers mécaniques successifs vers les grandes lignes au milieu (gde_eq_022, gde_eq_041)"
+    - "surmonté par un deuxième couloir plus court, entrée directe vers la M4 (gde_eq_023) ; cartouche « DEUX NIVEAUX (37) & (40) » (gde_eq_032)"
+  assumed: "tracé exact (parallèle à la façade, au nord des stations) ; largeur ; position des deux escaliers « grandes lignes »"
+  osm: "Les 10 escaliers mécaniques OSM du pôle (levels -1 et -2) incluent sans doute ces appareils ; un couloir de level -2 longeant la façade existe peut-être. Ne pas doubler : contrôle des écarts -3/-2 (6 m) et -2/-1 (4,25 m)."
+  action: controle (dénivelées écrites) et annotation
+
+- id: gde_quai_central_m5_m7
+  link_kind: hall
+  station: gare_de_l_est
+  display_name: quai central commun M5 direction Bobigny / M7 direction La Courneuve
+  written:
+    - "trois quais, quatre voies, quai central commun (gde_eq_052)"
+    - "quais Pantin (M5) et Villette (M7) accolés sur la moitié de leur longueur, séparés par une grille ; sur l'autre moitié, massif de maçonnerie traversé de passages (gde_eq_001, gde_eq_002)"
+    - "nouveau couloir de correspondance entre ces deux quais (1972, gde_eq_038)"
+  osm: "Décrit : quais « Gare de l'Est (Métro 5) » et « (Métro 7) » au level -2 (dont une ref 2 de la M7 en layer -3). Rien à ajouter."
+  action: aucune
+
+- id: gde_croisement_m4
+  link_kind: relation
+  station: gare_de_l_est
+  display_name: station M4 sous l'ouvrage commun des lignes 5 et 7
+  written:
+    - "M4 perpendiculaire, passe sous M5 et M7, quais de part et d'autre du croisement (gde_eq_003, hl_088, campagne_m4_061, campagne_m4_062, gde_eq_050)"
+    - "voûte M4 interrompue en son milieu, plafond plat (gde_eq_053, campagne_m4_078)"
+    - "écart de 6,00 m entre rails et entre quais (Génie civil 1906, différences)"
+  disagreements:
+    - "Revue électrique 1910 : la ligne 7 passerait « sous les lignes n° 5 et 9 » (gde_eq_051) ; contredit par toutes les autres sources, gardé avec confiance 0,2"
+  osm: "Décrit (levels -2 et -3). Contrôle seulement."
+  action: controle
+
+- id: gde_galerie_nord_chateau_landon
+  link_kind: link
+  station: gare_de_l_est
+  display_name: galerie nord des quais de la gare -> salle d'échange de Château-Landon, et futur tunnel vers Magenta
+  written:
+    - "galerie souterraine de service de 5 m de large reliant l'extrémité nord des quinze quais, jusqu'à la station Château-Landon (gde_eq_044)"
+    - "à 6,50 m sous le niveau du sol, comme la salle d'échange de Château-Landon (gde_eq_045) ; ouverte au public le 1er juillet 1976"
+    - "ancien souterrain des bagages de 1931, sous le pont La Fayette, reconverti en couloir de correspondance (m7_013, gde_eq_062, gde_eq_065)"
+    - "salle d'échange -> couloir au-dessus des voies M7 : escalier mécanique de 5,30 m (gde_eq_046) ; salle -> hall rue du Faubourg-Saint-Martin : escalier fixe et escalier mécanique (gde_eq_047, gde_eq_076)"
+    - "le tunnel vers Magenta prolonge ce passage (gde_eq_057), en queue des trains (gde_eq_058) ; modernisation en février 2027 (gde_eq_067)"
+    - "tunnel : 56 m x 5,5 m, départ niveau -2 de Magenta (gdn_eq_071 à 073), 45 m, pente 3,95 %, rez-de-quai du 50 rue d'Alsace 45,62 NGF (apport_gares_poles_bip_001 à 011)"
+  assumed: "tracé de la galerie nord (perpendiculaire aux voies, au nord des quais) ; sol de référence des 6,50 m"
+  disagreements:
+    - "longueur restant à percer : 50 à 80 m (m7_016), 45 m (apport_gares_poles_bip_001), 50 m (gdn_eq_075), 56 m (gdn_eq_071)"
+  osm: "Hors de l'emprise du pôle gare_de_l_est dans poles.json (emprise centrée sur le parvis) ; à rattacher au pôle chateau_landon ou magenta. Rien de tracé dans OSM pour le tunnel (non ouvert)."
+  action: ajouter_supposee (tracé supposé, largeur 5 m et profondeur 6,50 m écrites) ou rapport seulement
+
+- id: gde_liaisons_rue_alsace
+  link_kind: link
+  station: gare_de_l_est
+  display_name: liaisons verticales côté rue d'Alsace (cour des messageries, balcon vert, grand escalier)
+  written:
+    - "deux escaliers mécaniques et un ascenseur rue d'Alsace (gdn_eq_074) ; 8 m de hauteur (gde_eq_077, légende de presse) ; grand escalier de 50 marches (gde_eq_078)"
+    - "jeu SNCF : 2 escaliers mécaniques et 1 ascenseur « Rue Alsace / Accès aux trains » (gde_eq_073, gde_eq_074) ; 2 ascenseurs CDGX vers l'accès métro / RER E (gde_eq_075, état inconnu)"
+    - "balcon vert : un escalier mécanique et un ascenseur entre la gare (quai n° 1) et le jardin (gde_eq_059)"
+    - "nouvel accès par le 50 rue d'Alsace depuis la cour des messageries (gde_eq_068)"
+  assumed: "lesquels de ces appareils sont les mêmes ; hauteurs des appareils SNCF"
+  osm: "Escaliers « Rue d'Alsace » de 21 et 26 marches (ways 86216620, 86216622, 86216624, step_count) et hall Alsace (level 0) décrits. Pas de dénivelée souterraine : liaisons de surface, rapport seulement."
+  action: ne_pas_tracer (rapport)
+
+- id: gde_debouches_strasbourg
+  link_kind: link
+  station: gare_de_l_est
+  display_name: débouchés du boulevard de Strasbourg (terre-plein, côté pair)
+  written:
+    - "escalier mécanique compact prévu sur le débouché côté pair (gde_eq_025) ; appareil compact sur le terre-plein le 10 juin 1975 (gde_eq_026)"
+    - "6 escaliers mécaniques mis en service à Gare de l'Est en 1975 (gde_eq_043, décompte)"
+  disagreements:
+    - "côté pair (projet) contre terre-plein (mise en service) : même appareil ou deux, non dit"
+  osm: "Accès n° 6 « Boulevard de Strasbourg » et n° 7 « Terre-plein » décrits. Annoter seulement."
+  action: annoter

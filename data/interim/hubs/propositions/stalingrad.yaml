@@ -1,0 +1,134 @@
+# Propositions pour le Modeleur : pôle stalingrad (Stalingrad : M2 aérienne, M5, M7). Documentaliste, 2026-12-14.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/invalides_stalingrad_equipements_faits.jsonl (ist_eq_042 à ist_eq_067 pour ce pôle)
+# et faits plus anciens cités par leur identifiant (m2_067 à m2_071, m2_080, m2_086, m2_090, m2_092 à m2_094, m2_119,
+# m01_m04_f086, v4_f_040). Aucune valeur mesurée sur un dessin.
+# Noms anciens : station M2 « Rue d'Aubervilliers » (1903), station M7 « Boulevard de la Villette » (1910), pôle
+# « Aubervilliers - Boulevard de la Villette » (1942), « Stalingrad » depuis 1946. « Rue d'Allemagne » est Jaurès.
+#
+# Ce qu'OpenStreetMap décrit (extrait data/raw/osm/poles_lot_27.json ; reports/hub_interiors.md) : pôle « accès et
+# liaisons seulement », 9 objets exportés (4 couloirs, 4 escaliers, 1 escalier mécanique), 3 composantes séparées
+# (M2, M5, M7), AUCUNE salle intérieure du métro. Voies : M2 level 1 sur viaduc, M7 level -2, M5 level -3 (et -1 sur un
+# tronçon) ; 4 cheminements souterrains level -1 ; un escalier level -1;1 et un escalier mécanique. Accès 1 à 6 décrits.
+# Les trois liaisons supposées M2-M5, M2-M7, M5-M7 ont été refusées par le modèle (couperait la voie M2 ; plus de 300 m).
+#
+# Ordre vertical écrit : M2 en viaduc au-dessus du terre-plein (m01_m04_f086) ; M7 au-dessus du tunnel M5 près de
+# Stalingrad (v4_f_040) ; M5 « en profondeur » sous le boulevard de la Chapelle (ist_eq_067). Aucune profondeur chiffrée
+# pour les quais M5 et M7, aucune hauteur relevée du viaduc à la station.
+
+propositions:
+
+- id: ist_sta_salle_billets
+  link_kind: hall
+  station: stalingrad
+  display_name: salle de distribution principale (souterraine), près de l'accès 1 et de l'extrémité ouest des quais M5
+  written:
+    - "salle souterraine près de l'accès 1 et de l'extrémité occidentale des quais M5, créée en 1942 (ist_eq_056)"
+    - "couloirs de liaison créés en 1942 pour réunir les trois stations (ist_eq_065)"
+    - "accès 1 « Rue de l'Aqueduc » : une trémie d'escalier fixe et une trémie avec escalier mécanique montant, sous le viaduc M2 (ist_eq_066, m2_067)"
+  assumed: "dimensions, niveau (entre la rue et les quais M5 ; level -1 supposé), position exacte"
+  osm: "Non décrite (aucune salle). Ajout possible comme salle documentée, position et niveau supposés, reliée à l'accès 1."
+  action: ajouter (salle documentée ; position et niveau supposés)
+
+- id: ist_sta_liaison_salle_m2
+  link_kind: link
+  station: stalingrad
+  display_name: escaliers fixes et escalier mécanique montant de la salle souterraine vers les quais aériens M2
+  written:
+    - "série d'escaliers fixes doublée d'un escalier mécanique montant vers les quais aériens M2 (ist_eq_057)"
+    - "règle de 1903 : dessous du rail du viaduc à au moins 6,36 m au-dessus des voies charretières (ist_eq_042, minimum général)"
+    - "marches des escaliers des stations en viaduc : 0,16 m de hauteur en 1903 (ist_eq_043) ; escaliers rénovés en 2022 (m2_119)"
+  inferred: "dénivelée salle - quai M2 = profondeur de la salle + hauteur du quai au-dessus du terre-plein (≥ 6,36 m - hauteur rail-quai, non écrite)"
+  assumed: "dénivelée totale, nombre de marches, nombre de volées, passage par une passerelle sous le tablier"
+  osm: "Un escalier level -1;1 et un escalier mécanique : à garder ; le modèle a refusé la liaison M2-M5 supposée (couperait la voie M2). Tracer d'après OSM, pas d'après ce fait."
+  action: annoter (dénivelée non écrite)
+
+- id: ist_sta_salle_m2_acces3
+  link_kind: hall
+  station: stalingrad
+  display_name: espace de vente sous le viaduc M2 (entrée 3, ancienne entrée de la station Rue d'Aubervilliers) et passerelles
+  written:
+    - "deuxième espace de vente et d'information sous le viaduc, dans l'entrée 3 (ist_eq_059) ; accès 3 direct vers la station aérienne (m2_068)"
+    - "en 1903, salle des billets, escalier d'accès et couloir logés sous la travée qui précède la station (m2_090) ; salles des stations en viaduc de 6 m (axe) x 9,50 m (m2_092, m2_093) ; couloirs 2,85 m (m2_094) ; escalier depuis la voie publique de 5 m de large (m2_086)"
+    - "espaces d'échanges sous le viaduc surtout en passerelles métalliques suspendues sous le tablier (ist_eq_061)"
+    - "quais latéraux M2 de 4,10 m (m2_080) ; quais de 75 m (ist_eq_064)"
+  assumed: "que les dimensions de 1903 (6 x 9,50 m) valent encore aujourd'hui ; hauteur des passerelles"
+  osm: "Non décrite comme salle ; un accès 3 et un cheminement level 1. Ajout possible (salle documentée de 1903, niveau sol ou intermédiaire, à confirmer)."
+  action: ajouter avec réserve (dimensions de 1903, état actuel non écrit)
+
+- id: ist_sta_galerie_sud_m5
+  link_kind: link
+  station: stalingrad
+  display_name: galerie rectiligne d'environ 100 m contournant les quais M5 par le sud, de la salle principale vers la ligne 7
+  written:
+    - "succession de couloirs souterrains dont une galerie rectiligne de près d'une centaine de mètres contournant les quais M5 par le sud (ist_eq_058)"
+  assumed: "niveau (level -1 ?), largeur, raccord à la ligne 7 (vers le couloir sous la station M7)"
+  osm: "4 cheminements souterrains level -1 (tunnel=yes) : peut-être une partie de cette galerie. Ne pas doubler ; longueur écrite ≈ 100 m à comparer."
+  action: annoter (longueur ≈ 100 m, sud des quais M5)
+
+- id: ist_sta_couloir_sous_m7
+  link_kind: link
+  station: stalingrad
+  display_name: couloir à sens unique sous les voies M7 vers le quai dir. Mairie d'Ivry, et son escalier mécanique
+  written:
+    - "projet 1968 : couloir sous la station M7 depuis les lignes 2 et 5, escalier mécanique de 5,30 m de dénivelée vers le quai dir. Mairie d'Ivry (ist_eq_044)"
+    - "1970 : nouveau couloir sous les voies, aboutissant au milieu du quai, escalier mécanique de 5,27 m d'élévation (ist_eq_049, ist_eq_050)"
+    - "1972 (en service le 8 février) : couloir de 60 m x 3 m sous la ligne, sens unique vers le quai ; escalier mécanique perpendiculaire à l'axe de la station, 5,30 m d'élévation ; couloir terminal de 5,50 m de largeur, trois portillons (ist_eq_052 à ist_eq_055)"
+    - "Wikipédia : couloir à sens unique sous les voies, parallèle à elles, de 50 m (ist_eq_062, ist_eq_063)"
+  inferred: "le couloir est environ 5,30 m SOUS le quai M7 dir. Mairie d'Ivry (l'escalier mécanique remonte du couloir au quai)"
+  assumed: "niveau du départ du couloir côté lignes 2 et 5, position exacte du débouché au milieu du quai"
+  disagreements:
+    - "élévation de l'escalier : 5,30 m (1968, 1972) contre 5,27 m (1970) ; médiane 5,30 m, écart 0,03 m"
+    - "longueur du couloir : 60 m (1972) contre 50 m (Wikipédia) ; médiane 55 m, sigma 10 m"
+    - "orientation : couloir parallèle aux voies (Wikipédia) et escalier perpendiculaire à l'axe (1972) ; compatibles si le couloir longe les voies puis tourne vers l'escalier"
+  osm: "Non décrit (les quais M7 ne sont pas reliés aux autres lignes dans le modèle). Ajout possible : couloir documenté de 50 à 60 m, 5,30 m sous le quai M7 dir. Mairie d'Ivry."
+  action: ajouter (couloir documenté ; écart de hauteur écrit, tracé supposé)
+
+- id: ist_sta_escaliers_quai_m7_sortie
+  link_kind: link
+  station: stalingrad
+  display_name: deux escaliers de 1,50 m en trémie sur le quai M7 dir. Mairie d'Ivry (sortie vers les lignes 2 et 5)
+  written:
+    - "deux escaliers de 1,50 m de large en trémie sur le quai, avec un couloir sous les voies ; depuis 1972 réservés aux voyageurs quittant le quai (ist_eq_051)"
+  assumed: "dénivelée (même ordre que les 5,30 m de l'escalier mécanique, non écrit), nombre de marches, position sur le quai"
+  osm: "Non décrits."
+  action: ajouter avec réserve (largeur écrite seulement)
+
+- id: ist_sta_salle_nord_m7
+  link_kind: hall
+  station: stalingrad
+  display_name: salle des billets nord de la station M7 (1970), hall secondaire vers les sorties 4 et 5
+  written:
+    - "projet antérieur à 1968 (ist_eq_045) ; créée à l'extrémité nord de la station M7, sous la partie élargie de la chaussée, en service le 19 janvier 1970 (ist_eq_047)"
+    - "desservie par trois débouchés (ist_eq_048) ; aujourd'hui accès 4 (deux trémies) et 5, directs vers les quais M7 uniquement (m2_070)"
+    - "hall secondaire reliant l'extrémité nord-est des quais M7 aux sorties 4 et 5 (ist_eq_060)"
+  disagreements:
+    - "Wikipédia dit ce hall issu de la salle des recettes de l'ex-station Boulevard de la Villette ; le bulletin de 1970 dit la salle nord neuve et la salle d'origine au sud (ist_eq_046, ist_eq_047)"
+  assumed: "dimensions, niveau (entre rue et quai M7), escaliers vers chaque quai"
+  osm: "Accès 4 et 5 décrits ; salle non décrite. Ajout possible (salle documentée, extrémité nord-est des quais M7)."
+  action: ajouter (salle documentée ; dimensions et niveau supposés)
+
+- id: ist_sta_salle_sud_m7
+  link_kind: hall
+  station: stalingrad
+  display_name: salle des billets d'origine de la station M7, extrémité sud (angle rue de Flandre - quai de la Seine)
+  written:
+    - "salle de dimensions réduites, un seul débouché à l'angle de la rue de Flandre et du quai de la Seine (ist_eq_046)"
+  inferred: "l'accès 6 « Bassin de la Villette » (sortie seule, angle avenue de Flandre - quai de la Seine, Wikipédia) est au même angle : probablement l'ancien débouché (rapprochement non écrit)"
+  assumed: "existence actuelle de la salle, dimensions"
+  osm: "Accès 6 décrit ; salle non décrite."
+  action: annoter (état actuel inconnu)
+
+- id: ist_sta_niveaux
+  link_kind: floor_level
+  station: stalingrad
+  display_name: ordre vertical des trois lignes
+  written:
+    - "M2 en viaduc au-dessus du terre-plein central du boulevard de la Villette (m01_m04_f086) ; rail à au moins 6,36 m au-dessus des voies charretières (ist_eq_042, règle générale)"
+    - "M7 passe au-dessus du tunnel M5 près de Stalingrad (v4_f_040)"
+    - "M5 en profondeur sous le boulevard de la Chapelle avant Stalingrad (ist_eq_067)"
+    - "quais M5 et M7 sous voûte elliptique, 75 m (ist_eq_064)"
+  assumed: "profondeurs chiffrées des quais M5 et M7 (aucune écrite dans le lot)"
+  osm: "M7 level -2 et M5 level -3 : ordre cohérent avec le texte."
+  action: contrainte (M7 au-dessus de M5 ; M2 au-dessus du sol)

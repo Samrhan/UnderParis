@@ -1,0 +1,279 @@
+# Sources nouvelles déclarées par le documentaliste, lot « ligne14_poles_equipements ». Consultation : 2026-12-14.
+# Pôles : bibliotheque_francois_mitterrand (M14, RER C), saint_ouen (M14, RER C), pont_cardinet (M14).
+# acces : ok / inaccessible / introuvable. republiable porte sur le DOCUMENT (D-016) : les valeurs restent des faits cités.
+# Déjà au registre, non redéclarées (relues pour ce lot) : wikipedia_fr, wikipedia_en (pages des stations),
+# wikipedia_fr:Gare de la Bibliothèque François-Mitterrand, wikipedia_fr:Gare de Saint-Ouen, icop_travaux_956_cso,
+# icop_integral269, web_chroniques_azc_l14, paris_mairie17_l14_2018, pma_l14_mso_mag_4_2016, igedd_ae_m14_clichy_2014,
+# igedd_ae_008037, hds_m14_mso_depliant_2015, bk_meteor_charte_architecturale, igedd_interconnex_rer_d_e,
+# histolab_ratp_per003_199007, histolab_ratp_per003_199101 (rien sur Météor ni Tolbiac-Masséna).
+sources:
+- id: crc_idf_semapa_1998
+  title: Chambre régionale des comptes d'Île-de-France, rapport d'observations définitives sur la SEMAPA (exercices 1989-1996),
+    22 décembre 1998
+  url: https://www.ccomptes.fr/sites/default/files/EzPublish/IFL99004.pdf
+  format: PDF (47 p.)
+  license: inconnue (rapport public de juridiction financière ; pas de licence affichée)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 85f7c28efec7ee9f5b15e56ece58a6823f842f92a2d0c369f96dd7614a5187f2
+  access: ok
+  access_state: ok
+  file: data/raw/crc_idf_semapa_1998/IFL99004.pdf
+  layer: pedestrian
+  note: Faits l14_eq_018, l14_eq_019. Trouvé par la page https://www.ccomptes.fr/fr/documents/10656.
+  expected_contribution: 'texte descriptif : maîtrises d''ouvrage de la station Météor, des deux salles d''échanges et de la dalle'
+  useful_pages:
+  - page_pdf: 38
+    nature: 'texte : station Tolbiac-Masséna ; trois maîtres d''ouvrage ; salles d''échanges RATP et SNCF ; dalle de couverture
+      des voies'
+- id: euroinox_meteor_2002
+  title: Euro Inox, « La ligne de métro Météor à Paris » (Le bâtiment en acier inoxydable, 2002), versions française et anglaise,
+    copie Cedinox
+  url: https://www.cedinox.es/export/sites/cedinox/.galleries/publicaciones-tecnicas/Meteor_FR.pdf
+  format: PDF (4 p.), deux fichiers
+  license: inconnue (© Euro Inox 2002)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 958d784545cafdf2cb7d41acbe52e6a5c3f9b3025caf2ffb1603d46de4e9b5c9
+  access: ok
+  access_state: ok
+  file: data/raw/euroinox_meteor_2002/Meteor_FR.pdf
+  layer: pedestrian
+  note: 'Faits l14_eq_016, l14_eq_017. Version anglaise : data/raw/euroinox_meteor_2002/Meteor_EN.pdf, sha256 9cbffcee018601408fbbc0cf8554c50d32025b32200ff1b33480d187fe6dcd6d
+    (https://www.cedinox.es/export/sites/cedinox/.galleries/publicaciones-tecnicas/Meteor_EN.pdf).'
+  expected_contribution: 'texte descriptif : passerelles de la station Bibliothèque'
+  useful_pages:
+  - page_pdf: 2
+    nature: 'texte : petite passerelle inox, réplique d''une grande passerelle en fonte et béton dominant le quai opposé'
+- id: wikipedia_fr_escalier_signes_nombres
+  title: 'Wikipédia FR : L''Escalier des signes et des nombres (œuvre d''A. Grumbach, station Bibliothèque François-Mitterrand)'
+  url: https://fr.wikipedia.org/wiki/L%27Escalier_des_signes_et_des_nombres
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-14'
+  sha256: c730ee324f1bcdb92be9337bb53e6281cc7620324daeb1ecd65e567f0985a51c
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_fr_escalier_signes_nombres/page.html
+  layer: pedestrian
+  note: Faits l14_eq_013, l14_eq_014.
+  expected_contribution: 'texte descriptif : nombre de marches de l''escalier en hémicycle de la salle d''échange'
+  useful_pages: []
+- id: wikipedia_fr_pluie_de_citations
+  title: 'Wikipédia FR : La Pluie de citations (œuvre de A. Grumbach et J.-C. Bailly, station Bibliothèque François-Mitterrand)'
+  url: https://fr.wikipedia.org/wiki/La_Pluie_de_citations
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: yes
+  date: '2026-12-14'
+  sha256: 8b052567314131ddb4353ca952df4541e435ee43d40302b1c698ad5bfafbe316
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_fr_pluie_de_citations/page.html
+  layer: pedestrian
+  note: Fait l14_eq_015.
+  expected_contribution: 'texte descriptif : hall d''échange M14 - RER C'
+  useful_pages: []
+- id: structurae_gare_bfm
+  title: 'Structurae : Gare de la Bibliothèque François Mitterrand (Paris 13e, 2000)'
+  url: https://structurae.net/fr/ouvrages/gare-de-la-bibliotheque-francois-mitterrand
+  format: HTML
+  license: inconnue (texte repris de Wikipédia, CC BY-SA)
+  republishable: non
+  date: '2026-12-14'
+  sha256: d823f0d2218d16fc60973574c883722432939a5aa817967980b33530494bce73
+  access: ok
+  access_state: ok
+  file: data/raw/structurae_gare_bfm/page.html
+  layer: pedestrian
+  note: 'Aucun fait nouveau : 6 voies, texte de Wikipédia sur la salle d''échanges (déjà l14_eq_005, _006).'
+  expected_contribution: texte descriptif (repris de Wikipédia)
+  useful_pages: []
+- id: structurae_bfm_l14
+  title: 'Structurae : Bibliothèque François Mitterrand Metro Station'
+  url: https://structurae.net/en/structures/bibliotheque-francois-mitterrand-metro-station
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4f6b27ac6ac5b3a04482f3fbaefff5a1c2eda034f9d64a89fbb6cdf1364183cc
+  access: ok
+  access_state: ok
+  file: data/raw/structurae_bfm_l14/page.html
+  layer: pedestrian
+  note: 'Aucun fait. Donne deux publications non obtenues : A. Grumbach, Formes et Structures n° 127 (1998) p. 17-19 ; J.-P.
+    Ménard, Construction moderne (2001) p. 13-20.'
+  expected_contribution: bibliographie
+  useful_pages: []
+- id: structurae_saint_ouen_l14
+  title: 'Structurae : Saint-Ouen Metro Station (Line 14)'
+  url: https://structurae.net/en/structures/saint-ouen-metro-station-line-14
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: dbc916e2312841a5448131fba250dedf74714c8825f913ae89c10da7d91a6a37
+  access: ok
+  access_state: ok
+  file: data/raw/structurae_saint_ouen_l14/page.html
+  layer: pedestrian
+  note: Reprend 160 x 15,7 m et 4 852 m² (comme Wikipédia, l14_eq_049) ; coût 60 M€ ; entreprise Spie Batignolles TPCI. Aucun
+    fait nouveau.
+  expected_contribution: dimensions
+  useful_pages: []
+- id: structurae_pont_cardinet_l14
+  title: 'Structurae : Pont Cardinet Station (fiche de la GARE SNCF, pas de la station M14)'
+  url: https://structurae.net/en/structures/pont-cardinet-station
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 4aae6cd9b5d0c06eb20631cc84dba3c60c02e253f36b5e386eb8474c8750a3ef
+  access: ok
+  access_state: ok
+  file: data/raw/structurae_pont_cardinet_l14/page.html
+  layer: pedestrian
+  note: 'Fiche de la gare SNCF de Pont-Cardinet (6 voies, 4 quais). Rien sur la station M14. Identifiant mal choisi au téléchargement
+    : gardé tel quel (fichier jamais modifié).'
+  expected_contribution: aucun (mauvais ouvrage)
+  useful_pages: []
+- id: web_solscope_l14_pont_cardinet
+  title: 'Solscope : « Ligne 14 : les fondations spéciales de la nouvelle station Pont-Cardinet » (Sefi-Intrafor, 2015)'
+  url: https://www.solscope.fr/grand-paris-ligne-14-les-fondations-speciales-de-la-nouvelle-station-pont-cardinet,b11-105.htm
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: cf9fbd754d6d35b9af8b7297afec70dcc564dbf32c65fa2c2201169006632e4e
+  access: ok
+  access_state: ok
+  file: data/raw/web_solscope_l14_pont_cardinet/page.html
+  layer: pedestrian
+  note: Faits l14_eq_063 à l14_eq_067.
+  expected_contribution: 'texte descriptif coté : boîte de 21 m, parois de 40 m, volume 120 x 20 m'
+  useful_pages: []
+- id: web_cayola_l14_pont_cardinet_2015
+  title: 'Construction Cayola / ConstructionBTP : « Ligne 14 : la station prête pour le tunnelier » (6 octobre 2015)'
+  url: https://www.constructionbtp.com/infrastructures/article/2015/10/06/102006/ligne-station-prete-pour-tunnelier
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: aec8361a0489dd029d1c5524e61e59f8e68912386ff7d933fd935f338fa1eee3
+  access: ok
+  access_state: ok
+  file: data/raw/web_cayola_l14_pont_cardinet_2015/page.html
+  layer: pedestrian
+  note: 'Adresse demandée : https://www.constructioncayola.com/infrastructures/article/2015/10/06/102006/ligne-station-prete-pour-tunnelier
+    (redirigée). Fait l14_eq_068.'
+  expected_contribution: texte descriptif coté (parois, boîte)
+  useful_pages: []
+- id: web_constructionbtp_l14_lot1_2014
+  title: 'ConstructionBTP : « Ligne 14 : Eiffage TP à l''action sur les fondations du lot 1 » (2 décembre 2014)'
+  url: https://www.constructionbtp.com/rail/article/2014/12/02/96092/ligne-eiffage-action-sur-les-fondations-lot-1
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: d9de1dd6ce921adac8d4ee27fb793b51420781344ddba6dd02f7280a35d0342c
+  access: ok
+  access_state: ok
+  file: data/raw/web_constructionbtp_l14_lot1_2014/page.html
+  layer: pedestrian
+  note: Fait l14_eq_069 (état projeté).
+  expected_contribution: texte descriptif (projet)
+  useful_pages: []
+- id: web_fpa_l14_cso_2017
+  title: 'fpa.fr : « Spie batignolles réalise la nouvelle station Clichy-Saint-Ouen de la ligne 14 » (2017)'
+  url: https://fpa.fr/2017/spie-batignolles-realise-nouvelle-station-clichy-saint-ouen-de-ligne-14/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 22d8dac7da2da328e2c69793d244c41a515923ccb37d49f5faf257c8b050908e
+  access: ok
+  access_state: ok
+  file: data/raw/web_fpa_l14_cso_2017/page.html
+  layer: pedestrian
+  note: Faits l14_eq_034 à l14_eq_038. Nature exacte de l'éditeur fpa.fr non vérifiée (communiqué d'entreprise repris).
+  expected_contribution: 'texte descriptif : cinq niveaux de la station, dimensions, ouvrages du lot T03'
+  useful_pages: []
+- id: web_solscope_l14_cso_coque
+  title: 'Solscope : « Gare de Clichy-Saint-Ouen : une coque de glace pour construire sous le RER C »'
+  url: https://www.solscope.fr/grand-paris-gare-de-clichy-saint-ouen-une-coque-de-glace-pour-construire-sous-le-rer-c,b11-411.htm
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: f31b3fdb1bddc7de61d60607f031b5908fa94a8883e8d00cdfd58ad48f888a66
+  access: ok
+  access_state: ok
+  file: data/raw/web_solscope_l14_cso_coque/page.html
+  layer: pedestrian
+  note: Faits l14_eq_039 à l14_eq_041.
+  expected_contribution: texte descriptif coté (station, ouvrage cadre)
+  useful_pages: []
+- id: histolab_notice_operation_meteor
+  title: 'Archives RATP (Histolab) : notice « Opération METEOR » (fonds 4N)'
+  url: https://ratp.histolab.fr/index.php/operation-meteor
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 08907978d1eee6beb5a7e8d9e92c3d41fb1f39ae4d3043dfc8c27b2f958f5323
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_notice_operation_meteor/page.html
+  layer: pedestrian
+  note: 'Aucun fait. Le fonds 4N contient les plans des stations de la ligne 14 et la première phase « Madeleine-Tolbiac-Masséna
+    » : consultation en salle seulement (hors V0).'
+  expected_contribution: notice d'archives (pas de document numérisé)
+  useful_pages: []
+- id: aia_couverture_avenue_de_france
+  title: 'AIA Ingénierie : fiche « Paris - Couverture Avenue de France » (dalle sur voies, 2012-2015)'
+  url: https://ingenierie.aialifedesigners.fr/wp-content/uploads/2023/08/PARIS-Couverture-Avenue-de-France.pdf
+  format: PDF (1 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: 16beadc1019b955af1ff2583d27ce7ee4c96c9ebd79dc8593f157d71eb5c5f93
+  access: ok
+  access_state: ok
+  file: data/raw/aia_couverture_avenue_de_france/PARIS-Couverture-Avenue-de-France.pdf
+  layer: null
+  note: 'Dalle de 120 x 100 m près d''Austerlitz, tronçon plus récent : aucune cote, rien sur la gare BFM. Aucun fait.'
+  expected_contribution: aucun pour les stations
+  useful_pages: []
+- id: afgc_prg_presentation_2017
+  title: 'AFGC : présentation Paris Rive Gauche (16 mars 2017)'
+  url: https://afgc.asso.fr/app/uploads/2017/04/PRG-presentationATM-16mars17.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: f8807107dacb000ff0a9ba711609d90931bc6c85873530a15a344b1e33160b32
+  access: ok
+  access_state: ok
+  file: data/raw/afgc_prg_presentation_2017/PRG-presentationATM-16mars17.pdf
+  layer: null
+  note: Hauteur sous dalle > 5,50 m (générale), aucune cote de la gare BFM. Aucun fait.
+  expected_contribution: aucun pour les stations
+  useful_pages: []
+- id: web_webuild_meteor
+  title: 'Webuild (ex-Salini Impregilo) : page projet « Paris Subway - Meteor Line » (lots M21, M22)'
+  url: https://www.webuildgroup.com/en/projects/railways-underground/paris-subway-meteor-line/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-14'
+  sha256: null
+  access: ok (lu, non téléchargé)
+  access_state: ok (lu, non téléchargé)
+  file: null
+  layer: pedestrian
+  note: 'Lu par l''outil de lecture web, non téléchargé. Lot M21 : station souterraine de 19 m x 120 m ; lot M22 : « Accès
+    principal Tolbiac - Nationale », bâtiment souterrain de six niveaux, 35 x 28 x 30 m. La station n''est pas nommée et «
+    Tolbiac - Nationale » est probablement l''actuelle station Olympiades : AUCUN fait retenu pour Bibliothèque.'
+  expected_contribution: dimensions de lots Météor
+  useful_pages: []

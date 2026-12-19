@@ -1,0 +1,75 @@
+# Propositions pour le Modeleur : station odeon (Odéon : M4, M10), rattachée au pôle saint_michel_notre_dame.
+# Documentaliste, 2026-12-14, lot deux_lignes_c_equipements (préfixe dlc_eq).
+# Faits : data/interim/documentalist/deux_lignes_c_equipements_faits.jsonl (dlc_eq_001 à dlc_eq_010) et faits plus
+# anciens : campagne_m4_075 (M10 au-dessus de la M4), smn_eq_113 et smn_eq_114 (quais 90 m et 75 m), gc06_m4_033 et
+# gc06_m4_034 (rail 23,28 et sol 35,76 sur le profil de 1906 : 12,48 m rail - sol, repère non dit, non converti).
+# Source principale : bulletin RATP juin-juillet 1972, p. 13 (PDF p. 15) : texte, aucune coupe. Rien n'est mesuré sur un dessin.
+#
+# Ce qu'OpenStreetMap décrit : la station appartient au pôle saint_michel_notre_dame (échelle de niveaux propre à odeon :
+# level -2 = quais M4, 22,4 m pour un sol de référence 35,1 m). Les quais M10 d'Odéon ne figurent pas parmi les quais
+# souterrains rattachés au pôle (lignes_quai_souterrain : M4, RER B, RER C). Aucun objet OSM n'est identifié comme le
+# couloir de 65 m ni comme le palier commun : à vérifier par le Modeleur avant tout ajout.
+#
+# ORDRE VERTICAL : M10 au-dessus de la M4 (campagne_m4_075 ; dlc_eq_003 « la ligne n° 10 est moins profonde »).
+# HAUTEUR ENTRE LES DEUX LIGNES : quais M4 à 11,20 m sous le sol, quais M10 à 6,37 m (dlc_eq_001, dlc_eq_002, même
+# phrase) : 4,83 m entre les quais (différence de deux valeurs écrites ; valeur déduite, sigma 0,05 m).
+# Recoupement : profil de 1906, rail M4 12,48 m sous le sol ; quai environ 1 m au-dessus du rail, d'où environ 11,5 m :
+# cohérent avec 11,20 m (calcul, non écrit).
+
+propositions:
+
+- id: dlc_ode_palier_commun
+  link_kind: hall
+  station: odeon
+  display_name: palier commun des quais M4 et du quai M10 direction Gare d'Austerlitz
+  written:
+    - "de ce palier partent des escaliers de 22 et 27 marches vers les deux quais M4 (dlc_eq_005)"
+    - "une galerie le relie de niveau au quai M10 direction Austerlitz (dlc_eq_006)"
+    - "de ce palier part le couloir de 65 m de l'escalier mécanique de sortie (dlc_eq_007, dlc_eq_004)"
+  inferred: "niveau du palier = quai M10 direction Austerlitz, environ 6,37 m sous le sol (dlc_eq_002 + dlc_eq_006) ; 4,83 m au-dessus des quais M4"
+  assumed: "dimensions, position en plan (probablement entre les deux stations, près du franchissement M10 / M4)"
+  osm: "Non identifié dans OSM."
+  action: ajouter (salle documentée ; niveau déduit de deux faits écrits ; emprise supposée)
+
+- id: dlc_ode_escaliers_quais_m4
+  link_kind: link
+  station: odeon
+  display_name: escaliers fixes du palier commun vers les deux quais M4
+  written:
+    - "22 marches et 27 marches, un escalier par quai, attribution aux quais non écrite (dlc_eq_005)"
+  inferred: "dénivelée 4,83 m si le palier est au niveau du quai M10 (dlc_eq_003) ; hauteurs de marche implicites 22 cm (22 marches) et 18 cm (27 marches)"
+  disagreements: ["22 marches pour 4,83 m donnent une marche de 22 cm, haute pour un escalier de métro : le palier n'est peut-être pas exactement au niveau du quai M10, ou les deux quais M4 ne sont pas au même niveau. Garder les deux nombres."]
+  assumed: "longueur en plan, position"
+  osm: "À rapprocher des escaliers OSM existants vers les quais M4 (level -2) ; ne pas doubler."
+  action: annoter les escaliers existants (nombre de marches écrit) ; ajouter seulement s'ils manquent
+
+- id: dlc_ode_galerie_m10
+  link_kind: link
+  station: odeon
+  display_name: galerie de niveau palier commun - quai M10 direction Gare d'Austerlitz
+  written: ["de niveau (dlc_eq_006)"]
+  assumed: "longueur"
+  osm: "Non identifiée."
+  action: ajouter (couloir horizontal, longueur supposée)
+
+- id: dlc_ode_couloir_em_1972
+  link_kind: link
+  station: odeon
+  display_name: couloir de 1972 et escalier mécanique de sortie vers le terre-plein du boulevard Saint-Germain
+  written:
+    - "couloir d'environ 65 m (dlc_eq_007)"
+    - "escalier mécanique de sortie, 5,44 m d'élévation, mis en service le 15 mai 1972 (dlc_eq_004)"
+    - "débouché sur le terre-plein du boulevard Saint-Germain, voisin du carrefour de l'Odéon (dlc_eq_007)"
+    - "projet approuvé en 1970 (dlc_eq_010)"
+  inferred: "6,37 - 5,44 = 0,93 m à rattraper entre le palier et le pied de l'escalier mécanique (pente du couloir ou émergence du débouché ; non écrit)"
+  assumed: "tracé du couloir (direction : vers le terre-plein du boulevard), pente"
+  osm: "Escalier mécanique de sortie peut-être présent dans OSM : rapprocher avant d'ajouter."
+  action: ajouter le couloir (longueur écrite) ; annoter l'escalier mécanique (élévation écrite)
+
+- id: dlc_ode_hauteur_m4_m10
+  link_kind: constraint
+  station: odeon
+  display_name: écart vertical quais M4 - quais M10
+  written: ["quais M4 11,20 m et quais M10 6,37 m sous le sol (dlc_eq_001, dlc_eq_002)", "M10 au-dessus de la M4 (campagne_m4_075, dlc_eq_003)", "raccordement M4-M10 sous les quais M10 (dlc_eq_009)"]
+  inferred: "4,83 m (sigma 0,05)"
+  action: contrainte « au-dessus de » avec écart 4,83 m ; profondeurs écrites comme ancrages possibles (méthode cite)

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "cn_040",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n509) : rail 40.32 (palier écrit deux fois, de l'origine au-delà de la station), terrain 50.90 au pied même du trait d'axe de la station PORTE DE CLIGNANCOURT (le trait qui descend du disque aboutit sur 50.90). 50.90 − 40.32 = 10.58 m. Objet : ligne basse rouge = rail. Station de 1906 = boucle de la Porte de Clignancourt, station actuelle au même endroit. Écart au modèle −3.9 m (rail implicite 40.6 contre 44.5) : le modèle n'a pas d'ancrage ici ; la planche montre la ligne en palier sous le chemin de fer de Ceinture, ce qui explique la profondeur. Sigma 1.0 correct."
+  },
+  {
+    "id": "cn_041",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n509) : rail 58.19 écrit aux deux bouts du palier de la station (sommet de la ligne entre Marcadet et Barbès) ; terrain 64.71 sur le profil côté Marcadet et 66.09 sur le profil côté Barbès, l'axe de la station (trait mixte, croix des distances 359.00 / 345.00) étant entre les deux, plus près de 66.09 (~25 m ; 64.71 est à ~55 m). 66.09 − 58.19 = 7.90 m ; l'interpolation linéaire du terrain à l'axe donnerait ~65.6, soit ~7.4 m : dans le sigma 1.0. Écart au modèle +6.0 m (modèle 52.1, plus bas que son propre rail de Barbès + 2 m) : la planche montre clairement Château Rouge au point haut du profil (Barbès 52.49 à 345 m, Marcadet plus bas), ce que le modèle lisse ne restitue pas ; sol écrit 66.09 = sol IGN 66.0, donc ni sol remanié ni erreur de rattachement. Station construite à cet endroit (1908)."
+  },
+  {
+    "id": "cn_042",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n509) : rail 52.49 écrit aux deux bouts du palier, terrain 60.56 sur le profil de l'axe (passage sous le viaduc de la ligne 2, K.1904.55). 60.56 − 52.49 = 8.07 m. Station, objet et ligne corrects. Écart au modèle +1.9 m, sans objet."
+  },
+  {
+    "id": "cn_043",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 45.00 écrit aux deux bouts du palier ; terrain 53.10 et 52.98 sur les profils encadrant l'axe GARE DU NORD (52.98 à ~20 m de l'axe). 52.98 − 45.00 = 7.98 m (interpolation à l'axe ~8.0). Station M4 actuelle au même endroit. Écart au modèle −2.5 m, dans la marge d'un modèle sans ancrage."
+  },
+  {
+    "id": "cn_044",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 31.00 aux deux bouts du palier ; terrain 44.20 et 44.32 tous deux à l'axe GARE DE L'EST (puits des lignes 5 et 7). 44.20 − 31.00 = 13.20 m (13.32 avec l'autre cote : dans le sigma)."
+  },
+  {
+    "id": "cn_045",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 28.93 (palier, écrit deux fois ; 28.65 est le point bas avant la station) ; terrain 37.11 au début de la station et 35.45 au profil suivant, l'axe R. DU CHATEAU D'EAU entre les deux (terrain en pente). 37.11 − 28.93 = 8.18 m ; à l'axe, l'interpolation donnerait ~36.5, soit ~7.5 m : écart 0.6 m couvert par le sigma 1.5 déjà pris."
+  },
+  {
+    "id": "cn_046",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 28.78 aux deux bouts du palier de la station R. REAUMUR ; terrain 35.51 (profil à ~140 m avant l'axe) et 35.37 (profil à ~60 m après l'axe, au croisement de la ligne 3 ; terrain plat, 0.14 m d'écart sur 200 m, donc la distance ne pèse pas). 35.37 − 28.78 = 6.59 m (interpolé ~6.6). Station actuelle Réaumur-Sébastopol (M4) au même endroit."
+  },
+  {
+    "id": "cn_047",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 27.32 aux deux bouts du palier ; terrain 35.45 (limite de lot), 34.75 (~30 m de l'axe R. ETIENNE MARCEL), 34.69 (profil suivant). 34.75 − 27.32 = 7.43 m (interpolé ~7.41)."
+  },
+  {
+    "id": "cn_048",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n509) : rail 22.68 au début et 22.58 à la fin du palier de LE CHATELET (pente de 0.1 m sur la station) ; terrain 35.26, 35.60 puis 36.26 au profil le plus proche de l'axe (~35 m). 36.26 − 22.68 = 13.58 m ; à l'axe, terrain ~36.1 et rail ~22.6 : ~13.5 m, dans le sigma. Station M4 actuelle au même endroit."
+  },
+  {
+    "id": "cn_051",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n509) : rail 23.28 aux deux bouts du palier ; terrain 35.61, 35.66, 35.76 (profil à ~30 m de l'axe CARREFOUR DE L'ODEON), 35.49 (profil suivant). 35.76 − 23.28 = 12.48 m (interpolé ~12.4). Écart au modèle +2.0 m, sans objet."
+  },
+  {
+    "id": "cn_052",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n509) : rail 28.32 écrit à K.7.1 et à K.7.5 (palier qui couvre toute la station ST SULPICE) ; terrain 35.49, 36.51 (profil à ~40 m avant l'axe), 37.52 (fin de station). 36.51 − 28.32 = 8.19 m ; interpolé à l'axe ~8.5 m, dans le sigma 1.5."
+  },
+  {
+    "id": "cn_053",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n509) : station écrite « R. DE VAUGIRARD » sur la planche, entre St Sulpice et Montparnasse : c'est Saint-Placide (rue de Rennes à la rue de Vaugirard). Rail 32.22 aux deux bouts du palier (32.12 juste avant) ; terrain 39.6x, 39.72 et 40.84 (profil à ~40 m après l'axe, en bord de page). 40.84 − 32.22 = 8.62 m ; interpolé à l'axe ~40.4, soit ~8.2 m : dans le sigma 1.5."
+  },
+  {
+    "id": "cn_054",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 43.08 aux deux bouts du palier de R. VAVIN ; terrain 51.22 (profil ~150 m avant l'axe), 53.19 (~40 m après, au trait de lot), 53.17. 53.19 − 43.08 = 10.11 m ; interpolé à l'axe ~52.8, soit ~9.7 m : dans le sigma 1.5."
+  },
+  {
+    "id": "cn_055",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 47.54 aux deux bouts du palier de BD RASPAIL ; terrain 55.04, seul profil écrit dans la station, ~35 m avant l'axe, le terrain montant ensuite vers Denfert. 55.04 − 47.54 = 7.50 m ; d'après le dessin le terrain à l'axe est plus haut d'environ 0.5 m (mesure sur dessin, non retenue comme cote) : dans le sigma 1.0."
+  },
+  {
+    "id": "cn_056",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 55.60 écrit aux deux bouts du palier ; terrain 62.70, 62.89 (profil à ~15 m de l'axe PL. DENFERT-ROCHEREAU), 62.52. 62.89 − 55.60 = 7.29 m."
+  },
+  {
+    "id": "cn_057",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 56.47 écrit aux deux bouts du palier de R. D'ALESIA ; terrain 64.93 (~120 m avant), 66.11 (~45 m après l'axe), 66.67. 66.11 − 56.47 = 9.64 m ; interpolé à l'axe ~65.8, soit ~9.3 m : dans le sigma 1.5."
+  },
+  {
+    "id": "cn_058",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVI, vue n510) : rail 62.59 (deux fois) puis 62.44 (deux fois) dans la station PORTE D'ORLEANS, l'axe étant dans le tronçon à 62.44 ; terrain 66.38, 66.70, 66.97 (~30 m avant l'axe), 67.41 (~40 m après). 66.97 − 62.44 = 4.53 m ; interpolé à l'axe ~67.15, soit ~4.7 m. Station très peu profonde, sous tablier métallique (hachures bleues au ras du sol sur le dessin), ce qui explique l'écart au modèle (+6.0 m : modèle 56.5, lissé depuis Alésia, sans ancrage). Sol écrit = sol IGN (−0.1). Station de 1909 au même endroit (le prolongement de 2013 n'a pas déplacé les quais)."
+  },
+  {
+    "id": "cn_060",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVII, vue n514) : terrain 36.37 sur le profil de l'axe RUE OBERKAMPF (repère K.E 317.50 ; le dernier chiffre a une hampe descendante : 7, pas 2 — le candidat écrit 36.32) ; rail écrit en rouge aux deux bouts du palier : le deuxième chiffre se lit 5, soit 25.68, pas 26.68. Contrôle arithmétique indépendant sur la ligne des déclivités de la même planche : palier 0/196 à la station, puis rampe 39 ‰ sur 100 m, puis palier 0/854 dont la fin est écrite 29.48 (Bréguet-Sabin) : 29.48 − 0.039 × 100 = 25.58, compatible avec 25.68 (arrondis) et incompatible avec 26.68 (il faudrait 28 ‰). Profondeur corrigée : 36.37 − 25.68 = 10.69 m (au lieu de 9.64). L'écart au modèle passe de +3.6 à +2.6 m. Sigma 1.5 conservé.",
+    "correction": {
+      "depth_m": 10.69
+    }
+  },
+  {
+    "id": "cn_061",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVII, vue n514) : station « RUE ST SABIN » = Bréguet-Sabin. Terrain 35.90 sur le profil de l'axe (repère K.3.299.50) ; rail 29.48 écrit à la fin du palier 0/854 qui couvre toute la station (confirmé par la pente suivante 4,5 ‰ sur 218 m menant à 28.50). 35.90 − 29.48 = 6.42 m. Station sous tablier (hachures bleues sous la chaussée), donc peu profonde : l'écart au modèle (+3.8 m, modèle 25.1 sans ancrage) vient du modèle."
+  },
+  {
+    "id": "cn_062",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVII, vue n513) : station « PLACE MAZAS » = Quai de la Rapée (ligne 5 de 1906, toujours ligne 5). Terrain 36.05 au repère K.4.443.00 (axe), rail 35.61 en fin du palier de la station (pente suivante jusqu'à 32.16, cohérente avec le dessin). 36.05 − 35.61 = 0.44 m : les deux cotes sont justes. Mais l'axe tombe au bord du bassin de l'Arsenal : le terrain écrit autour vaut 37.35 à 37.51 avant le bassin et 37.12 à 37.16 après, et le dessin montre le terrain qui remonte d'environ 1.5 m sur la longueur de la station. La profondeur sous la chaussée de la station va donc de ~0.4 à ~2 m : sigma 1.0 trop serré, porté à 1.5. Le rail écrit 35.61 concorde avec l'ancrage existant (35.7).",
+    "correction": {
+      "sigma": 1.5
+    }
+  },
+  {
+    "id": "cn_063",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (rendu recadré et agrandi de pl. XXVII, vue n513) : station « GARE D'ORLEANS » (Gare d'Austerlitz, viaduc de la ligne 5 dans la halle). Rail rouge 41.35 au début de la station et 41.3x (chiffre masqué) à la fin ; la fig. 2 de la planche XXVII (vue n514) écrit « Rail (41.39) » et « Quai (42.24) », ce qui confirme le rail en viaduc ~41.4. Terrain 33.49 (~25 m avant l'axe K.7.604, au niveau des voies du chemin de fer d'Orléans, R(33.48)), 34.37 (~15 m après). 33.49 − 41.35 = −7.86 m ; avec le terrain interpolé à l'axe (~34.1) on aurait ~−7.3 m : dans le sigma 1.0. L'écart au modèle (+7.8 m) vient du modèle, qui met le rail au niveau du sol alors que la station est en viaduc : le candidat est juste."
+  },
+  {
+    "id": "cn_064",
+    "verdict": "disagreement",
+    "rationale": "Relu sur l'image (vue n494, p. 415, fig. 10 « Coupe suivant AA'B » et fig. 8 « Plan des lignes 4 et 5 près de la gare du Nord ») : « Sol (52,94) » et « Ligne N°5 rail (39,17) » sont bien écrits, la soustraction 13.77 m est juste. Mais le rattachement est faux : la coupe AA'B est prise sur la boucle de la ligne 5 sous la place de Roubaix (fig. 8), à l'endroit où elle passe sous la station de la ligne 4, et non dans une station de la ligne 5 ; la station de la ligne 5 de 1906 était le terminus en boucle du boulevard de Denain, abandonné par la ligne 5 en 1942 (prolongement vers Pantin, station actuelle construite ailleurs). La cote ne décrit donc pas les quais actuels de la ligne 5 à Gare du Nord. Elle reste un point de tunnel (catégorie « point de ligne » / « ouvrage modifié »), pas un ancrage de station."
+  },
+  {
+    "id": "cn_087",
+    "verdict": "agreement",
+    "rationale": "Relu sur l'image (Le Génie civil t. XLII, p. 382, vue 462, fig. 17 et 18 « Traversée de la ligne n° 4 ») : « Sol (35,63) » et « Rail (28,78) » de la ligne de la Porte de Clignancourt à la Porte d'Orléans, au croisement avec la ligne 3 (boulevard de Sébastopol, rue Réaumur). 35.63 − 28.78 = 6.85 m. Le rail 28.78 est exactement le palier de la station R. REAUMUR de la pl. XXVI (1906), et le croisement (ligne 3, K.4.323.55) est à ~60 m de l'axe, juste au-delà de l'extrémité de la station (terrain plat : 35.37 en 1906 à cet endroit). Attention : ce n'est pas une mesure indépendante de cn_046 (même rail de projet, sol écrit à 0.26 m près) ; les deux ne devraient pas peser comme deux ancrages."
+  },
+  {
+    "id": "cn_011",
+    "verdict": "agreement",
+    "rationale": "Relu dans data/raw (Wikipédia FR « Bobigny - Pablo Picasso (métro de Paris) », section Situation) : « Elle se trouve à faible profondeur, huit mètres sous la voirie, sous la rue du Chemin-Vert », appel [1]. Citation exacte, elle soutient bien une profondeur de station de 8 m sous la voirie ; objet non dit (inconnu), valeur ronde : sigma 2.0 adapté. Écart au modèle −3.8 m (modèle plus haut, sans ancrage) : sans contradiction avec le texte."
+  }
+]

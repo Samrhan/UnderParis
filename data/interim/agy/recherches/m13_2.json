@@ -1,0 +1,725 @@
+{
+ "date": "2026-12-13T02:27:41",
+ "batch": "m13_2",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 13), en Île-de-France : Mairie de Clichy (M13) ; Mairie de Saint-Ouen (M13, M14) ; Malakoff - Plateau de Vanves (M13) ; Malakoff - Rue Étienne Dolet (M13) ; Pernety (M13) ; Plaisance (M13) ; Porte de Saint-Ouen (M13) ; Porte de Vanves (M13) ; Saint-Denis - Porte de Paris (M13) ; Saint-Denis - Université (M13) ; Saint-François-Xavier (M13) ; Varenne (M13). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://www.solscope.fr/grand-paris-prolongement-de-la-ligne-14-a-saint-ouen-lot-t02,b11-260.htm",
+   "title": "Prolongement de la ligne 14 à Saint-Ouen lot T02",
+   "publisher": "Solscope (avec Soletanche Bachy France / Bouygues Travaux Publics)",
+   "year": 2019,
+   "type": "text",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Article technique de génie civil détaillant la géométrie de la boîte souterraine de la station Mairie de Saint-Ouen (ligne 14), ses parois moulées creusées à l'hydrofraise, la géologie traversée (sables de Beauchamp, marnes et caillasses, calcaire grossier) et l'ouvrage annexe Glarner. Il précise l'implantation jouxtant la station de la ligne 13 et le rétrécissement de l'extrémité nord-est intégrée au bâti existant.",
+   "values": [
+    "longueur de la station Mairie de Saint-Ouen (L14) : 120 m",
+    "largeur courante de la station Mairie de Saint-Ouen (L14) : 20 m",
+    "largeur à l'extrémité nord-est intégrée dans le bâti existant : 12 m",
+    "épaisseur de la paroi moulée périmétrique : 1,20 m",
+    "profondeur d'ancrage de la paroi moulée dans le calcaire grossier : environ 42 m",
+    "longueur du tunnel du lot T02 : environ 2 200 m",
+    "profondeur du fond de fouille du puits Glarner : 27 m",
+    "profondeur d'ancrage des parois moulées du puits Glarner : environ 48 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://structurae.net/en/structures/mairie-de-saint-ouen-metro-station-line-14",
+   "title": "Mairie de Saint-Ouen Metro Station (Line 14)",
+   "publisher": "Structurae",
+   "year": 2021,
+   "type": "data",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Fiche technique d'ouvrage d'art recensant les dimensions principales de la station souterraine Mairie de Saint-Ouen de la ligne 14, sa profondeur de quai, sa surface de plancher brute, sa connexion avec la station de la ligne 13 et les entreprises de génie civil (Bouygues TP, Solétanche Bachy, CSM Bessac).",
+   "values": [
+    "profondeur des quais (L14) : 21 m",
+    "longueur de la station : 120,5 m",
+    "largeur de la station : 20,65 m",
+    "surface de plancher brute : 6 841 m²",
+    "nombre de voies : 2",
+    "écartement des voies : 1 435 mm"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://azc.archi/postwork/ml14/",
+   "title": "Métro Ligne 14 — 4 nouvelles stations en prolongement nord",
+   "publisher": "Atelier Zündel Cristea (AZC)",
+   "year": 2020,
+   "type": "plan",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Monographie d'architecte présentant le parti spatial et constructif des stations du prolongement nord de la ligne 14 (dont Mairie de Saint-Ouen) : volumes creusés entre parois moulées, nef centrale, distribution des quais en « araignée », circulations verticales et galerie de 32 visuels/plans d'architecture.",
+   "values": [
+    "surface de la station Mairie de Saint-Ouen (L14) : 7 000 m²",
+    "hauteur des volumes excavés des stations : 30 m",
+    "longueur des volumes des stations : 130 m",
+    "largeur des volumes des stations : environ 22 m",
+    "longueur du prolongement en tunnel : 5,8 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/Zp5f5B5LeNNTxXGd_cde1a899-7161-484b-9be3-21bdad74fb8d_Leprolongementdelaligne14entrelesstationsSaint-LazareetMairiedeSaint-OuenE28093RC3A9gionC38Ele-de-France_tantattendu2Cestouvert21.pdf",
+   "title": "Dossier de presse : Le prolongement de la ligne 14 entre les stations Saint-Lazare et Mairie de Saint-Ouen – Région Île-de-France, tant attendu, est ouvert !",
+   "publisher": "Île-de-France Mobilités / RATP",
+   "year": 2020,
+   "type": "text",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Dossier de presse officiel d'inauguration décrivant l'organisation intérieure de la station Mairie de Saint-Ouen sur cinq niveaux, la longueur de ses quais et la correspondance directe avec la ligne 13 (branche Saint-Denis).",
+   "values": [
+    "nombre de niveaux de la station Mairie de Saint-Ouen (L14) : 5 niveaux",
+    "longueur des quais (L14) : 120,5 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.infociments.fr/genie-civil/la-ligne-14-se-prolonge-jusqua-mairie-de-saint-ouen",
+   "title": "La ligne 14 se prolonge jusqu’à Mairie de Saint-Ouen",
+   "publisher": "Infociments (CIMbéton)",
+   "year": 2016,
+   "type": "text",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Article de génie civil décrivant la construction en tranchée couverte de la station Mairie de Saint-Ouen en milieu urbain dense, le dimensionnement des parois moulées thermoactives, le creusement du tunnel principal et la correspondance avec la branche Saint-Denis de la ligne 13.",
+   "values": [
+    "largeur des parois moulées : 0,80 m à 1,50 m",
+    "profondeur des parois moulées jusqu'au calcaire grossier : 40 m à 60 m",
+    "largeur des panneaux de paroi moulée : 7 m",
+    "longueur du tunnel principal : 5,8 km",
+    "diamètre interne du tunnel principal : 7,75 m",
+    "profondeur du puits de lancement place du Capitaine Glarner : environ 30 m",
+    "longueur du tunnel de raccordement au SMR des Docks : 501 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.geothermies.fr/actualites/news/prolongement-nord-de-la-ligne-14-du-metro-parisien-deux-stations-equipees-de-paroi",
+   "title": "Prolongement Nord de la ligne 14 du métro parisien : deux stations équipées de paroi moulée géothermique",
+   "publisher": "ADEME / BRGM (portail Les géothermies)",
+   "year": 2021,
+   "type": "text",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Note technique décrivant les fondations thermoactives intégrées dans les parois moulées profondes de la station Mairie de Saint-Ouen (ligne 14), réalisées par Soletanche Bachy pour le chauffage des locaux de la station et d'un programme connexe.",
+   "values": [
+    "profondeur des parois moulées géothermiques à Mairie de Saint-Ouen : 50 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://cartometro.com/documents/CartoMetroParis.v4.13.pdf",
+   "title": "Plan détaillé des voies du Métro de Paris (CartoMetro Paris v4.13)",
+   "publisher": "CartoMetro (Franklin Jarrier)",
+   "year": 2024,
+   "type": "plan",
+   "stations": [
+    "Mairie de Clichy",
+    "Mairie de Saint-Ouen",
+    "Malakoff - Plateau de Vanves",
+    "Malakoff - Rue Étienne Dolet",
+    "Pernety",
+    "Plaisance",
+    "Porte de Saint-Ouen",
+    "Porte de Vanves",
+    "Saint-Denis - Porte de Paris",
+    "Saint-Denis - Université",
+    "Saint-François-Xavier",
+    "Varenne"
+   ],
+   "content": "Plan schématique et topographique complet des voies, quais, appareils de voie, tiroirs de retournement, raccordements, niveaux relatifs (souterrain, tranchée, aérien) et correspondances de l'ensemble du réseau métropolitain parisien, incluant les 12 stations étudiées (dont les 3 voies de Varenne, le tiroir/quai central de Saint-Denis - Université, la correspondance M13/M14 à Mairie de Saint-Ouen et la section aérienne de Malakoff).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://bibliotheques-specialisees.paris.fr/ark:/73873/FRCGMSUP-751045102-FG05C/A80476117",
+   "title": "Chemin de fer électrique souterrain Nord-Sud de Paris. Ligne gare Saint-Lazare - porte de Saint-Ouen. Lot unique. Partie comprise entre la place Clichy et la porte de Saint-Ouen. Plan et Profil en long",
+   "publisher": "Bibliothèques spécialisées de la Ville de Paris (Société du chemin de fer électrique souterrain Nord-Sud)",
+   "year": 1910,
+   "type": "profile",
+   "stations": [
+    "Porte de Saint-Ouen"
+   ],
+   "content": "Notice et fonds d'archives techniques des bibliothèques patrimoniales de la Ville de Paris recensant le plan et le profil en long originaux de la ligne B du Nord-Sud entre la place de Clichy et l'ancien terminus de la Porte de Saint-Ouen (déclivités, implantation sous voirie et profil altimétrique).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/e/8/4/e8440d8fd505a1d5d60bfd7060045f8383a7be3220fb929ceebeeb29860df55f/FRAHRATP_PER002_197603_n21.pdf",
+   "title": "RATP Entre les Lignes n° 21 (mars 1976) — Prolongement de la ligne 13 à Saint-Denis",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": 1976,
+   "type": "text",
+   "stations": [
+    "Saint-Denis - Porte de Paris"
+   ],
+   "content": "Publication officielle de la RATP présentant les travaux et aménagements intérieurs de la station Saint-Denis - Porte de Paris (ouverte en mai 1976) : liaisons entre la salle des billets et les quais par escaliers fixes et mécaniques, dégagements vers la gare routière et le parc de stationnement.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/9/c/3/9c384117acaf6e4fb9cf099a67ec6b7e26ef06fbb0931d480874fd9bc80f742b/FRAHRATP_PER001_197609.pdf",
+   "title": "Bulletin d'information et de documentation de la RATP (septembre 1976) — Jonction des lignes 13 et 14 et prolongement à Châtillon - Montrouge",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": 1976,
+   "type": "text",
+   "stations": [
+    "Porte de Vanves",
+    "Malakoff - Plateau de Vanves",
+    "Malakoff - Rue Étienne Dolet"
+   ],
+   "content": "Bulletin technique officiel décrivant le prolongement sud de la ligne 13 de Porte de Vanves à Châtillon - Montrouge sur l'ancienne plate-forme de Gallardon, les interstations, la station souterraine Malakoff - Plateau de Vanves et la station aérienne Malakoff - Rue Étienne Dolet dotée d'un bâtiment voyageurs sous les voies et d'écrans antibruit.",
+   "values": [
+    "interstation Porte de Vanves – Malakoff - Plateau de Vanves : 790 m",
+    "interstation Malakoff - Plateau de Vanves – Malakoff - Rue Étienne Dolet : 935 m",
+    "interstation Malakoff - Rue Étienne Dolet – Châtillon - Montrouge : 610 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/d/d/3/dd3758a9070ada59e8af30a47a01cf4507abb34ef2ff9121ed5a1c3418b3c872/FRAHRATP_PER001_198004.pdf",
+   "title": "Bulletin d'information et de documentation de la RATP (avril 1980) — Prolongement de la ligne 13 à Asnières - Gennevilliers",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": 1980,
+   "type": "text",
+   "stations": [
+    "Mairie de Clichy"
+   ],
+   "content": "Bulletin officiel de la RATP décrivant les ouvrages et la configuration intérieure de la station Mairie de Clichy (mise en service le 3 mai 1980) : deux salles des billets construites en mezzanine au-dessus des voies aux deux extrémités, reliées à la voirie par escaliers fixes et liaisons mécaniques directes entre quais et chaussée.",
+   "values": [
+    "nombre de salles des billets en mezzanine à Mairie de Clichy : 2"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/4/8/1/481bba72b95d4c55ecb0cbc60fb1d4966940610849f93235ce7bfc950b30d2a0/FRAHRATP_PER002_199704_n70.pdf",
+   "title": "RATP Entre les Lignes n° 70 (avril 1997) — Prolongement de la ligne 13 à Saint-Denis - Université",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": 1997,
+   "type": "text",
+   "stations": [
+    "Saint-Denis - Université"
+   ],
+   "content": "Numéro d'archives de la revue interne RATP documentant le chantier de prolongement nord de la ligne 13 vers le nouveau terminus Saint-Denis - Université (ouvert en mai 1998) et la conception de son ouvrage terminus.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/009656-01_avis-delibere_ae_cle18163f.pdf",
+   "title": "Avis délibéré de l'Autorité environnementale n° Ae 2014-25 (CGEDD 009656-01) — Lignes 14 Nord, 16 et 17 Sud du Grand Paris Express",
+   "publisher": "Autorité environnementale (CGEDD / IGEDD)",
+   "year": 2014,
+   "type": "text",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Avis réglementaire examinant l'étude d'impact du prolongement de la ligne 14 Nord au départ de Mairie de Saint-Ouen vers Saint-Denis Pleyel : contraintes géotechniques, ouvrages annexes, nappes souterraines, terres excavées et articulation avec la station Mairie de Saint-Ouen existante.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/medias/portail-idfm/22acae00-6589-4a3b-9c4e-7f20f4c9ad82_170616_AVP_du_maitre_d%27ouvrage_Lignes_14_Nord__16__17_Sud_-_Livret_3.pdf",
+   "title": "Avant-projet du maître d'ouvrage — Lignes 14 Nord, 16 et 17 Sud — Livret 3",
+   "publisher": "Île-de-France Mobilités / Société du Grand Paris",
+   "year": 2016,
+   "type": "section",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Dossier technique d'avant-projet décrivant le raccordement souterrain de la ligne 14 au nord de la station Mairie de Saint-Ouen, les ouvrages annexes de ventilation et secours (dont l'ouvrage Cachin / OA 632) ainsi que les caractéristiques de génie civil du tronçon.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.systra.com/france/project/metro-grand-paris-express-desaturation-de-la-ligne-13-par-le-prolongement-de-la-ligne-14/",
+   "title": "Désaturation de la ligne 13 par le prolongement de la ligne 14",
+   "publisher": "SYSTRA",
+   "year": 2021,
+   "type": "text",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Fiche projet du maître d'œuvre infrastructure (SYSTRA) synthétisant la construction des 4 stations profondes en parois moulées jusqu'à Mairie de Saint-Ouen, la géologie traversée (sables de Beauchamp, marnes et caillasses avec gypse), la ventilation/désenfumage et l'interconnexion avec les deux branches de la ligne 13.",
+   "values": [
+    "longueur totale de tunnel réalisé : 6,4 km (dont 5,8 km de desserte souterraine et 0,6 km de raccordement au SMR)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.vianova-systems.com/portfolio_page/projet-extension-de-la-ligne-14-du-metro-parisien/",
+   "title": "Extension de la Ligne 14 du métro parisien — Modèle numérique BIM de synthèse EXE/Méthodes",
+   "publisher": "Vianova Systems",
+   "year": 2016,
+   "type": "data",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Présentation technique de la maquette numérique BIM 4D de synthèse réalisée pour le groupement Bouygues TP / Solétanche Bachy sur le secteur de Saint-Ouen : interfaces tunnels-puits-station souterraine, 3 tunnels, 3 puits principaux et phasage d'assemblage du tunnelier en fond de puits.",
+   "values": [
+    "longueur cumulée des 3 tunnels du lot : environ 3,5 km",
+    "emprise du modèle BIM global : 25 km²"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.vinci.com/newsroom/actualites/mise-en-service-du-prolongement-au-nord-de-la-ligne-14-du-metro-parisien",
+   "title": "Mise en service du prolongement au nord de la ligne 14 du métro parisien",
+   "publisher": "VINCI",
+   "year": 2020,
+   "type": "text",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Communiqué de presse des entreprises de travaux (Soletanche Bachy France, Soletanche Bachy Tunnels, CSM Bessac, VINCI Energies) récapitulant les lots de génie civil, fondations, basse tension et ventilation réalisés sur le tronçon nord jusqu'à Mairie de Saint-Ouen.",
+   "values": [
+    "longueur du tronçon prolongé : 5,5 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.egis-group.com/fr/actualites/le-tunnelier-valerie-dernier-de-la-ligne-14-du-grand-paris-express-a-franchi-sa-ligne-darrivee",
+   "title": "Le tunnelier Valérie, dernier de la ligne 14 du Grand Paris Express, a franchi sa ligne d'arrivée !",
+   "publisher": "Egis",
+   "year": 2021,
+   "type": "text",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Note de chantier du maître d'œuvre Egis retraçant le percement du tunnel reliant Saint-Denis Pleyel à l'ouvrage annexe Cachin au nord de Mairie de Saint-Ouen dans le cadre du prolongement de la ligne 14.",
+   "values": [
+    "longueur creusée par le tunnelier Valérie entre le puits Mandela et l'ouvrage Cachin : 1,7 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.apur.org/fr/amenagement-urbain/quartier-gare/quartier-gare-mairie-saint-ouen",
+   "title": "Quartier de gare de Mairie de Saint-Ouen — Observatoire des quartiers de gare du Grand Paris Express (monographies 2015 et 2025)",
+   "publisher": "Atelier parisien d'urbanisme (Apur)",
+   "year": 2025,
+   "type": "plan",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Page institutionnelle donnant libre accès aux monographies cartographiques PDF de 2015 et de février 2025 consacrées au pôle de correspondance Mairie de Saint-Ouen (lignes 13 et 14), incluant l'implantation des accès, l'insertion urbaine et les périmètres de rayonnement.",
+   "values": [
+    "rayon de l'aire d'influence immédiate cartographiée : 800 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://plaine-commune-developpement.fr/realisation/zac-porte-de-paris-saint-denis/",
+   "title": "Réalisation : ZAC Porte de Paris Saint-Denis",
+   "publisher": "Plaine Commune Développement",
+   "year": 2025,
+   "type": "text",
+   "stations": [
+    "Saint-Denis - Porte de Paris"
+   ],
+   "content": "Fiche d'opération d'aménagement détaillant la requalification de la place de la Porte de Paris en co-activité avec la RATP : création d'une nouvelle sortie de métro pour la ligne 13, arasement du parking enterré pour le passage du tramway T8 (2014) et reprise complète de l'altimétrie du site.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/medias/portail-idfm-projets/Zx9YuK8jQArTz32U_2024-10-7_T8S_Rapport_ComEnquete-RED.pdf",
+   "title": "Prolongement du Tramway T8 au Sud (de Saint-Denis – Porte de Paris à Paris – Rosa Parks) — Rapport de la commission d'enquête",
+   "publisher": "Île-de-France Mobilités / Commission d'enquête publique",
+   "year": 2024,
+   "type": "text",
+   "stations": [
+    "Saint-Denis - Porte de Paris"
+   ],
+   "content": "Rapport d'enquête publique traitant du réaménagement du pôle d'échanges multimodal de Saint-Denis - Porte de Paris, des cheminements de correspondance entre la ligne 13 et le tramway T8 prolongé vers le sud et des flux vers le Stade de France.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.railpassion.fr/2010/01/13/011-12591-des-facades-de-quai-pour-la-ligne-13-du-metro-parisien/",
+   "title": "Des façades de quai pour la ligne 13 du métro parisien",
+   "publisher": "Rail Passion (La Vie du Rail)",
+   "year": 2010,
+   "type": "text",
+   "stations": [
+    "Saint-Denis - Porte de Paris",
+    "Varenne",
+    "Saint-François-Xavier"
+   ],
+   "content": "Article technique sur l'installation des façades de quai à mi-hauteur dans 12 stations de la ligne 13, dont Saint-Denis - Porte de Paris, Varenne et Saint-François-Xavier, en précisant la solution retenue par rapport aux portes pleine hauteur de la ligne 14.",
+   "values": [
+    "hauteur des façades de quai mi-hauteur installées sur la ligne 13 : 1,70 m",
+    "hauteur des façades de quai pleine hauteur de la ligne 14 (comparaison) : 2,55 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/medias/portail-idfm/HDfRzR1l4EV8W8lG_Pr%C3%A9sTravauxS1Et%C3%A92026M%C3%A9troTramwayAssos_260414-1.pdf",
+   "title": "Présentation Travaux S1 / Été 2026 Métro & Tramway aux associations",
+   "publisher": "Île-de-France Mobilités / RATP",
+   "year": 2026,
+   "type": "text",
+   "stations": [
+    "Plaisance",
+    "Porte de Vanves"
+   ],
+   "content": "Support institutionnel présentant les travaux de modernisation et d'automatisation de la ligne 13 (adaptation MF19 et préparation aux façades de quai), incluant les opérations de rehaussement des quais programmées dans les stations Plaisance et Porte de Vanves en 2026.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://actu.fr/ile-de-france/paris_75056/travaux-sur-la-ligne-13-du-metro-a-paris-la-ratp-lance-un-chantier-de-27-mois-pres-de-montparnasse_60506879.html",
+   "title": "Travaux sur la ligne 13 du métro à Paris : la RATP lance un chantier de 27 mois près de Montparnasse",
+   "publisher": "Actu Paris",
+   "year": 2024,
+   "type": "text",
+   "stations": [
+    "Pernety"
+   ],
+   "content": "Article relatant le chantier structural RATP de 27 mois à la station Pernety (2024-2026) dans le cadre du renouvellement du matériel roulant : création d'une sortie supplémentaire pour améliorer les conditions d'évacuation et aménagement de nouveaux locaux techniques sous les rues Raymond-Losserand (n° 54 à 64) et Niepce (jusqu'au n° 16).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.parisladouce.com/2021/05/stations-de-metro-en-pied-dimmeuble-et.html",
+   "title": "Paris : Stations de métro en pied d'immeuble et accès dits en boutique",
+   "publisher": "Paris la douce",
+   "year": 2021,
+   "type": "text",
+   "stations": [
+    "Pernety"
+   ],
+   "content": "Article patrimonial illustré décrivant la configuration singulière des deux accès de la station Pernety (creusée sous la rue Raymond-Losserand et ouverte en janvier 1937), dont l'accès principal par escalier fixe débouche au rez-de-chaussée d'un immeuble d'angle au 72 rue Raymond-Losserand.",
+   "values": [
+    "nombre d'accès historiques de la station Pernety : 2"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6471719x/f9",
+   "title": "Revue générale des chemins de fer (n° du 1er avril 1937)",
+   "publisher": "Bibliothèque nationale de France (Gallica) / Dunod",
+   "year": 1937,
+   "type": "text",
+   "stations": [
+    "Porte de Vanves",
+    "Plaisance",
+    "Pernety"
+   ],
+   "content": "Fascicule numérisé de la Revue générale des chemins de fer documentant la mise en service en janvier 1937 du premier tronçon de l'ancienne ligne 14 (Bienvenüe – Pernety – Plaisance – Porte de Vanves) et les caractéristiques techniques des nouveaux ouvrages souterrains construits par la CMP.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://assets-web.bonjour-ratp.fr/stations_metro_porte_de_saint_ouen_access_Plan_Pdf_8b951ff107.pdf",
+   "title": "Plan des accès — Station de métro Porte de Saint-Ouen (Ligne 13)",
+   "publisher": "RATP (Bonjour RATP)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Porte de Saint-Ouen"
+   ],
+   "content": "Plan officiel RATP localisant l'ensemble des bouches d'accès, sorties numérotées et correspondances de surface (tramway T3b et bus) autour de la station Porte de Saint-Ouen.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.api-site.paris.fr/mairies/public/assets/2017%2F11%2FT3N%20RP%2017eme%2004_12_2017%20M%2017%20V5.pdf",
+   "title": "Prolongement du tramway T3b — Réunion publique Mairie du 17e arrondissement (4 décembre 2017)",
+   "publisher": "Ville de Paris / RATP",
+   "year": 2017,
+   "type": "plan",
+   "stations": [
+    "Porte de Saint-Ouen"
+   ],
+   "content": "Support de réunion publique détaillant les travaux d'insertion du tramway T3b au-dessus de la station de métro Porte de Saint-Ouen (ligne 13), incluant les interventions sur l'étanchéité de l'ouvrage métro, la sécurité incendie et le réaménagement des accès de correspondance.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://archives.saintdenis.fr/data/files/saintdenis.diffusion/images/presse_locale/JSD_pdf/14C_007/AMSD93_JSD_0182.pdf",
+   "title": "Le Journal de Saint-Denis n° 182 — Travaux de prolongement de la ligne 13 vers Saint-Denis - Université",
+   "publisher": "Archives municipales de Saint-Denis",
+   "year": 1995,
+   "type": "text",
+   "stations": [
+    "Saint-Denis - Université"
+   ],
+   "content": "Archive de presse municipale numérisée documentant les terrassements souterrains du prolongement de la ligne 13 jusqu'à Saint-Denis - Université, la réalisation de parois moulées en béton armé et l'excavation en tranchée de la boîte de station.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "http://www.afja-architecture.com/saint-denis-universit%C3%A9",
+   "title": "RATP Saint-Denis Université — Pôle d'échanges multimodal",
+   "publisher": "Jumeau – Périphériques Architectes (AFJA)",
+   "year": null,
+   "type": "plan",
+   "stations": [
+    "Saint-Denis - Université"
+   ],
+   "content": "Fiche de projet architectural consacrée au pôle d'échanges RATP Saint-Denis - Université, décrivant l'articulation spatiale entre le terminus métro de la ligne 13, les flux universitaires/résidentiels et les équipements de surface.",
+   "values": [
+    "surface du programme d'aménagement du pôle : 13 000 m²"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/Avis_AE_-_ZAC_Dolet-Brossolette_a_Malakoff_-_01_decembre_2014_cle6b31a9.pdf",
+   "title": "Avis de l'Autorité environnementale sur le dossier de réalisation de la ZAC Dolet-Brossolette à Malakoff",
+   "publisher": "DRIEAT Île-de-France (Autorité environnementale)",
+   "year": 2014,
+   "type": "text",
+   "stations": [
+    "Malakoff - Rue Étienne Dolet"
+   ],
+   "content": "Avis environnemental examinant l'insertion urbaine, acoustique et les cheminements d'accès autour de la section aérienne de la ligne 13 et de la station Malakoff - Rue Étienne Dolet.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.karodaxo.fr/materiel-mf67/le-mf67-ligne-par-ligne/lignes-13-et-ex-14/",
+   "title": "Le MF67 ligne par ligne : lignes 13 et ex-14",
+   "publisher": "Karodaxo",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "Mairie de Clichy",
+    "Mairie de Saint-Ouen",
+    "Malakoff - Plateau de Vanves",
+    "Malakoff - Rue Étienne Dolet",
+    "Pernety",
+    "Plaisance",
+    "Porte de Saint-Ouen",
+    "Porte de Vanves",
+    "Saint-Denis - Porte de Paris",
+    "Saint-Denis - Université",
+    "Saint-François-Xavier",
+    "Varenne"
+   ],
+   "content": "Synthèse ferroviaire historique et technique sur la ligne 13 et l'ancienne ligne 14, précisant notamment l'existence d'anciennes installations de garage avec fosse de visite à Porte de Vanves (tunnel isolé après le prolongement de 1976) ainsi que les phases de construction de 1911, 1923, 1937, 1952, 1976, 1980 et 1998.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/acces/",
+   "title": "Référentiel des arrêts : Accès",
+   "publisher": "Île-de-France Mobilités",
+   "year": 2026,
+   "type": "data",
+   "stations": [
+    "Mairie de Clichy",
+    "Mairie de Saint-Ouen",
+    "Malakoff - Plateau de Vanves",
+    "Malakoff - Rue Étienne Dolet",
+    "Pernety",
+    "Plaisance",
+    "Porte de Saint-Ouen",
+    "Porte de Vanves",
+    "Saint-Denis - Porte de Paris",
+    "Saint-Denis - Université",
+    "Saint-François-Xavier",
+    "Varenne"
+   ],
+   "content": "Jeu de données publiques géolocalisées (Lambert 93 / WGS84, 2 553 accès) recensant les entrées et sorties exactes des stations RATP et SNCF d'Île-de-France, avec indication d'usage (entrée/sortie) et d'identifiants d'ouvrages.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "open"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/accessibilite-en-gare/",
+   "title": "Accessibilité en gare",
+   "publisher": "Île-de-France Mobilités",
+   "year": 2026,
+   "type": "data",
+   "stations": [
+    "Mairie de Clichy",
+    "Mairie de Saint-Ouen",
+    "Malakoff - Plateau de Vanves",
+    "Malakoff - Rue Étienne Dolet",
+    "Pernety",
+    "Plaisance",
+    "Porte de Saint-Ouen",
+    "Porte de Vanves",
+    "Saint-Denis - Porte de Paris",
+    "Saint-Denis - Université",
+    "Saint-François-Xavier",
+    "Varenne"
+   ],
+   "content": "Base de données publique (459 gares et stations) décrivant le niveau d'accessibilité PMR et les équipements de cheminement vertical (ascenseurs, accès de plain-pied) des stations franciliennes.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "open"
+  },
+  {
+   "url": "https://hal.science/hal-05752763",
+   "title": "Présentation de l'exposition et de son catalogue « Du premier métro au Grand Paris Express - Petite histoire de la géologie et grands travaux »",
+   "publisher": "HAL / Comité français d'Histoire de la Géologie (Philippe Le Vigouroux)",
+   "year": 2025,
+   "type": "text",
+   "stations": [
+    "Mairie de Saint-Ouen",
+    "Porte de Saint-Ouen",
+    "Porte de Vanves",
+    "Varenne",
+    "Saint-François-Xavier"
+   ],
+   "content": "Article publié dans les Travaux du Comité français d'Histoire de la Géologie retraçant les relations entre la géologie du sous-sol parisien et les chantiers du métro historique jusqu'au Grand Paris Express (dont le prolongement de la ligne 14).",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-NC-SA 4.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Mairie_de_Saint-Ouen_M%C3%A9tro_14_2020_01.jpg",
+   "title": "Mairie de Saint-Ouen Métro 14 2020 01 (vue intérieure des volumes, mezzanines et quais)",
+   "publisher": "Wikimedia Commons",
+   "year": 2020,
+   "type": "photo",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Photographie intérieure prise le jour de l'ouverture de la station Mairie de Saint-Ouen (ligne 14, 14 décembre 2020), montrant l'organisation architecturale des niveaux souterrains, escaliers mécaniques et quais équipés de portes palières.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Couloir_Acc%C3%A8s_Station_Mairie_Saint_Ouen_M%C3%A9tro_Paris_-_Saint-Ouen-sur-Seine_(FR93)_-_2026-01-20_-_1.jpg",
+   "title": "Couloir Accès Station Mairie Saint Ouen Métro Paris (2026)",
+   "publisher": "Wikimedia Commons",
+   "year": 2026,
+   "type": "photo",
+   "stations": [
+    "Mairie de Saint-Ouen"
+   ],
+   "content": "Photographie récente des couloirs d'accès et de liaison de la station Mairie de Saint-Ouen (lignes 13 et 14), documentant les cheminements souterrains intérieurs.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Couloir_Acc%C3%A8s_Station_Saint_Denis_Porte_Paris_M%C3%A9tro_Paris_-_Saint-Denis_(FR93)_-_2025-11-06_-_1.jpg",
+   "title": "Couloir Accès Station Saint Denis Porte Paris Métro Paris (2025)",
+   "publisher": "Wikimedia Commons",
+   "year": 2025,
+   "type": "photo",
+   "stations": [
+    "Saint-Denis - Porte de Paris"
+   ],
+   "content": "Photographie documentant les couloirs d'accès et les espaces de distribution souterrains de la station Saint-Denis - Porte de Paris (ligne 13).",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:MetroSDU_retournement.jpg",
+   "title": "Quais de retournement du terminus de la ligne 13 à Saint-Denis - Université",
+   "publisher": "Wikimedia Commons",
+   "year": 2008,
+   "type": "photo",
+   "stations": [
+    "Saint-Denis - Université"
+   ],
+   "content": "Photographie intérieure des voies et du quai central du terminus Saint-Denis - Université, illustrant le volume sous dalle et la configuration des voies en impasse.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 3.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Station_m%C3%A9tro_Varenne_-_IMG_3507.jpg",
+   "title": "Station de métro Varenne (ligne 13) — vue des voies et quais",
+   "publisher": "Wikimedia Commons",
+   "year": 2012,
+   "type": "photo",
+   "stations": [
+    "Varenne"
+   ],
+   "content": "Photographie intérieure de la station Varenne montrant sa voûte elliptique, la disposition atypique à trois voies et deux quais (avec voie centrale côté Invalides) ainsi que les façades de quai à mi-hauteur.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY 3.0",
+   "seen": "open"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 1263
+}

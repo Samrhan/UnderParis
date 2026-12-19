@@ -1,0 +1,98 @@
+# Entités proposées par le lecteur de documents, lot navigateur_pages (seize extraits de pages web obtenus au
+# navigateur intégré le 2026-12-13, D-025).
+# ENTITES.yaml ne couvre que Châtelet-Les Halles : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous ; `station_id` = identifiant de
+# data/interim/document_campaign/stations_modele.txt (fait de la ligne 3 sans station : station_id null).
+# Recherche préalable dans data/interim/document-reader/*_entites.yaml : identifiants repris tels quels quand ils
+# existaient (entites_reprises), sans redéfinition.
+sources:
+- navigateur_ratp_travaux_austerlitz_l5
+- navigateur_ratp_rer_b_cite_universitaire
+- navigateur_ratp_val_de_fontenay_modernisation
+- navigateur_ratp_neuilly_plaisance_transformation
+- navigateur_ratp_histoire_ligne_3
+- navigateur_ratp_histoire_station_gambetta
+- navigateur_ratp_travaux_republique
+- navigateur_ratp_ascenseurs_mairie_de_montrouge
+- navigateur_ratp_ascenseurs_pelleport
+- navigateur_ratp_ascenseurs_buttes_chaumont
+- navigateur_ratp_ascenseurs_maison_blanche
+- navigateur_structurae_mairie_de_saint_ouen_l14
+- navigateur_structurae_kremlin_bicetre_hopital
+- navigateur_world_architects_kremlin_bicetre
+- navigateur_idfm_cable_c1_pointe_du_lac
+- navigateur_gares_connexions_paris_saint_lazare
+entities_reused:
+- {id: vdf_acces_ouest, proposed_already_by: rer_a_gare_de_lyon_val_de_fontenay, added_alias: ["accès/sortie 6 « Place du Général-de-Gaulle »", sortie 6, nouvel accès à l'Ouest en face de la gare routière], note: "Même avenue (Val de Fontenay) et même quai (direction Paris) que la liaison verticale du lot d'origine ; rapprochement par lecture, à confirmer."}
+- {id: vdf_quai2_rer_a, proposed_already_by: rer_a_gare_de_lyon_val_de_fontenay, added_alias: ["quai du RER A en direction de Paris - St-Germain-en-Laye - Poissy - Cergy"]}
+- {id: l14n_station_mairie_de_saint_ouen, proposed_already_by: ligne14_nord_avis, added_alias: [Mairie de Saint-Ouen Metro Station (Line 14)]}
+- {id: m13_station_mairie_de_saint_ouen, proposed_already_by: ligne14_nord_avis, added_alias: [Mairie de Saint-Ouen Metro Station (Line 13)]}
+proposed_entities:
+# ---- Val de Fontenay (RER A) ----
+- {id: vdf_gare_rer_a, display_name: "Gare RER A de Val de Fontenay (six accès en 2026)", type: rail_station, station: val_de_fontenay_rer_a, line: RER A}
+- {id: vdf_quai1_rer_a, display_name: "Quai du RER A direction Marne-la-Vallée / Boissy (côté opposé au quai 2), cheminements côté Est", type: platform, station: val_de_fontenay_rer_a, line: RER A, note: "Numéro « 1 » NON écrit : proposé par symétrie avec vdf_quai2_rer_a ; le texte parle seulement des « cheminements vers les quais côté Est »."}
+- {id: vdf_sortie_3_bois_galon, display_name: "Sortie 3 - rue du Bois Galon", type: access, station: val_de_fontenay_rer_a, line: RER A}
+- {id: vdf_sortie_4_alouettes, display_name: "Sortie 4 - Quartier des Alouettes (fermée jusqu'à mi-2029)", type: access, station: val_de_fontenay_rer_a, line: RER A}
+- {id: vdf_passage_souterrain_2026, display_name: "Passage souterrain sous les voies du RER A mis en place à l'été 2026", type: corridor, station: val_de_fontenay_rer_a, line: RER A, see_also: [vdf_paso_nord_sud, vdf_paso_nord], note: "Relie les deux futurs bâtiments voyageurs (nord et sud) ; peut être le PASO Nord-Sud du plan de travaux : non fusionné."}
+- {id: vdf_bv_futurs_2030, display_name: "Deux futurs bâtiments voyageurs de part et d'autre des voies (horizon 2030)", type: access, station: val_de_fontenay_rer_a, line: RER A}
+- {id: vdf_bv_a86, display_name: "Futur bâtiment voyageurs à l'intersection des voies du RER A et du talus de l'A86", type: access, station: val_de_fontenay_rer_a, line: RER A}
+# ---- Gare d'Austerlitz (M5, M10) ----
+- {id: austerlitz_pole, display_name: "Pôle d'échanges de la gare d'Austerlitz (M5, M10, gare SNCF et RER C)", type: hub, station: gare_d_austerlitz, see_also: [austerlitz_rer]}
+- {id: austerlitz_viaduc_m5, display_name: "Viaduc (station aérienne) de la ligne 5 dans la gare d'Austerlitz", type: platform, station: gare_d_austerlitz, line: M5, alias: [viaduc de la ligne 5, quais de la ligne 5]}
+- {id: austerlitz_correspondance_m5_m10_2026, display_name: "Nouvelle correspondance M5 - M10 (2 escaliers mécaniques, 1 escalier fixe), mise en service le 23 juillet 2026", type: corridor, station: gare_d_austerlitz, line: M5;M10}
+- {id: austerlitz_em_grande_halle_viaduc, display_name: "Quatre escaliers mécaniques Grande Halle - viaduc M5 (fin 2027)", type: escalator, station: gare_d_austerlitz, line: M5}
+- {id: austerlitz_em_2026, display_name: "Escaliers mécaniques installés début avril 2026 (environ 5 m de dénivelé chacun)", type: escalator, station: gare_d_austerlitz, line: M5, see_also: [austerlitz_em_grande_halle_viaduc, austerlitz_correspondance_m5_m10_2026], note: "Le texte ne dit pas à quel ensemble ils appartiennent : non fusionné."}
+- {id: austerlitz_front_vente_viaduc, display_name: "Front de vente automatique sous le viaduc de la ligne 5 (fin 2027)", type: hall, station: gare_d_austerlitz, line: M5}
+- {id: austerlitz_salle_echanges_museum, display_name: "Salle d'échanges côté Cour Muséum (rénovée 2024)", type: hall, station: gare_d_austerlitz, line: M5, alias: [nouvelle salle d'échanges côté Muséum, salle d'échanges côté Cour Museum]}
+- {id: austerlitz_salles_echanges_historiques, display_name: "Salles d'échanges historiques de la ligne 5 (rénovées)", type: hall, station: gare_d_austerlitz, line: M5, see_also: [austerlitz_salle_echanges_museum]}
+# ---- Cité Universitaire (RER B) ----
+- {id: citeu_quai_paris, display_name: "Quai direction Paris de Cité Universitaire", type: platform, station: cite_universitaire, line: RER B}
+- {id: citeu_quai_saint_remy, display_name: "Quai direction Saint-Rémy-lès-Chevreuse de Cité Universitaire", type: platform, station: cite_universitaire, line: RER B}
+- {id: citeu_em_sortie_quai_paris, display_name: "Escalier mécanique montant en sortie du quai direction Paris (projet)", type: escalator, station: cite_universitaire, line: RER B}
+- {id: citeu_couloir_sortie_quai_paris, display_name: "Couloir des flux sortants depuis le quai direction Paris (projet)", type: corridor, station: cite_universitaire, line: RER B}
+- {id: citeu_nouvel_acces, display_name: "Nouvel accès à la gare Cité Universitaire (mise en service fin 2028)", type: access, station: cite_universitaire, line: RER B}
+# ---- Neuilly-Plaisance (RER A) ----
+- {id: neuilly_plaisance_bv_principal, display_name: "Bâtiment voyageur principal de Neuilly-Plaisance", type: access, station: neuilly_plaisance, line: RER A}
+- {id: neuilly_plaisance_entree_viaduc, display_name: "Nouvelle entrée sous le viaduc ferroviaire de Neuilly-Plaisance (projet)", type: access, station: neuilly_plaisance, line: RER A}
+- {id: neuilly_plaisance_quais, display_name: "Quais de Neuilly-Plaisance (dont une partie aérienne)", type: platform, station: neuilly_plaisance, line: RER A}
+# ---- Mairie de Montrouge (M4) ----
+- {id: mmo_passerelle_quais, display_name: "Passerelle d'échange entre les quais M4 de Mairie de Montrouge", type: corridor, station: mairie_de_montrouge, line: M4}
+- {id: mmo_palier_intermediaire_cr207, display_name: "Palier intermédiaire CR207", type: hall, station: mairie_de_montrouge, line: M4, alias: [Palier Intermediaire CR207, Palier Intermedaire CR207]}
+- {id: mmo_salle_acces, display_name: "Salle d'accès de Mairie de Montrouge (CR205 ?)", type: hall, station: mairie_de_montrouge, line: M4, alias: ["Salle d'acces", "Salle d'acces (CR205)"], note: "CR205 peut désigner la salle ou l'appareil : non tranché."}
+- {id: mmo_ascenseur_passerelle_34, display_name: "Ascenseur passerelle (côté sorties 3-4) - palier intermédiaire", type: elevator, station: mairie_de_montrouge, line: M4}
+- {id: mmo_ascenseur_quai_clignancourt, display_name: "Ascenseur quai direction Porte de Clignancourt - passerelle - palier - salle d'accès", type: elevator, station: mairie_de_montrouge, line: M4}
+- {id: mmo_ascenseur_sortie_1, display_name: "Ascenseur salle d'accès - extérieur (sortie 1 Église Saint-Jacques)", type: elevator, station: mairie_de_montrouge, line: M4}
+- {id: mmo_sortie_1_eglise, display_name: "Sortie 1 (Église Saint-Jacques)", type: access, station: mairie_de_montrouge, line: M4}
+- {id: mmo_sortie_2_republique, display_name: "Sortie 2 (av. de la République)", type: access, station: mairie_de_montrouge, line: M4}
+- {id: mmo_sortie_3_cresp, display_name: "Sortie 3 (pl. Émile Cresp)", type: access, station: mairie_de_montrouge, line: M4}
+- {id: mmo_sortie_4_peri, display_name: "Sortie 4 (r. Gabriel Péri)", type: access, station: mairie_de_montrouge, line: M4}
+# ---- Pelleport (M3bis) ----
+- {id: pelleport_salle_echange, display_name: "Salle d'échange de Pelleport (« Étage -1 », point service RATP)", type: hall, station: pelleport, line: M3bis, alias: ["Salle d'acces - Ligne 3bis"]}
+- {id: pelleport_ascenseurs_sortie, display_name: "Deux ascenseurs salle d'échange - sortie de Pelleport", type: elevator, station: pelleport, line: M3bis}
+# ---- Buttes-Chaumont (M7bis) ----
+- {id: buttes_chaumont_niveau_pre_saint_gervais, display_name: "Buttes-Chaumont « Étage -1 » (direction Pré-Saint-Gervais)", type: platform, station: buttes_chaumont, line: M7bis, note: "quai ou palier : non dit"}
+- {id: buttes_chaumont_niveau_louis_blanc, display_name: "Buttes-Chaumont « Étage -2 » (liaison vers quai direction Louis Blanc)", type: platform, station: buttes_chaumont, line: M7bis, note: "« liaison vers quai » : palier vers le quai, pas forcément le quai"}
+- {id: buttes_chaumont_ascenseurs, display_name: "Deux ascenseurs Étage 0 - Étage -1 - Étage -2 de Buttes-Chaumont", type: elevator, station: buttes_chaumont, line: M7bis}
+# ---- Maison Blanche (M14, M7) ----
+- {id: mb_quai_m14_orly, display_name: "Quai M14 direction Aéroport d'Orly (« Niveau -3 »)", type: platform, station: maison_blanche, line: M14}
+- {id: mb_quai_m14_saint_denis, display_name: "Quai M14 direction Saint-Denis Pleyel (« Niveau -3 »)", type: platform, station: maison_blanche, line: M14}
+- {id: mb_salle_echange, display_name: "Salle d'échange de Maison Blanche (« Niveau -1 », vers M14 et M7)", type: hall, station: maison_blanche, line: M14;M7}
+- {id: mb_sortie_1_italie, display_name: "Sortie 1 avenue d'Italie (« Niveau 0 »)", type: access, station: maison_blanche}
+- {id: mb_ascenseurs_quais_m14, display_name: "Ascenseurs quais M14 (Niveau -3) - salle d'échange (Niveau -1), quatre appareils en queue de quai", type: elevator, station: maison_blanche, line: M14}
+- {id: mb_ascenseurs_sortie, display_name: "Deux ascenseurs salle d'échange (Niveau -1) - sortie 1 (Niveau 0)", type: elevator, station: maison_blanche}
+# ---- Kremlin-Bicêtre Hôpital (M14) ----
+- {id: kbh_gare, display_name: "Gare du Kremlin-Bicêtre (L14 sud, aujourd'hui Kremlin-Bicêtre Hôpital)", type: station, station: hopital_bicetre, line: M14, alias: [Kremlin-Bicêtre Hôpital Metro Station, Gare du Kremlin-Bicêtre (Grand Paris Express), Kremlin-Bicetre Station], note: "Ne pas confondre avec Le Kremlin-Bicêtre (M7)."}
+- {id: kbh_quais_m14, display_name: "Quais de la gare du Kremlin-Bicêtre Hôpital (L14)", type: platform, station: hopital_bicetre, line: M14, part_of: kbh_gare}
+# ---- Pointe du Lac (M8, Câble C1) ----
+- {id: pdl_passerelle_c1, display_name: "Passerelle de 80 m (promenade plantée) reliant Câble C1, M8 et mail François Mitterrand (projet)", type: corridor, station: pointe_du_lac}
+- {id: pdl_quais_c1, display_name: "Quais du Câble C1 à Pointe du Lac (projet)", type: platform, station: pointe_du_lac, line: C1}
+- {id: pdl_quais_m8, display_name: "Quais de la ligne 8 à Pointe du Lac", type: platform, station: pointe_du_lac, line: M8}
+- {id: pdl_mezzanine_bv, display_name: "Mezzanine du bâtiment voyageur de Pointe du Lac (accès aux quais M8 par escalier et ascenseur)", type: hall, station: pointe_du_lac, line: M8}
+# ---- Paris Saint-Lazare (gare SNCF) ----
+- {id: gsl_salle_pas_perdus, display_name: "Salle des pas perdus de Paris Saint-Lazare (« niveau train »)", type: hall, station: gare_saint_lazare}
+- {id: gsl_quai_transversal, display_name: "Quai transversal de Paris Saint-Lazare (« niveau train », face à la voie 12)", type: platform, station: gare_saint_lazare}
+- {id: gsl_sortie_metro_rer_e, display_name: "Sortie métro et RER E (« niveau métro »)", type: access, station: gare_saint_lazare}
+- {id: gsl_entree_cour_du_havre, display_name: "Entrée Cour du Havre (centre commercial, « niveau rue »)", type: access, station: gare_saint_lazare}
+- {id: gsl_entree_cour_de_rome, display_name: "Entrée Cour de Rome (centre commercial, « niveau métro » et « niveau quai »)", type: access, station: gare_saint_lazare, note: "Nommée à deux niveaux par deux lignes différentes de la page : une ou deux entrées, non arbitré."}
+- {id: gsl_passerelle_centre_commercial, display_name: "Passerelle du centre commercial (« niveau quais »)", type: corridor, station: gare_saint_lazare}
+- {id: gsl_sortie_amsterdam, display_name: "Sortie rue d'Amsterdam (au niveau du quai de la voie 27)", type: access, station: gare_saint_lazare}

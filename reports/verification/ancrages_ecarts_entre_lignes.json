@@ -1,0 +1,82 @@
+[
+ {
+  "id": "ec_001",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle identique. Doc. 133 (PDF 1965 p. 13), coupe transversale « STATION ÉTOILE » : « Rail [48 29] » dans la station de la ligne n°1 (« station \"ETOILE\" ») et « Rail [32 08] » dans la station RER, même figure. Valeur 16,205 (48,285 − 32,08) : demi-écart 48,28/48,29 accepté (la tête du 4 touche l'axe). Objet rail des deux côtés, lieu stations juste (les deux stations sont coupées par la même section). État : rail RER projeté en 1965, mais la notice d'octobre 1966 (PDF 1967 suppl. 2 p. 10) écrit « le niveau du rail étant à la cote 32,08 » : pas de majoration, acceptable. Sigma 0,5 suffisant. Même figure, aucune cote convertie. Double compte : les appuis retenus et_001 et et_003 sont tirés des mêmes cotes de la même figure (rail moins le même sol [57.42] env) ; leur différence redonne cet écart. La règle du lot lui-même (« écarts redondants avec deux appuis tirés des mêmes cotes : écartés », cas Gare de Lyon) aurait dû l'écarter. Signalé, ce n'est pas à lui seul un désaccord.",
+  "value_reread": 16.21,
+  "source_consulted": "data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 13 (Doc. 133, rendu 200 et 1200 dpi) ; data/raw/histolab_ratp_per001_196701_supplement2/FRAHRATP_PER001_196701_suppl__ment-2.pdf p. 10 (texte)",
+  "passage": 1
+ },
+ {
+  "id": "ec_002",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : « Rail [48 2?] » dans la station de la ligne n°6, dernier chiffre masqué par le trait du piédroit (5, 7 ou 9 possibles ; 48,25 à 48,29) ; « Rail [32 08] » station RER, même figure. Candidat : 48,27 (milieu des lectures), 16,19 m. La citation porte « 48 25 » alors que la valeur est 48,27 : incohérence d'écriture, sans effet sur la valeur ; le motif dit « chiffre flou ». Sigma 0,5 couvre ± 0,02. Objet, lieu (stations), état (même appui sur la notice de 1966 que ec_001) justes. Double compte : les appuis retenus et_002 et et_003 sont tirés des mêmes cotes de la même figure (rail moins le même sol [57.42] env) ; leur différence redonne cet écart. La règle du lot lui-même (« écarts redondants avec deux appuis tirés des mêmes cotes : écartés », cas Gare de Lyon) aurait dû l'écarter. Signalé, ce n'est pas à lui seul un désaccord.",
+  "value_reread": 16.19,
+  "source_consulted": "data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 13 (Doc. 133, rendu 200, 900 et 2400 dpi) ; data/raw/histolab_ratp_per001_196701_supplement2/FRAHRATP_PER001_196701_suppl__ment-2.pdf p. 10",
+  "passage": 1
+ },
+ {
+  "id": "ec_003",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : « ligne n°2 » sans mention « station », « Rail [41 78] », caisson posé juste au-dessus de la voûte RER ; « Rail [32 08] » station RER ; même figure. 41,78 − 32,08 = 9,70. La notice d'octobre 1966 (PDF 1967 suppl. 2 p. 30, fig. 38) écrit « LIGNE n°2 NIVEAU DU RAIL (41,78) » pour la mise sur tirants du radier de la ligne 2 dans la partie est de la station RER, « zone du croisement » : c'est bien le tunnel de la ligne 2 au croisement, pas la station M2. Lieu « croisement » juste. Sigma 0,61 (0,5 + position ± 15 m × 40 ‰) raisonnable. Pas d'appui M2 tiré de cette figure (les appuis M2 Étoile sont des quais écrits dans des textes) : pas de double compte ; l'appui et_003 (RER) partage la cote 32,08.",
+  "value_reread": 9.7,
+  "source_consulted": "data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 13 (Doc. 133) ; data/raw/histolab_ratp_per001_196701_supplement2/FRAHRATP_PER001_196701_suppl__ment-2.pdf p. 30 (fig. 38)",
+  "passage": 1
+ },
+ {
+  "id": "ec_004",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : Doc. 137 (PDF 1965 p. 15), « sous la station Saint-Augustin », coupe transversale : « ligne n° 9 station \"S' AUGUSTIN\" », « Rail (23,00) » écrit deux fois ; tunnel RER à deux voies dessous, « Rail (6.40) » (la couche texte du PDF lit « 6.00 » : erreur d'OCR, l'image porte nettement 6.40). Même figure : 16,60. Figure identique en 1967 (suppl. 1 p. 21), texte : section « en cours d'exécution ». Pas de gare RER : lieu « voisin » juste, le tunnel est dessiné à l'aplomb de la station M9 (même axe, boulevard Haussmann). État projeté non confirmé : +0,5 appliqué ; sigma 1,19 (avec position ± 37 m × 30 ‰) suffisant, valeurs rondes comprises. Double compte partiel : l'appui et_004 (M9) utilise la même cote 23,00 ; aucun appui RER à cet endroit.",
+  "value_reread": 16.6,
+  "source_consulted": "data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 15 (Doc. 137, rendu 200 et 600 dpi) ; data/raw/histolab_ratp_per001_196701_supplement1/FRAHRATP_PER001_196701_suppl__ment-1.pdf p. 21",
+  "passage": 1
+ },
+ {
+  "id": "ec_005",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : brochure 1971, PDF p. 12 (page imprimée 10), coupe « PLACE DE LA NATION » : caisson « Ligne n° 2 RAIL (43,58) » (caisson large, à voûtains, de la station M2) au-dessus de la voûte de la station RER « RAIL (24,09) », quai (25,19), sol (49,38) ENV. Même figure : 19,49. Ouvrages existants en 1971. Lieu stations juste. Sigma 0,5 suffisant. Je n'ai pas relu la notice de 1967 citée en confirmation. Double compte : les appuis retenus cn_083 (RER) et cn_084 (M2) sont tirés de ces mêmes deux cotes et du même sol (49,38) env : leur différence redonne exactement 19,49. Selon la règle du lot (cas Gare de Lyon écarté), cet écart aurait dû être écarté comme redondant. Signalé, pas un désaccord à lui seul.",
+  "value_reread": 19.49,
+  "source_consulted": "data/raw/histolab_ratp_per001_197111_brochure/FRAHRATP_PER001_197111_brochure.pdf p. 12 (rendu 200 et 500 dpi)",
+  "passage": 1
+ },
+ {
+  "id": "ec_006",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : Le Génie civil t. XLII p. 382 (vue 462), fig. 16 à 18 « Traversée de la ligne n° 4 » au boulevard de Sébastopol. Fig. 18 : « Rail (28,78) » ligne de la Porte de Clignancourt à la Porte d'Orléans, « rail (24,28) » ligne du Bd de Courcelles à Ménilmontant, cotes verticales 2,07 + 2,43 = 4,50. Fig. 17 : Rail (28,78), rail M3 lu « (24,08) » (chiffre douteux), cote verticale 4,50. 28,78 − 24,28 = 4,50, confirmé par les cotes de longueur écrites. Texte : « La ligne n° 3 passe par dessous la Transversale Nord-Sud » ; lieu « croisement » juste (fig. 16 : carrefour Sébastopol / Réaumur). Repère ancien : seule la différence sert, conforme. État : projet 1903 (ligne 4 ouverte en 1908) ; le plancher métallique de la ligne 3 fixe le passage de la ligne 4 ; sigma 1,05 (+0,5 projet, + désaccord fig. 17) suffisant. Double compte partiel : cn_087 (profondeur M4 depuis Sol 35,63, même figure) et gc42_b_008 (rail M3 24,28, autre page) sont retenus : écart en partie redondant.",
+  "value_reread": 4.5,
+  "source_consulted": "data/raw/archiveorg_geniecivil4219unse/vue462.jpg (pleine résolution, fig. 16-18) et geniecivil4219unse_djvu.txt",
+  "passage": 1
+ },
+ {
+  "id": "ec_007",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : article RATP sept. 1972, PDF p. 30 (page 28), « STATIONS OPÉRA LIGNES 3.7.8, schéma simplifié des accès et correspondances » : niveaux écrits dans des demi-cercles, « 30 » au bout du trait de quai de la ligne 3 (station de gauche), « 20 » au bout du trait de quai de la ligne 8 ; autres niveaux 32, 29, 25, 23, 21, 12.50, 8.50. Cotes écrites, pas mesurées. Cohérence avec le texte : escaliers de 8,30/8,60 m depuis les quais de la ligne 8 vers le niveau 29 (20 + 8,5 ≈ 29). Différence 10,0 ; quais des deux lignes ramenés au rail par la même hauteur type (s'annule). Ouvrages existants. Lieu stations juste. Sigma 1,01 : couvre l'arrondi au mètre des deux niveaux (écart au plus ± 1) ; juste suffisant. Pas d'appui tiré de ce schéma : pas de double compte.",
+  "value_reread": 10.0,
+  "source_consulted": "data/raw/histolab_ratp_per001_197209/FRAHRATP_PER001_197209.pdf p. 30 (rendu 200 dpi)",
+  "passage": 1
+ },
+ {
+  "id": "ec_008",
+  "verdict": "agreement",
+  "rationale": "Fichier trouvé sous data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf (pas de dossier data/raw/apport_eole_eia_2018_chap2 ; l'id est déclaré dans SOURCES.yaml). Lecture à l'aveugle : PDF p. 25 (page 55/1037), fig. 47, coupe « Chambre sous ligne 14 » : « Station Saint Lazare », « +12,66env » pointant le trait rouge tireté (niveau des voies) de la ligne 14, « Quai +13,62env » (0,96 au-dessus : cohérent avec un rail) ; tunnel RER E dessous, « +3,426 » sur le trait tireté des voies ; T.N. +31,83 env. Même figure : 9,234. Les autres coupes de la figure donnent des rails RER E cohérents (3,719 ; 3,087 ; 2,946 ; 2,660 ; 2,479). La chambre est sous le tunnel M14 « vers Madeleine », à 7,48 m du mur de la station : la cote M14 est écrite dans la station, à quelques dizaines de mètres au plus du croisement ; lieu « croisement » acceptable. Sigma 1,53 (env, projet, position) couvre une pente de sortie de station. Double compte partiel : l'appui ap_006 (M14) utilise la même cote 12,66 ; aucun appui RER E à ce point.",
+  "value_reread": 9.234,
+  "source_consulted": "data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 25 (fig. 47, rendu 200 et 500 dpi)",
+  "passage": 1
+ },
+ {
+  "id": "ec_009",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : Le Génie civil t. XLVIII p. 417 (page_n496.jpg), fig. 14 « Coupe suivant ABCD de la figure 13 » (stations de la gare de l'Est des lignes 4, 5 et 7) : « Ligne N°5 / Ligne N°7 », « Quai (37,85) », « Rail (37,00) », cote verticale 0,85 écrite entre quai et rail ; « Ligne N°4 », « Quai (31,85 » (parenthèse fermante coupée par le bord du dessin). Fig. 15 : rail (37,00) et quai (37,85) pour les lignes 7 et 5 côte à côte. Pas de rail M4 écrit sur la figure. Valeur : 37,00 − (31,85 − 0,85) = 6,00 ; la hauteur 0,85 est celle écrite sur la même figure pour les lignes 5/7, appliquée à la ligne 4 de la même époque : correction dite et raisonnable. La page numérotée « 417 » n'a pas de numéro de vue dans le candidat ; c'est la vue 496 du fichier local. État projet 1906 : +0,5 appliqué ; sigma 1,005 suffisant. Lieu stations juste (la coupe passe par les deux stations). Double compte partiel : cn_044 (rail M4 31,00, profil du même article) retenu ; pas d'appui M5 à la gare de l'Est.",
+  "value_reread": 6.0,
+  "source_consulted": "data/raw/archiveorg_geniecivil4819unse/page_n496.jpg (pleine résolution, fig. 13 à 15) et geniecivil4819unse_djvu.txt",
+  "passage": 1
+ },
+ {
+  "id": "ec_010",
+  "verdict": "agreement",
+  "rationale": "Même figure et même lecture que ec_009 : fig. 14 écrit une seule cote « Rail (37,00) » sous « Ligne N°5 / Ligne N°7 », et fig. 15 écrit « Rail (37,00) » séparément pour la ligne 7 et la ligne 5. Écart M7 − M4 = 6,00 au rail, même correction de quai (0,85 écrit sur la figure). Les deux écarts (ec_009, ec_010) partagent le quai M4 : deux objets M5 et M7 plus un M4, deux écarts, pas de triangle redondant. Sigma 1,005 suffisant. Double compte partiel : cn_044 (M4).",
+  "value_reread": 6.0,
+  "source_consulted": "data/raw/archiveorg_geniecivil4819unse/page_n496.jpg (fig. 14 et 15)",
+  "passage": 1
+ }
+]

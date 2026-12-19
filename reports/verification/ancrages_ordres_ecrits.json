@@ -1,0 +1,154 @@
+[
+ {
+  "id": "or_001",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M8 au-dessus de M12 à Madeleine, existant. Revue RATP avril 1971 (PDF p. 27) : escaliers mécaniques « compte tenu de la profondeur d'implantation de la ligne n° 12 qui passe sous la ligne n° 8 » ; revue mars 1969 (PDF p. 18), projet : même parenthèse. Génie civil 1905 (projet Nord-Sud) : sous la ligne 8 boulevard de la Madeleine. Wikipédia (Ligne 8 et Ligne 12) : M8 au-dessus de M12 avant Madeleine, M12 sous M8 avant Madeleine. Trois textes publiés cités avec page, plus Wikipédia : recoupement solide. Les textes RATP parlent des stations, Wikipédia du tunnel juste avant la station : même croisement. Un seul croisement M8/M12 dans 250 m (70 m). Rien de contraire trouvé (le projet de 1904 croisait une ligne 8 projetée place de la Concorde : tracé abandonné, sans portée sur l'ouvrage actuel).",
+  "value_reread": "« la ligne n° 12 qui passe sous la ligne n° 8 » : M8 au-dessus de M12",
+  "source_consulted": "data/raw/histolab_ratp_per001_197104/FRAHRATP_PER001_197104.pdf p. 27 ; data/raw/histolab_ratp_per001_196903/FRAHRATP_PER001_196903.pdf p. 18 ; data/raw/archiveorg_geniecivil4819unse/geniecivil4819unse_djvu.txt (t. XLVIII p. 446) ; data/raw/wikipedia/fr/Ligne 8 du métro de Paris.html ; data/raw/wikipedia/fr/Ligne 12 du métro de Paris.html",
+  "passage": 1
+ },
+ {
+  "id": "or_007",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M6 au-dessus de M13 à Montparnasse - Bienvenüe, tunnels perpendiculaires, existant. Page de la station : « le tunnel de la ligne 6 passant au-dessus de celui de la ligne 13 ». Recoupé dans deux autres articles Wikipédia : Ligne 6 (« le tunnel passe au-dessus de celui de la ligne 13 », après la station) et Ligne 13 (« franchit la ligne 6 par un passage inférieur » avant la station). Wikipédia seule, sans source citée sur la phrase : confiance moindre, mais trois articles concordent. Ordre entre tunnels, au lieu dit. Croisements M6/M13 à 56-57 m, aucun autre dans 250 m.",
+  "value_reread": "« le tunnel de la ligne 6 passant au-dessus de celui de la ligne 13 » : M6 au-dessus",
+  "source_consulted": "data/raw/wikipedia/fr/Montparnasse - Bienvenüe (métro de Paris).html ; data/raw/wikipedia/fr/Ligne 6 du métro de Paris.html ; data/raw/wikipedia/fr/Ligne 13 du métro de Paris.html",
+  "passage": 1
+ },
+ {
+  "id": "or_009",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M12 au-dessus de M10 à Sèvres - Babylone, existant. Ligne 12 : « passant une seconde fois sous la ligne 4 en amont de Rennes, puis au-dessus de la ligne 10 à laquelle elle donne correspondance à Sèvres - Babylone, après un profil en cuvette ». Ordre explicite entre les deux lignes, au croisement de la station. Une seule source, Wikipédia sans référence sur la phrase ; la page de la station ne dit rien de l'ordre : confiance moindre. Rien de contraire trouvé. Croisements M10/M12 à 22-24 m, aucun autre dans 250 m.",
+  "value_reread": "« puis au-dessus de la ligne 10 [...] à Sèvres - Babylone » : M12 au-dessus",
+  "source_consulted": "data/raw/wikipedia/fr/Ligne 12 du métro de Paris.html ; data/raw/wikipedia/fr/Sèvres - Babylone (métro de Paris).html",
+  "passage": 1
+ },
+ {
+  "id": "or_021",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M4 au-dessus de M8 (et de M9) à Strasbourg - Saint-Denis, existant. Page de la station : les lignes 8 et 9 « franchissent la ligne 4 perpendiculairement et par en dessous ». Recoupé par Ligne 4 (« à fleur de sol [...] Strasbourg - Saint-Denis [...] passant au-dessus des lignes 8, 9 puis 3 ») ; la station M4 a un tablier métallique (faible profondeur). Wikipédia seule, sans référence sur la phrase. Croisements M4/M8 à 19-25 m, aucun autre dans 250 m. Le modèle met M8 6 m au-dessus de M4 : il se trompe selon ces textes.",
+  "value_reread": "« franchissent la ligne 4 perpendiculairement et par en dessous » : M4 au-dessus de M8",
+  "source_consulted": "data/raw/wikipedia/fr/Strasbourg - Saint-Denis (métro de Paris).html ; data/raw/wikipedia/fr/Ligne 4 du métro de Paris.html",
+  "passage": 1
+ },
+ {
+  "id": "or_022",
+  "verdict": "agreement",
+  "rationale": "Même phrase que or_021, qui nomme les deux lignes 8 et 9 : M4 au-dessus de M9. Recoupé par Ligne 4 (« passant au-dessus des lignes 8, 9 puis 3 ») et par Ligne 8/Ligne 9 (8 et 9 superposées puis côte à côte jusqu'à République, M9 en dessous ou au même niveau que M8 : rien qui la mette au-dessus de M4). Wikipédia seule. Croisements M4/M9 à 19-25 m (mêmes points que M4/M8 : ouvrage commun), aucun autre dans 250 m.",
+  "value_reread": "« ces deux dernières lignes franchissent la ligne 4 [...] par en dessous » : M4 au-dessus de M9",
+  "source_consulted": "data/raw/wikipedia/fr/Strasbourg - Saint-Denis (métro de Paris).html ; data/raw/wikipedia/fr/Ligne 4 du métro de Paris.html ; data/raw/wikipedia/fr/Ligne 9 du métro de Paris.html",
+  "passage": 1
+ },
+ {
+  "id": "or_032",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M5 au-dessus de M9, non pas sur la place mais entre République et Oberkampf (boulevard Voltaire), existant. Ligne 9 : après République, « passe au-dessus des lignes 3 et 11, puis sous la ligne 5 dont le tracé est parallèle jusqu'à Oberkampf ». Recoupé par Ligne 5 : elle « atteint République après être passée au-dessus des tunnels des lignes 9, 3 puis 11 ». Deux articles Wikipédia sans référence sur la phrase (même encyclopédie : recoupement partiel). Lieu : les quatre croisements M5/M9 du modèle sont à 236-256 m à l'est-sud-est du point, sur le trajet vers Oberkampf : c'est bien le croisement décrit ; aucun autre croisement M5/M9 dans 300 m. Le libellé « place de la République » est approximatif mais le rayon couvre exactement ce que la phrase décrit ; aucune réduction proposée (un rayon plus court exclurait le croisement décrit).",
+  "value_reread": "« puis sous la ligne 5 dont le tracé est parallèle » : M5 au-dessus de M9",
+  "source_consulted": "data/raw/wikipedia/fr/Ligne 9 du métro de Paris.html ; data/raw/wikipedia/fr/Ligne 5 du métro de Paris.html",
+  "passage": 1
+ },
+ {
+  "id": "or_040",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M2 au-dessus de M13 (ancienne ligne B du Nord-Sud) place de Clichy, existant. La Revue électrique, t. XVI, 28 juillet 1911, p. 82 (image de la page lue) : « A la place Clichy la ligne B passe sous la ligne 2 du Métropolitain (avec laquelle elle correspond) ». Mémoires de la Société des ingénieurs civils 1904, p. 905-906 (projet Nord-Sud) : « La ligne passe en-dessous des lignes concédées [...] 6° Place Clichy, la ligne n° 2 ». Ligne B = actuelle 13 (tronc Saint-Lazare - Place de Clichy). Deux textes publiés indépendants, cités avec page. Croisements M2/M13 à 52-57 m, aucun autre dans 250 m.",
+  "value_reread": "« A la place Clichy la ligne B passe sous la ligne 2 » : M2 au-dessus",
+  "source_consulted": "data/raw/archiveorg_la-revue-electrique-vol-16/page_n89.jpg (p. 82) ; data/raw/archiveorg_mmoires92frangoog/page_n920.jpg (p. 905) et mmoires92frangoog_djvu.txt (p. 906)",
+  "passage": 1
+ },
+ {
+  "id": "or_041",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M9 au-dessus de M13 à Miromesnil, existant. Page de la station : quais « sur la ligne 13, en dessous du point d'arrêt de la ligne 9, selon l'axe des deux avenues précitées » (Percier, Delcassé). Ordre entre les quais des deux lignes au croisement de la station. Les deux faits cités (v4_m13_f019, m9_031) viennent de la même page : une seule source, Wikipédia sans référence ; confiance moindre. Rien de contraire trouvé. Croisements M9/M13 à 24-29 m, aucun autre dans 250 m.",
+  "value_reread": "« sur la ligne 13, en dessous du point d'arrêt de la ligne 9 » : M9 au-dessus",
+  "source_consulted": "data/raw/wikipedia/fr/Miromesnil (métro de Paris).html",
+  "passage": 1
+ },
+ {
+  "id": "or_048",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : RER C (ligne d'Auteuil, ancienne Ceinture) au-dessus de M3 après Pereire, existant. Ligne 3 : « Après Wagram et Pereire, la ligne 3 est en pente de 40 ‰ pour passer sous la ligne d'Auteuil, actuelle ligne C du RER ». Même article, partie historique : « le tunnel s'abaisse alors pour franchir par-dessous la ligne de chemin de fer de Petite Ceinture » (même emprise ferroviaire à Pereire). Wikipédia seule. Le fait cité (m3_114) porte une pente, mais sa phrase établit bien l'ordre. Croisements M3/RER C à 84-91 m, aucun autre dans 400 m.",
+  "value_reread": "« en pente de 40 ‰ pour passer sous la ligne d'Auteuil » : RER C au-dessus",
+  "source_consulted": "data/raw/wikipedia/fr/Ligne 3 du métro de Paris.html",
+  "passage": 1
+ },
+ {
+  "id": "or_002",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M12 au-dessus de M14 juste au nord de Madeleine (vers la rue Tronchet), existant. Ligne 12 : après Madeleine, « le tracé passe au-dessus du tunnel de la ligne 14 et se poursuit vers le nord sous la rue Tronchet ». Wikipédia seule, sans référence sur la phrase. Croisements M12/M14 à 76-78 m, aucun autre dans 250 m.",
+  "value_reread": "« le tracé passe au-dessus du tunnel de la ligne 14 » : M12 au-dessus",
+  "source_consulted": "data/raw/wikipedia/fr/Ligne 12 du métro de Paris.html",
+  "passage": 1
+ },
+ {
+  "id": "or_012",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M3 au-dessus de M13 à Saint-Lazare, existant. Page de la station : quais de la ligne 3 « en courbe sous la cour de Rome [...] à fleur de sol au-dessus du tunnel de la ligne 13 ». Recoupement par un texte publié : Mémoires des ingénieurs civils 1904, p. 905 (projet Nord-Sud) : la ligne passe en dessous de « 5° Rue Saint-Lazare, au droit de la cour de Rome, la ligne n° 3 ». Croisements M3/M13 à 41-42 m, aucun autre dans 250 m.",
+  "value_reread": "« à fleur de sol au-dessus du tunnel de la ligne 13 » : M3 au-dessus",
+  "source_consulted": "data/raw/wikipedia/fr/Saint-Lazare (métro de Paris).html ; data/raw/archiveorg_mmoires92frangoog/page_n920.jpg (p. 905)",
+  "passage": 1
+ },
+ {
+  "id": "or_017",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M7 au-dessus de M9 sous la rue Halévy, entre Chaussée d'Antin et Opéra, existant. Ligne 7 : « puis le tracé passe au-dessus de la ligne 9 sous la rue Halévy ». Second fait cité (page de la station) : « La station de la ligne 9, établie à plus grande profondeur » : impression de profondeur entre stations, pas un ordre au croisement ; il ne compte pas comme preuve du croisement mais ne contredit pas. Wikipédia seule. Croisements M7/M9 à 54-56 m, aucun autre dans 250 m.",
+  "value_reread": "« le tracé passe au-dessus de la ligne 9 sous la rue Halévy » : M7 au-dessus",
+  "source_consulted": "data/raw/wikipedia/fr/Ligne 7 du métro de Paris.html ; data/raw/wikipedia/fr/Chaussée d'Antin - La Fayette (métro de Paris).html",
+  "passage": 1
+ },
+ {
+  "id": "or_027",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M9 au-dessus de M3 à République, existant. Ligne 3 : après République, « elle passe au-dessous des lignes 5, 8 et 9, puis sur la ligne 11 ». Ligne 9 : après République, « la ligne passe au-dessus des lignes 3 et 11 ». Page République : « Les stations des lignes 8 et 9, situées au-dessus du tunnel de la ligne 3 ». Trois articles Wikipédia concordants (même encyclopédie). Croisements M3/M9 à 11-32 m ; le suivant est à 2,8 km (Havre - Caumartin) : rien d'autre dans 300 m.",
+  "value_reread": "« elle passe au-dessous des lignes 5, 8 et 9 » : M9 au-dessus de M3",
+  "source_consulted": "data/raw/wikipedia/fr/Ligne 3 du métro de Paris.html ; data/raw/wikipedia/fr/Ligne 9 du métro de Paris.html ; data/raw/wikipedia/fr/République (métro de Paris).html",
+  "passage": 1
+ },
+ {
+  "id": "or_037",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M5 au-dessus de M4 à la gare de l'Est, au milieu des quais M4, existant. La Revue électrique, n° 162, 1910 (OCR) : la ligne n° 5 « passe au-dessus de la ligne n° 4 à la gare de l'Est ». Revue RATP janvier 1975, PDF p. 18 : « La ligne n° 4 est perpendiculaire aux deux autres et les croise par en dessous, la station étant située de part et d'autre du point de croisement ». Wikipédia (station) : lignes 5 et 7 sur un « pont » au-dessus de la station M4. Deux textes publiés indépendants plus Wikipédia. Croisements M4/M5 à 25-29 m ; un autre à 359 m (hors rayon de 250 m).",
+  "value_reread": "« passe au-dessus de la ligne n° 4 à la gare de l'Est » : M5 au-dessus",
+  "source_consulted": "data/raw/archiveorg_la-revue-electrique-vol-14/La Revue Électrique vol 14_djvu.txt (n° 162) ; data/raw/histolab_ratp_per001_197501/FRAHRATP_PER001_197501.pdf p. 18 ; data/raw/wikipedia/fr/Gare de l'Est (métro de Paris).html",
+  "passage": 1
+ },
+ {
+  "id": "or_042",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M10 (voie 2, venant d'Église d'Auteuil) au-dessus de M9 juste avant Michel-Ange - Auteuil, existant. Wikipédia EN (Line 10) : « tracks 2 of the line pass above tracks of line 9 and arrive at the southern platform of [...] Michel-Ange – Auteuil ». Wikipédia FR Ligne 10 : « la voie 2 de la ligne passe au-dessus des voies de la ligne 9 et arrive à la station Michel-Ange - Auteuil ». Ligne 9 : elle « passe successivement sous les voies sud, puis nord de la boucle de la ligne 10 ». Désaccord interne à noter : l'article EN dit que les voies 1 et 3 (après Michel-Ange - Molitor) « pass under the rails of line 9 », alors que Ligne 10 FR (« passant au-dessus des voies de la ligne 9 ») et Ligne 9 FR disent l'inverse ; cela touche le croisement sud, à 353 m, hors du rayon de 300 m, pas celui du candidat. Croisement M9/M10 à 15 m seul dans le rayon.",
+  "value_reread": "« la voie 2 [...] passe au-dessus des voies de la ligne 9 » : M10 au-dessus",
+  "source_consulted": "data/raw/wikipedia/en/Paris Métro Line 10.html ; data/raw/wikipedia/fr/Ligne 10 du métro de Paris.html ; data/raw/wikipedia/fr/Ligne 9 du métro de Paris.html",
+  "passage": 1
+ },
+ {
+  "id": "or_047",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M2 au-dessus de M3 entre Villiers et Malesherbes, M3 en deux tunnels à voie unique, existant. Ligne 3 : « passe sous la ligne 2 par deux tunnels à voie unique, et atteint la station Malesherbes » ; partie historique : « la ligne 3 passe au-dessous de la ligne 2 ». Page Villiers : station M3 abaissée de 1,6 m « afin d'amorcer le passage des voies en dessous de celles de la ligne 2 ». Wikipédia seule (trois passages concordants). Rayon de 450 m large, mais les seuls croisements M2/M3 dans ce rayon sont ceux décrits (95-98 m) ; le suivant est à 5,8 km.",
+  "value_reread": "« passe sous la ligne 2 par deux tunnels à voie unique » : M2 au-dessus",
+  "source_consulted": "data/raw/wikipedia/fr/Ligne 3 du métro de Paris.html ; data/raw/wikipedia/fr/Villiers (métro de Paris).html",
+  "passage": 1
+ },
+ {
+  "id": "or_052",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M1 au-dessus de M2 à l'Étoile, existant. Mémoires des ingénieurs civils, 1904, OCR p. 408 : la section Étoile-Dauphine de la ligne n° 2 Nord, « au niveau de l'Étoile, passe en dessous des ouvrages des lignes n° 1 et n° 2 Sud ». Ligne 2 Nord = actuelle M2 ; texte publié cité avec page. L'image en cache (page_n410.jpg) est une planche de figures sans texte : lecture faite sur l'OCR. Croisements M1/M2 à 22-26 m, aucun autre dans 250 m.",
+  "value_reread": "« passe en dessous des ouvrages des lignes n° 1 et n° 2 Sud » : M1 au-dessus",
+  "source_consulted": "data/raw/archiveorg_mmoires92frangoog/mmoires92frangoog_djvu.txt (p. 408)",
+  "passage": 1
+ },
+ {
+  "id": "or_004",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M1 au-dessus de M12 juste après la station Concorde du Nord-Sud, existant. La Revue électrique, t. XVI (1911), OCR : la ligne « remonte à la place de la Concorde (où il y a correspondance avec la ligne 1 [...]), passe sous cette ligne, gagne par la rue Saint-Florentin la Madeleine ». Van Bonn (travaux publics, p. 2) : station Nord-Sud en communication avec celle de la ligne 1 « située à une cote supérieure » (ordre des stations seulement). Génie civil 1905 et Mémoires 1904 (projets) : passe sous la ligne 1 à la Concorde. Wikipédia Ligne 12 : « Après la station Concorde, le tunnel passe sous celui de la ligne 1 ». Plusieurs textes publiés indépendants. Croisements M1/M12 à 52-54 m, aucun autre dans 250 m.",
+  "value_reread": "« passe sous cette ligne [la ligne 1] » : M1 au-dessus de M12",
+  "source_consulted": "data/raw/archiveorg_la-revue-electrique-vol-16/La Revue Électrique vol 16_djvu.txt ; data/raw/archiveorg_travauxpublicsch00vanb/travauxpublicsch00vanb.pdf p. 2 ; data/raw/archiveorg_geniecivil4819unse/geniecivil4819unse_djvu.txt ; data/raw/wikipedia/fr/Ligne 12 du métro de Paris.html",
+  "passage": 1
+ },
+ {
+  "id": "or_014",
+  "verdict": "agreement",
+  "rationale": "Lecture à l'aveugle : M3 au-dessus de M9 sous le boulevard Haussmann, à l'ouest de Havre - Caumartin, existant. Ligne 9 : « placée sous le boulevard Haussmann [...] passe sous la ligne 3, puis au-dessus du tunnel de la ligne 12 ». Page Havre - Caumartin : point d'arrêt de la ligne 9 « établi plus en profondeur » (impression seulement, concordante). Wikipédia seule. Croisement M3/M9 à 137 m ; les autres sont à République (2,7 km) : rien d'autre dans 300 m.",
+  "value_reread": "« passe sous la ligne 3, puis au-dessus du tunnel de la ligne 12 » : M3 au-dessus de M9",
+  "source_consulted": "data/raw/wikipedia/fr/Ligne 9 du métro de Paris.html ; data/raw/wikipedia/fr/Havre - Caumartin (métro de Paris).html",
+  "passage": 1
+ }
+]

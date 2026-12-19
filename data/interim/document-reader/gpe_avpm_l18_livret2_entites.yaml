@@ -1,0 +1,135 @@
+# Entités proposées par le lecteur de documents, lot gpe_avpm_l18_livret2
+# (Société du Grand Paris, ligne 18, AVP modificatif, livret 2 « Gares », mars 2022 ; source_id apport_sgp_avpm_l18_livret2).
+# ENTITES.yaml ne contient aucune entité pour Aéroport d'Orly : tous les faits du lot ont "entites": [] et nomment
+# ces propositions dans leur note ("Entités proposées : ..."). À rattacher après ajout à ENTITES.yaml.
+# Station du modèle : aeroport_d_orly (terminus sud de la ligne 14).
+source_id: apport_sgp_avpm_l18_livret2
+proposed_entities:
+- id: orly_pole
+  display_name: Gare Aéroport d'Orly (lignes 14 et 18)
+  type: hub
+  alias: [gare Aéroport d'Orly, gare d'Orly, Gare d'Orly, gare aéroport d'Orly, future gare Aéroport d'Orly]
+  station: aeroport_d_orly
+- id: orly_m14
+  display_name: Ligne 14 à Aéroport d'Orly
+  type: line
+  alias: [ligne 14, ligne 14 prolongée, L14, ligne 14 Sud, prolongement de la ligne 14 Sud]
+  station: aeroport_d_orly
+  line: M14
+- id: orly_l18
+  display_name: Ligne 18 à Aéroport d'Orly (hors modèle actuel)
+  type: line
+  alias: [ligne 18, L18]
+  station: aeroport_d_orly
+  line: L18
+  justification: La ligne 18 n'est pas dans le modèle ; entité utile seulement pour situer les quais voisins de la ligne 14.
+- id: orly_niveau_accueil
+  display_name: Niveau accueil (niveau -1)
+  type: hall
+  alias: [niveau accueil, Accueil]
+  station: aeroport_d_orly
+  justification: p. 29 « situé à -8m sous la surface » ; « Accueil » sur la figure 21.
+- id: orly_niveau_correspondance
+  display_name: Niveau de correspondance (niveau -2)
+  type: hall
+  alias: [niveau de correspondance, niveau correspondance, niveau -2, Niveau Correspondance]
+  station: aeroport_d_orly
+- id: orly_mezzanine_ouest
+  display_name: Mezzanine côté ligne 14 (niveau correspondance)
+  type: hall
+  alias: []
+  alias_ambiguous: [Mezzanine]
+  part_of: orly_niveau_correspondance
+  station: aeroport_d_orly
+  justification: Figure 21 : deux cases « Mezzanine » séparées par LC3 ; celle de gauche dessert les quais L14. Côté (ouest) supposé d'après la mise en page du schéma, à confirmer.
+- id: orly_mezzanine_est
+  display_name: Mezzanine côté ligne 18 (niveau correspondance)
+  type: hall
+  alias: []
+  alias_ambiguous: [Mezzanine]
+  part_of: orly_niveau_correspondance
+  station: aeroport_d_orly
+- id: orly_niveau_quais
+  display_name: Niveau des quais (niveau -3)
+  type: zone
+  alias: [niveau des quais, Niveau Quais, niveau -3]
+  station: aeroport_d_orly
+- id: orly_niveau_service
+  display_name: Niveau de service sous les quais (non accessible)
+  type: zone
+  alias: [quatrième niveau de service]
+  station: aeroport_d_orly
+- id: orly_quai_l14_pleyel
+  display_name: Quai ligne 14 direction Saint-Denis Pleyel
+  type: platform
+  alias: [Quai 14 dir. Pleyel]
+  station: aeroport_d_orly
+  line: M14
+- id: orly_quai_l14_arrivee
+  display_name: Quai ligne 14 d'arrivée (dir. Orly)
+  type: platform
+  alias: [Quai 14 dir. Orly_*]
+  station: aeroport_d_orly
+  line: M14
+  justification: « dir. Orly_* » sur la figure 21 ; Orly étant le terminus, lu comme quai d'arrivée (astérisque non expliqué).
+- id: orly_quai_l18_versailles
+  display_name: Quai ligne 18 direction Versailles
+  type: platform
+  alias: [Quai 18 dir. Versailles]
+  station: aeroport_d_orly
+  line: L18
+- id: orly_quai_l18_arrivee
+  display_name: Quai ligne 18 d'arrivée (dir. Orly)
+  type: platform
+  alias: [Quai 18 dir. Orly_*]
+  station: aeroport_d_orly
+  line: L18
+- id: orly_ligne_controle_lc4
+  display_name: Ligne de contrôle LC4 entre quais L14 et L18
+  type: zone
+  alias: [LC4, LC 4, ligne de contrôle entre la ligne 14 et la ligne 18]
+  station: aeroport_d_orly
+- id: orly_emergence_sud_ouest
+  display_name: Émergence Sud-Ouest (vers bâtiment de Jonction, Orly 3)
+  type: access
+  alias: [Emergence Sud-Ouest]
+  alias_ambiguous: [Accès ville - Jonction OLW]
+  station: aeroport_d_orly
+  justification: Rapprochement du libellé de la figure 21 déduit du texte p. 28 (Jonction, Orly Ouest), non écrit.
+- id: orly_emergence_sud_est
+  display_name: Émergence Sud-Est (vers Orly 4, T7, T9)
+  type: access
+  alias: [Emergence Sud-Est]
+  alias_ambiguous: [Accès ville - T7/OLS]
+  station: aeroport_d_orly
+- id: orly_emergence_nord
+  display_name: Émergence Nord (rez-de-chaussée du parking silo, gare routière)
+  type: access
+  alias: [Emergence Nord]
+  alias_ambiguous: [Accès ville - P0/GR]
+  station: aeroport_d_orly
+- id: orly_acces_routier_service
+  display_name: Accès routier de service au niveau accueil (livraisons)
+  type: access
+  alias: [accès routier au niveau -8m, route de service, ROUTE DE SERVICE]
+  station: aeroport_d_orly
+- id: orly_liaison_ascenseurs_jonction
+  display_name: Liaison par ascenseurs et couloir vers le niveau départ du bâtiment de Jonction et d'Orly 1
+  type: corridor
+  alias: [couloir de correspondance]
+  station: aeroport_d_orly
+- id: orly_galerie_silo_jonction
+  display_name: Galerie parking silo - bâtiment de Jonction
+  type: corridor
+  alias: [galerie reliant le parking Silo au BJ]
+  station: aeroport_d_orly
+- id: orly_parking_silo_p0
+  display_name: Parking silo P0 (reconstruit au-dessus de la partie nord de la gare)
+  type: zone
+  alias: [parking P0, P0, parking silo, Parking Silo P0, PARKING SILO P0]
+  station: aeroport_d_orly
+- id: orly_batiment_jonction
+  display_name: Bâtiment de Jonction (Orly 3)
+  type: zone
+  alias: [Bâtiment de Jonction, BJ, Orly 3, BATIMENT DE JONCTION]
+  station: aeroport_d_orly

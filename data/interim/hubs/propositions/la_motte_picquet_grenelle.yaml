@@ -1,0 +1,77 @@
+# Propositions pour le Modeleur : station la_motte_picquet_grenelle (M6 aérienne, M8, M10).
+# Documentaliste, 2026-12-14, lot deux_lignes_c_equipements (préfixe dlc_eq).
+# Faits : data/interim/documentalist/deux_lignes_c_equipements_faits.jsonl (dlc_eq_011 à dlc_eq_022) et faits plus
+# anciens : m6_033 à m6_039 (Wikipédia fr : quais, niveaux, accès, couloir de correspondance), m6_062 et m6_114 (station
+# en viaduc, fermes de 3,75 / 6,55 m), m6_010.
+#
+# Ce qu'OpenStreetMap décrit : station extraite SANS intérieur exporté (reports/hub_interiors.md, liste des pôles
+# sans intérieur) : OSM ne décrit pas assez d'objets souterrains exploitables. Tout ce qui suit est donc à ajouter, pas
+# à annoter.
+#
+# DISPOSITION DES QUAIS M8 / M10 (Wikipédia fr, de, en ; m6_034, m6_035, dlc_eq_015 à dlc_eq_019) :
+#   niveau supérieur : quai central (face M8 vers Créteil 105 m, face M10 vers Austerlitz 75 m) + demi-station M10 vers
+#   Boulogne (quai latéral 105 m), séparée par un piédroit ;
+#   niveau inférieur : demi-station M8 vers Balard (quai latéral 105 m), SOUS la voie M10 vers Boulogne ; les deux quais
+#   latéraux sont l'un au-dessus de l'autre (dlc_eq_019).
+#   Réponse à la question « superposés ou côte à côte ? » : les deux sens vers le nord-est sont côte à côte (quai central),
+#   les deux sens vers le sud-ouest sont superposés.
+# HAUTEUR entre niveau supérieur et niveau inférieur : NON ÉCRITE. Aucun nombre de marches trouvé.
+# HAUTEUR M6 (viaduc) - M8 (souterrain) : le Génie civil de 1906 classe ce point d'échange parmi ceux où la distance
+#   verticale entre quais dépasse 12 m (dlc_eq_011, projet, borne inférieure, sigma 1,7). Pas de valeur exacte.
+
+propositions:
+
+- id: dlc_lmp_salle_sous_viaduc
+  link_kind: hall
+  station: la_motte_picquet_grenelle
+  display_name: espace commun (salle de distribution) sous la station aérienne de la ligne 6
+  written:
+    - "espace commun sous la station aérienne, accès 1 et 3 à ses extrémités (m6_037)"
+    - "niveau de distribution souterrain avec escalier mécanique, accès à côté de l'escalier de la station aérienne (dlc_eq_020, légende de photo, Wikipédia de)"
+  assumed: "niveau (sous la chaussée du boulevard de Grenelle, quelques mètres sous le sol), dimensions"
+  osm: "Non exporté."
+  action: ajouter (salle documentée, niveau et emprise supposés)
+
+- id: dlc_lmp_couloir_m6_m8m10
+  link_kind: link
+  station: la_motte_picquet_grenelle
+  display_name: couloir de correspondance entre la station aérienne M6 et la station souterraine M8 / M10
+  written: ["existe, rénové en 2020 (m6_039)", "accès 2, 4 et 5 ne desservent que M8 et M10 (m6_038)"]
+  assumed: "longueur (non écrite), tracé (de l'espace sous le viaduc vers le nord, sous l'avenue de La Motte-Picquet)"
+  osm: "Non exporté."
+  action: ajouter (couloir supposé, existence écrite)
+
+- id: dlc_lmp_hauteur_m6_m8
+  link_kind: constraint
+  station: la_motte_picquet_grenelle
+  display_name: distance verticale quais M6 (viaduc) - quais M8 (souterrain)
+  written: ["> 12 m selon la convention de 1906 qui prévoit des ascenseurs à ce point d'échange (dlc_eq_011, dlc_eq_012)"]
+  assumed: "valeur réelle ; existence des ascenseurs de 1906 ; la station M8 réalisée (1913) et remaniée (1937) peut différer du projet"
+  action: contrainte inégalité (écart > 12 m, étiquette « projet 1906 »), pas un ancrage
+
+- id: dlc_lmp_superposition_sud_ouest
+  link_kind: constraint
+  station: la_motte_picquet_grenelle
+  display_name: quai M8 vers Balard sous le quai M10 vers Boulogne
+  written: ["construit en 1937 en dessous, faute de largeur (dlc_eq_017)", "quais directement superposés (dlc_eq_019)", "voie M8 sous la voie M10 au sud-ouest (dlc_eq_018)", "longueurs 105 m (dlc_eq_016, m6_036)"]
+  assumed: "écart vertical (non écrit ; valeur type d'un étage de station superposée à étiqueter heuristique)"
+  osm: "Non exporté."
+  action: ajouter deux quais superposés, écart heuristique
+
+- id: dlc_lmp_em_1963_1975
+  link_kind: link
+  station: la_motte_picquet_grenelle
+  display_name: escaliers mécaniques documentés
+  written:
+    - "un escalier mécanique existait avant 1963 ; remaniement d'accès de 1963 pour le rendre accessible à toutes les directions (dlc_eq_013)"
+    - "escalier mécanique compact dans un débouché extérieur des lignes 8 et 10, 8 mai 1975 (dlc_eq_014)"
+    - "escaliers mécaniques et ascenseurs ajoutés aux deux quais de la station aérienne (dlc_eq_021)"
+  assumed: "élévations (aucune écrite), position"
+  action: ajouter comme liaisons sans dénivelée écrite
+
+- id: dlc_lmp_quais_aeriens
+  link_kind: annotation
+  station: la_motte_picquet_grenelle
+  display_name: station aérienne M6
+  written: ["quais de 75 m (m6_033), 4,10 m de large (dlc_eq_022)", "escalier d'accès qui se divise à mi-hauteur à l'extrémité ouest (Wikipédia de, même page que dlc_eq_021)"]
+  action: annoter

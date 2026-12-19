@@ -2,7 +2,7 @@
 
 Produit par `uv run python -m pipeline.inference.rail_graph`.
 
-Nœuds : 60251 (dont 36462 sommets ajoutés par densification à 20 m). Segments : 60595. Ways : 2991.
+Nœuds : 60285 (dont 36496 sommets ajoutés par densification à 20 m). Segments : 60595. Ways : 2991.
 
 ## Choix
 
@@ -14,6 +14,7 @@ Nœuds : 60251 (dont 36462 sommets ajoutés par densification à 20 m). Segments
 - RER C : composante de 5.2 km écartée de la ligne (à 573 m du reste ; isolée par la découpe de l'emprise ou tronçon sans raccord).
 - RER C : composante de 3.8 km écartée de la ligne (à 5785 m du reste ; isolée par la découpe de l'emprise ou tronçon sans raccord).
 - RER C : composante de 3.8 km écartée de la ligne (à 5784 m du reste ; isolée par la découpe de l'emprise ou tronçon sans raccord).
+- Nœuds OSM partagés par deux lignes qui les traversent (croisement ou superposition dessinés avec des nœuds communs, pas une jonction) : 34, dédoublés : 264475311 (M8 / M9 -> -36463), 1481147746 (M12 / M4 -> -36464), 6898067273 (M1 / M9 -> -36465), 6898067274 (M1 / M9 -> -36466), 8515111471 (M8 / M9 -> -36467), 8515111484 (M8 / M9 -> -36468), 8515111490 (M8 / M9 -> -36469), 10271553600 (M13 / M6 -> -36470), 10271553601 (M13 / M6 -> -36471), 11563663279 (M8 / M9 -> -36472), 11563663283 (M8 / M9 -> -36473), 11563663284 (M8 / M9 -> -36474), 11563663285 (M8 / M9 -> -36475), 11563663286 (M8 / M9 -> -36476), 11563663287 (M8 / M9 -> -36477), 11563663288 (M8 / M9 -> -36478), 11563663289 (M8 / M9 -> -36479), 11563663290 (M8 / M9 -> -36480), 11563663295 (M8 / M9 -> -36481), 11563663296 (M8 / M9 -> -36482), 11563663297 (M8 / M9 -> -36483), 11563663298 (M8 / M9 -> -36484), 11563663299 (M8 / M9 -> -36485), 11563663300 (M8 / M9 -> -36486), 11563663301 (M8 / M9 -> -36487), 11563663302 (M8 / M9 -> -36488), 11563663303 (M8 / M9 -> -36489), 11563663304 (M8 / M9 -> -36490), 11563663305 (M8 / M9 -> -36491), 11563663306 (M8 / M9 -> -36492), 11563663311 (M8 / M9 -> -36493), 11563663316 (M8 / M9 -> -36494), 11563663317 (M8 / M9 -> -36495), 11563663318 (M8 / M9 -> -36496).
 - Pôle chatelet_les_halles : 7 voies à quai nommées (1A, 1B, 2A, 2B, 3, 4, Z), 109 nœuds, un seul niveau de quais.
 - Stations x ligne : 522 ; sans voie rattachée : 5 (Orly Ville RER C, Rungis - La Fraternelle RER C, Chemin d'Antony RER C, Pont de Rungis Aéroport d'Orly RER C, Pierrefitte - Stains RER D).
 - Origine de la zone de quai : {'points_d_arret+quais': 282, 'points_d_arret': 195, 'noeud_station': 36, 'voie_a_moins_de_150_m': 5, 'noeud_station+quais': 4}.

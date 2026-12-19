@@ -249,7 +249,9 @@ function start(of: Data) {
     floor_levels = [...histo].map(([rank, n]) => ({rank, n})).sort((a, b) => b.rank - a.rank);
     if (state.floor_level != null && !histo.has(state.floor_level)) state.floor_level = null;
     const visible = candidates.filter(o => state.floor_level == null || o.rank === state.floor_level);
-    for (const o of hub.neighbors) context.add(o.idx);
+    // catacombs: attached to no station, they are not a mere neighbourhood to fade (gallery of
+    // 585 m drawn, which would fall almost entirely outside the fading radius)
+    for (const o of hub.neighbors) if (o.layer !== 'catacombs') context.add(o.idx);
     return {visible, context};
   }
 
@@ -702,7 +704,15 @@ function start(of: Data) {
     add('Ground', zsol != null ? `${fr(zsol)} m NGF (MNT IGN)` : 'unknown (no DEM ground here)');
     add('Incertitude', sigma != null ? `± ${fr(sigma, 2)} m (from ${fr(zsommet - sigma, 2)} to ${fr(zsommet + sigma, 2)} m)` : MISSING);
     const stroke = strokeOf(method);
-    add('Method', `${CAPTION_METHOD[method] ?? (method || MISSING)} — ${stroke === 'full' ? 'full' : stroke === 'dashes' ? 'en tirets' : 'en pointillés'} line`);
+    add('Method', `${o.ml ?? CAPTION_METHOD[method] ?? (method || MISSING)} — ${stroke === 'full' ? 'full' : stroke === 'dashes' ? 'en tirets' : 'en pointillés'} line`);
+    // catacombs: number of steps and length of the real route, read from the object's text (nothing is
+    // fixed here), shown early: the gallery tooltip is long
+    const cata = o.layer === 'catacombs';
+    const treads = cata ? o.doc?.match(/(\d+) marches à (\p{L}+)( \([^)]*\))?/u) : null;
+    const route = cata ? o.doc?.match(/parcours réel fait environ ([\d,.]+ ?k?m)/) : null;
+    const labelTrace = route ? `assumed path: real route of about ${route[1]}, path not known` : null;
+    if (treads) add('Marches', `${treads[1]} to ${treads[2]}${treads[3] ?? ''}`);
+    if (route) add('Path', `assumed — real route of about ${route[1]}, path not known`);
     // anchor: published fact (depth or altitude) on which this altitude rests
     const iAn = atVertex(o.an ?? null, best);
     const an = iAn != null && iAn >= 0 ? m.anchors?.[iAn] : undefined;
@@ -714,10 +724,27 @@ function start(of: Data) {
     add('Rule', rule || (method === 'cited' ? 'value taken as published' : MISSING));
     add('Source altitude', sourceZ || MISSING);
     add('Path source', o.src ?? MISSING);
+    // catacombs: the text mixes what is written and what is assumed, hence « What is known » rather than « Published text »
+    if (o.doc) add(cata ? 'What is known' : 'Published text', !cata && o.t !== 'hall' && o.sup ? `${o.doc} — assumed path` : o.doc);
+    // documented halls and corridors: what is written, what is assumed (position, footprint, level, path)
+    if (o.dp) add('Written / assumed', o.dp);
+    if (o.t === 'access') {
+      // open contributions: name and direction declared by IDFM, ground shape from the Plan de voirie (pipeline.export.contributed_accesses)
+      const titleSrc = (ids: string | null | undefined) => (ids ?? '').split('+').filter(Boolean).map(i => {
+        const s = m.sources[i];
+        return s ? `${s.title ?? i}${s.license ? ` (${s.license})` : ''}` : i;
+      }).join(' ; ');
+      if (o.nor) add('Name declared by IDFM', o.nor);
+      if (o.na) add('Entrance', `${o.na}${o.se ? ` · ${o.se}` : ''} — no stairway or corridor drawn`);
+      else if (o.nor) add('Entrance', `confirmed by IDFM${o.se ? ` · ${o.se}` : ''}`);
+      if (o.sa) add('Attribute source', titleSrc(o.sa));
+      if (o.fs) add('Ground shape', `stair footprint, Plan de voirie of the Ville de Paris (${o.fr ?? 'appariement sans ambiguïté'}) — ${titleSrc(o.fs)}; entrance altitude unchanged`);
+    }
     if (o.la != null || o.ha != null) add('Section', `${o.la != null ? fr(o.la) : '?'} × ${o.ha != null ? fr(o.ha) : '?'} m${o.sd ? ' (valeur d’affichage par défaut)' : ''}`);
-    if (o.nv != null) add(gp ? 'Niveau' : 'Niveau OSM', gp ? `${fr(o.nv, Number.isInteger(o.nv) ? 0 : 1)} (OpenStreetMap floor; displayed rank ${o.rank > 0 ? '+' : ''}${o.rank})` : String(o.nv));
-    if (gp) add(isLargeHub(gp) ? 'Hub' : 'Interior', `${gp.display_name} — floor inferred from the OSM floor, fitted on the model’s ground and platforms: not a measured elevation`);
-    const marks = [o.sup ? 'assumed path' : null, method === 'heuristic' ? 'estimated altitude (typical value), not a measurement' : null, o.aer ? 'elevated' : null, o.cl, o.rep ? null : 'path not republishable (source licence)'].filter(Boolean).join(' · ');
+    const docHall = o.t === 'hall' && !!o.dp;   // hall documented by a text: level set by the project, not by OSM
+    if (o.nv != null) add(gp ? 'Niveau' : 'Niveau OSM', gp ? `${fr(o.nv, Number.isInteger(o.nv) ? 0 : 1)} (${docHall ? 'étage choisi par le projet, voir « Écrit / supposé »' : 'étage OpenStreetMap'}; displayed rank ${o.rank > 0 ? '+' : ''}${o.rank})` : String(o.nv));
+    if (gp) add(isLargeHub(gp) ? 'Hub' : 'Interior', `${gp.display_name} — ${docHall ? 'salle absente d’OpenStreetMap, connue par des textes : plancher selon « Écrit / supposé »' : 'plancher déduit de l’étage OSM, calé sur le sol et les quais du modèle'}: not a measured elevation`);
+    const marks = [o.sup ? (labelTrace ?? (cata && /emprise du puits non connues/.test(o.doc ?? '') ? 'assumed shaft: shape and footprint not known' : 'assumed path')) : null, method === 'heuristic' ? 'estimated altitude (typical value), not a measurement' : null, o.aer ? 'elevated' : null, o.cl, o.rep ? null : 'path not republishable (source licence)'].filter(Boolean).join(' · ');
     lines.push(dl);
     if (marks) lines.push(h('div', {class: o.sup || !o.rep ? 'note alerte' : 'note'}, marks));
     return lines;

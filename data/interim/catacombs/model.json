@@ -1,0 +1,278 @@
+{
+ "trace": {
+  "streets": [
+   [
+    "Avenue du Colonel Henri Rol-Tanguy",
+    19.2
+   ],
+   [
+    "Place Denfert-Rochereau",
+    79.2
+   ],
+   [
+    "Avenue René Coty",
+    453.0
+   ]
+  ],
+  "joins_m": [
+   18.3,
+   15.2
+  ],
+  "drawn_length_m": 584.8,
+  "written_length_m": 1500.0,
+  "line_straight_m": 499.4
+ },
+ "ground": {
+  "entrance": 62.55,
+  "exit": 57.5
+ },
+ "treads": {
+  "descent": {
+   "written": {
+    "131": [
+     "cat_006",
+     "cat_010"
+    ],
+    "130": [
+     "cat_008",
+     "cat_011"
+    ]
+   },
+   "kept": 131,
+   "median": 130.5,
+   "inferred_height_m": 0.1533,
+   "in_gauge": true
+  },
+  "climb": {
+   "written": {
+    "112": [
+     "cat_007",
+     "cat_009"
+    ]
+   },
+   "kept": 112,
+   "median": 112.0,
+   "inferred_height_m": 0.1786,
+   "in_gauge": true
+  }
+ },
+ "gallery_z": [
+  37.5,
+  42.85
+ ],
+ "cross_checks": [],
+ "neighbors_plan_margin_10m": [
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:1244163539:6",
+   "layer": "metro",
+   "type": "track",
+   "distance_plan": 11.93,
+   "deviation": 9.85,
+   "position": "below",
+   "z_catacombs": 42.53,
+   "z_structure": [
+    54.28,
+    60.48
+   ],
+   "line": "M4",
+   "station": null
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:682707954:26",
+   "layer": "metro",
+   "type": "track",
+   "distance_plan": 12.24,
+   "deviation": 9.89,
+   "position": "below",
+   "z_catacombs": 42.49,
+   "z_structure": [
+    54.28,
+    60.48
+   ],
+   "line": "M4",
+   "station": null
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:550177225:0",
+   "layer": "rer",
+   "type": "track",
+   "distance_plan": 5.76,
+   "deviation": 10.78,
+   "position": "below",
+   "z_catacombs": 42.85,
+   "z_structure": [
+    55.54,
+    63.04
+   ],
+   "line": "RER B",
+   "station": null
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:29722061:1",
+   "layer": "rer",
+   "type": "track",
+   "distance_plan": 2.23,
+   "deviation": 10.9,
+   "position": "below",
+   "z_catacombs": 42.85,
+   "z_structure": [
+    55.65,
+    63.15
+   ],
+   "line": "RER B",
+   "station": null
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:29722061:0",
+   "layer": "rer",
+   "type": "track",
+   "distance_plan": 11.51,
+   "deviation": 10.93,
+   "position": "below",
+   "z_catacombs": 42.85,
+   "z_structure": [
+    55.68,
+    63.18
+   ],
+   "line": "RER B",
+   "station": null
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:186077720:0",
+   "layer": "rer",
+   "type": "track",
+   "distance_plan": 14.86,
+   "deviation": 11.07,
+   "position": "below",
+   "z_catacombs": 42.76,
+   "z_structure": [
+    55.73,
+    63.23
+   ],
+   "line": "RER B",
+   "station": null
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "poles:denfert_rochereau:osm:way:32216217",
+   "layer": "pedestrian",
+   "type": "corridor",
+   "distance_plan": 1.5,
+   "deviation": 11.53,
+   "position": "below",
+   "z_catacombs": 42.85,
+   "z_structure": [
+    56.28,
+    58.78
+   ],
+   "line": null,
+   "station": "denfert_rochereau"
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:1411810081:1",
+   "layer": "rer",
+   "type": "track",
+   "distance_plan": 15.06,
+   "deviation": 12.85,
+   "position": "below",
+   "z_catacombs": 40.87,
+   "z_structure": [
+    55.63,
+    63.13
+   ],
+   "line": "RER B",
+   "station": "denfert_rochereau"
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:1411810081:2",
+   "layer": "rer",
+   "type": "track",
+   "distance_plan": 15.09,
+   "deviation": 12.97,
+   "position": "below",
+   "z_catacombs": 40.76,
+   "z_structure": [
+    55.63,
+    63.13
+   ],
+   "line": "RER B",
+   "station": null
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:1174568202",
+   "layer": "rer",
+   "type": "platform",
+   "distance_plan": 11.49,
+   "deviation": 13.09,
+   "position": "below",
+   "z_catacombs": 42.73,
+   "z_structure": [
+    57.72,
+    58.02
+   ],
+   "line": "RER B",
+   "station": "denfert_rochereau"
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "osm:way:29849713:0",
+   "layer": "rer",
+   "type": "track",
+   "distance_plan": 14.5,
+   "deviation": 13.47,
+   "position": "below",
+   "z_catacombs": 40.41,
+   "z_structure": [
+    55.79,
+    63.29
+   ],
+   "line": "RER B",
+   "station": null
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "poles:denfert_rochereau:osm:way:1446829547",
+   "layer": "pedestrian",
+   "type": "corridor",
+   "distance_plan": 10.89,
+   "deviation": 13.54,
+   "position": "below",
+   "z_catacombs": 42.18,
+   "z_structure": [
+    57.63,
+    60.13
+   ],
+   "line": null,
+   "station": "denfert_rochereau"
+  },
+  {
+   "object": "catacombes:galerie:supposee",
+   "other": "poles:denfert_rochereau:osm:way:1446829548",
+   "layer": "pedestrian",
+   "type": "corridor",
+   "distance_plan": 12.22,
+   "deviation": 13.54,
+   "position": "below",
+   "z_catacombs": 42.18,
+   "z_structure": [
+    57.63,
+    60.13
+   ],
+   "line": null,
+   "station": "denfert_rochereau"
+  }
+ ],
+ "objects": 5,
+ "altitudes": 71,
+ "nodes": 4,
+ "arcs": 3
+}

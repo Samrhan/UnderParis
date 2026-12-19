@@ -1,0 +1,318 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots m12_1, m12_2, m13_1, m13_2 et m14
+# (stations des lignes 12, 13 et 14). Consultation : 2026-12-13.
+# acces : ok / inaccessible (robots.txt, 401, 403) / introuvable (404). republiable porte sur le DOCUMENT (D-016).
+# Déjà au registre et réutilisés sans retéléchargement : wikipedia_fr (pages des stations en cache dans data/raw/wikipedia/fr/),
+# pref_idf_m14sud_ep_t2 (rapport d'enquête L14 sud, tome 2). Les documents bloqués sont dans
+# data/interim/document_campaign/a_telecharger.jsonl (lot m12_m13_m14).
+sources:
+- id: web_chroniques_azc_l14
+  title: 'Chroniques d''architecture : « Ticket chic pour 4 stations de la ligne 14 signées AZC » (texte des architectes AZC sur Pont Cardinet, Porte de Clichy, Saint-Ouen, Mairie de Saint-Ouen)'
+  url: https://chroniques-architecture.com/ticket-chic-pour-4-stations-de-la-ligne-14-signees-azc
+  format: HTML
+  license: inconnue (droits réservés)
+  republishable: non
+  date: '2026-12-13'
+  sha256: c6889aff0b22ac9913bc817f402ab4f6acf6c0bfc54465cb9b4e9e3c4e7c45f0
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_chroniques_azc_l14/page.html
+  expected_contribution: texte descriptif
+  note: 'Description niveau par niveau des quatre stations du prolongement nord : nombre de niveaux, salles d''accueil, mezzanines, salle d''échange avec la L13, ascenseurs, largeurs et longueurs des quais (120 m). Meilleure source intérieure trouvée cette nuit pour la L14 nord.'
+- id: web_metalocus_l14_mso
+  title: 'Metalocus : « New extension of Line 14 to Mairie de Saint-Ouen by AZC Architectes + ARCHITRAM » (version anglaise du même texte, avec surfaces)'
+  url: https://metalocus.es/en/news/new-extension-line-14-mairie-de-saint-ouen-azc-architectes-architram
+  format: HTML
+  license: inconnue (droits réservés)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 03a1f42919390e77930b1af57c2015a0e81db23f556f9197fbeddd56cffee3a1
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_metalocus_l14_mso/page.html
+  expected_contribution: texte descriptif
+  note: 'Doublon anglais de web_chroniques_azc_l14 ; ajoute les surfaces (Pont Cardinet 4 300 m², Porte de Clichy 9 000 m², Saint-Ouen 5 000 m²) et la largeur 4,30 m x 120 m des quais de Porte de Clichy. Faits tirés de la version française.'
+- id: web_azc_ml14
+  title: 'Atelier Zündel Cristea (AZC) : fiche projet « Métro ligne 14 » (4 stations du prolongement nord)'
+  url: https://azc.archi/postwork/ml14/
+  format: HTML
+  license: inconnue (droits réservés de l'agence)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 30ea5c5dc66b8aa1a4f9560c615040643a8b38c20063b21f6e78942b6cd488bd
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_azc_ml14/page.html
+  expected_contribution: texte descriptif
+  note: 'Piste Antigravity vérifiée (répond 200). Seulement les surfaces : Pont Cardinet 4 000 m² (Metalocus : 4 300), Porte de Clichy 9 000, Saint-Ouen 5 000, Mairie de Saint-Ouen 7 000 m². Aucun plan lisible dans la page.'
+- id: web_solscope_l14_t02
+  title: 'Solscope : « Grand Paris : prolongement de la ligne 14 à Saint-Ouen, lot T02 » (Soletanche Bachy / Bouygues TP)'
+  url: https://www.solscope.fr/grand-paris-prolongement-de-la-ligne-14-a-saint-ouen-lot-t02,b11-260.htm
+  format: HTML
+  license: inconnue (droits réservés)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4fd911324b80c152eae08e43c63f1c0fdcf67554791a5237a2d8d657fcdf3c88
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_solscope_l14_t02/page.html
+  expected_contribution: texte descriptif
+  note: 'Piste Antigravity vérifiée. Boîte Mairie de Saint-Ouen 120 x 20 m (12 m à l''extrémité nord-est), parois 1,20 m ancrées vers 42 m ; puits Glarner (fond de fouille 27 m, parois ~48 m) ; ouvrage Cachin (ex « Pleyel ») circulaire de 22 m, parois ~60 m réduites à ~40 m + jupe injectée. Aucune profondeur de quai.'
+- id: web_infociments_l14_mso
+  title: 'Infociments : « La ligne 14 se prolonge jusqu''à Mairie de Saint-Ouen » (2016)'
+  url: https://www.infociments.fr/genie-civil/la-ligne-14-se-prolonge-jusqua-mairie-de-saint-ouen
+  format: HTML
+  license: inconnue (droits réservés)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4b6ad2f8a73c59459444f4bf94e5b136f24e72d00e7b4f64cfdcaff95d118062
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_infociments_l14_mso/page.html
+  expected_contribution: texte descriptif
+  note: 'Piste Antigravity vérifiée. Pont Cardinet et Porte de Clichy à ciel ouvert, Clichy-Saint-Ouen et Mairie de Saint-Ouen en tranchée couverte ; parois 0,80-1,50 m sur 40-60 m ; tunnel 5,8 km, diamètre intérieur 7,75 m ; puits Glarner à une trentaine de mètres.'
+- id: web_geothermies_l14_nord
+  title: 'Portail Les géothermies (ADEME / BRGM) : « Prolongement nord de la ligne 14 : deux stations équipées de paroi moulée géothermique »'
+  url: https://www.geothermies.fr/actualites/news/prolongement-nord-de-la-ligne-14-du-metro-parisien-deux-stations-equipees-de-paroi
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 79809e9033a01316b4029d8a0f572884d679a49341e0c21ea4506948ac31a664
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_geothermies_l14_nord/page.html
+  expected_contribution: texte descriptif
+  note: 'Piste Antigravity vérifiée. Parois moulées de 50 m à Mairie de Saint-Ouen (désaccord avec Solscope : ~42 m).'
+- id: web_vinci_l14_nord_2020
+  title: 'VINCI : « Mise en service du prolongement au nord de la ligne 14 du métro parisien » (2020)'
+  url: https://www.vinci.com/newsroom/actualites/mise-en-service-du-prolongement-au-nord-de-la-ligne-14-du-metro-parisien
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: d4b8de7cc55798c3eaca049cf789ad881dbfe1df846f4fc0ff7daa77291a11fa
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_vinci_l14_nord_2020/page.html
+  expected_contribution: aucun
+  note: 'Piste Antigravity vérifiée : communiqué sans dimension ni description d''intérieur. Aucun fait.'
+- id: igedd_ae_l14nord_2014
+  title: 'Autorité environnementale, avis délibéré n° Ae 2014-25 (CGEDD 009656-01) du 28 mai 2014 : tronçons Noisy-Champs - Saint-Denis Pleyel et Mairie de Saint-Ouen - Saint-Denis Pleyel (lignes 14, 16, 17)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/009656-01_avis-delibere_ae_cle18163f.pdf
+  format: PDF (34 pages, texte)
+  license: Licence Ouverte etalab-2.0 (mention du site de l'IGEDD)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: ed452ea5221497ba39adab1e9280c24f88ed4b4e929f0ed919dee5584dc2d388
+  access: ok
+  access_state: ok
+  file: data/raw/docs/igedd_ae_l14nord_2014/avis.pdf
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page: 8
+    nature: consistance du projet (section L14 de 1,7 km Mairie de Saint-Ouen - Saint-Denis Pleyel)
+  note: 'Piste Antigravity vérifiée. Avis général : aucune profondeur ni description de gare. Un seul fait (longueur de section).'
+- id: web_parisladouce_pied_immeuble
+  title: 'Paris la douce : « Stations de métro en pied d''immeuble et accès dits en boutique » (2021)'
+  url: https://www.parisladouce.com/2021/05/stations-de-metro-en-pied-dimmeuble-et.html
+  format: HTML
+  license: inconnue (blog, droits réservés)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 5fba276cdeb206eb5ea5d6c0a27ccf114c6fa249dbfdf438e71298e5c7e482ec
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_parisladouce_pied_immeuble/page.html
+  expected_contribution: texte descriptif
+  note: 'Piste Antigravity vérifiée. Accès en pied d''immeuble : Pernety (72 rue Raymond-Losserand), Volontaires, Lamarck - Caulaincourt, Miromesnil, Vaneau, Riquet, Sentier, Monge, Buzenval, Les Halles.'
+- id: web_afja_sdu
+  title: 'Jumeau - Périphériques architectes : fiche « RATP Saint-Denis Université »'
+  url: http://www.afja-architecture.com/saint-denis-universit%C3%A9
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3b1a542147b4744f44f3e0308410e497279320f28c8e60b38bca2384b8087979
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_afja_sdu/page.html
+  expected_contribution: aucun
+  note: 'Piste Antigravity vérifiée : texte de programmation du pôle, sans plan ni dimension de la station. Aucun fait.'
+- id: web_railpassion_facades_l13
+  title: 'Rail Passion : « Des façades de quai pour la ligne 13 du métro parisien » (2010)'
+  url: https://www.railpassion.fr/2010/01/13/011-12591-des-facades-de-quai-pour-la-ligne-13-du-metro-parisien/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: b797dd7cdea7dc4673f7375e3618ed9e47b77ca99b5a4ef9316ff751d7999708
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_railpassion_facades_l13/page.html
+  expected_contribution: aucun
+  note: 'Piste Antigravity vérifiée : liste des 12 stations équipées de façades mi-hauteur (1,70 m). Pas d''apport géométrique ; aucun fait.'
+- id: histolab_ratp_per002_199704_n70
+  title: 'RATP, « Entre les lignes » n° 70 (avril 1997)'
+  url: https://ratp.histolab.fr/uploads/r/null/4/8/1/481bba72b95d4c55ecb0cbc60fb1d4966940610849f93235ce7bfc950b30d2a0/FRAHRATP_PER002_199704_n70.pdf
+  format: PDF (32 pages, OCR)
+  license: inconnue (archives RATP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 481bba72b95d4c55ecb0cbc60fb1d4966940610849f93235ce7bfc950b30d2a0
+  access: ok
+  access_state: ok
+  file: data/raw/docs/histolab_ratp_per002_199704_n70/FRAHRATP_PER002_199704_n70.pdf
+  expected_contribution: aucun
+  note: 'Piste Antigravity : le document existe, mais NE contient PAS d''article sur le prolongement à Saint-Denis - Université (une seule mention dans une brève sur les Relais H). Description Antigravity fausse. Aucun fait.'
+- id: paris_mairie17_t3_rp_2017
+  title: 'Ville de Paris / RATP : réunion publique T3 nord, mairie du 17e (4 décembre 2017)'
+  url: https://www.api-site.paris.fr/mairies/public/assets/2017%2F11%2FT3N%20RP%2017eme%2004_12_2017%20M%2017%20V5.pdf
+  format: PDF (28 pages)
+  license: inconnue (Ville de Paris)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3d8e47c9b787701b156d387e376905319db80a6fe459b1275e40867afa7853a7
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_mairie17_t3_rp_2017/rp.pdf
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page: 10
+    nature: porte de Saint-Ouen, ouvrage routier et ligne 13 (étanchéité)
+  note: 'Piste Antigravity vérifiée. Un seul fait qualitatif (L13 au droit du tunnel routier de la porte de Saint-Ouen).'
+- id: cdn_paris_ratp_pernety_2023
+  title: 'RATP, « Adaptation des infrastructures de la ligne 13 au nouveau matériel (MF19) » : présentation Pernety (4 avril 2023), publiée par la Ville de Paris'
+  url: https://cdn.paris.fr/paris/2023/04/20/pernety-r-2Uf4.pdf
+  format: PDF (25 pages)
+  license: inconnue (RATP, diffusé par la Ville de Paris)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6e4d9e0f66f33b56d37b9767bc7c7b4a0aa52ef3e9ec539573cb2f8852a2dc4c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/cdn_paris_ratp_pernety_2023/pernety-r-2Uf4.pdf
+  expected_contribution: plans
+  useful_pages:
+  - page: 6
+    nature: vue en plan de la station, accès principal et sortie projetée rue Niepce
+  - page: 11
+    nature: contraintes (trémie, immeuble, tunnel L13 sous la rue Raymond-Losserand)
+  - page: 12
+    nature: salle d'échange et dénivelés quai - voirie (coupe de l'accès principal)
+  - page: 14
+    nature: méthode par deux puits blindés
+  note: 'Escaliers de l''accès principal : 3 volées quai - salle d''échange, 2 volées salle d''échange - voirie ; sortie par escalier mécanique ; nouvelle sortie en bout de quai direction Châtillon. Les pages 6 et 12 portent une vue en plan et une coupe : à lire en image par un Lecteur.'
+- id: cdn_paris_ratp_pernety_2025
+  title: 'RATP : Pernety, bases vie et emprises (20 janvier 2025), publié par la Ville de Paris'
+  url: https://cdn.paris.fr/paris/2025/02/04/20250120_pernety-bases-vie-emprises-HXJE.pdf
+  format: PDF (1 page)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 8f08db5410ef82384be3fc7067919bdc753cbb098bfbf75d54b66da5bccf4efe
+  access: ok
+  access_state: ok
+  file: data/raw/docs/cdn_paris_ratp_pernety_2025/20250120_pernety-bases-vie-emprises-HXJE.pdf
+  expected_contribution: aucun
+  note: 'Emprises de chantier en surface ; aucun fait.'
+- id: cdn_paris_ratp_pernety_2026
+  title: 'RATP : courrier riverains « Pernety - dernières étapes des travaux en 2026 » (2 février 2026)'
+  url: https://cdn.paris.fr/paris/2026/02/11/02_02_2026_pernety_lettre-riverains_fin-chantier-P4wd.pdf
+  format: PDF (1 page)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 03e335b71d17414ad619a7ae3959ec0239c27e0cfa22a2c93da8949e163f2d7c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/cdn_paris_ratp_pernety_2026/02_02_2026_pernety_lettre-riverains_fin-chantier-P4wd.pdf
+  expected_contribution: texte descriptif
+  note: 'Nouvelle sortie rue Niepce : fin des travaux prévue début mai 2026 ; citée en note du fait de la sortie projetée.'
+- id: an_dossier_presse_station
+  title: 'Assemblée nationale / RATP : dossier de presse de la station Assemblée nationale rénovée'
+  url: https://www2.assemblee-nationale.fr/static/evenements/dossier-presse-station-AN.pdf
+  format: PDF (13 pages)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 2fc3590e696a7cabdc6465a29051bd5308d874a2685b226a7efccbb3a9e0a190
+  access: ok
+  access_state: ok
+  file: data/raw/docs/an_dossier_presse_station/dossier-presse-station-AN.pdf
+  expected_contribution: aucun
+  note: 'Décoration des quais (quai 1 direction Front Populaire, quai 2 direction Mairie d''Issy) ; aucune dimension ni description d''espace. Aucun fait.'
+- id: archiveorg_l14sud_gares
+  title: 'Site du projet « prolongementligne14-orly.fr » (RATP / SGP, disparu, domaine repris) : pages des gares, copies web.archive.org 2019-2022 (D-010)'
+  url: https://web.archive.org/web/2022/https://prolongementligne14-orly.fr/gares/
+  format: HTML (11 pages)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: ok
+  access_state: ok
+  file: data/raw/docs/archiveorg_l14sud_gares/
+  files_annexes:
+  - file: data/raw/docs/archiveorg_l14sud_gares/gare-hopital-bicetre.html
+    sha256: 7d157ead516dc1eb982e47d8034564c415be42de1c0f7b2a225c7787b55865d3
+  - file: data/raw/docs/archiveorg_l14sud_gares/gare-lhay-les-roses.html
+    sha256: 07dd1451f6c8b42fb44c6b1954e590bcde6756003234415a85f7381d2ff5fb35
+  - file: data/raw/docs/archiveorg_l14sud_gares/gare-Chevilly-Larue.html
+    sha256: 67312ae8e281917a5b761b29f4023cc4751e5da3c9e025d33d9b44d24ce417f3
+  - file: data/raw/docs/archiveorg_l14sud_gares/gare-Thiais-Orly.html
+    sha256: b762595043bb7717b342d21834996f211037de323230e3e8a08a6a7cc5bd0870
+  - file: data/raw/docs/archiveorg_l14sud_gares/gare-kremlin-bicetre-hopital.html
+    sha256: 22570b383dca8b81cea303e7012a4f23a24800c631457251e8dba66df26a5094
+  - file: data/raw/docs/archiveorg_l14sud_gares/gare-chevilly-trois-communes.html
+    sha256: 304c6db6e15ae1d8a6bae91f70fca713269398cc358eea4eb3509c6d1ed0e2d2
+  - file: data/raw/docs/archiveorg_l14sud_gares/gare-min-porte-de-thiais.html
+    sha256: 4cce39ca1eb36197cd8e41a6608fecd75f6d2c81e2a8c38d6b0b783c597a69ee
+  - file: data/raw/docs/archiveorg_l14sud_gares/gare-pont-de-rungis.html
+    sha256: 57724de1965f05bfc4f0d342fc390278b25d3f77a1b8fda49eaccf3f89ac4ba7
+  - file: data/raw/docs/archiveorg_l14sud_gares/les-7-gares-de-la-ligne-14-sud.html
+    sha256: 63aa3649a8c12e4882167071ff4ac3499bd2bec7618518e00c5d101d7b0fd513
+  - file: data/raw/docs/archiveorg_l14sud_gares/lamenagement-des-gares.html
+    sha256: 0cd69726a5f10dac44bacc4ce9ad24517a5de600ef15988a8a210a29ae2d3c3c
+  - file: data/raw/docs/archiveorg_l14sud_gares/deux-techniques-de-construction-des-gares.html
+    sha256: 2325021fe76f6bdfceff6f8f7c13a0553c9fde39bf0ba7646f3816b17cd1dfbd
+  expected_contribution: texte descriptif
+  note: 'Le domaine vivant sert aujourd''hui un site de casino (sans rapport) : lecture par l''archive seulement. Pages de gare pauvres (nombre d''accès, architectes : Viguier pour Hôpital Bicêtre, Franklin Azzi pour L''Haÿ, Brunet Saunier pour Chevilly-Larue, Valode & Pistre pour Thiais - Orly). Aucune profondeur.'
+- id: archiveorg_l14sud_guide_c3c
+  title: 'RATP : guide du chantier de la gare Chevilly Trois-Communes (L''Haÿ-les-Roses), 12/2018, copie web.archive.org de 2024'
+  url: https://web.archive.org/web/20240731134737/https://prolongementligne14-orly.fr/sites/default/files/14sud_chevilly-trois-communes_guide-chantier_12-2018.pdf
+  format: PDF (2 pages)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 32036b30ffa448c5eecbe68a691758dadc6f164a7af88a4a2ec4829fae4a0516
+  access: ok
+  access_state: ok
+  file: data/raw/docs/archiveorg_l14sud_guides/14sud_chevilly-trois-communes_guide-chantier_12-2018_capture2024.pdf
+  expected_contribution: texte descriptif
+  note: 'Parois moulées « près de 40 m ». Les guides équivalents de Kremlin-Bicêtre Hôpital, M.I.N. Porte de Thiais et Pont de Rungis existent dans l''archive (captures 2021) mais arrivent tronqués à 1 Mio et illisibles : fichiers supprimés, non déclarés ; à retenter plus tard.'
+- id: archiveorg_l14sud_info_lhay_2021
+  title: 'RATP : info chantier « Tunnel Chevilly Trois-Communes - Jean Prouvé » (11 janvier 2021), copie web.archive.org'
+  url: https://web.archive.org/web/20210122094435/https://prolongementligne14-orly.fr/sites/default/files/info-chantier-lhay-les-roses_08-01-21.pdf
+  format: PDF (1 page)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 41645534a816ea71a83e960938f8717fb43e76e8bcf6eda0deda9dacb6b0b0cf
+  access: ok
+  access_state: ok
+  file: data/raw/docs/archiveorg_l14sud_guides/info-chantier-lhay-les-roses_08-01-21.pdf
+  expected_contribution: aucun
+  note: 'Béton de plateforme en tunnel ; aucun fait.'
+- id: web_franklinazzi_lhay
+  title: 'Franklin Azzi Architecture : fiche projet « Gare L''Haÿ-les-Roses, Grand Paris Express »'
+  url: https://franklinazzi.fr/en/projects/gare-lha%C3%BF-les-roses-grand-paris-express
+  format: HTML
+  license: inconnue (droits réservés de l'agence)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 4113dbe88252acecd20760e803ba5fc172db590abaf063c09b8f99dc24f59367
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_franklinazzi_lhay/page.html
+  expected_contribution: texte descriptif
+  note: 'Structure de 8 niveaux, « depth of 21 meters » (objet non précisé : quai, radier ou boîte).'

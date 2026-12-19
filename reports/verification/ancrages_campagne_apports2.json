@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ap_008",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle (couche texte et image, p. 154 du fichier) : « Niveau N-4 (+ 9,50 m NGF) - quais ». Repère NGF écrit pour cette cote. La même page range au niveau N-4 le « Quai B » (ligne 14 vers Orly et Paris) et le « Quai 2 : Terminus de la ligne 14 » : la cote vaut pour les quais de la ligne 14. Recoupements écrits : RDC « +37,50 mètres NGF » (p. 153) et « quais à -28,00 m /TN » (p. 155), 37,50 − 28,00 = 9,50 ; la profondeur de 28 m n'apporte donc rien d'indépendant. Objet : dessus de quai ; rail par la hauteur de quai type du métro (0,85) = 8,65. Projeté (AVP 2017) : sigma 1,0 tenable. Coquille du même paragraphe sans effet sur la cote : « N-5 (+13,20 m NGF) » alors que le texte le dit « 2,30 mètres sous les quais » (soit 7,20).",
+    "value_reread": 9.5,
+    "source_consulted": "data/raw/apport_utilisateur/170616_AVP_du_maitre_d'ouvrage_Lignes_14_Nord__16__17_Sud_-_Livret_2-195-388.pdf p. 153, 154, 155",
+    "correction": null
+  },
+  {
+    "id": "ap_009",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle : p. 152 « les deux quais du RER B (Niveau S1 – 49,0 m NGF) » ; p. 175 quais « hauteur 115cm » ; p. 177 radier du passage sous voies « à 42.38, soit 7.72 m. sous les quais, soit à 6,57 m du Z rail » (repère non écrit p. 177). Déduit : quai 50,10, rail 48,95, écart 1,15 = hauteur de quai écrite. Le texte de la p. 152 nomme les quais ; le nombre 49,0 tombe à 0,05 m du rail et à 1,10 m du quai de la p. 177. Relu ensuite (après l'aveugle) p. 158 : « niveau fini du passage SNCF (42,54 m NGF) », soit 0,16 m au-dessus du radier de la p. 177 : cela rend probable que la p. 177 est elle aussi en NGF. On ne peut pas trancher par le mot écrit ; les deux cotes chiffrées concordent sur le rail. Incertitude imposée : rail entre 47,85 (si 49,0 est le quai, moins 1,15) et 49,0. Le choix « rail, 49,0, sigma 1,0 » laisse la lecture « quai » à 1,15 sigma : acceptable, mais le sigma ne doit pas descendre sous 1,0. Champ « fichier » vide dans le candidat (à remplir : livret 2, pages 1-194).",
+    "value_reread": 49.0,
+    "source_consulted": "data/raw/apport_utilisateur/170616_AVP_du_maitre_d'ouvrage_Lignes_14_Nord__16__17_Sud_-_Livret_2-1-194.pdf p. 152, 175, 177 (aveugle) ; p. 150, 158 (après comparaison)",
+    "correction": null
+  },
+  {
+    "id": "ap_010",
+    "verdict": "disagreement",
+    "rationale": "Relu à l'aveugle : p. 122 « les altimétries des trois quais du RER B oscillent entre 56,25 mètres NGF et 57,67 mètres NGF » (NGF écrit, existant) ; p. 140 hauteurs : quai 1 « hauteur 55cm » (quai de secours, sans arrêt RER), quai 2 « 115cm côté voie 2 bis / 104cm côté voie 1 », quai 3 « hauteur de 115cm ». La phrase ne dit pas quel quai porte quelle cote. Le milieu de la fourchette (56,96) mêle le quai 1, qui n'est pas un quai RER et qui est bas, aux deux quais RER : ce n'est la cote d'aucun objet. La conversion à 1,10 donne alors un rail à 55,86, trop bas. Après comparaison, la fig. 21 p. 141 (repère non écrit, donc seulement pour attribuer les bouts de la fourchette) place quai 1 à 56,75, quai 2 à 57,32, quai 3 à 57,6 : les quais RER sont dans le haut de la fourchette NGF (57,3 à 57,67), d'où un rail RER vers 56,2 à 56,5 avec les 1,15 m écrits. La fourchette écrite justifie au mieux un appui faible : centré sur les quais RER, pas sur le milieu, avec un sigma d'au moins 1,0 (gare de surface, attribution non écrite, écart de 0,6 entre 56,25 et 56,75 pour le quai 1 non expliqué). Si la règle interdit d'attribuer les bouts de la fourchette à l'aide d'une figure sans repère, le candidat ne doit pas entrer.",
+    "value_reread": "56,25 à 57,67 NGF (trois quais, attribution non écrite)",
+    "source_consulted": "data/raw/apport_utilisateur/170616_AVP_du_maitre_d'ouvrage_Lignes_14_Nord__16__17_Sud_-_Livret_2-1-194.pdf p. 122, 140 (aveugle) ; p. 141 fig. 21 (après comparaison)",
+    "correction": "rail 56,3 NGF (quai RER ≈ 57,45, haut de la fourchette, moins 1,15 écrit), sigma 1,0 ; à défaut, ne pas retenir l'appui"
+  },
+  {
+    "id": "ap_011",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle : p. 62 « Niveau quai RER A : +5.80m / 44.40 NGF » et « Niveau Rdc, niveau de référence : 0.00 m / 38.60 NGF » ; p. 64 « dont ses quais se situent à 44.40NGF, soit + 5m80 par rapport au niveau RDC ». NGF écrit pour cette cote, deux fois à l'identique. Objet : quai RER A existant ; rail par 1,10 = 43,30. Hauteur de quai non écrite sur ces pages. La mention « sur viaduc » de la note du candidat n'est pas sur les pages relues (le document dit seulement que le quai est 5,80 m au-dessus du RDC de la gare projetée). Coquille sans effet p. 62 : mezzanine haute écrite « -04.00NGF » puis « -07.00 NGF » pour -42.60 m.",
+    "value_reread": 44.4,
+    "source_consulted": "data/raw/apport_utilisateur/160412_AVP_MOA_L15S_CH_4_1_2_a_4_1_9_Livret_2.pdf p. 62, 64",
+    "correction": null
+  },
+  {
+    "id": "ap_012",
+    "verdict": "agreement",
+    "rationale": "Relu à l'aveugle sur l'image (300 dpi puis recadrage) : sol « (36,200) » à gauche et « (36,100) » à droite, rail « R (27,48) » sous les trois zones de voies, sur la fig. 5 dont la légende est « Coupe transversale de la station « Porte de Saint-Cloud », avec trois quais et cinq voies ». La coupe est bien celle de la station des voyageurs (le tiroir de manœuvre est décrit à part, souterrain à trois voies de 160 m). Repère non nommé : seule la différence sert, 36,20 − 27,48 = 8,72 m (8,62 avec le sol de droite) ; règle « différence » respectée. Statut : projeté, article du 19 mars 1921 au futur (« sera établie sous le rond-point »). Le document ne dit rien de l'ouvrage construit ; la date d'ouverture (1923) et la conformité à ce projet ne sont pas dans la source relue. Un projet détaillé publié pendant les travaux, raccordé à une partie déjà construite, peut valoir pour l'ouvrage construit à quelques décimètres près, mais pas plus sûrement que cela : sigma 1,5 tenable, minimum. Vu l'écart de 4,1 m au modèle, un recoupement indépendant sur l'ouvrage construit serait souhaitable avant de baisser ce sigma.",
+    "value_reread": 8.72,
+    "source_consulted": "data/raw/apport_utilisateur/Le_Génie_civil___revue_[...]_bpt6k64900724.pdf p. 6 (p. 248 imprimée), fig. 5 ; date p. 2",
+    "correction": null
+  }
+]

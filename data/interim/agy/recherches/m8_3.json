@@ -1,0 +1,733 @@
+{
+ "date": "2026-12-13T01:57:06",
+ "batch": "m8_3",
+ "model": "gemini-4-neon-high",
+ "question": "Recherche documentaire approfondie. Sujet : l'intérieur et la profondeur de ces stations du métro de Paris (ligne 8), en Île-de-France : Michel Bizot (M8) ; Montgallet (M8) ; Pointe du Lac (M8) ; Porte Dorée (M8) ; Porte de Charenton (M8) ; Richelieu - Drouot (M8, M9) ; Saint-Sébastien - Froissart (M8) ; École Militaire (M8) ; École Vétérinaire de Maisons-Alfort (M8). On cherche, station par station, des documents en ligne qui contiennent : plans ou coupes de la station, axonométries, profils en long de la ligne, profondeur des quais ou du rail, altitudes NGF, nombre de niveaux, salles des billets et d'échanges, mezzanines, couloirs de correspondance (longueur, niveau, entre quelles lignes), accès, travaux de rénovation ou de prolongement décrivant les ouvrages. Sources possibles : dossiers d'enquête publique et études d'impact, avis de l'autorité environnementale, dossiers et communiqués de presse des exploitants et des maîtres d'ouvrage, revues techniques numérisées (Gallica, archive.org, Revue générale des chemins de fer, Le Génie civil, Travaux, AFTES), thèses et articles (HAL), Wikimedia Commons, bases du patrimoine (POP, Mérimée), sites des villes et des départements, Structurae, entreprises de travaux. Cherche d'abord les stations les plus importantes et celles qui ont été construites ou rénovées récemment. Vise 15 à 40 documents distincts, les plus précis d'abord.",
+ "documents": [
+  {
+   "url": "https://cartometro.com/documents/CartoMetroParis.v4.15.simple.pdf",
+   "title": "Carto.metro — Plan détaillé du métro de Paris (version 4.15)",
+   "publisher": "Carto.metro (Franklin Jarrier)",
+   "year": 2026,
+   "type": "plan",
+   "stations": [
+    "École Militaire (M8)",
+    "Richelieu - Drouot (M8, M9)",
+    "Saint-Sébastien - Froissart (M8)",
+    "Montgallet (M8)",
+    "Michel Bizot (M8)",
+    "Porte Dorée (M8)",
+    "Porte de Charenton (M8)",
+    "École Vétérinaire de Maisons-Alfort (M8)",
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Plan topographique détaillé des voies, quais, raccordements, appareils de voie, voies de garage et niveaux relatifs de l'ensemble du réseau métropolitain parisien. Montre notamment la superposition M8/M9 à Richelieu - Drouot, les quatre voies et deux quais centraux de Porte de Charenton, le viaduc sur la Marne vers École Vétérinaire de Maisons-Alfort et les trois voies en surface avec arrière-gare à Pointe du Lac.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/decision_rendue_cle2bc52a-15.pdf",
+   "title": "Décision après examen au cas par cas (dossier F-011-23-C-0270) — Création de l'atelier de maintenance des trains (AMT) de la ligne 8 à Créteil et Valenton",
+   "publisher": "Autorité environnementale / IGEDD",
+   "year": 2024,
+   "type": "text",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Décision du 18 janvier 2024 décrivant les caractéristiques d'emprise, de bâti et d'infrastructures ferroviaires du nouvel atelier de maintenance des trains MF19 implanté en arrière-gare de la station Pointe du Lac sur les communes de Créteil et Valenton.",
+   "values": [
+    "emprise du projet d'atelier de maintenance : environ 3,5 ha au sein d'une parcelle de 5,5 ha",
+    "surface totale bâtie : environ 6 100 m² (dont 4 000 m² pour le hall de maintenance et des bureaux en R+1)",
+    "nombre de voies de maintenance dédiées au MF19 : 5 voies",
+    "linéaire total de voies posées (intérieur et extérieur) : environ 1 300 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/015448-01_rapport_publie_cle51f8d7.pdf",
+   "title": "Avis sur le bilan socio-économique du prolongement de la ligne 8 à Créteil Pointe du Lac et du TCSP 393 (Rapport n° 015448-01)",
+   "publisher": "Inspection générale de l'environnement et du développement durable (IGEDD)",
+   "year": 2024,
+   "type": "text",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Rapport d'avis sur le bilan ex post (bilan LOTI) transmis par la RATP et le Conseil départemental du Val-de-Marne concernant le prolongement de la ligne 8 jusqu'à Créteil - Pointe du Lac (DUP 2004, mise en service en 2011) et son pôle multimodal.",
+   "values": [
+    "longueur du prolongement de la ligne 8 à Créteil - Pointe du Lac : 1,3 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/avis_mrae_projet_de_realisation_de_la_ligne_cable_a_televal_entre_creteil_et_villeneuve-saint-georges_94__17_octobre_2018.pdf",
+   "title": "Avis délibéré de la Mission régionale d'autorité environnementale d'Île-de-France sur le projet de réalisation de la ligne Câble A - Téléval entre Créteil et Villeneuve-Saint-Georges (94)",
+   "publisher": "MRAe Île-de-France / DRIEAT",
+   "year": 2018,
+   "type": "text",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Avis environnemental du 17 octobre 2018 portant sur l'étude d'impact du téléphérique Câble A - Téléval (devenu Câble C1) raccordé au terminus Pointe du Lac de la ligne 8, analysant son insertion urbaine, les eaux souterraines et l'impact sur les correspondances et la charge de la ligne 8.",
+   "values": [
+    "longueur de la ligne de téléphérique Câble C1 reliée à Pointe du Lac : environ 4,5 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/2021_07_23_idfm_cable_a_cnpn_partie1_vf-1-161.pdf",
+   "title": "Projet Câble A - Téléval : dossier de demande de dérogation espèces protégées (CNPN), partie 1",
+   "publisher": "Île-de-France Mobilités / DRIEAT Île-de-France",
+   "year": 2021,
+   "type": "plan",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Dossier technique illustré de 161 pages présentant l'implantation du terminus de Pointe du Lac en surplomb de la RD1, son raccordement au pôle multimodal de la ligne 8, les passerelles et les aménagements paysagers des abords.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/le-reseau/projets/cablec1/creteil--pointe-du-lac",
+   "title": "Câble C1 — Station Créteil - Pointe du Lac",
+   "publisher": "Île-de-France Mobilités",
+   "year": 2025,
+   "type": "text",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Fiche officielle décrivant l'organisation des niveaux et des correspondances à Pointe du Lac : implantation en surplomb de la RD1, accès de plain-pied au Câble C1, accès aux quais du métro 8 depuis la mezzanine du bâtiment voyageurs par escalier et ascenseur, et nouvelle passerelle plantée vers le mail François-Mitterrand.",
+   "values": [
+    "longueur de la passerelle piétonne reliant les stations Câble C1 et Métro 8 au mail François-Mitterrand : 80 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.iledefrance-mobilites.fr/le-reseau/projets/cablec1/actualites/pointe-du-lac--des-voiles-pour-soutenir-la-passerelle",
+   "title": "Pointe du Lac : des voiles pour soutenir la passerelle",
+   "publisher": "Île-de-France Mobilités",
+   "year": 2024,
+   "type": "text",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Note de chantier détaillant la réalisation des ouvrages de génie civil (voiles béton et appuis) portant la passerelle piétonne de correspondance au-dessus des voies du métro de la ligne 8 et de la RD1 à Pointe du Lac.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.atelierschall.com/projets/station-creteil-pointe-du-lac",
+   "title": "Station Créteil Pointe du Lac — Ligne Câble 1 : Créteil – Villeneuve-Saint-Georges",
+   "publisher": "Atelier Schall",
+   "year": 2025,
+   "type": "photo",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Présentation architecturale et reportage photographique du groupement de maîtrise d'œuvre (Atelier Schall, Egis Rail, Doppelmayr, Spie Batignolles, France Travaux) pour la station intermodale de Créteil - Pointe du Lac connectée à la ligne 8.",
+   "values": [
+    "surface de l'ouvrage de la station Câble C1 à Pointe du Lac : 4 847 m²"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://ratpgroup.com/api/media/idfm---ratp_dossier-presse-mf19.pdf",
+   "title": "Dossier de presse — MF19 : le métro nouvelle génération d'Île-de-France",
+   "publisher": "Île-de-France Mobilités et Groupe RATP",
+   "year": 2024,
+   "type": "text",
+   "stations": [
+    "Pointe du Lac (M8)",
+    "École Vétérinaire de Maisons-Alfort (M8)",
+    "Porte de Charenton (M8)",
+    "Porte Dorée (M8)",
+    "Michel Bizot (M8)",
+    "Montgallet (M8)",
+    "Saint-Sébastien - Froissart (M8)",
+    "Richelieu - Drouot (M8, M9)",
+    "École Militaire (M8)"
+   ],
+   "content": "Dossier de presse conjoint présentant le programme de modernisation des huit lignes ferrées dont la ligne 8 (horizon 2029), incluant l'adaptation des infrastructures et quais ainsi que la création du nouvel atelier de maintenance de Créteil-Valenton en arrière-gare de Pointe du Lac.",
+   "values": [
+    "nombre de voies de maintenance du nouvel atelier de Créteil-Valenton (Pointe du Lac) : 5",
+    "capacité des positions de garage en amont de l'atelier de Créteil-Valenton : 22 rames"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ville-creteil.fr/PDF/PDF-cv/parcours-pointe-du-lac.pdf",
+   "title": "Parcours Pointe du Lac",
+   "publisher": "Ville de Créteil",
+   "year": 2012,
+   "type": "plan",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Plaquette illustrée et cartographiée de la Ville de Créteil décrivant l'aménagement urbain et paysager du quartier et du pôle multimodal autour de la nouvelle station terminus Pointe du Lac (ligne 8) ouverte en octobre 2011.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.valdemarne.fr/vivre-en-val-de-marne/actualites/cable-a-televal-les-conclusions-favorables-de-lenquete-publique",
+   "title": "Câble A - Téléval : les conclusions favorables de l'enquête publique",
+   "publisher": "Conseil départemental du Val-de-Marne",
+   "year": 2019,
+   "type": "text",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Synthèse officielle du rapport de la commission d'enquête publique (25 mars – 11 mai 2019) sur le raccordement du téléphérique au pôle Pointe du Lac, accompagnée d'une perspective d'insertion de la station d'interconnexion.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "http://transports.urbains.free.fr/index.php/ile-de-france-transports-urbains-paris/prolongement-de-la-ligne-8-du-metro-a-creteil-pointe-du-lac.html",
+   "title": "Prolongement de la ligne 8 du métro à Créteil Pointe-du-Lac",
+   "publisher": "Transports Urbains",
+   "year": 2011,
+   "type": "text",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Compte rendu technique de l'inauguration du 8 octobre 2011 décrivant l'implantation en surface de la station Pointe du Lac, son accessibilité PMR par ascenseurs et escaliers mécaniques, sa passerelle piétonne et le report des garages de rames en arrière-gare.",
+   "values": [
+    "longueur du prolongement Créteil-Préfecture – Pointe du Lac : 1,3 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/6/6/9/669d3bfb521960197d79bac6a7c3a4b40aeefd574e4a98958c9153b974dc41a2/FRAHRATP_PER001_197303.pdf",
+   "title": "Périodique interne RATP (cote FRAHRATP_PER001_197303, mars 1973)",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": 1973,
+   "type": "text",
+   "stations": [
+    "Richelieu - Drouot (M8, M9)"
+   ],
+   "content": "Numéro numérisé d'archives RATP contenant des éléments historiques et techniques sur la station Richelieu - Drouot, notamment la profondeur de ses quais sous les Grands Boulevards et l'aménagement de sa salle des billets centrale.",
+   "values": [
+    "profondeur moyenne des quais de Richelieu - Drouot : environ 10 m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/uploads/r/null/f/4/b/f4b16234f31364b4f2730e98aecbfd831640aba02f042e696fa9aebd5d1b8a58/FRAHRATP_PER001_197301.pdf",
+   "title": "Périodique interne RATP (cote FRAHRATP_PER001_197301, janvier 1973)",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": 1973,
+   "type": "text",
+   "stations": [
+    "École Militaire (M8)"
+   ],
+   "content": "Numéro numérisé d'archives RATP documentant les aménagements intérieurs de la station École Militaire, en particulier la salle des billets et sa configuration en passerelle au-dessus des voies pour distribuer les flux vers les accès.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://ratp.histolab.fr/index.php/amenagement-reclamation-modification-alimentation-electrique-ouvrage-de-raccordement-avec-la-ligne-6-travaux-de-chainage-modifications-des-voies",
+   "title": "Article 1F52 — Aménagement, réclamation, modification alimentation électrique, ouvrage de raccordement avec la ligne 6, travaux de chaînage, modifications des voies (1904-1968)",
+   "publisher": "Archives historiques du Groupe RATP",
+   "year": 1968,
+   "type": "text",
+   "stations": [
+    "Porte de Charenton (M8)",
+    "Porte Dorée (M8)"
+   ],
+   "content": "Notice d'inventaire archivistique recensant les dossiers de plans d'exécution, travaux de chaînage et modifications de voies de la sous-série 1F consacrée aux ouvrages de la ligne 8 dans le secteur Porte Dorée – Porte de Charenton.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://amtuir.org/04_htu_metro_paris/cmp_1930_1939/images/48_cmp_1935_richelieu_8_recette_ratp.htm",
+   "title": "Paris - Métro - Richelieu-Drouot - Recette - Lignes 8 & 9 - 1935 - RATP",
+   "publisher": "AMTUIR (Musée des Transports Urbains)",
+   "year": 1935,
+   "type": "photo",
+   "stations": [
+    "Richelieu - Drouot (M8, M9)"
+   ],
+   "content": "Photographie d'archive RATP (1935) et légende montrant les volumes intérieurs de la grande salle des billets (« recette ») de Richelieu - Drouot conçue pour absorber les flux de correspondance entre les lignes 8 et 9.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.paris-unplugged.fr/paris-02-les-stations-jumelles-des-grands-boulevards/",
+   "title": "Paris 02 — Les stations jumelles des Grands Boulevards",
+   "publisher": "Paris Unplugged",
+   "year": 2014,
+   "type": "section",
+   "stations": [
+    "Richelieu - Drouot (M8, M9)"
+   ],
+   "content": "Article illustré d'un schéma en coupe expliquant la superposition des lignes 8 (niveau supérieur) et 9 (niveau inférieur) dans un ouvrage commun à piédroit central sous les Grands Boulevards à partir de Richelieu - Drouot, imposée par les terrains meubles d'un ancien bras de la Seine.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.laviedurail.com/actualites/etait-vie-rail-83-metro-ligne-8-53-ans-dexploitation/",
+   "title": "Il était une fois dans La Vie du Rail – 83) Métro ligne 8. 53 ans d'exploitation (tiré du n° 1262 du 18 octobre 1970)",
+   "publisher": "La Vie du Rail",
+   "year": 1970,
+   "type": "text",
+   "stations": [
+    "École Militaire (M8)",
+    "Richelieu - Drouot (M8, M9)",
+    "Saint-Sébastien - Froissart (M8)",
+    "Montgallet (M8)",
+    "Michel Bizot (M8)",
+    "Porte Dorée (M8)",
+    "Porte de Charenton (M8)",
+    "École Vétérinaire de Maisons-Alfort (M8)"
+   ],
+   "content": "Étude historique et technique retraçant la construction de la section primitive (1913, stations de 75 m dont École Militaire), le passage aux quais de 105 m inauguré à Richelieu - Drouot (1928), le prolongement de 1931 vers Porte de Charenton (station terminus à quatre voies et deux quais sous une même voûte) et l'extension à Maisons-Alfort (1970).",
+   "values": [
+    "longueur du projet primitif Auteuil – Opéra : 7,025 km",
+    "longueur des quais de la section ouest (dont École Militaire) : 75 m",
+    "longueur des quais de Richelieu - Drouot et des stations ouvertes en 1931 (Saint-Sébastien - Froissart, Montgallet, Michel Bizot, Porte Dorée, Porte de Charenton) : 105 m",
+    "longueur du prolongement Richelieu-Drouot – Porte de Charenton (1931) : 7,8 km",
+    "configuration de la station Porte de Charenton : 4 voies et 2 quais sous une même voûte",
+    "longueur totale de la ligne 8 en 1942 (à Charenton - Écoles) : 15,866 km"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://cnum.cnam.fr/pgi/redir.php?ident=8LE416",
+   "title": "Le Métropolitain de Paris",
+   "publisher": "Louis Biette / Librairie de l'enseignement technique Léon Eyrolles (numérisé par le Cnum - CNAM)",
+   "year": 1922,
+   "type": "text",
+   "stations": [
+    "École Militaire (M8)"
+   ],
+   "content": "Ouvrage technique de référence de l'ingénieur en chef du Métropolitain détaillant le gabarit, les dispositions générales des stations et souterrains (voûtes et tabliers métalliques), la géologie du sous-sol parisien et les procédés de creusement des lignes du premier réseau incluant la ligne 8 (ouverte en 1913).",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "open"
+  },
+  {
+   "url": "https://gallica.bnf.fr/ark:/12148/cb34436465z/date",
+   "title": "Le Génie civil : revue générale des industries françaises et étrangères (collection numérisée)",
+   "publisher": "Bibliothèque nationale de France (Gallica)",
+   "year": 1931,
+   "type": "text",
+   "stations": [
+    "École Militaire (M8)",
+    "Richelieu - Drouot (M8, M9)",
+    "Saint-Sébastien - Froissart (M8)",
+    "Montgallet (M8)",
+    "Michel Bizot (M8)",
+    "Porte Dorée (M8)",
+    "Porte de Charenton (M8)"
+   ],
+   "content": "Collection numérisée de la revue technique de référence contenant les mémoires d'ingénieurs sur la construction du chemin de fer métropolitain de Paris, dont les articles de 1913 sur la ligne 8 et l'étude de Jean Ott (tome XCIX, n° 6, 8 août 1931) consacrée à la construction des lignes n° 8 et n° 9.",
+   "values": [],
+   "access": "free",
+   "license": "Domaine public",
+   "seen": "result"
+  },
+  {
+   "url": "https://structurae.net/fr/ouvrages/pont-metro-de-charenton-maisons-alfort",
+   "title": "Pont-métro de Charenton-Maisons-Alfort (1970)",
+   "publisher": "Structurae",
+   "year": 2026,
+   "type": "data",
+   "stations": [
+    "École Vétérinaire de Maisons-Alfort (M8)"
+   ],
+   "content": "Fiche d'ouvrage d'art décrivant le viaduc métallique sur piles en béton (1968-1970) franchissant la Marne et l'A4 entre deux trémies immédiatement au nord de la station École Vétérinaire de Maisons-Alfort, avec sa géométrie en pente continue commandant le profil en long de l'approche en souterrain.",
+   "values": [
+    "longueur totale du viaduc-métro de Charenton : 199 m",
+    "portée principale : 55,5 m",
+    "portée des deux travées latérales : 30 m",
+    "hauteur moyenne entre le rail et le niveau des eaux : 15,05 m",
+    "pente continue sur l'ouvrage : 41 mm/m"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://web.archive.org/web/20160326065124/http://transportparis.canalblog.com/pages/quand-le-metro-franchit-la-seine/33408149.html",
+   "title": "Quand le métro franchit la Seine (et la Marne : le viaduc de Charenton)",
+   "publisher": "TransportParis (archivé sur Internet Archive)",
+   "year": 2016,
+   "type": "text",
+   "stations": [
+    "École Vétérinaire de Maisons-Alfort (M8)"
+   ],
+   "content": "Dossier technique décrivant les franchissements fluviaux du métro parisien, dont le viaduc de Charenton (achevé en novembre 1969, mis en service le 19 septembre 1970) qui assure la transition en rampe entre Charenton et la station souterraine École Vétérinaire de Maisons-Alfort.",
+   "values": [
+    "longueur totale du viaduc de Charenton : 199 m",
+    "rampe du viaduc de Charenton : 40 ‰",
+    "nombre d'appuis du viaduc : 6 (dont 1 dans le lit de la Marne)"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://structurae.net/structures/10000431",
+   "title": "Paris Métro Line 8 (1913)",
+   "publisher": "Structurae",
+   "year": 2026,
+   "type": "data",
+   "stations": [
+    "École Militaire (M8)",
+    "Richelieu - Drouot (M8, M9)",
+    "Saint-Sébastien - Froissart (M8)",
+    "Montgallet (M8)",
+    "Michel Bizot (M8)",
+    "Porte Dorée (M8)",
+    "Porte de Charenton (M8)",
+    "École Vétérinaire de Maisons-Alfort (M8)",
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Fiche d'infrastructure recensant la chronologie constructive de la ligne 8 (1913, 1931, 1970, 2011), ses stations et ses ouvrages d'art, illustrée de photographies d'ouvrages dont la voûte de Porte de Charenton.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://cpdp.debatpublic.fr/cpdp-extension-tram-paris/docs/pdf/dossier-mo/mo-debat.pdf",
+   "title": "Dossier du maître d'ouvrage — Projet d'extension du tramway de Paris (T3 Est)",
+   "publisher": "Ville de Paris / STIF / Commission nationale du débat public (CNDP)",
+   "year": 2005,
+   "type": "text",
+   "stations": [
+    "Porte de Charenton (M8)",
+    "Porte Dorée (M8)"
+   ],
+   "content": "Dossier officiel du débat public présentant l'insertion du tramway T3 sur le boulevard Poniatowski et l'organisation des pôles d'échanges et correspondances piétonnes entre la surface (T3a) et les accès souterrains de la ligne 8 à Porte de Charenton et Porte Dorée.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.apur.org/sites/default/files/documents/publication/etudes/paris_projet_12.pdf",
+   "title": "Paris-Projet n° 12 — Paris Sud-Est Lyon-Austerlitz-Bercy (le schéma de secteur Seine Sud-Est)",
+   "publisher": "Atelier parisien d'urbanisme (APUR)",
+   "year": 1974,
+   "type": "plan",
+   "stations": [
+    "Porte de Charenton (M8)",
+    "Porte Dorée (M8)",
+    "École Vétérinaire de Maisons-Alfort (M8)"
+   ],
+   "content": "Étude d'urbanisme et de transports de l'APUR comprenant cartes et schémas d'infrastructures du secteur sud-est parisien, analysant la desserte de la ligne 8 aux portes de Paris (Porte Dorée, Porte de Charenton) et son prolongement vers Maisons-Alfort et Créteil.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://www.ratp.fr/decouvrir/patrimoine/les-voutes-des-stations",
+   "title": "Les voûtes des stations",
+   "publisher": "RATP (Patrimoine)",
+   "year": null,
+   "type": "text",
+   "stations": [
+    "École Militaire (M8)",
+    "Porte de Charenton (M8)",
+    "Porte Dorée (M8)"
+   ],
+   "content": "Notice patrimoniale et constructive de l'exploitant expliquant les types d'ouvrages souterrains du métro parisien : voûtes elliptiques en maçonnerie (« anse de panier ») et stations construites à ciel ouvert à faible profondeur sous tablier métallique à poutres et voûtains en brique comme École Militaire.",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "result"
+  },
+  {
+   "url": "https://data.iledefrance-mobilites.fr/explore/dataset/acces/",
+   "title": "Référentiel des arrêts : Accès",
+   "publisher": "Île-de-France Mobilités (Open Data)",
+   "year": 2026,
+   "type": "data",
+   "stations": [
+    "École Militaire (M8)",
+    "Richelieu - Drouot (M8, M9)",
+    "Saint-Sébastien - Froissart (M8)",
+    "Montgallet (M8)",
+    "Michel Bizot (M8)",
+    "Porte Dorée (M8)",
+    "Porte de Charenton (M8)",
+    "École Vétérinaire de Maisons-Alfort (M8)",
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Jeu de données ouvert recensant l'ensemble des accès physiques des stations RATP (identifiants, libellés de voirie, numéros de sorties, statut entrée/sortie et coordonnées exactes en Lambert 93 EPSG:2154 et WGS84) pour toutes les stations de la ligne 8.",
+   "values": [],
+   "access": "free",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "seen": "open"
+  },
+  {
+   "url": "https://www.sortiesdumetro.fr/richelieu-drouot.php",
+   "title": "Richelieu – Drouot : sorties, accès et positionnement sur les quais",
+   "publisher": "SortiesDuMetro.fr",
+   "year": 2026,
+   "type": "plan",
+   "stations": [
+    "Richelieu - Drouot (M8, M9)"
+   ],
+   "content": "Fiche schématique détaillant les 8 sorties de la station Richelieu - Drouot (boulevards Haussmann, Montmartre et des Italiens, rues de Richelieu, Chauchat, Laffitte, Taitbout et Marivaux), les escaliers mécaniques et le positionnement des accès par rapport aux rames des lignes 8 et 9.",
+   "values": [
+    "nombre d'accès/sorties à Richelieu - Drouot : 8"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.sortiesdumetro.fr/ecole-militaire.php",
+   "title": "École Militaire : sorties, accès et positionnement sur les quais",
+   "publisher": "SortiesDuMetro.fr",
+   "year": 2026,
+   "type": "plan",
+   "stations": [
+    "École Militaire (M8)"
+   ],
+   "content": "Fiche schématique détaillant les 3 sorties de la station École Militaire (avenues Bosquet, Duquesne et de La Motte-Picquet, cette dernière dotée d'un escalator) et la position des cheminements de sortie le long des quais de la ligne 8.",
+   "values": [
+    "nombre d'accès/sorties à École Militaire : 3"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.sortiesdumetro.fr/ecole-veterinaire-de-maisons-alfort.php",
+   "title": "École Vétérinaire de Maisons-Alfort : sorties, accès et positionnement sur les quais",
+   "publisher": "SortiesDuMetro.fr",
+   "year": 2026,
+   "type": "plan",
+   "stations": [
+    "École Vétérinaire de Maisons-Alfort (M8)"
+   ],
+   "content": "Fiche schématique recensant les 3 accès de la station École Vétérinaire de Maisons-Alfort (Carrefour de la Résistance, École nationale vétérinaire / Musée Fragonard, avenue du Général-Leclerc avec escalator) et leur répartition par rapport aux quais.",
+   "values": [
+    "nombre d'accès/sorties à École Vétérinaire de Maisons-Alfort : 3"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://books.openedition.org/psorbonne/2415",
+   "title": "Prolonger le métro en banlieue : débats, enjeux politiques et réalisations, 1919-1946",
+   "publisher": "Éditions de la Sorbonne (OpenEdition Books)",
+   "year": 2013,
+   "type": "text",
+   "stations": [
+    "Richelieu - Drouot (M8, M9)",
+    "Porte Dorée (M8)",
+    "Porte de Charenton (M8)"
+   ],
+   "content": "Chapitre d'ouvrage universitaire en libre accès analysant la politique d'extension du métropolitain dans l'entre-deux-guerres et citant la littérature technique d'époque (notamment Jean Ott dans Le Génie civil de 1931 sur la construction des lignes 8 et 9).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.karodaxo.fr/materiel-mf67/le-mf67-ligne-par-ligne/ligne-8/",
+   "title": "Ligne 8 — Historique des prolongements et infrastructures",
+   "publisher": "Karodaxo",
+   "year": 2014,
+   "type": "text",
+   "stations": [
+    "École Militaire (M8)",
+    "Richelieu - Drouot (M8, M9)",
+    "Saint-Sébastien - Froissart (M8)",
+    "Montgallet (M8)",
+    "Michel Bizot (M8)",
+    "Porte Dorée (M8)",
+    "Porte de Charenton (M8)",
+    "École Vétérinaire de Maisons-Alfort (M8)",
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Monographie ferroviaire retraçant les étapes de construction de la ligne 8 (1913, 1928, 1931, 1942, 1970-1974 et 2011), les remaniements d'ouvrages et l'implantation des ateliers de maintenance.",
+   "values": [
+    "surface de l'atelier de Javel reconstruit en partie en sous-sol (1977-1980) : 9 500 m²"
+   ],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://www.facs-patrimoine-ferroviaire.fr/content/historique-des-lignes-du-metro-de-paris",
+   "title": "Historique des lignes du métro de Paris",
+   "publisher": "FACS - Patrimoine Ferroviaire",
+   "year": null,
+   "type": "data",
+   "stations": [
+    "École Militaire (M8)",
+    "Richelieu - Drouot (M8, M9)",
+    "Saint-Sébastien - Froissart (M8)",
+    "Montgallet (M8)",
+    "Michel Bizot (M8)",
+    "Porte Dorée (M8)",
+    "Porte de Charenton (M8)",
+    "École Vétérinaire de Maisons-Alfort (M8)",
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Tableau chronologique complet des dates d'ouverture et de mise en service de chaque tronçon des lignes du métro parisien, permettant de dater précisément chaque ouvrage de la ligne 8 (13 juillet 1913, 30 juin 1928, 5 mai 1931, 5 octobre 1942, 19 septembre 1970, 8 octobre 2011).",
+   "values": [],
+   "access": "free",
+   "license": null,
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Carte_M%C3%A9tro_Paris_Ligne_8_(2011-08).svg",
+   "title": "Carte Métro Paris Ligne 8 (2011-08).svg",
+   "publisher": "Wikimedia Commons",
+   "year": 2020,
+   "type": "plan",
+   "stations": [
+    "École Militaire (M8)",
+    "Richelieu - Drouot (M8, M9)",
+    "Saint-Sébastien - Froissart (M8)",
+    "Montgallet (M8)",
+    "Michel Bizot (M8)",
+    "Porte Dorée (M8)",
+    "Porte de Charenton (M8)",
+    "École Vétérinaire de Maisons-Alfort (M8)",
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Carte vectorielle géographiquement exacte du tracé de la ligne 8 de Balard à Créteil - Pointe du Lac, matérialisant l'emprise des sections souterraines et aériennes ainsi que l'ensemble des stations et correspondances.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Metro_Paris_-_Ligne_8_-_Porte_de_Charenton.jpg",
+   "title": "Metro Paris - Ligne 8 - Porte de Charenton.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": 2009,
+   "type": "photo",
+   "stations": [
+    "Porte de Charenton (M8)"
+   ],
+   "content": "Photographie intérieure en perspective montrant la configuration exceptionnelle de la station Porte de Charenton : quatre voies et deux quais centraux réunis sous une même voûte elliptique de grande portée.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 3.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Station_m%C3%A9tro_Ecole-V%C3%A9t%C3%A9rinaire-de-Maisons-Alfort-_IMG_3677.jpg",
+   "title": "Station métro Ecole-Vétérinaire-de-Maisons-Alfort- IMG 3677.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": 2012,
+   "type": "photo",
+   "stations": [
+    "École Vétérinaire de Maisons-Alfort (M8)"
+   ],
+   "content": "Photographie des volumes intérieurs de la station en boîte d'École Vétérinaire de Maisons-Alfort (1970), illustrant la salle des billets aménagée en mezzanine fermée surplombant directement les voies et réduisant la hauteur sous plafond au centre des quais.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY 3.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Cr%C3%A9teil_Pointe_du_Lac_overzicht.jpg",
+   "title": "Créteil Pointe du Lac overzicht.jpg",
+   "publisher": "Wikimedia Commons",
+   "year": 2011,
+   "type": "photo",
+   "stations": [
+    "Pointe du Lac (M8)"
+   ],
+   "content": "Vue d'ensemble en plongée de la station aérienne de Créteil - Pointe du Lac juste après son ouverture en octobre 2011, montrant la disposition des trois voies, des deux quais (un latéral découvert et un central couvert) et du bâtiment voyageurs.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 3.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Michel_Bizot_(Paris_Metro)",
+   "title": "Category:Michel Bizot (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": 2025,
+   "type": "photo",
+   "stations": [
+    "Michel Bizot (M8)"
+   ],
+   "content": "Dossier photographique systématique (20 fichiers, dont série de 2025) documentant le hall d'accueil, les couloirs d'accès, les escaliers et les quais voûtés de 105 m de la station Michel Bizot.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Montgallet_(Paris_Metro)",
+   "title": "Category:Montgallet (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": 2025,
+   "type": "photo",
+   "stations": [
+    "Montgallet (M8)"
+   ],
+   "content": "Dossier photographique (11 fichiers, dont série de 2025) documentant le hall d'accueil, les couloirs d'accès et les quais voûtés de la station Montgallet sur la ligne 8.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "open"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Saint-S%C3%A9bastien_-_Froissart_(Paris_Metro)",
+   "title": "Category:Saint-Sébastien - Froissart (Paris Metro)",
+   "publisher": "Wikimedia Commons",
+   "year": 2025,
+   "type": "photo",
+   "stations": [
+    "Saint-Sébastien - Froissart (M8)"
+   ],
+   "content": "Dossier photographique (17 fichiers, dont série de 2025) montrant les couloirs d'accès, les revêtements de rénovation (« Renouveau du métro ») et les quais voûtés de la station Saint-Sébastien - Froissart.",
+   "values": [],
+   "access": "free",
+   "license": "CC BY-SA 4.0",
+   "seen": "open"
+  }
+ ],
+ "raw_response": null,
+ "error": "",
+ "duration_s": 1216
+}

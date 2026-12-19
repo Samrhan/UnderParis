@@ -1,0 +1,48 @@
+# Sources nouvelles déclarées par le lecteur de documents, lot genie_civil_1906_m4. Consultation : 2026-12-13.
+# Fichiers ajoutés au dossier déjà inscrit data/raw/archiveorg_geniecivil4819unse/ (Le Génie civil t. XLVIII, 1905-1906).
+# Téléchargés par pipeline.adapters.download (robots.txt d'archive.org respecté, une requête à la fois, délai 3 à 5 s).
+# republiable porte sur le DOCUMENT (D-016) : licence non indiquée par archive.org, donc non republiable par défaut.
+sources:
+- id: archiveorg_geniecivil4819unse_pl26
+  title: 'Le Génie civil, t. XLVIII, n° 25 (21 avril 1906), planche XXVI : profil en long de la ligne n° 4, de la porte de Clignancourt à la porte d''Orléans'
+  url: https://archive.org/details/geniecivil4819unse/page/n509
+  format: images de pages JPEG (vues n509 et n510, 3337 x 4623 px, planche dépliante en deux moitiés)
+  license: inconnue (aucun statut dans les métadonnées archive.org ; publication de 1906)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 817a4f5d8182b5f87edc1134d4ea00bd45aa4e1b1815ba4babe89521349700c8
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4819unse/page_n509.jpg
+  files:
+  - display_name: page_n509.jpg
+    sha256: 817a4f5d8182b5f87edc1134d4ea00bd45aa4e1b1815ba4babe89521349700c8
+  - display_name: page_n510.jpg
+    sha256: 59166f8a654a896a2544c5dcc16e4bc4db169eace5bea4d5cb71449f381587cc
+  note: Les planches XXV à XXIX sont reliées après la p. 424 (vues n504 à n515, feuillets sans folio). XXV = n505-n506 (plan), XXVI = n509-n510, XXVII = n513-n514
+    (déjà téléchargées par le Documentaliste m5). Les faits portent source_id archiveorg_geniecivil4819unse.
+  expected_contribution: ordonnées du rail et du terrain de toute la ligne 4
+- id: archiveorg_geniecivil4819unse_scandata
+  title: Le Génie civil t. XLVIII, archive.org, fichier scandata.xml (types et dimensions des feuillets)
+  url: https://archive.org/download/geniecivil4819unse/geniecivil4819unse_scandata.xml
+  format: XML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 414a5d33bd160920f59be5fc934137b71842e87c8ecb393714447ed976a74ab4
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4819unse/geniecivil4819unse_scandata.xml
+  note: Sert à localiser les feuillets hors texte (feuillets plus larges, sans folio). Vue n = feuillet scandata - 5 (carte de couleur et 4 feuillets supprimés).
+- id: archiveorg_geniecivil4819unse_apercus
+  title: Le Génie civil t. XLVIII, aperçus réduits (scale=8) des vues n504 à n515
+  url: https://archive.org/details/geniecivil4819unse/page/n504
+  format: JPEG réduits (385 x 578 px), 12 fichiers apercu_n5NN_scale8.jpg
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: cd85f49489ee94897c4a6b9cec1391ac54e41be39f206ca4c8178237ac110d2d
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4819unse/apercu_n504_scale8.jpg
+  note: Identification des planches avant téléchargement en pleine résolution ; empreintes dans les fichiers .sha256 voisins.

@@ -1,0 +1,81 @@
+# Entités du lot histolab_rer_a_coupes (lecteur de documents, campagne D-021).
+# Sources : bulletin d'information et de documentation de la RATP (portail ratp.histolab.fr, droits réservés,
+# republiable: non) : brochure RER de novembre 1971, numéros de nov.-déc. 1971, sept.-oct. 1972 et sept.-oct. 1977.
+# ENTITES.yaml ne couvre que le pôle Châtelet-Les Halles : seule clh_pole est employée (tableau des appareils).
+# Ailleurs `entites` est vide et `station_id` porte l'identifiant de data/interim/document_campaign/etat.json
+# (gare_de_lyon, nation, opera, havre_caumartin) ou des lots voisins (auber, charles_de_gaulle_etoile,
+# chatelet_les_halles), selon la convention des lots documentaliste. ENTITES.yaml n'est pas modifié.
+sources:
+- histolab_ratp_per001_197111_brochure
+- histolab_ratp_per001_197111
+- histolab_ratp_per001_197209
+- histolab_ratp_per001_197709
+entities_used:
+- clh_pole
+station_ids_used: [auber, opera, havre_caumartin, charles_de_gaulle_etoile, nation, gare_de_lyon, chatelet_les_halles]
+proposed_entities:
+- id: auber_couloir_opera
+  display_name: Galeries superposées des trottoirs roulants Auber - Opéra (supérieure « vers RER », inférieure « du RER »)
+  type: corridor
+  alias: [E - Galeries superposées des trottoirs roulants, deux couloirs superposés à sens unique, auber_couloir_opera]
+  station: auber
+  note: proposé aussi par le lot auber_couloirs ; niveaux 12,50 et 8,50 (schéma 197209 p. 30, repère non dit)
+- id: auber_couloir_havre_caumartin
+  display_name: Correspondance Auber - Havre-Caumartin (lignes 3 et 9)
+  type: corridor
+  alias: [H - Correspondance avec les lignes 3 et 9 à HAVRE-CAUMARTIN]
+  station: auber
+  note: ni longueur ni largeur écrites
+- id: auber_ouvrage_mathurins
+  display_name: Ouvrage des accès principaux Auber-Mathurins
+  type: access
+  alias: [B - Accès principaux d'entrée et sortie, ouvrage Auber-Mathurins, 7 sous-sols d'un immeuble bordant la rue Auber]
+  station: auber
+- id: auber_salle_haussmann
+  display_name: Salle de répartition Haussmann
+  type: hall
+  alias: [C - Salle de répartition Haussmann, salle Haussmann]
+  station: auber
+- id: auber_mezzanines
+  display_name: Mezzanines d'Auber (centrale et d'extrémité)
+  type: hall
+  alias: [Mezzanine, Mezzanine centrale, Mezzanine d'extrémité côté Opéra]
+  station: auber
+  note: plancher (11,50) dans le repère de la coupe ; largeur 17,00 m
+- id: opera_salle_recette
+  display_name: Salle de recette (salle de contrôle unique) d'Opéra
+  type: hall
+  alias: [SALLE DE RECETTE, salle de contrôle]
+  station: opera
+- id: nation_raccordement_1_2
+  display_name: Raccordement de service entre les lignes 1 et 2 à Nation
+  type: track
+  alias: [RACCORDEMENT DE SERVICE ENTRE LES LIGNES 1 ET 2]
+  station: nation
+  note: rail (43,05)
+- id: nation_raccordement_2_9
+  display_name: Raccordement de service entre les lignes 2 et 9 à Nation
+  type: track
+  alias: [RACCORDEMENT DE SERVICE ENTRE LES LIGNES 2 ET 9]
+  station: nation
+  note: rail (42,89)
+- id: gdl_ouvrage_commun
+  display_name: Ouvrage commun RATP/SNCF de Gare de Lyon (5 niveaux)
+  type: zone
+  alias: [ouvrage « Gare de Lyon », ouvrage commun RATP - SNCF]
+  station: gare_de_lyon
+- id: gdl_salle_echanges
+  display_name: Salle d'échanges commune RER/SNCF de Gare de Lyon
+  type: hall
+  alias: [SALLE D'ÉCHANGES, SALLE DES ECHANGES]
+  station: gare_de_lyon
+- id: gdl_acces_bercy
+  display_name: Accès Bercy de Gare de Lyon
+  type: access
+  alias: [Accès Bercy]
+  station: gare_de_lyon
+- id: etoile_collecteur_marceau
+  display_name: Collecteur Marceau (égout) sous la station Charles de Gaulle - Étoile du RER A
+  type: zone
+  alias: [Collecteur — Marceau]
+  station: charles_de_gaulle_etoile

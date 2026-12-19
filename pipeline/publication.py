@@ -108,7 +108,9 @@ def verify() -> list[str]:
         if not p.exists():
             continue
         if f.endswith(".parquet"):
-            d = pq.read_table(p).drop_columns([c for c in pq.read_schema(p).names if c == "geometry"]).to_pandas()
+            sch = pq.read_schema(p)    # geometries (geometry, or WKB under another name): no text to check
+            binary = [c for c in sch.names if c == "geometry" or str(sch.field(c).type) in ("binary", "large_binary")]
+            d = pq.read_table(p).drop_columns(binary).to_pandas()
             for c in d.columns:
                 if c == "geometry" or pd.api.types.is_numeric_dtype(d[c]) or pd.api.types.is_bool_dtype(d[c]):
                     continue

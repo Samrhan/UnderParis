@@ -1,0 +1,131 @@
+# Propositions pour le Modeleur : pôle republique (République, lignes 3, 5, 8, 9, 11). Documentaliste, 2026-12-13.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/republique_equipements_faits.jsonl (rep_eq_001 à rep_eq_046) et faits plus anciens
+# cités par leur identifiant (m3_094, m3_095, m3_106, v4_f019, campagne_m5_019, cp_m10m14_f075, cp_m10m14_005,
+# cp_m10m14_f054, cp_m10m14_f055, gc42_b_011, gc42_b_018, m01_m04_f036, navp_033). Aucune valeur mesurée sur un dessin.
+#
+# Ordre vertical écrit (de haut en bas) : salle de contrôle (B1, rep_eq_045) ; ligne 5 ; lignes 8 et 9 ; ligne 3 ; ligne 11.
+#   L5 au-dessus de L3 (m3_094, rep_eq_017) ; L5 au-dessus du tunnel L11 (rep_eq_037) ; L8/L9 au-dessus du tunnel L3
+#   (rep_eq_038) ; L9 sous L5 et au-dessus de L3 et L11 (v4_f019) ; L3 au-dessus de L11 (m3_106) ; L11 sous L3, L8/L9 et
+#   L5 (rep_eq_012). L8 sous L5 : non écrit pour L8 elle-même (L8 et L9 sont côte à côte, rep_eq_039).
+#   OpenStreetMap : quais L5 et L9 (et deux quais sans nom, probablement L8) au level -2, L3 au level -3, L11 au level -4 :
+#   même ordre, mais L5 et L8/L9 au même level (les textes mettent L9 sous L5 : désaccord de finesse, gardé).
+# Écarts chiffrés écrits sur une même figure : rail L5 30,12 / rail L3 23,52 (profil L3 du Génie civil 1902-1903, projet,
+#   gc42_b_018 / gc42_b_011) : 6,60 m (sigma 1 m, la cote L5 est un point de croisement). Rail L11 20,26 sous un terrain à
+#   35,50-35,68 (profil RGCF 1935, cp_m10m14_005, f054, f055) : environ 15,2-15,4 m de rail sous le terrain (différence sur
+#   la même figure). Les deux figures n'ont pas le même repère : on ne compare pas 23,52 et 20,26.
+
+propositions:
+
+- id: rep_salle_billets_1904
+  link_kind: hall
+  station: republique
+  display_name: salle de distribution des billets de 1904 (accès du terre-plein Est)
+  written:
+    - "22,80 m de long, 13 m de large, 2,20 m de haut (rep_eq_002, rep_eq_003, rep_eq_004 ; état de 1908)"
+    - "sous terre-plein et chaussée, à côté du souterrain de la ligne 3, couverte d'un tablier métallique : premier niveau sous la voirie (rep_eq_005, rep_eq_006)"
+    - "desservie par un escalier de 9 m de large né sur le terre-plein Est de la place (rep_eq_001)"
+    - "accès conçus pour desservir aussi la station de la ligne 5 (rep_eq_011)"
+  assumed: "position exacte (est de la place, le long de la ligne 3 : côté nord ou sud non écrit) ; ce qu'elle est devenue (une des deux « salles de recettes » de 1968, rep_eq_022 ? non écrit) ; level OSM -1 supposé"
+  osm: "OSM décrit au level -1 quatorze couloirs et des pièces sans nom (indoor=room, levels « -1;-2 », « 0;-1 ») ; aucune salle nommée. Une salle de cette taille au level -1 près de l'avenue de la République serait à rapprocher avant tout ajout."
+  action: annoter_ou_ajouter_apres_verification
+
+- id: rep_passerelle_m3_1904
+  link_kind: link
+  station: republique
+  display_name: couloir de 4 m puis passerelle voûtée au-dessus de la station de la ligne 3, escaliers vers les quais
+  written:
+    - "couloir de 4 m de large né sur la face de la salle où débouche l'escalier d'accès, parallèle à l'escalier jusqu'à la culée de la station, puis retour d'angle (rep_eq_007)"
+    - "passerelle établie sur la station, voûtée (rep_eq_008)"
+    - "côté quai direction Pont de Levallois (« Courcelles ») : deux escaliers de 2,65 m, l'un d'entrée, l'autre de sortie, entrant par des baies du piédroit (rep_eq_009)"
+    - "côté quai direction Gallieni (« Ménilmontant ») : un escalier de 3 m, entrée par une baie du piédroit (rep_eq_010)"
+  assumed: "longueur du couloir, nombre de marches, dénivelée (non écrits) ; existence actuelle"
+  osm: "OSM a des escaliers et couloirs entre les levels -1 et -3 autour des quais L3 ; ne pas doubler : annoter (largeurs écrites, date 1904)."
+  action: annoter
+
+- id: rep_salle_correspondance_1968
+  link_kind: hall
+  station: republique
+  display_name: salle de correspondance sous les voies de la ligne 5 (carrefour souterrain, 1968)
+  written:
+    - "10 m sur 6,60 m (rep_eq_024, rep_eq_025), mise en service le 13 octobre 1968"
+    - "sous les voies de la ligne 5 (rep_eq_026) ; ancienne « zone de convergence » des couloirs vers L5 Pantin et L11 Mairie des Lilas (rep_eq_018)"
+    - "carrefour de sept couloirs de 3 ou 4 m vers les quais des diverses lignes (rep_eq_027)"
+  assumed: "position en plan sous la station L5 (nord-ouest de la place, rep_eq_042) ; niveau : sous le quai L5 de l'ordre de 5,12 m si l'escalier mécanique de 1974 vers le quai Pantin part de cette salle (rep_eq_033 ; rapprochement non écrit) ; level OSM entre -2 et -3"
+  osm: "Pas de salle nommée dans OSM ; des couloirs de levels -2 et -3 et des pièces « -2;-3 », « -3;-2 » occupent probablement cet emplacement. Vérifier avant ajout ; sinon annoter le couloir central."
+  action: annoter_ou_ajouter_apres_verification
+
+- id: rep_couloirs_l11_mairie_des_lilas
+  link_kind: link
+  station: republique
+  display_name: deux couloirs à sens unique vers le quai L11 direction Mairie des Lilas
+  written:
+    - "ancien couloir unique de 3 m (rep_eq_029)"
+    - "second couloir de 4 m et 80 m, ouvert en 1968 (rep_eq_028 ; projet 1967 identique, rep_eq_021)"
+    - "partent de la salle sous la ligne 5 (rep_eq_018, rep_eq_027)"
+    - "escalier mécanique de 7,68 m d'élévation à République pour la ligne 11 en 1935 (cp_m10m14_f075), un seul appareil"
+  assumed: "le couloir de 80 m descend vers L11 (la plus profonde) : dénivelée non écrite ; que l'escalier de 7,68 m soit sur ce trajet n'est pas écrit (sur le plan de 1935, un libellé « Escalier mécanique » est près de la tête de la station L11, rep_eq_014)"
+  osm: "OSM : couloirs de level -3 et -4 vers les quais L11 (« Métro 11 - Mairie des Lilas », level -4) et un seul escalier mécanique (level -1;-3). Ne pas doubler un couloir existant : annoter la longueur écrite (80 m) sur le couloir OSM correspondant ; tracer le second couloir seulement si OSM n'en a qu'un."
+  action: annoter
+  disagreements: []
+
+- id: rep_acces_quai_l5_pantin
+  link_kind: link
+  station: republique
+  display_name: accès au quai L5 direction Bobigny (« Pantin ») depuis les correspondances
+  written:
+    - "projet 1967 : nouveau couloir de 3 m sur 14 m (rep_eq_019, rep_eq_020)"
+    - "bilan 1968 : deux escaliers de 3 m au lieu d'un (rep_eq_030)"
+    - "1974 : escalier mécanique compact de 5,12 m d'élévation aboutissant au quai Pantin (rep_eq_033)"
+  assumed: "l'escalier mécanique est installé dans l'un des deux escaliers de 3 m (« appareils compacts installés dans des escaliers de quais ») ; dénivelée salle de correspondance - quai L5 = 5,12 m (supposé)"
+  disagreements:
+    - "1967 annonce un couloir de 14 m, 1968 décrit deux escaliers : objets peut-être successifs (couloir puis escaliers), gardés tous les deux"
+  osm: "Quai OSM « Métro 5 - Bobigny » au level -2 ; escaliers OSM vers ce quai à vérifier. Annoter la dénivelée écrite (5,12 m) sur la volée correspondante."
+  action: annoter
+
+- id: rep_acces_quai_l9_pont_de_sevres
+  link_kind: link
+  station: republique
+  display_name: escalier mécanique vers le quai L9 direction Pont de Sèvres
+  written:
+    - "appareil compact de 4,16 m d'élévation, 29 octobre 1974, pour les correspondances des lignes 3, 5, 8 et 11 (rep_eq_032, rep_eq_034)"
+  assumed: "part des couloirs de correspondance (niveau sous les quais L8/L9 ?) et monte au quai ; position le long du quai non écrite"
+  osm: "Le seul escalier mécanique d'OSM est noté level -1;-3 : ce n'est pas celui-ci a priori. Ajouter un escalier mécanique supposé dans l'escalier de quai L9 Pont de Sèvres, ou annoter si OSM en décrit un."
+  action: annoter_ou_ajouter_apres_verification
+
+- id: rep_sortie_l8_l9_rue_du_temple
+  link_kind: link
+  station: republique
+  display_name: escalier mécanique de sortie des lignes 8 et 9 vers la place, côté rue du Temple
+  written:
+    - "escalier mécanique compact, débouché extérieur, 15 juillet 1974 (rep_eq_031, rep_eq_034)"
+  assumed: "hauteur ; correspond probablement à l'accès n° 2 « Rue du Temple » (Wikipédia, liste des accès) : rapprochement non écrit"
+  osm: "Accès OSM côté rue du Temple à vérifier ; annoter « escalier mécanique de sortie (1974) »."
+  action: annoter
+
+- id: rep_salles_recettes
+  link_kind: hall
+  station: republique
+  display_name: deux salles de recettes (entrée-sortie), réseau de couloirs séparé des correspondances
+  written:
+    - "deux salles de recettes ; couloirs quais-salles entièrement séparés des couloirs de correspondance (rep_eq_022, 1968)"
+    - "salle de contrôle au premier sous-sol (B1) dans le tableau de Wikipédia EN (rep_eq_045)"
+  assumed: "emplacements (l'une est sans doute la salle de 1904, rep_salle_billets_1904) ; dimensions"
+  osm: "Rien de nommé ; OSM décrit des couloirs de level -1 et des pièces « 0;-1 » (trémies d'accès). Annoter seulement."
+  action: annoter
+
+- id: rep_escaliers_mecaniques_historique
+  link_kind: annotation
+  station: republique
+  display_name: chronologie des escaliers mécaniques et ascenseurs
+  written:
+    - "1910 : premiers ascenseurs du réseau (m3_095) ; ascenseur annoncé de la ligne 3 à la ligne 5 (rep_eq_016)"
+    - "1931 : premiers escaliers mécaniques modernes à République (rep_eq_036)"
+    - "1935 : un escalier mécanique de 7,68 m pour la ligne 11 (cp_m10m14_f075) ; deux libellés sur le plan (rep_eq_014)"
+    - "1974 : L8 (juillet, sortie rue du Temple), L9 (octobre, 4,16 m), L5 (novembre, 5,12 m) (rep_eq_031 à rep_eq_034)"
+    - "1975-1976 : appareil(s) ancien(s) remplacé(s), ligne 3 (rep_eq_035)"
+    - "2026-2034 : réaménagement ligne par ligne, accès et couloirs touchés (rep_eq_044, navp_033)"
+  assumed: "état actuel du parc (nombre d'escaliers mécaniques aujourd'hui non écrit ; station non accessible, aucun ascenseur actuel écrit)"
+  osm: "OSM : un seul escalier mécanique au pôle. Les textes en écrivent au moins quatre (1935, 1974 x3) : manque probable dans OSM."
+  action: annoter

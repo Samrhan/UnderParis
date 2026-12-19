@@ -50,15 +50,17 @@ def render(pdf: str | Path, page: int, dest: Path, dpi: int = 110) -> Path:
 
 
 def read_folder(source_id: str, images: dict[str, Path], question: str, model: str = MODEL, delay_s: int = 540,
-                 meta: dict | None = None) -> dict:
+                 meta: dict | None = None, intro: str | None = None) -> dict:
     """Copies the images (name -> file) into a temporary folder and has the agent answer. Logs the call."""
     with tempfile.TemporaryDirectory(prefix="agy_") as tmp:
         sha = {}
         for display_name, src in images.items():
             shutil.copy(src, Path(tmp) / display_name)
             sha[display_name] = hashlib.sha256(Path(src).read_bytes()).hexdigest()
-        prompt = (f"This folder contains {len(images)} image(s) ({', '.join(sorted(images))}) taken from a document "
-                  "public. Ouvre chaque image. " + question + CONSIGNE)
+        if intro is None:
+            intro = (f"This folder contains {len(images)} image(s) ({', '.join(sorted(images))}) taken from a document "
+                     "public. Ouvre chaque image. ")
+        prompt = intro + question + CONSIGNE
         t0 = time.time()
         try:
             r = subprocess.run(["agy", "-p", prompt, "--model", model, "--sandbox", "--print-timeout", f"{delay_s}s",
@@ -105,7 +107,49 @@ def json_of(text: str):
     return None
 
 
+# ------------------------------------------------------------------------------------------------ recherche (D-021)
+SEARCHES = ROOT / "data/interim/agy/recherches"
+INSTRUCTIONS_SEARCH = (
+    " You may and must search the web. Search only for PUBLIC documents, freely viewable without an account."
+    " Do not write any file, do not download anything into this folder, do not write any script, do not contact anyone and do not fill in"
+    " any form. Do not invent any address: list only documents that you actually opened or saw in"
+    " search results, and say which of the two (field `seen`). Answer only with JSON: a list of objects"
+    " {\"url\", \"titre\", \"editeur\", \"annee\", \"type\" (plan, coupe, profil, texte, photo, donnees), \"stations\" (list),"
+    " \"contenu\" (what useful content the document holds, one or two sentences), \"valeurs\" (depths, altitudes or lengths"
+    " read, with the measured object; empty list otherwise), \"acces\" (libre, compte requis, inconnu), \"licence\" (if stated),"
+    " \"vu\" (ouvert or resultat)}.")
+
+
+def search(batch: str, question: str, model: str = "gemini-4-neon-high", delay_s: int = 1500) -> dict:
+    """Web document search delegated to Antigravity (D-021). Nothing from the repository or the user is
+    sent: only the question, which concerns public structures only. The result is a list of LEADS:
+    each document is then downloaded by the project's tools (robots.txt respected, data/raw/, SHA-256) or, if
+    the host refuses robots, added to the list for the user to download (D-020). No value reported here
+    enters the model without reading the document itself."""
+    SEARCHES.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="agy_rech_") as tmp:
+        t0 = time.time()
+        try:
+            r = subprocess.run(["agy", "-p", question + INSTRUCTIONS_SEARCH, "--model", model, "--sandbox",
+                                "--print-timeout", f"{delay_s}s", "--output-format", "text"],
+                               cwd=tmp, capture_output=True, text=True, timeout=delay_s + 120)
+            exit = r.stdout.strip()
+            err = r.stderr.strip()[-400:] if r.returncode or "AGY_ERROR" in r.stderr + r.stdout else ""
+        except subprocess.TimeoutExpired:
+            exit, err = "", "timeout exceeded"
+    docs = json_of(exit) if exit else None
+    e = {"date": time.strftime("%Y-%m-%dT%H:%M:%S"), "batch": batch, "model": model, "question": question,
+         "documents": docs if isinstance(docs, list) else None, "raw_response": None if isinstance(docs, list) else exit,
+         "error": err, "duration_s": round(time.time() - t0)}
+    (SEARCHES / f"{batch}.json").write_text(json.dumps(e, ensure_ascii=False, indent=1) + "\n")
+    return e
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
+    if a and a[0] == "search":
+        out = search(a[1], a[2])
+        print(f"{a[1]}: {len(out['documents'] or [])} document(s), {out['duration_s']} s, error: {out['error'] or 'none'}")
+        sys.exit(0)
     out = read_page(a[0], a[1], int(a[2]), a[3], int(a[4]) if len(a) > 4 else 110)
     print(out["response"] or out["error"])

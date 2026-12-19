@@ -1,0 +1,381 @@
+# Contrôles écrits des pôles : ce que des TEXTES publics écrivent de la hauteur ou de l'ordre des espaces, comparé au modèle.
+# Lue par pipeline/export/hub_interiors.py (controler_ecrits) ; contrôlée par tests/test_contributions_agy_hubs.py.
+#
+# Règles :
+# - C'est un CONTRÔLE : rien n'est imposé, aucun quai, aucun rail, aucun plancher ne bouge. L'écart est rapporté
+#   (poles.json, clé `controles_ecrits` ; reports/hub_interiors.md) ; désaccord au-delà de 1 m ou ordre non tenu.
+# - `dz` : altitude du modèle de `haut` moins celle de `bas`, comparée à une valeur écrite (`dz`, avec `sigma` si elle est
+#   approchée), à une borne (`dz_min` pour « plus de X », `dz_max` pour un fond de fouille ou « X au plus ») ou à une plage
+#   (`dz_min` et `dz_max` : catégories des livrets d'accessibilité RATP, peu profonde <= 6 m, moyenne 6 à 7,5 m,
+#   très profonde > 7,5 m ; jamais lues comme une valeur).
+# - `ordre` : ordre vertical écrit, `haut` au-dessus de `bas` ; tenu si le modèle le respecte.
+# - `niveau` : niveau nommé par une numérotation écrite (`niveau_ecrit`), seulement dans un `groupe` dont l'étage 0 est
+#   écrit comme la rue (`objet: {sol: ...}`) : Saint-Lazare M14 (« Niveau 0 Cour de Rome ») et Pont Cardinet (« Étage 0 :
+#   sortie 1 »). Une numérotation d'ascenseur n'est jamais convertie en altitude : le level OSM et l'altitude du modèle sont
+#   rapportés, avec la hauteur moyenne par niveau qu'ils impliquent depuis la rue.
+# - Bouts : {sol: <station>} sol de référence de l'échelle des niveaux (relief IGN) ; {quai: <ligne>, station} quais d'une
+#   ligne ; {quai_id} quai précis ; {osm: <id OSM d'un objet du pôle>, sommet} ; {salle_doc: <id de salles_documentees.yaml>}.
+# - Faits : identifiants des fichiers data/interim/*/ ; les faits lus par Antigravity (agy_ap_*) doivent être retenus par le
+#   Vérificateur (apports_agy_retenus.jsonl, D-031) ; leur source, page et citation courte sont reprises au suivi.
+# - Les faits qui serviraient aux altitudes du RAIL ne passent pas par ici comme appuis : ils ne sont que comparés.
+
+checks:
+
+# ------------------------------------------------------------------ Saint-Lazare, ligne 14 (fiche d'ascenseurs RATP)
+- {id: sl_m14_niveau_rue, hub: saint_lazare_auber_opera, type: floor_level, group: sl_m14, object: {ground: saint_lazare}, written_floor_level: 0,
+   zero: "« (Niveau 0) Cour de Rome » : l'étage 0 est la rue", facts: [agy_ap_0225], text: "niveau 0 : Cour de Rome (sortie 1)"}
+- id: sl_m14_niveau_salle
+  hub: saint_lazare_auber_opera
+  type: floor_level
+  group: sl_m14
+  object: {osm: "osm:way:683348985"}
+  written_floor_level: -4
+  facts: [agy_ap_0223, agy_ap_0224]
+  text: "niveau -4 : salle au-dessus des quais de la ligne 14 (« Devant le 10 de l'horloge au sol »)"
+  matching: "supposé : l'espace OSM (indoor=area, level -3, 208 m²) à l'aplomb des quais M14 et un level au-dessus d'eux est rapproché de la salle du niveau -4 ; OSM numérote les quais -4 (écrit -5) : même décalage d'un niveau"
+- {id: sl_m14_niveau_quais, hub: saint_lazare_auber_opera, type: floor_level, group: sl_m14, object: {platform_id: "osm:way:680572853"}, written_floor_level: -5,
+   facts: [agy_ap_0221], text: "niveau -5 : quai de la ligne 14 (« Niveau -5 [quai] »)"}
+- id: sl_m14_ordre_salle_quais
+  hub: saint_lazare_auber_opera
+  type: order
+  top: {osm: "osm:way:683348985"}
+  bottom: {platform_id: "osm:way:680572853"}
+  facts: [agy_ap_0224]
+  text: "« la salle au-dessus des quais de la ligne 14 »"
+  matching: "supposé (même espace OSM que sl_m14_niveau_salle)"
+
+# ------------------------------------------------------------------ Auber (RER A)
+- id: auber_ordre_rer_a_m3
+  hub: saint_lazare_auber_opera
+  type: order
+  top: {platform: M3, station: opera}
+  bottom: {platform: RER A, station: auber}
+  facts: [agy_ap_0211, agy_ap_0212, opus_projets_correspondances_131]
+  text: "ascenseur pour « descendre au RER A depuis le quai M3 direction Levallois »"
+- id: auber_ordre_salle_quai
+  hub: saint_lazare_auber_opera
+  type: order
+  top: {hall_doc: auber_salle_echanges}
+  bottom: {platform: RER A, station: auber}
+  facts: [agy_ap_0216, agy_ap_0217]
+  text: "ascenseurs de la queue et de la tête de quai RER A (étage 0) à la salle d'échange (étage 1)"
+- id: auber_profondeur_rer_a
+  hub: saint_lazare_auber_opera
+  type: dz
+  top: {ground: auber}
+  bottom: {platform: RER A, station: auber}
+  dz: 30
+  sigma: 5
+  facts: [agy_ap_0098]
+  text: "« this 30-metre underneath the busy city centre » : cavité de la gare, repère non écrit (quai ou fond) ; valeur ronde"
+
+# ------------------------------------------------------------------ Pont Cardinet (ligne 14, fiche d'ascenseurs RATP)
+- {id: pc_niveau_rue, hub: pont_cardinet, type: floor_level, group: pc_ascenseurs, object: {ground: pont_cardinet}, written_floor_level: 0,
+   zero: "« Étage 0 : sortie 1 (Rue Cardinet) » : l'étage 0 est la rue", facts: [agy_ap_0543], text: "étage 0 : sortie 1 (rue Cardinet)"}
+- id: pc_niveau_salle
+  hub: pont_cardinet
+  type: floor_level
+  group: pc_ascenseurs
+  object: {osm: "osm:node:8238115763", vertex: true}
+  written_floor_level: -1
+  facts: [agy_ap_0542, agy_ap_0546]
+  text: "étage -1 : salle des échanges (haut des ascenseurs vers les quais)"
+  matching: "supposé : le haut de l'ascenseur OSM vers les quais (pc_ascenseurs_quais) est rapproché de la salle des échanges"
+- {id: pc_niveau_quais, hub: pont_cardinet, type: floor_level, group: pc_ascenseurs, object: {platform: M14, station: pont_cardinet}, written_floor_level: -3,
+   facts: [agy_ap_0544, agy_ap_0545], text: "étage -3 : quais M14 direction Aéroport d'Orly et Saint-Denis"}
+- id: pc_ordre_salle_quais
+  hub: pont_cardinet
+  type: order
+  top: {osm: "osm:node:8238115763", vertex: true}
+  bottom: {platform: M14, station: pont_cardinet}
+  facts: [agy_ap_0547, agy_ap_0548]
+  text: "ascenseurs de la salle des échanges (étage -1) aux quais M14 (étage -3)"
+
+# ------------------------------------------------------------------ La Défense
+- {id: ldf_ordre_rer_a_rer_e, hub: la_defense, type: order, top: {platform: RER A, station: la_defense_grande_arche},
+   bottom: {platform: RER E, station: la_defense_grande_arche}, facts: [agy_ap_0013], text: "gare RER E « beneath the A14 motorway, the metro and RER A »"}
+- {id: ldf_ordre_m1_rer_e, hub: la_defense, type: order, top: {platform: M1, station: la_defense_grande_arche},
+   bottom: {platform: RER E, station: la_defense_grande_arche}, facts: [agy_ap_0013], text: "gare RER E « beneath the A14 motorway, the metro and RER A »"}
+- id: ldf_profondeur_rer_e
+  hub: la_defense
+  type: dz
+  top: {ground: la_defense_grande_arche}
+  bottom: {platform: RER E, station: la_defense_grande_arche}
+  dz_min: 36
+  facts: [agy_ap_0012]
+  text: "« Located more than 36 metres below ground » : borne minimale ; « ground » est sans doute la dalle, pas le relief IGN"
+  note: "Le sol de référence de l'échelle est le relief IGN : si la dalle est plus haute, l'écart est surestimé d'autant."
+- id: ldf_ordre_salle_sous_dalle
+  hub: la_defense
+  type: order
+  top: {ground: la_defense_grande_arche}
+  bottom: {osm: "osm:relation:13748517"}
+  facts: [agy_ap_0071]
+  text: "« la salle d'échanges comme l'espace de circulation sous la dalle »"
+  matching: "supposé : même surface OSM que ldf_salle_echanges"
+
+# ------------------------------------------------------------------ Porte Maillot (RER E)
+- id: pm_profondeur_rer_e_min
+  hub: porte_maillot
+  type: dz
+  top: {ground: porte_maillot}
+  bottom: {platform: RER E, station: porte_maillot}
+  dz_min: 30
+  facts: [agy_ap_0147]
+  text: "« build our station at a depth of more than 30 metres » : borne minimale de la gare"
+- id: pm_profondeur_rer_e_max
+  hub: porte_maillot
+  type: dz
+  top: {ground: porte_maillot}
+  bottom: {platform: RER E, station: porte_maillot}
+  dz_max: 35
+  facts: [agy_ap_0043]
+  text: "hall à ciel ouvert « de 35 mètres de profondeur » : fond de la boîte, le quai est au-dessus (borne maximale)"
+
+# ------------------------------------------------------------------ Gare de Lyon
+- id: gdl_fouille_rer_d
+  hub: gare_de_lyon
+  type: dz
+  top: {ground: gare_de_lyon}
+  bottom: {platform: RER D, station: gare_de_lyon}
+  dz_max: 23
+  facts: [agy_ap_0413]
+  text: "ouvrage commun : « excavation down to 23 M » ; fond de fouille, le quai RER D est au-dessus (borne maximale)"
+
+# ------------------------------------------------------------------ Gare d'Austerlitz
+- id: aus_profondeur_m10
+  hub: gare_d_austerlitz
+  type: dz
+  top: {ground: gare_d_austerlitz}
+  bottom: {platform: M10, station: gare_d_austerlitz}
+  dz: 10
+  sigma: 3
+  facts: [agy_ap_0246, agy_ap_0341]
+  text: "« en souterrain à 10 mètres de profondeur » (deux pages RATP, un seul texte) ; objet (quai ou rail) non dit, valeur ronde"
+- {id: aus_ordre_m5_m10, hub: gare_d_austerlitz, type: order, top: {platform: M5, station: gare_d_austerlitz}, bottom: {platform: M10, station: gare_d_austerlitz},
+   facts: [agy_ap_0248, agy_ap_0343, agy_ap_0339], text: "« en hauteur de la 5, la correspondance avec la ligne 10 » se fait en souterrain"}
+
+# ------------------------------------------------------------------ Stalingrad
+- id: sta_viaduc_m2
+  hub: stalingrad
+  type: dz
+  top: {platform: M2, station: stalingrad}
+  bottom: {ground: stalingrad}
+  dz_min: 5
+  facts: [agy_ap_0267]
+  text: "viaduc de la ligne 2 « placé à plus de 5 mètres de hauteur » : borne minimale (le quai est au niveau du tablier ou au-dessus)"
+- {id: sta_ordre_m2_m5, hub: stalingrad, type: order, top: {platform: M2, station: stalingrad}, bottom: {platform: M5, station: stalingrad},
+   facts: [agy_ap_0266, agy_ap_0268], text: "quais de la ligne 2 aériens, ceux des lignes 5 et 7 souterrains"}
+- {id: sta_ordre_m2_m7, hub: stalingrad, type: order, top: {platform: M2, station: stalingrad}, bottom: {platform: M7, station: stalingrad},
+   facts: [agy_ap_0266, agy_ap_0268], text: "quais de la ligne 2 aériens, ceux des lignes 5 et 7 souterrains"}
+
+# ------------------------------------------------------------------ Bastille
+- {id: bas_ordre_m1_m5, hub: bastille, type: order, top: {platform: M1, station: bastille}, bottom: {platform: M5, station: bastille},
+   facts: [agy_ap_0325, agy_ap_0326], text: "station aérienne de la ligne 1 ; quais de la ligne 5 souterrains, à voûte elliptique"}
+
+# ------------------------------------------------------------------ Livrets d'accessibilité RATP (plages rue - quai)
+# Seules les stations d'un pôle exporté sont contrôlées ici ; les autres sont listées au rapport du Modeleur (altitudes du
+# rail, non intégrées).
+- id: livret_kleber_m6
+  hub: kleber
+  type: dz
+  top: {ground: kleber}
+  bottom: {platform: M6, station: kleber}
+  dz_min: 6
+  dz_max: 7.5
+  facts: [agy_ap_0273]
+  text: "livret d'accessibilité RATP M6, p. 5 : catégorie « Station de moyenne profondeur », moyenne profondeur (6 à 7,5 m) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_pasteur_m6
+  hub: pasteur
+  type: dz
+  top: {ground: pasteur}
+  bottom: {platform: M6, station: pasteur}
+  dz_max: 6
+  facts: [agy_ap_0284]
+  text: "livret d'accessibilité RATP M6, p. 14 : catégorie « Station peu profonde », peu profonde (6 m au plus) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_dugommier_m6
+  hub: dugommier
+  type: dz
+  top: {ground: dugommier}
+  bottom: {platform: M6, station: dugommier}
+  dz_min: 6
+  dz_max: 7.5
+  facts: [agy_ap_0301]
+  text: "livret d'accessibilité RATP M6, p. 27 : catégorie « Station de moyenne profondeur », moyenne profondeur (6 à 7,5 m) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_felix_faure_m8
+  hub: felix_faure
+  type: dz
+  top: {ground: felix_faure}
+  bottom: {platform: M8, station: felix_faure}
+  dz_min: 6
+  dz_max: 7.5
+  facts: [agy_ap_0308]
+  text: "livret d'accessibilité RATP M8, p. 6 : catégorie « Station de moyenne profondeur », moyenne profondeur (6 à 7,5 m) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_filles_du_calvaire_m8
+  hub: filles_du_calvaire
+  type: dz
+  top: {ground: filles_du_calvaire}
+  bottom: {platform: M8, station: filles_du_calvaire}
+  dz_min: 6
+  dz_max: 7.5
+  facts: [agy_ap_0310]
+  text: "livret d'accessibilité RATP M8, p. 20 : catégorie « Station de moyenne profondeur », moyenne profondeur (6 à 7,5 m) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_saint_sebastien_froissart_m8
+  hub: saint_sebastien_froissart
+  type: dz
+  top: {ground: saint_sebastien_froissart}
+  bottom: {platform: M8, station: saint_sebastien_froissart}
+  dz_min: 6
+  dz_max: 7.5
+  facts: [agy_ap_0311]
+  text: "livret d'accessibilité RATP M8, p. 21 : catégorie « Station de moyenne profondeur », moyenne profondeur (6 à 7,5 m) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_chemin_vert_m8
+  hub: chemin_vert
+  type: dz
+  top: {ground: chemin_vert}
+  bottom: {platform: M8, station: chemin_vert}
+  dz_min: 6
+  dz_max: 7.5
+  facts: [agy_ap_0312]
+  text: "livret d'accessibilité RATP M8, p. 22 : catégorie « Station de moyenne profondeur », moyenne profondeur (6 à 7,5 m) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_ledru_rollin_m8
+  hub: ledru_rollin
+  type: dz
+  top: {ground: ledru_rollin}
+  bottom: {platform: M8, station: ledru_rollin}
+  dz_min: 6
+  dz_max: 7.5
+  facts: [agy_ap_0314]
+  text: "livret d'accessibilité RATP M8, p. 24 : catégorie « Station de moyenne profondeur », moyenne profondeur (6 à 7,5 m) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_jacques_bonsergent_m5
+  hub: jacques_bonsergent
+  type: dz
+  top: {ground: jacques_bonsergent}
+  bottom: {platform: M5, station: jacques_bonsergent}
+  dz_max: 6
+  facts: [agy_ap_0365]
+  text: "livret d'accessibilité RATP M5, p. 15 : catégorie « Station peu profonde », peu profonde (6 m au plus) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_saint_marcel_m5
+  hub: saint_marcel
+  type: dz
+  top: {ground: saint_marcel}
+  bottom: {platform: M5, station: saint_marcel}
+  dz_max: 6
+  facts: [agy_ap_0371]
+  text: "livret d'accessibilité RATP M5, p. 23 : catégorie « Station peu profonde », peu profonde (6 m au plus) de la rue au quai ; plage, pas une valeur"
+
+- id: livret_pont_neuf_m7
+  hub: pont_neuf
+  type: dz
+  top: {ground: pont_neuf}
+  bottom: {platform: M7, station: pont_neuf}
+  dz_min: 6
+  dz_max: 7.5
+  facts: [agy_ap_0383]
+  text: "livret d'accessibilité RATP M7, p. 22 : catégorie « Station de moyenne profondeur », moyenne profondeur (6 à 7,5 m) de la rue au quai ; plage, pas une valeur"
+
+# ================================================================== lot Opus (D-031) : faits lus par Opus, retenus par le Vérificateur
+# Cotes sans repère écrit : seule leur DIFFÉRENCE entre (même document, même page), clé `cotes: [haut, bas]` ; la dénivelée
+# est calculée au chargement (pipeline/export/hub_interiors.py, dz_des_cotes), jamais recopiée ni convertie en NGF.
+
+# ------------------------------------------------------------------ Gare de l'Est (plaquette de 1931 ; dossier d'objectifs 2015)
+- id: gde_cotes_pas_perdus_1931
+  hub: gare_de_l_est
+  type: dz
+  top: {ground: gare_de_l_est}
+  bottom: {osm: "osm:relation:6037970"}
+  elevations: [opus_anciens_b_027, opus_anciens_b_028]
+  sigma: 0.5
+  facts: [opus_anciens_b_027, opus_anciens_b_028, opus_anciens_b_029, opus_anciens_b_024]
+  text: "plaquette de 1931, p. 69 : vestibule (45.73) et salle des pas perdus (42.13), repère non écrit : 3,60 m par différence"
+  matching: "supposé : le vestibule (quai de tête) est rapproché du sol de référence de l'échelle (relief IGN) ; la salle des pas perdus souterraine d'OSM (relation 6037970, nommée) de celle de 1931 (2 250 m² écrits)"
+- id: gde_ordre_pas_perdus_m7
+  hub: gare_de_l_est
+  type: order
+  top: {osm: "osm:relation:6037970"}
+  bottom: {platform: M7, station: gare_de_l_est}
+  facts: [opus_anciens_b_031]
+  text: "plaquette de 1931 : la salle des pas perdus est au-dessus de la voûte du métropolitain (ligne 7)"
+- id: gde_ordre_m5_m4
+  hub: gare_de_l_est
+  type: order
+  top: {platform: M5, station: gare_de_l_est}
+  bottom: {platform: M4, station: gare_de_l_est}
+  facts: [opus_projets_correspondances_026, opus_projets_correspondances_028, opus_projets_correspondances_025]
+  text: "dossier d'objectifs EOLE 2015, p. 90 : niveau -2 quais des métros 5 et 7, niveau -3 quais du métro 4"
+- id: gde_ordre_m7_m4
+  hub: gare_de_l_est
+  type: order
+  top: {platform: M7, station: gare_de_l_est}
+  bottom: {platform: M4, station: gare_de_l_est}
+  facts: [opus_projets_correspondances_026, opus_projets_correspondances_028]
+  text: "dossier d'objectifs EOLE 2015, p. 90 : niveau -2 quais des métros 5 et 7, niveau -3 quais du métro 4"
+
+# ------------------------------------------------------------------ Gare du Nord (dossier d'objectifs EOLE 2015, p. 85)
+- {id: gdn_niveau_rue, hub: gare_du_nord, type: floor_level, group: gdn, object: {ground: paris_gare_du_nord}, written_floor_level: 0,
+   zero: "« la Gare du Nord se compose de 5 niveaux » : +1 gare routière, surface, -1, -2, -3 ; la surface est l'étage 0",
+   facts: [opus_projets_correspondances_001], text: "surface (étage 0 des 5 niveaux écrits)"}
+- {id: gdn_niveau_quais_rer, hub: gare_du_nord, type: floor_level, group: gdn, object: {platform: "RER B", station: paris_gare_du_nord}, written_floor_level: -3,
+   facts: [opus_projets_correspondances_005], text: "niveau -3 : quais RER B / D"}
+- {id: gdn_niveau_quais_m5, hub: gare_du_nord, type: floor_level, group: gdn, object: {platform: M5, station: gare_du_nord}, written_floor_level: -3,
+   facts: [opus_projets_correspondances_006], text: "niveau -3 : quais de la ligne 5"}
+
+# ------------------------------------------------------------------ Val de Fontenay (schéma de principe 2019, p. 76, fig. 65)
+- id: vdf_cotes_rer_e_rer_a
+  hub: val_de_fontenay_rer_a
+  type: dz
+  top: {platform: "RER E", station: val_de_fontenay}
+  bottom: {platform: "RER A", station: val_de_fontenay_rer_a}
+  elevations: [opus_m1_val_de_fontenay_012, opus_m1_val_de_fontenay_013]
+  sigma: 0.3
+  facts: [opus_m1_val_de_fontenay_012, opus_m1_val_de_fontenay_013, opus_m1_val_de_fontenay_014, opus_m1_val_de_fontenay_016]
+  text: "fig. 65 : quais RER E 64,4 m, quai 1 RER A « environ 57,9 m » (NGF non écrit) : 6,5 m par différence, Dh = 6,5 écrit"
+  note: "désaccord entre sources gardé : v4_ra_f014 met les quais du RER E à 62 m ; aucune valeur absolue n'est prise"
+- {id: vdf_ordre_rer_e_rer_a, hub: val_de_fontenay_rer_a, type: order, top: {platform: "RER E", station: val_de_fontenay},
+   bottom: {platform: "RER A", station: val_de_fontenay_rer_a}, facts: [opus_m1_val_de_fontenay_016],
+   text: "« entre les quais du RER A et ceux du RER E aériens »"}
+
+# ------------------------------------------------------------------ ligne 14 nord (dossier de presse 2020, p. 6 à 8)
+- {id: pc_profondeur_quai_m14, hub: pont_cardinet, type: dz, top: {ground: pont_cardinet}, bottom: {platform: M14, station: pont_cardinet},
+   dz: 20, sigma: 1.0, facts: [opus_projets_correspondances_139, opus_projets_correspondances_151], text: "« 20 mètres de profondeur de quai » ; station sur 3 niveaux"}
+- {id: pdc_profondeur_quai_m14, hub: porte_de_clichy, type: dz, top: {ground: porte_de_clichy}, bottom: {platform: M14, station: porte_de_clichy},
+   dz: 26, sigma: 1.0, facts: [opus_projets_correspondances_142, opus_projets_correspondances_153], text: "« 26 mètres de profondeur de quai » ; construite sur 7 niveaux"}
+- {id: so_profondeur_quai_m14, hub: saint_ouen, type: dz, top: {ground: saint_ouen}, bottom: {platform: M14, station: saint_ouen},
+   dz: 18.3, sigma: 1.0, facts: [opus_projets_correspondances_145], text: "« 18,3 mètres de profondeur de quai »"}
+- {id: mso_profondeur_quai_m14, hub: mairie_de_saint_ouen, type: dz, top: {ground: mairie_de_saint_ouen}, bottom: {platform: M14, station: mairie_de_saint_ouen},
+   dz: 21, sigma: 1.0, facts: [opus_projets_correspondances_148, opus_projets_correspondances_156], text: "« 21 mètres de profondeur de quai » ; station sur cinq niveaux"}
+
+# ------------------------------------------------------------------ dénivelés voirie / quai (délibération STIF 256, AVP L15 Sud, état 2014)
+- {id: pds_denivele_voirie_quai, hub: pont_de_sevres, type: dz, top: {ground: pont_de_sevres}, bottom: {platform: M9, station: pont_de_sevres},
+   dz: 7, sigma: 1.0, facts: [opus_projets_correspondances_032, opus_projets_correspondances_034], text: "« Dénivelé voirie/quai : environ 7m » ; station sous la gare routière"}
+- {id: vla_denivele_voirie_quai, hub: villejuif_louis_aragon, type: dz, top: {ground: villejuif_louis_aragon}, bottom: {platform: M7, station: villejuif_louis_aragon},
+   dz: 8, sigma: 1.0, facts: [opus_projets_correspondances_070, opus_projets_correspondances_067], text: "« Dénivelé voirie/quai de l'ordre de 8m » ; salle des billets au niveau -1"}
+
+# ------------------------------------------------------------------ Auber (Informes de la Construcción, 1972)
+- {id: auber_fouille_rer_a, hub: saint_lazare_auber_opera, type: dz, top: {ground: auber}, bottom: {platform: "RER A", station: auber},
+   dz_max: 36, facts: [opus_projets_correspondances_130, opus_projets_correspondances_127, opus_projets_correspondances_128],
+   text: "fouille de 39 m de large et 19 m de haut, « à 36 m sous la chaussée » : borne haute de la profondeur des quais",
+   note: "dimensions 39 × 19 × 230 m (1972) contre 40 × 20 × 250 m (v4_ra_f001 à 003) : les deux gardées, aucune retenue"}
+
+# ------------------------------------------------------------------ ligne 11 (Bulletin du Muséum, 1936) et ligne 9 (Génie civil, 1921)
+- {id: hdv_ordre_m1_m11, hub: hotel_de_ville, type: order, top: {platform: M1, station: hotel_de_ville}, bottom: {platform: M11, station: hotel_de_ville},
+   facts: [opus_anciens_b_004], text: "« le passage sous la ligne N° 1 abaisse le radier »"}
+- {id: rep_ordre_m3_m11, hub: republique, type: order, top: {platform: M3, station: republique}, bottom: {platform: M11, station: republique},
+   facts: [opus_anciens_b_005], text: "la ligne 11 « passe sous les quatre autres lignes souterraines » de République"}
+- {id: rep_ordre_m5_m11, hub: republique, type: order, top: {platform: M5, station: republique}, bottom: {platform: M11, station: republique},
+   facts: [opus_anciens_b_005], text: "la ligne 11 « passe sous les quatre autres lignes souterraines » de République"}
+- {id: rep_ordre_m8_m11, hub: republique, type: order, top: {platform: M8, station: republique}, bottom: {platform: M11, station: republique},
+   facts: [opus_anciens_b_005, opus_travaux_livrets_057], text: "la ligne 11 « passe sous les quatre autres lignes souterraines » de République"}
+- {id: rep_ordre_m9_m11, hub: republique, type: order, top: {platform: M9, station: republique}, bottom: {platform: M11, station: republique},
+   facts: [opus_anciens_b_005], text: "la ligne 11 « passe sous les quatre autres lignes souterraines » de République"}
+- {id: cda_ordre_m7_m9, hub: chaussee_d_antin_la_fayette, type: order, top: {platform: M7, station: chaussee_d_antin_la_fayette},
+   bottom: {platform: M9, station: chaussee_d_antin_la_fayette}, facts: [opus_anciens_a_030], text: "« Trocadéro-Opéra passe sous la ligne n° 7 »"}

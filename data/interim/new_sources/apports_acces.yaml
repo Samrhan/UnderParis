@@ -1,0 +1,34 @@
+# Sources du lot apports_acces (jeux ouverts déposés par l'utilisateur). Ne modifie pas SOURCES.yaml.
+- id: apport_paris_plan-de-voirie-acces-pietons-metro-et-parkings
+  title: Plan de voirie - Accès piétons Métro et Parkings
+  url: https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plan-de-voirie-acces-pietons-metro-et-parkings/exports/geojson
+  format: application/json; charset=utf-8
+  license: http://opendatacommons.org/licenses/odbl/
+  republishable: yes
+  date: '2026-12-13'
+  sha256: de67d7079312f0dda83434ff0c4058cb4bb3e9507bf114e33302d05886afa5b3
+  access_state: ok
+  file: data/raw/apport_utilisateur/opendata.paris.fr__plan-de-voirie-acces-pietons-metro-et-parkings.geojson
+  note: Fourni par l'utilisateur (D-022). Employé par pipeline.export.contributed_accesses (accès confirmés, emprises, accès ajoutés).
+- id: apport_idfm_acces
+  title: 'Référentiel des arrêts : Accès'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/acces/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 0ff3506b0101dd3d0f9948278d1f7549294bf2274d1614fd4fce335e765c082b
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__acces.geojson
+  note: Fourni par l'utilisateur (D-022). Employé par pipeline.export.contributed_accesses (accès confirmés, emprises, accès ajoutés).
+- id: apport_idfm_relations-acces
+  title: 'Référentiel des arrêts : Relations accès'
+  url: https://data.iledefrance-mobilites.fr/explore/dataset/relations-acces/export/
+  format: application/json; charset=utf-8
+  license: Licence Ouverte v2.0 (Etalab)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 4508a0f61944327e982d21cb3dcd8c6d0e29d6d44251b1ffac952b281af853d6
+  access_state: ok
+  file: data/raw/apport_utilisateur/data.iledefrance-mobilites.fr__relations-acces.geojson
+  note: Fourni par l'utilisateur (D-022). Employé par pipeline.export.contributed_accesses (accès confirmés, emprises, accès ajoutés).

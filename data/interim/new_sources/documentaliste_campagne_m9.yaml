@@ -1,0 +1,210 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots m9_1 et m9_2 (stations de la ligne 9).
+# Consultation : 2026-12-13. acces : ok / inaccessible (robots.txt, 401, 403, filtre anti-robots ou hôte fermé) / introuvable (404).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Non redéclarés car déjà au registre : articles Wikipédia FR des stations et de la ligne 9 (wikipedia_fr, cache data/raw/wikipedia/fr/),
+# archiveorg_biostor-270058 (Soyer 1933, notice géologique du prolongement à Pont de Sèvres : ses pages M9 sont exploitées ici pour la première fois).
+sources:
+- id: cdn_paris_ratp_la_muette_etancheite_2022
+  title: 'RATP, « Travaux d''étanchéité RATP station La Muette », présentation au conseil de quartier La Muette Sud (15/04/2021), publiée par la Ville de Paris'
+  url: https://cdn.paris.fr/paris/2022/01/21/615cac4fd485249c96d63e9e8fef6531.pdf
+  format: PDF (28 pages, texte et photos)
+  license: inconnue (document RATP diffusé par la Ville de Paris)
+  republishable: non
+  date: '2026-12-13'
+  sha256: f8e978ea7ec94bead1316743e578c65f3498932e5b80847f873060dded965eb8
+  access: ok
+  access_state: ok
+  file: data/raw/cdn_paris_ratp_la_muette_etancheite_2022/document.pdf
+  layer: interiors
+  note: 'p. 5 : tranchée couverte de 81 ml, couverture métallique (17 poutres jumelées, 8 entretoises, 7 voûtains) sur deux culées
+    jointes par un radier incurvé ; deux voies, deux quais latéraux ; sous l''avenue Mozart du n° 2 au n° 12. Piste Antigravity vérifiée
+    (adresse juste ; la valeur 81 m annoncée est exacte).'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page: 5
+    nature: constitution de l'ouvrage (texte et schéma)
+  - page: 13-19
+    nature: plans de situation et phasage sur l'avenue Mozart (emprise de la station)
+- id: api_paris_ratp_m9_ventilation_porte_montreuil_robespierre_2019
+  title: 'RATP, avis aux riverains : renforcement d''un ouvrage de ventilation dans le tunnel Porte de Montreuil - Robespierre (avril-novembre 2019)'
+  url: https://www.api-site.paris.fr/paris/public/2019%2F3%2FM9_Porte%20de%20Montreuil%20-%20Robespierre_Ventilation_AvrNov19.pdf
+  format: PDF (1 page)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 09b5c5662e2881b103add8c9b6f442a3da80c9c96212e6ba9684f553b5bb87a4
+  access: ok
+  access_state: ok
+  file: data/raw/api_paris_ratp_m9_ventilation_porte_montreuil_robespierre_2019/avis.pdf
+  layer: interiors
+  note: Ouvrage de ventilation existant en interstation, emprise place de la Porte de Montreuil côté Montreuil. Aucune cote.
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page: 1
+    nature: opinion
+- id: montreuil_croix_de_chavaux_presentation_2023
+  title: 'Ville de Montreuil, réaménagement de la place de la Croix-de-Chavaux, présentation publique du 3 octobre 2023 (maîtrise d''œuvre Osty et associés / Anyoji Beltrando)'
+  url: https://www.montreuil.fr/sites/default/files/medias/document/2025/05/Presentation%20publique%203%20octobre%202023%20.pdf
+  format: PDF (29 pages)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: e1bd36fec7ce541a8d084e3fddad6a8a0a9aab35fd4a01ef32b7a4d883097da5
+  access: ok
+  access_state: ok
+  file: data/raw/montreuil_croix_de_chavaux_presentation_2023/presentation.pdf
+  layer: interiors
+  note: 'p. 28 : plan des réseaux avec « emprise du métro » (station sous la rue de Paris et la place, rameau vers la rue de Vincennes,
+    départ sous le boulevard Rouget-de-Lisle). Lecture seule, aucun tracé repris. Le reste concerne la surface.'
+  expected_contribution: plans
+  useful_pages:
+  - page: 28
+    nature: plan des réseaux souterrains et emprise du métro
+- id: gpe_pm_1_143_143733
+  title: 'Société du Grand Paris, fiche « Gare Pont de Sèvres, 2018-2025, 7 ans de construction » (mai 2021)'
+  url: https://www.grandparisexpress.fr/sites/default/files/2022-10/pm_1_143_143733-w6coktw13y.pdf
+  format: PDF (2 pages)
+  license: inconnue (droits réservés SGP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: fbef70fe5886e8fc7c3c2edaa1aaeb3ed8e690a5195330f3a852bd1d2d004d89
+  access: ok
+  access_state: ok
+  file: data/raw/gpe_pm_1_143_143733-w6coktw13y/doc.pdf
+  layer: interiors
+  note: 'p. 2 : parois moulées de 1,5 m sur 45 m de profondeur, 22 000 m3 de béton, 9 850 m2 d''espaces, couloir de correspondance
+    dans le calendrier. Aucune cote de quai.'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page: 2
+    nature: méthode de construction et chiffres de la gare
+- id: gpe_pm_1_142_142974
+  title: 'Société du Grand Paris, « Notre nouveau métro : la ligne 15 Sud à Boulogne-Billancourt » (avril 2021)'
+  url: https://www.grandparisexpress.fr/sites/default/files/2022-10/pm_1_142_142974-lquqwg79m5.pdf
+  format: PDF (3 pages)
+  license: inconnue (droits réservés SGP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6b29cf57bf814d667f128d9810f41a1d620b0f62130de8677344048e13c9b138
+  access: ok
+  access_state: ok
+  file: data/raw/gpe_pm_1_142_142974-lquqwg79m5/doc.pdf
+  layer: interiors
+  note: 'p. 2 : gare sous le quai Georges-Gorse, couloir souterrain sous le rond-point du Pont de Sèvres vers la ligne 9 ; puits Trapèze de 40 m.'
+  expected_contribution: plans
+  useful_pages:
+  - page: 2
+    nature: carte et texte d'implantation
+- id: gpe_pm_1_150_150729
+  title: 'Société du Grand Paris, Courrier du chantier n° 3, gare Pont de Sèvres (octobre 2021)'
+  url: https://www.grandparisexpress.fr/sites/default/files/2022-10/pm_1_150_150729-m63j8v8yxo.pdf
+  format: PDF (5 pages)
+  license: inconnue (droits réservés SGP)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 595742b00bbc7d488fdc781d04fe1aa0ab7eb407ce427c20fc2a2afcfefc099c
+  access: ok
+  access_state: ok
+  file: data/raw/gpe_pm_1_150_150729-m63j8v8yxo/doc.pdf
+  layer: interiors
+  note: 'p. 1 et 4 : 3 niveaux souterrains ; zone du couloir de correspondance construite dans la gare routière (plancher puis dalle
+    de couverture), adaptation des espaces RATP de la ligne 9 à partir de 2022.'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page: 4
+    nature: interconnexion avec la ligne 9
+- id: web_pop_merimee_acr0000726
+  title: 'POP, notice Mérimée ACR0000726 « Station Alma-Marceau de la ligne 9 du métropolitain » (label Architecture contemporaine remarquable)'
+  url: https://pop.culture.gouv.fr/notice/merimee/ACR0000726
+  format: HTML
+  license: non vérifiée (ministère de la Culture ; même traitement que web_pop_merimee_acr0000727)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 878dcd907875c8b4877c71ed167cd15f822404fb5d387457cc4f77825dbbe2d2
+  access: ok
+  access_state: ok
+  file: data/raw/web_pop_merimee_acr0000726/page.html
+  layer: interiors
+  note: Décor Motte-Andreu des quais (1974) ; rien sur les volumes ni les niveaux. Aucun fait retenu.
+  expected_contribution: texte descriptif
+- id: histolab_notice_3t65
+  title: 'Archives RATP (Histolab), notice de l''article 3T65 « Stations Rue de Billancourt et Place Marcel Sembat » (1942-1953)'
+  url: https://ratp.histolab.fr/index.php/stations-rue-de-billancourt-et-place-marcel-sembat
+  format: HTML (notice archivistique ; documents non numérisés)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 61b06059ef1917308543614bc6ba0ca8480536c281574569d0c7befa6c799c87
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_notice_3t65/page.html
+  layer: interiors
+  note: Dossiers de dommages de guerre (bombardements des 4 avril et 15 septembre 1943) avec plans et coupes, consultables seulement
+    aux archives. Signale l'existence de coupes de Billancourt, Marcel Sembat et Pont de Sèvres. Aucun fait.
+  expected_contribution: texte descriptif
+- id: histolab_notice_6d25
+  title: 'Archives RATP (Histolab), notice de l''article 6D25 « Ligne 9 : généralités et prolongements » (1904-1951)'
+  url: https://ratp.histolab.fr/index.php/ligne-9-generalites-et-prolongements
+  format: HTML (notice archivistique ; documents non numérisés)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 54d721581ca93057838a2ab03603952eaaadc342c2282e755ae78616ee7c246d
+  access: ok
+  access_state: ok
+  file: data/raw/histolab_notice_6d25/page.html
+  layer: interiors
+  note: Six ouvrages d'aération du prolongement Porte de Saint-Cloud - Pont de Sèvres, ascenseurs (1933), accès de l'Exposition de 1937 ;
+    documents non en ligne. Aucun fait.
+  expected_contribution: texte descriptif
+- id: openedition_psorbonne_2415
+  title: 'OpenEdition Books, Éditions de la Sorbonne, chapitre sur l''extension du métropolitain en banlieue (selon Antigravity)'
+  url: https://books.openedition.org/psorbonne/2415
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (filtre anti-robots Anubis ; page de vérification enregistrée sans contenu, non déclarée comme document)
+  file: null
+  note: Ajouté à a_telecharger.jsonl. La valeur « 0,60 m de couverture » annoncée par Antigravity n'est pas reprise.
+- id: gallica_genie_civil_1921_biette_ligne9
+  title: 'L. Biette, Le Génie civil t. LXXVIII n° 12 et 13 (1921) : ligne Porte de Saint-Cloud - Trocadéro - Opéra (2 parties et planche II)'
+  url: https://gallica.bnf.fr/ark:/12148/bpt6k64900724/f1.vertical
+  format: inconnu
+  license: domaine public probable (conditions Gallica)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (gallica.bnf.fr 403 aux robots ; volume 1921 absent d'archive.org)
+  file: null
+  note: Adresses Antigravity non vérifiables ; ajoutées à a_telecharger.jsonl. Autre adresse annoncée https://gallica.bnf.fr/ark:/12148/bpt6k6490073j/f3.vertical.
+  expected_contribution: coupes cotées
+- id: gallica_annales_ponts_1934_bardout_pont_de_sevres
+  title: 'G. Bardout, note sur l''exécution de la station Pont de Sèvres, Annales des Ponts et Chaussées, 1934 (selon Antigravity)'
+  url: https://gallica.bnf.fr/ark:/12148/bpt6k1342375c/f115
+  format: inconnu
+  license: domaine public probable (conditions Gallica)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (gallica.bnf.fr 403 aux robots)
+  file: null
+  note: Existence plausible (Soyer 1933 cite Bardout, ingénieur en chef des travaux). Ajouté à a_telecharger.jsonl.
+  expected_contribution: coupes cotées
+- id: bhvp_coupes_geologiques_prolongement_ligne9_montreuil
+  title: 'BHVP, « Chemin de fer métropolitain. Coupes géologiques. Prolongement de la ligne n° 9 de la porte de Montreuil »'
+  url: https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000856049/0020/v0001
+  format: image numérisée
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (bibliotheques-specialisees.paris.fr 403 aux robots)
+  file: null
+  note: Ajouté à a_telecharger.jsonl. Peut porter le profil en long Porte de Montreuil - Mairie de Montreuil.
+  expected_contribution: profils en long

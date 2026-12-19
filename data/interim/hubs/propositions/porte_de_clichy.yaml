@@ -1,0 +1,205 @@
+# Propositions pour le Modeleur : pôle porte_de_clichy (M13, M14 depuis 2021, RER C).
+# Documentaliste, lot maillot_clichy_equipements, 2026-12-14.
+# Une entrée par salle ou liaison que les faits permettent de décrire : ce qui est ÉCRIT (avec les faits), ce qui reste
+# SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/maillot_clichy_equipements_faits.jsonl (mcl_eq_040 à mcl_eq_085) et faits plus anciens
+# cités par leur identifiant (m121314_*, rer_c_c_032, l14n_*, apport_divers_*). Aucune valeur mesurée sur un dessin.
+# Station du modèle : porte_de_clichy pour les trois lignes (quelques faits anciens portent porte_de_clichy_14).
+#
+# Ce qu'OpenStreetMap décrit (extrait data/raw/osm/poles_lot_12.json) : room « salle d'échanges » au level -4
+# (way 896218523) ; quais M14 (ref 14) au level -5 ; quais RER C « Quai A » et « Quai B » au level -3 ; pièces aux levels
+# -1 et -2 ; ascenseurs « -1;-4 » (3), « 0;-5 » (2), « -3;-2;-1;0 » (2) ; quais M13 sans level ; une composante isolée
+# « Tribunal de Paris » aux levels -1 et -4. Le modèle exporte 115 objets (3 salles, 65 couloirs, 22 escaliers,
+# 20 escaliers mécaniques, 5 ascenseurs) et suppose une liaison M14 - M13 de 6,2 m (reports/hub_interiors.md).
+#
+# Niveaux nommés de la station M14 (écrits, du haut vers le bas) : rue (trois accès) ; 1er et 2e niveaux intermédiaires ;
+# 3e niveau = niveau d'échange, avec la correspondance M13 ; niveau des mezzanines ; niveau des quais (m121314_055, _056,
+# mcl_eq_059). Rapprochement avec OSM (supposé, non écrit) : salle d'échange = level -4 ? Ce n'est pas le 3e sous la rue
+# si l'on compte à partir du level 0 = rue ; l'écart d'un niveau peut venir du niveau supplémentaire de la version « sept
+# niveaux » (mcl_eq_051). Ne pas convertir.
+# Altitudes NGF écrites (Travaux, 2015) : nappe 24 m NGF à 8 m de profondeur (mcl_eq_075) ; fond de fouille de la station
+# entre -1,1 et -3,2 m NGF (mcl_eq_077, _078). Aucune altitude écrite pour les quais ou les salles.
+
+propositions:
+
+- id: pcy_m14_salle_echange
+  link_kind: hall
+  station: porte_de_clichy
+  display_name: salle d'échange de la station M14 (3e niveau, au-dessus des quais)
+  written:
+    - "3e niveau d'échange avec la correspondance pour la ligne 13 (m121314_056, mcl_eq_059)"
+    - "le lien entre les trois accès et la correspondance M13 se fait au niveau de la salle d'échange (mcl_eq_067)"
+    - "située au-dessus des quais de la ligne 14 (mcl_eq_055)"
+  assumed: "emprise (dans la boîte de 120 x 20 m, mcl_eq_070) ; hauteur ; niveau en mètres (aucune cote)"
+  disagreements:
+    - "six niveaux (m121314_055, chroniques) contre sept (Wikipédia, mcl_eq_051) : change le rang de la salle par rapport à la rue"
+  osm: "Décrite : room « salle d'échanges », level -4 (way 896218523)."
+  action: annoter (nom et rôle écrits) ; ne pas doubler
+
+- id: pcy_m14_mezzanines
+  link_kind: hall
+  station: porte_de_clichy
+  display_name: niveau des mezzanines (entre la salle d'échange et les quais M14)
+  written:
+    - "le niveau des mezzanines et le niveau des quais (mcl_eq_059)"
+  assumed: "forme et emprise ; probablement des passerelles au-dessus des quais"
+  disagreements: []
+  osm: "Pas de pièce nommée entre les levels -4 et -5."
+  action: ne pas ajouter de salle sans emprise ; annoter la séquence des niveaux
+
+- id: pcy_m14_quais
+  link_kind: hall
+  station: porte_de_clichy
+  display_name: quais de la ligne 14
+  written:
+    - "quais de 4,30 m x 120 m, dissymétriques (mcl_eq_068, m121314_057)"
+    - "quais à 26 m de profondeur (Wikipédia d'après le dossier RATP 2014, état projeté) (mcl_eq_052)"
+    - "fouille de 33 m ; fond de fouille entre -1,1 et -3,2 m NGF (mcl_eq_076 à _078) ; profondeur imposée par le passage sous le RER C et sous la boucle M13 (mcl_eq_074)"
+  assumed: "altitude des quais (aucune cote écrite ; 26 m sous un sol vers 32 m NGF donnerait environ 6 m NGF : déduction, à ne pas présenter comme écrite)"
+  disagreements: []
+  osm: "Décrits (level -5)."
+  action: annoter la profondeur écrite (26 m, projet)
+
+- id: pcy_m14_hall_principal
+  link_kind: hall
+  station: porte_de_clichy
+  display_name: accueil principal en « espace cathédrale » sur trois niveaux
+  written:
+    - "espace cathédrale sur trois niveaux, escaliers fixes et mécaniques superposés (mcl_eq_063)"
+    - "accès principal : un escalier fixe, deux escaliers mécaniques et une batterie d'ascenseurs desservant directement les quais (mcl_eq_061, mcl_eq_062)"
+  assumed: "emprise ; position (puits Bessières ou Berthier : le nom du puits de l'accès principal n'est pas écrit)"
+  disagreements: []
+  osm: "Ascenseurs 0;-5 (deux) : cohérents avec « desservent directement les quais ». Ne pas doubler."
+  action: annoter
+
+- id: pcy_m14_acces_principal
+  link_kind: link
+  station: porte_de_clichy
+  display_name: accès principal de la station M14 et ses équipements
+  written:
+    - "un escalier fixe, deux escaliers mécaniques et une batterie d'ascenseurs jusqu'aux quais (mcl_eq_061, mcl_eq_062)"
+    - "puits d'accès TGI et Bessières : fond de fouille vers 20 m sous le terrain naturel (mcl_eq_079)"
+  assumed: "rattachement de l'accès principal au puits Bessières (non écrit)"
+  written_height_differences_m: []
+  disagreements: []
+  osm: "À apparier aux escaliers et ascenseurs existants."
+  action: annoter
+
+- id: pcy_m14_acces_tribunal
+  link_kind: link
+  station: porte_de_clichy
+  display_name: accès Tribunal de Paris (puits circulaire TGI, salle d'accueil secondaire au 1er sous-sol)
+  written:
+    - "un escalier fixe et deux escaliers mécaniques (mcl_eq_064)"
+    - "salle d'accueil secondaire au 1er sous-sol, dans un « puits circulaire » (mcl_eq_065)"
+    - "accès n° 5 complété par deux ascenseurs sur le parvis Robert-Badinter (mcl_eq_056)"
+    - "fond de fouille du puits TGI vers 20 m sous le terrain naturel (mcl_eq_079)"
+    - "couloir d'accès au puits TGI passant sous la boucle M13 ; rameau de 19 m traité par congélation (mcl_eq_082)"
+  assumed: "longueur totale du couloir TGI (19 m n'en est qu'un tronçon) ; niveau du couloir (proche du fond du puits ?)"
+  disagreements: []
+  osm: "Composante « Tribunal de Paris » isolée (levels -1 et -4) : la salle d'accueil au 1er sous-sol correspond probablement au level -1, le couloir au level -4. Relier cette composante au reste du pôle par le couloir TGI (passant sous la boucle M13)."
+  action: relier (liaison documentée ; longueur supposée, au moins 19 m)
+
+- id: pcy_m14_acces_berthier
+  link_kind: link
+  station: porte_de_clichy
+  display_name: troisième accès (bd Berthier), en trémie ouverte
+  written:
+    - "un escalier fixe et un escalier mécanique montant (mcl_eq_066)"
+    - "puits Berthier : fond de fouille à 14 m sous le terrain naturel (mcl_eq_080)"
+  assumed: "niveau du couloir vers la station (moins profond que les deux autres puits)"
+  disagreements: []
+  osm: "À apparier."
+  action: annoter
+
+- id: pcy_m14_couloirs_acces
+  link_kind: link
+  station: porte_de_clichy
+  display_name: trois couloirs souterrains entre les ouvrages d'accès et la station M14, franchissant la boucle M13
+  written:
+    - "trois ouvrages d'accès reliés à la station par trois couloirs souterrains ; deux ouvrages en correspondance avec la ligne 13 (mcl_eq_071, mcl_eq_072)"
+    - "les couloirs franchissent la boucle M13 par-dessus ou par-dessous (mcl_eq_081) ; celui du TGI par-dessous (mcl_eq_082)"
+  assumed: "longueurs (non écrites) ; lequel passe au-dessus"
+  disagreements:
+    - "correspondance M13 « au niveau de la salle d'échange » (architecte, mcl_eq_067) contre « 2 [ouvrages d'accès] en correspondance avec la ligne 13 » (Travaux, mcl_eq_071) : lectures compatibles si les ouvrages d'accès touchent aussi la ligne 13 ; garder les deux"
+  osm: "Le modèle suppose une liaison M14 - M13 de 6,2 m : rien d'écrit ne la confirme ni ne la chiffre."
+  action: annoter ; garder la liaison supposée tant qu'aucune longueur n'est écrite
+
+- id: pcy_m13_demi_station_depart
+  link_kind: hall
+  station: porte_de_clichy
+  display_name: demi-station M13 « départ » (direction Asnières), sur l'ancienne boucle
+  written:
+    - "deux demi-stations départ et arrivée de part et d'autre de la boucle de retournement (mcl_eq_045)"
+    - "demi-stations non parallèles, longues de 75 m, quai latéral sous voûte elliptique (mcl_eq_048)"
+    - "la station M14 s'insère entre la demi-station direction Asnières et le collecteur de Clichy (mcl_eq_073)"
+    - "allongement de la station lors du prolongement (légende 1979, mcl_eq_047)"
+  assumed: "position exacte de chaque demi-station (OSM : quais M13 sans level)"
+  disagreements:
+    - "75 m (Wikipédia) contre un « allongement » de la station écrit en 1979 sans longueur : longueur actuelle incertaine"
+  osm: "Quais M13 décrits, sans level."
+  action: annoter ; ajouter un level aux quais M13 seulement s'il est écrit (il ne l'est pas)
+
+- id: pcy_m13_demi_station_arrivee
+  link_kind: hall
+  station: porte_de_clichy
+  display_name: demi-station M13 « arrivée » (direction Paris)
+  written:
+    - "demi-station arrivée (mcl_eq_045) ; couloir entre la station arrivée et les accès au sud du boulevard Bessières (mcl_eq_041)"
+    - "75 m (mcl_eq_048)"
+  assumed: "comme ci-dessus"
+  disagreements: []
+  osm: "Quais M13 décrits, sans level."
+  action: annoter
+
+- id: pcy_m13_boucle
+  link_kind: hall
+  station: porte_de_clichy
+  display_name: ancienne boucle de retournement de la ligne 13 (neutralisée)
+  written:
+    - "boucle établie pour éviter le collecteur de Clichy ; neutralisée lors de la construction de la ligne 14 (mcl_eq_049, mcl_eq_050)"
+    - "tunnels à voie unique sur 600 m environ (mcl_eq_044) ; 370 m sur voie 1 et 418,1 m sur voie 2 (mcl_eq_046)"
+  assumed: "rien"
+  disagreements: []
+  osm: "Hors espaces voyageurs."
+  action: ne pas ajouter ; sert à placer le couloir TGI (sous la boucle)
+
+- id: pcy_m13_acces_balzac
+  link_kind: link
+  station: porte_de_clichy
+  display_name: escalier mécanique de sortie (1976) du couloir de la demi-station arrivée vers le lycée Honoré-de-Balzac
+  written:
+    - "hauteur de l'escalier mécanique : 7,78 m, mis en service le 8 septembre 1976 (mcl_eq_040)"
+    - "issu du couloir entre la station arrivée et les accès au sud du boulevard (mcl_eq_041)"
+    - "nouvel accès formant passage public sous le boulevard Bessières (mcl_eq_042)"
+    - "doublé d'un escalier fixe pour les voyageurs entrants (mcl_eq_043)"
+  assumed: "état actuel (remplacement possible lors des travaux de la ligne 14)"
+  written_height_differences_m:
+    - {value: 7.78, object: "escalier mécanique couloir de la station arrivée - rue (côté lycée Balzac)", facts: [mcl_eq_040]}
+  disagreements: []
+  osm: "À apparier à l'escalier mécanique OSM au nord du boulevard Bessières, s'il existe."
+  action: annoter (dénivelée écrite)
+
+- id: pcy_rerc_mezzanine
+  link_kind: hall
+  station: porte_de_clichy
+  display_name: gare RER C, premier niveau souterrain (mezzanine)
+  written:
+    - "trois niveaux souterrains : mezzanine, salle des billets, quais et voies (mcl_eq_083)"
+    - "gare construite à ciel ouvert (mcl_eq_085) ; accès secondaire rue Fragonard débouchant à l'extrémité orientale des quais (mcl_eq_084)"
+  assumed: "emprise"
+  disagreements: []
+  osm: "Pièces aux levels -1 et -2 au-dessus des quais RER C ; ascenseurs -3;-2;-1;0."
+  action: annoter (rôles des niveaux -1 et -2)
+
+- id: pcy_rerc_salle_billets
+  link_kind: hall
+  station: porte_de_clichy
+  display_name: gare RER C, salle des billets
+  written:
+    - "deuxième niveau souterrain (mcl_eq_083)"
+  assumed: "level -2 dans OSM (rapprochement supposé)"
+  disagreements:
+    - "deuxième niveau souterrain (mcl_eq_083) contre « niveau 0 de la gare où se situe la salle des billets » (rer_c_c_032), même article Wikipédia"
+  osm: "Pièce level -2 (≈ 4 x 12 m) au droit des quais : peut-être une partie de cette salle."
+  action: annoter les deux versions

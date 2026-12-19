@@ -1,0 +1,147 @@
+# Propositions pour le Modeleur : pôle bastille (Bastille : M1, M5, M8). Documentaliste, 2026-12-14.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/bastille_equipements_faits.jsonl (bas_eq_001 à bas_eq_067) et faits plus anciens
+# cités par leur identifiant (campagne_m1_*, campagne_m5_020, hgc1900_m1_005, gc06_m4_083/092, rep_eq_034).
+# Aucune valeur mesurée sur un dessin. Le plan de 1906 (Génie civil, fig. 18) n'a donné que des relations en mots et
+# une cote écrite (R = 75 m).
+#
+# Ce qu'OpenStreetMap décrit (extrait data/raw/osm/poles_lot_19.json et poles_lot_25.json) : AUCUNE salle (l'objet
+# « salle » du modèle, way 859801251, est en fait le quai M1 n° 2, railway=platform, bridge=yes, level -1) ; 9 entrées
+# (ref 1 Roquette, 2 Faubourg Saint-Antoine, 3 Opéra Bastille, 4 Rue de Lyon (Port de l'Arsenal), 5 Boulevard Bourdon
+# wheelchair=limited, 6 Boulevard Henri IV, 7 Place de la Bastille, 8 Boulevard Beaumarchais, 9 Boulevard Richard-Lenoir) ;
+# 7 escaliers d'accès (step_count 18, 19, 21, 21, 22, 24 ; un sans nombre) ; 1 escalier mécanique montant (way 805587630) ;
+# 6 couloirs au level -1. Composantes isolées (Opéra/Lyon/Roquette/Faubourg ; Beaumarchais/Richard-Lenoir/Place ; Henri IV).
+# Les deux correspondances du modèle (M5-M8 81 m, M1-M5/M8 126 m) sont des suppositions génériques
+# (regle:correspondance_supposee), sans texte.
+#
+# Niveaux écrits : aucune profondeur écrite des quais M5 ou M8. Seuls repères écrits : profil 1906 (repère non écrit,
+# différences seules) rail M5 au droit de la station 28,50 et rail M1 au croisement 34,83 (gc06_m4_083, gc06_m4_092 :
+# écart 6,33 m entre deux points différents du profil, pas une superposition au même point) ; carrefour de correspondance M1-M5 environ 3 à 3,65 m sous le trottoir du boulevard
+# Bourdon et point bas environ 6,65 m sous ce trottoir (bas_eq_005 à bas_eq_007, déduction de deux phrases) ; escalier
+# public place - quai du port : 8 m (bas_eq_062).
+
+propositions:
+
+- id: bas_couloir_1_8_opera
+  link_kind: link
+  station: bastille
+  display_name: couloir de correspondance M1 - M8, le plus long du pôle, côté est de la place devant l'Opéra Bastille
+  written:
+    - "le plus long couloir piéton est sur le côté est de la place, devant l'Opéra Bastille, et relie les stations M1 et M8 (bas_eq_052)"
+    - "Bastille est une station de correspondance « comportant de longs couloirs » (bas_eq_020, 1976)"
+    - "station M8 au bord nord de la place, à l'est du canal, dans l'axe du Faubourg Saint-Antoine (bas_eq_057, bas_eq_038)"
+  assumed: "tracé (le long du côté est de la place, de l'extrémité est de M1 vers M8), longueur, niveau, escaliers (aucune dénivelée écrite)"
+  disagreements: []
+  osm: "Probablement en partie dans la composante isolée « Opéra Bastille / Rue de Lyon / Roquette / Faubourg Saint-Antoine » (couloirs level -1, tunnel=yes) : à rapprocher avant tout ajout. La liaison supposée M1 - M5/M8 du modèle (126 m) ne suit pas ce côté."
+  action: "remplacer la liaison générique M1 - M8 par un couloir documenté côté est (existence et côté écrits, longueur supposée)"
+
+- id: bas_couloir_1_5
+  link_kind: link
+  station: bastille
+  display_name: couloir de correspondance M1 - M5, au-dessus du canal, à hauteur de l'extrémité sud de M5 (« carrefour de correspondance »)
+  written:
+    - "couloir 1/5 au-dessus du canal Saint-Martin souterrain, à hauteur de l'extrémité sud de la station M5 (bas_eq_053, bas_eq_054)"
+    - "carrefour de correspondance des lignes 1 et 5 ; de là, vers la sortie Bourdon, descente de 3 m puis remontée de deux volées d'environ 3 m (bas_eq_005, bas_eq_006 ; 1974)"
+    - "M5 passe sous M1 sous le boulevard Bourdon (bas_eq_022, campagne_m1_114) ; rail M1 au croisement 34,83 et rail M5 au droit de la station 28,50 sur le même profil (gc06_m4_092, gc06_m4_083 ; écart 6,33 m entre deux points différents)"
+    - "stations M1 et M5 en communication dès 1906 (campagne_m5_020)"
+  assumed: "tracé exact, longueur, position du carrefour (supposé à l'extrémité sud de M5, côté ouest de la place, environ 3 à 3,65 m sous le trottoir : déduction de bas_eq_005 à bas_eq_007, non écrite)"
+  disagreements:
+    - "côté de la station M5 : ouest (Wikipédia FR bas_eq_037, plan de 1906 bas_eq_023) contre est (Wikipédia DE bas_eq_056)"
+  osm: "Non décrit (aucun couloir OSM n'atteint un quai M5). Remplace la partie M1-M5 de la liaison générique."
+  action: "ajouter (couloir documenté : existence, position relative et franchissement du canal écrits ; tracé et niveau supposés)"
+
+- id: bas_couloir_5_8
+  link_kind: link
+  station: bastille
+  display_name: couloir de correspondance M5 - M8, au-dessus du canal, juste au nord de la colonne de Juillet
+  written:
+    - "couloir 5/8 au-dessus du canal, immédiatement au nord de la colonne (bas_eq_053, bas_eq_055)"
+    - "extrémité nord de M5 à hauteur de la colonne (bas_eq_056 ; plan de 1906, bas_eq_023)"
+    - "M8 passe sous le canal puis sous le tunnel M5 juste à l'ouest de sa station : M8 la plus profonde (bas_eq_051, campagne_m1_056)"
+  assumed: "longueur (le modèle suppose 81 m en plan), escaliers et dénivelée (aucune écrite), niveau du palier au-dessus du canal"
+  disagreements: []
+  osm: "Non décrit. Remplace la liaison générique M5 - M8 (poles:bastille:supp:couloir:M5_M8)."
+  action: "ajouter (couloir documenté ; tracé et niveaux supposés)"
+
+- id: bas_salle_billets_bourdon
+  link_kind: hall
+  station: bastille
+  display_name: salle des billets souterraine sous le boulevard Bourdon (1962)
+  written:
+    - "salle souterraine sous le boulevard Bourdon remplaçant en 1962 la salle du bâtiment Guimard de la place (bas_eq_002, bas_eq_009)"
+    - "escalier débouchant à l'angle des boulevards Bourdon et Henri IV (bas_eq_003)"
+    - "seule solution possible, vu l'encombrement du sous-sol de la place : canal, lignes 1 et 5 (bas_eq_004)"
+    - "parcours de sortie depuis le carrefour 1-5 : -3 m puis +2 x 3 m environ (bas_eq_005, bas_eq_006)"
+  assumed: "emprise, dimensions, niveau exact (entre le point bas à environ 6,65 m et la surface), existence actuelle (non écrite après 1974)"
+  disagreements: []
+  osm: "Non décrite. Probablement desservie par les entrées ref 5 (Boulevard Bourdon) et 6 (Boulevard Henri IV), composante isolée « Boulevard Henri IV »."
+  action: "ajouter (salle documentée, état 1962-1974 ; position supposée sous le boulevard Bourdon près de l'angle Henri IV ; à signaler « état actuel non écrit »)"
+
+- id: bas_em_bourdon_1973
+  link_kind: link
+  station: bastille
+  display_name: escalier mécanique de sortie Bourdon (lignes 1 et 5), 6,65 m d'élévation, 1973
+  written:
+    - "mis en service le 30 novembre 1973 (bas_eq_001) ; programme 1973 : un appareil (bas_eq_012) ; type classique (bas_eq_013)"
+    - "6,65 m d'élévation ; supprime la remontée des deux volées (bas_eq_007)"
+    - "débouche directement sur le trottoir du boulevard Bourdon (bas_eq_008)"
+  assumed: "position du pied (point bas du parcours de sortie), orientation ; existence actuelle"
+  disagreements:
+    - "dénivelée : 6,65 m (écrite) contre deux volées d'« environ » 3 m (bas_eq_006) : compatible à 0,65 m près"
+  osm: "Un escalier mécanique montant est décrit (way 805587630, sans nom ni level) : rapprochement probable avec l'entrée ref 5 « Boulevard Bourdon », à vérifier en plan avant d'annoter."
+  action: "annoter l'escalier mécanique OSM s'il est près de l'entrée 5 (denivelee_ecrite 6,65 m) ; sinon ajouter, position supposée"
+
+- id: bas_em_saint_antoine_1974
+  link_kind: link
+  station: bastille
+  display_name: escalier mécanique compact de l'accès des lignes 5 et 8, rue Saint-Antoine (1974)
+  written:
+    - "type compact, débouché extérieur, accès des lignes 5 et 8 rue Saint-Antoine, 11 juillet 1974 (bas_eq_010, bas_eq_011 ; rep_eq_034 : « Bastille 5-8 », juillet 1974)"
+  assumed: "élévation (non écrite), position (aucune entrée OSM ne porte « Saint-Antoine » seul ; l'entrée 2 est « Faubourg Saint-Antoine », côté M8)"
+  disagreements:
+    - "rue Saint-Antoine (ouest, côté M5) ou rue du Faubourg Saint-Antoine (est, côté M8) : le texte dit « rue Saint-Antoine » ; non tranché"
+  osm: "Rien d'équivalent sûr."
+  action: "annoter seulement (rapport) ; rien à tracer sans position"
+
+- id: bas_couloir_gare_vincennes
+  link_kind: link
+  station: bastille
+  display_name: couloir de 1900 vers la gare de Paris-Bastille (chemin de fer de Vincennes), supprimé ou réemployé
+  written:
+    - "un couloir permet la correspondance avec la gare de Paris-Bastille (bas_eq_039)"
+    - "plan de 1906 : passage de l'extrémité est de la station M1 vers la gare (bas_eq_025, observation en mots)"
+    - "accès côté gare de Vincennes (campagne_m1_038) ; entourage en place jusqu'en 1984 (bas_eq_067) ; aujourd'hui accès n° 4 « rue de Lyon - Port de l'Arsenal » (bas_eq_044)"
+  assumed: "état actuel"
+  disagreements: []
+  osm: "L'entrée ref 4 existe ; le couloir vers la gare n'existe plus (gare démolie)."
+  action: "ne rien tracer (historique) ; note sur l'accès 4"
+
+- id: bas_quais_m1
+  link_kind: annotation
+  station: bastille
+  display_name: quais M1 sur le viaduc du bassin de l'Arsenal (longueur, largeur, courbe)
+  written:
+    - "125 m (bas_eq_034, bas_eq_047) dont 83 m d'ouvrage aérien (campagne_m1_124) ; pont sous rails de 20 m de portée (bas_eq_031)"
+    - "largeur 4 m en 1900 (bas_eq_029), 4,10 m (bas_eq_048)"
+    - "allongement vers l'est en 1905 ou 1908 (bas_eq_018, bas_eq_040, bas_eq_059), puis années 1960 en courbe et en pente sous tablier béton (bas_eq_041)"
+    - "à l'ouest : rampe de 40 mm/m et courbe serrée (bas_eq_016, bas_eq_017)"
+  assumed: "rien à ajouter : quais décrits par OSM"
+  disagreements:
+    - "rayon de la courbe ouest : 50 m (1900, campagne_m1_028, bas_eq_026), 40 m (1975, bas_eq_017), 38 m (Wikipédia DE, bas_eq_049) ; une courbe modifiée vers 1905 (bas_eq_030)"
+    - "alignement entre courbes : 33,45 m (bas_eq_026), 33,90 m (bas_eq_027), 34 m (bas_eq_030)"
+    - "date de l'allongement est : 1905 (Wikipédia FR) contre 1908 (RATP 1975, Wikipédia DE)"
+  osm: "Quais M1 décrits (dont way 859801251 classé à tort « salle » par le modèle : c'est un quai)."
+  action: "annoter ; signaler au Modeleur que l'objet « salle » OSM du pôle est un quai"
+
+- id: bas_escalier_public_arsenal
+  link_kind: annotation
+  station: bastille
+  display_name: escalier public de 2020 place - port de l'Arsenal, sous le viaduc M1 (hors métro)
+  written:
+    - "relie la place au port de l'Arsenal en passant sous la ligne 1 (bas_eq_061) ; 8 m de haut, 55 marches (bas_eq_062, bas_eq_063)"
+    - "cinq poutres du pont au-dessus du canal enlevées en 2019 (bas_eq_064)"
+  assumed: "rien"
+  disagreements: []
+  osm: "Hors du périmètre des espaces voyageurs."
+  action: "ne pas tracer comme accès du métro ; l'éventuel « nouvel accès vers le port de l'Arsenal » est cet escalier de voirie, pas une entrée RATP"

@@ -1,0 +1,213 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit, lot « m10_m11 » (m10_1, m10_2, m11). Consultation : 2026-12-13.
+# Déjà au registre et exploités sans redéclaration : jonroma_rgcf_1935_m11, ratp_dp_pl11_2024, igedd_ae_008881, igedd_ae_m11_2016, pref_idf_m11_dp_2016,
+# paris_doc_2020_3ad9e818, wikipedia_fr (pages FR en cache). infogouv_m11_rapport_ce lu par sondage : contre-expertise socio-économique, rien sur les ouvrages.
+sources:
+- id: wayback_l11est_deup_piece_e
+  title: STIF / RATP, prolongement de la ligne 11 à Rosny-Bois-Perrier, dossier d'enquête préalable à la DUP (2013), pièce E « Caractéristiques principales des ouvrages les plus importants »
+  url: https://web.archive.org/web/20200413073243id_/http://prolongementligne11est.fr/download/archives_dossier_enquete_publique/PROL1RBP_DEUP_piece-E.pdf
+  original_url: http://prolongementligne11est.fr/download/archives_dossier_enquete_publique/PROL1RBP_DEUP_piece-E.pdf
+  format: PDF (62 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_l11est_prol1rbp_deup_piece_e/PROL1RBP_DEUP_piece-E.pdf
+  layer: pedestrian
+  note: 'Profil en long du prolongement p. 10 (cotes terrain - rail par station, lues sur l''image) ; principes des stations p. 11 ; fiches des 6 stations p. 12-22 (quais à ~20/25 m, accès, escaliers, ascenseurs)
+    ; adaptation des 13 stations existantes p. 32-38 (dégagements existants et créés) ; méthodes de construction p. 42-50. Site du projet disparu (DNS sans réponse le 2026-12-13) : lu par web.archive.org
+    (D-010).'
+  expected_contribution: coupes cotées
+  useful_pages:
+  - page_pdf: 6
+    nature: tunnel
+  - page_pdf: 7
+    nature: viaduct
+  - page_pdf: 10
+    nature: profil en long
+  - page_pdf: 11
+    nature: principes des stations
+  - page_pdf: 12
+    nature: Liberté / Serge Gainsbourg
+  - page_pdf: 14
+    nature: Place Carnot
+  - page_pdf: 16
+    nature: Hôpital
+  - page_pdf: 18
+    nature: La Boissière / La Dhuys
+  - page_pdf: 20
+    nature: Londeau-Domus / Coteaux Beauclair
+  - page_pdf: 21
+    nature: Rosny-Bois-Perrier
+  - page_pdf: 33
+    nature: tableau des adaptations
+  - page_pdf: 34
+    nature: Hôtel de Ville
+  - page_pdf: 35
+    nature: Belleville, Pyrénées
+  - page_pdf: 36
+    nature: Jourdain, Place des Fêtes
+  - page_pdf: 37
+    nature: Télégraphe, Porte des Lilas
+  - page_pdf: 38
+    nature: Mairie des Lilas
+  - page_pdf: 43
+    nature: méthodes de construction par station
+  date: '2026-12-13'
+  sha256: 35680426a521f1607fd90c32484c4e5735a09498a17b8a55e728ac0f8d523569
+- id: wayback_l11est_deup_piece_b
+  title: STIF / RATP, dossier d'enquête DUP ligne 11 (2013), pièce B « Notice explicative »
+  url: https://web.archive.org/web/20200413050134id_/http://prolongementligne11est.fr/download/archives_dossier_enquete_publique/PROL1RBP_DEUP_piece-B.pdf
+  original_url: http://prolongementligne11est.fr/download/archives_dossier_enquete_publique/PROL1RBP_DEUP_piece-B.pdf
+  format: PDF (85 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_l11est_prol1rbp_deup_piece_b/PROL1RBP_DEUP_piece-B.pdf
+  layer: pedestrian
+  note: 'Reprend largement la pièce E (profondeurs de quais p. 48-54, voie d''atelier p. 61) ; variantes de tracé et de terminus (p. 40). Lue par sondage, aucun fait propre. Site du projet disparu (DNS
+    sans réponse le 2026-12-13) : lu par web.archive.org (D-010).'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 40
+    nature: variantes de terminus
+  - page_pdf: 48
+    nature: stations
+  date: '2026-12-13'
+  sha256: 63f9abaa7fab25b9f8ae7eb464a6d87f78aad6086fc09c6ccd075c827ef22e50
+- id: wayback_l11est_deup_sommaire
+  title: STIF / RATP, dossier d'enquête DUP ligne 11 (2013), sommaire général
+  url: https://web.archive.org/web/20180304150752id_/http://prolongementligne11est.fr/download/archives_dossier_enquete_publique/PROL1RBP_DEUP_sommaire.pdf
+  original_url: http://prolongementligne11est.fr/download/archives_dossier_enquete_publique/PROL1RBP_DEUP_sommaire.pdf
+  format: PDF (3 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_l11est_prol1rbp_deup_sommaire/PROL1RBP_DEUP_sommaire.pdf
+  layer: pedestrian
+  note: 'Liste des pièces A à I. Site du projet disparu (DNS sans réponse le 2026-12-13) : lu par web.archive.org (D-010).'
+  expected_contribution: aucun
+  useful_pages: []
+  date: '2026-12-13'
+  sha256: 5f788e940e652fc3947c56147a20e8e08cddfaeaae9aa82ef296b7f5d318fa5f
+- id: wayback_l11est_lettre_pyrenees_1
+  title: IDFM / RATP, Info riverains Pyrénées n° 1 (juillet 2018)
+  url: https://web.archive.org/web/20200413222424id_/http://prolongementligne11est.fr/download/lettre_info_adaptation/28783_L11_ASE_lettre-info_Pyrenees_1_VDEF.pdf
+  original_url: http://prolongementligne11est.fr/download/lettre_info_adaptation/28783_L11_ASE_lettre-info_Pyrenees_1_VDEF.pdf
+  format: PDF (2 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_l11est_28783_l11_ase_lettre_info_pyrenees_1_vdef/28783_L11_ASE_lettre-info_Pyrenees_1_VDEF.pdf
+  layer: pedestrian
+  note: 'Accès existants et créés, phases de travaux (galeries, salle des billets), plan schématique p. 2. Site du projet disparu (DNS sans réponse le 2026-12-13) : lu par web.archive.org (D-010).'
+  expected_contribution: plans
+  useful_pages:
+  - page_pdf: 1
+    nature: text
+  - page_pdf: 2
+    nature: plan des accès
+  date: '2026-12-13'
+  sha256: a00059cd394a6e64ff8fe4bd17531ad8d8fce5fc38544e36f2be25d197caddea
+- id: wayback_l11est_lettre_telegraphe_1
+  title: IDFM / RATP, Info riverains Télégraphe n° 1 (septembre 2018)
+  url: https://web.archive.org/web/20200413211213id_/http://prolongementligne11est.fr/download/lettre_info_adaptation/29751_L11_ASE_Lettre-info_Telegraphe_1_VDEF.pdf
+  original_url: http://prolongementligne11est.fr/download/lettre_info_adaptation/29751_L11_ASE_Lettre-info_Telegraphe_1_VDEF.pdf
+  format: PDF (4 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_l11est_29751_l11_ase_lettre_info_telegraphe_1_vdef/29751_L11_ASE_Lettre-info_Telegraphe_1_VDEF.pdf
+  layer: pedestrian
+  note: 'Nouvel accès avec ascenseur (Docteur-Potain), plan de localisation p. 2. Site du projet disparu (DNS sans réponse le 2026-12-13) : lu par web.archive.org (D-010).'
+  expected_contribution: plans
+  useful_pages:
+  - page_pdf: 2
+    nature: plan
+  date: '2026-12-13'
+  sha256: 880af3d346f62bf3cb36e91534f06a97b04bb30f13ee0f8faffb616371b6e6d2
+- id: wayback_l11est_lettre_jourdain_1
+  title: IDFM / RATP, Info riverains Jourdain n° 1 (2017-2018)
+  url: https://web.archive.org/web/20180304152813id_/http://prolongementligne11est.fr/download/lettre_info_adaptation/L11_ASE_lettre_info_Jourdain_n1_VDEF.pdf
+  original_url: http://prolongementligne11est.fr/download/lettre_info_adaptation/L11_ASE_lettre_info_Jourdain_n1_VDEF.pdf
+  format: PDF (4 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_l11est_l11_ase_lettre_info_jourdain_n1_vdef/L11_ASE_lettre_info_Jourdain_n1_VDEF.pdf
+  layer: pedestrian
+  note: 'Schéma p. 2 : salle des billets, sorties 1-3 au niveau voirie, couloirs existants et créés (à lire sur l''image). Site du projet disparu (DNS sans réponse le 2026-12-13) : lu par web.archive.org
+    (D-010).'
+  expected_contribution: plans
+  useful_pages:
+  - page_pdf: 2
+    nature: schéma des couloirs
+  date: '2026-12-13'
+  sha256: b229df578f8731752afba878f881c883ced9cceb56454991699a7acffbe31be4
+- id: wayback_l11est_lettre_place_des_fetes_1
+  title: IDFM / RATP, Info riverains Place des Fêtes n° 1 (2017)
+  url: https://web.archive.org/web/20180304152818id_/http://prolongementligne11est.fr/download/lettre_info_adaptation/L11_ASE_lettre_info_Place-des-Fetes_VDEF.pdf
+  original_url: http://prolongementligne11est.fr/download/lettre_info_adaptation/L11_ASE_lettre_info_Place-des-Fetes_VDEF.pdf
+  format: PDF (4 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_l11est_l11_ase_lettre_info_place_des_fetes_vdef/L11_ASE_lettre_info_Place-des-Fetes_VDEF.pdf
+  layer: pedestrian
+  note: 'Issue de secours au square Monseigneur-Maillet ; aucun fait au-delà de la DUP. Site du projet disparu (DNS sans réponse le 2026-12-13) : lu par web.archive.org (D-010).'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 2
+    nature: localisation des accès
+  date: '2026-12-13'
+  sha256: 55fbbe7a9b07e826cdc2e8050ce68ccff8b57253653225a186f695a8ab59c3a4
+- id: wayback_l11est_lettre_porte_des_lilas_1
+  title: IDFM / RATP, Info riverains Porte des Lilas n° 1 (octobre 2017), version du site du projet
+  url: https://web.archive.org/web/20180304152823id_/http://prolongementligne11est.fr/download/lettre_info_adaptation/L11_ASE_lettre_info_Porte-des-Lilas_VDEF.pdf
+  original_url: http://prolongementligne11est.fr/download/lettre_info_adaptation/L11_ASE_lettre_info_Porte-des-Lilas_VDEF.pdf
+  format: PDF (3 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_l11est_l11_ase_lettre_info_porte_des_lilas_vdef/L11_ASE_lettre_info_Porte-des-Lilas_VDEF.pdf
+  layer: pedestrian
+  note: 'Même contenu que paris_doc_2020_3ad9e818 (déjà au registre). Aucun fait. Site du projet disparu (DNS sans réponse le 2026-12-13) : lu par web.archive.org (D-010).'
+  expected_contribution: texte descriptif
+  useful_pages: []
+  date: '2026-12-13'
+  sha256: 47d7cc42690e4ec49df208e2add980c3eecd353ecd19e9293647f130ab3b0aae
+- id: wayback_l11est_fiche4_adaptation
+  title: IDFM / RATP, dossier d'information presse, fiche 4 « Adaptation et modernisation des stations » (ligne 11)
+  url: https://web.archive.org/web/20220403094817id_/http://prolongementligne11est.fr/download/dossier_information_presse/Fiche-4-Adaptation-et-modernisation-des-stations.pdf
+  original_url: http://prolongementligne11est.fr/download/dossier_information_presse/Fiche-4-Adaptation-et-modernisation-des-stations.pdf
+  format: PDF (2 p.)
+  license: document public, pas de licence explicite
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_l11est_fiche_4_adaptation_et_modernisation_des_stations/Fiche-4-Adaptation-et-modernisation-des-stations.pdf
+  layer: pedestrian
+  note: 'Résumé des adaptations ; visuels des nouveaux accès Mairie des Lilas et Porte des Lilas. Aucun fait propre. Site du projet disparu (DNS sans réponse le 2026-12-13) : lu par web.archive.org (D-010).'
+  expected_contribution: texte descriptif
+  useful_pages: []
+  date: '2026-12-13'
+  sha256: 60f3009c4c5254eef70e3cfe56e4e28a6be4be8581f2a7396bdd6b782d2fd0bd
+- id: wayback_cdx_prolongementligne11est
+  title: Index web.archive.org (CDX) des PDF du site prolongementligne11est.fr (477 entrées)
+  url: https://web.archive.org/cdx/search/cdx?url=prolongementligne11est.fr&matchType=domain&filter=mimetype:application/pdf&collapse=urlkey&output=json&limit=500
+  format: JSON
+  license: index technique
+  republishable: non
+  access: ok
+  access_state: ok
+  file: data/raw/wayback_cdx/prolongementligne11est_pdf.json
+  note: Liste complète des pièces DUP (A à I), lettres riverains de toutes les stations, comptes rendus de concertation 2010, rapport de commission d'enquête 2013. Seule une partie téléchargée.
+  expected_contribution: aucun
+  date: '2026-12-13'
+  sha256: 4f26efb4da0a1b52866c8b368a50d64301e4c0c28e6e79e9009f9a441fc52364

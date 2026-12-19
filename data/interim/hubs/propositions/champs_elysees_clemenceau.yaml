@@ -1,0 +1,123 @@
+# Propositions pour le Modeleur : pôle champs_elysees_clemenceau (Champs-Élysées - Clemenceau, lignes 1 et 13).
+# Documentaliste, lot deux_lignes_b, 2026-12-14. Une entrée par salle ou liaison que les faits permettent de décrire :
+# ce qui est ÉCRIT (avec les faits), ce qui reste SUPPOSÉ, les désaccords (gardés), ce qu'OpenStreetMap décrit déjà.
+# Faits : data/interim/documentalist/deux_lignes_b_equipements_faits.jsonl (dlb_eq_001 à dlb_eq_021) et faits déjà au
+# dépôt : hl_081 à hl_086 (bulletin RATP 1975-01), campagne_m1_061 à campagne_m1_066, campagne_m1_122, campagne_m1_123,
+# hgc1900_m1_013, hgc1900_m1_082, campagne_m1_011, campagne_m1_044. Aucune valeur mesurée sur un dessin.
+#
+# Qui passe au-dessus de qui (écrit) : « la ligne n° 13 passant sous la ligne n° 1 » (bulletin RATP 1975-01, p. PDF 15,
+#   hl_086) ; Wikipédia : « La station de la ligne 13, plus profonde » (campagne_m1_063).
+# Cotes écrites, même article, même repère (non écrit, jamais converti) : quais L13 20,05 (hl_082) ; salle intermédiaire
+#   d'échanges 23,82 (hl_083) ; quais L1 27,05 (hl_081) ; salle supérieure des contrôles 29,05 (hl_084). Quais L13 à
+#   12,80 m environ sous le sol (hl_085).
+# Écarts écrits (différences de deux cotes du même texte, pas des mesures) :
+#   quais L1 - quais L13 = 7,00 m (27,05 - 20,05 ; même phrase, p. PDF 15) ;
+#   salle intermédiaire - quais L13 = 3,77 m (dlb_eq_007) ; quais L1 - salle intermédiaire = 3,23 m (dlb_eq_002), en
+#   accord avec l'élévation écrite des escaliers mécaniques « 3,20 environ » (dlb_eq_001) ;
+#   salle supérieure - salle intermédiaire = 5,23 m (dlb_eq_006).
+# Déduction (à étiqueter comme telle) : sol vers 32,85 dans le repère des cotes (20,05 + 12,80) ; salle supérieure vers
+#   3,8 m sous le sol ; quais L1 vers 5,8 m sous le sol (« à fleur de sol », Wikipédia).
+# OSM : station absente de poles.json (2 objets souterrains seulement, liste « pôles extraits sans intérieur exporté » de
+#   reports/hub_interiors.md). Rien à dédoubler. Les quatre niveaux ci-dessous relèvent de la règle « reconstitué
+#   d'après des textes » (complément de D-026) : niveaux écrits et liaisons écrites vers les quais.
+# Petites incohérences du bulletin 1975-01, gardées : « ceux de la ligne n° 3 à la cote 20,05 » (p. PDF 15, coquille pour
+#   la ligne 13 : la p. 16 écrit « ligne n° 13 ... (niveau 20,05) ») ; mise en service datée « 18 février 1974 » p. PDF 14
+#   contre 18 février 1975 ailleurs et « 17 février 1975 » dans le bulletin 1976-06.
+
+propositions:
+
+- id: cec_salle_superieure_controles
+  link_kind: hall
+  station: champs_elysees_clemenceau
+  display_name: salle des billets (salle supérieure des contrôles), commune aux lignes 1 et 13
+  written:
+    - "niveau 29,05, entrée et sortie des deux lignes (hl_084)"
+    - "salle des billets nouvelle, commune aux deux lignes, en service le 29 juin 1974 (dlb_eq_015)"
+    - "débouché extérieur à angle droit de l'ancien, escalier mécanique compact vers un terre-plein de l'avenue des Champs-Élysées (dlb_eq_016, dlb_eq_009)"
+    - "reliée à la salle intermédiaire par un escalier mécanique de montée et des escaliers fixes (dlb_eq_005) ; écart de cotes 5,23 m (dlb_eq_006)"
+    - "couloirs d'entrée et de sortie de la ligne 1 en partie dans l'ancienne salle des billets de la ligne 1 (dlb_eq_010)"
+    - "nouvel accès 2 (2017-2019) : couloir de 50 m relié aux niveaux R-3 et R-1 (campagne_m1_122, campagne_m1_123, campagne_m1_064)"
+  assumed: "dimensions et emprise ; position en plan (la coupe la montre au-dessus de la station 13, côté Grand Palais : observation seulement, dlb_eq_018) ; altitude absolue (repère des cotes non écrit)"
+  relative_floor_level_written: {from: quais L1, dz_m: 2.00, method: "29,05 - 27,05, cotes écrites du même article", facts: [hl_081, hl_084]}
+  osm: "Aucune salle OSM pour cette station."
+  action: ajouter_supposee
+  disagreements: []
+
+- id: cec_salle_intermediaire_echanges
+  link_kind: hall
+  station: champs_elysees_clemenceau
+  display_name: salle intermédiaire d'échanges (au-dessus des quais de la ligne 13, sous le niveau des voies de la ligne 1)
+  written:
+    - "niveau 23,82, réunie aux deux quais de la ligne 13 par des escaliers fixes et mécaniques (hl_083, dlb_eq_008)"
+    - "écart aux quais L13 : 3,77 m (dlb_eq_007) ; écart aux quais L1 : 3,23 m (dlb_eq_002)"
+    - "quatre passages vers les quais L1, deux par quai (dlb_eq_003)"
+  assumed: "dimensions ; position en plan au-dessus de la station 13 (observée sur la coupe, non mesurée) ; nombre d'escaliers mécaniques vers les quais L13"
+  relative_floor_level_written: {from: quais L13, dz_m: 3.77, method: "23,82 - 20,05, cotes écrites du même article", facts: [hl_082, hl_083, dlb_eq_007]}
+  osm: "Rien dans OSM."
+  action: ajouter_supposee
+  disagreements: []
+
+- id: cec_correspondance_salle_quai_l1_vincennes
+  link_kind: link
+  station: champs_elysees_clemenceau
+  display_name: passages salle intermédiaire -> quai L1 direction Château de Vincennes (deux passages, escalier mécanique montant)
+  written:
+    - "deux passages par quai (dlb_eq_003)"
+    - "escaliers mécaniques de 3,20 m d'élévation environ dans les circulations vers la ligne 1 (dlb_eq_001)"
+    - "écart de cotes 3,23 m (dlb_eq_002)"
+  assumed: "longueur des passages ; nombre d'appareils (le tableau de 1975 compte 5 compacts pour toute la station, dlb_eq_017)"
+  stairs_extremity: {tip: vers, sens: rising, elements: [{height_difference_m: 3.20, facts: [dlb_eq_001]}]}
+  osm: "Rien dans OSM."
+  action: ajouter_supposee
+  disagreements: []
+
+- id: cec_correspondance_salle_quai_l1_neuilly
+  link_kind: link
+  station: champs_elysees_clemenceau
+  display_name: passages salle intermédiaire -> quai L1 direction La Défense (ex-Neuilly), couloirs passant sous la ligne 1
+  written:
+    - "deux passages vers le quai direction Neuilly, avec des couloirs au niveau de la salle passant sous la ligne 1 (dlb_eq_004)"
+    - "escaliers mécaniques de 3,20 m d'élévation environ (dlb_eq_001)"
+  assumed: "longueur des couloirs sous les voies ; position de la remontée sur le quai"
+  stairs_extremity: {tip: vers, sens: rising, elements: [{height_difference_m: 3.20, facts: [dlb_eq_001]}]}
+  osm: "Rien dans OSM."
+  action: ajouter_supposee
+  disagreements: []
+
+- id: cec_quais_l13_salle
+  link_kind: link
+  station: champs_elysees_clemenceau
+  display_name: escaliers fixes et mécaniques quais L13 -> salle intermédiaire
+  written:
+    - "escaliers fixes et mécaniques (dlb_eq_008) ; écart de cotes 3,77 m (dlb_eq_007)"
+    - "de la ligne 1 à la ligne 13, on ne fait que descendre des escaliers (dlb_eq_012)"
+    - "appareils élévateurs pour toute la dénivellation (dlb_eq_014)"
+  assumed: "nombre d'appareils, position le long des quais"
+  osm: "Rien dans OSM."
+  action: ajouter_supposee
+  disagreements: []
+
+- id: cec_entree_directe_quai_l1_vincennes
+  link_kind: link
+  station: champs_elysees_clemenceau
+  display_name: escalier d'entrée directe vers le quai L1 direction Vincennes
+  written:
+    - "escalier d'entrée directe construit en 1973-1975 (dlb_eq_011)"
+  assumed: "départ (rue ou salle supérieure), position"
+  osm: "Rien dans OSM."
+  action: annoter
+  disagreements: []
+
+- id: cec_station_l13
+  link_kind: hall
+  station: champs_elysees_clemenceau
+  display_name: station de la ligne 13 (1975)
+  written:
+    - "station de 78 m de longueur, allongeable côté Invalides (dlb_eq_013) ; quais de 75 m (campagne_m1_062)"
+    - "voûte elliptique sur le tiers nord, plafond plat ailleurs (dlb_eq_020)"
+    - "en V de 45° avec la ligne 1 (hl_086)"
+  assumed: "rien à ajouter au modèle de lignes"
+  osm: "Quais présents dans le modèle de lignes."
+  action: annoter
+  disagreements:
+    - "78 m (ouvrage, bulletin 1975) contre 75 m (quais, Wikipédia) : objets différents, gardés."

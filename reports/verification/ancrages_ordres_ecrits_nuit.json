@@ -1,0 +1,71 @@
+[
+  {
+    "id": "or_055",
+    "verdict": "agreement",
+    "rationale": "Lecture à l'aveugle (Wikipédia, Ligne 14, révision 241090211, paragraphe « Après avoir desservi cette station… ») : la ligne 14, au sud de Saint-Lazare, « se dirige en pente vers le sud […] sous les tunnels de la ligne A du RER et de la ligne 9 du métro ». Ligne 14 sous le RER A, état existant, au croisement du boulevard Haussmann. Le lieu (rayon 250 m, 4 croisements à 163-168 m, aucun autre croisement M14 × RER A à moins de 1,5 km) est juste. Le texte dit bien cela, en ce lieu, pour ces lignes. MAIS : paragraphe sans aucun appel de note ; aucune seconde source ; les cotes écrites le contredisent. L14 rail +12,66 env au quai sud de Saint-Lazare (étude d'impact d'Eole, fig. 47) ; croisement à 122 m de voie ; pente 40 ‰ au plus : L14 ≥ 7,8 au croisement. RER A rail (6,40) sous Saint-Augustin (notice 1965, doc. 137), à 112 m : RER A ≤ 10,9 même à 30 ‰. Pour passer dessous, il faudrait L14 − RER A ≤ −7,4 m ; même aux bornes, on a ≥ −3,1 m. Ordre impossible. Valeur centrale +5,9 m ± 2,5 m (RER A dessous). Confusion avec le RER E : non, le RER E passe bien sous la ligne 14, à 60 m de là. Erreur probable : la phrase regroupe M9 et RER A, superposés à ce point, alors que la ligne 14 passe entre les deux. Un « accord » ici sera appliqué par altitudes.lire_ordres et transformera l'ordre `layer_osm` contesté (D-027.3) en ordre « texte ». À ne pas retenir sans arbitrage.",
+    "value_reread": "« sous les tunnels de la ligne A du RER » : L14 sous RER A",
+    "source_consulted": "data/raw/wikipedia/fr/Ligne 14 du métro de Paris.html (paragraphe mwBiU, 0 appel de note) ; contrôle par les cotes : data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 25 (fig. 47, coupe « Chambre sous ligne 14 », rendue à 500 dpi) et p. 26 ; data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 15 (doc. 136 et 137, rendus à 300-400 dpi) ; data/interim/ancrages.parquet ; data/interim/modele/croisements.parquet ; data/canonical/features.parquet (quais et voies M14)",
+    "contradicted_by_elevations": true,
+    "sigmas": 5.3,
+    "sigmas_detail": "écart L14 − RER A au croisement : +5,9 ± 2,5 m (rail). Il faudrait ≤ −7,4 m pour que la ligne 14 passe dessous, soit 5,3 sigmas. Une simple inversion des rails, sans tenir compte de la taille des tunnels, est à 2,4 sigmas. Aux bornes dures (40 ‰ et 30 ‰), c'est impossible.",
+    "passage": 1
+  },
+  {
+    "id": "or_056",
+    "verdict": "agreement",
+    "rationale": "Même phrase que or_055 (Wikipédia, Ligne 14, sans appel de note) : ligne 14 sous les tunnels de la ligne 9, au sud de Saint-Lazare, état existant. Lieu juste : 2 croisements M9 × M14 à 166 m, au même point que le RER A (boulevard Haussmann) ; aucun autre croisement de ces deux lignes à moins de 1,5 km. Les cotes recoupent : M9 rail (23,00) sous Saint-Augustin (doc. 137, 1965) et L14 vers 8 à 12,7 (Eole, fig. 47), soit environ 11 m d'écart. Source secondaire non sourcée, mais les cotes vont dans le même sens. Seule réserve : c'est la même phrase qui se trompe sur le RER A.",
+    "value_reread": "« sous les tunnels […] de la ligne 9 » : L14 sous M9",
+    "source_consulted": "data/raw/wikipedia/fr/Ligne 14 du métro de Paris.html (paragraphe mwBiU) ; data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 15 (doc. 137) ; data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 25",
+    "passage": 1
+  },
+  {
+    "id": "or_057",
+    "verdict": "agreement",
+    "rationale": "Wikipédia, Ligne 14 (sans appel de note) : « Après avoir desservi cette station, la ligne passe sous les lignes 3 et 13 ». Ligne 14 sous la ligne 3, état existant, à la sortie sud de Saint-Lazare. Les 2 croisements M3 × M14 (22-25 m du point) tombent environ 27 m en deçà du bout sud des quais M14, au droit de la station M3 : « après la station » est approximatif, mais c'est le seul croisement de ces deux lignes à moins de 1,5 km. Les cotes recoupent : M3 rail 25,6 (Génie civil) et L14 rail +12,66 env (Eole, fig. 47).",
+    "value_reread": "« la ligne passe sous les lignes 3 et 13 » : L14 sous M3",
+    "source_consulted": "data/raw/wikipedia/fr/Ligne 14 du métro de Paris.html (paragraphe mwBiU) ; data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 25 ; data/interim/ancrages.parquet (gc42_b_003, ap_006)",
+    "passage": 1
+  },
+  {
+    "id": "or_058",
+    "verdict": "agreement",
+    "rationale": "Même phrase que or_057 : ligne 14 sous la ligne 13 juste après Saint-Lazare, état existant. Les 4 croisements à 84-89 m sont au bout sud des quais M14. Les croisements M13 × M14 suivants sont à 375 m et plus (vers Liège), hors du rayon, et la même page y place aussi la ligne 14 dessous. Seconde source indépendante : la coupe « Chambre sous ligne 14 » de l'étude d'impact d'Eole (fig. 47) dessine la voûte « Ligne 13 » posée sur le tunnel de la ligne 14, au même endroit (extrados vers +17,6 contre rail L14 vers +12,3).",
+    "value_reread": "« la ligne passe sous les lignes 3 et 13 » : L14 sous M13",
+    "source_consulted": "data/raw/wikipedia/fr/Ligne 14 du métro de Paris.html (paragraphe mwBiU) ; data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 25 (fig. 47, coupes « Chambre sous ligne 14 » et « Chambre démontage tunnelier »)",
+    "passage": 1
+  },
+  {
+    "id": "or_059",
+    "verdict": "agreement",
+    "rationale": "Étude d'impact d'Eole 2018, PDF p. 26 : « un passage à très faible distance sous le radier de la ligne 14 » et « une chambre de 38 m pour le passage sous la ligne 14 ». RER E (prolongement ouest) sous la ligne 14, à l'ouest de l'entonnement d'Haussmann-Saint-Lazare, état projeté en 2018. Même document, p. 25, coupe « Chambre sous ligne 14 » : 0,30 m entre la chambre RER E (rail +3,426) et le tunnel L14. Le texte et la coupe concordent ; ce n'est pas une source indépendante. Lieu : 4 croisements à 59-64 m, au bout sud des quais M14 ; aucun autre croisement M14 × RER E. Deux d'entre eux (241, 651) portent un `layer` OSM contraire : l'ordre écrit le corrige. La mise en service n'a pas été vérifiée dans le cache.",
+    "value_reread": "« passage à très faible distance sous le radier de la ligne 14 » : RER E sous L14",
+    "source_consulted": "data/raw/apport_utilisateur/EOLE-EIA-Chapitre2.pdf p. 26 (texte) et p. 25 (fig. 47, rendue à 500 dpi)",
+    "passage": 1
+  },
+  {
+    "id": "or_060",
+    "verdict": "agreement",
+    "rationale": "Wikipédia, Porte Maillot (métro), paragraphe 1937, sans appel de note : « De nouvelles voies plongent donc en ligne droite juste après les accès à la boucle sous son tunnel qui est conservé, puis sous l'ancienne Petite Ceinture, où circulent les trains de la ligne C du RER, pour rejoindre la nouvelle station à une centaine de mètres ». M1 sous le RER C, état existant. Lieu juste : 4 croisements à 148-156 m du centre de la station M1, soit environ 100 m du bout est des quais (« une centaine de mètres ») ; aucun autre croisement M1 × RER C. Les cotes recoupent : M1 rail 27,16 (cote document) et RER C vers 33. Défaut : la citation du fait mcl_eq_035 (« il est à la même profondeur que la ligne de Petite Ceinture ») parle de l'ancienne boucle, pas de l'ordre. La bonne phrase n'est que dans `phrase_relue_en_cache`.",
+    "value_reread": "« plongent […] puis sous l'ancienne Petite Ceinture » (RER C) : M1 sous RER C",
+    "source_consulted": "data/raw/wikipedia_fr_porte_maillot_metro/page.html (paragraphe 1937, 0 appel de note) ; data/interim/ancrages.parquet (ap_002+ap_003, chasseur_rer_a16)",
+    "correction": "citation : remplacer « il est à la même profondeur que la ligne de Petite Ceinture » par « De nouvelles voies plongent […] puis sous l'ancienne Petite Ceinture, où circulent les trains de la ligne C du RER »",
+    "passage": 1
+  },
+  {
+    "id": "or_061",
+    "verdict": "agreement",
+    "rationale": "Revue Travaux n° 916 (2015), article sur la station Porte de Clichy, p. 1 : « Sa profondeur est imposée par le passage du tunnel sous les ouvrages de la ligne du RER C au sud, et sous la boucle de la ligne 13 et les pieux du boulevard périphérique au nord ». Ligne 14 sous le RER C, au sud de la station, état projeté (2015). Seconde source indépendante : Wikipédia, Ligne 14 (« repasse une nouvelle fois sous le tunnel de la ligne 13 et sous celui du RER C », sans appel de note). Lieu juste : 4 croisements à 66-71 m, au sud-est de la station ; le croisement suivant est à 1,3 km. Le rayon de 300 m n'englobe rien d'autre. Les cotes recoupent : L14 vers 5 et RER C vers 29.",
+    "value_reread": "« passage du tunnel sous les ouvrages de la ligne du RER C » : L14 sous RER C",
+    "source_consulted": "data/raw/docs/icop_travaux_2015_pcy/Article-revue-Travaux-Juin-2015-PCY.pdf p. 1 (texte) ; data/raw/wikipedia/fr/Ligne 14 du métro de Paris.html",
+    "passage": 1
+  },
+  {
+    "id": "or_062",
+    "verdict": "agreement",
+    "rationale": "Même phrase (Travaux 2015, p. 1) : la ligne 14 passe « sous la boucle de la ligne 13 […] au nord ». L'ordre (L14 sous M13) est sûr, mais la portée du candidat dépasse la phrase. Sur les 8 croisements du rayon, seuls 327 et 328 (187 m, sur la voie de la boucle) relèvent de « la boucle ». 225 à 228 sont sur la voie directe direction Asnières, au droit de la station ; 330 et 450 sont sur la voie vers Paris, au sud-est, après la jonction de la boucle. La phrase ne parle pas de ces six-là. Ils sont couverts par Wikipédia, Ligne 14 (« passe en dessous de celle-ci », « sous la boucle de retournement », « repasse une nouvelle fois sous le tunnel de la ligne 13 », sans appel de note) et par les cotes (L14 rail vers 5-6, 26 m sous la surface ; M13 vers 23). Le champ « troncon » (« passe sous plusieurs de ses voies ») est une glose de l'auteur, pas le texte de la source. Accord sur l'ordre : aucun doute physique (environ 17 m). Il faut corriger les preuves.",
+    "value_reread": "« sous la boucle de la ligne 13 » : L14 sous M13 (boucle seulement)",
+    "source_consulted": "data/raw/docs/icop_travaux_2015_pcy/Article-revue-Travaux-Juin-2015-PCY.pdf p. 1 ; data/raw/wikipedia/fr/Ligne 14 du métro de Paris.html ; data/canonical/features.parquet (voies M13 à Porte de Clichy) ; data/interim/modele/croisements.parquet",
+    "correction": "faits : ajouter la phrase Wikipédia Ligne 14 (Porte de Clichy) pour les croisements 225-228, 330 et 450 ; troncon : citer la source (« sous la boucle de la ligne 13 ») au lieu de « plusieurs de ses voies »",
+    "passage": 1
+  }
+]

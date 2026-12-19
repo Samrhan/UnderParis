@@ -1,0 +1,358 @@
+# Propositions pour le Modeleur d'intérieurs : pôle la_defense (station la_defense_grande_arche ; M1, RER A, RER E ;
+# en périphérie T2, Transilien L et U, gares routières). Lot documentaliste « la_defense_equipements », 2026-12-13.
+# Une entrée par salle ou liaison que des TEXTES décrivent. Pour chacune : ce qui est ÉCRIT (avec les faits), ce qui reste
+# SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (data/interim/hubs/hubs.json,
+# reports/hub_interiors.md, data/raw/osm/poles_la_defense.json) pour ne pas doubler un objet.
+# Faits : data/interim/documentalist/la_defense_equipements_faits.jsonl (ldf_eq_*), campagne_histolab_faits.jsonl (hl_*),
+# campagne_rer_d_e_faits.jsonl (rer_de_*), lecteur-documents/apport_eole_eia_2018.jsonl (apport_eole_eia_2018_*),
+# eole_coupes.jsonl (eole_coupes_*), etoile_rer_1965_1967.jsonl (etrer_*).
+# « Différence » = écart entre deux cotes écrites sur la même figure ou le même tableau, calculé par le documentaliste
+# (méthode à étiqueter « cote_document », jamais « cite »). Aucune cote ancienne n'est convertie. Aucun plan recopié ni mesuré.
+# Échelle OSM du pôle (rapport poles_interieurs) : sol 52,6 m ; level -2 = 48,9 m (sigma 8,2) ; -3 = 48,6 ; -4 = 37,9 (RER A) ;
+# -6 = 31,7 ; -7 = 28,5 (RER E). Les levels -1 à -3 sont tassés à moins de 1 m les uns des autres : c'est le principal défaut
+# que les cotes écrites ci-dessous peuvent corriger.
+hub: la_defense
+station: la_defense_grande_arche
+propositions:
+- id: ldf_prop_salle_echanges
+  type: hall
+  display_name: salle des échanges « Cœur Transport »
+  entity: ldga_salle_echanges
+  state: existing
+  osm_existing: 'Oui, vraisemblablement : multipolygone indoor=area sans nom osm:relation:13748517, level -2, environ 7 400 m² (emprise
+    250 x 143 m, forme non rectangulaire). 225 x 35 m écrits = 7 875 m². Rapprochement par la surface et le niveau seulement : à confirmer.'
+  proposition: Ne pas ajouter de salle. Nommer et annoter l'objet OSM (nom, dimensions écrites, sources). Si le rapprochement est refusé,
+    salle documentée au sens de salles_documentees.yaml avec les dimensions écrites et la position ci-dessous.
+  written:
+  - what: dimensions 225 x 35 m ; niveau 3 d'un ouvrage de 4 niveaux haut de 25 m, long de 225 m, large de 80 m (1970-1971)
+    facts:
+    - hl_024
+    - hl_025
+    - ldf_eq_003
+  - what: 58 postes de contrôle (80 prévus) au niveau de la salle
+    facts:
+    - ldf_eq_003
+  - what: 'côté nord : rue Perronet Nord, entre la salle et le CNIT ; côté sud : rue Perronet Sud, entre la salle et les Quatre Temps
+      ; bout ouest (côté banlieue) longé par la rue Carpeaux (1976)'
+    facts:
+    - ldf_eq_013
+    - ldf_eq_014
+    - ldf_eq_015
+  - what: orientation selon l'axe Majeur est/ouest (lecture de « également » dans l'étude d'impact Eole)
+    facts:
+    - ldf_eq_043
+  - what: accès au CNIT et correspondance SNCF depuis la salle ; liaison directe aux Quatre Temps et au CNIT
+    facts:
+    - ldf_eq_008
+    - ldf_eq_012
+    - ldf_eq_055
+  - what: mezzanine (balcon du niveau 4) sur son pourtour
+    facts:
+    - ldf_eq_011
+    - ldf_eq_025
+  floor_level:
+    written:
+    - 'cote « (51,50) » du plancher de la salle sur la coupe du projet de 1965 (objet non écrit, repère non écrit : non converti)'
+    - écart de 1,35 m entre le niveau C du CNIT (+53,14 m NGF IGN 69) et la salle, liaison projetée (sens de l'écart non écrit)
+    facts:
+    - etrer_018
+    - apport_eole_eia_2018_004
+    - apport_eole_eia_2018_059
+    assumed: 'Plancher vers 51,8 m NGF si la salle est sous le niveau C (53,14 - 1,35, calcul du documentaliste) ; cela s''accorde avec
+      la cote (51,50) de 1965 sans que celle-ci puisse être dite NGF. Le level OSM -2 vaut 48,9 m dans l''échelle du pôle : écart de
+      3 m, dans le sigma (8,2 m).'
+  assumed:
+  - contour exact (OSM ou rectangle 225 x 35 m centré entre les deux rues Perronet)
+  - hauteur sous plafond (gabarit)
+  disagreements: []
+  note: Le nom « Cœur Transport » date de la rénovation de la fin des années 1990 (Wikipédia FR, presse).
+- id: ldf_prop_balcon_mezzanine
+  type: hall
+  display_name: balcon (mezzanine) de la salle des échanges, niveau 4
+  entity: ldga_balcon_niveau_4
+  state: existing
+  osm_existing: 'Non identifié : plusieurs surfaces sans nom aux levels -1 et -1.5 (par ex. osm:way:631932975, osm:way:1027093998) ;
+    aucune nommée mezzanine.'
+  proposition: Annotation seulement tant que l'emprise n'est pas écrite ; si un objet OSM du level -1 borde la grande salle, le nommer
+    « balcon / mezzanine ».
+  written:
+  - what: 'niveau 4 : balcon qui entoure la salle des échanges (cinémas, centre de bricolage en 1970-1971)'
+    facts:
+    - ldf_eq_004
+    - ldf_eq_011
+  - what: mezzanine de la grande salle d'échange (bureau de poste, 2014)
+    facts:
+    - ldf_eq_025
+  - what: un ascenseur relie salle d'échanges, mezzanine et parvis, au pied de la Grande Arche (bout ouest)
+    facts:
+    - ldf_eq_020
+  assumed:
+  - identité balcon de 1971 = mezzanine de 2014
+  - emprise (anneau sur le pourtour), largeur, hauteur au-dessus de la salle
+  disagreements: []
+  note: 'Wikipédia EN nomme « Mezzanine » le niveau -2 (ldf_eq_056) : numérotation de rédacteur, rapprochement non fait.'
+- id: ldf_prop_paliers_niveau_2
+  type: link
+  display_name: escaliers mécaniques quais du RER A → salle des échanges, par les paliers du niveau 2
+  entity: ldga_niveau_2_paliers
+  state: existing
+  osm_existing: 'Probablement en partie : 26 escaliers mécaniques au level -3 et 17 au level -2, surfaces sans nom au level -3 (osm:relation:13748516,
+    osm:way:643773668).'
+  proposition: Pas d'objet nouveau. Utiliser l'ordre écrit (quais niveau 1 → paliers niveau 2 → salle niveau 3) pour contrôler les levels
+    OSM -4 → -3 → -2, et la dénivelée totale ci-dessous pour écarter les levels -3 et -2 de l'échelle actuelle (tassés à 0,3 m).
+  written:
+  - what: 'niveau 2 : palier(s) intermédiaire(s) des escaliers mécaniques, intercalés entre les tunnels de l''A14'
+    facts:
+    - ldf_eq_002
+    - ldf_eq_010
+  - what: 43 escaliers mécaniques en 1970-1971 (47 prévus) ; 39 de type intérieur et 4 à l'air libre en 1977 ; aucun ascenseur ni trottoir
+      roulant en 1977
+    facts:
+    - hl_026
+    - ldf_eq_007
+    - ldf_eq_017
+    - ldf_eq_018
+  - what: quai du RER A à +38,01 m NGF (niveau fini, 2018)
+    facts:
+    - apport_eole_eia_2018_017
+  assumed:
+  - 'dénivelée quais → salle : environ 13,5 à 13,8 m (38,01 → 51,5 ou 51,8 ; mélange d''une cote NGF et d''une cote non rattachée :
+    supposé, pas une mesure)'
+  - deux volées de part et d'autre du palier, à parts égales
+  - nombre d'appareils par quai
+  disagreements:
+  - 'largeur des quais du RER A : 16,8 m (1970, ldf_eq_001) contre 18,75 m (1971, ldf_eq_009) ; médiane 17,8 m, écart 1,95 m'
+  - un palier (1970) ou deux paliers (1971) au niveau 2
+- id: ldf_prop_quais_m1
+  type: annotation
+  display_name: quais de la ligne 1 de part et d'autre de la salle
+  entity: ldga_quai_m1_arrivee / ldga_quai_m1_depart
+  state: existing
+  osm_existing: 'Oui : quais M1 au level -3 (osm:way:643773671, osm:way:643773675), à 48,6 m dans l''échelle du pôle.'
+  proposition: 'Aucun objet. Contrôle : quai d''arrivée au nord de la salle (côté CNIT), quai de départ au sud (côté Quatre Temps),
+    parallèles à la salle ; quai d''arrivée un peu plus haut que le quai de départ.'
+  written:
+  - what: deux quais de part et d'autre de la salle d'échanges ; arrivée parallèle au CNIT, départ parallèle aux Quatre Temps
+    facts:
+    - ldf_eq_026
+    - ldf_eq_027
+  - what: quai d'arrivée plus étroit et légèrement plus haut
+    facts:
+    - ldf_eq_049
+  - what: voies réunies au-delà de l'Arche (retournement)
+    facts:
+    - ldf_eq_028
+  assumed:
+  - 'altitude des quais M1 : aucune cote écrite trouvée'
+  - écart de hauteur entre les deux quais
+  disagreements:
+  - 'niveau nommé des quais M1 : -1 (Wikipédia FR, ldf_eq_048) contre -3 (Wikipédia EN, ldf_eq_056 ; et OSM)'
+- id: ldf_prop_mezzanine_rer_e
+  type: annotation
+  display_name: mezzanine de la gare RER E (niveau J)
+  entity: ldga_mezzanine_eole
+  state: existing
+  osm_existing: 'Oui : « Mezzanine RER E » osm:relation:18082729, level -6 (31,7 m dans l''échelle du pôle).'
+  proposition: 'Ne pas doubler. Annoter : niveau J à +32,59 m NGF (tableau des niveaux), 0,9 m au-dessus du level -6 de l''échelle.'
+  written:
+  - what: niveau J = mezzanine, +32,59 m NGF ; niveau L = quais, +25,92 m NGF (écart 6,67 m, différence du même tableau)
+    facts:
+    - apport_eole_eia_2018_011
+    - apport_eole_eia_2018_013
+    - apport_eole_eia_2018_037
+  - what: deux mezzanines d'extrémité reliées par deux coursives ; « mezzanine circulaire »
+    facts:
+    - apport_eole_eia_2018_038
+    - ldf_eq_033
+  - what: 56 escaliers mécaniques et une douzaine d'ascenseurs pour toute la gare (2022)
+    facts:
+    - ldf_eq_029
+    - ldf_eq_030
+  assumed:
+  - forme exacte de l'anneau
+  disagreements:
+  - 'hauteur du grand volume : 15 m (2018, apport_eole_eia_2018_034) contre 18 m sous plafond, 24 m avec les parties enterrées (2022,
+    ldf_eq_031)'
+  - 'longueur du corps principal : 121 m, 120 m, 125 m (apport_eole_eia_2018_030, ldf_eq_032, rer_de_021)'
+- id: ldf_prop_faille
+  type: link
+  display_name: 'Faille (émergence CNIT) : mezzanine J → niveau C du CNIT'
+  entity: ldga_faille
+  state: existing
+  osm_existing: 'En partie peut-être : salle « Accès CNIT – Sorties 9 - 10 - 11 » (osm:relation:18306908 et osm:way:1317834350, level
+    -6) au pied ; 17 escaliers mécaniques au level -6. Les niveaux du CNIT (A à F) ne sont pas dans l''échelle OSM du pôle.'
+  proposition: Liaison verticale à vérifier dans OSM ; si absente, liaison documentée de dénivelée 20,55 m (différence des niveaux J
+    et C du même tableau).
+  written:
+  - what: 6 escaliers mécaniques en 12 volées, 2 ascenseurs, 1 escalier fixe en 7 volées
+    facts:
+    - ldf_eq_036
+  - what: 'niveau J +32,59 et niveau C +53,14 m NGF : 20,55 m ; « trémie d''environ 20 m de hauteur »'
+    facts:
+    - apport_eole_eia_2018_011
+    - apport_eole_eia_2018_004
+    - apport_eole_eia_2018_045
+  - what: environ 90 m de long, 8 m de large, 20 m de haut, à travers les niveaux F à C
+    facts:
+    - apport_eole_eia_2018_057
+  assumed:
+  - répartition des appareils par volée
+  - position en plan (le long du pan sud de la Faille pour l'escalier de service, écrit)
+  disagreements:
+  - 'largeur : 8 m (apport_eole_eia_2018_057), espace libre minimal 7,50 m (ldf_eq_037), « 80 mètres sur 10 » (rer_de_031)'
+- id: ldf_prop_emergence_grande_arche
+  type: link
+  display_name: 'émergence Grande Arche : mezzanine J → cour anglaise (niveau A du CNIT)'
+  entity: ldga_emergence_grande_arche
+  state: existing
+  osm_existing: À vérifier (escaliers mécaniques du level -6 vers la surface au sud-ouest).
+  proposition: 'Liaison documentée : 3 escaliers mécaniques et 1 escalier fixe de 4 UP, dénivelée 24,73 m.'
+  written:
+  - what: '+32,74 m NGF (départ mezzanine) → +57,47 m NGF (cour anglaise) : 24,73 m (différence de la même page)'
+    facts:
+    - apport_eole_eia_2018_018
+    - apport_eole_eia_2018_019
+  - what: 3 escaliers mécaniques et 1 escalier fixe de 4 UP ; traverse les niveaux C, D, E, F ; largeur utile 7,4 m ; angle sud-ouest
+      de la mezzanine
+    facts:
+    - apport_eole_eia_2018_040
+    - apport_eole_eia_2018_054
+    - ldf_eq_042
+  assumed:
+  - une seule volée ou plusieurs (non écrit)
+  disagreements:
+  - 'niveau A : +57,74 (tableau, apport_eole_eia_2018_002), +57,47 (texte, _019), +57,81 (plan, _055)'
+  note: 'Une fiche d''architecte (Architizer, non obtenue) parlerait d''un escalier mécanique de 25 m de dénivelée : cohérent, non retenu.'
+- id: ldf_prop_corr_rer_a
+  type: link
+  display_name: correspondance RER E → RER A (couloir Eole, sud-est)
+  entity: ldga_corr_rer_a
+  state: existing
+  osm_existing: 'Probablement : couloirs entre level -6 et level -4 (non vérifié objet par objet).'
+  proposition: 'Si OSM ne la décrit pas : couloir documenté du sud-est de la mezzanine J vers le dessous des quais du RER A, puis montée
+    de 5,67 m.'
+  written:
+  - what: '+32,34 m NGF (gare) → +38,01 m NGF (quai RER A) : 5,67 m (différence de la même page)'
+    facts:
+    - apport_eole_eia_2018_016
+    - apport_eole_eia_2018_017
+  - what: 2 ascenseurs, 4 escaliers mécaniques, 2 escaliers fixes vers les quais du RER A ; ascenseurs A8 et A9
+    facts:
+    - apport_eole_eia_2018_051
+    - apport_eole_eia_2018_049
+  - what: au sud-est ; trois parties dont une de section rectangulaire sous le RER A ; atteint les structures de Cœur Transport
+    facts:
+    - apport_eole_eia_2018_044
+    - ldf_eq_041
+  - what: 'projet : la ligne 15 réutilise ce couloir, mécanisé par un trottoir roulant dans chaque sens (longueur non écrite)'
+    facts:
+    - ldf_eq_045
+    - ldf_eq_046
+  assumed:
+  - longueur du couloir (non écrite)
+  - tracé en plan
+  disagreements:
+  - 'point de départ : « niveau du quai de la gare CNIT » (ldf_eq_040) contre +32,34 m NGF ≈ mezzanine J (apport_eole_eia_2018_016)'
+- id: ldf_prop_corr_ouest
+  type: link
+  display_name: correspondance ouest RER E → Transilien / T2
+  entity: ldga_corr_transilien_t2
+  state: existing
+  osm_existing: À vérifier (couloirs sous voies Transilien hors pôle souterrain modélisé ?).
+  proposition: 'Liaison documentée : couloir de 9 m, deux volées d''escaliers mécaniques de 9,28 m et 8,02 m.'
+  written:
+  - what: largeur 9 m ; 4 escaliers mécaniques et 1 escalier fixe
+    facts:
+    - apport_eole_eia_2018_050
+    - ldf_eq_035
+  - what: cotes 32,83 / 32,97 → 42,25 / 42,52 → 50,54 m NGF ; couloir sous voies à 50,70 m NGF
+    facts:
+    - apport_eole_eia_2018_022
+    - apport_eole_eia_2018_023
+    - apport_eole_eia_2018_024
+    - apport_eole_eia_2018_025
+    - apport_eole_eia_2018_026
+    - apport_eole_eia_2018_021
+  assumed:
+  - 2 escaliers mécaniques par volée
+  - longueur (non écrite)
+  disagreements: []
+- id: ldf_prop_liaison_cnit_salle
+  type: link
+  display_name: liaison niveau C du CNIT ↔ salle des échanges
+  entity: ldga_cnit_niveau_c / ldga_salle_echanges
+  state: existing
+  osm_existing: Non vérifié (niveaux du CNIT hors échelle du pôle).
+  proposition: Liaison documentée à un seul écart de 1,35 m (rampe ou escalier, non écrit) ; l'ancienne liaison par les « tunnels colorés
+    » du niveau D (2 ruptures de niveau) est remplacée.
+  written:
+  - what: écart de niveau de 1,35 m après réaménagement
+    facts:
+    - apport_eole_eia_2018_059
+  - what: 'avant : tunnels colorés du niveau D, 2 ruptures de niveau'
+    facts:
+    - ldf_eq_038
+  - what: espace d'échange du niveau C parallèle à la salle, de dimensions similaires, directement relié
+    facts:
+    - ldf_eq_043
+  assumed:
+  - moyen de franchissement des 1,35 m
+  - sens de l'écart
+  disagreements: []
+- id: ldf_prop_sortie_gambetta
+  type: link
+  display_name: 'sortie Gambetta (RER E) : couloir depuis la culée est du quai'
+  entity: ldga_emergence_gambetta
+  state: existing
+  osm_existing: À vérifier.
+  proposition: Couloir documenté de 130 m environ, dénivelée de 30 m environ (valeurs « de l'ordre de »).
+  written:
+  - what: couloir de l'ordre de 130 m, dénivelé de l'ordre de 30 m, depuis le niveau L à l'extrémité est vers l'avenue Albert Gleizes
+    facts:
+    - apport_eole_eia_2018_041
+    - apport_eole_eia_2018_042
+    - apport_eole_eia_2018_043
+  assumed:
+  - équipements (non écrits)
+  disagreements: []
+- id: ldf_prop_salle_gare_routiere
+  type: link
+  display_name: salle des échanges → gare routière (quais de départ), couloirs et escaliers mécaniques (1975)
+  entity: ldga_gare_routiere_nord
+  state: unknown
+  osm_existing: 'Gares routières nommées : « Gare routière Calder-Miró » (level -1) et « Terminal Jules Verne » (level -2). Correspondance
+    avec la gare routière de 1975 non établie.'
+  proposition: Annotation seulement (état actuel non confirmé).
+  written:
+  - what: couloirs de la salle aux trois quais de départ, débouchés à escaliers mécaniques (montée de la salle vers les quais)
+    facts:
+    - ldf_eq_016
+  - what: escaliers mécaniques de la sortie 4 Parvis-Esplanade entre le niveau intermédiaire (desserte des bus) et le parvis (2017)
+    facts:
+    - ldf_eq_019
+  assumed:
+  - que le « niveau intermédiaire » des bus soit entre la salle et le parvis
+  disagreements: []
+- id: ldf_prop_sorties_salle
+  type: annotation
+  display_name: 'sorties et couloirs vers la salle : Perronet, grand dôme, Carpeaux, salle des colonnes'
+  entity: ldga_salle_echanges
+  state: existing
+  osm_existing: 'Oui en partie : entrées « Dôme - Valmy » (ref 2), « Place Carpeaux » (ref 7), « Salle des Colonnes » (indoor=area level
+    0, osm:way:635201723).'
+  proposition: Aucun objet nouveau ; le couloir Perronet → milieu de la salle est à chercher dans OSM avant toute liaison supposée.
+  written:
+  - what: couloir de la sortie Perronet vers le milieu de la salle ; sortie grand dôme au niveau de la salle ; sortie place Carpeaux
+      vers le tramway ; salle des colonnes vers le Transilien
+    facts:
+    - ldf_eq_050
+    - ldf_eq_051
+    - ldf_eq_052
+    - ldf_eq_053
+  - what: 'ascenseurs : salle - mezzanine - parvis (pied de la Grande Arche) ; second ascenseur à la verrière, sortie 5 Calder-Miró'
+    facts:
+    - ldf_eq_020
+    - ldf_eq_021
+  assumed:
+  - longueurs des couloirs (aucune écrite)
+  disagreements: []

@@ -1,0 +1,38 @@
+# Entités proposées par le lecteur de documents, lot etoile_memoires_1905
+# (Mémoires de la Société des ingénieurs civils de France, 1905, source archiveorg_mmoires92frangoog).
+# ENTITES.yaml ne contient aucune entité de l'Étoile : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous, ou des identifiants déjà proposés par d'autres lots,
+# réemployés tels quels (non redéfinis ici) :
+#   etoile_pole, etoile_boucle_m6, etoile_quais_m1, etoile_tunnel_m2_traversee   (documentaliste etoile_interieur)
+#   etoile_collecteur_marceau                                                     (lot histolab_rer_a_coupes)
+#   m1_etoile_station_superieure_1900, m2_etoile_station_inferieure_1900,
+#   m1_avenue_alma_station_1900, m1_rue_obligado_station_1900,
+#   m6_avenue_kleber_station_1900, m6_rue_boissiere_station_1900, m6_trocadero_terminus_provisoire_1900,
+#   m2_place_victor_hugo_station_1900, m2_terminus_raquette_porte_dauphine_1900  (lot hervieu_genie_civil_1900_m1)
+batch: etoile_memoires_1905
+proposed_entities:
+- id: etoile_ouvrage_raccordement_m1_m2sud
+  display_name: Ouvrage de raccordement des lignes 1 et 2 Sud à l'entrée de la place de l'Étoile (deux voûtes accolées de 12,50 m et 7,45 m, baie ogivale R)
+  type: zone
+  alias: [ouvrage qui sert à raccorder les lignes n° 1 et n° 2 Sud, raccordement de tête]
+  station: charles_de_gaulle_etoile
+  note: Mémoires ICF 1905 p. 404-405, fig. 40-41. Extrémité de la station double côté Champs-Élysées (lu sur la fig. 39, trait AB). Portée 7,45 m lue à l image (OCR 7,43).
+- id: etoile_raccordement_m1_m2nord
+  display_name: Raccordement à une voie entre la ligne 1 et la ligne 2 Nord (aujourd'hui 1 et 2), passant sous la boucle 2 Sud
+  type: zone
+  alias: [raccordement de la ligne n° 1 avec la ligne n° 2 Nord, raccordement à une voie établi entre la ligne n° 2 Nord et la ligne n° 1]
+  station: charles_de_gaulle_etoile
+  note: Mémoires ICF 1905 p. 406 (fig. 42-43), p. 408-409.
+- id: etoile_telescope_kleber
+  display_name: « Télescope Kléber », ouvrage à retraits successifs réunissant les deux branches de la boucle 2 Sud à l'entrée de l'avenue Kléber (portée jusqu'à 16,40 m)
+  type: zone
+  alias: [Télescope Kléber, télescope]
+  station: charles_de_gaulle_etoile
+  see_also: [etoile_boucle_m6]
+  note: Mémoires ICF 1905 p. 407, fig. 44-45.
+- id: etoile_sous_station_1900
+  display_name: Sous-station électrique souterraine de l'Étoile (nord-est de la place, entre avenues Wagram et Hoche)
+  type: zone
+  alias: [sous-station de l'Étoile, sous-station électrique de l'Étoile]
+  station: charles_de_gaulle_etoile
+  note: Mémoires ICF 1905 p. 410-412, fig. 48 ; loge la machinerie hydraulique des ascenseurs.

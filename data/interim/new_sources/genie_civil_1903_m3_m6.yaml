@@ -1,0 +1,30 @@
+# Sources nouvelles déclarées par le lecteur de documents, lot genie_civil_1903_m3_m6. Consultation : 2026-12-13.
+# Vues ajoutées au dossier déjà inscrit data/raw/archiveorg_geniecivil4219unse/ (Le Génie civil t. XLII, 1902-1903).
+# Téléchargées par pipeline.adapters.download (robots.txt d'archive.org respecté, une requête à la fois,
+# délai d'au moins 4 s). Nom de fichier vue<N>.jpg = leafNum N archive.org = page n<N-1> de BookReader
+# (même convention que les vues déjà en cache). republiable porte sur le DOCUMENT (D-016).
+sources:
+- id: archiveorg_geniecivil4219unse_vues_m3_m6
+  title: 'Le Génie civil, t. XLII : p. 363-364 (Circulaire Sud, stations Passy, Saint-Jacques, Corvisart) et p. 377-385 (ligne n° 3, A. Dumas)'
+  url: https://archive.org/details/geniecivil4219unse
+  format: images de pages JPEG (environ 3225 x 4628 px)
+  license: inconnue (domaine public probable, publication de 1902-1903 ; aucune licence déclarée sur archive.org)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7f1b516edaa8cbbb124c64f942ebac397ea87a011baec4bafdebf05b7966b3d4
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4219unse/vue436.jpg
+  files:
+  - {display_name: vue431.jpg, page: 'verso blanc (avant pl. XXIII)', sha256: 6d4a10a5b15567631b8d7a605123ed04b17205e3578b229ca85ecc7e6e734e65}
+  - {display_name: vue435.jpg, page: '363', sha256: eba3c9ca9dd3a6e05011b621ed4c03d36cde977bcf5972f2a8229b29d42a21e7}
+  - {display_name: vue436.jpg, page: '364 (fig. 6 à 13)', sha256: 7f1b516edaa8cbbb124c64f942ebac397ea87a011baec4bafdebf05b7966b3d4}
+  - {display_name: vue453.jpg, page: '377', sha256: a677f590e7521de9d4abff432ea4ed13b93b04607661f3beb04b795c66b9dacc}
+  - {display_name: vue454.jpg, page: '378 (fig. 2, 3)', sha256: c7de9a18ac03721652af232eb50813fd15a1d2f1f56fa4080e90d7037280b1d6}
+  - {display_name: vue459.jpg, page: '379', sha256: 177e9ad38ebfc2c85e7fab59152dac3cdea9cd54d8b64f7a6ca7952a3f25c8a0}
+  - {display_name: vue463.jpg, page: '383 (fig. 19 à 22)', sha256: 49bc7a9a5df427307fb4dc0dee0aff5893cac721271838cb69bdc00f18b5dbd4}
+  - {display_name: vue464.jpg, page: '384 (fig. 23, 24)', sha256: e3f3d4ac96ef153ab036113c4edf4c1c0146aed45b3ce8c3f0caf36c529efabc}
+  - {display_name: vue465.jpg, page: '385', sha256: d360fd91c2a093825a009c7e4acdd68ac80ab46e9859427efc9313db023897a2}
+  note: Vues 460 (p. 380), 461 (p. 381) et 462 (p. 382) étaient déjà en cache. La vue 431 est un verso blanc, téléchargée par erreur
+    de correspondance des feuillets (p. 363 = vue 435, p. 364 = vue 436). Les faits portent source_id archiveorg_geniecivil4219unse.
+  contribution: cotes écrites (rail, quai, sol) des stations Passy, Saint-Jacques, Corvisart, de l'ouvrage commun de l'Opéra et de la traversée de la ligne 4

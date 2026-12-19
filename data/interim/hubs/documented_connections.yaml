@@ -1,0 +1,2066 @@
+# Correspondances documentées par des TEXTES publics (campagne de nuit, D-021) : une entrée par couloir.
+# Lue par pipeline/export/hub_interiors.py (liaisons de correspondance supposées).
+#
+# Règles :
+# - Aucune valeur sans fait d'origine (`faits` : identifiants des fichiers data/interim/documentalist/*.jsonl et
+#   data/interim/document-reader/*.jsonl ; contrôlé à chaque chargement et par tests/test_documented_connections.py).
+# - Aucune valeur mesurée sur un dessin : seules des valeurs ÉCRITES (texte, cote inscrite) sont reprises. Les documents
+#   sont sous droits : faits seulement, aucun plan recopié (D-020, D-021).
+# - Le TRACÉ reste une supposition du projet : le texte donne l'existence, les extrémités (côté), la longueur, la largeur,
+#   parfois le niveau ; le chemin entre les deux extrémités est supposé.
+#
+# Champs :
+#   id, pole (identifiant de pôle de data/interim/hubs/hubs.json, ou « pilote » pour Châtelet-Les Halles),
+#   de / vers : station (identifiant du modèle), lignes, extremite (texte : ce que dit le document), cote (est, ouest,
+#     nord, sud, nord-est… : côté de la station d'où part le couloir, ou null si non dit),
+#   longueur_ecrite_m : longueur du COULOIR écrite (null si non écrite) ; longueur_equipement_m : longueur écrite d'un
+#     équipement du couloir (trottoirs roulants), borne basse de la longueur du couloir ;
+#   largeur_ecrite_m, niveau_ecrit (texte, et `application` si le niveau peut être posé sans conversion de repère :
+#     relatif_quai = écart écrit entre deux cotes d'une même figure ; profondeur_sous_sol ; plain_pied),
+#   nb_galeries, equipements, etat (existant, projete, inexistant), dates, desaccords, faits, source_ids,
+#   tracer (false : rien à tracer, l'entrée ne sert qu'à annoter et au rapport), note.
+#   Bouts d'un autre genre (ajout de l'Étoile, réutilisable) :
+#     {salle: <id de data/interim/hubs/documented_halls.yaml>, station} : la salle placée (position supposée) ;
+#     {acces: {nom, numero}, station} : sortie du modèle dont le nom contient `nom` (numéro en tête) ;
+#     {station, lignes, quai: proche | oppose} : parmi les quais de la ligne, celui du même côté que la salle de l'autre
+#       bout (« proche ») ou celui d'en face, de l'autre côté des voies (« oppose ») ; dessus ou dessous non dit.
+#   Une entrée dont un bout est une salle ou une sortie est tracée même si les deux bouts sont déjà reliés ailleurs :
+#   c'est un ouvrage distinct, nommé par le texte.
+#   niveau_suppose : {level, raison} : level OSM supposé du palier (converti par l'échelle du pôle) quand aucun niveau
+#     n'est écrit ; le palier reste dit supposé.
+#   denivelees_ecrites_m : dénivelées écrites d'équipements du couloir (valeur, objet, faits) : annotation et rapport,
+#     jamais imposées au tracé.
+#   existence : deduite (avec `deduction`) quand le texte n'écrit pas la liaison elle-même mais ses deux bouts.
+#   distinct : true : ouvrage distinct d'un autre couloir entre les mêmes lignes (galerie superposée) : tracé même si déjà relié.
+#   galerie : nom affiché du palier du couloir (ex. « galerie inférieure à trottoirs roulants »).
+#   {osm: osm:node:<id>, nom, station} : bout = ce nœud OSM du graphe du pôle (pied d'escalier, palier) ; rapprochement dit.
+#   passage : {au_dessus_de: ligne} ou {au_dessous_de: ligne} : ordre écrit du passage aux croisements de cette ligne, avec la garde.
+#   bouts_stricts : true : seuls les nœuds des deux bouts nommés (quai_id) sont essayés, jamais un autre nœud de leur composante.
+#   volee_ecrite.complement : {marches, faits, texte} : escalier fixe de marches écrites après la volée de dénivelée écrite ;
+#     la volée tracée est coupée (escalier mécanique de la dénivelée écrite côté palier, escalier fixe du reste côté bout).
+#   {osm: <identifiant OSM d'un espace du pôle>, nom, station} : bout = nœud central de cet espace (salle ou zone décrite
+#     par OSM) ; rapprochement avec l'objet du texte dit dans `note`.
+#   escaliers_extremite : {bout (de | vers), sens (montant), elements [{denivele_m, faits}], faits, texte} : escaliers
+#     mécaniques de dénivelée écrite dessinés au bout du palier, côte à côte, en position supposée (pente gabarit).
+
+connections:
+
+# ------------------------------------------------------------------ Auber - Opéra - Havre-Caumartin - Haussmann
+- id: auber_opera
+  hub: saint_lazare_auber_opera
+  from: {station: auber, lines: [RER A], extremity: "bout est de la salle d'échanges d'Auber (« Côté stations Opéra »)", elevation: east}
+  to: {station: opera, lines: [M7, M8], extremity: "place de l'Opéra : paliers inférieurs des ascenseurs et escaliers vers M7 et M8 (coude à l'arrivée)", elevation: null}
+  written_length_m: null
+  length_equipment_m: {value: 77, min: 70, max: 78, object: "trottoirs roulants (deux par galerie)"}
+  written_width_m: null
+  written_floor_level:
+    text: "part du niveau de la salle d'échanges : salle (8,00) et quai (2,80) sur la même figure d'Auber, repère local ; galeries à 8,50 et 12,50 sur le schéma d'Opéra (autre figure, repère non dit)"
+    application: {type: relative_platform, station: auber, line: RER A, dz: 5.2, method: "écart de deux cotes écrites sur une même figure (8,00 - 2,80)"}
+  num_galleries: 2
+  equipment: ["trottoirs roulants unidirectionnels (4)", "7 grands escaliers mécaniques côté Opéra (7,50 à 20,30 m)"]
+  state: existing
+  dates: ["mise en service 1971", "fermé du 2019-04-15 au 2021-04-08 (rénovation)"]
+  disagreements:
+    - "longueur des trottoirs : 77 m (bulletin RATP nov.-déc. 1971), 78 m (bulletins 1972 et 1977), 70 m (brochure 1971), 75 m (blog RER A 2021) : médiane 77 m, écart 70-78 m"
+    - "ligne 3 d'Opéra : citée par le plan de 1966, absente des textes de 2019-2021 (desservie à part, voir auber_opera_m3)"
+    - "un commentaire d'usager parle de « 100 m de couloir » (confiance 0,2, non repris)"
+  gallery: "galerie inférieure « du R.E.R » à trottoirs roulants"
+  stairs_extremity:
+    tip: vers
+    sens: rising
+    facts: [hl_061, hl_013, hlra_043, auber_c_002]
+    text: "côté Opéra, « trois escaliers montants de 11,50 m, 17,10 m et 20,30 m, depuis la ligne régionale » (juin-juillet 1971) ; descendants : trois de 10,84 m et un de 7,50 m (non dessinés) ; sept grands escaliers mécaniques remplacés en 2019-2021"
+    elements:
+      - {height_difference_m: 11.5, facts: [hl_061]}
+      - {height_difference_m: 17.1, facts: [hl_061]}
+      - {height_difference_m: 20.3, facts: [hl_061, hl_013]}
+  facts: [auber_c_022, auber_c_001, auber_c_002, auber_c_003, auber_c_004, hl_012, hl_013, hl_027, hl_047, hl_061, hl_067, hlra_018, hlra_019, hlra_033, hlra_037, hlra_038, hlra_043, agy_ap_0090]
+  source_ids: [hal_03864184_gare_auber, histolab_ratp_per001_197111, histolab_ratp_per001_197111_brochure, histolab_ratp_per001_197209, histolab_ratp_per001_197709, malignea_reouverture_couloir_auber_opera_2021, malignea_fermeture_couloir_auber_opera_2019, malignea_ouverture_du_couloir_auber_opera_pourquo, histolab_ratp_per001_197106]
+  caption_source: "bulletins RATP 1971-1977, blog RER A 2019-2021"
+  draw: true
+  note: "Cette entrée trace la galerie inférieure (« DU R.E.R », 8.50 sur le schéma d'Opéra, repère non dit), partant du niveau de la salle d'échanges ; la galerie supérieure (« VERS R.E.R », 12.50) est l'entrée auber_opera_galerie_superieure. Les trois escaliers montants de l'extrémité Opéra sont dessinés au bout de la galerie, en position supposée."
+
+- id: auber_opera_galerie_superieure
+  hub: saint_lazare_auber_opera
+  from: {station: auber, lines: [RER A], extremity: "bout est de la salle d'échanges d'Auber (mezzanine est)", elevation: east}
+  to: {station: opera, lines: [M7, M8], extremity: "place de l'Opéra : escaliers vers la galerie supérieure (« VERS R.E.R »)", elevation: null}
+  written_length_m: null
+  length_equipment_m: {value: 77, min: 70, max: 78, object: "trottoirs roulants (deux par galerie)"}
+  written_width_m: null
+  written_floor_level:
+    text: "galerie supérieure « VERS R.E.R » cotée 12.50, galerie inférieure « DU R.E.R » 8.50 sur le même schéma d'Opéra (repère non dit) : seul l'écart de 4,00 m est repris, au-dessus de la galerie inférieure posée au niveau de la salle d'échanges (5,20 m au-dessus des quais d'Auber)"
+    application: {type: relative_platform, station: auber, line: RER A, dz: 9.2, method: "niveau de la salle d'échanges (8,00 - 2,80 = 5,20, coupe d'Auber) + écart de deux cotes d'une même figure d'Opéra (12,50 - 8,50 = 4,00)"}
+  gallery: "galerie supérieure « vers R.E.R » à trottoirs roulants"
+  distinct: true
+  num_galleries: 1
+  equipment: ["deux trottoirs roulants (même longueur écrite que la galerie inférieure)", "côté Opéra : trois escaliers vers la galerie supérieure (schéma 1972, sans valeur)"]
+  state: existing
+  dates: ["mise en service 1971", "fermé du 2019-04-15 au 2021-04-08 (rénovation)"]
+  disagreements:
+    - "longueur des trottoirs : 77 m (1971), 78 m (1972, 1977), 70 m (brochure 1971), 75 m (blog RER A 2021) : non tranché, médiane 77 m reprise en annotation"
+    - "les galeries d'accès et de correspondance arrivent sur les mezzanines (8,70 m au-dessus des quais, hl_006 et coupe d'Auber) ; la galerie supérieure tracée à 9,20 m (salle + 4,00 m du schéma d'Opéra) : écart de 0,50 m non tranché"
+  facts: [hlra_033, hlra_037, hlra_038, hlra_043, hlra_019, hlra_026, hl_006, hl_012, hl_067, hl_027, auber_c_001]
+  source_ids: [histolab_ratp_per001_197209, histolab_ratp_per001_197111, histolab_ratp_per001_197111_brochure, malignea_reouverture_couloir_auber_opera_2021]
+  caption_source: "bulletins RATP 1971-1972, blog RER A 2021"
+  draw: true
+
+- id: auber_salle_quai_a
+  hub: saint_lazare_auber_opera
+  from: {hall: auber_salle_echanges, station: auber}
+  to: {station: auber, lines: [RER A], platform: close, extremity: "un des deux quais (escaliers dans la culée de ce côté)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle 5,20 m au-dessus des quais (coupe)"}
+  num_galleries: null
+  equipment: ["8 escaliers mécaniques et 4 escaliers fixes par côté, dans les culées"]
+  state: existing
+  dates: ["1971"]
+  disagreements: []
+  facts: [hl_005, hlra_027, auber_c_041, agy_ap_0102]
+  source_ids: [histolab_ratp_per001_197111, histolab_ratp_per001_197111_brochure, ratp_etat_ascenseurs_rer_a_auber]
+  caption_source: "bulletin et brochure RATP 1971"
+  draw: true
+  note: "La salle est au-dessus des deux quais : « proche » / « oppose » ne servent ici qu'à relier chacun des deux quais ; une seule volée tracée pour les douze escaliers d'un côté, en position supposée."
+
+- id: auber_salle_quai_b
+  hub: saint_lazare_auber_opera
+  from: {hall: auber_salle_echanges, station: auber}
+  to: {station: auber, lines: [RER A], platform: opposite, extremity: "l'autre quai (escaliers dans la culée de ce côté)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle 5,20 m au-dessus des quais (coupe)"}
+  num_galleries: null
+  equipment: ["8 escaliers mécaniques et 4 escaliers fixes par côté, dans les culées"]
+  state: existing
+  dates: ["1971"]
+  disagreements: []
+  facts: [hl_005, hlra_027, auber_c_041, agy_ap_0102]
+  source_ids: [histolab_ratp_per001_197111, histolab_ratp_per001_197111_brochure, ratp_etat_ascenseurs_rer_a_auber]
+  caption_source: "bulletin et brochure RATP 1971"
+  draw: true
+
+- id: auber_mezzanine_centre_salle
+  hub: saint_lazare_auber_opera
+  from: {hall: auber_mezzanine_centre, station: auber}
+  to: {hall: auber_salle_echanges, station: auber}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "mezzanine 3,50 m au-dessus de la salle ((8,00) et (11,50), même coupe)"}
+  num_galleries: null
+  equipment: ["ascenseur « Mezzanine Centre - Salle d'échange » (libellé lu dans un extrait, non vérifié sur la page)"]
+  state: existing
+  existence: inferred
+  deduction: "la mezzanine est un plancher partiel de la même halle que la salle (1971, Airparif 2009) et la montée salle -> rue se fait en deux étages d'escaliers mécaniques passant par le niveau mezzanine : l'emplacement de la liaison n'est pas écrit"
+  dates: ["1971"]
+  disagreements: []
+  facts: [hl_006, auber_c_018, auber_c_019, hlra_020, auber_c_039, agy_ap_0219]
+  source_ids: [histolab_ratp_per001_197111, airparif_auber_2009, histolab_ratp_per001_197111_brochure, ratp_etat_ascenseurs_rer_a_auber]
+  caption_source: "bulletin RATP 1971, Airparif 2009"
+  draw: true
+
+- id: auber_mezzanine_ouest_salle
+  hub: saint_lazare_auber_opera
+  from: {hall: auber_mezzanine_ouest, station: auber}
+  to: {hall: auber_salle_echanges, station: auber}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "mezzanine 3,50 m au-dessus de la salle ((8,00) et (11,50), même coupe)"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  existence: inferred
+  deduction: "la mezzanine est un plancher partiel de la même halle que la salle (1971, Airparif 2009) et la montée salle -> rue se fait en deux étages d'escaliers mécaniques passant par le niveau mezzanine : l'emplacement de la liaison n'est pas écrit"
+  dates: ["1971"]
+  disagreements: []
+  facts: [hl_006, auber_c_018, auber_c_019, hlra_020]
+  source_ids: [histolab_ratp_per001_197111, airparif_auber_2009, histolab_ratp_per001_197111_brochure]
+  caption_source: "bulletin RATP 1971, Airparif 2009"
+  draw: true
+
+- id: auber_mezzanine_est_salle
+  hub: saint_lazare_auber_opera
+  from: {hall: auber_mezzanine_est, station: auber}
+  to: {hall: auber_salle_echanges, station: auber}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "mezzanine 3,50 m au-dessus de la salle ((8,00) et (11,50), même coupe)"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  existence: inferred
+  deduction: "la mezzanine est un plancher partiel de la même halle que la salle (1971, Airparif 2009) et la montée salle -> rue se fait en deux étages d'escaliers mécaniques passant par le niveau mezzanine : l'emplacement de la liaison n'est pas écrit"
+  dates: ["1971"]
+  disagreements: []
+  facts: [hl_006, auber_c_018, auber_c_019, hlra_020]
+  source_ids: [histolab_ratp_per001_197111, airparif_auber_2009, histolab_ratp_per001_197111_brochure]
+  caption_source: "bulletin RATP 1971, Airparif 2009"
+  draw: true
+
+- id: auber_havre_caumartin
+  hub: saint_lazare_auber_opera
+  from: {station: auber, lines: [RER A], extremity: "bout ouest de la salle d'échanges et mezzanine extrême (« Côté stations Havre-Caumartin, lignes 3 et 9 »)", elevation: west}
+  to: {station: havre_caumartin, lines: [M3], extremity: "quais M3 de Havre-Caumartin, à l'aplomb du tunnel du RER A, dans le prolongement", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level:
+    text: "deux galeries superposées prolongeant la salle d'échanges (8,00) et la mezzanine extrême ; aucune cote de couloir"
+    application: {type: relative_platform, station: auber, line: RER A, dz: 5.2, method: "niveau de la salle d'échanges : écart de deux cotes écrites sur une même figure (8,00 - 2,80)"}
+  num_galleries: 2
+  equipment: ["12 escaliers mécaniques de 5 à 12 m de dénivelée (16 selon la brochure de 1971)"]
+  state: existing
+  dates: ["mise en service 1971", "rénovation achevée en juillet 2017", "fermeture annoncée de fin mars 2027 à 2029 (avec la station Havre-Caumartin)"]
+  disagreements: ["nombre d'escaliers mécaniques : 12 (bulletin 1971) ou 16 (brochure 1971)"]
+  facts: [auber_c_021, auber_c_014, auber_c_033, auber_c_038, hl_010, hlra_018, hlra_019]
+  source_ids: [hal_03864184_gare_auber, malignea_auber_diapason, wikipedia_fr, timeout_havre_caumartin_2029, histolab_ratp_per001_197111, histolab_ratp_per001_197111_brochure]
+  caption_source: "plan RATP 1966 (HAL), bulletin RATP 1971"
+  draw: true
+
+- id: auber_mathurins_havre_m9
+  hub: saint_lazare_auber_opera
+  from: {station: auber, lines: [RER A], extremity: "flanc nord d'Auber, ouvrage Auber-Mathurins (accès principaux, 10 niveaux)", elevation: north}
+  to: {station: havre_caumartin, lines: [M9], extremity: "salle de répartition Haussmann, sous le boulevard, au-dessus du tunnel M9", elevation: null}
+  written_length_m: 40
+  written_width_m: null
+  written_floor_level:
+    text: "galerie oblique de 40 m présentant une dénivellation de 14 m ; aucun niveau absolu"
+  num_galleries: 1
+  equipment: ["3 escaliers mécaniques de 14 m (brochure 1971)"]
+  state: existing
+  dates: ["mise en service 1971"]
+  disagreements: []
+  facts: [hl_008, hl_009]
+  source_ids: [histolab_ratp_per001_197111]
+  caption_source: "bulletin RATP nov.-déc. 1971"
+  draw: true
+  note: "La longueur écrite (40 m) est celle de la galerie oblique seule, pas du cheminement complet depuis le quai d'Auber."
+
+- id: auber_opera_m3
+  hub: saint_lazare_auber_opera
+  from: {station: auber, lines: [RER A], extremity: "angle est de l'ouvrage d'Auber (extrémité de la salle d'échanges)", elevation: east}
+  to: {station: opera, lines: [M3], extremity: "quai M3 d'Opéra : batterie de six ascenseurs et escalier mécanique de 5 m sous la rue Auber, passage sous les voies M3", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: ["6 ascenseurs à doubles cabines", "escalier mécanique de 5 m sous la rue Auber"]
+  state: existing
+  dates: ["1971-1972"]
+  disagreements: []
+  facts: [hl_011, hl_066]
+  source_ids: [histolab_ratp_per001_197111, histolab_ratp_per001_197209]
+  caption_source: "bulletins RATP 1971-1972"
+  draw: true
+
+- id: auber_haussmann_direct
+  hub: saint_lazare_auber_opera
+  from: {station: auber, lines: [RER A], extremity: null, elevation: null}
+  to: {station: haussmann_saint_lazare, lines: [RER E], extremity: null, elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: nonexistent
+  dates: []
+  disagreements: []
+  facts: [auber_c_035, auber_c_036, auber_c_037, agy_ap_0091]
+  source_ids: [wikipedia_fr, "wikipedia_fr:Gare d'Haussmann - Saint-Lazare", malignea_reouverture_couloir_auber_opera_2021]
+  caption_source: "Wikipédia (fr), blog RER A 2021"
+  draw: false
+  note: "Pas de couloir direct Auber - Haussmann : le cheminement traverse la zone métro de Havre-Caumartin (niveau de la ligne 9)."
+
+- id: haussmann_havre_caumartin_m9
+  hub: saint_lazare_auber_opera
+  from: {hall: haussmann_hall_caumartin, station: haussmann_saint_lazare, extremity: "côté sud de la gare du RER E, au droit de la rue de Caumartin (hall Caumartin, pôle Haussmann)"}
+  to: {station: havre_caumartin, lines: [M9], extremity: "station Havre-Caumartin, boulevard Haussmann (ligne 9 ; espace traversé vers Auber et la ligne 3)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; le couloir aboutit au niveau de la ligne 9"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["mis en service le 14 juillet 1999 (12 juillet selon Wikipédia (en) : désaccord gardé)", "resté ouvert pendant la fermeture du couloir Auber - Opéra (2019)", "fermeture annoncée des couloirs vers Auber et vers Haussmann - Saint-Lazare de fin mars 2027 à 2029 (avec la station Havre-Caumartin)"]
+  disagreements: ["date de mise en service : 14 juillet 1999 (Wikipédia (fr), Construction moderne 2000) ou 12 juillet 1999 (Wikipédia (en))", "ICI parle de la « gare Saint-Lazare » là où les autres sources disent Haussmann - Saint-Lazare (imprécision probable)"]
+  facts: [auber_c_036, auber_c_035, auber_c_038, apport_gares_poles_ao_004, hsl_j_012, hsl_j_016, hsl_j_031, hsl_j_029, hsl_j_030, hsl_j_032, hsl_j_033, hsl_j_034]
+  source_ids: ["wikipedia_fr:Gare d'Haussmann - Saint-Lazare", wikipedia_fr, wikipedia_en, timeout_havre_caumartin_2029, apport_transilien_fermeture_couloir_auber_opera_2019, enpc_eole_symphonie_technique_sous_sol, stephanelarue_havre_caumartin_2027, cnews_travaux_2027, ici_havre_caumartin_2027]
+  caption_source: "Construction moderne 2000 (plan lu, non mesuré), Wikipédia (fr, en), Time Out, stephanelarue.com, CNews et ICI 2026, affiche Transilien 2019"
+  draw: true
+  note: "Maillon du parcours Auber -> Havre-Caumartin -> Haussmann - Saint-Lazare : les deux gares RER communiquent « par l'intermédiaire d'un espace de la station Havre - Caumartin » (hsl_j_031) ; pas de couloir direct (auber_haussmann_direct). Départ écrit en mots (hsl_j_012, plan de la revue lu sans mesure) : côté sud de la gare, au droit de la rue de Caumartin, puis vers le sud sous la rue de Caumartin, croisant la rue de Provence, jusqu'au boulevard Haussmann ; pôle Haussmann dans la partie centrale-est de la gare, pas à l'extrémité est des quais (hsl_j_016). Tracé supposé (plus court chemin depuis le bord du hall Caumartin) ; longueur, largeur et niveau non écrits."
+
+# ------------------------------------------------------------------ Charles de Gaulle - Étoile
+- id: etoile_m1_m6
+  hub: charles_de_gaulle_etoile
+  from: {station: charles_de_gaulle_etoile, lines: [M6], extremity: "quai de montée M6", elevation: null}
+  to: {station: charles_de_gaulle_etoile, lines: [M1], extremity: "quai M1 direction Château de Vincennes, par des ouvertures dans le piédroit commun", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level:
+    text: "de plain-pied (ouvertures entre les deux quais)"
+    application: {type: plain_foot}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["depuis 1900"]
+  disagreements: []
+  facts: [etoile_int_f009, etoile_int_f026]
+  source_ids: [wikipedia_fr, archiveorg_lechemindefermt01biengoog]
+  caption_source: "Bienvenüe 1903, Wikipédia (fr)"
+  draw: true
+
+- id: etoile_rer_m1_m6
+  hub: charles_de_gaulle_etoile
+  from: {station: charles_de_gaulle_etoile, lines: [RER A], extremity: "couloirs principaux de la gare RER", elevation: null}
+  to: {station: charles_de_gaulle_etoile, lines: [M1, M6], extremity: "lignes 1 et 6 ; un couloir occupe l'ancienne seconde voie de la station M6 (1967)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; gare RER plus bas que le métro"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["1970-1971"]
+  disagreements: []
+  facts: [etoile_int_f011, etoile_int_f012, etoile_int_f053]
+  source_ids: [wikipedia_fr, web_sortiraparis_etoile_340514]
+  caption_source: "Wikipédia (fr), Sortiraparis 2026"
+  draw: true
+
+- id: etoile_m2_m1_m6
+  hub: charles_de_gaulle_etoile
+  from: {station: charles_de_gaulle_etoile, lines: [M2], extremity: "station M2 sous l'avenue de Wagram, au niveau inférieur", elevation: null}
+  to: {station: charles_de_gaulle_etoile, lines: [M1, M6], extremity: "station double M1/M6, par escaliers, couloirs et passerelles", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "ligne 2 au niveau inférieur (ordre seulement) ; escaliers mécaniques de 3,20 m (côté Nation) et 3,50 m (côté Dauphine) réduisant « à peu près de moitié » la dénivellation (total non écrit)"}
+  written_height_differences_m:
+    - {value: 3.2, object: "escalier mécanique quai M2 direction Nation vers M1/M6 (2 avril 1968)", facts: [etb67_023]}
+    - {value: 3.5, object: "deux escaliers mécaniques en parallèle, quai M2 direction Dauphine vers M1/M6 (novembre 1968)", facts: [etb67_027]}
+  num_galleries: null
+  equipment: ["escaliers fixes et couloirs à sens unique (1967)", "1 escalier mécanique de 3,20 m (1968, côté Nation)", "2 escaliers mécaniques en parallèle de 3,50 m (1968, côté Dauphine)", "4 escaliers mécaniques prévus en tout"]
+  state: existing
+  dates: ["1900-1905", "remaniement 1967-1968"]
+  disagreements: []
+  facts: [etoile_int_f003, etoile_int_f028, etoile_int_f041, etm05_021, etb67_014, etb67_023, etb67_024, etb67_025, etb67_026, etb67_027, etb67_028, etb67_030]
+  source_ids: [wikipedia_fr, archiveorg_lechemindefermt01biengoog, archiveorg_mmoires92frangoog, histolab_ratp_per001_196712, histolab_ratp_per001_196803, histolab_ratp_per001_196811]
+  caption_source: "Bienvenüe 1903, Mémoires 1905, bulletins RATP 1967-1968"
+  draw: true
+  note: "« à peu près de moitié » : la dénivelée totale M2 - M1/M6 serait de l'ordre de 6,4 m (côté Nation) à 7 m (côté Dauphine) ; déduction, pas une valeur écrite : non imposée au tracé, comparée au rapport."
+
+# --- salles de la gare RER (salles_documentees.yaml) et sorties ; textes et faits du schéma RATP rapportés en mots
+- id: etoile_carnot_rer_proche
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_carnot, station: charles_de_gaulle_etoile}
+  to: {station: charles_de_gaulle_etoile, lines: [RER A], platform: close, extremity: "quai est (côté des salles)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["accès fermés pour rénovation 2027-2029 (annonce 2026)"]
+  disagreements: []
+  facts: [etnav_026, etnav_009, etnav_002]
+  source_ids: [navigateur_ratp_renouveau_etoile]
+  caption_source: "page RATP de 2026"
+  draw: true
+
+- id: etoile_carnot_rer_oppose
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_carnot, station: charles_de_gaulle_etoile}
+  to: {station: charles_de_gaulle_etoile, lines: [RER A], platform: opposite, extremity: "quai ouest (en face, de l'autre côté des voies)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; passage dessus ou dessous les voies non écrit"}
+  num_galleries: 2
+  equipment: []
+  state: existing
+  dates: ["accès fermés pour rénovation 2027-2029 (annonce 2026)"]
+  disagreements: []
+  facts: [etnav_026, etnav_010, etnav_003]
+  source_ids: [navigateur_ratp_renouveau_etoile]
+  caption_source: "page RATP de 2026"
+  draw: true
+
+- id: etoile_carnot_m1
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_carnot, station: charles_de_gaulle_etoile}
+  to: {station: charles_de_gaulle_etoile, lines: [M1], extremity: "quai M1 direction La Défense (« petit couloir »)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["salle de correspondance avec les lignes 1 et 6 dès 1970", "petit couloir fermé pour travaux le 3 septembre 2019", "correspondances métro depuis la salle Carnot rénovées 2026-2029"]
+  disagreements: []
+  facts: [etoile_int_f048, etoile_cotes_f031, etnav_025]
+  source_ids: [rera_leblog_entre_les_lignes_14, histolab_ratp_per001_197003, navigateur_ratp_renouveau_etoile]
+  caption_source: "blog RER A, bulletin RATP 1970, page RATP de 2026"
+  draw: true
+  note: "La fiche de 1970 dit « correspondance lignes 1 et 6 » ; seul le couloir vers le quai M1 est décrit (le quai précis n'est pas identifié dans le modèle : quai M1 le plus proche)."
+
+- id: etoile_wagram_m2
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_wagram, station: charles_de_gaulle_etoile}
+  to: {station: charles_de_gaulle_etoile, lines: [M2], extremity: "quais M2 (trois couloirs depuis l'extrémité de la salle opposée aux quais RER)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: 3
+  equipment: []
+  state: existing
+  dates: ["accès de correspondance M2 - quais RER fermé en 2025 pour la rénovation de l'espace Wagram"]
+  disagreements: []
+  facts: [etnav_012, etnav_023, etnav_024]
+  source_ids: [navigateur_ratp_renouveau_etoile]
+  caption_source: "page RATP de 2026"
+  draw: true
+  note: "Un seul couloir est tracé pour les trois dessinés (nombre gardé en annotation)."
+
+- id: etoile_wagram_rer_oppose
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_wagram, station: charles_de_gaulle_etoile}
+  to: {station: charles_de_gaulle_etoile, lines: [RER A], platform: opposite, extremity: "quai ouest (couloir au-dessus ou au-dessous des voies, non dit)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; passage dessus ou dessous les voies non écrit"}
+  num_galleries: 1
+  equipment: []
+  state: existing
+  dates: ["fermé en 2025 (rénovation de l'espace Wagram)"]
+  disagreements: []
+  facts: [etnav_013, etnav_023]
+  source_ids: [navigateur_ratp_renouveau_etoile]
+  caption_source: "page RATP de 2026"
+  draw: true
+
+- id: etoile_wagram_rer_proche
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_wagram, station: charles_de_gaulle_etoile}
+  to: {station: charles_de_gaulle_etoile, lines: [RER A], platform: close, extremity: "quai est", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: []
+  disagreements: ["le texte de 2026 dit l'accès M2 - quais est et ouest (etnav_023) ; le schéma ne dessine aucun escalier de l'ensemble Wagram le long du quai est (etnav_014) : liaison non explicite, non tracée"]
+  facts: [etnav_014, etnav_023]
+  source_ids: [navigateur_ratp_renouveau_etoile]
+  caption_source: "page RATP de 2026"
+  draw: false
+
+- id: etoile_friedland_rer_proche
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_friedland, station: charles_de_gaulle_etoile}
+  to: {station: charles_de_gaulle_etoile, lines: [RER A], platform: close, extremity: "quai est, par un palier intermédiaire", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "palier intermédiaire entre le niveau des quais et la salle (non chiffré)"}
+  num_galleries: null
+  equipment: ["4 escaliers mécaniques entre le niveau des deux quais et un palier intermédiaire", "3 escaliers mécaniques entre le palier et la salle"]
+  state: existing
+  dates: ["mis en service avec la salle le 4 mars 1971"]
+  disagreements: ["1971 : 4 escaliers mécaniques entre « le niveau des deux quais » et le palier (etoile_cotes_f027) ; schéma de 2026 : aucun escalier de l'ensemble Friedland le long du quai est, seulement un couloir qui le longe (etnav_016). Gardés tous deux."]
+  facts: [etoile_cotes_f027, etoile_cotes_f028, etnav_016]
+  source_ids: [histolab_ratp_per001_197101, navigateur_ratp_renouveau_etoile]
+  caption_source: "bulletin RATP janv. 1971, page RATP de 2026"
+  draw: true
+
+- id: etoile_friedland_rer_oppose
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_friedland, station: charles_de_gaulle_etoile}
+  to: {station: charles_de_gaulle_etoile, lines: [RER A], platform: opposite, extremity: "quai ouest (direction Saint-Germain-en-Laye / Cergy / Poissy)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "palier intermédiaire entre le niveau des quais et la salle (non chiffré)"}
+  num_galleries: null
+  equipment: ["2 escaliers mécaniques (remplacés, réouverts à l'été 2020)"]
+  state: existing
+  dates: ["1971", "fermé jusqu'à l'été 2020"]
+  disagreements: []
+  facts: [etoile_int_f047, etoile_cotes_f027, etnav_015]
+  source_ids: [rera_leblog_entre_les_lignes_14, histolab_ratp_per001_197101, navigateur_ratp_renouveau_etoile]
+  caption_source: "blog RER A, bulletin RATP 1971, page RATP de 2026"
+  draw: true
+
+- id: etoile_friedland_sortie2
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_friedland, station: charles_de_gaulle_etoile}
+  to: {access: {display_name: "Avenue de Friedland", number: 2}, station: charles_de_gaulle_etoile, extremity: "trottoir de l'avenue de Friedland", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: ["2 escaliers mécaniques entre la salle et le trottoir"]
+  state: existing
+  dates: ["4 mars 1971"]
+  disagreements: []
+  facts: [etoile_cotes_f029, etnav_038]
+  source_ids: [histolab_ratp_per001_197101, navigateur_bonjour_ratp_gare_etoile]
+  caption_source: "bulletin RATP janv. 1971, page RATP de 2026"
+  draw: true
+  note: "Second débouché de 1971 (avenue des Champs-Élysées, ouvert en mai 1971) : non relié à une sortie du modèle (non écrit qu'il s'agit de la sortie 1 actuelle)."
+
+- id: etoile_carnot_sortie5
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_carnot, station: charles_de_gaulle_etoile}
+  to: {access: {display_name: "Avenue Carnot", number: 5}, station: charles_de_gaulle_etoile, extremity: "sortie 5 Avenue Carnot", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: ["ascenseur de la sortie 5 au bout d'un couloir (départ non écrit)"]
+  state: existing
+  existence: inferred
+  deduction: "la salle Carnot sert d'entrée et de sortie et est sous l'avenue Carnot (1970-1971) ; la sortie 5 s'appelle Avenue Carnot et l'on y franchit une ligne de valideurs en venant de l'extérieur (2026) : que cette sortie débouche dans cette salle n'est pas écrit"
+  dates: []
+  disagreements: []
+  facts: [etoile_cotes_f025, etoile_cotes_f031, etnav_041, etnav_047, etnav_033]
+  source_ids: [histolab_ratp_per001_197101, histolab_ratp_per001_197003, navigateur_bonjour_ratp_gare_etoile, navigateur_ratp_ascenseurs_etoile]
+  caption_source: "bulletins RATP 1970-1971, pages RATP de 2026"
+  draw: true
+
+- id: etoile_hoche_friedland
+  hub: charles_de_gaulle_etoile
+  from: {access: {display_name: "Avenue Hoche", number: 3}, station: charles_de_gaulle_etoile, extremity: "sortie 3 Avenue Hoche", elevation: null}
+  to: {access: {display_name: "Avenue de Friedland", number: 2}, station: charles_de_gaulle_etoile, extremity: "sortie 2 Avenue de Friedland", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  assumed_floor_level:
+    level: -1
+    reason: "aucun niveau écrit ; couloir sous la place entre deux sorties voisines ; OSM met au level -1 les passages souterrains et l'entrée de l'avenue de Friedland : level -1 supposé"
+  num_galleries: 1
+  equipment: []
+  state: existing
+  dates: ["2026"]
+  disagreements: []
+  facts: [etnav_050, etnav_049]
+  source_ids: [navigateur_bonjour_ratp_gare_etoile]
+  caption_source: "page RATP de 2026 (services de la gare)"
+  draw: true
+  note: "Rapprochement possible avec l'accès du terre-plein Hoche - Friedland de 1967 (etb67_010, etb67_017 ; couloirs passant par-dessus les voies M1/M6, etb67_018), non écrit."
+
+- id: etoile_friedland_hors_controle
+  hub: charles_de_gaulle_etoile
+  from: {hall: etoile_salle_friedland, station: charles_de_gaulle_etoile}
+  to: {station: charles_de_gaulle_etoile, lines: [], extremity: "salles d'accès au métropolitain qui encadrent les avenues de Wagram et Hoche (hors contrôle)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: 1
+  equipment: []
+  state: existing
+  dates: ["1971", "« couloir urbain » : dernière partie rénovée 2029-2030 (rapprochement non écrit)"]
+  disagreements: []
+  facts: [etoile_cotes_f030, etnav_027, etoile_int_f054]
+  source_ids: [histolab_ratp_per001_197101, navigateur_ratp_renouveau_etoile, web_sortiraparis_etoile_340514]
+  caption_source: "bulletin RATP janv. 1971, page RATP de 2026"
+  draw: false
+  note: "Les « salles d'accès au métropolitain » de 1971 ne sont pas des objets du modèle : couloir non tracé, gardé en annotation."
+
+# ------------------------------------------------------------------ Nation
+- id: nation_m9_m1_m2_m6
+  hub: nation
+  from: {station: nation, lines: [M9], extremity: "station M9", elevation: null}
+  to: {station: nation, lines: [M2, M1, M6], extremity: "stations M1/M2/M6 (le second couloir arrive aux escaliers du quai central M2)", elevation: null}
+  written_length_m: 100
+  written_width_m: 4
+  written_floor_level: {text: "aucun ; la ligne 9 est plus basse que les autres (ordre seulement) ; escaliers aux deux bouts du second couloir (quai central M2, quais M9)"}
+  num_galleries: 2
+  equipment: ["couloir primitif d'une centaine de mètres, 4 m de large (toutes correspondances)", "second couloir parallèle de 3 m, à sens unique ligne 9 -> ligne 2 (25 septembre 1969)", "escaliers existants du quai central M2 et du quai M9 direction Montreuil ; nouvel escalier vers le quai M9 direction Sèvres", "escaliers mécaniques compacts dans les escaliers de quai M9 (24 décembre 1974, 25 avril 1975), dénivelée non écrite"]
+  state: existing
+  dates: ["couloir primitif (une centaine de mètres, 4 m)", "second couloir parallèle de 3 m mis en service le 1969-09-25"]
+  disagreements: []
+  facts: [hl_056, hl_057, nat_eq_026, nat_eq_027, nat_eq_028, nat_eq_029, nat_eq_038, nat_eq_039]
+  source_ids: [histolab_ratp_per001_196911, histolab_ratp_per001_197501, histolab_ratp_per001_197507]
+  caption_source: "bulletins RATP 1969 et 1975"
+  draw: true
+  note: "« une centaine de mètres » : valeur approchée, non imposée. Le second couloir (3 m, sens unique) complète cette entrée : un seul tracé pour les deux galeries (nombre gardé en annotation), pas d'entrée doublon."
+
+# Liaisons des deux salles de contrôle du RER (salles_documentees.yaml) : les deux salles sont reliées aux quais du RER et
+# par des couloirs aux stations M1, M2, M6, M9 (nat_eq_011), en deux circuits séparés (nat_eq_031, nat_eq_033) : les salles
+# ne sont pas reliées entre elles. Tracés, emplacements et dénivelées supposés ; un tracé par quai ou par groupe de lignes.
+- id: nat_entree_rer_quai_a
+  hub: nation
+  from: {hall: nat_salle_entree_rer, station: nation}
+  to: {station: nation, lines: [RER A], platform: close, extremity: "un des deux quais du RER (circuit d'entrée)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; dénivelées des escaliers mécaniques non écrites"}
+  num_galleries: null
+  equipment: ["circuit d'entrée : escaliers mécaniques descendants (nombre par volée non écrit)"]
+  state: existing
+  dates: ["décembre 1969"]
+  disagreements: ["28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total"]
+  facts: [nat_eq_011, nat_eq_033, nat_eq_006, nat_eq_013]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334]
+  caption_source: "bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)"
+  draw: true
+  note: "Une volée tracée pour le circuit d'entrée vers ce quai, nature et dénivelée non écrites."
+
+- id: nat_entree_rer_quai_b
+  hub: nation
+  from: {hall: nat_salle_entree_rer, station: nation}
+  to: {station: nation, lines: [RER A], platform: opposite, extremity: "l'autre quai du RER (circuit d'entrée)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; dénivelées des escaliers mécaniques non écrites"}
+  num_galleries: null
+  equipment: ["circuit d'entrée : escaliers mécaniques descendants (nombre par volée non écrit)"]
+  state: existing
+  dates: ["décembre 1969"]
+  disagreements: ["28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total"]
+  facts: [nat_eq_011, nat_eq_033, nat_eq_006, nat_eq_013]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334]
+  caption_source: "bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)"
+  draw: true
+  note: "La salle est placée au-dessus des quais (supposé) : « proche » / « oppose » ne servent qu'à relier chacun des deux quais."
+
+- id: nat_sortie_rer_quai_a
+  hub: nation
+  from: {hall: nat_salle_sortie_rer, station: nation}
+  to: {station: nation, lines: [RER A], platform: close, extremity: "un des deux quais du RER (circuit de sortie)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; dénivelées des escaliers mécaniques non écrites"}
+  num_galleries: null
+  equipment: ["circuit de sortie : escaliers mécaniques montants (nombre par volée non écrit)"]
+  state: existing
+  dates: ["décembre 1969"]
+  disagreements: ["28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total"]
+  facts: [nat_eq_009, nat_eq_016, nat_eq_033, nat_eq_006]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334]
+  caption_source: "bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)"
+  draw: true
+  note: "Une volée tracée pour le circuit de sortie depuis ce quai, nature et dénivelée non écrites."
+
+- id: nat_sortie_rer_quai_b
+  hub: nation
+  from: {hall: nat_salle_sortie_rer, station: nation}
+  to: {station: nation, lines: [RER A], platform: opposite, extremity: "l'autre quai du RER (circuit de sortie)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; dénivelées des escaliers mécaniques non écrites"}
+  num_galleries: null
+  equipment: ["circuit de sortie : escaliers mécaniques montants (nombre par volée non écrit)"]
+  state: existing
+  dates: ["décembre 1969"]
+  disagreements: ["28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total"]
+  facts: [nat_eq_009, nat_eq_016, nat_eq_033, nat_eq_006]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334]
+  caption_source: "bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)"
+  draw: true
+  note: "La salle est placée au-dessus des quais (supposé) : « proche » / « oppose » ne servent qu'à relier chacun des deux quais."
+
+- id: nat_entree_metro_m1_m2_m6
+  hub: nation
+  from: {hall: nat_salle_entree_rer, station: nation}
+  to: {station: nation, lines: [M1, M2, M6], extremity: "stations M1/M2/M6 (couloirs de correspondance, circuit d'entrée)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; dénivelées des escaliers mécaniques non écrites"}
+  num_galleries: null
+  equipment: ["couloirs de correspondance (longueur cumulée 2 900 m pour toute la station : pas une longueur d'objet)", "escalier de 3 m au milieu du quai central M2 pour la correspondance avec le RER (1968)"]
+  state: existing
+  dates: ["décembre 1969"]
+  disagreements: ["28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total"]
+  facts: [nat_eq_011, nat_eq_033, nat_eq_005, nat_eq_025]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334, histolab_ratp_per001_196803]
+  caption_source: "bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)"
+  draw: true
+  note: "Un tracé vers le quai M1/M2/M6 le plus proche ; le départ au milieu du quai central M2 (escalier de 3 m) n'est pas positionné."
+
+- id: nat_entree_metro_m9
+  hub: nation
+  from: {hall: nat_salle_entree_rer, station: nation}
+  to: {station: nation, lines: [M9], extremity: "station M9 (couloirs de correspondance, circuit d'entrée)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; dénivelées des escaliers mécaniques non écrites"}
+  num_galleries: null
+  equipment: ["couloirs de correspondance (longueur cumulée 2 900 m pour toute la station : pas une longueur d'objet)"]
+  state: existing
+  dates: ["décembre 1969"]
+  disagreements: ["28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total"]
+  facts: [nat_eq_011, nat_eq_033, nat_eq_005]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334]
+  caption_source: "bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)"
+  draw: true
+  note: "Tracé supposé."
+
+- id: nat_sortie_metro_m1_m2_m6
+  hub: nation
+  from: {hall: nat_salle_sortie_rer, station: nation}
+  to: {station: nation, lines: [M1, M2, M6], extremity: "stations M1/M2/M6 (salle de sortie et de correspondance vers le métro)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; dénivelées des escaliers mécaniques non écrites"}
+  num_galleries: null
+  equipment: ["couloirs de correspondance (longueur cumulée 2 900 m pour toute la station : pas une longueur d'objet)"]
+  state: existing
+  dates: ["décembre 1969"]
+  disagreements: ["28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total"]
+  facts: [nat_eq_011, nat_eq_016, nat_eq_009, nat_eq_005]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334]
+  caption_source: "bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)"
+  draw: true
+  note: "Tracé vers le quai M1/M2/M6 le plus proche, supposé."
+
+- id: nat_sortie_metro_m9
+  hub: nation
+  from: {hall: nat_salle_sortie_rer, station: nation}
+  to: {station: nation, lines: [M9], extremity: "station M9 (salle de sortie et de correspondance vers le métro)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; dénivelées des escaliers mécaniques non écrites"}
+  num_galleries: null
+  equipment: ["couloirs de correspondance (longueur cumulée 2 900 m pour toute la station : pas une longueur d'objet)"]
+  state: existing
+  dates: ["décembre 1969"]
+  disagreements: ["28 escaliers mécaniques (1969, 1971, 2020) contre 27 intérieurs + 1 à l'air libre (tableau de 1977, hlra_065) : même total"]
+  facts: [nat_eq_011, nat_eq_016, nat_eq_009, nat_eq_005]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334]
+  caption_source: "bulletins et brochure RATP 1970-1971, Labrunye-Lescure (HAL)"
+  draw: true
+  note: "Tracé supposé."
+
+# ------------------------------------------------------------------ République
+# Escaliers mécaniques compacts de 1974 de dénivelée ÉCRITE aboutissant à un quai précis (direction écrite) : tracés avec leur
+# dénivelée ; leur départ (le carrefour sous la ligne 5) est supposé. Couloir de 80 m vers la ligne 11 : longueur imposée.
+- id: rep_salle_quai_l5_pantin
+  hub: republique
+  from: {hall: rep_salle_correspondance_1968, station: republique}
+  to: {station: republique, lines: [M5], platform_id: "osm:way:313420199", extremity: "quai de la ligne 5 direction Pantin (quai OSM « Métro 5 - Bobigny »)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level:
+    text: "escalier mécanique de 5,12 m d'élévation aboutissant au quai direction Pantin (1974)"
+    application: {type: relative_platform, station: republique, line: M5, platform: "osm:way:313420199", dz: -5.12, method: "dénivelée écrite de l'escalier mécanique (1974)"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 5.12, object: "escalier mécanique compact, 21 novembre 1974", departure: "carrefour sous la ligne 5, supposé", facts: [rep_eq_033, rep_eq_034]}
+  num_galleries: null
+  equipment: ["escalier mécanique compact de 5,12 m (21 novembre 1974), dans un des deux escaliers de 3 m du quai (supposé)", "deux escaliers de 3 m vers ce quai (1968)"]
+  state: existing
+  dates: ["deux escaliers de 3 m en 1968", "escalier mécanique le 21 novembre 1974"]
+  disagreements: ["projet 1967 : couloir de 3 m sur 14 m vers ce quai (rep_eq_019) ; bilan 1968 : deux escaliers de 3 m (rep_eq_030) : objets peut-être successifs, gardés"]
+  facts: [rep_eq_033, rep_eq_034, rep_eq_030, rep_eq_019, rep_eq_027]
+  source_ids: [histolab_ratp_per001_197411, histolab_ratp_per001_196811, histolab_ratp_per001_196707]
+  caption_source: "bulletins RATP 1967, 1968 et 1974"
+  draw: true
+
+- id: rep_salle_quai_l9_pont_de_sevres
+  hub: republique
+  from: {hall: rep_salle_correspondance_1968, station: republique}
+  to: {station: republique, lines: [M9], platform_id: "osm:way:313667931", extremity: "quai de la ligne 9 direction Pont de Sèvres (quai M9 du modèle en face de l'espace OSM « Métro 9 - Mairie de Montreuil » : rapprochement supposé)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level:
+    text: "escalier mécanique de 4,16 m d'élévation, « aboutissement au quai direction Pont de Sèvres des correspondances des lignes 3, 5, 8 et 11 » (1974)"
+    application: {type: relative_platform, station: republique, line: M9, platform: "osm:way:313667931", dz: -4.16, method: "dénivelée écrite de l'escalier mécanique (1974)"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 4.16, object: "escalier mécanique compact, 29 octobre 1974", departure: "couloirs de correspondance des lignes 3, 5, 8 et 11 (écrit) ; depuis le carrefour sous la ligne 5, supposé", facts: [rep_eq_032, rep_eq_034]}
+  num_galleries: null
+  equipment: ["escalier mécanique compact de 4,16 m (29 octobre 1974)"]
+  state: existing
+  dates: ["29 octobre 1974"]
+  disagreements: ["le palier au pied de l'escalier (quai L9 - 4,16 m) et la salle (quai L5 - 5,12 m) ne sont pas au même niveau au modèle (0,82 m) : volée de raccord supposée, dénivelée non écrite"]
+  facts: [rep_eq_032, rep_eq_034, rep_eq_027]
+  source_ids: [histolab_ratp_per001_197411, histolab_ratp_per001_196811]
+  caption_source: "bulletins RATP 1968 et 1974"
+  draw: true
+  note: "Quel quai M9 du modèle va vers Pont de Sèvres n'est pas écrit : l'autre quai de la ligne 9 porte dans OSM le nom « Métro 9 - Mairie de Montreuil » ; quai retenu par élimination (supposé)."
+
+- id: rep_couloir_l11_mairie_des_lilas
+  hub: republique
+  from: {hall: rep_salle_correspondance_1968, station: republique}
+  to: {station: republique, lines: [M11], platform_id: "osm:way:313667978", extremity: "quai de la ligne 11 direction Mairie des Lilas", elevation: null}
+  written_length_m: 80
+  length_imposed: true
+  written_width_m: 4
+  written_floor_level: {text: "aucun ; la ligne 11 est la plus profonde (ordre seulement)"}
+  num_galleries: 2
+  equipment: ["second couloir de 4 m sur 80 m, à sens unique (1968)", "ancien couloir unique de 3 m (longueur non écrite)"]
+  state: existing
+  dates: ["projet 1967 (4 m, 80 m)", "ouvert en 1968"]
+  disagreements: []
+  facts: [rep_eq_028, rep_eq_029, rep_eq_021, rep_eq_018, rep_eq_027]
+  source_ids: [histolab_ratp_per001_196811, histolab_ratp_per001_196707]
+  caption_source: "bulletins RATP 1967 et 1968"
+  draw: true
+  note: "Départ : la zone de convergence sous la ligne 5 où se rejoignent les files vers Pantin et vers Mairie des Lilas (1967) ; un seul tracé (le couloir de 80 m) ; l'ancien couloir de 3 m n'est pas tracé. Longueur écrite imposée, forme du détour supposée ; dénivelée non écrite."
+
+- id: rep_escalier_l11_1935
+  hub: republique
+  from: {station: republique, lines: [M11], extremity: "station de la ligne 11 (tête de station, libellé « Escalier mécanique » du plan de 1935)", elevation: null}
+  to: {station: republique, lines: [M3, M5, M8, M9], extremity: "correspondances (trajet non écrit)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "un escalier mécanique de 7,68 m d'élévation à République pour la ligne 11 (1935, tableau de la RGCF, lot du Chasseur cp_m10m14_f075)"}
+  written_height_differences_m:
+    - {value: 7.68, object: "escalier mécanique de la ligne 11 (1935), trajet non écrit", facts: [rep_eq_014]}
+  num_galleries: null
+  equipment: ["un escalier mécanique de 7,68 m (1935)"]
+  state: existing
+  dates: ["1935"]
+  disagreements: []
+  facts: [rep_eq_014, rep_eq_012, rep_eq_023]
+  source_ids: [jonroma_rgcf_1935_m11]
+  caption_source: "Revue générale des chemins de fer, 1935"
+  draw: false
+  note: "Trajet non écrit (ni départ ni arrivée) : non tracé, gardé en annotation. La valeur 7,68 m est dans le lot du Chasseur (cp_m10m14_f075), hors des dossiers de faits lus par ce module."
+
+# ------------------------------------------------------------------ Place d'Italie (pôle reconstitué d'après des textes, D-026)
+- id: pit_sa220_cr218
+  hub: place_d_italie
+  from: {hall: pit_salle_billets_sa220, station: place_d_italie}
+  to: {hall: pit_couloir_cr218, station: place_d_italie}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle +56,77 NGF, couloir +47,85 NGF (écrits) : 8,92 m ; légende « Dénivelé : 9 m »"}
+  written_flights:
+    - {tip: vers, type: escalator, height_difference_m: 8.92, object: "escalier mécanique couloir CR 218 - salle SA 220 (existant ; un second ajouté par le projet)", departure: "emplacement non écrit", facts: [pit_eq_001, pit_eq_002, pit_eq_005, pit_eq_014]}
+  num_galleries: null
+  equipment: ["escalier mécanique existant CR 218 - SA 220", "second escalier mécanique montant de 9 m (légende) ajouté par le projet 2021-2023"]
+  state: existing
+  dates: ["escalier existant avant 2021", "projet 2021-2023"]
+  disagreements: ["9 m (légende arrondie, pit_eq_014) contre 8,92 m (différence de deux altitudes NGF écrites) : accord à l'arrondi près ; le flux de la légende (« entrant vers L6 et L7 ») contre « à la montée » dans le texte : non tranché"]
+  facts: [pit_eq_001, pit_eq_002, pit_eq_005, pit_eq_013, pit_eq_014]
+  source_ids: [tekla_bim_awards_place_d_italie, paris_pit_mecanisation_comite_2023]
+  caption_source: "fiche du projet de mécanisation (Tekla BIM Awards), comité des transports de Paris 2023"
+  draw: true
+
+- id: pit_cr218_quai_m6_etoile
+  hub: place_d_italie
+  from: {hall: pit_couloir_cr218, station: place_d_italie}
+  to: {station: place_d_italie, lines: [M6], platform_id: "osm:way:1123450011", extremity: "quai de la ligne 6 direction Charles de Gaulle - Étoile", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "couloir +47,85 NGF (écrit) ; escalier mécanique projeté de 5 m depuis ce quai vers le couloir"}
+  written_flights:
+    - {tip: vers, type: stair, state: projected, height_difference_m: 5, object: "escalier mécanique descendant du quai direction Charles de Gaulle - Étoile (projet 2021-2023, mise en service prévue début 2024)", check: "couloir +47,85 + 5 m = 52,85 m NGF pour le quai, contre le quai M6 du modèle", facts: [pit_eq_009, pit_eq_010]}
+  num_galleries: null
+  equipment: ["escalier mécanique de 5 m projeté (2021-2023) : mise en service non confirmée, non tracé comme existant"]
+  state: existing
+  existence: inferred
+  deduction: "le couloir CR 218 est le « couloir de correspondance L7/L6 » (nom écrit) et les escaliers projetés descendent de chaque quai M6 vers lui : la liaison existante quai - couloir (escalier actuel) n'est pas décrite"
+  dates: ["travaux 2021-2023, mise en service des escaliers mécaniques prévue début 2024"]
+  disagreements: []
+  facts: [pit_eq_002, pit_eq_009, pit_eq_010, pit_eq_013, pit_eq_018]
+  source_ids: [tekla_bim_awards_place_d_italie, paris_pit_mecanisation_comite_2023]
+  caption_source: "fiche du projet de mécanisation (Tekla BIM Awards), comité des transports de Paris 2023"
+  draw: true
+
+- id: pit_cr218_quai_m6_nation
+  hub: place_d_italie
+  from: {hall: pit_couloir_cr218, station: place_d_italie}
+  to: {station: place_d_italie, lines: [M6], platform_id: "osm:way:1123450012", extremity: "quai de la ligne 6 direction Nation", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "couloir +47,85 NGF (écrit) ; escalier mécanique projeté de 5 m depuis ce quai vers le couloir"}
+  written_flights:
+    - {tip: vers, type: stair, state: projected, height_difference_m: 5, object: "escalier mécanique descendant du quai direction Nation (projet 2021-2023, mise en service prévue début 2024)", check: "couloir +47,85 + 5 m = 52,85 m NGF pour le quai, contre le quai M6 du modèle", facts: [pit_eq_011, pit_eq_012]}
+  num_galleries: null
+  equipment: ["escalier mécanique de 5 m projeté (2021-2023) : mise en service non confirmée, non tracé comme existant"]
+  state: existing
+  existence: inferred
+  deduction: "le couloir CR 218 est le « couloir de correspondance L7/L6 » (nom écrit) et les escaliers projetés descendent de chaque quai M6 vers lui : la liaison existante quai - couloir (escalier actuel) n'est pas décrite"
+  dates: ["travaux 2021-2023, mise en service des escaliers mécaniques prévue début 2024"]
+  disagreements: []
+  facts: [pit_eq_002, pit_eq_011, pit_eq_012, pit_eq_013, pit_eq_018]
+  source_ids: [tekla_bim_awards_place_d_italie, paris_pit_mecanisation_comite_2023]
+  caption_source: "fiche du projet de mécanisation (Tekla BIM Awards), comité des transports de Paris 2023"
+  draw: true
+
+- id: pit_sa220_acces_blanqui
+  hub: place_d_italie
+  from: {hall: pit_salle_billets_sa220, station: place_d_italie}
+  to: {access: {display_name: "Blanqui", number: 1}, station: place_d_italie, extremity: "accès 1 Boulevard Auguste-Blanqui (nouveau débouché en voirie)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle +56,77 NGF, voirie du débouché +60,20 NGF (écrits) : 3,43 m ; légende « Dénivelé : 4 m »"}
+  num_galleries: null
+  equipment: ["escalier mécanique montant salle -> voirie (accès 1, en service depuis 2023 selon Wikipédia) : décrit par OSM (osm:way:1327071343), annoté, pas redessiné"]
+  state: existing
+  dates: ["escalier mécanique de sortie depuis 2023 (Wikipédia) ; « début 2024 » prévu par le comité"]
+  disagreements: ["dénivelée : 4 m (légende) contre 3,43 m (altitudes NGF écrites)", "mise en service : 2023 (Wikipédia) contre début 2024 prévu (comité)"]
+  facts: [pit_eq_001, pit_eq_003, pit_eq_015, pit_eq_016, pit_eq_034]
+  source_ids: [tekla_bim_awards_place_d_italie, paris_pit_mecanisation_comite_2023, "wikipedia_fr:Place d'Italie (métro de Paris)"]
+  caption_source: "fiche du projet, comité des transports 2023, Wikipédia (fr)"
+  draw: true
+  note: "Relie la salle au pied de l'escalier mécanique décrit par OSM (nœud d'accès de la sortie 1) : raccord supposé."
+
+- id: pit_cr218_m7
+  hub: place_d_italie
+  from: {hall: pit_couloir_cr218, station: place_d_italie}
+  to: {station: place_d_italie, lines: [M7], extremity: "quais de la ligne 7 (côté ouest de la place)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun : profondeur des quais M7 et liaison au couloir non écrites"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: []
+  disagreements: []
+  facts: [pit_eq_013, pit_eq_017]
+  source_ids: [paris_pit_mecanisation_comite_2023]
+  caption_source: "comité des transports de Paris 2023"
+  draw: false
+  note: "Le nom « couloir de correspondance L7/L6 » écrit l'existence d'une liaison vers la ligne 7, mais ni son tracé, ni ses escaliers, ni le niveau des quais M7 : non tracé."
+
+# ------------------------------------------------------------------ Bastille (fiche data/interim/hubs/propositions/bastille.yaml)
+# Position des trois couloirs écrite en mots seulement (Wikipédia DE, plan du Génie civil 1906) ; aucune longueur, aucune
+# dénivelée, aucun niveau écrits : tracé, palier et escaliers supposés. Elles remplacent les liaisons génériques.
+- id: bas_couloir_1_8
+  hub: bastille
+  from: {station: bastille, lines: [M1], extremity: "extrémité est de la station M1 (côté Opéra Bastille)", elevation: east}
+  to: {station: bastille, lines: [M8], extremity: "station M8 au bord nord de la place, dans l'axe du Faubourg Saint-Antoine", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; M8 est la plus profonde (ordre seulement)"}
+  num_galleries: 1
+  equipment: []
+  state: existing
+  dates: []
+  disagreements: []
+  facts: [bas_eq_052, bas_eq_020, bas_eq_057, bas_eq_038, bas_eq_051]
+  source_ids: [wikipedia_de_bastille_metro, histolab_ratp_per001_197606, "wikipedia_fr:Bastille (métro de Paris)"]
+  caption_source: "Wikipédia (de, fr), bulletin RATP 1976"
+  draw: true
+  note: "« le plus long couloir piéton est sur le côté est de la place, devant l'Opéra Bastille » (Wikipédia DE) ; tracé supposé depuis le côté est de la station M1."
+
+- id: bas_couloir_1_5
+  hub: bastille
+  from: {station: bastille, lines: [M5], extremity: "extrémité sud de la station M5", elevation: south}
+  to: {station: bastille, lines: [M1], extremity: "station M1 (carrefour de correspondance 1-5)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; passe au-dessus du canal Saint-Martin souterrain ; M5 passe sous M1 sous le boulevard Bourdon (ordre)"}
+  num_galleries: 1
+  equipment: []
+  state: existing
+  dates: ["stations M1 et M5 en communication dès 1906"]
+  disagreements: ["côté de la station M5 : ouest (Wikipédia FR, plan de 1906) contre est (Wikipédia DE)"]
+  facts: [bas_eq_053, bas_eq_054, bas_eq_022, bas_eq_023, bas_eq_037, campagne_m5_020]
+  source_ids: [wikipedia_de_bastille_metro, archiveorg_geniecivil4819unse, "wikipedia_fr:Bastille (métro de Paris)"]
+  caption_source: "Wikipédia (de, fr), Génie civil 1906"
+  draw: true
+  note: "Le passage au-dessus du canal n'est pas imposé au tracé (le canal n'est pas un objet du modèle)."
+
+- id: bas_couloir_5_8
+  hub: bastille
+  from: {station: bastille, lines: [M5], extremity: "extrémité nord de la station M5, à hauteur de la colonne de Juillet", elevation: north}
+  to: {station: bastille, lines: [M8], extremity: "station M8", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; passe au-dessus du canal ; M8 passe sous le canal puis sous le tunnel M5 (ordre)"}
+  num_galleries: 1
+  equipment: []
+  state: existing
+  dates: []
+  disagreements: []
+  facts: [bas_eq_053, bas_eq_055, bas_eq_056, bas_eq_051]
+  source_ids: [wikipedia_de_bastille_metro]
+  caption_source: "Wikipédia (de)"
+  draw: true
+  distinct: true
+  note: "Couloir distinct, écrit à part (« Verbindung 5/8 ») : tracé même si M5 et M8 sont déjà reliées par la ligne 1."
+
+# ------------------------------------------------------------------ Gare d'Austerlitz (croquis coté de 1977, différences seules)
+- id: aus_salle_m10_quai
+  hub: gare_d_austerlitz
+  from: {hall: aus_salle_distribution_m10, station: gare_d_austerlitz}
+  to: {station: gare_d_austerlitz, lines: [M10], platform: close, extremity: "quai de la ligne 10", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle (28.55) et quai 1 (21.70) sur le même croquis : 6,85 m ; tête d'escalier du quai 2 (28.57)"}
+  written_flight: {tip: vers, type: stair, height_difference_m: 6.85, object: "escaliers quai -> salle de distribution (croquis de 1977)", departure: "salle, emplacement supposé", facts: [aus_eq_020, aus_eq_012, aus_eq_014]}
+  num_galleries: null
+  equipment: ["escaliers quai -> salle (fixes ou mécaniques : non écrit)"]
+  state: existing
+  dates: ["1977"]
+  disagreements: []
+  facts: [aus_eq_012, aus_eq_014, aus_eq_015, aus_eq_020]
+  source_ids: [histolab_ratp_per001_197701]
+  caption_source: "bulletin RATP 1977"
+  draw: true
+
+- id: aus_salle_m10_acces_hopital
+  hub: gare_d_austerlitz
+  from: {hall: aus_salle_distribution_m10, station: gare_d_austerlitz}
+  to: {access: {display_name: "Boulevard de l'Hôpital", number: 1}, station: gare_d_austerlitz, extremity: "accès 1 Boulevard de l'Hôpital", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "têtes des escaliers du boulevard (34.27, 34.47) et salle (28.55) sur le même croquis : 5,72 à 5,92 m"}
+  written_height_differences_m:
+    - {value: 5.82, object: "escaliers d'accès du boulevard de l'Hôpital (5,72 à 5,92 m)", facts: [aus_eq_021]}
+  num_galleries: null
+  equipment: ["escaliers d'accès du boulevard de l'Hôpital"]
+  state: existing
+  dates: ["1977"]
+  disagreements: ["5,72 m (tête à 34.27) contre 5,92 m (tête à 34.47) : deux escaliers, gardés"]
+  facts: [aus_eq_018, aus_eq_019, aus_eq_021, aus_eq_014]
+  source_ids: [histolab_ratp_per001_197701]
+  caption_source: "bulletin RATP 1977"
+  draw: true
+
+# ------------------------------------------------------------------ Gare de Lyon
+- id: gare_de_lyon_rer_m1
+  hub: gare_de_lyon
+  from: {station: gare_de_lyon, lines: [RER A], extremity: "salle des échanges du RER, en tête des quais SNCF (sud-ouest, sous la rue de Bercy)", elevation: null}
+  to: {station: gare_de_lyon, lines: [M1], extremity: "mezzanine et salle des billets de la ligne 1 (nord-est, sous le boulevard Diderot)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "deux galeries superposées perpendiculaires aux voies SNCF (projet 1974) ; aucune cote de couloir"}
+  num_galleries: 2
+  equipment: ["escaliers mécaniques", "trottoir roulant de la galerie inférieure : projet seulement (70 m en 1974, « 80 m environ » en 1977), existence actuelle non écrite : non tracé, pas une longueur d'objet"]
+  state: existing
+  dates: ["projet 1974", "couloirs de liaison sous le fond de gare sur la maquette de l'inauguration (1977)"]
+  disagreements:
+    - "trottoir roulant de la galerie inférieure : 70 m (juin-août 1974) ou environ 80 m, trois appareils (sept.-oct. 1977) : valeurs d'un projet, gardées en annotation ; aucun texte récent ne dit qu'il existe, il ne sert pas de borne de longueur"
+  facts: [hl_079, hl_049, gdl_eq_015, gdl_eq_024, gdl_eq_030, gdl_eq_009, gdl_eq_020]
+  source_ids: [histolab_ratp_per001_197406, histolab_ratp_per001_197411, histolab_ratp_per001_197709, wikipedia_fr]
+  caption_source: "bulletins RATP 1974-1977, Wikipédia (fr)"
+  draw: true
+  note: "Existence : couloirs de liaison sous le fond de gare (maquette de 1977) ; sens : ligne 1 au nord-est, RER et ligne 14 au sud-ouest. Le texte de 1974 parle des lignes 1 et 5 : seule la ligne 1 est reprise. Le trottoir roulant projeté n'est pas tracé comme existant."
+
+- id: gdl_m14_passerelle
+  hub: gare_de_lyon
+  from: {station: gare_de_lyon, lines: [M14], extremity: "milieu du quai central de la ligne 14", elevation: null}
+  to: {osm: "osm:relation:9999886", display_name: "zone d'accès de la ligne 14 (salle d'échanges)", station: gare_de_lyon, extremity: "salle d'échanges du RER, par une passerelle au-dessus des voies de la ligne 14"}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; passerelle au-dessus des voies de la ligne 14 (cote non trouvée) ; ordre vertical salle d'échanges, ligne 14, RER D, RER A (axonométrie, lue en mots)"}
+  gallery: "passerelle au-dessus des voies de la ligne 14"
+  num_galleries: 1
+  equipment: ["accès en milieu de quai (mis en service le 16 décembre 2011 selon Wikipédia)", "projet RATP : trois séries d'escaliers et remplacement de l'ascenseur"]
+  state: existing
+  dates: ["accès en milieu de quai mis en service le 2011-12-16 (Wikipédia)"]
+  disagreements: []
+  facts: [gdl_eq_026, rer_a_gdl_vdf_008, apport_gares_poles_gdl_006]
+  source_ids: [wikipedia_fr]
+  caption_source: "Wikipédia (fr), axonométrie AREP lue en mots, projet RATP"
+  draw: true
+  note: "OSM ne relie pas la ligne 14 (quai absent d'OSM : appui sur la voie du modèle). Le bout « salle d'échanges » est la zone d'accès de la ligne 14 décrite par OSM dans la salle (rapprochement par le nom, supposé). Passerelle supposée au niveau de la salle."
+
+# ------------------------------------------------------------------ Gare du Nord - La Chapelle
+- id: gare_du_nord_la_chapelle
+  hub: gare_du_nord
+  from: {station: la_chapelle, lines: [M2], extremity: "salle des billets / salle d'échanges de La Chapelle (rez-de-voirie, sous la station aérienne), niveau -1", elevation: null}
+  to: {station: paris_gare_du_nord, lines: [RER B, RER D], extremity: "extrémité nord-est de la mezzanine de la gare du Nord souterraine", elevation: north-east}
+  written_length_m: 155
+  written_lengths_m: [140, 170]   # les deux valeurs écrites du couloir entier ; 155 est leur médiane, écrite nulle part
+  written_width_m: 4.75
+  written_widths_m: [3.5, 6]
+  written_floor_level:
+    text: "premier palier à -3,5 m sous la salle d'échanges de La Chapelle (rez-de-voirie) ; mezzanine de la gare du Nord à la cote (45,46), repère non dit ; franchissement de 7 m à la ligne de contrôle"
+  num_galleries: 1
+  equipment: ["batterie d'escaliers mécaniques et un escalier fixe au débouché de La Chapelle (1981)", "dénivelé de 3,5 m non mécanisé côté station (2020)", "couloir « pouvant être ultérieurement mécanisé » : aucun trottoir roulant (1981)", "8 portes de contrôle (2019)"]
+  state: existing
+  dates: ["avant-projet 1976", "ouvert en 1981 (bulletin 1982)", "étude 2020"]
+  disagreements:
+    - "longueur : 170 m (1976, 1982) contre 140 m (étude Ville de Paris 2020) : médiane 155 m (sigma 15 m) ; la partie principale en souterrain fait 120 m (1981), autre objet"
+    - "largeur : 3,50 m de passage (1976), 6,25 m d'ouverture de génie civil (1981), 6 m (2020) : objets différents (passage contre ouvrage)"
+    - "date d'ouverture : 1981 (bulletin 1982) contre « depuis 1993 » et « depuis les années 1990 » (Wikipédia)"
+  facts: [hl_098, hl_097, m2_106, m2_109, m2_110, m2_111, gdn_eq_025, gdn_eq_026, gdn_eq_027, gdn_eq_028, gdn_eq_033, gdn_eq_034, gdn_eq_035, gdn_eq_066]
+  source_ids: [histolab_ratp_per001_197609, paris_etude_chapelle_2020, histolab_ratp_per001_198107, histolab_ratp_per001_198201, histolab_ratp_per001_198207, pref_gdn_annexe07_fnaut]
+  caption_source: "bulletins RATP 1976-1982, étude Ville de Paris 2020"
+  draw: true
+  note: "Le palier à -3,5 m n'est pas posé comme niveau du couloir : le texte ne dit pas que tout le couloir est à ce niveau. Le tracé reste le plus court chemin admissible : il n'est pas allongé pour atteindre la longueur écrite (le parcours réel n'est pas écrit) ; l'écart est rapporté."
+
+# ------------------------------------------------------------------ Montparnasse-Bienvenüe
+- id: montparnasse_nord_sud
+  hub: montparnasse_bienvenue
+  from: {station: montparnasse_bienvenue, lines: [M4, M12], extremity: "groupe nord, place du 18-Juin-1940", elevation: null}
+  to: {station: montparnasse_bienvenue, lines: [M6, M13], extremity: "groupe sud, place Bienvenüe ; salle de contrôle devant la gare", elevation: null}
+  written_length_m: 197.5
+  written_lengths_m: [185, 210]   # les deux valeurs écrites ; 197,5 est leur médiane
+  length_equipment_m: {value: 183, min: 180, max: 185, object: "trottoirs roulants (1968 ; 180 m en 2018)"}
+  written_width_m: 10.5
+  written_widths_m: [10, 11]
+  written_floor_level: {text: "aucun (couloir voûté construit en grande partie à ciel ouvert le long de la rue de l'Arrivée)"}
+  num_galleries: 1
+  equipment: ["3 trottoirs roulants réversibles de 183 à 185 m, bande de 1,12 m (1968)", "trottoir rapide 2002-2009/2011", "4 trottoirs de 90 m (deux par sens) depuis 2019-2021"]
+  state: existing
+  dates: ["inauguré le 1968-07-25 (27 juillet selon le rapport annuel 1968)", "trottoirs remplacés en 2019-2021"]
+  disagreements:
+    - "couloir de 210 m x 10 à 11 m (bulletin RATP 1968) contre « couloir long de 185 m » (Apur 2005, sans doute la longueur des trottoirs) : médiane 197,5 m, écart 185-210 m"
+    - "trottoirs de 1968 : 185 m (textes RATP, Apur) contre 183 m (plan et rapport 1968, bulletin 1969) contre 180 m (avis de marché 2018) : médiane 183 m"
+  facts: [hl_055, hl_046, campagne_m4_045, campagne_m4_050, mpb_eq_001, mpb_eq_002, mpb_eq_009, mpb_eq_010, mpb_eq_014, mpb_eq_019, mpb_eq_039, mpb_eq_040]
+  source_ids: [histolab_ratp_per001_196809, histolab_ratp_per001_197709, apur_quartier_montparnasse_2005, histolab_ratp_per001_196909, ted_455518_2018]
+  caption_source: "bulletins RATP 1968-1977, Apur 2005, avis de marché 2018"
+  draw: true
+  note: "Décrit par OSM (surface de couloir et trottoir roulant au level -3) : annoté par mpb_galerie_trottoirs (annotations_documentees.yaml), rien tracé en plus."
+
+# ------------------------------------------------------------------ Invalides
+- id: invalides_rer_c_metro
+  hub: invalides
+  from: {station: invalides, lines: [RER C], extremity: "salle de contrôle commune dans la gare SNCF", elevation: null}
+  to: {station: invalides, lines: [M8, M13], extremity: "couloir de correspondance M8 - M13, passerelle des quais", elevation: null}
+  written_length_m: 200
+  length_equipment_m: {value: 171, min: 168, max: 174, object: "trottoir roulant (longueurs de projet)"}
+  written_width_m: 9.9
+  written_floor_level: {text: "avant-projet 1977 : galerie en pente de 1,8 %, puis gaine inclinée de 9 m pour 7,75 m de dénivelée, puis couloir de 15 m x 4,50 m"}
+  num_galleries: 1
+  equipment: ["un trottoir roulant (1979, longueur non écrite ; projet : 168 m, à l'origine 3 de 174 m)", "3 escaliers mécaniques dans la gaine (avant-projet)"]
+  state: existing
+  dates: ["avant-projet approuvé le 1977-03-09", "mis en service en septembre 1979"]
+  disagreements:
+    - "longueur : « voisine de 200 m » (1980) contre 185 + 9 + 15 = 209 m (avant-projet 1977)"
+    - "longueur du trottoir : 168 m (prévision) ou 3 x 174 m (première version) ; TRAX de 175 m abandonné"
+  facts: [ist_eq_034, ist_eq_035, hl_091, hl_092, hl_093, ist_eq_022, ist_eq_023]
+  source_ids: [histolab_ratp_per001_198001, histolab_ratp_per001_197707]
+  caption_source: "bulletins RATP juillet 1977 (avant-projet) et 1980 (mise en service)"
+  draw: true
+  note: "Décrit par OSM (trottoirs roulants, gaine) : déjà relié, rien n'est tracé par la table."
+
+# ------------------------------------------------------------------ Châtelet-Les Halles (pilote : non modifié ici)
+- id: chatelet_les_halles_rer_m1
+  hub: pilote
+  from: {station: chatelet_les_halles, lines: [RER A, RER B], extremity: "angle sud-ouest de la mezzanine RER (rue des Innocents)", elevation: south-west}
+  to: {station: chatelet_les_halles, lines: [M1], extremity: "extrémité est de la station ligne 1 (rue de Rivoli)", elevation: east}
+  written_length_m: 165
+  length_equipment_m: {value: 154, min: 154, max: 154, object: "trottoirs roulants (1977)"}
+  written_width_m: 8.5
+  written_floor_level: {text: "à 18 m sous le niveau du sol (projet 1974)", application: {type: depth_under_ground, value: 18}}
+  num_galleries: 1
+  equipment: ["3 trottoirs roulants de 154 m (1977 ; 3 de 125 m dans le projet de 1974), partie inclinée à 8° sur 40 m"]
+  state: existing
+  dates: ["projet 1974", "réalisé 1977"]
+  disagreements: ["trottoirs : 3 x 125 m (projet 1974) ou 154 m (1977)"]
+  facts: [hl_075, hl_048]
+  source_ids: [histolab_ratp_per001_197401, histolab_ratp_per001_197709]
+  caption_source: "bulletins RATP 1974 et 1977"
+  draw: false
+  note: "Pilote (pipeline/export/pilot_interior.py) : le couloir à trottoirs roulants est décrit par OSM ; non modifié."
+
+- id: chatelet_m1_m4_m7_m11
+  hub: pilote
+  from: {station: chatelet_les_halles, lines: [M1, M4], extremity: "lignes 1 et 4 (Châtelet)", elevation: null}
+  to: {station: chatelet_les_halles, lines: [M7, M11], extremity: "lignes 7 et 11", elevation: null}
+  written_length_m: null
+  length_equipment_m: {value: 131, min: 131, max: 131, object: "deux trottoirs roulants de 0,92 m (1964)"}
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: 1
+  equipment: ["deux trottoirs roulants de 131 m (1964)"]
+  state: existing
+  dates: ["octobre 1964"]
+  disagreements: ["largeur des trottoirs : 0,92 m (1977) ou 1 m (1968)"]
+  facts: [hl_045]
+  source_ids: [histolab_ratp_per001_197709]
+  caption_source: "bulletin RATP 1977"
+  draw: false
+  note: "Pilote : décrit par OSM (trottoirs roulants), non modifié."
+
+# ------------------------------------------------------------------ Madeleine (fiche data/interim/hubs/propositions/madeleine.yaml)
+# Bulletin RATP d'avril 1971. Les couloirs de la ligne 8 n'étaient pas tracés tant que le modèle mettait la ligne 8 sous la
+# ligne 12, contre quatre textes ; tracés depuis le réglage D-030 (voies corrigées, ordre or_001 tenu).
+- id: mad_sortie_m12_ouest
+  hub: madeleine
+  from: {hall: mad_salle_billets_m12, station: madeleine}
+  to: {station: madeleine, lines: [M12], platform_id: "osm:way:678701613", extremity: "quai ouest de la ligne 12 (côté église)", elevation: null}
+  written_length_m: null
+  written_width_m: 2.5
+  written_floor_level: {text: "escalier mécanique de 7,55 m d'élévation du quai au niveau de la salle des billets (1971)"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 7.55, object: "escalier mécanique de sortie ouest de la ligne 12 (1971)", departure: "couloir de sortie au niveau de la salle, supposé", facts: [cma_eq_014, cma_eq_016]}
+  num_galleries: 1
+  equipment: ["couloir de sortie de 2,50 m", "escalier mécanique de 7,55 m (1971)"]
+  state: existing
+  dates: ["février-mars 1971"]
+  disagreements: ["quel quai porte l'appareil de 7,55 m : « côté ouest (église) » lu en mots sur le plan de 1971 (cma_eq_016) ; rapprochement avec le quai ouest du modèle supposé"]
+  facts: [cma_eq_012, cma_eq_013, cma_eq_014, cma_eq_016, cma_eq_006]
+  source_ids: [histolab_ratp_per001_197104]
+  caption_source: "bulletin RATP avril 1971"
+  draw: true
+
+- id: mad_sortie_m12_est
+  hub: madeleine
+  from: {hall: mad_salle_billets_m12, station: madeleine}
+  to: {station: madeleine, lines: [M12], platform_id: "osm:way:678701606", extremity: "quai est de la ligne 12", elevation: null}
+  written_length_m: null
+  written_width_m: 2.5
+  written_floor_level: {text: "escalier mécanique de 7,95 m d'élévation du quai au niveau de la salle des billets (1971)"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 7.95, object: "escalier mécanique de sortie est de la ligne 12 (1971)", departure: "couloir de sortie au niveau de la salle, supposé", facts: [cma_eq_015, cma_eq_016]}
+  num_galleries: 1
+  equipment: ["couloir de sortie de 2,50 m", "escalier mécanique de 7,95 m (1971)"]
+  state: existing
+  dates: ["février-mars 1971"]
+  disagreements: ["7,95 m (est) contre 7,55 m (ouest) pour le même niveau d'arrivée écrit : écart de 0,40 m non expliqué, gardé"]
+  facts: [cma_eq_012, cma_eq_013, cma_eq_015, cma_eq_016, cma_eq_006]
+  source_ids: [histolab_ratp_per001_197104]
+  caption_source: "bulletin RATP avril 1971"
+  draw: true
+
+- id: mad_salle_m12_acces_1
+  hub: madeleine
+  from: {hall: mad_salle_billets_m12, station: madeleine}
+  to: {access: {display_name: "Place de la Madeleine", number: 1}, station: madeleine, extremity: "débouché commun aux lignes 8 et 12, angle de la place et du boulevard", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "couloir d'accès élargi et approfondi ; projet de 1969 : escaliers mécaniques aboutissant à 3 m sous la chaussée"}
+  written_height_differences_m:
+    - {value: 3.0, object: "niveau d'arrivée des escaliers mécaniques sous la chaussée (projet de 1969)", facts: [cma_eq_020]}
+  num_galleries: 1
+  equipment: ["escalier vers le trottoir (élargi)"]
+  state: existing
+  dates: ["1969-1971"]
+  disagreements: []
+  facts: [cma_eq_017, cma_eq_021, cma_eq_020]
+  source_ids: [histolab_ratp_per001_197104, histolab_ratp_per001_196903]
+  caption_source: "bulletins RATP mars 1969 et avril 1971"
+  draw: true
+  note: "Rapprochement entre le débouché commun écrit et la sortie 1 Place de la Madeleine du modèle : supposé."
+
+- id: mad_galerie_tronchet
+  hub: madeleine
+  from: {hall: mad_salle_controle_tronchet, station: madeleine}
+  to: {access: {display_name: "Rue Tronchet", number: 5}, station: madeleine, extremity: "trottoir côté pair de la rue Tronchet", elevation: null}
+  written_length_m: null
+  written_width_m: 5.5
+  written_floor_level:
+    text: "galerie de 5,5 m de large sous les chaussées ; escalier mécanique de 4,40 m d'élévation vers le trottoir côté pair"
+    application: {type: depth_under_ground, value: 4.4}
+  written_height_differences_m:
+    - {value: 4.4, object: "escalier mécanique vers le trottoir pair de la rue Tronchet (1970) : non dessiné, la sortie 5 du modèle est un nœud du level -1 d'OSM (pied de l'escalier), pas le trottoir", facts: [cma_eq_025]}
+  num_galleries: 1
+  equipment: ["galerie de 5,5 m", "escalier fixe doublé d'un escalier mécanique de 4,40 m"]
+  state: existing
+  dates: ["22 octobre 1970"]
+  disagreements: []
+  facts: [cma_eq_024, cma_eq_025, cma_eq_026]
+  source_ids: [histolab_ratp_per001_197111]
+  caption_source: "bulletin RATP novembre 1971"
+  draw: true
+  note: "Longueur non écrite (largeur de la rue) ; rapprochement avec la sortie 5 Rue Tronchet du modèle supposé."
+
+- id: mad_tronchet_m12
+  hub: madeleine
+  from: {hall: mad_salle_controle_tronchet, station: madeleine}
+  to: {station: madeleine, lines: [M12], platform: close, extremity: "station de la ligne 12", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  existence: inferred
+  deduction: "le bulletin titre « accès côté rue Tronchet de la station Madeleine, ligne 12 » et l'accès remplace un accès supplémentaire de la ligne 12 ; le couloir entre la salle et les quais n'est pas décrit"
+  dates: ["1970"]
+  disagreements: []
+  facts: [cma_eq_022, cma_eq_027]
+  source_ids: [histolab_ratp_per001_197111]
+  caption_source: "bulletin RATP novembre 1971"
+  draw: true
+
+- id: mad_couloir_m12_m14
+  hub: madeleine
+  from: {station: madeleine, lines: [M12], extremity: "station de la ligne 12", elevation: null}
+  to: {station: madeleine, lines: [M14], extremity: "mezzanine vitrée d'accès aux quais de la ligne 14", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun ; le couloir débouche sur la mezzanine au bas des escaliers mécaniques (niveau non écrit)"}
+  num_galleries: 1
+  equipment: []
+  state: existing
+  dates: ["1998"]
+  disagreements: []
+  facts: [m8_074, cma_eq_036, m8_076, agy_ap_0331, agy_ap_0553, agy_ap_0554, agy_ap_0556]
+  source_ids: [wikipedia_fr, "wikipedia_fr:Madeleine (métro de Paris)", web_pop_merimee_acr0000727]
+  caption_source: "Wikipédia (fr), notice Mérimée"
+  draw: true
+
+- id: mad_couloirs_m8_m14
+  hub: madeleine
+  from: {station: madeleine, lines: [M8], extremity: "quais de la ligne 8 (seuils des couloirs)", elevation: null}
+  to: {station: madeleine, lines: [M14], extremity: "station de la ligne 14", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["1998"]
+  disagreements: []
+  facts: [m8_073]
+  source_ids: [wikipedia_fr]
+  caption_source: "Wikipédia (fr)"
+  draw: true
+  note: "Tracé depuis le réglage D-030 (2026-12-14) : les voies de la ligne 8 du modèle sont désormais au-dessus de la ligne 12, comme l'écrivent les textes (ordre or_001 tenu). Jusque-là non tracé (ligne 8 sous la ligne 12 au modèle)."
+
+- id: mad_couloirs_sortie_m8
+  hub: madeleine
+  from: {station: madeleine, lines: [M8], extremity: "chaque quai de la ligne 8, à 25 m de son extrémité", elevation: null}
+  to: {access: {display_name: "Place de la Madeleine", number: 1}, station: madeleine, extremity: "salle des billets de la ligne 8, puis débouché commun", elevation: null}
+  written_length_m: null
+  written_width_m: 3
+  written_floor_level: {text: "aucun"}
+  num_galleries: 2
+  equipment: ["deux couloirs de sortie de 3 m, un par quai (1969-1971)"]
+  state: existing
+  dates: ["1971"]
+  disagreements: []
+  facts: [cma_eq_008, cma_eq_009, cma_eq_010, cma_eq_007]
+  source_ids: [histolab_ratp_per001_197104]
+  caption_source: "bulletin RATP avril 1971"
+  draw: true
+  note: "Tracé depuis le réglage D-030 (2026-12-14) : la ligne 8 du modèle est désormais au-dessus de la ligne 12, comme l'écrivent quatre textes. Un seul couloir tracé pour les deux galeries écrites (une par quai) ; la salle des billets de la ligne 8 n'a ni niveau ni position écrits : palier et tracé supposés. Rapprochement entre le débouché commun écrit et la sortie 1 du modèle supposé."
+
+- id: mad_couloir_sortie_m8_second_quai
+  hub: madeleine
+  from: {station: madeleine, lines: [M8], platform_id: "osm:way:678701620", extremity: "l'autre quai de la ligne 8, à 25 m de son extrémité (« un par quai »)", elevation: null}
+  to: {access: {display_name: "Place de la Madeleine", number: 1}, station: madeleine, extremity: "salle des billets de la ligne 8, puis débouché commun", elevation: null}
+  written_length_m: null
+  written_width_m: 3
+  written_floor_level: {text: "aucun"}
+  num_galleries: 1
+  equipment: ["second des deux couloirs de sortie de 3 m, un par quai (1969-1971)"]
+  state: existing
+  dates: ["1971"]
+  disagreements: []
+  facts: [cma_eq_008, cma_eq_009, cma_eq_010, cma_eq_007]
+  source_ids: [histolab_ratp_per001_197104]
+  caption_source: "bulletin RATP avril 1971"
+  draw: true
+  note: "Second couloir écrit de mad_couloirs_sortie_m8 (« un par quai ») : le quai osm:way:678701620 du modèle restait seul dans sa composante (passage entre les deux quais de la ligne 8 refusé par les gardes). Quel quai est lequel n'est pas écrit : rapprochement par élimination, supposé ; tracé et palier supposés (D-030, 2026-12-14)."
+
+# ------------------------------------------------------------------ Concorde (fiche data/interim/hubs/propositions/concorde.yaml)
+# Aucun équipement chiffré (ni dénivelée, ni longueur de couloir). Annotation seulement.
+- id: con_correspondance_m1_m12
+  hub: concorde
+  from: {station: concorde, lines: [M1], extremity: "station de la ligne 1", elevation: null}
+  to: {station: concorde, lines: [M12], extremity: "station du Nord-Sud, plus basse, sous la ligne 1", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "ordre seulement : la ligne 1 passe au-dessus des lignes 8 et 12 ; station du Nord-Sud « tout près » de la station de la ligne 1, sous elle (projet 1905)"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["1910"]
+  disagreements: []
+  facts: [cma_eq_039, campagne_m1_113, apport_divers_036]
+  source_ids: [archiveorg_geniecivil4819unse, "wikipedia_fr:Ligne 1 du métro de Paris", apport_commons_wuhrer_abords_concorde_1910]
+  caption_source: "Génie civil (projet du Nord-Sud, 1905), Wikipédia (fr), plan Wuhrer de 1910"
+  draw: false
+  note: "Longueur, tracé et marches non écrits : non tracé. La liaison générique M1 - M12 reste refusée par les gardes (passage dessus ou dessous la voie M1 non tranché par le tracé)."
+
+- id: con_acces_rue_royale_ouest
+  hub: concorde
+  from: {station: concorde, lines: [M8, M1], extremity: "stations des lignes 8 et 1", elevation: null}
+  to: {access: {display_name: "Avenue Gabriel", number: 7}, station: concorde, extremity: "accès ouest de la rue Royale, devant les façades de Gabriel ; couloirs piétons du parc de stationnement de la place (1972)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["1972"]
+  disagreements: []
+  facts: [cma_eq_046, cma_eq_047]
+  source_ids: [histolab_ratp_per001_197206]
+  caption_source: "bulletin RATP juin 1972"
+  draw: false
+  note: "Rapprochement avec la sortie 7 Avenue Gabriel (Wikipédia) supposé ; rien à tracer."
+
+# ------------------------------------------------------------------ Stalingrad (fiche data/interim/hubs/propositions/stalingrad.yaml)
+- id: sta_salle_m2
+  hub: stalingrad
+  from: {hall: sta_salle_1942, station: stalingrad}
+  to: {station: stalingrad, lines: [M2], extremity: "quais aériens de la ligne 2", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "série d'escaliers fixes doublée d'un escalier mécanique montant ; dénivelée non écrite"}
+  num_galleries: null
+  equipment: ["escaliers fixes", "escalier mécanique montant"]
+  state: existing
+  dates: []
+  disagreements: []
+  facts: [ist_eq_057, ist_eq_061, agy_ap_0270]
+  source_ids: ["wikipedia_fr:Stalingrad (métro de Paris)"]
+  caption_source: "Wikipédia (fr)"
+  draw: true
+
+- id: sta_salle_m5
+  hub: stalingrad
+  from: {hall: sta_salle_1942, station: stalingrad}
+  to: {station: stalingrad, lines: [M5], extremity: "extrémité ouest des quais de la ligne 5", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  existence: inferred
+  deduction: "la salle est « à proximité de l'extrémité occidentale des quais » de la ligne 5 et les couloirs de 1942 réunissent les trois stations ; la liaison salle - quais n'est pas décrite"
+  dates: ["1942"]
+  disagreements: []
+  facts: [ist_eq_056, ist_eq_065]
+  source_ids: ["wikipedia_fr:Stalingrad (métro de Paris)"]
+  caption_source: "Wikipédia (fr)"
+  draw: true
+
+- id: sta_couloir_sous_m7
+  hub: stalingrad
+  from: {hall: sta_salle_1942, station: stalingrad}
+  to: {station: stalingrad, lines: [M7], extremity: "milieu du quai de la ligne 7 direction Mairie d'Ivry", elevation: null}
+  written_length_m: null
+  written_width_m: 3
+  written_floor_level:
+    text: "galerie rectiligne de près de 100 m contournant les quais M5 par le sud, puis couloir de 60 m x 3 m sous la ligne 7 (1972 ; 50 m selon Wikipédia), escalier mécanique de 5,30 m d'élévation vers le quai direction Mairie d'Ivry"
+    application: {type: relative_platform, station: stalingrad, line: M7, dz: -5.3, method: "dénivelée écrite de l'escalier mécanique (5,30 m, 1972) ; appui M7 du modèle (rail + 1 m, le modèle n'a pas de quai M7)"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 5.3, object: "escalier mécanique perpendiculaire à l'axe de la station, couloir sous la ligne 7 -> quai direction Mairie d'Ivry (8 février 1972)", departure: "couloir sous les voies, emplacement supposé", facts: [ist_eq_054, ist_eq_044]}
+  num_galleries: 1
+  equipment: ["couloir de 60 m x 3 m à sens unique sous la ligne 7", "escalier mécanique de 5,30 m", "couloir terminal de 5,50 m (trois portillons)"]
+  state: existing
+  dates: ["8 février 1972"]
+  disagreements:
+    - "longueur du couloir sous la ligne 7 : 60 m (1972) contre 50 m (Wikipédia) ; médiane 55 m ; la galerie de 100 m environ s'y ajoute ; aucune des deux n'est imposée (tracé entre deux points du modèle)"
+    - "élévation de l'escalier : 5,30 m (1968, 1972) contre 5,27 m (1970)"
+  facts: [ist_eq_052, ist_eq_053, ist_eq_054, ist_eq_055, ist_eq_058, ist_eq_062, ist_eq_063, ist_eq_044, ist_eq_050]
+  source_ids: [histolab_ratp_per001_197201, "wikipedia_fr:Stalingrad (métro de Paris)"]
+  caption_source: "bulletin RATP janvier 1972, Wikipédia (fr)"
+  draw: true
+  note: "Le quai M7 direction Mairie d'Ivry n'existe pas dans le modèle : arrivée à l'appui M7 (voie). Parcours en plan (galerie au sud des quais M5) supposé."
+
+# ------------------------------------------------------------------ Denfert-Rochereau (fiche data/interim/hubs/propositions/denfert_rochereau.yaml)
+# Ordre écrit : gare de Sceaux presque au niveau du sol, puis ligne 4, puis ligne 6 la plus basse (ORDRES_CONNUS).
+- id: den_m4_m6
+  hub: denfert_rochereau
+  from: {station: denfert_rochereau, lines: [M4], extremity: "passerelle au-dessus des voies de la ligne 4", elevation: null}
+  to: {station: denfert_rochereau, lines: [M6], extremity: "quais de la ligne 6, plus bas", elevation: null}
+  passage: {above: M6}
+  written_length_m: null
+  written_width_m: 3
+  written_floor_level:
+    text: "galerie de 5 m, passerelle de 3,50 m au-dessus de la ligne 4, puis volées vers la passerelle de la ligne 6 ; couloir de 3 m réservé à l'intercommunication des deux stations (1906)"
+  written_height_differences_m:
+    - {value: 7.2, object: "entre les deux passerelles : somme des volées écrites 3,68 + 3,52 m (départ) et 2,88 + 0,80 + 3,52 m (arrivée), valeur déduite, non citée", facts: [m6_091]}
+  num_galleries: 2
+  equipment: ["couloir d'intercommunication de 3 m", "volées de 3,68, 3,52, 2,88 et 0,80 m"]
+  state: existing
+  dates: ["1906"]
+  disagreements: []
+  facts: [m6_090, m6_091, m6_092, den_eq_024, den_eq_025, gc06_m4_074, den_eq_036]
+  source_ids: [archiveorg_lechemindefermt00biengoog, archiveorg_geniecivil4819unse, "wikipedia_de:Denfert-Rochereau (Métro Paris)"]
+  caption_source: "Le chemin de fer métropolitain (1906), Génie civil, Wikipédia (de)"
+  draw: true
+  note: "Ordre écrit appliqué au tracé : la liaison passe au-dessus des voies de la ligne 6 qu'elle croise en plan. Les 7,20 m ne sont pas imposés (somme déduite, état de 1906)."
+
+- id: den_sup_metro
+  hub: denfert_rochereau
+  from: {station: denfert_rochereau, lines: [M4], extremity: "station du métro (couloir venant du métro)", elevation: null}
+  to: {hall: den_salle_corresp_sup, station: denfert_rochereau}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["1956-1969"]
+  disagreements: []
+  facts: [den_eq_005, den_eq_010]
+  source_ids: [histolab_ratp_per001_196903, histolab_ratp_per001_197509]
+  caption_source: "bulletins RATP"
+  draw: true
+  note: "Le texte écrit « le métropolitain » sans ligne : rapprochement avec la ligne 4 (la plus haute des deux) supposé."
+
+- id: den_sup_rerb
+  hub: denfert_rochereau
+  from: {hall: den_salle_corresp_sup, station: denfert_rochereau}
+  to: {station: denfert_rochereau, lines: [RER B], platform: close, extremity: "quais de la ligne de Sceaux", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["1956"]
+  disagreements: []
+  facts: [den_eq_010, den_eq_006]
+  source_ids: [histolab_ratp_per001_197509, histolab_ratp_per001_196903]
+  caption_source: "bulletins RATP"
+  draw: true
+
+- id: den_inf_rerb
+  hub: denfert_rochereau
+  from: {station: denfert_rochereau, lines: [RER B], extremity: "quais de la ligne de Sceaux", elevation: null}
+  to: {hall: den_salle_corresp_inf, station: denfert_rochereau}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["1956"]
+  disagreements: []
+  facts: [den_eq_009, den_eq_006]
+  source_ids: [histolab_ratp_per001_197509, histolab_ratp_per001_196903]
+  caption_source: "bulletins RATP"
+  draw: true
+
+- id: den_inf_metro
+  hub: denfert_rochereau
+  from: {hall: den_salle_corresp_inf, station: denfert_rochereau}
+  to: {station: denfert_rochereau, lines: [M4], extremity: "station du métro (couloirs allant au métro)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["1956-1969"]
+  disagreements: []
+  facts: [den_eq_009, den_eq_005]
+  source_ids: [histolab_ratp_per001_197509, histolab_ratp_per001_196903]
+  caption_source: "bulletins RATP"
+  draw: true
+  note: "Rapprochement avec la ligne 4 supposé."
+
+# ------------------------------------------------------------------ Champs-Élysées - Clemenceau (pôle reconstitué d'après des textes, D-026)
+# Bulletin RATP 1975-01 : dénivelées = élévations écrites des escaliers mécaniques, ou différences de cotes du même article.
+- id: cec_salle_quai_l1_vincennes
+  hub: champs_elysees_clemenceau
+  from: {hall: cec_salle_intermediaire_echanges, station: champs_elysees_clemenceau}
+  to: {station: champs_elysees_clemenceau, lines: [M1], platform_id: "osm:way:394652532", extremity: "quai de la ligne 1 direction Château de Vincennes (quai sud du modèle : rapprochement supposé, circulation à droite)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle 23,82, quais L1 27,05 (même article) ; escaliers mécaniques de 3,20 m environ"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 3.2, object: "escalier mécanique montant vers le quai L1 (« 3,20 d'élévation environ », 1975)", departure: "salle intermédiaire (écrit)", facts: [dlb_eq_001, dlb_eq_002]}
+  num_galleries: 2
+  equipment: ["deux passages vers ce quai (écrit), escaliers mécaniques de 3,20 m environ"]
+  state: existing
+  dates: ["1975"]
+  disagreements: ["3,20 m environ (élévation) contre 3,23 m (cotes) : accord à l'arrondi près"]
+  facts: [dlb_eq_001, dlb_eq_002, dlb_eq_003, hl_081, hl_083]
+  source_ids: [histolab_ratp_per001_197501]
+  caption_source: "bulletin RATP janvier 1975"
+  draw: true
+  note: "Deux passages par quai écrits ; un seul tracé. Quel quai du modèle va vers Vincennes n'est pas écrit : quai sud, par la circulation à droite du métro (déduction)."
+
+- id: cec_salle_quai_l1_neuilly
+  hub: champs_elysees_clemenceau
+  from: {hall: cec_salle_intermediaire_echanges, station: champs_elysees_clemenceau}
+  to: {station: champs_elysees_clemenceau, lines: [M1], platform_id: "osm:way:394652539", extremity: "quai de la ligne 1 direction Neuilly (quai nord du modèle : rapprochement supposé)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level:
+    text: "« des couloirs au niveau de la salle passant sous la ligne » (1975) ; salle 3,23 m sous les quais L1"
+    application: {type: relative_platform, station: champs_elysees_clemenceau, line: M1, platform: "osm:way:394652539", dz: -3.23, method: "couloirs au niveau de la salle (écrit) ; salle = quai L1 - 3,23 m (différence de cotes du même article)"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 3.2, object: "escalier mécanique montant vers le quai L1 direction Neuilly (« 3,20 d'élévation environ », 1975)", departure: "couloir sous la ligne 1 (écrit)", facts: [dlb_eq_001, dlb_eq_004]}
+  num_galleries: 2
+  equipment: ["deux passages vers ce quai, couloirs sous la ligne 1 (écrit)"]
+  state: existing
+  dates: ["1975"]
+  disagreements: []
+  facts: [dlb_eq_001, dlb_eq_003, dlb_eq_004, hl_081, hl_083]
+  source_ids: [histolab_ratp_per001_197501]
+  caption_source: "bulletin RATP janvier 1975"
+  draw: true
+  note: "Le passage sous les voies est écrit ; la garde type (3,1 m sous le rail) peut le refuser si le modèle n'en laisse pas la place : refus dit, jamais forcé."
+
+- id: cec_salle_quai_l13_ouest
+  hub: champs_elysees_clemenceau
+  from: {hall: cec_salle_intermediaire_echanges, station: champs_elysees_clemenceau}
+  to: {station: champs_elysees_clemenceau, lines: [M13], platform_id: "osm:way:394652585", extremity: "quai ouest de la ligne 13", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle 23,82, quais L13 20,05 (même article) : 3,77 m"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 3.77, object: "escaliers fixes et mécaniques quai L13 - salle (dénivelée = différence des cotes 23,82 - 20,05)", departure: "salle intermédiaire (écrit)", facts: [dlb_eq_007, dlb_eq_008, hl_082, hl_083]}
+  num_galleries: null
+  equipment: ["escaliers fixes et mécaniques (écrit) ; nombre non écrit"]
+  state: existing
+  dates: ["1975"]
+  disagreements: ["la salle est tenue à 3,23 m sous le quai L1 : avec le modèle des voies, son écart au quai L13 n'est pas 3,77 m (rapporté au tracé)"]
+  facts: [dlb_eq_007, dlb_eq_008, dlb_eq_012, dlb_eq_014, hl_082, hl_083]
+  source_ids: [histolab_ratp_per001_197501]
+  caption_source: "bulletin RATP janvier 1975"
+  draw: true
+
+- id: cec_salle_quai_l13_est
+  hub: champs_elysees_clemenceau
+  from: {hall: cec_salle_intermediaire_echanges, station: champs_elysees_clemenceau}
+  to: {station: champs_elysees_clemenceau, lines: [M13], platform_id: "osm:way:394652586", extremity: "quai est de la ligne 13", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle 23,82, quais L13 20,05 (même article) : 3,77 m"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 3.77, object: "escaliers fixes et mécaniques quai L13 - salle (dénivelée = différence des cotes 23,82 - 20,05)", departure: "salle intermédiaire (écrit)", facts: [dlb_eq_007, dlb_eq_008, hl_082, hl_083]}
+  num_galleries: null
+  equipment: ["escaliers fixes et mécaniques (écrit) ; nombre non écrit"]
+  state: existing
+  dates: ["1975"]
+  disagreements: ["la salle est tenue à 3,23 m sous le quai L1 : avec le modèle des voies, son écart au quai L13 n'est pas 3,77 m (rapporté au tracé)"]
+  facts: [dlb_eq_007, dlb_eq_008, dlb_eq_012, dlb_eq_014, hl_082, hl_083]
+  source_ids: [histolab_ratp_per001_197501]
+  caption_source: "bulletin RATP janvier 1975"
+  draw: true
+
+- id: cec_salle_intermediaire_superieure
+  hub: champs_elysees_clemenceau
+  from: {hall: cec_salle_intermediaire_echanges, station: champs_elysees_clemenceau}
+  to: {hall: cec_salle_superieure_controles, station: champs_elysees_clemenceau}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle intermédiaire 23,82, salle des contrôles 29,05 (même article) : 5,23 m"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 5.23, object: "escalier mécanique de montée salle intermédiaire - salle des contrôles (dénivelée = différence des cotes 29,05 - 23,82)", departure: "salle intermédiaire (écrit)", facts: [dlb_eq_005, dlb_eq_006, hl_083, hl_084]}
+  num_galleries: null
+  equipment: ["un escalier mécanique de montée et des escaliers fixes (écrit)"]
+  state: existing
+  dates: ["1974-1975"]
+  disagreements: []
+  facts: [dlb_eq_005, dlb_eq_006, hl_083, hl_084]
+  source_ids: [histolab_ratp_per001_197501]
+  caption_source: "bulletin RATP janvier 1975"
+  draw: true
+
+- id: cec_salle_superieure_sortie_1
+  hub: champs_elysees_clemenceau
+  from: {hall: cec_salle_superieure_controles, station: champs_elysees_clemenceau}
+  to: {access: {display_name: "Place Clemenceau", number: 1}, station: champs_elysees_clemenceau, extremity: "débouché sur un terre-plein de l'avenue des Champs-Élysées (sortie 1 du modèle : rapprochement supposé)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucune dénivelée écrite pour l'escalier mécanique compact du débouché"}
+  num_galleries: null
+  equipment: ["escalier mécanique compact vers le terre-plein (écrit, élévation non écrite) : dessiné comme volée supposée"]
+  state: existing
+  dates: ["1974"]
+  disagreements: []
+  facts: [dlb_eq_009, dlb_eq_016, dlb_eq_015]
+  source_ids: [histolab_ratp_per001_197501, histolab_ratp_per001_197409]
+  caption_source: "bulletins RATP septembre 1974 et janvier 1975"
+  draw: true
+
+- id: cec_entree_directe_quai_l1_vincennes
+  hub: champs_elysees_clemenceau
+  from: {station: champs_elysees_clemenceau, lines: [M1], extremity: "quai de la ligne 1 direction Vincennes", elevation: null}
+  to: {station: champs_elysees_clemenceau, lines: [M1], extremity: "rue ou salle supérieure (départ non écrit)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: ["escalier d'entrée directe (1973-1975)"]
+  state: existing
+  dates: ["1973-1975"]
+  disagreements: []
+  facts: [dlb_eq_011]
+  source_ids: [histolab_ratp_per001_197501]
+  caption_source: "bulletin RATP janvier 1975"
+  draw: false
+  note: "Départ non écrit : non tracé, gardé en annotation."
+
+# ------------------------------------------------------------------ Miromesnil (pôle reconstitué d'après des textes, D-026)
+# Bulletin RATP mai-juillet 1973 : dénivelées = élévations écrites des escaliers mécaniques ; cotes de la planche par différences.
+- id: mir_echanges_nord_quai_m9
+  hub: miromesnil
+  from: {hall: mir_salle_echanges_nord, station: miromesnil}
+  to: {station: miromesnil, lines: [M9], platform_id: "osm:way:885893840", extremity: "quai M9 nord du modèle (le quai du même côté que la salle : supposé)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "« de courts couloirs à niveau » vers les quais de la ligne 9 (1973)"}
+  num_galleries: null
+  equipment: ["courts couloirs à niveau (écrit)"]
+  state: existing
+  dates: ["1973"]
+  disagreements: []
+  facts: [dla_eq_031, hl_070]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  draw: true
+
+- id: mir_billets_echanges_nord
+  hub: miromesnil
+  from: {hall: mir_salle_billets_1973, station: miromesnil}
+  to: {hall: mir_salle_echanges_nord, station: miromesnil}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle des billets 28,60, salles d'échanges 25,60 ; escalier mécanique de 3 m d'élévation"}
+  written_flight: {tip: de, type: escalator, height_difference_m: 3, object: "escalier mécanique de 3 m d'élévation salle d'échanges - salle des billets (1973)", departure: "salle d'échanges (écrit)", facts: [dla_eq_030, hl_069, hl_070]}
+  num_galleries: null
+  equipment: ["un escalier fixe et un escalier mécanique de 3 m (écrit)"]
+  state: existing
+  dates: ["1973"]
+  disagreements: []
+  facts: [dla_eq_030, dla_eq_048, hl_069, hl_070]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  draw: true
+
+- id: mir_echanges_nord_m13
+  hub: miromesnil
+  from: {hall: mir_salle_echanges_nord, station: miromesnil}
+  to: {station: miromesnil, lines: [M13], extremity: "quais de la ligne 13, sous les salles (aucun quai M13 dans le modèle : appui sur la voie)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salles 25,60, quai M13 19,35 ; escalier mécanique de 6,25 m d'élévation (1973)"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 6.25, object: "escalier mécanique de 6,25 m d'élévation quai M13 - salle d'échanges (1973)", departure: "salle d'échanges (écrit)", facts: [hl_071, dla_eq_036, dla_eq_038]}
+  num_galleries: null
+  equipment: ["un escalier fixe (descente) et un escalier mécanique de 6,25 m vers chaque quai M13 (écrit) ; un seul tracé par salle"]
+  state: existing
+  dates: ["1973"]
+  disagreements: ["5,96 m (quais), 5,98 m (rails) et 6,25 m (salle - quai M13) écrits entre les deux lignes ; le modèle des voies en met environ 1 m (rapporté)"]
+  facts: [hl_071, hl_070, hl_072, dla_eq_036, dla_eq_038, dla_eq_048]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  draw: true
+  note: "Deux quais M13 écrits, aucun dans le modèle : un seul tracé par salle, vers la voie M13 (appui supposé). L'écart du modèle à 6,25 m est rapporté au tracé, non corrigé."
+
+- id: mir_echanges_sud_quai_m9
+  hub: miromesnil
+  from: {hall: mir_salle_echanges_sud, station: miromesnil}
+  to: {station: miromesnil, lines: [M9], platform_id: "osm:way:887606814", extremity: "quai M9 sud du modèle (le quai du même côté que la salle : supposé)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "« de courts couloirs à niveau » vers les quais de la ligne 9 (1973)"}
+  num_galleries: null
+  equipment: ["courts couloirs à niveau (écrit)"]
+  state: existing
+  dates: ["1973"]
+  disagreements: []
+  facts: [dla_eq_031, hl_070]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  draw: true
+
+- id: mir_billets_echanges_sud
+  hub: miromesnil
+  from: {hall: mir_salle_billets_1973, station: miromesnil}
+  to: {hall: mir_salle_echanges_sud, station: miromesnil}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salle des billets 28,60, salles d'échanges 25,60 ; escalier mécanique de 3 m d'élévation"}
+  written_flight: {tip: de, type: escalator, height_difference_m: 3, object: "escalier mécanique de 3 m d'élévation salle d'échanges - salle des billets (1973)", departure: "salle d'échanges (écrit)", facts: [dla_eq_030, hl_069, hl_070]}
+  num_galleries: null
+  equipment: ["un escalier fixe et un escalier mécanique de 3 m (écrit)"]
+  state: existing
+  dates: ["1973"]
+  disagreements: []
+  facts: [dla_eq_030, dla_eq_048, hl_069, hl_070]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  draw: true
+
+- id: mir_echanges_sud_m13
+  hub: miromesnil
+  from: {hall: mir_salle_echanges_sud, station: miromesnil}
+  to: {station: miromesnil, lines: [M13], extremity: "quais de la ligne 13, sous les salles (aucun quai M13 dans le modèle : appui sur la voie)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "salles 25,60, quai M13 19,35 ; escalier mécanique de 6,25 m d'élévation (1973)"}
+  written_flight: {tip: vers, type: escalator, height_difference_m: 6.25, object: "escalier mécanique de 6,25 m d'élévation quai M13 - salle d'échanges (1973)", departure: "salle d'échanges (écrit)", facts: [hl_071, dla_eq_036, dla_eq_038]}
+  num_galleries: null
+  equipment: ["un escalier fixe (descente) et un escalier mécanique de 6,25 m vers chaque quai M13 (écrit) ; un seul tracé par salle"]
+  state: existing
+  dates: ["1973"]
+  disagreements: ["5,96 m (quais), 5,98 m (rails) et 6,25 m (salle - quai M13) écrits entre les deux lignes ; le modèle des voies en met environ 1 m (rapporté)"]
+  facts: [hl_071, hl_070, hl_072, dla_eq_036, dla_eq_038, dla_eq_048]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  draw: true
+  note: "Deux quais M13 écrits, aucun dans le modèle : un seul tracé par salle, vers la voie M13 (appui supposé). L'écart du modèle à 6,25 m est rapporté au tracé, non corrigé."
+
+- id: mir_billets_sortie_1
+  hub: miromesnil
+  from: {hall: mir_salle_billets_1973, station: miromesnil}
+  to: {access: {display_name: "Avenue Percier", number: 1}, station: miromesnil, extremity: "débouché à l'angle de la rue La Boétie et de l'avenue percier (sortie 1 du modèle)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "rue La Boétie 32,35, sol de la salle 28,60 (même coupe) : 3,75 m"}
+  written_flight: {tip: vers, type: stair, height_difference_m: 3.75, object: "escalier en courbe salle des billets - rue (dénivelée = différence des cotes 32,35 - 28,60)", departure: "salle des billets (écrit)", facts: [dla_eq_043, dla_eq_041, dla_eq_034]}
+  num_galleries: null
+  equipment: ["escalier en courbe (Wikipédia)"]
+  state: existing
+  dates: ["1973"]
+  disagreements: []
+  facts: [dla_eq_034, dla_eq_029, dla_eq_041, dla_eq_043]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  draw: true
+  note: "La dénivelée au tracé suit le relief IGN au débouché : l'écart à 3,75 m est rapporté."
+
+- id: mir_billets_sortie_2
+  hub: miromesnil
+  from: {hall: mir_salle_billets_1973, station: miromesnil}
+  to: {access: {display_name: "Avenue Delcassé", number: 2}, station: miromesnil, extremity: "débouché à l'angle de la rue La Boétie et de l'avenue delcassé (sortie 2 du modèle)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "rue La Boétie 32,35, sol de la salle 28,60 (même coupe) : 3,75 m"}
+  written_flight: {tip: vers, type: stair, height_difference_m: 3.75, object: "escalier en courbe salle des billets - rue (dénivelée = différence des cotes 32,35 - 28,60)", departure: "salle des billets (écrit)", facts: [dla_eq_043, dla_eq_041, dla_eq_034]}
+  num_galleries: null
+  equipment: ["escalier en courbe (Wikipédia)"]
+  state: existing
+  dates: ["1973"]
+  disagreements: []
+  facts: [dla_eq_034, dla_eq_029, dla_eq_041, dla_eq_043]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  draw: true
+  note: "La dénivelée au tracé suit le relief IGN au débouché : l'écart à 3,75 m est rapporté."
+
+- id: mir_recettes_1963_sortie_3
+  hub: miromesnil
+  from: {hall: mir_salle_recettes_1963, station: miromesnil}
+  to: {access: {display_name: "Rue de La Boétie côté des n° impairs", number: 3}, station: miromesnil, extremity: "deux escaliers sur le trottoir impair de la rue La Boétie (sortie 3 du modèle : rapprochement supposé)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: ["deux escaliers spécialisés (1963)"]
+  state: existing
+  dates: ["1963"]
+  disagreements: []
+  facts: [dla_eq_027, dla_eq_028, dla_eq_029]
+  source_ids: [histolab_ratp_per001_196309]
+  caption_source: "bulletin RATP septembre 1963"
+  draw: true
+
+- id: mir_recettes_1963_quai_m9
+  hub: miromesnil
+  from: {hall: mir_salle_recettes_1963, station: miromesnil}
+  to: {station: miromesnil, lines: [M9], extremity: "quais de la ligne 9 (la mezzanine les dessert)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  existence: inferred
+  deduction: "la salle des recettes est « en mezzanine » de la station de la ligne 9 : la liaison aux quais n'est pas décrite"
+  dates: ["1963"]
+  disagreements: []
+  facts: [dla_eq_024, dla_eq_025]
+  source_ids: [histolab_ratp_per001_196309]
+  caption_source: "bulletin RATP septembre 1963"
+  draw: true
+
+# ------------------------------------------------------------------ Porte de Clichy (fiche data/interim/hubs/propositions/porte_de_clichy.yaml)
+- id: pcy_couloir_tgi
+  hub: porte_de_clichy
+  from: {osm: "osm:node:8330829292@-4", display_name: "bout est du couloir de l'accès Tribunal de Paris (level -4, composante OSM isolée)", station: porte_de_clichy}
+  to: {osm: "osm:node:8330829293@-4", display_name: "level -4 de la station de la ligne 14 (nœud OSM le plus proche)", station: porte_de_clichy}
+  written_length_m: null
+  written_width_m: null
+  passage: {at_below_of: M13}
+  written_floor_level: {text: "aucune cote ; le couloir d'accès au puits TGI passe sous la boucle de la ligne 13 (écrit) ; level -4 des deux bouts (OSM)"}
+  num_galleries: 1
+  equipment: ["accès Tribunal : un escalier fixe et deux escaliers mécaniques ; salle d'accueil secondaire au 1er sous-sol, dans un puits circulaire (écrit, décrits par OSM)"]
+  state: existing
+  dates: ["travaux 2014-2020 (prolongement de la ligne 14, mise en service le 14 décembre 2020)"]
+  disagreements: ["six niveaux (chroniques) contre sept (Wikipédia) pour la station de la ligne 14 : le rang du niveau d'arrivée n'est pas tranché"]
+  facts: [mcl_eq_082, mcl_eq_081, mcl_eq_064, mcl_eq_065, mcl_eq_071, mcl_eq_072]
+  source_ids: [icop_travaux_2015_pcy, web_chroniques_azc_l14]
+  caption_source: "revue Travaux 2015, chroniques du prolongement de la ligne 14"
+  draw: true
+  note: "OSM dessine le couloir de l'accès Tribunal au level -4 jusque sous la boucle M13 (composante isolée « Tribunal de Paris ») ; il lui manque le raccord au level -4 de la station (deux nœuds OSM à 6,4 m l'un de l'autre). Ce raccord est le seul tracé ajouté (supposé) ; il doit passer sous les voies M13 avec la garde, sinon il est refusé. Le rameau de 19 m traité par congélation (écrit) est un tronçon du couloir dont la place n'est pas écrite : longueur non imposée."
+
+- id: pcy_escalier_balzac
+  hub: porte_de_clichy
+  from: {station: porte_de_clichy, lines: [M13], extremity: "couloir entre la demi-station arrivée et les accès au sud du boulevard Bessières", elevation: null}
+  to: {station: porte_de_clichy, lines: [M13], extremity: "rue, côté lycée Honoré-de-Balzac (passage public sous le boulevard)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "escalier mécanique de 7,78 m de hauteur (8 septembre 1976)"}
+  written_height_differences_m:
+    - {value: 7.78, object: "escalier mécanique de sortie couloir de la demi-station arrivée - rue (1976)", facts: [mcl_eq_040]}
+  num_galleries: null
+  equipment: ["escalier mécanique de 7,78 m doublé d'un escalier fixe (1976)"]
+  state: existing
+  dates: ["8 septembre 1976 ; état actuel non écrit (travaux de la ligne 14)"]
+  disagreements: []
+  facts: [mcl_eq_040, mcl_eq_041, mcl_eq_042, mcl_eq_043]
+  source_ids: [histolab_ratp_per001_197609]
+  caption_source: "bulletin RATP septembre 1976"
+  draw: false
+  note: "Aucun escalier mécanique OSM n'a été rapproché avec sûreté de celui-ci ; existence actuelle non écrite : annotation seulement."
+
+# ------------------------------------------------------------------ Odéon (pôle Saint-Michel - Notre-Dame) : entrées d'annotation (aucun quai d'Odéon dans le modèle)
+- id: ode_palier_quais_m4
+  hub: saint_michel_notre_dame
+  from: {station: odeon, lines: [M10], extremity: "palier commun (au niveau du quai M10 direction Austerlitz)", elevation: null}
+  to: {station: odeon, lines: [M4], extremity: "les deux quais de la ligne 4", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "escaliers de 22 et 27 marches vers les deux quais M4 (attribution non écrite) ; quais M4 11,20 m et M10 6,37 m sous le sol : 4,83 m"}
+  written_height_differences_m:
+    - {value: 4.83, object: "quais M10 - quais M4 (différence de deux profondeurs écrites dans la même phrase)", facts: [dlc_eq_001, dlc_eq_002, dlc_eq_003]}
+  num_galleries: null
+  equipment: ["escalier de 22 marches", "escalier de 27 marches"]
+  state: existing
+  dates: ["1972"]
+  disagreements: ["22 marches pour 4,83 m : marche de 22 cm ; 27 marches : 18 cm ; gardés"]
+  facts: [dlc_eq_005, dlc_eq_001, dlc_eq_002, dlc_eq_003]
+  source_ids: [histolab_ratp_per001_197206]
+  caption_source: "bulletin RATP juin-juillet 1972"
+  draw: false
+  note: "Le modèle n'a aucun quai à Odéon et OSM n'y décrit aucun espace intérieur : non tracé."
+
+- id: ode_couloir_1972
+  hub: saint_michel_notre_dame
+  from: {station: odeon, lines: [M10], extremity: "palier commun des quais M4 et du quai M10 direction Austerlitz", elevation: null}
+  to: {station: odeon, lines: [M10], extremity: "terre-plein du boulevard Saint-Germain, près du carrefour de l'Odéon", elevation: null}
+  written_length_m: 65
+  written_width_m: null
+  written_floor_level: {text: "couloir d'environ 65 m puis escalier mécanique de sortie de 5,44 m d'élévation (15 mai 1972)"}
+  written_height_differences_m:
+    - {value: 5.44, object: "escalier mécanique de sortie vers le terre-plein du boulevard Saint-Germain (1972)", facts: [dlc_eq_004]}
+  num_galleries: 1
+  equipment: ["escalier mécanique de sortie de 5,44 m (1972)"]
+  state: existing
+  dates: ["projet approuvé en 1970", "15 mai 1972"]
+  disagreements: ["6,37 m (quai M10 sous le sol) contre 5,44 m (escalier) : 0,93 m à rattraper entre le palier et le pied de l'escalier, non écrit"]
+  facts: [dlc_eq_004, dlc_eq_007, dlc_eq_010, dlc_eq_002]
+  source_ids: [histolab_ratp_per001_197206, histolab_ratp_per001_197011]
+  caption_source: "bulletins RATP novembre 1970 et juin-juillet 1972"
+  draw: false
+  note: "Aucun quai d'Odéon dans le modèle ni aucun espace OSM : non tracé ; longueur et dénivelée gardées."
+
+# ------------------------------------------------------------------ Saint-Lazare : salle Caumartin (1974)
+- id: sl_caumartin_quai_m12
+  hub: saint_lazare_auber_opera
+  from: {hall: sl_salle_caumartin_m12, station: saint_lazare}
+  to: {station: saint_lazare, lines: [M12], extremity: "quais de la ligne 12, extrémité côté rue Caumartin (escaliers existants)", elevation: east}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun : salle « en haut des escaliers existants »"}
+  num_galleries: null
+  equipment: ["escaliers existants (écrit), nombre non écrit"]
+  state: existing
+  dates: ["1974"]
+  disagreements: []
+  facts: [slo_eq_030, slo_eq_032]
+  source_ids: [histolab_ratp_per001_197409]
+  caption_source: "bulletin RATP septembre 1974"
+  draw: true
+
+- id: sl_caumartin_sortie_10
+  hub: saint_lazare_auber_opera
+  from: {hall: sl_salle_caumartin_m12, station: saint_lazare}
+  to: {access: {display_name: "Rue de Caumartin", number: 10}, station: saint_lazare, extremity: "débouchés sur les trottoirs de la rue Saint-Lazare (sortie 10 du modèle : rapprochement supposé)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: ["trois débouchés sur la rue Saint-Lazare (écrit)"]
+  state: existing
+  dates: ["1974"]
+  disagreements: []
+  facts: [slo_eq_031, slo_eq_030]
+  source_ids: [histolab_ratp_per001_197409]
+  caption_source: "bulletin RATP septembre 1974"
+  draw: true
+
+# ------------------------------------------------------------------ Réaumur - Sébastopol (fiche data/interim/hubs/propositions/reaumur_sebastopol.yaml)
+# Ordre écrit : ligne 4 au-dessus de la ligne 3, 4,50 m entre les rails (bvd_eq_030, repère de 1903 non converti). Quai L3
+# direction Lilas (aujourd'hui Gallieni) et quai L4 direction Orléans : leur côté n'est pas écrit ; il est déduit de la
+# circulation à droite du métro (quai sud de la ligne 3 vers l'est, quai ouest de la ligne 4 vers le sud) : supposé.
+- id: rs_couloir_m3_lilas_m4_orleans
+  hub: reaumur_sebastopol
+  from: {station: reaumur_sebastopol, lines: [M3], platform_id: "osm:way:483666097", extremity: "quai de la ligne 3 direction Porte des Lilas (quai sud du modèle : côté déduit de la circulation à droite, supposé)", elevation: null}
+  to: {station: reaumur_sebastopol, lines: [M4], platform_id: "osm:way:576319281", extremity: "quai de la ligne 4 direction Porte d'Orléans (quai ouest du modèle : côté déduit de la circulation à droite, supposé)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  passage: {at_below_of: M3}
+  tips_strict: true
+  written_floor_level:
+    text: "descente de deux volées pour passer sous la ligne 3, puis escalier mécanique de 6,15 m d'élévation (remplaçant les trois premiers escaliers fixes, 38 marches) et escalier fixe de 15 marches jusqu'au quai L4 (1967)"
+    application: {type: relative_platform, station: reaumur_sebastopol, line: M4, platform: "osm:way:576319281", dz: -8.55, method: "6,15 m écrits (élévation de l'escalier mécanique) + 15 marches écrites à la hauteur type de 0,16 m (2,40 m, supposée) sous le quai L4 ; descente initiale non chiffrée"}
+  written_flight:
+    tip: vers
+    type: escalator
+    height_difference_m: 6.15
+    object: "escalier mécanique de 6,15 m d'élévation du couloir quai L3 Lilas - quai L4 Orléans (25 août 1967)"
+    departure: "passage sous la ligne 3 (écrit)"
+    facts: [bvd_eq_017, bvd_eq_016, bvd_eq_021]
+    complement: {treads: 15, facts: [bvd_eq_020, bvd_eq_021], text: "quatrième escalier fixe de 15 marches, après l'escalier mécanique (écrit) ; hauteur de marche type 0,16 m (supposée)"}
+  num_galleries: 1
+  equipment: ["deux volées de descente (marches non écrites)", "escalier mécanique de 6,15 m (1967)", "escalier fixe de 15 marches"]
+  state: existing
+  dates: ["travaux commencés le 2 mai 1966", "escalier mécanique en service le 25 août 1967"]
+  disagreements:
+    - "6 + 16 + 16 + 15 = 53 marches montantes écrites ; à 0,16 m (6,15 / 38 marches, calcul), environ 8,5 m de montée, moins la descente initiale : valeurs déduites, non écrites"
+    - "4,50 m écrits entre les rails L4 et L3 au croisement (bvd_eq_030) ; écart du modèle des voies rapporté, non corrigé"
+  facts: [bvd_eq_016, bvd_eq_017, bvd_eq_018, bvd_eq_019, bvd_eq_020, bvd_eq_021, bvd_eq_030]
+  source_ids: [histolab_ratp_per001_196710, histolab_ratp_per001_196607, archiveorg_lechemindefermt00biengoog]
+  caption_source: "bulletins RATP juillet 1966 et octobre 1967"
+  draw: true
+  note: "Le palier passe sous les voies de la ligne 3 (écrit), avec la garde ; s'il ne trouve pas de place, il est refusé et la liaison générique reste."
+
+# ------------------------------------------------------------------ Strasbourg - Saint-Denis (fiche data/interim/hubs/propositions/strasbourg_saint_denis.yaml)
+# Ordre écrit : ligne 4 au-dessus des lignes 8 et 9 ; ligne 8 au-dessus de la ligne 9, à l'aplomb. Aucun écart chiffré.
+# Le modèle des voies met la ligne 4 environ 5,7 m SOUS les lignes 8 et 9, et les lignes 8 et 9 au même niveau : un tracé
+# d'après la table monterait de la ligne 4 vers les lignes 8/9, contre l'écrit. Entrée d'annotation, rapportée.
+- id: ssd_couloir_m8m9_quai_m4
+  hub: strasbourg_saint_denis
+  from: {station: strasbourg_saint_denis, lines: [M8, M9], extremity: "ouvrage commun des lignes 8 et 9", elevation: null}
+  to: {station: strasbourg_saint_denis, lines: [M4], extremity: "quai de la ligne 4 direction Porte de Clignancourt", elevation: null}
+  written_length_m: null
+  written_width_m: 4
+  written_floor_level: {text: "aucune cote ; la ligne 4 est au-dessus des lignes 8 et 9 (écrit) : le couloir descend vers les lignes 8 et 9 (déduit)"}
+  num_galleries: 1
+  equipment: ["couloir de 4 m de large (existant en 1966)"]
+  state: existing
+  dates: ["ensemble de couloirs de correspondance construit en 1931", "travaux d'élargissement et d'allongement commencés en mars 1966 ; achèvement non écrit"]
+  disagreements:
+    - "projet de 1966 : largeur portée à 6 m, longueur augmentée de 16 m, nouveau débouché sur le quai L4 (bvd_eq_002, bvd_eq_003, bvd_eq_004) : projet, achèvement non écrit, non tracé comme existant ; la largeur reprise est celle de l'état existant (4 m)"
+    - "ordre écrit (ligne 4 au-dessus) contre le modèle des voies (ligne 4 sous les lignes 8 et 9) : rapporté au Modélisateur, non corrigé"
+  facts: [bvd_eq_001, bvd_eq_002, bvd_eq_003, bvd_eq_004, campagne_m4_072, campagne_m4_074, bvd_eq_009, bvd_eq_012]
+  source_ids: [histolab_ratp_per001_196605, wikipedia_fr, wikipedia_en, wikipedia_de]
+  caption_source: "bulletin RATP mai 1966 ; Wikipédia"
+  draw: false
+  note: "Le quai L4 direction Clignancourt n'est pas distingué ici. La liaison générique M8/M9 - M4 du modèle reste (tracé supposé, dénivelée du modèle, sens contraire à l'écrit)."
+
+# ------------------------------------------------------------------ Arts et Métiers (fiche data/interim/hubs/propositions/arts_et_metiers.yaml)
+- id: aem_escalier_mecanique_l11
+  hub: arts_et_metiers
+  from: {station: arts_et_metiers, lines: [M11], extremity: "quais de la ligne 11 (départ non écrit)", elevation: null}
+  to: {station: arts_et_metiers, lines: [M3], extremity: "niveau supérieur (quais L3 ou mezzanine : non écrit)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "escalier mécanique de la ligne 11 de 4,40 m d'élévation (tableau RGCF 1935, fait cp_m10m14_f074 du lot du Chasseur de profondeurs) ; équipé de cellules en 1963 (même appareil supposé) ; niveaux nommés B1 mezzanine, B2 quais L3, B3 quais L11"}
+  num_galleries: null
+  equipment: ["escalier mécanique de 4,40 m (1935)"]
+  state: existing
+  dates: ["1935", "cellules posées en 1963"]
+  disagreements: ["aucune cote des lignes 3 et 11 sur une même figure (27,40 et 22,50 : deux figures, deux repères) : non soustraites"]
+  facts: [bvd_eq_037, bvd_eq_036, bvd_eq_033, bvd_eq_035]
+  source_ids: [histolab_ratp_per001_196311, wikipedia_en, wikipedia_fr]
+  caption_source: "bulletin RATP novembre 1963 ; RGCF 1935 ; Wikipédia"
+  draw: false
+  note: "Départ et arrivée non écrits, aucun escalier mécanique dans OSM ici : annotation seulement ; la liaison générique M3 - M11 reste."
+
+# ------------------------------------------------------------------ Franklin D. Roosevelt (fiche data/interim/hubs/propositions/franklin_d_roosevelt.yaml)
+- id: fdr_couloir_l1_l9
+  hub: franklin_d_roosevelt
+  from: {station: franklin_d_roosevelt, lines: [M1], extremity: "ancienne station Marbeuf (ligne 1, sous les Champs-Élysées au niveau de la rue Marbeuf)", elevation: null}
+  to: {station: franklin_d_roosevelt, lines: [M9], extremity: "ancienne station Rond-Point des Champs-Élysées (ligne 9, sous l'avenue Montaigne)", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucune cote ni dénivelée ; la ligne 9 passe sous la ligne 1 au croisement du rond-point (ordre des tunnels, pas des stations)"}
+  num_galleries: null
+  equipment: []
+  state: existing
+  dates: ["couloir édifié et mis en service le 6 octobre 1942"]
+  disagreements:
+    - "points d'arrêt « distants d'environ 200 m » (campagne_m1_074) : distance entre stations, pas une longueur de couloir ; non imposée"
+    - "dénivelée de la liaison générique du modèle sans appui écrit ; l'ordre écrit au croisement suggère la ligne 9 plus basse, sans valeur"
+  facts: [campagne_m1_075, campagne_m1_074, dlb_eq_022, campagne_m1_077]
+  source_ids: [wikipedia_fr, apport_le_g_nie_civil_revue_bpt6k64900724]
+  caption_source: "Wikipédia ; Génie civil 1921"
+  draw: false
+  note: "Aucune valeur à appliquer : la liaison générique M1 - M9 du modèle reste (tracé et dénivelée supposés)."
+
+# ------------------------------------------------------------------ Porte de Saint-Ouen (apport lu par Antigravity, vérifié, D-031)
+- id: pso_quai_saint_denis_sortie_3
+  hub: porte_de_saint_ouen
+  from: {access: {display_name: "Leibniz", number: 3}, station: porte_de_saint_ouen}
+  to: {station: porte_de_saint_ouen, lines: [M13], extremity: "quai de la ligne 13 direction Saint-Denis", elevation: null}
+  written_length_m: null
+  written_width_m: null
+  written_floor_level: {text: "aucun"}
+  num_galleries: null
+  equipment: ["escalier mécanique du quai direction Saint-Denis vers la sortie 3 (rue Leibniz)"]
+  state: existing
+  dates: []
+  disagreements: []
+  facts: [agy_ap_0407, agy_ap_0405, agy_ap_0406]
+  source_ids: [apport_stations_metro_porte_de_saint_ouen_acces_plan_pdf_8b951ff107]
+  caption_source: "plan des accès RATP de Porte de Saint-Ouen"
+  draw: false
+  note: "Liaison écrite non tracée : OSM ne décrit aucun quai de la ligne 13 ici (quais types supposés, D-029) et les liaisons ne s'appuient pas sur un quai supposé (D-029.3) ; liaison manquante rapportée."

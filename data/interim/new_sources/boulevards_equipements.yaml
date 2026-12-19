@@ -1,0 +1,36 @@
+# Sources nouvelles déclarées par le documentaliste, lot « boulevards_equipements ». Consultation : 2026-12-14.
+# Pôles : strasbourg_saint_denis (M4, M8, M9), reaumur_sebastopol (M3, M4), arts_et_metiers (M3, M11).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre (SOURCES.yaml), non redéclarées : histolab_ratp_per001_196710, histolab_ratp_per001_197011,
+#   histolab_ratp_per001_197507, histolab_ratp_per001_197601, archiveorg_lechemindefermt00biengoog (Hervieu, t. II),
+#   jonroma_rgcf_1935_m11, wikipedia_fr, wikipedia_de, wikipedia_en.
+# Déjà déclarées par un autre lot (data/interim/new_sources/denfert_rochereau_equipements.yaml), non redéclarées ici :
+#   histolab_ratp_per001_196311, histolab_ratp_per001_196409, histolab_ratp_per001_196605, histolab_ratp_per001_196607.
+# Consultées sans apport pour ces trois pôles (déjà au registre ou en cache) : volumes du Génie civil en cache
+#   (vol. 33, 34, 41, 42, 43, 45, 47, 48, 53, 86, 91), Hervieu t. I, Biette 1906, brochure « Le chemin de fer
+#   métropolitain de Paris » 1931 (OCR illisible), bulletins RATP Histolab 1963-1982 en cache.
+sources:
+- id: archiveorg_biostor-207176
+  title: 'Profil en long géologique de la ligne n° XI du Chemin de fer métropolitain interurbain de la place du Châtelet aux Lilas, Bulletin du Muséum national d''histoire naturelle, 2e série, t. 8, 1936 (tiré à part BioStor)'
+  url: https://archive.org/details/biostor-207176
+  format: PDF (17 p.) et texte OCR (djvu.txt)
+  license: 'CC BY-NC 3.0 indiquée par archive.org pour la numérisation ; droits de l''article d''origine non vérifiés'
+  republishable: non
+  date: '2026-12-14'
+  sha256: 3c5bc7416cb6c982508d84d1d5f987d3d49a70e4ae7c4fe34dd331aa4049710b
+  sha256_djvu_txt: 170fa90901f4c04caeb8c2647fe149aee4d7666d9850be3dc2fcdccf988f1af6
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_biostor-207176/biostor-207176.pdf
+  file_text: data/raw/archiveorg_biostor-207176/biostor-207176_djvu.txt
+  layer: geology
+  note: Téléchargé par le client générique du projet (pipeline/adapters/download.py). Texte géologique de la ligne 11.
+    Le profil en long annoncé par le titre n'est pas dans la numérisation (pages de texte et figures de fossiles). Une
+    phrase qualitative sur l'ouvrage de raccordement avec la ligne 3 (p. 3, fait bvd_eq_041). Aucune cote.
+  expected_contribution: 'texte descriptif (géologie traversée ; profondeur relative du raccordement L11-L3, qualitative)'
+  useful_pages:
+  - page_pdf: 1
+    nature: 'texte : tracé de la ligne 11, enjambement de la ligne 4 au boulevard de Sébastopol, passage sous les quatre lignes à République'
+  - page_pdf: 3
+    nature: 'texte : l''ouvrage de raccordement avec la ligne III dans les Sables de Beauchamp, rue Beaubourg'

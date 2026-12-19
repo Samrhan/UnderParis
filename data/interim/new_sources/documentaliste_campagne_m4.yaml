@@ -1,0 +1,712 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit, lot « m4 » (m4_1 et m4_2). Consultation : 2026-12-13.
+# acces : ok / inaccessible (robots.txt, 401/403) / introuvable (404, fichier tronqué).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+sources:
+- id: pm4_dossier_info_2015
+  title: RATP/STIF, dossier d'information « Prolongement de la ligne 4 du métro, de Montrouge à Bagneux », fiches 1 à 7 (juin 2015)
+  url: https://web.archive.org/web/20170428180702/http://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux-dossierinfo-fiches-a4-exe_hd-150609-stc.pdf
+  format: PDF (18 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: d236fa238eeeb7adf80c4844f5bd3a772363116933680c2c7165e9f4d483b489
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_dossier_info_2015/m4-bagneux-dossierinfo-fiches-a4-exe_hd-150609-stc.pdf
+  note: 'Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. Fiche 4 :
+    salle des billets et mezzanine de Verdun Sud (Barbara), Bagneux à 6 m, accès direct par escaliers mécaniques.'
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 6
+    nature: tracé, 700 m de tunnel déjà faits
+  - page_pdf: 7
+    nature: 'Verdun Sud : salle des billets, mezzanine'
+  - page_pdf: 8
+    nature: 'Bagneux : profondeur, accès'
+  - page_pdf: 11
+    nature: méthodes, profondeur du tunnel
+- id: pm4_journal_02
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°2 (déc. 2015)
+  url: https://web.archive.org/web/20160528041238/http://prolongement-m4.fr/sites/default/files/documents/m4-bagneux-journal-2-exe_bd-151211.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 77e6817f56acff5ec1c85b792c58a0386a284209c5ab4bf32bda49dcae55a92b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_02/m4-bagneux-journal-2-exe_bd-151211.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. carrières,
+    démarrage.
+  expected_contribution: texte descriptif
+- id: pm4_journal_03
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°3 (juin 2016)
+  url: https://web.archive.org/web/20210411005307/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux-journal-3-exe_bd_-160628.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: a5623924e454491106fccbce69d5176a755f656ff19ccaf6f9c5d3b6d46c7d59
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_03/m4-bagneux-journal-3-exe_bd_-160628.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. parois moulées
+    et dalle de couverture de Bagneux.
+  expected_contribution: texte descriptif
+- id: pm4_journal_06
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°6 (févr. 2018)
+  url: https://web.archive.org/web/20210226010753/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux-journal-6_360x360mm_exe-bd_180208.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 87c25b07e9c1b747be580c136a3ff61f3fd634744448a25eadbf2a13ff4cb966
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_06/m4-bagneux-journal-6_360x360mm_exe-bd_180208.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. tunnel de raccordement
+    de 205 m.
+  expected_contribution: texte descriptif
+- id: pm4_journal_07
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°7 (juin 2018)
+  url: https://web.archive.org/web/20210226021748/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux-journal-7_360x360mm_180622_exe-bd.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 1b81489a3b26105100faafcddb054d036871bdbd955ec028d26303fb88fba0b6
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_07/m4-bagneux-journal-7_360x360mm_180622_exe-bd.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. pose des voies
+    ; parois de la gare L15 à 63 m.
+  expected_contribution: texte descriptif
+- id: pm4_journal_08
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°8 (janv. 2019)
+  url: https://web.archive.org/web/20210226005929/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux-journal-8_360x360mm_190123_exe_bd.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 79d7660d9b248702056e537eb3957568d76991be2e0ff2958ee057ad09b66187
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_08/m4-bagneux-journal-8_360x360mm_190123_exe_bd.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. étages intérieurs
+    de Barbara, ventilation.
+  expected_contribution: texte descriptif
+- id: pm4_journal_09
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°9 (juin 2019)
+  url: https://web.archive.org/web/20210226020131/https://www.prolongement-m4.fr/sites/default/files/documents/m4_bagneux_journal_9_190628_exe_bd.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 579e6e2de15eed35dacff9c074055c5440cf8120efb63616fc80e3e71622243c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_09/m4_bagneux_journal_9_190628_exe_bd.pdf
+  note: 'Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. Barbara :
+    plus de 25 m, tube 160 x 15 m, 200 m², mezzanines, 52 galeries.'
+  expected_contribution: texte descriptif
+- id: pm4_journal_10
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°10 (déc. 2019)
+  url: https://web.archive.org/web/20210226010659/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux-journal-10_360x360mm_191224_exe-bd.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: c288c02c919bcfa497e60f767fad56a9b9420be52bc6b376129bf603fb461ff5
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_10/m4-bagneux-journal-10_360x360mm_191224_exe-bd.pdf
+  note: 'Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. aménagement
+    : ascenseurs, couloir de liaison, largeurs de quais, Bagneux à 6 m.'
+  expected_contribution: texte descriptif
+- id: pm4_journal_11
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°11 (sept. 2020)
+  url: https://web.archive.org/web/20210226005439/https://www.prolongement-m4.fr/sites/default/files/documents/200908_m4-bagneux-journal-11_360x360mm_exe-bd.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 64ba11af7f395de0e8caf49ae5848e51196e97ee89e8936387298272ff2b96ff
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_11/200908_m4-bagneux-journal-11_360x360mm_exe-bd.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. automatisation,
+    façades de quai.
+  expected_contribution: texte descriptif
+- id: pm4_journal_12
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°12 (janv. 2021)
+  url: https://web.archive.org/web/20211017131006/https://www.prolongement-m4.fr/sites/default/files/documents/210107_m4-bagneux-journal-12_360x360mm_exe-bd.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: cf285ea0ee5d89f811e2e23f0dbaf5c57a42a2ce8bfe8875243abff499641625
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_12/210107_m4-bagneux-journal-12_360x360mm_exe-bd.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. 7 ascenseurs
+    à Barbara ; gare L15 à 33 m, 4 mezzanines.
+  expected_contribution: texte descriptif
+- id: pm4_journal_13
+  title: RATP, journal du projet « Prolongement de la ligne 4 » n°13 (juin 2021)
+  url: https://web.archive.org/web/20211017131047/https://www.prolongement-m4.fr/sites/default/files/documents/210625_m4bagneux_journal-13_360x360mm_exe-bd.pdf
+  format: PDF (2 p., couche texte)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 69bd32cb0730496a0ffc5705ddd5d88590ea4f8c88dc6bbc8e1b243ea303c40a
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_journal_13/210625_m4bagneux_journal-13_360x360mm_exe-bd.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. Bagneux à 7
+    m, parois 20 m, accès secondaire.
+  expected_contribution: texte descriptif
+- id: pm4_docriverains_verdunsud_2017
+  title: RATP, lettre aux riverains secteur Verdun Sud, juillet 2017
+  url: https://web.archive.org/web/20210226010259/https://www.prolongement-m4.fr/sites/default/files/documents/m4-verdunsud_docriverains_210x297_exe-pap_170629_copie.pdf
+  format: PDF (3 p.)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 574c376af66eaf7a638e5a728e7c1913b1df725b94f3cd7bbea9be475105070d
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_docriverains_verdunsud_2017/m4-verdunsud_docriverains_210x297_exe-pap_170629_copie.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. Construction
+    de Barbara en sections divisées depuis 3 puits.
+  expected_contribution: texte descriptif
+- id: pm4_docriverains_montrouge_2017
+  title: RATP, lettre aux riverains secteur Montrouge, décembre 2017
+  url: https://web.archive.org/web/20210226005707/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux_docriverains_secmotrouge_a4_exe-bd_171201.pdf
+  format: PDF (2 p.)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 331c3f01374799b8038fe699910d9dec43dd3a47291eaab3d6845b863e245e33
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_docriverains_montrouge_2017/m4-bagneux_docriverains_secmotrouge_a4_exe-bd_171201.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. Tunnel de raccordement
+    205 m, 8 x 8 m, 14 à 25 m de profondeur.
+  expected_contribution: texte descriptif
+- id: pm4_docriverains_stalingrad_2017
+  title: RATP, lettre aux riverains secteur Stalingrad, mai 2017
+  url: https://web.archive.org/web/20210226004839/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux_docriverains_210x297_170512.pdf
+  format: PDF (2 p.)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: a71563962cd81fc07228db37db1e678d0296874f688178d5b18c5a4c13631167
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_docriverains_2017/m4-bagneux_docriverains_210x297_170512.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. Méthode du
+    tunnel entre Verdun Sud et Bagneux ; aucun fait retenu.
+  expected_contribution: texte descriptif
+- id: pm4_plaquette_barbusse_2015
+  title: RATP, plaquette « Les travaux dans votre quartier, quartier Henri Barbusse », septembre 2015
+  url: https://web.archive.org/web/20160528041713/http://prolongement-m4.fr/sites/default/files/documents/m4-bagneux-plaquette-henribarbusse-297x592mm-exe_bd-151007.pdf
+  format: PDF (2 p.)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 16708159e5f14d5ea66bfd419b89dd00e9c8b569703295c90b3b8f8605f56047
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_plaquette_barbusse_2015/m4-bagneux-plaquette-henribarbusse-297x592mm-exe_bd-151007.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. Arrière-station
+    de 800 m, garage de 700 m (15 positions, 3 voies), centre de dépannage sur 100 m.
+  expected_contribution: texte descriptif
+- id: pm4_cahier_plans_2015
+  title: RATP, cahier de plans « Les travaux autour de l'avenue Henri Barbusse », 30 septembre 2015
+  url: https://web.archive.org/web/20160528032754/http://prolongement-m4.fr/sites/default/files/documents/m4-bagneux-cahierdeplans-a3-exe_bd-151006.pdf
+  format: PDF (12 p., plans de phasage)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3ac93448277d6919004ae25fdf9e3c311363f68d1c26ae4d5b2e0dd420502f92
+  access: ok
+  access_state: ok
+  file: data/raw/docs/pm4_cahier_plans_2015/m4-bagneux-cahierdeplans-a3-exe_bd-151006.pdf
+  note: Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. Phases de chantier
+    en surface ; non lu en détail (emprises, pas d'intérieur).
+  expected_contribution: plans
+- id: pm4_dossier_presse_2018
+  title: RATP, dossier de presse prolongement M4, 16 mars 2018
+  url: https://web.archive.org/web/20210226022431/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux-dossierpresse_180316_bd.pdf
+  format: PDF tronqué (1 048 576 octets)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 532da8bbbb43226f47e13744232d25a884e4c6835d8fbae1b8bd90405804d9fd
+  access: not_found
+  access_state: not_found
+  file: data/raw/docs/pm4_dossier_presse_2018/m4-bagneux-dossierpresse_180316_bd.pdf
+  note: 'Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. La seule capture
+    archivée est tronquée à 1 Mio : fichier illisible (0 page). Conservé tel quel, non modifié.'
+  expected_contribution: inconnu
+- id: pm4_expo_1_2015
+  title: RATP, panneaux d'exposition n°1, septembre 2015
+  url: https://web.archive.org/web/20210226010604/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux-expo-1-850x2150mm-exe_bd-150921.pdf
+  format: PDF tronqué (1 048 576 octets)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: ddcd632ab0718a0f185d25fd2d8bd731c0e6c5d71f099cd4679b850ea1cf8942
+  access: not_found
+  access_state: not_found
+  file: data/raw/docs/pm4_expo_1_2015/m4-bagneux-expo-1-850x2150mm-exe_bd-150921.pdf
+  note: 'Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. La seule capture
+    archivée est tronquée à 1 Mio : fichier illisible (0 page). Conservé tel quel, non modifié.'
+  expected_contribution: inconnu
+- id: pm4_expo_techniques_2017
+  title: RATP, panneaux d'exposition « techniques », septembre 2017
+  url: https://web.archive.org/web/20210226022334/https://www.prolongement-m4.fr/sites/default/files/documents/m4-bagneux-expo-techniques-850x2150mm_exe-bd_170904.pdf
+  format: PDF tronqué (1 048 576 octets)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 67e907d52407cfc30922539a9a577faa423988614bdafa3d06feb396140b7bb5
+  access: not_found
+  access_state: not_found
+  file: data/raw/docs/pm4_expo_techniques_2017/m4-bagneux-expo-techniques-850x2150mm_exe-bd_170904.pdf
+  note: 'Site du projet prolongement-m4.fr disparu (domaine repris par un site sans rapport) ; copie lue sur web.archive.org (D-010), licence inconnue. La seule capture
+    archivée est tronquée à 1 Mio : fichier illisible (0 page). Conservé tel quel, non modifié.'
+  expected_contribution: inconnu
+- id: apur_quartier_montparnasse_2005
+  title: Apur, « Analyse et diagnostic du quartier de la gare Montparnasse », octobre 2005
+  url: https://www.apur.org/sites/default/files/documents/publication/documents-associes/quartier_montparnasse.pdf
+  format: PDF (101 p., 36 Mio)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: c32f9e3346946d80526bea218de707f7e921fd5d079fea9e5be650e13a1ecda6
+  access: ok
+  access_state: ok
+  file: data/raw/docs/apur_quartier_montparnasse_2005/quartier_montparnasse.pdf
+  note: 'Pôle métro : couloir de 185 m à 3 trottoirs roulants, lignes 4 et 12 sous la place du 18-Juin-1940, plus de 500 m et 120 marches entre quais M4 et M6. Carte
+    des espaces souterrains RATP p. 46 (non exploitée).'
+  expected_contribution: texte descriptif + plan
+  useful_pages:
+  - page_pdf: 46
+    nature: 'métro : échanges, couloir, carte des espaces souterrains'
+- id: paris_pdf_225ca3ae_2020
+  title: RATP, « Modernisation de la ligne 4 », présentation au conseil de quartier Mouton-Duvernet, 19 mai 2016 (publiée sur paris.fr)
+  url: https://cdn.paris.fr/paris/2020/09/22/225ca3aed6501eb538da1aa4911f0dbf.pdf
+  format: PDF (12 p.)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: d8607735912a55095649f3bf5f7c3c18bddbf339e7891a043e007d7a764e71e9
+  access: ok
+  access_state: ok
+  file: data/raw/docs/paris_pdf_225ca3ae_2020/doc.pdf
+  note: Deux familles de quais (encorbellement des années 1960, droits « historiques » dans 15 stations) ; Mouton-Duvernet à quais historiques ; rehaussement des
+    quais. Mention « propriété de la RATP ».
+  expected_contribution: texte descriptif
+  useful_pages:
+  - page_pdf: 6
+    nature: familles de quais
+  - page_pdf: 8
+    nature: Mouton-Duvernet
+- id: hds_cp_l4_bagneux_2022
+  title: Département des Hauts-de-Seine, communiqué de presse du 13 janvier 2022 (prolongement de la ligne 4)
+  url: https://www.hauts-de-seine.fr/fileadmin/user_upload/Espace_presse/Communiques_et_dossiers_presse/Environnement_et_cadre_de_vie/CP_L4_Bagneux_Janv2022.pdf
+  format: PDF (1 p.)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 30e11da10db68c8d270729393e59bd8b55e8b3ba430ece55c46764066ef342b2
+  access: ok
+  access_state: ok
+  file: data/raw/docs/hds_cp_l4_bagneux_2022/cp.pdf
+  note: Financement, 1,8 km ; aucune donnée d'intérieur.
+  expected_contribution: texte descriptif
+- id: maligneb_m4_gdn_fermeture_2018
+  title: RATP, dépliant fermeture de Gare du Nord (ligne 4) pour pose des façades de quai, mars 2018 (sur maligneb.fr)
+  url: https://maligneb.fr/wp-content/uploads/2018/03/M4_Fer-mars18_GareDuNord_Depliant_A5_180223.pdf
+  format: PDF (2 p.)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6805b9d43cc37dff7d1d2828423ea8178c7382790e4b9389432f6fc1d8a63dd8
+  access: ok
+  access_state: ok
+  file: data/raw/docs/maligneb_m4_gdn_fermeture_2018/depliant.pdf
+  note: Plan de quartier et itinéraires de substitution ; aucun intérieur.
+  expected_contribution: texte descriptif
+- id: ratpgroup_cp_inauguration_m4_2024
+  title: RATP, communiqué « La ligne 4 automatisée entre dans une nouvelle ère », 19 janvier 2024
+  url: https://ratpgroup.com/api/media/CP_Inauguration_ligne_4_20240119.pdf
+  format: PDF (3 p.)
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 1f31d920a4198ac8c7cd5e96dacaaa0be8706ba08468b8cb728cdc83fde8b52c
+  access: ok
+  access_state: ok
+  file: data/raw/docs/ratpgroup_cp_inauguration_m4_2024/cp.pdf
+  note: Rehaussement et renforcement des quais, plus de 5 km de façades sur 29 stations ; aucun intérieur.
+  expected_contribution: texte descriptif
+- id: archiveorg_geniecivil4819unse_p415
+  title: 'Le Génie civil, t. XLVIII (1906), « Ligne n° 4 : de la porte de Clignancourt à la porte d''Orléans » (p. 415-417), dans le volume archive.org déjà inscrit
+    (archiveorg_geniecivil4819unse)'
+  url: https://archive.org/details/geniecivil4819unse/page/n494
+  format: images de pages JPEG (n494 à n496)
+  license: inconnue (aucun statut dans les métadonnées archive.org ; publication de 1906)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 73eb629dcc1b93e2344d6bd521f992d5db0458468f96f51eb964df8b3d37fea3
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4819unse/page_n494.jpg
+  note: Article distinct de celui de Dumas (p. 65-72) déjà lu. Coupes cotées de Gare du Nord (fig. 9-11) et de Gare de l'Est (fig. 14-15), liste des stations spéciales
+    (Cité, Saint-Michel, Saint-Germain-des-Prés, Porte d'Orléans à trois voies). Les faits portent source_id archiveorg_geniecivil4819unse. Images n136-n138, n140-n144
+    (sans rapport) et n497-n498 (non exploitées) conservées.
+  expected_contribution: coupes cotées
+  useful_pages:
+  - page: 415
+    image: n494
+    nature: fig. 8-11, Gare du Nord
+  - page: 416
+    image: n495
+    nature: stations spéciales, fig. 12
+  - page: 417
+    image: n496
+    nature: fig. 13-15, Gare de l'Est
+  files:
+  - display_name: page_n494.jpg
+    sha256: 73eb629dcc1b93e2344d6bd521f992d5db0458468f96f51eb964df8b3d37fea3
+  - display_name: page_n495.jpg
+    sha256: 2a94989228c0b5542a0f610d834631da4c38c4df20361e3e29eadbb9f625854c
+  - display_name: page_n496.jpg
+    sha256: 18e280e4fc12ed7facb5afdebb2b963358ad0050de606ce9c7a7a8ae95b5a797
+- id: wikipedia_fr:Alésia (métro de Paris)
+  title: 'Wikipédia FR : Alésia (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Alésia_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 9b2e141594fbe97d4f213d333f4dd0d32a3e1a6e6a757c89e43876ef1120951f
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Alésia (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Bagneux - Lucie Aubrac (métro de Paris)
+  title: 'Wikipédia FR : Bagneux - Lucie Aubrac (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Bagneux_-_Lucie_Aubrac_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 891f5937ea96c67ace46c0c56fbd77755969fbd5a990c61f0967c00bc586e7af
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Bagneux - Lucie Aubrac (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Barbara (métro de Paris)
+  title: 'Wikipédia FR : Barbara (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Barbara_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 124e21e7468e4badb4541515d09a95186722e320f304270ec52d0b1e4244bad4
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Barbara (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Château Rouge (métro de Paris)
+  title: 'Wikipédia FR : Château Rouge (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Château_Rouge_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 7588d165ae584f0800e97f3e0644ca10e05214d87581a1d6e5466f6da3d34543
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Château Rouge (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Château d'Eau (métro de Paris)
+  title: 'Wikipédia FR : Château d''Eau (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Château_d'Eau_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: e3e1d84dec7665e8430a54854215aba89f6a5b61e6b19eaab1329248612afb29
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Château d'Eau (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Cité (métro de Paris)
+  title: 'Wikipédia FR : Cité (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Cité_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: c946773565dfc2e53f33cde5fd6b81415aa4779a0d22c1839b2aa273d9614d8f
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Cité (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Gare de l'Est (métro de Paris)
+  title: 'Wikipédia FR : Gare de l''Est (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Gare_de_l'Est_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: c9454a501b79013d66fde2ff9a42c3ff9e3981dd43d3217e34d1405fbf592323
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare de l'Est (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Gare du Nord (métro de Paris)
+  title: 'Wikipédia FR : Gare du Nord (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Gare_du_Nord_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: e4b30e65e66c741cd1fb588a6c622a8052bf7f1da34873c7543b93e934f8b217
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Gare du Nord (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Mairie de Montrouge (métro de Paris)
+  title: 'Wikipédia FR : Mairie de Montrouge (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Mairie_de_Montrouge_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: d07f01e94fb4600c8fcf9267191a13f8afbfbeab861001f859df42246eebd8e6
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Mairie de Montrouge (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Marcadet - Poissonniers (métro de Paris)
+  title: 'Wikipédia FR : Marcadet - Poissonniers (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Marcadet_-_Poissonniers_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: af75a46c66b53cd356bcb1249ce484450d9be81069fbc9c4b178e50af6815a59
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Marcadet - Poissonniers (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Montparnasse - Bienvenüe (métro de Paris)
+  title: 'Wikipédia FR : Montparnasse - Bienvenüe (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Montparnasse_-_Bienvenüe_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: ff09a0bfe1cf494e764c00c1cacdc4b4d7a99db0ff398b45614af46c582172f4
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Montparnasse - Bienvenüe (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Mouton-Duvernet (métro de Paris)
+  title: 'Wikipédia FR : Mouton-Duvernet (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Mouton-Duvernet_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 0bbb129954f0a4811a5f38a8672e3323085130c64d6b468cfc6f68e7be966b8d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Mouton-Duvernet (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Odéon (métro de Paris)
+  title: 'Wikipédia FR : Odéon (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Odéon_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 2bb31b6aeeb06a134994486e0182bb5de208bebd8cd00be2688e441bb544df34
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Odéon (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Porte d'Orléans (métro de Paris)
+  title: 'Wikipédia FR : Porte d''Orléans (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Porte_d'Orléans_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 561fd04c760491aae8c46def57fd48635e678033f68015c8d0e074cf8af6d42f
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Porte d'Orléans (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Porte de Clignancourt (métro de Paris)
+  title: 'Wikipédia FR : Porte de Clignancourt (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Porte_de_Clignancourt_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: e18fe80f7cc40089a89959ecc7485708f4e9319b30b0276e984f87a6559ee220
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Porte de Clignancourt (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Raspail (métro de Paris)
+  title: 'Wikipédia FR : Raspail (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Raspail_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: d1b9a587216cc760b329877283afe4009dfc5237b2a1de305266179d68d56dfc
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Raspail (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Saint-Germain-des-Prés (métro de Paris)
+  title: 'Wikipédia FR : Saint-Germain-des-Prés (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Saint-Germain-des-Prés_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 52bb7efda4018b920d6bb6ac79bb84c2c2c414fa335089cb2f8c6971212bdef9
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Saint-Germain-des-Prés (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Saint-Michel (métro de Paris)
+  title: 'Wikipédia FR : Saint-Michel (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Saint-Michel_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 488310bcf1a07ffebdedc360194bd8e2e598adfdab714bace1fd90906788db37
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Saint-Michel (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Saint-Placide (métro de Paris)
+  title: 'Wikipédia FR : Saint-Placide (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Saint-Placide_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: d50ba08b4eff1ef282eb61f0e9d4731955c9c27388fe0d5ebec8087d73f63216
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Saint-Placide (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Saint-Sulpice (métro de Paris)
+  title: 'Wikipédia FR : Saint-Sulpice (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Saint-Sulpice_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: a34d699b5e6e6a50d2bb777878ff003467291cf71993f4ba0093a8f8f6912912
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Saint-Sulpice (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Simplon (métro de Paris)
+  title: 'Wikipédia FR : Simplon (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Simplon_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: ea75948e228ec0f1e58f12fbafbe1da9e400fbe7d58e4d6fb7e1b2754b71252d
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Simplon (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Strasbourg - Saint-Denis (métro de Paris)
+  title: 'Wikipédia FR : Strasbourg - Saint-Denis (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Strasbourg_-_Saint-Denis_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 69a602ff4930a1aa5c8301b2b7bd8ef90c3d31a4f9569b9aabdf2ea9d24ac00e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Strasbourg - Saint-Denis (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Vavin (métro de Paris)
+  title: 'Wikipédia FR : Vavin (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Vavin_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 19a8ff06afa6efc1d5774c363505fbe53e8fd9b69200f0cd3a87996cfd254c76
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Vavin (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: wikipedia_fr:Étienne Marcel (métro de Paris)
+  title: 'Wikipédia FR : Étienne Marcel (métro de Paris)'
+  url: https://fr.wikipedia.org/wiki/Étienne_Marcel_(métro_de_Paris)
+  format: HTML
+  license: CC BY-SA 4.0
+  republishable: oui (attribution, partage à l'identique)
+  date: '2026-12-13'
+  sha256: 693c699d5e001db822fcbcf900fcc238de24b56005ad31470aac632dbe4c78b4
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia/fr/Étienne Marcel (métro de Paris).html
+  note: Déjà en cache (adaptateur wikipedia.py), non retéléchargé ; relu pour l'intérieur par ce lot.
+  expected_contribution: texte descriptif
+- id: ratp_etat_equipements_m4
+  title: RATP, pages « État des ascenseurs » des stations de la ligne 4
+  url: https://www.ratp.fr/services/etat-equipement/metro/4/ITIV_IDFM_C01374_A_-1939691571/ART_IDFM_45904
+  format: HTML
+  license: inconnue (document public, aucune licence explicite)
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'HTTP 403 au client de récupération (robots.txt autorise) : non contourné. Localisation en clair de chaque ascenseur (Mairie de Montrouge et autres).'
+  expected_contribution: texte descriptif

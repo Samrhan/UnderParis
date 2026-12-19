@@ -1,0 +1,63 @@
+# Sources nouvelles déclarées par le documentaliste, lot « republique_equipements ». Consultation : 2026-12-13.
+# Question : équipements chiffrés (escaliers mécaniques, couloirs, salles) du pôle République (lignes 3, 5, 8, 9, 11).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, exploités sans redéclaration ni retéléchargement : archiveorg_lechemindefermt00biengoog (Hervieu,
+# t. II, 1908, p. 313), jonroma_rgcf_1935_m11 (RGCF mai 1935, p. 5, 8, 18), archiveorg_la-revue-electrique-vol-14
+# (n° 162, 1910), histolab_ratp_per001_196707, _196811, _197409, _197411, _197501, _197604, _197709 (bulletins RATP),
+# wikipedia_fr (page République), wikipedia_en (page République station), navigateur_ratp_travaux_republique.
+# Relus sans fait nouveau sur République : les Génie civil en cache (vol. 33, 34, 41, 42, 45, 47, 48, 53, 86, 91 ;
+# la communication M5-M3 de 1906 est déjà campagne_m5_019), archiveorg_cosmos-vol-50 (même ordre M5 sur M3),
+# archiveorg_lemtropolitaind00bietgoog, archiveorg_lechemindefermt01biengoog, la-revue-electrique-vol-16, les autres
+# bulletins RATP d'Histolab où « République » n'est qu'une avenue ou un nom de pays.
+sources:
+- id: paris_l11_amenagements_stations_2021
+  title: 'RATP, affichette « Ligne 11 : les aménagements station par station » (fermeture des quais de Jourdain, février-avril 2021), mise en ligne par la Ville de Paris le 28 janvier 2021'
+  url: https://cdn.paris.fr/paris/2021/01/28/e925795c742fc3ddecfef9d97b5cafde.pdf
+  format: PDF (2 p.)
+  license: inconnue (document RATP diffusé par la Ville de Paris ; pas de licence affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: d54e6407944f384f6b77aaf515861619c62ec31cb2486e5803bcc6dd75963df8
+  access: ok
+  access_state: ok
+  file: data/raw/paris_l11_amenagements_stations_2021/e925795c742fc3ddecfef9d97b5cafde.pdf
+  layer: pedestrian
+  note: Pas de robots.txt sur cdn.paris.fr (404). Pour République, seule la réhabilitation des quais de la ligne 11
+    (trains de 5 voitures) est écrite ; aucun équipement nouveau. Un fait (rep_eq_046).
+  expected_contribution: 'texte descriptif (travaux de la ligne 11 par station)'
+  useful_pages:
+  - page_pdf: 1
+    nature: 'texte : quais réhabilités, liste des stations faites dont République'
+- id: bonjour_ratp_station_republique
+  title: 'Bonjour RATP, fiche de la station République (accès, équipements)'
+  url: https://www.bonjour-ratp.fr/stations-metro/republique/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: Refus du serveur au client du projet (HTTP 403, page de contrôle Cloudflare) ; robots.txt également servi en
+    page de refus. Non contourné. Rien écrit dans data/raw.
+  expected_contribution: 'texte descriptif (liste des accès, escaliers mécaniques et ascenseurs)'
+  useful_pages: []
+- id: mesinfos_travaux_republique_2034
+  title: 'mesinfos.fr, « Travaux à métro République : le calendrier complet des fermetures jusqu''en 2034 »'
+  url: https://mesinfos.fr/75000-paris/travaux-a-metro-republique-le-calendrier-complet-des-fermetures-jusqu-en-2034-244702.html
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: robots.txt permissif, mais la page renvoie HTTP 403 au client du projet. Non contourné. Article de presse sur
+    le calendrier ; aucune grandeur attendue (le calendrier est déjà dans Wikipédia, rep_eq_044).
+  expected_contribution: 'texte descriptif (calendrier des travaux 2026-2034)'
+  useful_pages: []

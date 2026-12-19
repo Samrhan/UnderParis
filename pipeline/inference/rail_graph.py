@@ -73,6 +73,51 @@ def length_platform(line: str) -> float:
     return gauges.G(k) if k in gauges.table() else 75.0
 
 
+def split_crossed_nodes(ways, prochain):
+    """OSM node shared by two lines that both pass through it: one node per line (same coordinates).
+
+    OSM sometimes draws a level crossing (Montparnasse M6 x M13) or two stacked tracks (M8 x M9 under the
+    Grands Boulevards) with shared nodes. This is not a junction: keeping the node would force the same
+    altitude on both lines. Criteria, all required: at least two pairwise disjoint sets of lines; each set passes through
+    the node (exactly two incident edges); no service track among them. A connection (a line
+    ends at the node), a service track or a shared trunk (« RER B;RER D » and « RER B ») remain junctions.
+
+    `ways`: list of dicts {fid, ligne, service, nids} (nids after densification), modified in place.
+    `prochain`: [next free negative identifier], decremented. The set of lines that comes first in alphabetical
+    order keeps the OSM identifier. Returns the log [{noeud, ligne, nouveau, ligne_nouveau}].
+    """
+    inc = {}
+    for w_k, w in enumerate(ways):
+        nids = w["nids"]
+        for pos, nest in enumerate(nids):
+            edges = (pos > 0) + (pos < len(nids) - 1)
+            inc.setdefault(nest, []).append((w_k, edges))
+    journal = []
+    for nest in sorted(inc, key=lambda x: (x < 0, abs(x))):
+        occ = inc[nest]
+        if len({w_k for w_k, _ in occ}) < 2:
+            continue
+        groups = {}
+        for w_k, edges in occ:
+            groups.setdefault(str(ways[w_k]["line"]), []).append((w_k, edges))
+        if len(groups) < 2:
+            continue
+        datasets = {g: set(g.split(";")) for g in groups}
+        names = sorted(groups)
+        if any(datasets[a] & datasets[b] for i, a in enumerate(names) for b in names[i + 1:]):
+            continue
+        if any(sum(a for _, a in groups[g]) != 2 for g in names):
+            continue
+        if any(isinstance(ways[w_k]["service"], str) and ways[w_k]["service"] for w_k, _ in occ):
+            continue
+        for g in names[1:]:
+            new = prochain[0]; prochain[0] -= 1
+            for w_k, _ in groups[g]:
+                ways[w_k]["nids"] = [new if x == nest else x for x in ways[w_k]["nids"]]
+            journal.append({"node": int(nest), "line": names[0], "new": int(new), "ligne_nouveau": g})
+    return journal
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     journal: list[str] = []
@@ -146,6 +191,7 @@ def build():
     prochain = [-1]
     nodes = {}
     seg_rows, geoms, lists = [], [], []
+    dense = []
     for r in v.itertuples():
         xy = shapely.get_coordinates(r.geometry)
         ids = [int(i) for i in r.node_ids]
@@ -158,12 +204,30 @@ def build():
                 nest = prochain[0]; prochain[0] -= 1
                 nxy.append(p); nids.append(nest)
             nxy.append(xy[k]); nids.append(ids[k])
-        nxy = np.array(nxy)
-        for nest, p in zip(nids, nxy):
-            nodes.setdefault(nest, p)
+        dense.append({"fid": r.fid, "line": r.line, "service": r.service, "nids": nids, "nids0": list(nids),
+                       "nxy": np.array(nxy)})
+    # nodes shared by two lines that cross or are stacked: one node per line (new identifiers
+    # allocated after densification: the other identifiers do not move)
+    crossed = split_crossed_nodes(dense, prochain)
+    if crossed:
+        journal.append(f"- OSM nodes shared by two lines that pass through them (crossing or stacking drawn "
+                       f"with shared nodes, not a junction): {len(crossed)}, split: "
+                       + ", ".join(f"{c['node']} ({c['line']} / {c['ligne_nouveau']} -> {c['new']})" for c in crossed)
+                       + ".")
+    # the duplicates are placed at the end of the table: the order of the other nodes (hence of the platform zones and of the support node
+    # k0, first node of a station) does not depend on the splitting
+    end = {}
+    for r, dn in zip(v.itertuples(), dense):
+        nxy, nids = dn["nxy"], dn["nids"]
+        for nid0, nest, p in zip(dn["nids0"], nids, nxy):
+            nodes.setdefault(nid0, p)             # order before the splitting
+            if nest != nid0:
+                end.setdefault(nest, p)
         for k in range(1, len(nids)):
             seg_rows.append((nids[k - 1], nids[k], r.fid, float(np.hypot(*(nxy[k] - nxy[k - 1]))), False))
         geoms.append(shapely.LineString(nxy)); lists.append(nids)
+    for nest in sorted(end, reverse=True):
+        nodes.setdefault(nest, end[nest])
     v["geometry"] = geoms
     v["nodes"] = lists
     ties_fid = {}
@@ -172,7 +236,10 @@ def build():
         seg_rows.append((a, b, f"suppose:lien:{norm(l)}:{a}:{b}", d, True))
     # crossovers assumed by a Topologist (pilot hub): placed between the nearest existing nodes
     import json
-    ids_n = np.array(list(nodes)); xy_n = np.array([nodes[i] for i in ids_n])
+    # search trees on the nodes before the splitting: the order of the answers (platform zones, support node
+    # k0 = first node of a station) does not depend on the duplicates, placed at the end of the table
+    n_before = len(nodes) - len(end)
+    ids_n = np.array(list(nodes)[:n_before]); xy_n = np.array([nodes[i] for i in ids_n])
     tree_n = cKDTree(xy_n)
     for fjs in files_topologist():
         for c in json.loads(fjs.read_text()).get("crossovers_metro", []):
@@ -213,7 +280,7 @@ def build():
     # --- stations: platform zone per station x line -------------------------------
     st = gpd.read_parquet(OSM / "network_stations.parquet")
     st = st[~st.outside_service.fillna(False)].copy()
-    tree = cKDTree(nd[["x", "y"]].values)
+    tree = cKDTree(nd[["x", "y"]].values[:n_before])
     nd_lines = nd.line.fillna("").str.split(";").values
     ids = nd.id.values
     ways_node = {}
@@ -225,6 +292,15 @@ def build():
     platforms_geom = qo.geometry.values
     platforms_lines = [set(str(l).split(";")) for l in qo.lines]
     platforms_tree = shapely.STRtree(platforms_geom)
+    alias = {}
+    for c in crossed:
+        alias.setdefault(c["node"], []).append(c["new"])
+    pos_id = {int(i): k for k, i in enumerate(nd.id.values)}
+    alias_pos = {pos_id[a]: [pos_id[b] for b in bs] for a, bs in alias.items()}
+
+    def zone(cx, cy, r):
+        """Nodes within r: answer of the tree (nodes before the splitting), each followed by its duplicates."""
+        return [k2 for k in tree.query_ball_point([cx, cy], r) for k2 in [k] + alias_pos.get(k, [])]
     rows = []
     for r in st.itertuples():
         if not isinstance(r.lines, str):
@@ -235,15 +311,16 @@ def build():
             R = length_platform(line) / 2 + 5
             # reference point: centroid of the stop positions of the line if they are on the graph
             sps = [int(i) for i in (r.stop_position_ids if r.stop_position_ids is not None else [])]
+            sps += [a for i in sps for a in alias.get(i, [])]      # stop position on a split node
             pts = nd[nd.id.isin(sps) & nd.line.fillna("").apply(lambda s: line in s.split(";"))]
             if len(pts):
                 cx, cy, ref = pts.x.mean(), pts.y.mean(), "points_of_stop"
             else:
                 cx, cy, ref = r.geometry.x, r.geometry.y, "node_station"
-            close = [k for k in tree.query_ball_point([cx, cy], R + (0 if ref == "points_of_stop" else 25))
+            close = [k for k in zone(cx, cy, R + (0 if ref == "points_of_stop" else 25))
                        if line in nd_lines[k]]
             if not close:
-                close = [k for k in tree.query_ball_point([cx, cy], 150) if line in nd_lines[k]]
+                close = [k for k in zone(cx, cy, 150) if line in nd_lines[k]]
                 ref = "track_a_minus_of_150_m"
             # without an OSM platform: only the ways that carry a stop position of the station are « à quai »
             if close and ref == "points_of_stop":

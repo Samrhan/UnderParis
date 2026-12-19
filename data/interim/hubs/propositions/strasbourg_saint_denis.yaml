@@ -1,0 +1,83 @@
+# Propositions pour le Modeleur : pôle strasbourg_saint_denis (Strasbourg - Saint-Denis, lignes 4, 8, 9). Documentaliste,
+# 2026-12-14. Une entrée par salle ou liaison que les faits permettent de décrire : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà.
+# Faits : data/interim/documentalist/boulevards_equipements_faits.jsonl (bvd_eq_001 à bvd_eq_015) et faits plus anciens
+# cités par leur identifiant (gc06_m4_018, gc06_m4_019, m01_m04_f096, v4_f014, v4_f015, campagne_m4_072, campagne_m4_073,
+# campagne_m4_074). Aucune valeur mesurée sur un dessin.
+#
+# Ordre vertical écrit (de haut en bas) : salle de contrôle (B1, bvd_eq_010) ; quais de la ligne 4 ; ligne 8 ; ligne 9.
+#   L4 au-dessus de L8 et L9 (v4_f015, campagne_m4_074) ; L8 au-dessus de L9, à l'aplomb (bvd_eq_009, bvd_eq_012, bvd_eq_014,
+#   v4_f014). Phrase exacte : « Line 8 is on the higher level and Line 9 in the lower level » (Wikipédia en).
+# Écarts chiffrés écrits : AUCUN entre L8 et L9 ni entre L4 et L8/L9. Seules cotes : rail L4 28,82 et terrain 35,78
+#   (profil L4 du Génie civil 1906, gc06_m4_018/019, repère non écrit) : environ 7 m de rail sous le terrain (différence sur
+#   la même figure). Hauteur entre les deux niveaux L8/L9 : introuvable dans les sources ouvertes.
+# DÉSACCORD avec le modèle : poles.json suppose la liaison M8_M9 à dénivelé 0,0 m. Tous les textes mettent L8 au-dessus de
+#   L9 dans le même ouvrage : le dénivelé est non nul (valeur non écrite ; à prendre d'une garde type, étiquetée supposée).
+
+propositions:
+
+- id: ssd_ouvrage_deux_niveaux_m8_m9
+  link_kind: hall
+  station: strasbourg_saint_denis
+  display_name: ouvrage commun des lignes 8 (dessus) et 9 (dessous) sous le boulevard de Bonne-Nouvelle
+  written:
+    - "L8 au niveau supérieur, L9 au niveau inférieur, stations superposées dans le même alignement (bvd_eq_009, bvd_eq_012, bvd_eq_014, v4_f014)"
+    - "station L9 rectangulaire, station L8 à voûtes asymétriques, 105 m dès l'origine (bvd_eq_013, campagne_m4_073)"
+    - "mur ou piédroit central entre les voies (bvd_eq_011, bvd_eq_015, campagne_m4_073)"
+    - "niveaux nommés : B3 quais L8, B4 quais L9 (bvd_eq_010, tableau sans référence)"
+  assumed: "hauteur entre les deux niveaux de rails (non écrite) ; altitude absolue des deux rails ; le piédroit central sépare-t-il les deux niveaux ou seulement L8 (désaccord ci-dessous)"
+  osm: "OSM ne décrit ici que 5 objets souterrains (7 couloirs, 1 escalier dans les fragments) ; les quais L8 et L9 ne sont pas portés sur des levels distincts dans poles.json (liaison M8_M9 à 0,0 m)."
+  action: corriger_denivele_m8_m9
+  disagreements:
+    - "Wikipédia fr (page ligne 9, bvd_eq_015) : deux demi-stations séparées par un piédroit central pour les stations de la ligne 8 ; page de la station (campagne_m4_073) : pour les quais des lignes 8 et 9 ; Wikipédia en (bvd_eq_011) : mur central de tout l'ouvrage. Gardés."
+    - "Modèle (poles.json) : dénivelé M8_M9 = 0,0 m, contraire à l'écrit."
+
+- id: ssd_couloir_m8m9_quai_m4_clignancourt
+  link_kind: link
+  station: strasbourg_saint_denis
+  display_name: couloir de correspondance lignes 8 et 9 - quai de la ligne 4 direction Porte de Clignancourt
+  written:
+    - "largeur portée de 4 à 6 m par les travaux commencés en mars 1966 (bvd_eq_001, bvd_eq_002)"
+    - "longueur augmentée de 16 m (bvd_eq_003) : longueur totale au moins 16 m, valeur d'origine non écrite"
+    - "nouveau débouché sur le quai L4 ; un débouché pour aller vers 8/9, l'autre pour en venir (bvd_eq_004)"
+    - "ensemble complexe de couloirs dès 1931 (campagne_m4_072)"
+  assumed: "tracé en plan ; dénivelée (L4 au-dessus de L8/L9 : le couloir descend vers 8/9) ; nombre de marches ; achèvement des travaux (non écrit dans les bulletins lus)"
+  osm: "poles.json : liaison supposée M8-M9_M4 de 32,9 m, dénivelé 6,0 m (valeur supposée par le modèle). Les 7 couloirs OSM sont des fragments ; rapprocher avant d'ajouter."
+  action: annoter
+  disagreements: []
+
+- id: ssd_mezzanine_controle
+  link_kind: hall
+  station: strasbourg_saint_denis
+  display_name: mezzanine et contrôle (B1)
+  written:
+    - "niveau B1 « Mezzanine, Fare control » au-dessus des quais L4 (bvd_eq_010, tableau sans référence)"
+    - "projet d'amélioration des accès et des intercommunications approuvé le 25 septembre 1970 (bvd_eq_006), sans description"
+  assumed: "dimensions, position (sous le boulevard de Strasbourg ou Bonne-Nouvelle), ce que le projet de 1970 a construit"
+  osm: "Pas de salle décrite dans OSM pour cette station (poles.json : qualité « fragments »)."
+  action: ajouter_supposee
+  disagreements: []
+
+- id: ssd_escalier_mecanique_1975_l4
+  link_kind: link
+  station: strasbourg_saint_denis
+  display_name: escalier mécanique compact d'un débouché extérieur de la ligne 4 (juin 1975)
+  written:
+    - "escalier mécanique compact posé dans un débouché existant, ligne 4, en service le 4 juin 1975 (bvd_eq_007, bvd_eq_008)"
+  assumed: "lequel des 7 accès ; hauteur d'élévation (non écrite) ; existence actuelle"
+  osm: "Un seul escalier dans les fragments OSM ; non rapproché."
+  action: annoter_si_rapproche
+  disagreements: []
+
+- id: ssd_quais_m4
+  link_kind: hall
+  station: strasbourg_saint_denis
+  display_name: quais de la ligne 4 sous le boulevard de Strasbourg
+  written:
+    - "quais allongés à 90 m, travaux entrepris en 1964 (bvd_eq_005)"
+    - "L4 au-dessus des lignes 8 et 9, presque à fleur de sol (campagne_m4_074, v4_f015)"
+    - "rail 28,82 sous un terrain à 35,78 sur le profil de 1906 (gc06_m4_018, gc06_m4_019 ; repère non écrit)"
+  assumed: "altitude actuelle du rail"
+  osm: "Quais présents dans le modèle de lignes ; rien à ajouter."
+  action: annoter
+  disagreements: []

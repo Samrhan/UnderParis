@@ -1,0 +1,60 @@
+# Entités proposées par le lecteur de documents, lot etoile_bulletins_1967_1968 (bulletins d'information RATP de
+# décembre 1967, mars-avril 1968 et novembre-décembre 1968 : transformation de la station Étoile, lignes 1, 2 et 6).
+# ENTITES.yaml ne contient aucune entité d'Étoile : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous ; `station_id` = charles_de_gaulle_etoile.
+# Identifiants déjà employés (champs de/vers) par data/interim/documentalist/etoile_interieur_faits.jsonl : repris
+# tels quels (champ `deja_employe_par`), sans redéfinition.
+sources:
+- histolab_ratp_per001_196712
+- histolab_ratp_per001_196803
+- histolab_ratp_per001_196811
+entities_reused:
+- {id: etoile_pole, already_used_by: etoile_interieur_faits, added_alias: [station ÉTOILE, noeud de correspondance sous la place de l'Étoile]}
+- {id: etoile_gare_rer_a, already_used_by: etoile_interieur_faits, added_alias: [STATION ÉTOILE (ligne régionale Est-Ouest), station nouvelle du Réseau Express Régional]}
+- {id: etoile_quais_m1, already_used_by: etoile_interieur_faits, added_alias: [station de la ligne n° 1, quais de la ligne n° 1]}
+- {id: etoile_quais_m2, already_used_by: etoile_interieur_faits, added_alias: [station de la ligne n° 2, station inférieure de la ligne n° 2]}
+- {id: etoile_quais_m6, already_used_by: etoile_interieur_faits, added_alias: [station terminale de la ligne n° 6]}
+- {id: etoile_quai_m1_vers_vincennes, already_used_by: etoile_interieur_faits, added_alias: [quai de la ligne n° 1 en direction de VINCENNES]}
+- {id: etoile_quai_m1_vers_defense, already_used_by: etoile_interieur_faits, added_alias: [quai direction NEUILLY de la ligne n° 1], note: "alias valable avant le prolongement à La Défense (1992)"}
+- {id: etoile_salle_billets_1900, already_used_by: etoile_interieur_faits, note: "peut-être la même que etoile_salle_billets_wagram ; non fusionné"}
+- {id: etoile_salle_friedland, already_used_by: etoile_interieur_faits, note: "peut-être l'aboutissement de etoile_salle_billets_hoche_friedland ; non fusionné"}
+proposed_entities:
+- id: etoile_quai_m2_vers_nation
+  display_name: Étoile, quai de la ligne 2 direction Nation
+  type: platform
+  alias: ["quai, direction NATION, de la station inférieure de la ligne n° 2", "quai, direction Nation"]
+  station: charles_de_gaulle_etoile
+  line: M2
+  part_of: etoile_quais_m2
+- id: etoile_quai_m2_vers_dauphine
+  display_name: Étoile, quai de la ligne 2 direction Porte Dauphine
+  type: platform
+  alias: ["quai, direction DAUPHINE, de la ligne n° 2", "quai direction DAUPHINE de la ligne n° 2"]
+  station: charles_de_gaulle_etoile
+  line: M2
+  part_of: etoile_quais_m2
+- id: etoile_acces_wagram_carnot
+  display_name: Étoile, accès du terre-plein Wagram - Carnot
+  type: access
+  alias: [accès sur le terre-plein de la place de l'Étoile entre les avenues Wagram et Carnot]
+  station: charles_de_gaulle_etoile
+  see_also: [etoile_acces_carnot]
+  note: "accès principal avec salle des billets avant 1966 (196712 p. 14)"
+- id: etoile_acces_hoche_friedland
+  display_name: Étoile, accès du terre-plein Hoche - Friedland
+  type: access
+  alias: [accès au métropolitain existant sur le terre-plein Hoche-Friedland]
+  station: charles_de_gaulle_etoile
+- id: etoile_salle_billets_wagram
+  display_name: Étoile, salle des billets de l'avenue Wagram
+  type: hall
+  alias: [salle des billets de l'avenue Wagram, salle actuelle (1967)]
+  station: charles_de_gaulle_etoile
+  see_also: [etoile_salle_billets_1900]
+- id: etoile_salle_billets_hoche_friedland
+  display_name: Étoile, nouvelle salle de distribution des billets Hoche - Friedland (projet 1967)
+  type: hall
+  alias: [nouvelle salle de distribution des billets]
+  station: charles_de_gaulle_etoile
+  see_also: [etoile_salle_friedland]
+  note: "projet de 1967 ; ce qui a été construit n'est pas établi par ces bulletins"

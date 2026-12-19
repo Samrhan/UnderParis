@@ -1,0 +1,134 @@
+# Propositions pour le Modeleur : pôle invalides (Invalides : M8, M13, RER C). Documentaliste, 2026-12-14.
+# Une entrée par salle ou liaison que les faits permettent de décrire. Pour chacune : ce qui est ÉCRIT (avec les faits),
+# ce qui reste SUPPOSÉ, les désaccords (gardés, non tranchés), et ce qu'OpenStreetMap décrit déjà (pour ne pas doubler).
+# Faits : data/interim/documentalist/invalides_stalingrad_equipements_faits.jsonl (ist_eq_001 à ist_eq_041 pour ce pôle)
+# et faits plus anciens cités par leur identifiant (hl_089 à hl_093, rer_c_c_034, rer_c_c_035, chasseur_rer_a17).
+# Aucune valeur mesurée sur un dessin. Les schémas et plans des bulletins (1975 p. 13 et 15, 1977 p. 31) ont été lus
+# seulement pour l'ordre des espaces ; rien n'en est repris.
+#
+# Ce qu'OpenStreetMap décrit (extrait data/raw/osm/poles_invalides.json ; reports/hub_interiors.md) : pôle « complet »,
+# 106 objets exportés (14 salles, 49 couloirs, 19 escaliers, 16 escaliers mécaniques, 8 ascenseurs), une seule composante.
+# Salles indoor=room aux levels -1, -2, -2;-1 et -1;0 (guichets Transilien, Relay, Information : côté gare RER C).
+# Escaliers mécaniques C201 à C210 (levels -2;-1, côté gare RER C), trois escaliers mécaniques montants d'environ 21 m en
+# plan (ways 670419290, 670419291, 670421189, level -2;-1), deux trottoirs roulants d'environ 147 m chacun (ways
+# 670419288 et 670419289, level -2), un escalier mécanique montant level -1;0 (way 672842295).
+# Niveaux du modèle : level -1 = 28,8 m (RER C), level -2 = 17,8 m (M13 et M8 fusionnés, quais du modèle à 22,4 m
+# pour M13 et 13,3 m pour M8, écart 9,1 m). La correspondance RER C - métro est déjà dans correspondances_documentees
+# (invalides_rer_c_metro, statut « déjà relié par OSM »).
+#
+# Repères de niveau écrits : altitude de la gare des Invalides 28,0 m (Wikipédia, chasseur_rer_a17, objet non dit) ;
+# nappe à 25,00 m NGF à l'étiage (ist_eq_026) ; aucune cote ni profondeur écrite pour les quais M8 et M13 dans ce lot.
+
+propositions:
+
+- id: ist_inv_salle_billets
+  link_kind: hall
+  station: invalides
+  display_name: salle des billets de 1975, extrémité nord de la station M8, débouché rue de Constantine
+  written:
+    - "vaste salle des billets à l'extrémité nord de la station de la ligne 8 (ist_eq_010), mise en service le 1er avril 1975 (ist_eq_013)"
+    - "débouché sur la rue de Constantine équipé d'un escalier mécanique de 5,37 m d'élévation (ist_eq_011)"
+    - "ouvrages construits à l'air libre sous les terre-pleins de l'esplanade, béton armé, section rectangulaire (ist_eq_014)"
+    - "un accès unique, partie est de l'esplanade, près des rues de Constantine et de l'Université (ist_eq_039)"
+    - "remplace une salle d'origine très exiguë, reliée à l'extrémité nord des quais (ist_eq_008, supprimée)"
+  inferred: "écart salle des billets - rue ≈ 5,37 m si l'escalier mécanique relie directement la salle à la rue (texte : « avec un débouché sur la rue de Constantine équipé d'un escalier mécanique »)."
+  assumed: "dimensions, position exacte en plan, hauteur sous plafond ; présence d'un escalier fixe à côté de l'appareil"
+  osm: "Salles aux levels -1 et -1;0 et un escalier mécanique montant level -1;0 (way 672842295, environ 7 m en plan) : candidat pour l'appareil de 5,37 m (rapprochement supposé, non écrit). Ne pas doubler la salle."
+  action: annoter (dénivelée écrite sur l'escalier mécanique d'accès ; contrôle du level -1)
+
+- id: ist_inv_corresp_m8_m13
+  link_kind: link
+  station: invalides
+  display_name: correspondance entre les quais M8 et les quais M13 (escalier mécanique de 4,74 m, passerelle, couloirs à sens unique)
+  written:
+    - "station M8 à un niveau inférieur à celui de la ligne 14, auj. 13 (hl_089) ; M8 la plus à l'est, parallèle et « légèrement plus bas » (ist_eq_037)"
+    - "escalier mécanique de correspondance de 4,74 m d'élévation, du quai M8 dir. Balard vers les deux quais M14 (hl_090), mis en service en mars 1976 (ist_eq_015)"
+    - "à l'origine, couloirs et escaliers du milieu du quai unique M14 vers les deux quais M8, en partie conservés (ist_eq_009)"
+    - "couloirs et escaliers à sens unique pour les flux les plus importants (ist_eq_012)"
+    - "une passerelle donne aux quais de la ligne 13 et à ceux de la ligne 8 (ist_eq_024)"
+  inferred: "si l'escalier mécanique de 4,74 m relie directement le quai M8 au niveau des quais M13 (non écrit), l'écart quai M8 - quai M13 vaut environ 4,74 m."
+  assumed: "position de la passerelle (au-dessus des voies M8 ?), niveau du palier d'arrivée de l'escalier de 4,74 m, sens et tracé de chaque couloir"
+  disagreements:
+    - "Le modèle place les quais M13 à 22,4 m et M8 à 13,3 m (écart 9,1 m, reports/hub_interiors.md) ; les textes disent « légèrement plus bas » et un seul escalier mécanique de 4,74 m. Écart de modèle à signaler, pas une contradiction entre textes."
+  osm: "Couloirs level -2, escaliers -2;-1 ; les deux lignes au même level -2. Ne rien ajouter ; utiliser 4,74 m comme contrainte d'écart entre quai M8 dir. Balard et palier de correspondance."
+  action: contrainte (écart de hauteur écrit ; séparer les quais M8 et M13 du level -2)
+
+- id: ist_inv_quais_m13
+  link_kind: hall
+  station: invalides
+  display_name: quais de la ligne 13 (deux demi-stations accolées, 105 m)
+  written:
+    - "demi-station dir. sud : ancien quai terminal de la ligne 14 avec la voie est ; voie ouest d'évitement vers les garages de la boucle (ist_eq_004)"
+    - "demi-station dir. nord dans le gros oeuvre de l'ancienne demi-station du raccordement M8 - M14, voie et quai inversés (ist_eq_005)"
+    - "quais allongés à 105 m côté nord (ist_eq_006)"
+    - "dir. Châtillon : quai central entre deux voies dont une de garage ; dir. nord : un quai, une voie (ist_eq_038)"
+    - "entrée nord par une culotte de 129,22 m (deux à trois voies, ist_eq_016) ; tunnel M13 sous la gare SNCF et l'aérogare (ist_eq_017, ist_eq_018)"
+  assumed: "largeur des quais, ordre est-ouest exact des deux demi-stations par rapport à la station M8 (le bulletin dit seulement que la demi-station utilisée est « accolée » à l'ancienne station M14)"
+  osm: "Quais M13 décrits (ways 661689885 et 661689887, level -2). Ne rien ajouter ; contrôler la longueur (105 m)."
+  action: contrôle (longueur des quais)
+
+- id: ist_inv_quai_m8
+  link_kind: hall
+  station: invalides
+  display_name: quais de la ligne 8
+  written:
+    - "en 1969, un quai de 75 m et un quai de 105 m ; allongement prévu (ist_eq_001, ist_eq_002)"
+    - "configuration standard, deux quais, voûte elliptique ; une partie du quai dir. Balard n'est pas accessible (« quai mort », ist_eq_040)"
+  assumed: "réalisation de l'allongement de 1969 (non écrite dans le lot), longueur actuelle de chaque quai"
+  osm: "Quais M8 décrits (ways 135681358 et 661689888, level -2). Ne rien ajouter."
+  action: contrôle
+
+- id: ist_inv_demi_stations_mortes
+  link_kind: hall
+  station: invalides
+  display_name: demi-stations mortes de l'ancienne ceinture intérieure (hors voyageurs)
+  written:
+    - "deux demi-stations mortes sur les raccordements prévus entre les lignes 14 et 8, encadrant la station M8 (ist_eq_003)"
+    - "l'une a été transformée en quai M13 dir. nord (ist_eq_005) ; l'autre (est) reste fermée et devient un cul-de-sac (ist_eq_041)"
+  disagreements:
+    - "Wikipédia rattache le « quai mort » au quai M8 dir. Balard (ist_eq_040) ; le bulletin de 1975 parle de demi-stations de la ligne 14 encadrant la station M8 (ist_eq_003). Même objet probable, désignation différente."
+  assumed: "position, longueur (amputée de plus de moitié selon Wikipédia)"
+  osm: "Non décrite comme espace voyageurs."
+  action: annoter (ne pas dessiner comme espace voyageurs)
+
+- id: ist_inv_corresp_rer_c
+  link_kind: link
+  station: invalides
+  display_name: couloir de correspondance gare RER C - lignes 8 et 13 (galerie, gaine inclinée, couloir terminal)
+  written:
+    - "stations SNCF et RATP distantes d'environ 350 m (ist_eq_021)"
+    - "galerie de 185 m x 9,90 m en pente de 1,8 %, de plain-pied avec la salle de contrôle (hl_091)"
+    - "gaine inclinée de 9 m de longueur et 7,75 m de dénivelée (hl_092), avec trois escaliers mécaniques de type normal inclinés à 30° et un escalier fixe de 2 m (ist_eq_027, ist_eq_028)"
+    - "la gaine relie le niveau imposé par le passage sous un collecteur et sous les tunnels de garage du métro à celui des accès aux lignes 8 et 13 (ist_eq_025)"
+    - "couloir terminal de 15 m x 4,50 m débouchant au droit de la passerelle des quais M13 et M8 (ist_eq_022, ist_eq_023, ist_eq_024)"
+    - "mis en service en septembre 1979 : ouvrage d'une longueur voisine de 200 m, équipé d'un trottoir roulant (ist_eq_034, ist_eq_035)"
+    - "TRAX de 175 m prévu de part et d'autre du trottoir central (ist_eq_030, ist_eq_032, ist_eq_033), abandonné (ist_eq_036)"
+  inferred: "la galerie est PLUS BASSE que les accès M8/M13 de 7,75 m (elle passe sous le collecteur et les tunnels de garage, puis la gaine remonte). Longueur 185 + 9 + 15 = 209 m, cohérente avec « voisine de 200 m »."
+  assumed: "sens des trois escaliers mécaniques (montants depuis la galerie ?), position de la gaine en plan"
+  disagreements:
+    - "trottoir roulant : 3 x 174 m (première version, ist_eq_029) ; 168 m (prévision, hl_093) ; un seul trottoir en 1979 (ist_eq_035) ; OSM : deux trottoirs d'environ 147 m (non écrit)"
+    - "gaine : 9 m de longueur pour 7,75 m de dénivelée (hl_092) contre des escaliers à 30°, qui demandent environ 13,4 m en plan (ist_eq_027) : la grandeur « 9 m » n'est peut-être pas la longueur en plan"
+  osm: "Déjà tracé : deux trottoirs roulants level -2 (environ 147 m), trois escaliers mécaniques montants -2;-1 (environ 21 m en plan). Déjà dans correspondances_documentees (invalides_rer_c_metro). Ne pas doubler."
+  action: contrainte (dénivelée 7,75 m entre la galerie et le niveau des accès M8/M13 ; longueur totale ≈ 200 m)
+
+- id: ist_inv_salle_controle_commune
+  link_kind: hall
+  station: invalides
+  display_name: salle de contrôle commune RATP - SNCF dans les emprises de la gare
+  written:
+    - "salle de contrôle commune aux deux réseaux, dans les emprises de la gare SNCF, zone hors contrôle au pied de la batterie d'escaliers issue du grand hall de gare au niveau de la voirie (ist_eq_031)"
+    - "galerie de correspondance de plain-pied avec cette salle (hl_091)"
+  assumed: "dimensions, niveau (celui de la galerie), liaison exacte avec les quais RER C"
+  osm: "Salles level -2 côté gare (Guichet Transilien, Information, Relay) : probablement la même salle. Ne pas doubler."
+  action: annoter
+
+- id: ist_inv_gare_rer_c_sur_m13
+  link_kind: floor_level
+  station: invalides
+  display_name: la gare RER C au-dessus du tunnel de la ligne 13
+  written:
+    - "le tunnel M13 passe sous la gare SNCF et l'aérogare ; sous-face des radiers à 4,60 m (nord) puis 1,20 m (sud) de la clé de voûte du tunnel (ist_eq_017, ist_eq_018)"
+    - "gare entièrement couverte, deux demi-stations à deux voies (rer_c_c_035) ; altitude 28,0 m (chasseur_rer_a17, objet non dit)"
+  assumed: "épaisseur des radiers, hauteur du tunnel sous clé"
+  osm: "Sans objet (relation verticale)."
+  action: contrainte (radier de la gare RER C au moins 1,20 m au-dessus de la clé du tunnel M13)

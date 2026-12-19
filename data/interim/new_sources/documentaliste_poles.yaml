@@ -1090,7 +1090,7 @@ sources:
   file: data/raw/docs/igedd_ae_m14_clichy_2014/141008_station_clichy_saint_ouen.pdf
   perimeter: Métro ligne 14, station Saint-Ouen (Clichy - Saint-Ouen RER)
   expected_contribution: texte
-  interest: 'Avis Ae du 8/10/2014 (7 p.) : profondeur et quais p.5.'
+  interest: 'Avis Ae du 8/10/2014 (7 p.) : aucune profondeur de quai ni de rail (relu le 2026-12-13) ; parois moulées d''environ 20 m, p. 6, note 17.'
   pages: 7
   text_extractable: 23022 caractères, 3 images
   useful_pages: 'mots-clés repérés automatiquement (non relus) : prof p.5 ; dim p.6 ; quai p.5'

@@ -1,0 +1,244 @@
+# Sources nouvelles du lot « catacombes » (Cartographe OSM), 2026-12-14.
+# Périmètre : parcours de visite PUBLIC de l'ossuaire municipal seulement (demande de l'utilisateur).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+sources:
+- id: catacombes_site_accueil
+  title: Les Catacombes de Paris (accueil du site officiel, Paris Musées)
+  url: https://www.catacombes.paris.fr/
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: b0817409575db09208fbe92d4e4ca49555785de410491b50891791dc12b72d4b
+  sha256_text: 10e94259fbd6b07f2cfc31356f7a3ca67463cd9a6ac78a2e495bb3e713a65379
+  access: ok
+  access_state: ok
+  file: data/raw/catacombes_site_accueil/page.html
+  file_text: data/raw/catacombes_site_accueil/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'parcours 1 500 m à 20 m de profondeur ; sortie 21 bis av. René-Coty. Faits cat_002. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: catacombes_site_fr_informations_pratiques
+  title: 'Catacombes de Paris : informations pratiques'
+  url: https://www.catacombes.paris.fr/visiter/informations-pratiques
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 1d7a8ffe0489a4ff8ed5e8cdd9c49276cf698f2b246e915ac69f89c63f706c82
+  sha256_text: c6df2e43c205e1eaf5ace705b6f8e05ff24c4b952e5c380cb7a98b18798e6848
+  access: ok
+  access_state: ok
+  file: data/raw/catacombes_site_fr_informations_pratiques/page.html
+  file_text: data/raw/catacombes_site_fr_informations_pratiques/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: '20 m sous terre, 131 marches à descendre, 112 à remonter, parcours 1,5 km sens unique. Faits cat_001, cat_006, cat_007, cat_012. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: catacombes_site_fr_lire_avant_de_venir
+  title: 'Catacombes de Paris : lire avant de venir'
+  url: https://www.catacombes.paris.fr/visiter/lire-avant-de-venir
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 5fa17aa3e184b761f5983a9b224cb7d85c58623bc16c8eb355c9f57df418ac77
+  sha256_text: 303f46e743ac3d163dd446dd8136a1a12013d6895c18ea67c5a0c041b249f78e
+  access: ok
+  access_state: ok
+  file: data/raw/catacombes_site_fr_lire_avant_de_venir/page.html
+  file_text: data/raw/catacombes_site_fr_lire_avant_de_venir/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: '131/112 marches ; sortie à près de 700 m du pavillon d''entrée. Faits cat_010, cat_016. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: catacombes_site_en_read_your_visit
+  title: 'Paris Catacombs : read your visit (EN)'
+  url: https://www.catacombes.paris.fr/en/visit/please-read-your-visit
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: fde2252c19324a4483c3c74dc7d7eca63f3475e96113685c0260b8f728b232bf
+  sha256_text: 03ef8b9e191de57c2e28ba37dad5facaf6bd9fdb4809906501f1ad963f486e59
+  access: ok
+  access_state: ok
+  file: data/raw/catacombes_site_en_read_your_visit/page.html
+  file_text: data/raw/catacombes_site_en_read_your_visit/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'Version anglaise de « lire avant de venir » ; aucun fait propre (doublon). robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: catacombes_site_en_useful_information
+  title: 'Paris Catacombs : useful information (EN)'
+  url: https://catacombes.paris.fr/en/visit/useful-information
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 9111e84388bd9c6ff7d912798f56e75c9a5753d366efe1b5fe80436cf0e3366f
+  sha256_text: 8c39e9b94f7215154c503fadaf83fd8c84d30fe8d756afb0cd82a8113f0ee881
+  access: ok
+  access_state: ok
+  file: data/raw/catacombes_site_en_useful_information/page.html
+  file_text: data/raw/catacombes_site_en_useful_information/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'Adresses de l''entrée et de la sortie. Faits cat_017, cat_018. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: catacombes_site_fr_histoire_du_site
+  title: 'Catacombes de Paris : l''histoire du site'
+  url: https://www.catacombes.paris.fr/lhistoire/lhistoire-du-site
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: e9d2306e00b766890a4c98f12b3869313c4f5b6dfbb911f5f87c1e574800c14a
+  sha256_text: f73a92293bda118b98e61a17d00814db793dde632512703e7d4637d3a2c01165
+  access: ok
+  access_state: ok
+  file: data/raw/catacombes_site_fr_histoire_du_site/page.html
+  file_text: data/raw/catacombes_site_fr_histoire_du_site/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'Nouvelle sortie 2017, nouvelle entrée 2019. Fait cat_021. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: catacombes_site_fr_geologie_et_carrieres
+  title: 'Catacombes de Paris : géologie et carrières'
+  url: https://www.catacombes.paris.fr/lhistoire/geologie-et-carrieres
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 067087d7cdb428e2ab23a26687953ea0a6f87f98432010d6e80d3cd2d9f886af
+  sha256_text: 42065e248a69f158ac3c756df7fec0fd36b2daf426b785a5818c043133aafef1
+  access: ok
+  access_state: ok
+  file: data/raw/catacombes_site_fr_geologie_et_carrieres/page.html
+  file_text: data/raw/catacombes_site_fr_geologie_et_carrieres/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'Niveau dans le calcaire lutétien, sans cote. Fait cat_024. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: catacombes_site_fr_architecture
+  title: 'Catacombes de Paris : l''architecture (pavillons Ledoux)'
+  url: https://www.catacombes.paris.fr/lhistoire/larchitecture
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: a4381e95d0086083899751157307c4a9e74298ff779d070a09484d9db252ad0b
+  sha256_text: 84c8840f35ed8a0b85069ae671417f4c6e4848e85dfece9df6ab992b3a1b3d4f
+  access: ok
+  access_state: ok
+  file: data/raw/catacombes_site_fr_architecture/page.html
+  file_text: data/raw/catacombes_site_fr_architecture/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'Pavillons de la barrière d''Enfer ; aucun fait chiffré retenu. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: catacombes_site_fr_ossuaire
+  title: 'Catacombes de Paris : l''ossuaire'
+  url: https://www.catacombes.paris.fr/lhistoire/lossuaire
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 3c28d0d16637702236c2e5f33d84279351b4fdea48ee4ecc432a2ef72014e9c8
+  sha256_text: d82a44714de8b77afb62d90ec8de8ca4e10c35e537c42886ad259f979780d4a0
+  access: ok
+  access_state: ok
+  file: data/raw/catacombes_site_fr_ossuaire/page.html
+  file_text: data/raw/catacombes_site_fr_ossuaire/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'Aucun fait chiffré retenu. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: parisfr_catacombes_peau_neuve_25835
+  title: Les Catacombes de Paris font peau neuve (paris.fr)
+  url: https://www.paris.fr/pages/les-catacombes-de-paris-font-peau-neuve-25835
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: a4b61adc0c57cbe1d08f9e919c48eea14117f6dd4f583171770eab64912fbe2a
+  sha256_text: 375dfbf8c56bec0e0688c43be50ce0761eba5dee4ea4d4add220a23bddf3c359
+  access: ok
+  access_state: ok
+  file: data/raw/parisfr_catacombes_peau_neuve_25835/page.html
+  file_text: data/raw/parisfr_catacombes_peau_neuve_25835/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'Réouverture 8 avril 2026 avec nouveau parcours ; 20 m sous l''avenue du Colonel-Rol-Tanguy ; 130 marches à descendre, 112 à remonter ; 1,5 km ; 11 000 m². Faits cat_003, cat_008, cat_009, cat_013,
+    cat_022, cat_023. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: parisfr_catacombs_reopen_34816
+  title: The Catacombs of Paris reopen to the public on April 8 (paris.fr, EN)
+  url: https://www.paris.fr/en/pages/the-catacombs-of-paris-reopen-to-the-public-on-april-8-34816
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: 809fc47bb74235025b033a1a54e17f42aa73264a691de8fc9468d3fd01917186
+  sha256_text: 7ada93ca8c4a93ca1d5c62032961aff2bf3fcc7a57e06ff58c47dc7974037d59
+  access: ok
+  access_state: ok
+  file: data/raw/parisfr_catacombs_reopen_34816/page.html
+  file_text: data/raw/parisfr_catacombs_reopen_34816/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'Version anglaise de la page 25835 (130 steps down, 112 to climb) ; aucun fait propre (doublon). robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: parisfr_igc_tout_savoir_sous_sols_2317
+  title: 'Inspection générale des carrières : tout savoir sur les sous-sols (paris.fr)'
+  url: https://www.paris.fr/pages/tout-savoir-sur-les-sous-sols-2317
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: non précisée (site de la Ville de Paris / Paris Musées)
+  republishable: non
+  date: '2026-12-14'
+  sha256: d4511f584a947828a960ea312d572ea25e4f2f87af8f1b72a106d6ad44743f81
+  sha256_text: b4aab450dc767a1ac3c4061ce37270a2aa2dee0677390c61a95a6a69d85fbe86
+  access: ok
+  access_state: ok
+  file: data/raw/parisfr_igc_tout_savoir_sous_sols_2317/page.html
+  file_text: data/raw/parisfr_igc_tout_savoir_sous_sols_2317/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: 'Page publique de l''IGC : rien sur la profondeur ou le parcours de l''ossuaire. Aucun fait. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: wikipedia_fr_catacombes_de_paris
+  title: Catacombes de Paris (Wikipédia fr)
+  url: https://fr.wikipedia.org/wiki/Catacombes_de_Paris
+  format: page HTML (page.html) + texte extrait (page.txt)
+  license: CC BY-SA 4.0 (texte Wikipédia)
+  republishable: yes
+  date: '2026-12-14'
+  sha256: c42311f5297ce53ceee25c1b200083f0c8bc5520955ad559a354e7f6850d58f3
+  sha256_text: e67dbd11b50a265fdbe0cfd0fb2d5773a42a21277bae7112f40a8211fc03a11e
+  access: ok
+  access_state: ok
+  file: data/raw/wikipedia_fr_catacombes_de_paris/page.html
+  file_text: data/raw/wikipedia_fr_catacombes_de_paris/page.txt
+  layer: catacombs
+  perimeter: catacombes, parcours de visite public seulement
+  note: '20 m sous la surface, escalier 20 m, galerie à 18 m sous la rue Rémy-Dumoncel, 130/112 marches, 1,7 km et 2 km, anciennes sortie (rue Rémy-Dumoncel, jusqu''en 2017). Faits cat_004, cat_005, cat_011,
+    cat_014, cat_015, cat_019, cat_020. robots.txt lu (data/raw/_robots/) : autorisé.'
+- id: osm_catacombes_parcours
+  title: 'OSM via Overpass : catacombes, parcours public (rayon 800 m autour de 48.8338, 2.3324)'
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/catacombes_parcours.overpassql
+  file: data/raw/osm/catacombes_parcours.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-14'
+  state_osm: '2026-12-14T11:09:03Z'
+  sha256: b903228d113ccc7c7acf5525a2626d2fe12e776336e3aeb3262f848011c812fa
+  access: ok
+  access_state: ok
+  layer: catacombs
+  note: 'Musée, sortie, entrées proches, chemins souterrains/indoor/layer<0/level<0. Chemins souterrains à accès no/private retirés de la réponse par la requête (comptés seulement : 4).'
+- id: osm_catacombes_regard_comptes
+  title: 'OSM via Overpass : comptes par catégorie (premier regard, out count, aucune géométrie)'
+  url: https://overpass-api.de/api/interpreter
+  query: data/raw/osm/catacombes_regard_comptes.overpassql
+  file: data/raw/osm/catacombes_regard_comptes.json
+  format: Overpass JSON
+  license: ODbL 1.0 (© les contributeurs d'OpenStreetMap)
+  republishable: yes
+  date: '2026-12-14'
+  state_osm: '2026-12-14T11:06:00Z'
+  sha256: 971705d0054fc27e335396b44e47a379a9c8d0586149258bcaea73e2a0140ebd
+  access: ok
+  access_state: ok
+  layer: catacombs
+  note: Comptes seuls, sans géométrie ni nom.

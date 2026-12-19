@@ -28,8 +28,9 @@ body {
   grid-template-columns: 296px minmax(0, 1fr);
   height: 100%;
 }
+/* Le panneau replié est retiré du flux (display: none) : une seule colonne, sinon la scène tombe dans la colonne nulle. */
 body.panneau-replie #app {
-  grid-template-columns: 0 minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
 }
 body.panneau-replie #panneau {
   display: none;
@@ -444,6 +445,10 @@ select:focus-visible,
   stroke: #4a5a70;
   stroke-width: 0.6;
   vector-effect: non-scaling-stroke;
+}
+.schema-cadre .quais polygon.suppose {
+  fill-opacity: 0.45;
+  stroke-dasharray: 3 2;
 }
 .schema-cadre .quais .quai-ligne {
   fill: none;

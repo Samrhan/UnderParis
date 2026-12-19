@@ -1,0 +1,89 @@
+# Entités proposées par le lecteur de documents, lot genie_civil_1898_rer_c
+# (Le Génie civil t. XXXIII n° 1, 7 mai 1898, p. 1-6 et planche I ; t. XXXIV n° 3, 10 et 11, nov. 1898 - janv. 1899).
+# ENTITES.yaml ne contient que des entités du pôle Châtelet-Les Halles : aucune ne convient. ENTITES.yaml n'est pas modifié.
+# Dans genie_civil_1898_rer_c.jsonl, `entites` est vide et `station_id` porte l'identifiant de
+# data/interim/document_campaign/etat.json (même convention que campagne_rer_c_faits.jsonl).
+# Toutes ces entités décrivent l'état de 1900 (projet ou ouvrage en cours) ; les gares ont été reprises pour le RER C
+# (1979 pour les quais de Seine, 1985-1988 pour la ligne Vallée de Montmorency - Invalides).
+sources:
+- archiveorg_geniecivil3318unse
+- archiveorg_geniecivil3418unse
+proposed_entities:
+- id: rerc_boulainvilliers_station_1900
+  display_name: Station de Boulainvilliers (ligne Courcelles - Champ-de-Mars, 1900)
+  type: platform
+  alias: [Station de Boulainvilliers, station de Boulainvillers, Quai de 150m]
+  station: boulainvilliers
+  note: tranchée ouverte de 108,80 m entre deux galeries couvertes (24,20 et 17,00) ; profil en travers « P. 8 + 89 m »
+- id: rerc_boulainvilliers_passerelle_1900
+  display_name: Passerelle au-dessus des voies, station de Boulainvilliers
+  type: footbridge
+  alias: [PASSERELLE 4m]
+  station: boulainvilliers
+- id: rerc_courcelles_levallois_station_1900
+  display_name: Station de Courcelles-Levallois (quatre voies, deux quais centraux)
+  type: platform
+  alias: [Station de Courcelles-Levallois, station de Courcelles, Pereire - Levallois]
+  station: pereire_levallois
+- id: rerc_place_pereire_souterrain
+  display_name: Souterrain de la place Pereire (souterrain actuel de 1898 et deux galeries nouvelles)
+  type: tunnel
+  alias: [Place Pereire, souterrain de la place Pereire, place du Maréchal-Juin]
+  station: pereire_levallois
+- id: rerc_neuilly_porte_maillot_station_1900
+  display_name: Station de Neuilly-Porte-Maillot (ligne d'Auteuil quadruplée)
+  type: platform
+  alias: [Station de Neuilly-Porte-Maillot, Stion de Neuilly-Porte-Maillot, station de Neuilly]
+  station: neuilly_porte_maillot
+- id: rerc_avenue_bois_de_boulogne_station_1900
+  display_name: Station de l'avenue du Bois-de-Boulogne (aujourd'hui Avenue Foch)
+  type: platform
+  alias: [Station de l'Avue du Bois de Boulogne, avenue du Bois-de-Boulogne]
+  station: avenue_foch
+- id: rerc_avenue_trocadero_souterrain
+  display_name: Souterrain sous l'avenue du Trocadéro (souterrain actuel de 1898 et galeries nouvelles)
+  type: tunnel
+  alias: [Avenue du Trocadéro]
+  station: avenue_henri_martin
+  note: rattachement à Avenue Henri-Martin (ancienne station « avenue du Trocadéro ») par proximité, non établi
+- id: rerc_origine_courcelles_champ_de_mars
+  display_name: Origine du projet Courcelles - Champ-de-Mars (séparation d'avec la ligne d'Auteuil)
+  type: point_remarquable
+  alias: [ORIGINE DU PROJET, K.0, point de départ]
+  station: avenue_henri_martin
+- id: rerc_orsay_gare_souterraine_1900
+  display_name: Gare souterraine du quai d'Orsay (faisceau de quinze voies, six quais)
+  type: hub
+  alias: [nouvelle gare du quai d'Orsay, gare d'Orsay, Musée d'Orsay]
+  station: musee_d_orsay
+- id: rerc_orsay_quais_1900
+  display_name: Quais de la gare d'Orsay (Banlieue ×2, Arrivée des grandes lignes, Départ des grandes lignes ×2)
+  type: platform
+  alias: [Banlieue, Arrivée des Gdes Lignes, Départ des Gdes Lignes, Trottoir]
+  station: musee_d_orsay
+  note: libellé groupé ; à éclater en cinq quais si le modèle distingue les quais de 1900 (le RER C n'en garde qu'une partie)
+- id: rerc_orsay_circulation_chariots
+  display_name: Quais de circulation des chariots, gare d'Orsay
+  type: platform
+  alias: [Circulation des Chariots]
+  station: musee_d_orsay
+- id: rerc_walhubert_souterrain
+  display_name: Souterrain de la place Walhubert (tablier métallique puis voûte de 121,60 m)
+  type: tunnel
+  alias: [Traversée de la place Walhubert, tunnel de la place Walhubert, place Valhubert]
+  station: paris_austerlitz_rer
+- id: rerc_saint_michel_gare_1900
+  display_name: Gare du quai Saint-Michel (sous tablier métallique)
+  type: platform
+  alias: [Gare du quai Saint-Michel, station du quai Saint-Michel]
+  station: saint_michel_notre_dame
+- id: rerc_place_saint_michel_voute
+  display_name: Voûte de la traversée de la place Saint-Michel
+  type: tunnel
+  alias: [Traversée de la place Saint-Michel sous tunnel]
+  station: saint_michel_notre_dame
+- id: rerc_grands_augustins_souterrain
+  display_name: Ouvrage sous le quai des Grands-Augustins
+  type: tunnel
+  alias: [quai des Grands-Augustins]
+  station: saint_michel_notre_dame

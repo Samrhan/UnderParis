@@ -1,0 +1,33 @@
+# Entités proposées par le lot apport_avp_l14n_livret2_b (AVP 2017 lignes 14 Nord, 16, 17 Sud, livret 2, p. 195-388).
+# ENTITES.yaml ne contient que Châtelet-Les Halles : aucun alias existant à rapprocher. État : projeté sauf mention.
+batch: apport_avp_l14n_livret2_b
+source_id: apport_170616_avp_du_maitre_d_ouvrage_lignes_14_ud_livret_2_195_388
+proposed_entities:
+- {id: sdp_gpe_boite, display_name: Boîte de la gare GPE Saint-Denis Pleyel, type: rail_station, station: saint_denis_pleyel, line: M14;M15;M16;M17}
+- {id: sdp_gpe_hall_rdc, display_name: Hall (rez-de-chaussée) de la gare Saint-Denis Pleyel, type: hall, station: saint_denis_pleyel, floor_level: surface, alias: [espace d'accueil, hall]}
+- {id: sdp_gpe_niveau_n1, display_name: Palier de circulations N-1, type: floor_level, station: saint_denis_pleyel, floor_level: S1}
+- {id: sdp_gpe_niveau_n2, display_name: Palier de circulations N-2, type: floor_level, station: saint_denis_pleyel, floor_level: S2}
+- {id: sdp_gpe_salle_echanges_n3, display_name: Salle d'échanges N-3, type: salle, station: saint_denis_pleyel, niveau: S3, alias: [mezzanine de répartition, salle d'échanges interlignes]}
+- {id: sdp_gpe_quais_n4, display_name: Niveau des quais N-4, type: floor_level, station: saint_denis_pleyel, floor_level: S4}
+- {id: sdp_gpe_sous_quais_n5, display_name: Niveau sous-quais N-5 (technique), type: floor_level, station: saint_denis_pleyel, floor_level: S5}
+- {id: sdp_gpe_quai_2_l14, display_name: Quai 2 (terminus ligne 14), type: platform, station: saint_denis_pleyel, line: M14, floor_level: S4}
+- {id: sdp_gpe_quai_b, display_name: Quai B (L15 vers Champigny, L14 vers Paris), type: platform, station: saint_denis_pleyel, line: M14;M15, floor_level: S4}
+- {id: sdp_gpe_niveau_n2_passerelle, display_name: Niveau +2 de l'émergence (arrivée de la passerelle), type: niveau, station: saint_denis_pleyel, note: "niveau au-dessus du sol, à ne pas confondre avec sdp_gpe_niveau_n2 (souterrain)"}
+- {id: sdp_gpe_emergence, display_name: Émergence de la gare Saint-Denis Pleyel (niveaux +1 à +4), type: building, station: saint_denis_pleyel}
+- {id: sdp_passerelle_correspondance_rer_d, display_name: Passerelle de correspondance Saint-Denis Pleyel - Stade de France-Saint-Denis, type: corridor, station: saint_denis_pleyel, line: RER D, see_also: [sdp_franchissement_urbain]}
+- {id: sdp_plateforme_raccordement_rer_d, display_name: Plateforme de raccordement sur la passerelle nord du RER D, type: landing, station: stade_de_france_saint_denis, line: RER D}
+- {id: sdf_passerelle_nord_existante, display_name: Passerelle nord existante d'accès aux quais du RER D, type: couloir, station: stade_de_france_saint_denis, ligne: RER D, etat: existant}
+- {id: sdp_franchissement_urbain, display_name: Franchissement urbain du faisceau ferroviaire (Plaine Commune), type: structure, station: saint_denis_pleyel}
+- {id: sdp_rue_poulbot, display_name: Rue Francisque-Poulbot (nouvelle), type: roads, station: saint_denis_pleyel}
+- {id: lbg_gpe_boite, display_name: Gare GPE Le Bourget RER (boîte et bâtiment), type: rail_station, station: le_bourget, line: M16;M17}
+- {id: lbg_gpe_rdc_haut, display_name: RDC haut de la gare GPE Le Bourget RER, type: floor_level, station: le_bourget}
+- {id: lbg_gpe_rdc_bas, display_name: RDC bas (hall) de la gare GPE Le Bourget RER, type: floor_level, station: le_bourget}
+- {id: lbg_gpe_salle_echange_n1, display_name: Salle d'échange N-1, type: salle, station: le_bourget, niveau: S1}
+- {id: lbg_gpe_mezzanine_n2, display_name: Mezzanine N-2, type: hall, station: le_bourget, floor_level: S2}
+- {id: lbg_gpe_quais_n3, display_name: Quais N-3 (deux quais centraux A et B), type: floor_level, station: le_bourget, line: M16;M17, floor_level: S3}
+- {id: lbg_cour_anglaise, display_name: Cour anglaise de correspondance RER, type: access, station: le_bourget}
+- {id: lbg_espace_correspondance, display_name: Espace de correspondance GPE / TLN / RER B, type: corridor, station: le_bourget, line: RER B}
+- {id: lbg_site, display_name: Site de la gare GPE Le Bourget RER, type: site, station: le_bourget}
+- {id: lbg_rer_b_passage_souterrain, display_name: Passage souterrain est sous les voies du RER B, type: corridor, station: le_bourget, line: RER B, state: existing}
+- {id: lbg_rer_b_passerelle_ouest, display_name: Passerelle ouest du RER B (vers rue de la Station), type: corridor, station: le_bourget, line: RER B, state: existing}
+- {id: lbg_rer_b_quais, display_name: Quais voyageurs du RER B au Bourget, type: platform, station: le_bourget, line: RER B, state: existing}

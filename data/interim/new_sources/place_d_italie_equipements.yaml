@@ -1,0 +1,137 @@
+# Sources nouvelles déclarées par le documentaliste, lot « place_d_italie_equipements ». Consultation : 2026-12-13.
+# Question : équipements (escaliers mécaniques, niveaux, salles, couloirs) du pôle Place d'Italie (M5, M6, M7).
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, non redéclarées : archiveorg_lechemindefermt00biengoog (Hervieu 1908), archiveorg_geniecivil4219unse
+# (Génie civil t. XLII ; deux images de pages ajoutées ce jour, voir la dernière entrée), histolab_ratp_per001_197601,
+# histolab_ratp_per001_196710, wikipedia_fr:Place d'Italie (métro de Paris).
+sources:
+- id: tekla_bim_awards_place_d_italie
+  title: "ENSER FRANCE, « Station Place d'Italie - Mécanisation », fiche de projet aux Tekla BIM Awards (versions FR et EN)"
+  url: https://www.tekla.com/fr/bim-awards/station-place-d%E2%80%99italie-m%C3%A9canisation
+  other_url: https://www.tekla.com/bim-awards/place-ditalie-subway-station-mechanization
+  format: HTML (page Next.js ; le texte est dans la charge utile de la page)
+  license: inconnue (site commercial Trimble/Tekla)
+  republishable: non
+  date: '2026-12-13'
+  sha256:
+    page_fr.html: b9d1594a2e950f08502f7aea8a8049b24426b99004c8abec0c03f981af7334db
+    page_en.html: 843331b81e09860844505fa0bd02d334c53878ed1674f8240a2218a60c82c520
+  access: ok
+  access_state: ok
+  file: data/raw/tekla_bim_awards_place_d_italie/page_fr.html
+  layer: pedestrian
+  note: Seule source trouvée qui écrit des altitudes NGF des espaces voyageurs du pôle (salle des billets SA 220 à +56,77,
+    couloir CR 218 à +47,85, voirie à +60,20). robots.txt de tekla.com n'interdit que /notallowed.
+  expected_contribution: 'texte descriptif coté (niveaux NGF, enchaînement des escaliers mécaniques)'
+  useful_pages:
+  - page: paragraphes « Le projet de l'accès Blanqui » et « Le projet dans l'accès Auriol »
+    nature: 'texte : niveaux NGF, deux escaliers montants (Blanqui), un escalier existant, deux escaliers vers les quais M6 (Auriol), deux puits sans émergence'
+- id: paris_pit_mecanisation_comite_2023
+  title: "RATP, « Place d'Italie, Plan de Progrès des Espaces (PPE) - Volet mécanisation », Comité des transports de Paris, 2 février 2023"
+  url: https://cdn.paris.fr/paris/2023/02/08/mecanisation-place-d-italie-comite-transports-du-2-fevrier-2023-Hze3.pdf
+  format: PDF (4 p.)
+  license: inconnue (document RATP publié par la Ville de Paris)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0f283e0ae33c3bf8a828a2d4efd81eb23739b6cbb4697df446b3d499786101a2
+  access: ok
+  access_state: ok
+  file: data/raw/paris_pit_mecanisation_comite_2023/mecanisation-place-d-italie-comite-transports-du-2-fevrier-2023.pdf
+  layer: pedestrian
+  expected_contribution: 'texte descriptif (entre quoi et quoi vont les quatre escaliers) ; dénivelées écrites en légende d''une vue aérienne'
+  useful_pages:
+  - page_pdf: 2
+    nature: "vue aérienne « Situation projetée » : implantation des quais M5, M6, M7 et des trémies ; légendes « Dénivelé : 9 m / 4 m / 5 m / 5 m » (texte dans l'image)"
+  - page_pdf: 3
+    nature: 'texte : quatre escaliers mécaniques, extrémités et sens'
+  - page_pdf: 4
+    nature: 'planning (travaux depuis août 2021, mise en service début 2024)'
+- id: paris_pit_mecanisation_comite_2021
+  title: "RATP, « Place d'Italie, PPE - Volet mécanisation », Comité des transports de Paris, 13 décembre 2021"
+  url: https://cdn.paris.fr/paris/2022/01/13/cda0385a6fdfdc18a1f1463adfae78ac.pdf
+  format: PDF (10 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: bd74608d074b6fe45446cc72bbb99ca366eacf9419b69947a16c233edebcc448
+  access: ok
+  access_state: ok
+  file: data/raw/paris_pit_doc_2022_01/cda0385a6fdfdc18a1f1463adfae78ac.pdf
+  layer: pedestrian
+  note: Même vue aérienne et même texte que la version 2023 (p. 3 et 4) ; en plus, plans de chantier (p. 4 à 7, coupes en
+    vignettes trop petites pour lire une cote) et impact sur les arbres. Mise en service annoncée « fin 2023 ».
+  expected_contribution: 'idem 2023 (recoupement)'
+  useful_pages:
+  - page_pdf: 3
+    nature: vue aérienne avec légendes de dénivelées (identique à 2023 p. 2)
+  - page_pdf: 4
+    nature: texte des quatre escaliers ; vignettes de plan et coupe (illisibles)
+- id: paris_pit_ratp_etancheite_2023
+  title: "RATP, lettre d'info travaux « Opération d'étanchéité à Place d'Italie du 24 juillet au 1er octobre 2023 »"
+  url: https://cdn.paris.fr/paris/2023/07/12/ratp_eau-sur-le-reseau-travaux-place-d-italie_infostravaux_vdef-5xoz.pdf
+  format: PDF (2 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: e00404087a1a09a1eeb098d8208afeda85ee2f6721f2388fbfba94fbd05727ac
+  access: ok
+  access_state: ok
+  file: data/raw/paris_pit_ratp_etancheite_2023/ratp_eau-sur-le-reseau-travaux-place-d-italie_infostravaux.pdf
+  expected_contribution: 'texte descriptif (emprise sur le parvis de la mairie) ; aucun chiffre sur les espaces'
+- id: paris_pit_amenagement_place_2019
+  title: "Ville de Paris, « La place d'Italie commence sa transformation » (dépliant de chantier)"
+  url: https://cdn.paris.fr/paris/2022/06/14/7acb84f73990126a4abc104a7b49101f.pdf
+  format: PDF (3 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3d7b538124e0ea07868762755269d7ab71bfcfa1b025f29d8c3a76634f099e14
+  access: ok
+  access_state: ok
+  file: data/raw/paris_pit_doc_2022_06/7acb84f73990126a4abc104a7b49101f.pdf
+  expected_contribution: "aucun fait sur le sous-sol (dit seulement que la RATP mécanise les accès à partir de 2020)"
+- id: paris_doc_2022_11_2f0a75fc
+  title: "Ville de Paris, journal de quartier 13e (2022), carte des aménagements"
+  url: https://cdn.paris.fr/paris/2022/11/15/2f0a75fce59ef63b24a41d2f80804b49.pdf
+  format: PDF (1 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 155e2acc417cb2ee1bc2d25ccb33845c93f223c36a988bcff4ec12046e8bc3c9
+  access: ok
+  access_state: ok
+  file: data/raw/paris_doc_2022_11_2f0a75fc/2f0a75fce59ef63b24a41d2f80804b49.pdf
+  expected_contribution: 'aucun (résultat de recherche sans rapport avec le métro)'
+- id: paris_doc_2019_07_8bd0320b
+  title: "Ville de Paris, « Réinventons nos places ! la place d'Italie » (affiche de concertation 2015)"
+  url: https://cdn.paris.fr/paris/2019/07/24/8bd0320b9866718fef14214a0dc4b87b.pdf
+  format: PDF (1 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: d1dc5ec93b520b3ca95ffa9c3dfa7d7e436d4ec4f28e7db9281cd4b87c0d0d58
+  access: ok
+  access_state: ok
+  file: data/raw/paris_doc_2019_07_8bd0320b/8bd0320b9866718fef14214a0dc4b87b.pdf
+  expected_contribution: 'aucun (histoire de la place, rien sur le métro)'
+- id: archiveorg_geniecivil4219unse
+  complement: true
+  title: "Le Génie civil, t. XLII : deux images de pages ajoutées (vue 430 = p. 362, fig. 3 « Plan détaillé de la place d'Italie » ; vue 441 = p. 365, fig. 16 « Coupe transversale de la station de la place d'Italie »)"
+  url: https://ia800808.us.archive.org/BookReader/BookReaderImages.php?id=geniecivil4219unse&itemPath=%2F33%2Fitems%2Fgeniecivil4219unse&server=ia800808.us.archive.org&page=n440.jpg
+  format: JPEG (3225 x 4628)
+  license: "domaine public probable, aucune licence déclarée : traitée comme inconnue"
+  republishable: non
+  date: '2026-12-13'
+  sha256:
+    vue430.jpg: 4ef27810481327fa43f8b5787c2a1774207e3a0e79fcbc7208c77d001bb51f8a
+    vue441.jpg: 76a29ff5598fab22d6903b8d1f5b319b404b24d36fddf494db13e57233e16419
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_geniecivil4219unse/vue441.jpg
+  expected_contribution: 'coupe cotée (fig. 16) ; plan (fig. 3, observation seulement)'
+  useful_pages:
+  - view: 441
+    nature: 'coupe transversale cotée de la station terminus et du souterrain accolé (12,50 ; 6,00 ; 24,05 ...)'
+  - view: 430
+    nature: plan de la place, boucle et deux stations (projet 1903)

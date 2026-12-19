@@ -1,0 +1,51 @@
+[
+ {
+  "id": "et_001",
+  "verdict": "agreement",
+  "rationale": "Second passage (2026-12-13) : candidat inchangé dans le lot refait (9.135 m, sigma 1,0, rail, existant, cote_sur_plan, mêmes faits) ; accord maintenu. Premier passage : Lecture à l'aveugle identique. Doc. 133 (PDF 1965 p. 13), coupe transversale « STATION ÉTOILE » : « Rail [48.29] » sous « ligne n°1 / station \"ETOILE\" » (1er chiffre en partie masqué par l'axe, 48.28 possible) et sol « [57.42] env » écrit à l'aplomb de la station RER. Même figure, sans repère écrit, aucune conversion : 57.42 − 48.285 = 9.135 m. Objet écrit : « Rail ». Point d'application : la coupe porte « station » pour la ligne 1 : station, pas tunnel. Sigma 1,0 m : couvre le chiffre flou (0,005), le « env » et l'écart probable entre le sol écrit (au-dessus du RER) et le sol au droit de la ligne 1 (le trait de sol descend vers la gauche ; la fig. 5 de 1966 écrit 56,50 à 57,42 sur la place, soit ~0,3 m au droit de la ligne 1). Recoupement : (48,17) de la ligne 1 côté est sur la fig. 5 de 1966 (tunnel, 0,1 m d'écart). Pas d'appui existant pour M1 à l'Étoile : pas de double compte.",
+  "value_reread": 9.135,
+  "source_consulted": "data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 13 (Doc. 133, scan 200 dpi agrandi) ; data/raw/histolab_ratp_per001_196701_supplement2/FRAHRATP_PER001_196701_suppl__ment-2.pdf p. 9 (fig. 5)",
+  "passage": 2
+ },
+ {
+  "id": "et_002",
+  "verdict": "agreement",
+  "rationale": "Second passage (2026-12-13) : candidat inchangé (9.15 m, sigma 1,0, rail, existant) ; accord maintenu. Premier passage : Lecture à l'aveugle compatible. Doc. 133 : « Rail [48.2?] » sous « ligne n°6 / station \"ETOILE\" », dernier chiffre dans les hachures ; je lis 48.28 le plus probable (48.25-48.29), le lot prend le milieu 48.27 de 48.25/48.28/48.29 : 0,01 m d'écart, sans effet. Sol « [57.42] env », même figure : 57.42 − 48.27 = 9.15 m (ma lecture : 9.14). Objet « Rail » écrit ; coupe par la station de la ligne 6 (mot « station » écrit). La fig. 5 de 1966 écrit (48,28) dans la station de la ligne 6. Sigma 1,0 m couvre lectures, « env » et sol local. Pas d'appui existant M6 à l'Étoile.",
+  "value_reread": 9.14,
+  "source_consulted": "data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 13 (Doc. 133) ; data/raw/histolab_ratp_per001_196701_supplement2/FRAHRATP_PER001_196701_suppl__ment-2.pdf p. 9 (fig. 5)",
+  "passage": 2
+ },
+ {
+  "id": "et_003",
+  "verdict": "agreement",
+  "rationale": "Second passage (2026-12-13) : valeur, sigma, état, objet, faits et confirmations inchangés ; seule la note change (quais non dits construits, radier 31,39 construit, rail = cote du projet retenu ; remplacement de cn_003) : conforme à ma remarque. Le remplacement de cn_003 par et_003 (REMPLACEMENTS / appliquer_remplacements, pipeline/inference/ancrages.py) ne joue que si et_003 est retenu : accord maintenu, et ce verdict « accord » est ce qui déclenche le passage de cn_003 en confirmation. Premier passage : Lecture à l'aveugle identique : « Rail [32.08] » sous « station \"ETOILE\" » du RER, sol « [57.42] env » écrit juste au-dessus de l'axe de la station ; 25.34 m, même figure, aucune conversion (contrôle grossier à l'échelle cohérent : ~370 px pour 25,3 m). Station, pas tunnel. État « existant » fondé : l'article de 1966 (Annales ITBTP n° 226) écrit dans le texte « le niveau du rail étant à la cote 32,08 » (p. 10, § « Projet retenu ») et « NIVEAU DU RAIL (32,08) » sur la coupe « de l'ouvrage terminé » (p. 12-13) ; jonction du dernier anneau le 10 septembre 1965 (p. 32), « gros œuvre complètement terminé » (p. 33). Le rail lui-même reste une cote de projet (voies non posées en 1966) mais sur un radier construit à 31,39 : erreur de pose décimétrique, couverte par 1,0 m. Le lot dit « quai 33,18 et radier 31,39 existants » : le texte ne dit pas les quais construits (formule un peu forte, sans effet). Sigma 1,0 m couvre le « env » ; le sol 58,62 env du pied de l'arc n'est pas au droit de la station. Double compte : cn_003 (brochure RATP 1971, « le niveau du rail étant à 25 m sous le sol ») est très probablement l'arrondi de cette même cote de projet. Par le précédent de Porte Maillot (D-022, addendum : cote écrite avant profondeur ronde), et_003 devrait REMPLACER cn_003 comme appui, cn_003 passant en CONFIRMATIONS ; si les deux restent, effet faible (0,34 m) mais même famille de valeurs comptée deux fois.",
+  "value_reread": 25.34,
+  "source_consulted": "data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 13 (Doc. 133) ; data/raw/histolab_ratp_per001_196701_supplement2/FRAHRATP_PER001_196701_suppl__ment-2.pdf p. 4, 5, 9, 10, 12, 32, 33",
+  "passage": 2
+ },
+ {
+  "id": "et_004",
+  "verdict": "agreement",
+  "rationale": "Second passage (2026-12-13) : candidat inchangé (8.67 m, sigma 0,5, rail, existant) ; accord maintenu. Le nouveau contrôle « station et non tunnel » l'accepte (grandeur du fait : « cote du rail de la station Saint-Augustin de la ligne 9 »). Premier passage : Lecture à l'aveugle identique. Doc. 137 (PDF 1965 p. 15), « sous la station \"Saint-Augustin\" » : la voûte supérieure est étiquetée « ligne n° 9 / station \"S^T AUGUSTIN\" », « Rail (23,00) » écrit deux fois, nets ; « Sol(31,67) » sur l'axe, autres sols 31,65 à 32,02. 31.67 − 23.00 = 8.67 m, même figure, sans conversion, objet « Rail ». Point d'application : la coupe passe par la STATION de la ligne 9 (le RER, lui, y est en tunnel, justement écarté). Ligne 9 existante : état « existant » juste. Sigma 0,5 m couvre la plage des sols écrits (8,65 à 9,02). (28,00) et R(27,87) sont des radiers d'égouts, (26,20), (20,50), (8,20) des limites géologiques : non utilisés, à juste titre. Aucun appui existant pour M9 à Saint-Augustin dans ancrages.parquet ni ancrages_detail.parquet : pas de double compte. Non vérifié : la reprise « identique en 1967, PDF p. 21 » (autre notice non relue).",
+  "value_reread": 8.67,
+  "source_consulted": "data/raw/histolab_ratp_per001_196505_supplement/FRAHRATP_PER001_196505_suppl__ment.pdf p. 15 (Doc. 137)",
+  "passage": 2
+ },
+ {
+  "id": "et_010",
+  "verdict": "agreement",
+  "rationale": "Second passage (2026-12-13) : candidat inchangé (6.25 m, quai, sigma 0,5, texte, existant) ; accord maintenu. Premier passage : Lecture à l'aveugle identique : « le nouvel accès/ sortie 6 \"Place du Général-de-Gaulle\" menant directement, et uniquement, au quai du RER A en direction de Paris […] En voirie, il est situé avenue Val de Fontenay. Il est pourvu d'un large escalier fixe qui amène au quai 6,25 m plus bas. » Dénivelée de 6,25 m entre l'accès en voirie et le QUAI direction Paris : objet « quai » juste (pas le rail), preuve « texte » juste, état « existant » juste (mis en service été 2026). Station Val de Fontenay RER A (et non Fontenay-sous-Bois). Sigma 0,5 m : couvre trottoir/chaussée et l'hypothèse des deux quais au même niveau ; le pipeline ajoute le sigma du sol (≥ 1 m). Non vérifié par moi : l'affirmation du lot que le sol IGN de la voirie de l'accès 6 est à 0,2 m de celui du point de station. Pas d'appui existant à Val de Fontenay (v4_ra_008 porte sur Fontenay-sous-Bois et n'est pas retenu).",
+  "value_reread": 6.25,
+  "source_consulted": "data/raw/navigateur_ratp_val_de_fontenay_modernisation/page.txt",
+  "passage": 2
+ },
+ {
+  "id": "et_011",
+  "verdict": "disagreement",
+  "rationale": "Retiré du lot refait (n'est plus un candidat) ; verdict du premier passage conservé : désaccord. navp_054 n'entre que comme confirmation (non lue par pipeline.inference.ancrages) de cp_m10m14_059, même origine (cabinet Viguier). Le verdict reste « desaccord » à dessein : ancrages.py ne retient que « accord », et pipeline/export/canonique.py écarte un fait « desaccord » ; un autre mot (p. ex. « retire ») laisserait canonique.py faire entrer le fait s'il réapparaissait. Premier passage : Valeur bien lue (« La gare dont les quais se trouvent à 22 mètres en sous-sol », quais, texte de projet au futur, sigma 2,7 conforme), mais pas indépendante : la page world-architects est la fiche de projet du cabinet Jean-Paul Viguier et Associés, et l'appui déjà retenu cp_m10m14_059 (Wikipédia EN, « Depth 22 m (72 ft) ») cite en référence 1 la page de projet du même cabinet (viguier.com, gare-du-kremlin-bicetre). Même source d'origine : l'ajouter ferait compter deux fois le 22 m et déplacerait la médiane de Hôpital Bicêtre (22 ; 26 → 22 ; 22 ; 26). Le Modélisateur l'avait lui-même conditionné (« si oui, une seule des deux doit rester »). Suggestion, hors verdict : garder une seule valeur de 22 m ; et_011 est meilleure que cp_m10m14_059 (objet écrit « quais », plus près de la source, preuve texte) et pourrait la remplacer, en état « projete ».",
+  "value_reread": 22.0,
+  "source_consulted": "data/raw/navigateur_world_architects_kremlin_bicetre/page.txt ; data/interim/ancrages_detail.parquet ; article Wikipédia EN « Hôpital Bicêtre station » (références)",
+  "status": "batch_removed",
+  "passage": 2
+ }
+]

@@ -20,7 +20,7 @@ const DIST = join(VIEWER, 'dist');
 const CAPTURES = join(ROOT, 'reports', 'captures');
 const CHECK = join(ROOT, 'reports', 'viewer_check.json');
 const MODES = ['overview', 'station', 'tracks'];
-const LAYERS = ['metro', 'rer', 'pedestrian', 'quarries', 'sewers'];
+const LAYERS = ['metro', 'rer', 'pedestrian', 'quarries', 'sewers', 'catacombs'];
 const DELAY_PRET_MS = 120_000;
 
 const TYPES = {
@@ -82,7 +82,7 @@ const NARROW = [
 ];
 
 // Large hubs in station mode (deep link `&pole=<id>`): additional captures, outside viewer_check.json.
-const HUBS = ['gare_de_lyon', 'gare_du_nord', 'saint_lazare_auber_opera'].map(id => ({mode: 'station', display_name: `pole_${id}`, query: `pole=${id}`}));
+const HUBS = ['gare_de_lyon', 'gare_du_nord', 'saint_lazare_auber_opera'].map(id => ({mode: 'station', display_name: `hub_${id}`, query: `pole=${id}`}));
 // Stations whose interior is modelled outside the large hubs (deep link `&station=<id>`): one « complet », one
 // « fragments »; additional captures, outside viewer_check.json.
 const STATIONS = ['porte_maillot', 'gambetta'].map(id => ({mode: 'station', display_name: `station_${id}`, query: `station=${id}`}));
@@ -108,6 +108,17 @@ const READING = [
     }
   }
 ];
+
+// Catacombs (public route): oblique view from the south-south-west, from the exit (avenue René-Coty) towards place
+// Denfert-Rochereau, in station mode (Denfert-Rochereau station). Without hover: the highlight would whiten the
+// gallery. Outside viewer_check.json.
+const CATACOMBS = {
+  mode: 'station', display_name: 'catacombs', query: 'station=denfert_rochereau',
+  action: async page => {
+    await page.evaluate(() => window.__map.jumpTo({center: [2.3335, 48.8317], zoom: 16.55, pitch: 58, bearing: 15}));
+    await page.waitForTimeout(2500);
+  }
+};
 
 async function capture(browser, base, mode, {display_name = mode, width = 1600, height = 1000, query = '', action = null} = {}) {
   const context = await browser.newContext({viewport: {width: width, height: height}, deviceScaleFactor: 1, locale: 'fr-FR'});
@@ -199,7 +210,7 @@ async function main() {
       console.log(`${e.display_name} (${e.width} x ${e.height}) erreurs : ${r.errors.length}  capture : ${(size / 1024).toFixed(0)} Ko`);
       for (const x of r.errors) console.log(`    - ${x}`);
     }
-    for (const e of [...HUBS, ...STATIONS, ...READING]) {
+    for (const e of [...HUBS, ...STATIONS, ...READING, CATACOMBS]) {
       const r = await capture(browser, base, e.mode, e);
       const size = existsSync(r.image) ? statSync(r.image).size : 0;
       console.log(`${e.display_name} erreurs : ${r.errors.length}  rendus : ${LAYERS.map(c => `${c}=${Number(r.layers[c]) || 0}`).join(' ')}  capture : ${(size / 1024).toFixed(0)} Ko`);

@@ -1,0 +1,953 @@
+# Salles documentées par des TEXTES publics : une entrée par salle nommée qu'OpenStreetMap ne décrit pas.
+# Lue par pipeline/export/hub_interiors.py (fonction salles_doc) ; contrôlée par tests/test_documented_halls.py.
+#
+# Règles (mêmes que la table des correspondances documentées) :
+# - L'EXISTENCE, le nom, la date et la source sont écrits (`faits` : identifiants des fichiers
+#   data/interim/documentalist/*.jsonl et data/interim/document-reader/*.jsonl, contrôlés au chargement).
+# - La POSITION, l'orientation, l'emprise (sauf dimensions écrites) et le NIVEAU sont des suppositions du projet,
+#   étiquetées comme telles (objet `suppose`, méthode `heuristique`, `doc_part` « écrit : … ; supposé : … »).
+# - La position ne vient que de faits écrits ou observés EN MOTS : la sortie du même nom (accès du modèle), le côté et
+#   l'ordre le long des quais de référence. Aucun schéma n'est recopié ni mesuré (D-015, D-020) ; aucune image dans le dépôt.
+# - Une dimension n'est « écrite » que si elle se lit dans la citation d'un fait ; sinon emprise type, dite supposée.
+#
+# Champs :
+#   id, pole, station, nom, entite, etat, dates, faits (existence), source_ids, libelle_source,
+#   dimensions : {ecrites (bool), longueur_m, largeur_m, faits, regle (si supposée)},
+#   position : {acces : {nom, numero} (sortie du modèle dont le nom contient `nom`, numéro en tête),
+#               quais : {station, ligne} (bande de référence : quais du modèle de cette ligne),
+#               placement : le_long (salle accolée à la bande, du côté de la sortie, centrée au droit de la sortie)
+#                         | au_dela (salle au-delà du bout de la bande le plus proche de la sortie, sur l'axe de la bande),
+#               ordre (rang le long de la bande, écrit ou observé en mots ; contrôlé, jamais forcé), faits, texte},
+#   niveau : {level (level OSM supposé, converti par l'échelle des niveaux du pôle), raison, faits},
+#   hauteur : gabarit (id de la table de l'Estimateur) ; hauteur_m : {valeur, faits, texte} si une hauteur est écrite ;
+#   desaccords, note.
+#   placement emprise_quais : salle dans la même voûte que les quais (écrit) : emprise = rectangle des quais du modèle
+#     (ou une partie : longueur, largeur, ancrage centre / ouest / est) ; niveau.relatif_quai : {ligne, dz, sigma_ecart,
+#     methode} = écart écrit entre deux cotes d'une même figure, ajouté à l'altitude des quais du modèle.
+#     Variante : ancrage `acces` (centrée en long au droit de la sortie `acces` du modèle) et `relation` (texte de la
+#     position écrite, par ex. « au-dessus de la station ») ; dimensions.surface_m2 (surface écrite, forme non écrite :
+#     largeur de la bande ou `largeur_m`, longueur = surface / largeur, dite supposée).
+#   position.au_droit_de : {ligne} (placement le_long) : salle centrée en long au croisement de l'axe de la bande avec les
+#     voies de cette ligne dans le modèle (position écrite en mots, « au-dessus de la station de la ligne X ») ; côté de la
+#     bande donné par `vers` (direction cardinale) ; position exacte supposée.
+#   niveau.profondeur_sous_sol : {valeur, objet, ngf_ecrit (contrôle seulement), sigma} = profondeur écrite d'un repère
+#     (voûte) sous le sol ; repère = sol IGN au centre - valeur ; plancher = repère - hauteur sous plafond (gabarit,
+#     supposée) ; méthode heuristique ; l'écart à la cote NGF écrite est rapporté, jamais corrigé.
+
+halls:
+
+- id: etoile_salle_carnot
+  hub: charles_de_gaulle_etoile
+  station: charles_de_gaulle_etoile
+  display_name: salle Carnot
+  entity: etoile_salle_carnot
+  state: existing
+  dates: ["en service depuis février 1970 (salle de contrôle ouest)", "accès aux quais fermés pour rénovation en 2027-2029 (annonce RATP, page du 15 janvier 2026)"]
+  facts: [hl_020, etoile_cotes_f025, etoile_cotes_f031, etnav_001, etnav_026]
+  source_ids: [histolab_ratp_per001_197111_brochure, histolab_ratp_per001_197101, histolab_ratp_per001_197003, navigateur_ratp_renouveau_etoile]
+  caption_source: "brochure RATP 1971, bulletins RATP 1970-1971, page RATP de 2026"
+  dimensions:
+    written: true
+    length_m: 68
+    width_m: 36
+    facts: [hl_020]
+    text: "« Salle Carnot : 68 m x 36 m : 39 passages de contrôle » (brochure RATP 1971) ; orientation non écrite"
+  position:
+    access: {display_name: "Avenue Carnot", number: 5}
+    platforms: {station: charles_de_gaulle_etoile, line: RER A}
+    placement: long
+    order: 1
+    facts: [etoile_cotes_f025, etnav_041, etnav_002, etnav_004, etnav_007]
+    text: "« implantée à l'ouest de la place de l'Étoile, sous l'avenue Carnot » (1971) ; sortie 5 Avenue Carnot ; salle du côté du quai est, au droit de la partie ouest des quais, première des trois (faits du schéma RATP rapportés en mots)"
+  floor_level:
+    level: -1
+    reason: "aucune cote écrite ; Wikipédia (en) donne une mezzanine unique au niveau B1 au-dessus des quais M1/M6 (B2) ; level -1 de l'échelle du pôle, supposé"
+    facts: [etoile_int_f017, etoile_int_f018]
+  height: pieton_salle_billets_hauteur_sous_plafond
+
+- id: etoile_salle_wagram
+  hub: charles_de_gaulle_etoile
+  station: charles_de_gaulle_etoile
+  display_name: salle Wagram
+  entity: etoile_salle_wagram
+  state: existing
+  dates: ["rénovation de l'espace Wagram en 2025 (page RATP du 15 janvier 2026)"]
+  facts: [etnav_001, etnav_024, etnav_005]
+  source_ids: [navigateur_ratp_renouveau_etoile]
+  caption_source: "page RATP de 2026 (rénovation de la gare)"
+  dimensions:
+    written: false
+    length_m: 30
+    width_m: 20
+    facts: [hl_021]
+    rule: "emprise type supposée : aucune dimension écrite pour la salle Wagram ; on prend la plus petite salle écrite de la même gare (salle Friedland, 30 m x 20 m) ; le schéma RATP n'est pas mesuré"
+  position:
+    access: {display_name: "Avenue de Wagram", number: 4}
+    platforms: {station: charles_de_gaulle_etoile, line: RER A}
+    placement: long
+    order: 2
+    facts: [etnav_040, etnav_002, etnav_005, etnav_007]
+    text: "sortie 4 Avenue de Wagram ; salle du côté du quai est, au droit de la partie est des quais, entre la bande des quais et les quais M2, deuxième des trois (faits du schéma RATP rapportés en mots)"
+  floor_level:
+    level: -1
+    reason: "aucune cote écrite ; Wikipédia (en) donne une mezzanine unique au niveau B1 au-dessus des quais M1/M6 (B2) ; level -1 de l'échelle du pôle, supposé"
+    facts: [etoile_int_f017, etoile_int_f018]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  note: "« espace Wagram » (texte) et « SALLE WAGRAM » (schéma) : même objet (choix du Lecteur, etnav_024). Distincte a priori de la salle des billets de l'avenue de Wagram de 1962-1967 (hl_054), non fusionnée."
+
+- id: etoile_salle_friedland
+  hub: charles_de_gaulle_etoile
+  station: charles_de_gaulle_etoile
+  display_name: salle Friedland
+  entity: etoile_salle_friedland
+  state: existing
+  dates: ["ouverte le 4 mars 1971 (salle de contrôle est, 11 barrières)", "réaménagement annoncé pour 2029-2030 avec la dernière partie du couloir urbain"]
+  facts: [hl_021, etoile_cotes_f026, etoile_cotes_f028, etnav_001, etnav_027, etoile_int_f047]
+  source_ids: [histolab_ratp_per001_197111_brochure, histolab_ratp_per001_197101, navigateur_ratp_renouveau_etoile, rera_leblog_entre_les_lignes_14]
+  caption_source: "brochure RATP 1971, bulletin RATP janv. 1971, page RATP de 2026"
+  dimensions:
+    written: true
+    length_m: 30
+    width_m: 20
+    facts: [hl_021]
+    text: "« Salle Friedland : 30 m x 20 m : 11 passages de contrôle » (brochure RATP 1971) ; orientation non écrite"
+  position:
+    access: {display_name: "Avenue de Friedland", number: 2}
+    platforms: {station: charles_de_gaulle_etoile, line: RER A}
+    placement: at_beyond
+    order: 3
+    facts: [etoile_cotes_f026, etnav_038, etnav_006, etnav_007]
+    text: "« vers l'est de la place, sous l'avenue de Friedland » (1971) ; sortie 2 Avenue de Friedland ; seule salle au-delà de l'extrémité des quais, à hauteur des voies, troisième des trois (faits du schéma RATP rapportés en mots)"
+  floor_level:
+    level: -1
+    reason: "aucune cote écrite ; la salle est entre un palier intermédiaire au-dessus des quais RER et le trottoir (4 + 3 escaliers mécaniques vers les quais, 2 vers la rue, 1971) ; mezzanine B1 de Wikipédia (en) ; level -1 de l'échelle du pôle, supposé"
+    facts: [etoile_cotes_f027, etoile_cotes_f028, etoile_cotes_f029, etoile_int_f017]
+  height: pieton_salle_billets_hauteur_sous_plafond
+
+# ------------------------------------------------------------------ Auber (pôle saint_lazare_auber_opera)
+# Salle dans la même voûte que les quais, au-dessus d'eux : emprise en plan = celle des quais du modèle (écrit), niveau
+# écrit relativement au quai (cotes (2,80) quai et (8,00) salle sur une même coupe : écart seul, aucun repère converti).
+- id: auber_salle_echanges
+  hub: saint_lazare_auber_opera
+  station: auber
+  display_name: salle d'échanges d'Auber
+  entity: auber_salle_echanges
+  state: existing
+  dates: ["ouverte en novembre 1971", "voûte reprise en 2018"]
+  facts: [hl_002, hl_005, hl_006, hl_007, hlra_019, hlra_026, hlra_027, auber_c_016, auber_c_017, auber_c_021, auber_c_022, auber_c_023, auber_c_031, etrer_038, agy_ap_0089, agy_ap_0099, agy_ap_0213, agy_ap_0215, agy_ap_0217]
+  source_ids: [histolab_ratp_per001_197111, histolab_ratp_per001_197111_brochure, hal_03864184_gare_auber, airparif_auber_2009, malignea_auber_diapason, hal_craup_3334, histolab_ratp_per001_196505_supplement]
+  caption_source: "bulletin et brochure RATP 1971, plan RATP 1966 (HAL), Airparif 2009"
+  dimensions:
+    written: false
+    length_m: null
+    width_m: null
+    facts: [hl_007, hlra_023, hl_002]
+    rule: "emprise en plan = rectangle des quais RER A du modèle (la salle est dans la même voûte, au-dessus des quais : écrit) ; forme exacte supposée. Écrit, gardé en annotation : deux nefs hautes de 8,7 m et longues de 72 m entre trois mezzanines, plancher de 24 m de portée, ouvrage de 228 x 39 à 40 m"
+    text: "deux nefs de 72 m de long et 8,7 m de haut (1971) ; plancher de 24 m de portée ; salle 3,50 m sous les mezzanines"
+  position:
+    platforms: {station: auber, line: RER A}
+    placement: footprint_platforms
+    anchor: center
+    facts: [hl_002, hlra_027, auber_c_031, auber_c_021, auber_c_022]
+    text: "salle dans la partie haute de la voûte, au-dessus des quais ; extrémité ouest vers Havre-Caumartin, extrémité est vers Opéra ; sorties latérales au milieu (boulevard des Capucines, rue Scribe : projet 1966)"
+  floor_level:
+    relative_platform: {line: RER A, dz: 5.2, sigma_deviation: 2.0, method: "cote « 5,20m » écrite entre quai (2,80) et salle (8,00) sur la même coupe"}
+    reason: "5,20 m au-dessus des quais (coupe de 1971 ; mêmes cotes en 1965 et 1967) ; le texte de 1971 donne quais à 31,40 m et salle à 22,20 m sous la rue, soit 9,20 m : désaccord gardé (sigma élargi)"
+    facts: [hlra_019, hlra_026, etrer_038, hl_001, hl_002]
+  disagreements:
+    - "écart quai - salle : 5,20 m (cotes d'une même coupe, 1965-1971) contre 9,20 m (31,40 - 22,20 m sous la rue, texte du bulletin de 1971) : non tranché ; la coupe est retenue pour le plancher (écart de deux cotes d'une même figure), sigma élargi de 2 m, l'écart au texte est signalé"
+    - "seize escaliers mécaniques au total (bulletin 1970) contre huit par côté (1971) : cohérents"
+  height: pieton_salle_billets_hauteur_sous_plafond
+  height_m: {value: 3.5, facts: [hlra_020], text: "salle de 3,50 m de haut entre (8,00) et (11,50) sous les mezzanines (coupe) ; nefs hautes de 8,7 m entre les mezzanines"}
+  note: "Huit escaliers mécaniques et quatre fixes par côté, dans les culées (hl_005) : liaisons salle - quais tracées par la table des correspondances (position supposée)."
+
+- id: auber_mezzanine_centre
+  hub: saint_lazare_auber_opera
+  station: auber
+  display_name: mezzanine centrale d'Auber
+  entity: auber_mezzanine
+  state: existing
+  dates: ["1971"]
+  facts: [hl_006, hlra_020, hlra_025, auber_c_017, auber_c_019, auber_c_039, etrer_039, agy_ap_0219]
+  source_ids: [histolab_ratp_per001_197111, histolab_ratp_per001_197111_brochure, airparif_auber_2009, ratp_etat_ascenseurs_rer_a_auber, histolab_ratp_per001_196505_supplement]
+  caption_source: "bulletin et brochure RATP 1971, Airparif 2009"
+  dimensions:
+    written: false
+    length_m: 26
+    width_m: 17
+    facts: [hlra_025, hl_007]
+    rule: "largeur 17 m écrite (hlra_025) ; longueur supposée : (223 m de quais du modèle - 2 x 72 m de nefs écrits) / 3, arrondie à 26 m"
+  position:
+    platforms: {station: auber, line: RER A}
+    placement: footprint_platforms
+    anchor: center
+    facts: [hl_006]
+    text: "« trois planchers partiels, formant des mezzanines au centre et aux deux extrémités » (1971)"
+  floor_level:
+    relative_platform: {line: RER A, dz: 8.7, sigma_deviation: 2.0, method: "cotes (11,50) mezzanine et (2,80) quai sur la même coupe (5,20 + 3,50 m)"}
+    reason: "mezzanines 3,50 m au-dessus de la salle d'échanges ((8,00) à (11,50), coupe de 1971, mêmes cotes en 1965-1967)"
+    facts: [hlra_020, hlra_026, etrer_039]
+  height: pieton_salle_billets_hauteur_sous_plafond
+
+- id: auber_mezzanine_ouest
+  hub: saint_lazare_auber_opera
+  station: auber
+  display_name: mezzanine ouest d'Auber
+  entity: auber_mezzanine
+  state: existing
+  dates: ["1971"]
+  facts: [hl_006, hlra_020]
+  source_ids: [histolab_ratp_per001_197111, histolab_ratp_per001_197111_brochure]
+  caption_source: "bulletin et brochure RATP 1971"
+  dimensions:
+    written: false
+    length_m: 26
+    width_m: 17
+    facts: [hlra_025, hl_007]
+    rule: "largeur supposée égale à celle écrite pour la mezzanine centrale (17 m) ; longueur supposée : (223 m de quais du modèle - 2 x 72 m de nefs écrits) / 3, arrondie à 26 m"
+  position:
+    platforms: {station: auber, line: RER A}
+    placement: footprint_platforms
+    anchor: west
+    facts: [hl_006]
+    text: "mezzanine à l'extrémité ouest (1971) ; les galeries d'accès et de correspondance arrivent sur les mezzanines"
+  floor_level:
+    relative_platform: {line: RER A, dz: 8.7, sigma_deviation: 2.0, method: "cotes (11,50) mezzanine et (2,80) quai sur la même coupe (5,20 + 3,50 m)"}
+    reason: "mezzanines 3,50 m au-dessus de la salle d'échanges (coupe de 1971)"
+    facts: [hlra_020, hlra_026]
+  height: pieton_salle_billets_hauteur_sous_plafond
+
+- id: auber_mezzanine_est
+  hub: saint_lazare_auber_opera
+  station: auber
+  display_name: mezzanine est d'Auber
+  entity: auber_mezzanine
+  state: existing
+  dates: ["1971"]
+  facts: [hl_006, hlra_020]
+  source_ids: [histolab_ratp_per001_197111, histolab_ratp_per001_197111_brochure]
+  caption_source: "bulletin et brochure RATP 1971"
+  dimensions:
+    written: false
+    length_m: 26
+    width_m: 17
+    facts: [hlra_025, hl_007]
+    rule: "largeur supposée égale à celle écrite pour la mezzanine centrale (17 m) ; longueur supposée : (223 m de quais du modèle - 2 x 72 m de nefs écrits) / 3, arrondie à 26 m"
+  position:
+    platforms: {station: auber, line: RER A}
+    placement: footprint_platforms
+    anchor: east
+    facts: [hl_006]
+    text: "mezzanine à l'extrémité est (1971) ; les galeries d'accès et de correspondance arrivent sur les mezzanines"
+  floor_level:
+    relative_platform: {line: RER A, dz: 8.7, sigma_deviation: 2.0, method: "cotes (11,50) mezzanine et (2,80) quai sur la même coupe (5,20 + 3,50 m)"}
+    reason: "mezzanines 3,50 m au-dessus de la salle d'échanges (coupe de 1971)"
+    facts: [hlra_020, hlra_026]
+  height: pieton_salle_billets_hauteur_sous_plafond
+
+# ------------------------------------------------------------------ Haussmann - Saint-Lazare (lot haussmann_auber_jonction)
+# Hall au-dessus de la gare du RER E (écrit), au droit de la rue de Caumartin : emprise prise sur la bande des quais du
+# modèle, centrée en long au droit de l'accès place Georges-Berry (ancrage `acces`) ; surface écrite, forme supposée
+# (largeur de la bande, longueur = surface / largeur) ; niveau : voûte écrite à 10 m sous le sol (profondeur_sous_sol),
+# plancher = voûte - hauteur sous plafond type (gabarit, supposé).
+- id: haussmann_hall_caumartin
+  hub: saint_lazare_auber_opera
+  station: haussmann_saint_lazare
+  display_name: hall Caumartin
+  entity: haussmann_hall_caumartin
+  state: existing
+  dates: ["mis en service le 14 juillet 1999 avec la gare (branche nord du RER E)"]
+  facts: [hsl_j_009, hsl_j_017, hsl_j_023, hsl_j_025, hsl_j_011]
+  source_ids: [enpc_eole_symphonie_technique_sous_sol, igedd_bilan_loti_rer_e, "wikipedia_fr:Gare d'Haussmann - Saint-Lazare"]
+  caption_source: "Construction moderne 2000 (copie ENPC), bilan LOTI du RER E (IGEDD), Wikipédia (fr)"
+  dimensions:
+    written: false
+    surface_m2: 2400
+    facts: [hsl_j_009]
+    rule: "surface écrite 2 400 m² (emprise à ciel ouvert du chantier, pas forcément la surface utile) ; forme non écrite : rectangle supposé de la largeur de la bande des quais du modèle, longueur = 2 400 m² / largeur"
+    text: "« les 2 400 m2 à ciel ouvert du hall Caumartin » (Construction moderne 2000) ; forme et dimensions non écrites"
+  position:
+    access: {display_name: "Georges Berry"}
+    platforms: {station: haussmann_saint_lazare, line: RER E}
+    placement: footprint_platforms
+    anchor: access
+    relation: "au-dessus de la station Haussmann - Saint-Lazare (écrit)"
+    facts: [hsl_j_009, hsl_j_016, hsl_j_012, hsl_j_025, hsl_j_023]
+    text: "hall « au-dessus de la station Haussmann-Saint-Lazare » (2000) ; pôle Haussmann sous la rue de Caumartin, partie centrale-est de la gare, pas l'extrémité est des quais (coupe de la revue, en mots) ; accès place Georges-Berry, rue de Caumartin, aligné sur les grands halls (Wikipédia, Pantin)"
+  floor_level:
+    depth_under_ground: {value: 10, object: voûte, written_ngf: 22, sigma: 1.0}
+    reason: "voûte des halls « à la cote NGF 22, soit 10 m sous le niveau » du sol (2000) ; appliquée au hall Caumartin (choix : l'article dit « halls Nord et Sud », sans dire s'il s'agit des deux moitiés du hall Caumartin) ; plancher = voûte - hauteur sous plafond type (supposée)"
+    facts: [hsl_j_001, hsl_j_002]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "longueur de la gare : 225 m (Construction moderne 2000, brochure de Pantin) ou 255 m (Structurae) ; non tranché, l'emprise ne dépend que des quais du modèle"
+    - "« halls Nord et Sud » (Construction moderne) contre un hall unique plus vaste issu de la fusion de deux halls prévus (bilan LOTI) : la cote de voûte est appliquée au hall Caumartin, choix consigné"
+
+# ------------------------------------------------------------------ Nation (fiche data/interim/hubs/propositions/nation.yaml)
+# Deux salles de contrôle superposées du RER A, 36 x 43 m (écrit). OpenStreetMap ne décrit aucune salle à Nation.
+# Position en plan NON écrite : supposée au-dessus du milieu des quais RER du modèle (`supposee: true`, emprise prise sur
+# la bande des quais, grand côté le long des quais : supposé). Niveau NON écrit : level supposé entre les quais du métro
+# (level -2) et ceux du RER (level -7). Entrée au-dessus, sortie au-dessous : déduction du Documentaliste (poste de
+# surveillance visible de la salle d'entrée, nat_eq_008 ; poste de contrôle dans la salle supérieure, nat_eq_032), dite telle.
+- id: nat_salle_entree_rer
+  hub: nation
+  station: nation
+  display_name: salle de contrôle d'entrée du RER A (salle supérieure)
+  entity: null
+  state: existing
+  dates: ["ouverte avec le terminus provisoire du RER A en décembre 1969"]
+  facts: [nat_eq_001, nat_eq_010, nat_eq_014, nat_eq_030, nat_eq_031, nat_eq_008, nat_eq_032, nat_eq_004, nat_eq_012]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334]
+  caption_source: "bulletins et brochure RATP 1969-1971, Labrunye-Lescure (HAL)"
+  dimensions:
+    written: true
+    length_m: 43
+    width_m: 36
+    facts: [nat_eq_002, nat_eq_003, nat_eq_010]
+    text: "« Dimensions : 36 x 43 m », communes aux deux salles superposées (bulletins RATP) ; orientation non écrite"
+  position:
+    platforms: {station: nation, line: RER A}
+    placement: footprint_platforms
+    anchor: center
+    assumed: true
+    relation: "au-dessus du milieu des quais RER du modèle"
+    facts: [nat_eq_001, nat_eq_030]
+    text: "position en plan non écrite ; salles « superposées » (écrit) ; placées au-dessus du milieu des quais du RER (supposé)"
+  floor_level:
+    level: -3
+    reason: "aucune cote écrite ; entre les quais du métro (level -2) et ceux du RER (level -7) ; salle d'entrée = salle supérieure par déduction de deux légendes (nat_eq_008, nat_eq_032), non écrite en une phrase ; level -3 supposé"
+    facts: [nat_eq_008, nat_eq_032, nat_eq_042]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "forme : « de forme carrée » (nat_eq_030) contre 36 x 43 m (nat_eq_002, nat_eq_003) : 36 x 43 m retenus"
+    - "postes d'entrée : 26 (1970, nat_eq_004) contre 25 (1971, nat_eq_012)"
+
+- id: nat_salle_sortie_rer
+  hub: nation
+  station: nation
+  display_name: salle de contrôle de sortie et de correspondance du RER A (salle inférieure)
+  entity: null
+  state: existing
+  dates: ["ouverte avec le terminus provisoire du RER A en décembre 1969"]
+  facts: [nat_eq_001, nat_eq_009, nat_eq_016, nat_eq_010, nat_eq_030, nat_eq_031, nat_eq_004, nat_eq_012]
+  source_ids: [histolab_ratp_per001_197001, histolab_ratp_per001_197111_brochure, hal_craup_3334]
+  caption_source: "bulletins et brochure RATP 1969-1971, Labrunye-Lescure (HAL)"
+  dimensions:
+    written: true
+    length_m: 43
+    width_m: 36
+    facts: [nat_eq_002, nat_eq_003, nat_eq_010]
+    text: "« Dimensions : 36 x 43 m », communes aux deux salles superposées (bulletins RATP) ; orientation non écrite"
+  position:
+    platforms: {station: nation, line: RER A}
+    placement: footprint_platforms
+    anchor: center
+    assumed: true
+    relation: "au-dessus du milieu des quais RER du modèle, exactement sous la salle d'entrée"
+    facts: [nat_eq_001, nat_eq_030]
+    text: "position en plan non écrite ; superposée à la salle d'entrée (écrit) ; même emprise supposée"
+  floor_level:
+    level: -4
+    reason: "aucune cote écrite ; salle inférieure (déduction : la salle d'entrée est la supérieure, nat_eq_008, nat_eq_032) ; entre les quais du métro (level -2) et ceux du RER (level -7) ; level -4 supposé"
+    facts: [nat_eq_008, nat_eq_032, nat_eq_042]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "postes de sortie : 36 (1970, nat_eq_004) contre 37 (1971, nat_eq_012)"
+  note: "Salle de sortie « y compris correspondances » (nat_eq_001, nat_eq_009, nat_eq_016) : les correspondances RER -> métro y passent."
+
+# ------------------------------------------------------------------ République (fiche data/interim/hubs/propositions/republique.yaml)
+# Salle de correspondance de 1968 « sous les voies de la ligne 5 » (écrit), 10 x 6,60 m (écrit). Niveau : un escalier
+# mécanique de 5,12 m d'élévation aboutit au quai de la ligne 5 direction Pantin (écrit, 1974) ; qu'il parte de cette salle
+# n'est pas écrit (supposé, dit tel) : plancher = quai du modèle (osm:way:313420199, « Métro 5 - Bobigny ») - 5,12 m.
+- id: rep_salle_correspondance_1968
+  hub: republique
+  station: republique
+  display_name: salle de correspondance sous les voies de la ligne 5
+  entity: null
+  state: existing
+  dates: ["mise en service le 13 octobre 1968"]
+  facts: [rep_eq_024, rep_eq_025, rep_eq_026, rep_eq_027, rep_eq_018]
+  source_ids: [histolab_ratp_per001_196811, histolab_ratp_per001_196707, histolab_ratp_per001_197411]
+  caption_source: "bulletins RATP 1967, 1968 et 1974"
+  dimensions:
+    written: true
+    length_m: 10
+    width_m: 6.6
+    facts: [rep_eq_024, rep_eq_025]
+    text: "« une vaste salle de 10 m sur 6,60 m » (1968) ; quelle dimension est la longueur et l'orientation ne sont pas écrites"
+  position:
+    platforms: {station: republique, line: M5}
+    placement: footprint_platforms
+    anchor: center
+    relation: "sous les voies de la ligne 5 (écrit)"
+    facts: [rep_eq_026, rep_eq_018, rep_eq_042]
+    text: "« sous les voies de la ligne n° 5, servant de carrefour souterrain » (1968) ; centrée sous la station de la ligne 5 (position en long supposée)"
+  floor_level:
+    relative_platform: {line: M5, platform: "osm:way:313420199", dz: -5.12, sigma_deviation: 1.0, method: "dénivelée écrite de l'escalier mécanique de 5,12 m aboutissant au quai direction Pantin (1974) ; départ dans la salle supposé"}
+    reason: "escalier mécanique compact de 5,12 m d'élévation aboutissant au quai de la ligne 5 direction Pantin (rep_eq_033) ; la salle est le carrefour des couloirs vers les quais (rep_eq_027) : départ de l'escalier dans la salle supposé"
+    facts: [rep_eq_033, rep_eq_026, rep_eq_027]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "l'escalier de 4,16 m vers le quai de la ligne 9 direction Pont de Sèvres (rep_eq_032) placerait le même carrefour à quai L9 - 4,16 m : les deux dénivelées ne coïncident que si le quai L9 est 0,96 m sous le quai L5 (au modèle : 0,14 m) ; gardé, non tranché"
+    - "accès au quai Pantin : couloir de 3 m sur 14 m (projet 1967, rep_eq_019) ou deux escaliers de 3 m (1968, rep_eq_030) : gardés tous deux"
+  note: "OpenStreetMap ne nomme aucune salle ici ; sa grande surface de couloir de level -3 (osm:relation:6705357) passe aussi sous les voies de la ligne 5, au niveau des quais de la ligne 3 (7,2 m sous le quai L5 au modèle, contre 5,12 m écrits) : rapprochement possible, non écrit ; la salle documentée est placée à sa hauteur écrite."
+
+# ------------------------------------------------------------------ Place d'Italie (fiche data/interim/hubs/propositions/place_d_italie.yaml)
+# Pôle sans intérieur OSM, « reconstitué d'après des textes » (D-026, complément du 2026-12-14). Altitudes NGF ÉCRITES
+# (fiche du projet de mécanisation, Tekla BIM Awards) : salle des billets SA 220 +56,77, couloir de correspondance CR 218
+# +47,85 : reprises telles quelles (méthode cote_document, le fait en ancrage). Position, forme et dimensions supposées.
+- id: pit_salle_billets_sa220
+  hub: place_d_italie
+  station: place_d_italie
+  display_name: salle des billets SA 220 (ligne 5, accès Blanqui)
+  entity: null
+  state: existing
+  dates: ["réaménagée par le projet de mécanisation de l'accès Blanqui (travaux 2021-2023)"]
+  facts: [pit_eq_001, pit_eq_005, pit_eq_013, pit_eq_015]
+  source_ids: [tekla_bim_awards_place_d_italie, paris_pit_mecanisation_comite_2023]
+  caption_source: "fiche du projet de mécanisation (Tekla BIM Awards), comité des transports de Paris 2023"
+  dimensions:
+    written: false
+    length_m: 18
+    width_m: 10
+    facts: [m6_094]
+    rule: "emprise type supposée : aucune dimension écrite pour la salle SA 220 ; ordre de grandeur de la salle de distribution de 1906 de la même place (17,90 x 10,30 m, m6_094), sans dire que c'est la même salle"
+  position:
+    access: {display_name: "Blanqui", number: 1}
+    platforms: {station: place_d_italie, line: M5}
+    placement: long
+    facts: [pit_eq_001, pit_eq_034]
+    text: "salle desservant l'accès Blanqui (escalier mécanique vers la voirie) ; accès 1 Boulevard Auguste-Blanqui au droit du n° 2 rue Bobillot (Wikipédia) ; placée le long des quais M5 au droit de la sortie 1 (supposé)"
+  floor_level:
+    written_ngf: {value: 56.77, object: "salle des billets SA 220", sigma: 0.5}
+    reason: "« La salle des billets SA 220 (+56.77NGF) » (fiche du projet) ; voirie du débouché +60,20 NGF (pit_eq_003), soit 3,43 m plus haut"
+    facts: [pit_eq_001, pit_eq_003]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "dénivelée salle - voirie : 4 m (légende du comité, pit_eq_016) contre 3,43 m (différence des altitudes NGF écrites, pit_eq_001, pit_eq_003)"
+    - "lien avec la salle de distribution de 1906 (côté avenue de Choisy, m6_094) : non écrit, non tranché"
+
+- id: pit_couloir_cr218
+  hub: place_d_italie
+  station: place_d_italie
+  display_name: couloir de correspondance L7/L6 (CR 218), partie sous les quais de la ligne 6
+  entity: null
+  state: existing
+  dates: ["remaniements des couloirs de correspondance en 1966 (pit_eq_021)"]
+  facts: [pit_eq_002, pit_eq_005, pit_eq_009, pit_eq_011, pit_eq_013, pit_eq_021]
+  source_ids: [tekla_bim_awards_place_d_italie, paris_pit_mecanisation_comite_2023, histolab_ratp_per001_196710]
+  caption_source: "fiche du projet de mécanisation (Tekla BIM Awards), comité des transports de Paris 2023, bulletin RATP 1967"
+  dimensions:
+    written: false
+    length_m: null
+    width_m: 4
+    facts: [pit_eq_002]
+    rule: "emprise supposée : longueur, largeur et tracé du couloir non écrits ; bande de 4 m (largeur type de couloir) sur la longueur des quais M6 du modèle, sous leurs voies"
+  position:
+    platforms: {station: place_d_italie, line: M6}
+    placement: footprint_platforms
+    anchor: center
+    relation: "sous les quais de la ligne 6 (écrit : les escaliers mécaniques du projet descendent de chaque quai vers ce couloir)"
+    facts: [pit_eq_009, pit_eq_011]
+    text: "« à la descente depuis le quai L6 … vers le couloir de correspondance » (comité 2023) : le couloir passe sous les quais M6 ; CR 218 = couloir de correspondance L7/L6 (rapprochement de deux documents, non écrit)"
+  floor_level:
+    written_ngf: {value: 47.85, object: "couloir de correspondance CR 218", sigma: 0.5}
+    reason: "« depuis le CR 218 (+47.85NGF) » (fiche du projet)"
+    facts: [pit_eq_002]
+  height: pieton_couloir_hauteur_sous_plafond
+  disagreements:
+    - "contrôle : 47,85 + 5 m (dénivelée des escaliers mécaniques projetés, pit_eq_010, pit_eq_012) = 52,85 m NGF pour les quais M6, à comparer au quai M6 du modèle (rapporté, non corrigé)"
+  note: "Le reste du couloir (vers les quais M7, côté ouest) n'est pas écrit : ni tracé, ni niveau des quais M7."
+
+# ------------------------------------------------------------------ Gare d'Austerlitz (fiche data/interim/hubs/propositions/gare_d_austerlitz.yaml)
+# Croquis coté de 1977 (bulletin RATP, repère non écrit) : seules les différences de cotes d'une même figure entrent.
+- id: aus_salle_distribution_m10
+  hub: gare_d_austerlitz
+  station: gare_d_austerlitz
+  display_name: salle de distribution de la ligne 10
+  entity: null
+  state: existing
+  dates: ["croquis de 1977 ; état après les travaux de 2022-2027 non écrit"]
+  facts: [aus_eq_010, aus_eq_014, aus_eq_020, aus_eq_047]
+  source_ids: [histolab_ratp_per001_197701, "wikipedia_en:Gare d'Austerlitz (Paris Metro)"]
+  caption_source: "bulletin RATP 1977, Wikipédia (en)"
+  dimensions:
+    written: false
+    length_m: 20
+    width_m: 10
+    facts: [aus_eq_010]
+    rule: "emprise type supposée 20 x 10 m : aucune dimension écrite ; le croquis n'est pas mesuré"
+  position:
+    access: {display_name: "Boulevard de l'Hôpital", number: 1}
+    platforms: {station: gare_d_austerlitz, line: M10}
+    placement: long
+    facts: [aus_eq_010, aus_eq_021]
+    text: "salle des billets « sous la cour Arrivée » (1977) ; escaliers d'accès du boulevard de l'Hôpital ; placée le long des quais M10 au droit de la sortie 1 (supposé)"
+  floor_level:
+    relative_platform: {line: M10, dz: 6.85, sigma_deviation: 0.5, method: "différence de deux cotes d'une même figure : salle (28.55) - quai 1 (21.70), croquis de 1977, repère non écrit"}
+    reason: "salle (28.55) et quai 1 « Arrivée » (21.70) sur le même croquis : 6,85 m"
+    facts: [aus_eq_012, aus_eq_014, aus_eq_020]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "têtes des escaliers du boulevard (34.27 et 34.47) : 5,72 à 5,92 m au-dessus de la salle (même croquis) ; au modèle, sol IGN et quais M10 donnent un autre écart (rapporté)"
+  note: "OpenStreetMap ne décrit pas cette salle : ses salles souterraines du pôle sont celles du RER C (level -2)."
+
+# ------------------------------------------------------------------ Madeleine (fiche data/interim/hubs/propositions/madeleine.yaml)
+# Bulletin RATP d'avril 1971 (remaniement de 1969-1971). OSM ne décrit aucune salle ici.
+- id: mad_salle_billets_m12
+  hub: madeleine
+  station: madeleine
+  display_name: salle des billets de la ligne 12
+  entity: null
+  state: existing
+  dates: ["réaménagée en 1969-1971 (mise en service des installations en février-mars 1971)"]
+  facts: [cma_eq_003, cma_eq_006, cma_eq_013, cma_eq_017, cma_eq_021]
+  source_ids: [histolab_ratp_per001_197104, histolab_ratp_per001_196903]
+  caption_source: "bulletins RATP mars 1969 et avril 1971"
+  dimensions:
+    written: false
+    length_m: 20
+    width_m: 10
+    facts: [cma_eq_003]
+    rule: "emprise type supposée 20 x 10 m : aucune dimension écrite"
+  position:
+    access: {display_name: "Place de la Madeleine", number: 1}
+    platforms: {station: madeleine, line: M12}
+    placement: long
+    facts: [cma_eq_021, cma_eq_017, cma_eq_033]
+    text: "débouché commun aux stations 8 et 12 à l'angle de la place et du boulevard (écrit) ; placée le long des quais de la ligne 12 au droit de la sortie 1 Place de la Madeleine (supposé)"
+  floor_level:
+    level: -1
+    relative_platform: {line: M12, dz: 7.75, sigma_deviation: 0.5, method: "médiane des élévations écrites des deux escaliers mécaniques de sortie (7,55 et 7,95 m) qui aboutissent au niveau de la salle des billets (1971)"}
+    reason: "escaliers mécaniques de 7,55 m et 7,95 m des quais de la ligne 12 « aboutissant au niveau de la salle des billets »"
+    facts: [cma_eq_013, cma_eq_014, cma_eq_015]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "7,55 m contre 7,95 m : deux appareils, même niveau d'arrivée écrit ; médiane retenue pour la salle, chaque escalier garde sa valeur (écart rapporté au tracé)"
+    - "projet de 1969 : arrivée des escaliers à 3 m sous la chaussée (cma_eq_020), contrôle seulement"
+
+- id: mad_salle_controle_tronchet
+  hub: madeleine
+  station: madeleine
+  display_name: salle de contrôle Tronchet (centre commercial du parc de la Madeleine)
+  entity: null
+  state: existing
+  dates: ["ouverte le 22 octobre 1970"]
+  facts: [cma_eq_022, cma_eq_023, cma_eq_026, cma_eq_027]
+  source_ids: [histolab_ratp_per001_197111]
+  caption_source: "bulletin RATP novembre 1971"
+  dimensions:
+    written: true
+    length_m: 8
+    width_m: 8
+    facts: [cma_eq_022]
+    text: "« une salle de contrôle de 8 m x 8 m » dans le volume du centre commercial, au premier sous-sol du parc (1971)"
+  position:
+    access: {display_name: "Rue Tronchet", number: 5}
+    platforms: {station: madeleine, line: M12}
+    placement: long
+    facts: [cma_eq_023, cma_eq_024, cma_eq_027]
+    text: "côté rue Tronchet, au nord et à l'est de la place (écrit) ; placée le long des quais de la ligne 12 au droit de la sortie 5 Rue Tronchet (supposé)"
+  floor_level:
+    depth_under_ground: {value: 4.4, object: "plancher du dégagement (pied de l'escalier mécanique de 4,40 m vers le trottoir pair de la rue Tronchet)", datum: floor, sigma: 0.5}
+    reason: "le dégagement de la salle est relié au trottoir par un escalier mécanique de 4,40 m d'élévation ; salle et dégagement au premier sous-sol (même niveau supposé)"
+    facts: [cma_eq_025, cma_eq_023, cma_eq_024]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements: []
+  note: "La composante OSM « Rue Tronchet / Rue de Sèze » (ascenseur, couloirs, sans quai) est écartée par le module ; rapprochement possible, non fait."
+
+# ------------------------------------------------------------------ Stalingrad (fiche data/interim/hubs/propositions/stalingrad.yaml)
+# OSM ne décrit aucune salle ; le modèle n'a pas de quai pour M5 et M7 : la bande de référence est celle des quais M2.
+- id: sta_salle_1942
+  hub: stalingrad
+  station: stalingrad
+  display_name: salle de distribution souterraine (1942)
+  entity: null
+  state: existing
+  dates: ["créée en 1942 avec les couloirs de liaison qui réunissent les trois stations"]
+  facts: [ist_eq_056, ist_eq_065, ist_eq_066, agy_ap_0264]
+  source_ids: ["wikipedia_fr:Stalingrad (métro de Paris)"]
+  caption_source: "Wikipédia (fr)"
+  dimensions:
+    written: false
+    length_m: 20
+    width_m: 10
+    facts: [ist_eq_056]
+    rule: "emprise type supposée 20 x 10 m : aucune dimension écrite"
+  position:
+    access: {display_name: "Rue de l'Aqueduc", number: 1}
+    platforms: {station: stalingrad, line: M2}
+    placement: long
+    facts: [ist_eq_056, ist_eq_066]
+    text: "« à proximité de l'accès n° 1 et de l'extrémité occidentale des quais » de la ligne 5 (écrit) ; le modèle n'a pas de quai M5 : placée le long des quais M2 (viaduc au-dessus du tunnel M5) au droit de la sortie 1 Rue de l'Aqueduc (supposé)"
+  floor_level:
+    level: -1
+    reason: "salle souterraine entre la rue et les quais M5 ; level des cheminements souterrains d'OSM (supposé)"
+    facts: [ist_eq_056]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements: []
+
+# ------------------------------------------------------------------ Denfert-Rochereau (fiche data/interim/hubs/propositions/denfert_rochereau.yaml)
+# OSM ne décrit aucune salle et le modèle n'a aucune sortie pour ce pôle : les deux salles superposées de la correspondance
+# métro - ligne de Sceaux (1956, une par sens) sont placées le long des quais du RER B, côté nord (supposé), même emprise.
+- id: den_salle_corresp_sup
+  hub: denfert_rochereau
+  place: false
+  rationale: "toutes ses liaisons (vers le RER B, vers le métro) coupent à niveau une voie du modèle, où les rails du RER B (environ 56,8 m) et de la ligne 4 (55,3 m) ne sont qu'à 1,5 m l'un de l'autre ; une salle sans liaison ne se dessine pas ; à placer quand les voies auront l'écart écrit"
+  station: denfert_rochereau
+  display_name: salle supérieure de correspondance métro -> ligne de Sceaux (19 postes de contrôle)
+  entity: null
+  state: existing
+  dates: ["dédoublement sur deux niveaux dès 1956 ; 19 postes de contrôle (1975)"]
+  facts: [den_eq_007, den_eq_010, den_eq_008, den_eq_024]
+  source_ids: [histolab_ratp_per001_196903, histolab_ratp_per001_197509, archiveorg_lechemindefermt00biengoog]
+  caption_source: "bulletins RATP mars 1969 et septembre 1975"
+  dimensions:
+    written: false
+    length_m: 20
+    width_m: 10
+    facts: [den_eq_007]
+    rule: "emprise type supposée 20 x 10 m : aucune dimension écrite"
+  position:
+    to: north
+    platforms: {station: denfert_rochereau, line: RER B}
+    placement: long
+    facts: [den_eq_007]
+    text: "les deux salles sont superposées (écrit : « sur deux niveaux, un niveau pour chaque sens ») ; position en plan non écrite : le long des quais du RER B, côté nord, supposé (aucune sortie dans le modèle)"
+  floor_level:
+    level: -1
+    reason: "salle supérieure (écrit : le courant d'entrée au-dessus du courant de sortie) ; level supposé, au-dessus de la salle inférieure"
+    facts: [den_eq_007, den_eq_024]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements: []
+
+- id: den_salle_corresp_inf
+  hub: denfert_rochereau
+  place: false
+  rationale: "toutes ses liaisons (vers le RER B, vers le métro) coupent à niveau une voie du modèle, où les rails du RER B (environ 56,8 m) et de la ligne 4 (55,3 m) ne sont qu'à 1,5 m l'un de l'autre ; une salle sans liaison ne se dessine pas ; à placer quand les voies auront l'écart écrit"
+  station: denfert_rochereau
+  display_name: salle inférieure de correspondance ligne de Sceaux -> métro (13 postes de contrôle)
+  entity: null
+  state: existing
+  dates: ["dédoublement sur deux niveaux dès 1956 ; 13 postes de contrôle (1975)"]
+  facts: [den_eq_007, den_eq_009, den_eq_024]
+  source_ids: [histolab_ratp_per001_196903, histolab_ratp_per001_197509, archiveorg_lechemindefermt00biengoog]
+  caption_source: "bulletins RATP mars 1969 et septembre 1975"
+  dimensions:
+    written: false
+    length_m: 20
+    width_m: 10
+    facts: [den_eq_007]
+    rule: "emprise type supposée 20 x 10 m : aucune dimension écrite"
+  position:
+    to: north
+    platforms: {station: denfert_rochereau, line: RER B}
+    placement: long
+    facts: [den_eq_007]
+    text: "même emprise que la salle supérieure (superposition écrite) ; position en plan supposée"
+  floor_level:
+    level: -2
+    reason: "salle inférieure (écrit) ; level supposé"
+    facts: [den_eq_007, den_eq_009]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements: []
+
+# ------------------------------------------------------------------ Champs-Élysées - Clemenceau (fiche data/interim/hubs/propositions/champs_elysees_clemenceau.yaml)
+# Pôle sans intérieur OSM, « reconstitué d'après des textes » (D-026, complément). Bulletin RATP 1975-01 : quatre cotes d'un
+# même article (quais L13 20,05 ; salle intermédiaire 23,82 ; quais L1 27,05 ; salle des contrôles 29,05), repère non écrit,
+# jamais converti : seules leurs différences servent, ajoutées à l'altitude des quais L1 du modèle. Choix consigné : le quai
+# de référence est celui de la ligne 1, parce que les deux liaisons à dénivelée d'équipement écrite partent de la salle
+# intermédiaire vers la ligne 1 (escaliers mécaniques de 3,20 m environ, contre 3,23 m par les cotes) et que les deux salles
+# gardent alors entre elles l'écart écrit de 5,23 m. L'écart du modèle entre les quais L1 et L13 (7,00 m écrits) retombe sur
+# la liaison quais L13 - salle intermédiaire : rapporté au tracé, non corrigé.
+- id: cec_salle_intermediaire_echanges
+  hub: champs_elysees_clemenceau
+  station: champs_elysees_clemenceau
+  display_name: salle intermédiaire d'échanges (lignes 1 et 13)
+  entity: null
+  state: existing
+  dates: ["mise en service de la ligne 13 prolongée le 18 février 1975"]
+  facts: [hl_083, dlb_eq_002, dlb_eq_003, dlb_eq_007, dlb_eq_008]
+  source_ids: [histolab_ratp_per001_197501]
+  caption_source: "bulletin RATP janvier 1975"
+  dimensions:
+    written: false
+    length_m: 20
+    width_m: 10
+    facts: [hl_083]
+    rule: "emprise type supposée 20 x 10 m : aucune dimension écrite"
+  position:
+    to: west
+    platforms: {station: champs_elysees_clemenceau, line: M1}
+    placement: long
+    facts: [dlb_eq_004, dlb_eq_018, hl_086]
+    text: "les couloirs vers le quai direction Neuilly passent sous la ligne 1 (écrit) : salle du côté sud des voies L1 ; la coupe la montre au-dessus de la station 13, qui fait un V avec la ligne 1 (observation, non mesurée) ; placée le long des quais L1, côté sud, au bout ouest (vers la station 13) : supposé"
+  floor_level:
+    relative_platform: {line: M1, dz: -3.23, sigma_deviation: 0.5, method: "différence de deux cotes du même article (27,05 - 23,82), repère non écrit ; recoupée par l'élévation écrite des escaliers mécaniques vers la ligne 1, « 3,20 environ »"}
+    reason: "« salle intermédiaire d'échanges (niveau 23,82) » et « quais de la ligne n° 1 (niveau 27,05) » (1975) ; escaliers mécaniques de 3,20 m environ entre les deux"
+    facts: [hl_081, hl_083, dlb_eq_002, dlb_eq_001]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "quais L1 - quais L13 : 7,00 m écrits (27,05 - 20,05, même article) ; le modèle des voies en met moins (écart rapporté au tracé de la liaison quais L13 - salle, et au rapport) : la salle tenue à 3,23 m sous le quai L1 n'est plus à 3,77 m au-dessus du quai L13 ; non corrigé, les altitudes des voies ne sont pas touchées"
+    - "3,20 m environ (élévation des escaliers mécaniques) contre 3,23 m (différence des cotes) : accord à l'arrondi près"
+  note: "Quatre passages vers les quais L1, deux par quai (écrit) : un seul tracé par quai."
+
+- id: cec_salle_superieure_controles
+  hub: champs_elysees_clemenceau
+  station: champs_elysees_clemenceau
+  display_name: salle des billets (salle supérieure des contrôles), commune aux lignes 1 et 13
+  entity: null
+  state: existing
+  dates: ["en service le 29 juin 1974"]
+  facts: [hl_084, dlb_eq_006, dlb_eq_015, dlb_eq_016, dlb_eq_009, dlb_eq_010]
+  source_ids: [histolab_ratp_per001_197501, histolab_ratp_per001_197409]
+  caption_source: "bulletins RATP septembre 1974 et janvier 1975"
+  dimensions:
+    written: false
+    length_m: 20
+    width_m: 10
+    facts: [hl_084]
+    rule: "emprise type supposée 20 x 10 m : aucune dimension écrite"
+  position:
+    access: {display_name: "Place Clemenceau", number: 1}
+    platforms: {station: champs_elysees_clemenceau, line: M1}
+    placement: long
+    facts: [dlb_eq_009, dlb_eq_016, dlb_eq_018]
+    text: "débouché vers un terre-plein de l'avenue des Champs-Élysées par un escalier mécanique compact (écrit) ; la coupe la montre au-dessus de la station 13 (observation) ; placée le long des quais L1 au droit de la sortie 1 Place Clemenceau : rapprochement supposé"
+  floor_level:
+    relative_platform: {line: M1, dz: 2.0, sigma_deviation: 0.5, method: "différence de deux cotes du même article (29,05 - 27,05), repère non écrit"}
+    reason: "« une salle supérieure, la salle des contrôles (niveau 29,05) » et quais L1 « à la cote 27,05 » (1975) ; 5,23 m au-dessus de la salle intermédiaire (écrit par les cotes)"
+    facts: [hl_081, hl_084, dlb_eq_006]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements: []
+  note: "Quais L13 à 12,80 m environ sous le sol (hl_085) : contrôle seulement (sol vers 32,85 dans le repère des cotes, déduit)."
+
+# ------------------------------------------------------------------ Miromesnil (fiche data/interim/hubs/propositions/miromesnil.yaml)
+# Pôle sans intérieur exporté, « reconstitué d'après des textes » (D-026, complément). Bulletin RATP mai-juillet 1973 : texte
+# et planche cotée (repère non écrit, jamais converti) : seules les différences servent, ajoutées au quai M9 du modèle
+# (25,31 sur la planche). Le modèle n'a pas de quai M13.
+- id: mir_salle_billets_1973
+  hub: miromesnil
+  station: miromesnil
+  display_name: salle des billets de 1973 (au-dessus du prolongement de la station de la ligne 9)
+  entity: null
+  state: existing
+  dates: ["travaux de 1971-1973 (correspondance avec la ligne 13 prolongée)"]
+  facts: [hl_069, hl_073, dla_eq_034, dla_eq_041, dla_eq_042, dla_eq_047]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  dimensions:
+    written: false
+    length_m: 20
+    width_m: null
+    facts: [hl_069]
+    rule: "emprise supposée : longueur type 20 m, largeur de la bande des quais M9 du modèle ; la planche n'est pas mesurée"
+  position:
+    access: {display_name: "Avenue Percier", number: 1}
+    platforms: {station: miromesnil, line: M9}
+    placement: footprint_platforms
+    anchor: access
+    assumed: true
+    relation: "au-dessus du prolongement de la station de la ligne 9 (écrit)"
+    facts: [hl_069, dla_eq_034]
+    text: "« une salle des billets (niveau 28,60), au-dessus du prolongement de la station » ; deux débouchés aux angles de la rue La Boétie et des avenues Percier et Delcassé (écrit) ; centrée en long au droit de la sortie 1 Avenue Percier (supposé)"
+  floor_level:
+    relative_platform: {line: M9, dz: 3.29, sigma_deviation: 0.5, method: "différence de deux cotes de la même planche (28,60 - 25,31), repère non écrit"}
+    reason: "salle des billets au niveau 28,60 (texte et planche), quai M9 à 25,31 (planche) ; recoupé par l'escalier mécanique de 3 m vers les salles d'échanges (25,60)"
+    facts: [hl_069, dla_eq_041, dla_eq_039]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "hauteur écrite 2,37 m (plafond 30,97, sol 28,60, planche de 1973 ; dla_eq_042, dla_eq_047) : non appliquée à l'objet, car sous le minimum de réalisme de pipeline.checks (dimension_salle_hauteur, 2,5 m, valeur type) ; hauteur sous plafond type gardée, dite supposée ; écart signalé, rien forcé"
+    - "rue La Boétie à 32,35 sur la même coupe : 3,75 m au-dessus du sol de la salle ; contrôle contre le relief IGN aux sorties (rapporté au tracé des sorties, non corrigé)"
+    - "texte : 3 m au-dessus des salles d'échanges ; planche : 3,29 m au-dessus du quai M9 (les salles d'échanges sont à 0,29 m au-dessus du quai sur la planche)"
+
+- id: mir_salle_echanges_nord
+  hub: miromesnil
+  station: miromesnil
+  display_name: salle d'échanges nord (au-dessus de la station de la ligne 13)
+  entity: null
+  state: existing
+  dates: ["1973"]
+  facts: [hl_070, dla_eq_031, dla_eq_038, dla_eq_048]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  dimensions:
+    written: false
+    length_m: 15
+    width_m: 8
+    facts: [hl_070]
+    rule: "emprise type supposée 15 x 8 m : aucune dimension écrite"
+  position:
+    to: north
+    at_right_of: {line: M13}
+    platforms: {station: miromesnil, line: M9}
+    placement: long
+    facts: [hl_070, hl_072, dla_eq_031]
+    text: "« deux salles d'échanges (niveau 25,60), au-dessus de la station de la ligne n° 13 », reliées aux quais M9 par de courts couloirs à niveau (écrit) ; une de chaque côté des voies M9 (déduit) ; côté nord, au droit des voies M13 du modèle (supposé)"
+  floor_level:
+    relative_platform: {line: M9, dz: 0.29, sigma_deviation: 0.3, method: "différence de deux cotes de la même planche (25,60 - 25,31), repère non écrit"}
+    reason: "salles d'échanges au niveau 25,60, quai M9 à 25,31 (planche de 1973)"
+    facts: [hl_070, dla_eq_038, dla_eq_039]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "texte : salles « au niveau » des quais M9 ; planche : 0,29 m au-dessus (25,60 contre 25,31) : la différence des cotes est prise, le désaccord gardé"
+    - "quai M9 - quai M13 : 5,96 m (cotes de quai), 5,98 m (cotes de roulement), 6,25 m (salle 25,60 - quai M13 19,35, égal à l'escalier mécanique) ; le modèle des voies en met beaucoup moins (rapporté, non corrigé)"
+
+- id: mir_salle_echanges_sud
+  hub: miromesnil
+  station: miromesnil
+  display_name: salle d'échanges sud (au-dessus de la station de la ligne 13)
+  entity: null
+  state: existing
+  dates: ["1973"]
+  facts: [hl_070, dla_eq_031, dla_eq_038, dla_eq_048]
+  source_ids: [histolab_ratp_per001_197305]
+  caption_source: "bulletin RATP mai-juillet 1973"
+  dimensions:
+    written: false
+    length_m: 15
+    width_m: 8
+    facts: [hl_070]
+    rule: "emprise type supposée 15 x 8 m : aucune dimension écrite"
+  position:
+    to: south
+    at_right_of: {line: M13}
+    platforms: {station: miromesnil, line: M9}
+    placement: long
+    facts: [hl_070, hl_072, dla_eq_031]
+    text: "voir la salle nord ; côté sud, au droit des voies M13 du modèle (supposé)"
+  floor_level:
+    relative_platform: {line: M9, dz: 0.29, sigma_deviation: 0.3, method: "différence de deux cotes de la même planche (25,60 - 25,31), repère non écrit"}
+    reason: "salles d'échanges au niveau 25,60, quai M9 à 25,31 (planche de 1973)"
+    facts: [hl_070, dla_eq_038, dla_eq_039]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "texte : salles « au niveau » des quais M9 ; planche : 0,29 m au-dessus (25,60 contre 25,31) : la différence des cotes est prise, le désaccord gardé"
+
+- id: mir_salle_recettes_1963
+  hub: miromesnil
+  station: miromesnil
+  display_name: salle des recettes en mezzanine de 1963 (côté rue de Miromesnil)
+  entity: null
+  state: existing
+  dates: ["1963 (bulletin 1963) ; accès reconstruits en 1958 et 1960 selon le bulletin 1974"]
+  facts: [dla_eq_024, dla_eq_025, dla_eq_026, dla_eq_027, dla_eq_028]
+  source_ids: [histolab_ratp_per001_196309, histolab_ratp_per001_197411]
+  caption_source: "bulletins RATP septembre 1963 et novembre 1974"
+  dimensions:
+    written: true
+    length_m: 19.2
+    width_m: 10.3
+    facts: [dla_eq_024, dla_eq_025]
+    text: "« une salle des recettes, en mezzanine, aux dimensions normales, 19,20 X 10,30 » (1963) ; anciennement 7,50 x 8,50 m ; orientation non écrite"
+  position:
+    access: {display_name: "Rue de La Boétie côté des n° impairs", number: 3}
+    platforms: {station: miromesnil, line: M9}
+    placement: long
+    facts: [dla_eq_027, dla_eq_028, dla_eq_029]
+    text: "entrée en pan coupé à l'angle Miromesnil / La Boétie et deux escaliers sur le trottoir impair de la rue La Boétie (écrit) ; sortie 3 du modèle (rapprochement supposé) ; placée le long des quais M9 au droit de cette sortie (supposé)"
+  floor_level:
+    level: -1
+    reason: "« en mezzanine » (écrit) : entre la rue et les quais M9 ; level -1 supposé, aucune cote écrite"
+    facts: [dla_eq_024]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "date des nouveaux accès : 1963 (bulletin 1963) ou 1958 et 1960 (bulletin 1974, dla_eq_049)"
+  note: "Existence actuelle non écrite (aucun texte récent) : supposée."
+
+# ------------------------------------------------------------------ Odéon, station du pôle Saint-Michel - Notre-Dame (fiche data/interim/hubs/propositions/odeon.yaml)
+- id: ode_palier_commun
+  hub: saint_michel_notre_dame
+  place: false
+  rationale: "le modèle n'a aucun quai à Odéon (ni M4 ni M10) et OSM n'y décrit aucun espace intérieur : aucune bande de référence pour placer le palier, aucun bout pour ses liaisons ; à placer quand les quais d'Odéon seront dans le modèle"
+  station: odeon
+  display_name: palier commun des quais M4 et du quai M10 direction Gare d'Austerlitz
+  entity: null
+  state: existing
+  dates: ["couloir et escalier mécanique de sortie mis en service le 15 mai 1972"]
+  facts: [dlc_eq_005, dlc_eq_006, dlc_eq_007]
+  source_ids: [histolab_ratp_per001_197206]
+  caption_source: "bulletin RATP juin-juillet 1972"
+  dimensions:
+    written: false
+    length_m: 15
+    width_m: 8
+    facts: [dlc_eq_005]
+    rule: "emprise type supposée 15 x 8 m : aucune dimension écrite"
+  position:
+    to: east
+    platforms: {station: odeon, line: M10}
+    placement: long
+    facts: [dlc_eq_006]
+    text: "relié de niveau au quai M10 direction Austerlitz (écrit) ; position en plan non écrite"
+  floor_level:
+    relative_platform: {line: M10, dz: 0.0, sigma_deviation: 0.5, method: "« de niveau » avec le quai M10 direction Austerlitz (écrit)"}
+    reason: "galerie de niveau vers le quai M10 direction Austerlitz ; quais M10 à 6,37 m et quais M4 à 11,20 m sous le sol (même phrase)"
+    facts: [dlc_eq_006, dlc_eq_001, dlc_eq_002]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "quais M4 - quais M10 : 4,83 m écrits (11,20 - 6,37, même phrase) ; le modèle des voies met les rails M10 et M4 d'Odéon à 0,3 m l'un de l'autre (rapporté, non corrigé)"
+    - "escaliers de 22 et 27 marches pour une même dénivelée de 4,83 m : marches de 22 et 18 cm ; les deux nombres sont gardés"
+
+# ------------------------------------------------------------------ Saint-Lazare (fiche data/interim/hubs/propositions/saint_lazare_opera.yaml)
+- id: sl_salle_caumartin_m12
+  hub: saint_lazare_auber_opera
+  station: saint_lazare
+  display_name: salle des billets de la ligne 12 côté rue Caumartin (1974)
+  entity: null
+  state: existing
+  dates: ["mise en service le 10 juin 1974"]
+  facts: [slo_eq_030, slo_eq_031, slo_eq_032]
+  source_ids: [histolab_ratp_per001_197409]
+  caption_source: "bulletin RATP septembre 1974"
+  dimensions:
+    written: false
+    length_m: 20
+    width_m: 10
+    facts: [slo_eq_030]
+    rule: "emprise type supposée 20 x 10 m : aucune dimension écrite"
+  position:
+    access: {display_name: "Rue de Caumartin", number: 10}
+    platforms: {station: saint_lazare, line: M12}
+    placement: at_beyond
+    facts: [slo_eq_030, slo_eq_031, slo_eq_032]
+    text: "côté rue Caumartin, en haut des escaliers existants à cette extrémité de la station ; trois débouchés sur la rue Saint-Lazare (écrit) ; au-delà du bout est des quais M12, vers la sortie 10 Rue de Caumartin (supposé)"
+  floor_level:
+    level: -1
+    reason: "« en haut des escaliers existants » (écrit) : salle au-dessus des quais, sous la rue ; level -1 supposé, aucune cote écrite"
+    facts: [slo_eq_030]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements: []
+  note: "Aucune salle OSM à cette extrémité des quais M12 (seulement un petit local et les escaliers de la sortie 10)."
+
+# ------------------------------------------------------------------ Réaumur - Sébastopol (fiche data/interim/hubs/propositions/reaumur_sebastopol.yaml)
+- id: rs_salle_billets_1904
+  hub: reaumur_sebastopol
+  place: false
+  rationale: "position le long de la rue Réaumur non écrite (entrée rue de Palestro) et niveau non écrit (seulement « au-dessus du souterrain ») ; les salles du level -1 d'OSM ne sont rapprochées avec sûreté ni par leur position (l'une est au pied des escaliers de la sortie Rue Saint-Denis) ni par leurs dimensions (15 x 14 m et 47 x 23 m contre 17,20 x 8 m) ; identité avec la salle actuelle non écrite : entrée gardée pour ce qui est écrit, rien n'est dessiné"
+  station: reaumur_sebastopol
+  display_name: salle de distribution des billets de 1904 (sous la chaussée de la rue Réaumur)
+  entity: null
+  state: existing
+  dates: ["1904 (état décrit en 1908)", "salle de distribution rénovée plus tard (date non écrite)"]
+  facts: [bvd_eq_022, bvd_eq_023, bvd_eq_024, bvd_eq_025, m3_093]
+  source_ids: [archiveorg_lechemindefermt00biengoog, wikipedia_fr]
+  caption_source: "Le chemin de fer métropolitain de Paris (1908) ; Wikipédia"
+  dimensions:
+    written: true
+    length_m: 17.2
+    width_m: 8
+    facts: [bvd_eq_022]
+    text: "« Cette salle mesure 17,20 m. suivant l'axe du tracé, sur 8 mètres » (1908)"
+  position:
+    platforms: {station: reaumur_sebastopol, line: M3}
+    placement: long
+    facts: [bvd_eq_024, bvd_eq_025]
+    text: "« sous la chaussée de la rue Réaumur, au-dessus du souterrain » ; entrée rue de Palestro, deux escaliers de 1,80 m puis couloir commun de 3,30 m (écrit) ; position en long non écrite"
+  floor_level:
+    level: -1
+    reason: "au-dessus du souterrain de la ligne 3, sous la chaussée (écrit) ; aucune cote ni dénivelée écrite"
+    facts: [bvd_eq_024]
+  height: pieton_salle_billets_hauteur_sous_plafond
+  disagreements:
+    - "hauteur écrite 2,20 m (1908, bvd_eq_023) : sous le minimum de réalisme des contrôles (2,5 m, valeur type) ; non appliquée si la salle était placée"

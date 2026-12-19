@@ -21,6 +21,8 @@ export interface PointProfile {
   /** anchor index (manifeste.ancrages): vertex supported by a published fact */
   anchor: number | null;
   object: MapObject | null;
+  /** index of the vertex in the object (-1: graph node without an object) */
+  k: number;
 }
 
 export interface Profile {
@@ -170,7 +172,8 @@ export function computeProfile(of: Data, g: Graph, line: string): Profile | null
       sigma: o ? atVertex(o.sg, k) ?? o.s : null,
       method: me,
       anchor: an != null && an >= 0 ? an : null,
-      object: o
+      object: o,
+      k: o ? k : -1
     });
   };
   for (const e of stages) {
@@ -244,6 +247,35 @@ export function pointA(p: Profile, s: number): PointProfile {
   return Math.abs(p.points[lo].s - s) <= Math.abs(p.points[hi].s - s) ? p.points[lo] : p.points[hi];
 }
 
+// ---------------------------------------------------------------- Paris streets above the rails
+
+/** Mentions « sous la rue de Rivoli », « croise le boulevard de Sébastopol », « au-dessus du boulevard de Grenelle »,
+ * computed by pipeline.export.street_profile (geometric inference, Paris only): per object, runs of vertices
+ * [k0, k1, sentence index, ...]. Optional file: without it, the tooltip has no street name. */
+export interface Streets {
+  sentences: string[];
+  objects: Record<string, number[]>;
+}
+
+export async function loadStreets(of: Data): Promise<Streets | null> {
+  const f = of.manifest.street_profile?.file;
+  if (!f) return null;
+  try {
+    const r = await fetch(`${import.meta.env.BASE_URL}data/${f}`);
+    return r.ok ? ((await r.json()) as Streets) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function streetA(r: Streets | null, p: PointProfile): string | null {
+  if (!r || !p.object || p.k < 0) return null;
+  const v = r.objects[p.object.id];
+  if (!v) return null;
+  for (let i = 0; i + 2 < v.length; i += 3) if (p.k >= v[i] && p.k < v[i + 1]) return r.sentences[v[i + 2]] ?? null;
+  return null;
+}
+
 // ---------------------------------------------------------------- panneau
 
 const SVG = 'http://www.w3.org/2000/svg';
@@ -274,6 +306,7 @@ export class PanelProfile {
   private size = '';
   private cursor: SVGGElement | null = null;
   private scale: {x: (s: number) => number; y: (z: number) => number; sOf: (x: number) => number} | null = null;
+  private streets: Streets | null = null;
 
   constructor(private readonly root: HTMLElement, private readonly of: Data, private readonly g: Graph, private readonly callbacks: CallbacksProfile) {
     root.replaceChildren();
@@ -305,6 +338,14 @@ export class PanelProfile {
       '<span><svg viewBox="0 0 30 6" aria-hidden="true"><line x1="1" x2="29" y1="3" y2="3" class="l" stroke-dasharray="7 4"/></svg>converted or interpolated</span>' +
       '<span><svg viewBox="0 0 30 6" aria-hidden="true"><line x1="1" x2="29" y1="3" y2="3" class="l" stroke-dasharray="1.5 3"/></svg>typical value (estimated)</span>' +
       '<span><i class="bande"></i>± σ</span><span><i class="losange"></i>published fact</span><span><i class="sol"></i>ground (IGN DEM)</span>';
+    if (of.manifest.street_profile) {
+      const r = document.createElement('span');
+      r.className = 'profil-rues';
+      r.textContent = 'street name: inferred from the map, Paris only';
+      r.title = `The name of the street above the rail (« sous la rue… », « croise… », « au-dessus du boulevard… ») is a ${of.manifest.street_profile.method}. Nothing is shown when the rule is not certain (under buildings, outside Paris).`;
+      legend.append(r);
+      void loadStreets(of).then(x => (this.streets = x));
+    }
     head.append(title, this.choice, this.resume, legend, close);
     this.frame = document.createElement('div');
     this.frame.className = 'profil-cadre';
@@ -539,7 +580,8 @@ export class PanelProfile {
     l('', `rail ${fr(q.z, 1)} m NGF${q.sigma != null ? ` ± ${fr(q.sigma, 1)} m` : ''}${q.zsol != null ? ` · sol ${fr(q.zsol, 1)} m` : ''}`);
     l('', `${CAPTION_METHOD[q.method] ?? (q.method || 'méthode non renseignée')}`);
     if (an) l('', `supported by a published fact [${an.facts.map(f => f.id).join(', ')}]`);
-    l('note', `km ${fr(q.s / 1000, 2)}${st && Math.abs(st.s - q.s) < 400 ? ` · près de ${st.display_name}` : ''}`);
+    const street = streetA(this.streets, q);
+    l('note', `km ${fr(q.s / 1000, 2)}${street ? ` · ${street}` : ''}${st && Math.abs(st.s - q.s) < 400 ? ` · près ${/^[AÀÂEÉÈÊIÎOÔUY]/i.test(st.display_name) ? 'd’' : 'de '}${st.display_name}` : ''}`);
     this.reading.hidden = false;
     const larg = this.reading.offsetWidth;
     this.reading.style.left = `${Math.min(this.frame.clientWidth - larg - 6, xx + 12)}px`;

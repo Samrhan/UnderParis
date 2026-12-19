@@ -1,0 +1,49 @@
+# Entités proposées par le lecteur de documents, lot apport_avp_l14n_livret3
+# (Société du Grand Paris, AVP du maître d'ouvrage des lignes 14 Nord, 16, 17 Sud, livret 3, 16 juin 2017).
+# ENTITES.yaml ne contient que les entités du pôle Châtelet-Les Halles : aucune ne convient.
+# Dans le .jsonl, `entites` reste vide ; la note de chaque fait porte « entites_proposees=[...] ».
+# `station` : identifiant de station du modèle quand il existe. « Puits Pleyel » (légendes des figures 26, 95-97) = puits Cachin (OA 632).
+source_id: apport_170616_avp_du_maitre_d_ouvrage_lignes_14_16_17_sud_livret_3
+proposed_entities:
+- id: l14n_ligne
+  display_name: "Ligne 14 Nord, tronçon 5a (puits Cachin – Saint-Denis Pleyel – OA 332)"
+  type: line
+  alias: ["Ligne 14 Nord", "L14", "ligne 14"]
+  station: null
+  facts: [apport_avp_l14n_livret3_p9_1, apport_avp_l14n_livret3_p9_2, apport_avp_l14n_livret3_p9_3, apport_avp_l14n_livret3_p9_4, apport_avp_l14n_livret3_p9_5, apport_avp_l14n_livret3_p9_6, apport_avp_l14n_livret3_p50_1, apport_avp_l14n_livret3_p11_1, apport_avp_l14n_livret3_p11_2, apport_avp_l14n_livret3_p11_3, apport_avp_l14n_livret3_p27_1, apport_avp_l14n_livret3_p27_2, apport_avp_l14n_livret3_p27_3, apport_avp_l14n_livret3_p27_4, apport_avp_l14n_livret3_p27_5, apport_avp_l14n_livret3_p27_6, apport_avp_l14n_livret3_p6_1, apport_avp_l14n_livret3_p29_1, apport_avp_l14n_livret3_p29_2, apport_avp_l14n_livret3_p29_3, apport_avp_l14n_livret3_p29_4, apport_avp_l14n_livret3_p29_5, apport_avp_l14n_livret3_p29_6, apport_avp_l14n_livret3_p29_7, apport_avp_l14n_livret3_p29_8, apport_avp_l14n_livret3_p29_9, apport_avp_l14n_livret3_p65_1, apport_avp_l14n_livret3_p89_2, apport_avp_l14n_livret3_p90_10, apport_avp_l14n_livret3_p91_1, apport_avp_l14n_livret3_p93_1, apport_avp_l14n_livret3_p93_3, apport_avp_l14n_livret3_p93_4]
+- id: l14n_gare_saint_denis_pleyel
+  display_name: "Gare Saint-Denis Pleyel (ligne 14)"
+  type: rail_station
+  alias: ["Saint-Denis Pleyel", "33SDP", "gare Saint-Denis Pleyel"]
+  station: saint_denis_pleyel
+  facts: [apport_avp_l14n_livret3_p11_1, apport_avp_l14n_livret3_p27_1, apport_avp_l14n_livret3_p27_2, apport_avp_l14n_livret3_p27_3, apport_avp_l14n_livret3_p29_3, apport_avp_l14n_livret3_p29_4, apport_avp_l14n_livret3_p29_6, apport_avp_l14n_livret3_p29_9, apport_avp_l14n_livret3_p22_1, apport_avp_l14n_livret3_p65_1]
+- id: l16_17_gare_saint_denis_pleyel
+  display_name: "Gare Saint-Denis Pleyel (lignes 16 et 17)"
+  type: rail_station
+  alias: ["Saint-Denis Pleyel L16/17"]
+  station: saint_denis_pleyel
+  facts: [apport_avp_l14n_livret3_p32_1]
+- id: l14n_arriere_gare_saint_denis_pleyel
+  display_name: "Arrière-gare L14 de Saint-Denis Pleyel (gare – OA 332)"
+  type: track
+  alias: ["arrière-gare de Saint-Denis Pleyel"]
+  station: saint_denis_pleyel
+  facts: [apport_avp_l14n_livret3_p11_2, apport_avp_l14n_livret3_p27_4, apport_avp_l14n_livret3_p27_5, apport_avp_l14n_livret3_p27_6, apport_avp_l14n_livret3_p29_8]
+- id: l14n_oa632_puits_cachin
+  display_name: "Puits Cachin (OA 632), puits RATP du prolongement Saint-Lazare – Mairie de Saint-Ouen"
+  type: access_technique
+  alias: ["OA 632", "puits Cachin", "Puits Pleyel", "OA Cachin"]
+  station: null
+  facts: [apport_avp_l14n_livret3_p11_1, apport_avp_l14n_livret3_p27_1, apport_avp_l14n_livret3_p27_2, apport_avp_l14n_livret3_p29_5, apport_avp_l14n_livret3_p29_6, apport_avp_l14n_livret3_p91_1, apport_avp_l14n_livret3_p93_1, apport_avp_l14n_livret3_p93_2, apport_avp_l14n_livret3_p93_3, apport_avp_l14n_livret3_p93_4]
+- id: l14n_oa631
+  display_name: "Ouvrage annexe OA 631 (commun L14 et L15)"
+  type: access_technique
+  alias: ["OA 631", "OA631", "puits OA 631"]
+  station: null
+  facts: [apport_avp_l14n_livret3_p29_1, apport_avp_l14n_livret3_p29_2, apport_avp_l14n_livret3_p29_7, apport_avp_l14n_livret3_p65_1, apport_avp_l14n_livret3_p89_1, apport_avp_l14n_livret3_p89_2, apport_avp_l14n_livret3_p90_1, apport_avp_l14n_livret3_p90_2, apport_avp_l14n_livret3_p90_3, apport_avp_l14n_livret3_p90_4, apport_avp_l14n_livret3_p90_5, apport_avp_l14n_livret3_p90_6, apport_avp_l14n_livret3_p90_7, apport_avp_l14n_livret3_p90_8, apport_avp_l14n_livret3_p90_9, apport_avp_l14n_livret3_p90_10, apport_avp_l14n_livret3_p90_11, apport_avp_l14n_livret3_p90_12]
+- id: l14n_oa332
+  display_name: "Ouvrage annexe OA 332 (commun L14 et L16/17, puits d'entrée du tunnelier L14)"
+  type: access_technique
+  alias: ["OA 332", "OA332", "puits OA 332"]
+  station: null
+  facts: [apport_avp_l14n_livret3_p11_2, apport_avp_l14n_livret3_p27_5, apport_avp_l14n_livret3_p29_7, apport_avp_l14n_livret3_p65_1, apport_avp_l14n_livret3_p74_1, apport_avp_l14n_livret3_p74_2, apport_avp_l14n_livret3_p74_3, apport_avp_l14n_livret3_p75_1, apport_avp_l14n_livret3_p75_2, apport_avp_l14n_livret3_p75_3, apport_avp_l14n_livret3_p75_4, apport_avp_l14n_livret3_p75_5, apport_avp_l14n_livret3_p75_6, apport_avp_l14n_livret3_p75_7, apport_avp_l14n_livret3_p75_8, apport_avp_l14n_livret3_p75_9, apport_avp_l14n_livret3_p75_10]

@@ -1,0 +1,249 @@
+# Sources nouvelles déclarées par le documentaliste, lot « etoile_interieur » (intérieur du pôle Charles de Gaulle - Étoile).
+# Consultation : 2026-12-13. Conventions : voir documentaliste_poles.yaml.
+# acces / etat_acces : ok / inaccessible (robots.txt, refus du serveur) / introuvable / non-en-ligne (référence seulement).
+# Sources déjà déclarées et réutilisées par ce lot (non redéclarées) : wikipedia_fr, wikipedia_en,
+#   wikipedia_fr:Gare de Charles-de-Gaulle - Étoile, archiveorg_lechemindefermt01biengoog, archiveorg_lechemindefermt00biengoog,
+#   archiveorg_mmoires92frangoog, hal_craup_3334_rer_a, ratp_fr_pages_rer_a (inaccessible, 403, confirmé le 2026-12-13).
+sources:
+- id: archiveorg_le-genie-civil-vol-37
+  title: 'A. Dumas, « Le Métropolitain de Paris », Le Génie civil, t. XXXVII (1900), p. 200-205, fig. 11 à 13'
+  url: https://archive.org/details/le-genie-civil-vol-37
+  format: texte OCR (djvu.txt) + image de page
+  license: domaine public probable (revue de 1900) ; aucune licence déclarée sur archive.org, traitée comme inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 94ca1826c69dab3f985d24007fee3514a2bec35869fa18cd55b7203e380797e9
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_le-genie-civil-vol-37/djvu.txt
+  files_annexes:
+  - file: data/raw/archiveorg_le-genie-civil-vol-37/page_n276.jpg
+    sha256: e1daaa16cf84855b99c35fa373591ce8e63d283e9342a906c2aa210bb58fe44b
+    note: page imprimée 204 (vue n276, 6173 x 8092 px) ; fig. 13 « Plan des voies et des stations sous la place de l'Étoile »
+  - file: data/raw/archiveorg_le-genie-civil-vol-37/page_numbers.json
+    sha256: 463672418e087ed3a7c2d5eb907ed21a9aba1fb73551938fe28a9022c56e9d2a
+    note: 'attention : leafNum de ce fichier décalé de 12 vues par rapport à /page/nX (p. 204 = n276)'
+  perimeter: Étoile, lignes 1, 2 (embranchement Dauphine) et 6 (2 Sud), état 1900
+  expected_contribution: plans
+  interest: 'Plan à l''échelle (fig. 13, 1900) des voies et des stations sous la place : station M2 sous l''av. de Wagram contre la station double
+    M1/M6, boucle M6, raccordements ; texte : 16 m de la chaussée au rail à la traversée M2 (p. 204). Pas de couloirs piétons dessinés. Même figure
+    sur Commons (commons_etoile_plan_voies).'
+  useful_pages: p. 203 (boucle et station juxtaposée), p. 204 (fig. 11-13, 16 m), p. 205 (trois stations = une seule)
+- id: commons_etoile_plan_voies
+  title: 'Wikimedia Commons : « Plan des voies et des stations sous la place de l''Étoile » (Dumas 1900, Génie civil 37, p. 204, fig. 13)'
+  url: https://commons.wikimedia.org/wiki/File:Plan_des_voies_et_des_stations_sous_la_place_de_l%27%C3%89toile.jpg
+  format: HTML (page de fichier) ; image non obtenue
+  license: domaine public (Public Domain Mark 1.0, indiqué sur la page)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 6e22a7e151677cd7effd6c6014ab9680033e3d3a33c40c3978fb655198079e11
+  access: ok
+  access_state: ok (page) ; image refusée (upload.wikimedia.org répond 429 à l'agent du projet, non contourné)
+  file: data/raw/docs/commons_etoile_plan_voies/file_page.html
+  expected_contribution: plans
+  interest: Même figure que archiveorg_le-genie-civil-vol-37 p. 204, obtenue là sur l'image de la page. Licence explicite domaine public.
+- id: commons_etoile_plan_1903
+  title: 'Wikimedia Commons : « Traversée de la Place de l''Étoile. Plan général » (Hervieu 1903, pl. III, fig. 2)'
+  url: https://commons.wikimedia.org/wiki/File:Travers%C3%A9e_de_la_Place_de_l%27%C3%89toile._Plan_g%C3%A9n%C3%A9ral.jpg
+  format: HTML (page de fichier) ; image (2355 x 2295 px, 1,1 Mo) non obtenue
+  license: domaine public (Public Domain Mark 1.0, indiqué sur la page)
+  republishable: yes
+  date: '2026-12-13'
+  sha256: 93947902ab93c9826d050d9f8f207a7d7bbfb7e10282cf9e915e7a879c8cd20c
+  access: ok
+  access_state: ok (page) ; image refusée (429, non contourné). Dans le scan archive.org de l'ouvrage (archiveorg_lechemindefermt01biengoog,
+    vue 284) la planche pliée est coupée et la fig. 2 manque.
+  file: data/raw/docs/commons_etoile_plan_1903/file_page.html
+  expected_contribution: plans
+  interest: Plan des tunnels sous la place en 1903 (nord en bas), ligne 2 Sud en boucle, ligne 2 Nord passant sous les autres. Source ouverte d'un
+    tracé réel des ouvrages de 1900-1903 (voies et stations, pas les couloirs actuels).
+- id: commons_etoile_cat
+  title: 'Wikimedia Commons : catégories « Charles de Gaulle - Étoile (Paris Metro) » et « Gare de Charles-de-Gaulle - Étoile »'
+  url: https://commons.wikimedia.org/wiki/Category:Charles_de_Gaulle_-_%C3%89toile_(Paris_Metro)
+  format: HTML
+  license: pages CC BY-SA ; chaque photo a sa licence (souvent CC BY-SA 4.0), non vérifiée une à une
+  republishable: non
+  date: '2026-12-13'
+  sha256: a5f054df113cd23de527d262681fb37e36fc9af29d418ec46b18f37b65101554
+  access: ok
+  access_state: ok (listes) ; images non téléchargées (429 sur upload.wikimedia.org)
+  file: data/raw/docs/commons_etoile_cat/cat_metro.html
+  files_annexes:
+  - file: data/raw/docs/commons_etoile_cat/cat_rer.html
+    sha256: e14a4d0845015f886e7d8e93a03da25ceb9fdab2a3dfdec3210b6dc984301fa3
+  expected_contribution: texte descriptif
+  interest: 'Une quarantaine de photos de couloirs (« Couloir Station Charles Gaulle ... », 2022 et 2026, côtés VIII, XVI, XVII) et deux plans
+    anciens ; légendes génériques sans indication de tronçon. Aucun plan ni coupe moderne. Utile seulement pour une lecture de la signalétique
+    photo par photo (non faite).'
+- id: rera_leblog_entre_les_lignes_14
+  title: 'Blog RER A, « Entre les lignes #14 » (5 août 2019) : chantier de Charles de Gaulle - Étoile'
+  url: https://rera-leblog.fr/entre-les-lignes-14/
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  date_document: '2019-08-05'
+  sha256: af3a6d697fdf08bb6347727cb45efdc45fc65d82bb78e2ca3a6bc1a3b6105767
+  access: ok
+  access_state: ok
+  file: data/raw/docs/rera_leblog_entre_les_lignes_14/page.html
+  expected_contribution: texte descriptif
+  interest: Salle des échanges Friedland → quai RER direction ouest (2 escaliers mécaniques) ; petit couloir salle Carnot → quai M1 direction La
+    Défense. 2 faits.
+- id: balancetonascenseur_etoile
+  title: 'Balance Ton Ascenseur : ascenseurs de Charles de Gaulle - Étoile (textes de localisation des données IDFM « état des ascenseurs »)'
+  url: https://balancetonascenseur.fr/station/Charles%20de%20Gaulle%20-%20%C3%89toile
+  format: HTML
+  license: non précisée (site tiers ; données IDFM, dont le jeu « État des ascenseurs » porte la licence « notspecified » sur data.gouv.fr)
+  republishable: non
+  date: '2026-12-13'
+  sha256: e4c842800ad4358e8707d5965925e75111bcf1c02ae5e842eb400ac0935be9ae
+  access: ok
+  access_state: ok
+  file: data/raw/docs/balancetonascenseur_etoile/page.html
+  expected_contribution: texte descriptif
+  interest: Quatre ascenseurs décrits en clair (milieu du quai RER ouest vers M1/M6 ; avant du quai RER est vers M1/M6 et sorties 5-8 ; sortie 5
+    Carnot au bout d'un couloir ; salle d'échange entre les quais RER). Seule source lisible de ces textes, ratp.fr et le portail IDFM étant
+    fermés. 4 faits.
+- id: web_sortiraparis_etoile_340514
+  title: 'Sortiraparis, « Transformation of Charles de Gaulle–Étoile station on the RER A line: several platform entrances closed » (mis à jour le 27 janvier 2026)'
+  url: https://www.sortiraparis.com/en/news/in-paris/articles/340514-the-charles-de-gaulle-etoile-station-is-undergoing-renovations-on-the-rer-a-line-resulting-in-multiple-platform-access-points-being-closed
+  format: HTML
+  license: non précisée (presse)
+  republishable: non
+  date: '2026-12-13'
+  date_document: '2026-01-27'
+  sha256: 3df9e017f8c5d4d18b000e36108a01dcbf7f23d983e805dd25376a0cba0024dc
+  access: ok
+  access_state: ok
+  file: data/raw/docs/web_sortiraparis_etoile_340514/page_en.html
+  expected_contribution: texte descriptif
+  interest: Reprend le calendrier RATP 2026-2030 (couloirs principaux vers M1 et M6, salle Friedland, « couloir urbain »). 2 faits.
+- id: datagouv_accessibilite_etoile
+  title: 'data.gouv.fr : fiches (API) des jeux « Accessibilité en gare » et « État des ascenseurs » (IDFM), « Accessibilité des gares » et « Équipements d''élévatique en gare » (SNCF)'
+  url: https://www.data.gouv.fr/api/1/datasets/accessibilites-en-gare/
+  format: JSON (métadonnées seulement)
+  license: 'métadonnées data.gouv.fr ; jeux : IDFM « Accessibilité en gare » Licence Mobilités (lov2), IDFM « État des ascenseurs » non précisée,
+    SNCF ODbL'
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9f3382dc213214bdb1b719188e83a54e4c0627eb1f3cc43fbd6993eb062449e7
+  access: ok (fiches) ; données inaccessibles
+  access_state: inaccessible
+  file: data/raw/docs/datagouv_accessibilite_etoile/accessibilites-en-gare.json
+  files_annexes:
+  - file: data/raw/docs/datagouv_accessibilite_etoile/etat-des-ascenseurs.json
+    sha256: c1c68f29ce7237e65163a01bc2a502de6827c72f0273fa2ac9a1e7477bb04625
+  - file: data/raw/docs/datagouv_accessibilite_etoile/accessibilite-des-gares.json
+    sha256: 995f4aabf56d54a817312be7f2f4153aceeb9f61cc82e52803e38bd844128e91
+  - file: data/raw/docs/datagouv_accessibilite_etoile/equipements-delevatique-en-gare.json
+    sha256: 83e766976ea8b7b3201d541c91f5f7b7991f377d9cf12a798b32285b0a224f7a
+  note: 'Aucun miroir : les ressources des jeux IDFM pointent vers data.iledefrance-mobilites.fr (/api/explore/..., fermé par robots.txt, D-005) ;
+    celles de la SNCF vers ressources.data.sncf.com/api et eu.ftp.opendatasoft.com (robots.txt : Disallow), et le lien transport.data.gouv.fr
+    /resources/83963/download redirige vers www.data.gouv.fr/api/1/datasets/r/... (interdit par robots.txt). Le GTFS IDFM (lien data.gouv.fr)
+    redirige aussi vers eu.ftp.opendatasoft.com. « Accessibilité en gare » décrit un niveau d''accessibilité par zone d''arrêt (pas de
+    géométrie intérieure) ; « État des ascenseurs » donne pour chaque appareil un texte de localisation (repris par balancetonascenseur_etoile).'
+- id: structurae_etoile_metro
+  title: 'Structurae : Charles de Gaulle - Étoile Metro Station (fiche 20051392)'
+  url: https://structurae.net/en/structures/charles-de-gaulle-etoile-metro-station
+  format: HTML
+  license: texte repris de Wikipédia (CC BY-SA 4.0) ; page Structurae sous conditions propres
+  republishable: non
+  date: '2026-12-13'
+  sha256: 79090066dde22ffe95a419a5a9bf2e7674d42cd1b61c86d9529a60ba61e4e53e
+  access: ok
+  access_state: ok
+  file: data/raw/docs/structurae_etoile_metro/page.html
+  expected_contribution: texte descriptif
+  interest: Aucun apport (copie de l'article Wikipédia EN de 2020, aucune bibliographie).
+- id: parisfr_46d99c3d
+  title: 'Ville de Paris / RATP : affiche des travaux d''été 2021 de la ligne 6 (viaduc)'
+  url: https://cdn.paris.fr/paris/2021/05/21/46d99c3d4b18808e7f83158fcdd74232.pdf
+  format: PDF
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: 54b42c3cf4baef5602f811ac1268bcd4a132b06a438952dda9462ad35034ee5b
+  access: ok
+  access_state: ok
+  file: data/raw/docs/parisfr_46d99c3d/46d99c3d4b18808e7f83158fcdd74232.pdf
+  expected_contribution: texte descriptif
+  interest: Aucun apport (fermeture de la ligne 6 jusqu'à Étoile en juillet 2021 ; rien sur l'intérieur). Remonté par la recherche, gardé pour mémoire.
+- id: ratp_etoile_etat_ascenseurs
+  title: 'RATP : pages « État des ascenseurs du RER A à la station Charles de Gaulle – Étoile » (une douzaine d''URL ITIV_IDFM_C01742_*)'
+  url: https://www.ratp.fr/services/etat-equipement/rer/a/ITIV_IDFM_C01742_A_1666424813/ART_IDFM_58759
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: Chemin autorisé par robots.txt mais le serveur répond 403 à l'agent du projet (et à l'outil de lecture web). Non contourné ; textes
+    équivalents lus sur balancetonascenseur_etoile.
+- id: ratp_etoile_renouveau_2026
+  title: 'RATP : « Le renouveau du RER A : Étoile entre dans une nouvelle ère » (calendrier 2019-2030 par salle : Wagram, Carnot, Friedland, couloir urbain)'
+  url: https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/le-renouveau-du-rer-a-charles-de-gaulle-etoile
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: Même URL que ratp_fr_pages_rer_a (déjà déclarée inaccessible) ; 403 confirmé ce jour. Les extraits du moteur de recherche citent un
+    calendrier par salle (voir rapport) mais n'ont pas pu être vérifiés ; aucun fait n'en est tiré. La consultation d'une copie archivée
+    (web.archive.org) a été refusée par le contrôle des permissions de la session, et n'a pas été tentée autrement.
+- id: bonjour_ratp_etoile
+  title: 'Bonjour RATP : fiches « Gare RER Charles de Gaulle - Étoile » et station de métro'
+  url: https://www.bonjour-ratp.fr/gares/charles-de-gaulle-etoile/
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt de www.bonjour-ratp.fr répond 403 (statut en cache) : hôte considéré fermé.'
+- id: parisselectbook_208656
+  title: 'Paris Select Book : « RER A: Charles de Gaulle-Étoile undergoing work, several platform accesses closed »'
+  url: https://www.parisselectbook.com/en/?p=208656
+  format: HTML
+  license: non précisée
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 403 au premier essai, non retenté.
+- id: gallica_presse_1970_etoile
+  title: 'Gallica (BnF) : presse et revues techniques 1964-1972 sur la gare Étoile du RER'
+  url: https://gallica.bnf.fr/
+  format: divers
+  license: variable
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  note: 'robots.txt de gallica.bnf.fr répond 403 (statut en cache) : hôte considéré fermé.'
+- id: refs_non_en_ligne_etoile_rer
+  title: 'Références citées par Labrunye et Lescure (2020), non trouvées en ligne'
+  url: null
+  format: références
+  license: sous droits
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: non-en-ligne
+  access_state: not_found
+  file: null
+  note: 'Kletsmen et Siano, « Les aménagements des gares centrales du RER A », livret « Charles de Gaulle - Étoile », RATP, juillet 1996 ;
+    « Les nouvelles stations du R.E.R. », Techniques et Architecture n° 2, 32e série, mai 1970, p. 90 ; RATP, Service de presse, « La station
+    de l''Étoile », 20 février 1970 ; Design n° 256, avril 1970 ; archives Pierre Dufau (Cité de l''architecture, 066 IFA 1146/1-3 et 066 IFA
+    433), dont « Étoile : Salle des Billets Friedland-Champs Élysées » (31/01/1967) et « Métro Etoile - Étude 1016 » (4/10/1968).'

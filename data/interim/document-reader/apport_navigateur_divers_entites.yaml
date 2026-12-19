@@ -1,0 +1,47 @@
+# Entités proposées par le lecteur de documents, lot apport_navigateur_divers (apports de l'utilisateur, D-020, D-022).
+# ENTITES.yaml ne couvre que Châtelet-Les Halles : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous ; `station_id` = identifiant de
+# data/interim/document_campaign/stations_modele.txt.
+# Aucun identifiant gdn_* n'avait été proposé par un autre lot (recherche dans data/interim/document-reader/*_entites.yaml).
+sources:
+- apport_garesetconnexions_gdn_dp_2015
+- apport_lebonbon_plus_long_changement
+entities_reused:
+- {id: auber_couloir_opera, proposed_already_by: histolab_rer_a_coupes}
+proposed_entities:
+- id: gdn_salle_echanges_rer
+  display_name: Salle d'échanges RER de la gare du Nord (niveau intermédiaire au-dessus des quais RER B et D)
+  type: hall
+  alias: [salle d'échanges RER, plateforme RER, galerie marchande (plateforme RER)]
+  station: paris_gare_du_nord
+  note: Dossier de presse 2015, p. 13-14. Niveau non numéroté ni coté. La galerie marchande (4 000 m², 33 boutiques) est sur la plateforme RER ; le document ne dit pas si elle se confond avec la salle.
+- id: gdn_quais_rer_b_d
+  display_name: Quais de la gare souterraine RER B et D de Paris-Nord (quatre quais)
+  type: platform
+  alias: [quais RER B et D, quais RER B&D, quatre quais RER de la gare souterraine, gare souterraine RER]
+  station: paris_gare_du_nord
+  line: RER B;RER D
+- id: gdn_souterrain_maubeuge
+  display_name: Souterrain Maubeuge (galerie de desserte des quais de surface par le bas)
+  type: corridor
+  alias: [souterrain Maubeuge]
+  station: paris_gare_du_nord
+  note: Requalifié en 2016 ; dessiné en peigne au niveau de la salle d'échanges (p. 27) ; la photo p. 28 montre des numéros de voies 14 à 18.
+- id: gdn_quai_transversal
+  display_name: Quai transversal (hall départs / arrivées Grandes Lignes)
+  type: hall
+  alias: [quai transversal, hall départs/arrivées Grandes Lignes]
+  station: paris_gare_du_nord
+  floor_level: surface
+- id: gdn_mezzanine_eurostar
+  display_name: Mezzanine Eurostar (zone de contrôle, niveau 2 pour le lounge)
+  type: hall
+  alias: [mezzanine, zone de contrôle Eurostar, lounge Eurostar]
+  station: paris_gare_du_nord
+  floor_level: étage (niveau 2)
+- id: gdn_passerelle_nord_projet
+  display_name: Passerelle nouvelle au droit du tympan nord, au-dessus des voies (projet Wilmotte 2018-2023, état 2015)
+  type: corridor
+  alias: [nouveau pont qui enjambe les voies, nouvelle passerelle]
+  station: paris_gare_du_nord
+  state: projected

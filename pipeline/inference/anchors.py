@@ -38,6 +38,51 @@ FACTS_DOCUMENTALIST = {
 }
 # Values verified as exact but that do not give the rail (Verifier's opinion, reports/verification/ancrages_a.md)
 STEP_RAIL = {"m05_m09_a009": "underside of the girders of a viaduct: the rail is above, at an unpublished height"}
+# Published depths whose reference is not the terrain ground: discarded when a written and verified NGF elevation
+# contradicts them (night campaign, reports/verification/ancrages_campagne_nuit_b.md).
+# Night-campaign candidates whose rail elevation is the same as that of an anchor already kept in altitude
+# (same document or same family of plates): the depth « written ground − written rail » carried over to the terrain ground
+# adds only the error of the reference ground (trench, canal quay, sloping street). Verified, kept as a cross-check.
+CONFIRMATIONS = {k: "same rail elevation as an anchor already kept in altitude; kept as a cross-check"
+                 for k in ("cn_062", "cn_085", "cn_086", "cn_089")}
+FALSE_REFERENCE = {k: "depth counted from the La Défense forecourt on a slab, not from the terrain ground; "
+                       "contradicted by 8.7 m by the written NGF elevation of the platform (cn_031)"
+                    for k in ("chasseur_rer_a05", "chasseur_rer_a06", "chasseur_rer_a07", "chasseur_rer_a08")}
+# User contributions (D-022, reports/verification/ancrages_campagne_apports.md).
+# Porte Maillot, RER E: the written NGF elevation of the rail (ap_001, verified) takes precedence over the round published depths; the
+# section writes « Quais à -29.23 environ du TN < 30m »: the « 30 m » is its rounding. Kept as a cross-check.
+CONFIRMATIONS.update({k: "round depth of the same station; the written NGF elevation of the rail (ap_001) takes precedence; kept "
+                         "as a cross-check"
+                      for k in ("chasseur_rer_a09", "chasseur_rer_a10", "pref_idf_eole_dp_tunnelier_p10_1")})
+# Published values that a verification contradicts without giving the right value: removed, the station is interpolated again.
+CONTRADICTED = {"chasseur_rer_a22": "infobox altitude (« Banlieue : 28 m ») contradicted by 6 to 8 m by the gradients "
+                                  "published by SNCF Réseau and by the 1898 Génie civil profile: the track rises "
+                                  "by about 5 m from Saint-Michel to Austerlitz; platform altitude not established"}
+# Conditional replacements (same precedent as Porte Maillot, D-022 addendum « written elevation before round depth »):
+# the left support becomes a confirmation ONLY if the right one is kept (verified « accord »), so that a
+# station does not lose its support while waiting for a verdict. reports/verification/ancrages_etoile_1965_1966.md.
+REPLACEMENTS = {"cn_003": ("et_003", "round depth from 1971 (« 25 m » below ground), probable rounding of the "
+                                      "design elevation 32,08; the ground − rail difference written on Doc. 133 of 1965 (et_003, "
+                                      "25,34 m) takes precedence; kept as a cross-check"),
+                # Saint-Michel - Notre-Dame, RER C: 1934 depth (5,68 m, sigma 4,7); the elevation « Rail (27.85) »
+                # of fig. 42 of Études-Projets 1987 (sm_001, datum taken as NGF) takes precedence if it is kept.
+                "cn_081": ("sm_001", "1934 Génie civil depth (sigma 4,7 m); the rail elevation written in 1987 "
+                                     "(sm_001, 27,85) takes precedence; kept as a cross-check")}
+
+
+def apply_replacements(det: pd.DataFrame) -> pd.DataFrame:
+    """Turns into a confirmation each support in REMPLACEMENTS whose replacement is kept, at the same station and on the
+    same line; nothing otherwise."""
+    det = det.copy()
+    place = {str(r.id): (r.station_id, r.line) for r in det.loc[det.kept.astype(bool)].itertuples()}
+    for old, (new, rationale) in REPLACEMENTS.items():
+        m = (det.id.astype(str) == old) & det.kept.astype(bool)
+        if new in place and m.any() and place.get(old) == place[new]:
+            det.loc[m, "kept"] = False
+            det.loc[m, "rationale"] = "confirmation : " + rationale
+    return det
+
+
 OBJECT_DOC = {"igedd_ae_clh_2011_p4_2": "platform", "jonroma_rgcf_1935_m11_p5_1": "rail", "web_structurae_magenta_web_1": "unknown",
              "pref_idf_eole_dp_tunnelier_p10_1": "unknown"}
 
@@ -87,6 +132,8 @@ def _read():
             if not line.strip():
                 continue
             d = json.loads(line)
+            if d.get("type") in ("deviation", "order"):   # offset or written order between two lines: read by altitudes
+                continue
             d.setdefault("id", f"{f.stem}_{k + 1}")
             d["batch"] = f.stem
             rows.append(d)
@@ -152,6 +199,12 @@ def build():
             base.update(station_id=sta, line=ln, object=object, depth_m=depth, altitude_ngf_m=alt)
         if d["id"] in STEP_RAIL:
             detail.append({**base, "kept": False, "rationale": "not the rail: " + STEP_RAIL[d["id"]]}); continue
+        if d["id"] in FALSE_REFERENCE:
+            detail.append({**base, "kept": False, "rationale": "wrong reference: " + FALSE_REFERENCE[d["id"]]}); continue
+        if d["id"] in CONFIRMATIONS:
+            detail.append({**base, "kept": False, "rationale": "confirmation : " + CONFIRMATIONS[d["id"]]}); continue
+        if d["id"] in CONTRADICTED:
+            detail.append({**base, "kept": False, "rationale": "contredit : " + CONTRADICTED[d["id"]]}); continue
         if (sta, ln) not in ground:
             detail.append({**base, "kept": False, "rationale": "station x line missing from the graph"}); continue
         if depth is None and alt is None:
@@ -176,9 +229,18 @@ def build():
         method = ("floor_level_converted" if d.get("evidence") == "measured_on_plan"
                    else "elevation_document" if d.get("evidence") in ("elevation_on_plan", "legend") else "cited")
         detail.append({**base, "kept": True, "rationale": "", "z_rail": z, "sigma": sig, "depth_rail": p, "method": method})
+    # D-032: supports taken from the documents submitted by the user (kept and verified facts, apports_* batches);
+    # the open-line points of the same batch go into their own file, read by altitudes.ancrages_rail.
+    from pipeline.inference import document_supports as AD
+    doc = AD.anchors_station(stl, s_ground, root=ROOT)
+    detail += doc.to_dict("records")
+    pts_doc = AD.points_documents(root=ROOT)
+    if len(pts_doc):
+        pts_doc.to_parquet(ROOT / AD.FILE_POINTS)
     det = pd.DataFrame(detail)
     if det.empty:
         print("no anchor"); return det
+    det = apply_replacements(det)
     for c in ("z_rail", "sigma", "depth_rail", "method"):
         if c not in det:
             det[c] = np.nan
@@ -201,7 +263,9 @@ def build():
            f"({det[~det.kept].rationale.str.split(' :').str[0].value_counts().to_dict()}).",
            f"- Anchors per station x line: {len(anc)} (distinct stations: {anc.station_id.nunique()}); "
            f"with several values: {int((anc.n_values > 1).sum())}; maximum dispersion {anc.dispersion_m.max():.1f} m.",
-           f"- By line: {anc.groupby('line').size().to_dict()}.", "",
+           f"- By line: {anc.groupby('line').size().to_dict()}.",
+           f"- Of which documents submitted by the user (D-032, `pipeline/inference/document_supports.py`): {len(doc)} station "
+           f"values; {len(pts_doc)} open-line anchors in `{AD.FILE_POINTS}`.", "",
            "| Station | Line | Rail (m NGF) | Sigma (m) | Rail depth (m) | Values | Source |", "|---|---|---|---|---|---|---|"]
     txt += [f"| {r.station_id} | {r.line} | {r.z_rail:.1f} | {r.sigma:.1f} | {r.depth:.1f} | {r.n_values} | {r.source_id[:60]} |"
             for r in anc.sort_values(["line", "station_id"]).itertuples()]

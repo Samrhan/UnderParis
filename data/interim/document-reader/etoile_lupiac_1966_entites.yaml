@@ -1,0 +1,67 @@
+# Entités proposées par le lecteur de documents, lot etoile_lupiac_1966 (L. Lupiac, « Construction de la station
+# Étoile », Annales de l'ITBTP n° 226, oct. 1966 ; source histolab_ratp_per001_196701_supplement2).
+# ENTITES.yaml ne contient aucune entité d'Étoile : il n'est pas modifié. Dans le .jsonl, `entites` est vide et
+# `entites_proposees` porte les identifiants ci-dessous ; `station_id` = charles_de_gaulle_etoile.
+# Identifiants déjà employés par les lots d'Étoile (documentaliste etoile_interieur et etoile_cotes, lecteur
+# etoile_bulletins_1967_1968) : repris tels quels, sans redéfinition.
+sources:
+- histolab_ratp_per001_196701_supplement2
+entities_reused:
+- {id: etoile_pole, already_used_by: etoile_interieur_faits}
+- {id: etoile_gare_rer_a, already_used_by: etoile_interieur_faits, added_alias: [station « Étoile » du R.E.R., STATION "PLACE DE L'ETOILE" (ligne régionale Est-Ouest), R.E.R Station 'Etoile']}
+- {id: etoile_quai_rer_a_est, already_used_by: etoile_interieur_faits}
+- {id: etoile_quai_rer_a_ouest, already_used_by: etoile_interieur_faits}
+- {id: etoile_quais_m1, already_used_by: etoile_interieur_faits, added_alias: [LIGNE N°1 STATION ETOILE, Station PLACE DE L'ETOILE ligne N°1]}
+- {id: etoile_quais_m6, already_used_by: etoile_interieur_faits, added_alias: [LIGNE N°6 STATION ETOILE, Ligne n°6 (section de station, fig. 5)]}
+- {id: etoile_quais_m2, already_used_by: etoile_interieur_faits}
+- {id: etoile_tunnel_m2_traversee, already_used_by: etoile_cotes_faits, added_alias: [L.n°2, souterrain de la ligne n° 2, tunnel de la ligne n° 2]}
+- {id: etoile_tunnel_m1_ouest, already_used_by: etoile_cotes_faits, added_alias: ["L.n°1 (45,84), partie ouest du profil en long"]}
+- {id: etoile_couloirs_correspondance, already_used_by: etoile_interieur_faits, added_alias: [réseau de couloirs et d'intercommunications, couloir d'intercommunication avec les lignes existantes]}
+- {id: etoile_boucle_m6, already_used_by: etoile_interieur_faits, note: "non employé ici ; voir etoile_tunnel_m6_ouest"}
+proposed_entities:
+- id: etoile_tunnel_m1_est
+  display_name: Étoile, ligne 1, section recoupée par la gare RER à son extrémité est
+  type: tunnel
+  alias: ["L.n°1 (48,17), extrémité est du profil en long"]
+  station: charles_de_gaulle_etoile
+  line: M1
+  note: "Fig. 5 : section libellée L.n°1 (pas « station »), accolée à l'est de la station de la ligne 6, à l'ouest du puits est. Fig. 3 : la ligne 1 recoupe l'extrémité est de la gare vers les Champs-Élysées. Peut être une partie de la station de la ligne 1 ou le tunnel ; non tranché."
+- id: etoile_tunnel_m6_ouest
+  display_name: Étoile, ligne 6, section recoupée par la gare RER côté ouest (puits secondaire, anneau 198)
+  type: tunnel
+  alias: ["L.n°6 (fig. 5, près du puits secondaire)", "LIGNE N°6 (fig. 16, coupe au droit de l'anneau 198)"]
+  station: charles_de_gaulle_etoile
+  line: M6
+  see_also: [etoile_boucle_m6]
+- id: etoile_puits_principal_ouest
+  display_name: Étoile, puits principal ouest du chantier RER (Ø intérieur 13 m)
+  type: shaft
+  alias: [PUITS PRINCIPAL, puits principal d'accès du chantier, grand puits de treize mètres]
+  station: charles_de_gaulle_etoile
+  note: "Avenue de la Grande-Armée, côté rue de Tilsitt ; prévu en partie comme ouvrage d'aération (p. 34)."
+- id: etoile_puits_secondaire
+  display_name: Étoile, puits secondaire (puits annexe, Ø intérieur 5 m)
+  type: shaft
+  alias: [PUITS SECONDAIRE, puits annexe]
+  station: charles_de_gaulle_etoile
+  note: "À la pointe du terre-plein Carnot - Grande-Armée (p. 12)."
+- id: etoile_puits_est_friedland
+  display_name: Étoile, puits est ou puits Friedland (Ø intérieur 5 m)
+  type: shaft
+  alias: [PUITS EST, puits Friedland, puits d'accès (partie est)]
+  station: charles_de_gaulle_etoile
+- id: etoile_penetrations_culees
+  display_name: Étoile, pénétrations de 3,20 m dans les culées de la gare RER
+  type: access
+  alias: [pénétrations des couloirs, pénétrations dans les culées]
+  station: charles_de_gaulle_etoile
+  part_of: etoile_gare_rer_a
+- id: etoile_gaine_escalier_mecanique_rer
+  display_name: Étoile, gaine d'escalier mécanique parallèle à la gare RER
+  type: escalator
+  alias: [GAINE D'ESCALIER MECANIQUE, gaine de l'escalier mécanique qui lui est parallèle]
+  station: charles_de_gaulle_etoile
+  note: "Culée commune avec la gare (p. 19) ; projetée en 1966."
+attached_non:
+- {display_name: collecteur Marceau, reason: "égout, hors socle"}
+- {display_name: passage souterrain pour voitures (projeté), reason: "ouvrage routier, hors socle"}

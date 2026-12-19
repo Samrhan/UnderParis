@@ -1,0 +1,144 @@
+# Sources nouvelles déclarées par le documentaliste, campagne de nuit (D-021), lots m2_1 et m2_2 (stations de la ligne 2).
+# Consultation : 2026-12-13. acces : ok / inaccessible (robots.txt, 401, 403 ou hôte fermé) / introuvable (404).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre et non redéclarés : wikipedia_fr (articles des stations et de la ligne 2, en cache),
+# archiveorg_lechemindefermt01biengoog (Hervieu 1903, t. I ; pages 174 à 183 relues sur image par ce lot).
+# archiveorg_le-genie-civil-vol-37 est repris ci-dessous seulement pour déclarer une page image ajoutée au cache.
+sources:
+- id: paris_etude_chapelle_2020
+  title: 'RATP (départements EGD et MOP), « La Chapelle - Réunion publique 15 octobre 2019 » : étude d''opportunité et de faisabilité de la station La Chapelle (ligne 2), présentation de 53 vues, mise en ligne par la Ville de Paris'
+  url: https://cdn.paris.fr/paris/2020/10/06/7bb4f8479d74096ba979e4fa9ea741d3.pdf
+  format: PDF (53 pages, diaporama avec couche texte ; plans et coupes en images)
+  license: inconnue (document RATP et Ville de Paris, sans mention de licence)
+  republishable: non
+  date: '2026-12-13'
+  sha256: 8ba347695cc01cc102e49ac87c268dc29a08ada0bff267caaa71b29fbb9067c7
+  access: ok
+  access_state: ok
+  file: data/raw/paris_etude_chapelle_2020/document.pdf
+  layer: interiors
+  expected_contribution: coupes cotées
+  note: 'p. 22 : trois niveaux (-1 couloir gare du Nord, premier palier à -3,5 m ; 0 salle d''échanges en rez-de-voirie ; +1 quais M2 à +7,25 m environ).
+    p. 23 : couloir de correspondance de 140 m sur 6 m ; connexion à la station de 4 m de large et 3,5 m de dénivelé non mécanisé ; 7 m de
+    dénivelé à la ligne de contrôle ; plan avec cotes NGF lues 54,2, 50,7 et 43,2 (image peu définie) et coupe transversale du viaduc avec le
+    couloir dessous. p. 12 : salle d''accueil ramenée de la mezzanine au niveau voirie dans les années 1980. p. 9 : coupe type du boulevard de 42 m.
+    p. 20-21, 28-29 : plans des locaux et de l''existant (non relevés). Date du document : octobre 2019 (métadonnées), mise en ligne 2020.'
+  useful_pages:
+  - page: 22
+    nature: niveaux et flux, plan de la salle sous viaduc
+  - page: 23
+    nature: plan coté du couloir (NGF), coupe transversale station et couloir
+  - page: 12
+    nature: évolutions de la station (mezzanine supprimée)
+  - page: 28
+    nature: plan de l'existant après réaménagement du boulevard
+- id: paris_ratp_stalingrad_2022
+  title: 'RATP, courrier aux riverains « Rénovation des escaliers et des verrières de la station Stalingrad : démarrage des travaux préparatoires » (10 mai 2022)'
+  url: https://cdn.paris.fr/paris/2022/05/05/b3481751e7e85784d4cee660cdb9f477.pdf
+  format: PDF (1 page, texte)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 032e37f8fd55fcca6f0d6115729bf95720836fc9610dc5eee0fdc36978b37d3d
+  access: ok
+  access_state: ok
+  file: data/raw/paris_ratp_stalingrad_2022/document.pdf
+  expected_contribution: texte descriptif
+  note: 'Rénovation complète des escaliers et verrières de la station M2 ; quais M2 fermés du 4 juillet au 14 octobre 2022. Aucune dimension.'
+- id: paris_doc_2020_38636037
+  title: 'IDFM et RATP, « Info riverains Belleville n° 1 » (octobre 2017) : adaptation de la station Belleville de la ligne 11 (nouveaux accès)'
+  url: https://cdn.paris.fr/paris/2020/10/01/38636037b5ce73c55c1129cf7dcf30c8.pdf
+  format: PDF (2 pages, texte et plan schématique des accès)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 62d32d284f89ef29abd74e1b52a7096c98517b3a12a8235de73c757675e8253c
+  access: ok
+  access_state: ok
+  file: data/raw/paris_doc_2020_38636037/document.pdf
+  expected_contribution: plans
+  note: 'Sortie simple rue du Faubourg-du-Temple, accès entrée-sortie à l''angle Présentation / Faubourg-du-Temple, escalier mécanique
+    rue de la Présentation (accès 7 à 9 actuels) ; quais M11 renforcés et rehaussés. Plan schématique des accès p. 2 (non relevé).'
+- id: paris_lar_place_stalingrad_2024
+  title: 'Ville de Paris, lettre de chantier « Travaux place de la Bataille de Stalingrad et quai de la Loire » (novembre 2024)'
+  url: https://cdn.paris.fr/paris/2024/11/21/lar-place-stalingrad-v2-K7h4.pdf
+  format: PDF (1 page)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 6331d40cd0f615ea991d3761bc921903f587d6f165fda8403292cbbef0f59350
+  access: ok
+  access_state: ok
+  file: data/raw/paris_lar_place_stalingrad_2024/document.pdf
+  expected_contribution: aucun
+  note: 'Aménagements cyclables de surface ; rien sur la station. Lu, sans fait.'
+- id: paris_doc_2022_fe80d62b
+  title: 'Ville de Paris, lettre de chantier « promenade urbaine », boulevard de la Chapelle entre rue Philippe-de-Girard et rue d''Aubervilliers (2019)'
+  url: https://cdn.paris.fr/paris/2022/06/14/fe80d62b93df112cf43bae1496d78b7d.pdf
+  format: PDF (2 pages)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 3f3211aa8c9b404f00303a159ec740813cc0ad81b42b9f14ecbe302b2ed82d8a
+  access: ok
+  access_state: ok
+  file: data/raw/paris_doc_2022_fe80d62b/document.pdf
+  expected_contribution: aucun
+  note: 'Voirie sous le viaduc (trottoirs, terre-plein) ; rien sur l''intérieur des stations. Lu, sans fait.'
+- id: paris_doc_2020_3ad9e818
+  title: 'IDFM et RATP, « Info riverains Porte des Lilas n° 1 » (octobre 2017), ligne 11'
+  url: https://cdn.paris.fr/paris/2020/10/01/3ad9e818d6c0aa47d555969b5d154620.pdf
+  format: PDF (3 pages)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 47d7cc42690e4ec49df208e2add980c3eecd353ecd19e9293647f130ab3b0aae
+  access: ok
+  access_state: ok
+  file: data/raw/paris_doc_2020_3ad9e818/document.pdf
+  expected_contribution: texte descriptif
+  note: 'Hors lot (Porte des Lilas, lignes 11 et 3bis) : nouvel accès mécanisé sur trois niveaux avec ascenseurs. Signalé pour le lot de la ligne 11 ; pas de fait relevé ici.'
+- id: paris_doc_2020_f9826737
+  title: 'Ville de Paris, réunion publique du 7 juin 2018 (desserte bus de la rue de Belleville), 63 vues'
+  url: https://cdn.paris.fr/paris/2020/09/29/f98267378fe0f752c320275d0adbc44b.pdf
+  format: PDF (63 pages)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: e1ec9a9e25452ea7ea387aeb75358e0a1e4c87c27f6943059590bee945ad83f0
+  access: ok
+  access_state: ok
+  file: data/raw/paris_doc_2020_f9826737/document.pdf
+  expected_contribution: aucun
+  note: 'Bus et voirie ; une vue « adaptation des stations » de la ligne 11 sans détail. Lu en survol, sans fait.'
+- id: archiveorg_le-genie-civil-vol-37
+  title: A. Dumas, « Le Métropolitain de Paris », Le Génie civil, t. XXXVII (1900), p. 200-205 (complément de cache)
+  url: https://archive.org/details/le-genie-civil-vol-37
+  format: image de page (JPEG)
+  license: domaine public probable (revue de 1900) ; aucune licence déclarée sur archive.org, traitée comme inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 7fe88e43d0c1203a99733a33c14462356a8ce6423daf569967da1c179429a1d0
+  access: ok
+  access_state: ok
+  file: data/raw/archiveorg_le-genie-civil-vol-37/page_n275.jpg
+  note: 'Déjà au registre ; seule la page imprimée 203 (vue n275, 6173 x 8092 px) est ajoutée. Elle confirme « 2m 03 » (OCR « 27 03 ») : différence
+    de niveau entre rails du Métropolitain et de la Ceinture à Porte Dauphine.'
+  useful_pages:
+  - page: 203
+    nature: différences de niveau des rails avec la Ceinture (Porte Maillot 0,79 m, Porte Dauphine 2,03 m, Porte de Vincennes 12,50 m)
+- id: ratp_livrets_accessibilite_l4_l5_l7_l11_l12_l13
+  title: 'RATP (Bonjour RATP), livrets d''accessibilité « par station » des lignes 4, 5, 7, 11, 12 et 13 (stations de correspondance de la ligne 2)'
+  url: https://res.cloudinary.com/ratp-smart-systems/image/upload/v1692617298/bonjour-web/Site-L12-LivretParStationDb.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible (HTTP 401 au robot, comme pour L8 et RER B)
+  file: null
+  expected_contribution: plans
+  note: 'Adresses trouvées par recherche : Site-L4 (v1692617308), Site-L5 (v1692617310), Site-L7 (v1692617314), Site-L11 (v1692617296),
+    Site-L12 (v1692617298), L13 (v1686301989). Essai sur L12 : 401 ; les autres, même hôte, non retentés. Le livret de la ligne 2 existe
+    probablement mais son adresse n''a pas été trouvée : non inventée. Ajoutés à a_telecharger.jsonl.'

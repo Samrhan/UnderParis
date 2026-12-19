@@ -1,0 +1,63 @@
+# Propositions pour le Modeleur : pôle jussieu (Jussieu : M7, M10). Documentaliste, 2026-12-14, lot deux_lignes_a_equipements.
+# Une entrée par salle ou liaison que les faits permettent de décrire : ce qui est ÉCRIT (faits), ce qui reste SUPPOSÉ,
+# les désaccords (gardés), ce qu'OpenStreetMap décrit déjà.
+# Faits : data/interim/documentalist/deux_lignes_a_equipements_faits.jsonl (dla_eq_008 à dla_eq_018) et faits plus
+# anciens (m7_023, v4_f_043, m05_m09_f010 à f012). Aucune valeur mesurée sur un dessin.
+#
+# Ce qu'OpenStreetMap décrit (reports/hub_interiors.md) : pôle « complet », 44 objets (30 couloirs, 13 escaliers,
+# 1 escalier mécanique), 2 composantes. Quais M7 et M10 tous deux au level -3 (diagnostic des escaliers) ; un escalier
+# mécanique level -2 ; 4 objets supposés génériques.
+#
+# HAUTEUR ENTRE LES DEUX LIGNES : à la station, les textes disent « au même niveau » (dla_eq_008 fr ; dla_eq_009 de) :
+# hauteur nulle écrite en mots, pas une cote. Les deux points d'arrêt sont accolés, parallèles, et communiquent à
+# niveau à travers le piédroit commun (m7_023 : trois passages ; dla_eq_012 : quatre ouvertures, désaccord).
+# Le croisement en plan des voies est HORS station : en venant de la Seine, la M7 passe sous le RER C puis sous la M10
+# (dla_eq_013, réf. Tricoire 1999 p. 233 ; v4_f_043 de.wikipédia : la M10 passe au-dessus de la M7 sous le campus).
+# Aucune hauteur chiffrée à ce croisement.
+
+propositions:
+
+- id: dla_jus_meme_niveau
+  link_kind: constraint
+  station: jussieu
+  display_name: quais M7 et M10 au même niveau, accolés (contrainte « même niveau »)
+  written:
+    - "« Les deux stations sont positionnées au même niveau de façon parallèle » (dla_eq_008) ; « Sie liegen in einer Ebene » (dla_eq_009)"
+    - "quais côte à côte, tracés parallèles (dla_eq_014)"
+    - "quais M7 105 m, quais M10 75 m (dla_eq_010, dla_eq_011)"
+  assumed: "cote absolue des quais (aucune profondeur écrite)"
+  osm: "Cohérent avec OSM (quais M7 et M10 level -3). Contrainte « même niveau » à poser entre les deux quais."
+  action: contrainte même niveau (écrite en mots)
+
+- id: dla_jus_passages_piedroit
+  link_kind: link
+  station: jussieu
+  display_name: passages à travers le piédroit commun, quai M10 dir. Boulogne - quai M7 dir. Mairie d'Ivry / Villejuif
+  written:
+    - "trois passages (m7_023, Wikipédia fr) ; quatre ouvertures (dla_eq_012, Wikipédia de)"
+  disagreements: ["nombre de passages : 3 (fr) ou 4 (de), non tranché"]
+  assumed: "largeur et position des passages le long des quais"
+  osm: "À vérifier dans OSM (couloirs level -3 entre les deux quais ?). Si absents : ajouter des passages à niveau courts (longueur = épaisseur du piédroit, supposée), entre les deux quais voisins seulement."
+  action: ajouter si OSM ne les décrit pas (à niveau ; nombre 3 ou 4 noté)
+
+- id: dla_jus_croisement_hors_station
+  link_kind: constraint
+  station: jussieu
+  display_name: croisement M7 / M10 à l'est (sous le campus), M10 dessus
+  written:
+    - "la M7 passe sous le RER C puis la ligne 10 avant Jussieu (dla_eq_013) ; la M10 passe au-dessus de la M7 sous le campus (v4_f_043)"
+  assumed: "écart vertical au croisement ; position exacte du croisement"
+  osm: "Hors des espaces voyageurs ; sert au modèle des voies (ordre au croisement en plan)."
+  action: contrainte d'ordre pour le réseau (pas pour l'intérieur)
+
+- id: dla_jus_hall_escaliers_mecaniques
+  link_kind: hall
+  station: jussieu
+  display_name: salle de distribution (hall d'accueil) et ses escaliers mécaniques vers la place Jussieu
+  written:
+    - "salle de distribution rénovée en 2002 (dla_eq_016)"
+    - "escalier mécanique d'entrée de 2020, de la voirie au hall (dla_eq_015) ; sortie sud-est par escalier mécanique (même page)"
+    - "un escalier mécanique en 1963 (dla_eq_017), remplacé en 1976 (dla_eq_018) ; élévations non écrites"
+  assumed: "dimensions et niveau du hall, dénivelées"
+  osm: "Un escalier mécanique OSM (level -2) et des couloirs level -1 / -2 : garder OSM ; l'escalier mécanique de 2020 est peut-être absent d'OSM (à vérifier)."
+  action: annoter

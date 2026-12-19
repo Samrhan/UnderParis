@@ -1,0 +1,210 @@
+# Sources nouvelles déclarées par le documentaliste, lot « haussmann_auber_jonction ». Consultation : 2026-12-13.
+# Question : liaison piétonne Haussmann-Saint-Lazare (RER E) - Havre-Caumartin - Auber (RER A), et salles de la gare
+# Haussmann-Saint-Lazare.
+# acces : ok / inaccessible (robots.txt ou refus du serveur) / introuvable (pas de copie en ligne) / bloque (3 échecs).
+# republiable porte sur le DOCUMENT (D-016) : les valeurs relevées restent des faits cités.
+# Déjà au registre, non redéclarées : cpdp_rer_e_fonctionnalites_gares, cgedd_avis_004956 (toujours injoignables ce jour),
+# wikipedia_fr / wikipedia_en (pages Haussmann-Saint-Lazare, Havre-Caumartin, Saint-Lazare), web_structurae_hsl,
+# apport_pantin_parcours_eole, apport_eole_eia_2018_chap2, tf_eole_hsl_western_chamber, timeout_havre_caumartin_2029.
+sources:
+- id: enpc_eole_symphonie_technique_sous_sol
+  title: 'P. Morelli, « Eole : symphonie technique en sous-sol », Construction moderne, Annuel ouvrages d''art 2000, p. 25-32 (copie mise en ligne par l''ENPC)'
+  url: https://educnet.enpc.fr/pluginfile.php/23485/mod_folder/content/0/EOLE_Synphonie%20technique%20en%20sous-sol.pdf?forcedownload=1
+  format: PDF (8 p.)
+  license: inconnue (revue Construction moderne ; photos SNCF)
+  republishable: non
+  date: '2026-12-13'
+  sha256: eb969d5f7ca884de53bf8213d4416ac412cc802d09cf6e0595037d674a46ed21
+  access: ok
+  access_state: ok
+  file: data/raw/enpc_eole_symphonie_technique_sous_sol/EOLE_Synphonie_technique_en_sous-sol.pdf
+  layer: pedestrian
+  note: Seule source trouvée qui DESSINE le couloir Haussmann - Havre-Caumartin (plan schématique p. 31, lecture seule, aucun
+    tracé repris, aucune mesure). Cote des voûtes des halls Nord et Sud (NGF 22, 10 m sous le sol), radiers à -5 NGF, longueur
+    225 m, culées creuses de 6 m avec accès aux quais tous les 20 m, voûte centrale de 21 m, hall Caumartin de 2 400 m².
+    Référencé par Structurae. Le PDF est servi depuis un dossier Moodle public (pas de connexion demandée).
+  expected_contribution: 'plans (plan schématique de la gare et de ses couloirs) ; texte descriptif coté (niveaux NGF des halls, dimensions)'
+  useful_pages:
+  - page_pdf: 6
+    nature: 'texte : culées creuses, réservations d''accès aux quais, voûte centrale ; coupe longitudinale schématique (pôles Saint-Lazare et Haussmann)'
+  - page_pdf: 7
+    nature: 'encadré : cote NGF 22 des voûtes des halls, radiers -5 NGF ; plan schématique de la gare et des couloirs (Havre-Caumartin, M12, M13, Mogador)'
+  - page_pdf: 3
+    nature: 'texte : hall Caumartin, 2 400 m² à ciel ouvert en parois moulées'
+  - page_pdf: 4
+    nature: 'encadré : dates-clés (DUP 1991, mise en service 14 juillet 1999)'
+- id: igedd_bilan_loti_rer_e
+  title: 'RFF / CAPA (L. Rothan), Bilan LOTI du RER E (EOLE), mars 2006 (copie IGEDD)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/RER_E_cle2ea181-1.pdf
+  format: PDF (90 p.)
+  license: inconnue (document administratif publié ; pas de licence ouverte affichée)
+  republishable: non
+  date: '2026-12-13'
+  sha256: e7f5f54b91f7719cde5242cbd5065ca57320cfbd3e5b6454f8bc3e939af7e65f
+  access: ok
+  access_state: ok
+  file: data/raw/igedd_bilan_loti_rer_e/RER_E_cle2ea181-1.pdf
+  layer: pedestrian
+  note: 'Source citée par Wikipédia FR (lien d''origine sur l''ancien domaine cgedd, mort ; même fichier sur le domaine igedd). Ne décrit
+    pas les couloirs de correspondance d''Haussmann. Utile pour les halls : deux halls prévus remplacés par un seul, creusé à ciel
+    ouvert ; 3e hall (Havre) ; accès piétons ajouté (étude STP 1993) ; ascenseurs dans chaque hall. Aucune cote.'
+  expected_contribution: texte descriptif (programme des halls)
+  useful_pages:
+  - page_pdf: 16
+    nature: 'texte : halls de la gare Haussmann-Saint-Lazare (fusion de deux halls, hall Havre)'
+  - page_pdf: 17
+    nature: 'texte : accès piétons ajouté ; tiroirs d''arrière-gare'
+  - page_pdf: 37
+    nature: 'texte : accès PMR dans chacun des halls'
+- id: igedd_interconnex_rer_d_e
+  title: 'CGPC, avis délibéré sur les bilans LOTI des RER D et E et le bilan provisoire de la ligne 14 (copie IGEDD)'
+  url: https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/Interconnex_RER_Det_E_cle6b81d8-1.pdf
+  format: PDF (8 p.)
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: bfcd59769ad94eb0f508a400c879a0044e94257b580843f12ec3d1cf6b8983b8
+  access: ok
+  access_state: ok
+  file: data/raw/igedd_interconnex_rer_d_e/Interconnex_RER_Det_E_cle6b81d8-1.pdf
+  layer: null
+  note: Lu en entier (texte) ; rien sur les gares ni les couloirs. Aucun fait tiré.
+  expected_contribution: aucun
+  useful_pages: []
+- id: arturbain_arep_deux_gares_eole
+  title: 'Prix de l''art urbain 2000, fiche AREP « Les deux gares Eole, un renouveau de l''architecture urbaine souterraine »'
+  url: https://www.arturbain.fr/arturbain/themes/2000/prix/concurrents/arep/fiche%20arep.htm
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 9ec7839ddabbe3e08c55234185194bd375c86beb85fddc213abbdc6203318300
+  access: ok
+  access_state: ok
+  file: data/raw/arturbain_arep_deux_gares_eole/fiche_arep.htm
+  layer: pedestrian
+  note: 30 000 m² de halls et 16 000 m² de quais pour les deux gares réunies ; séparation des flux entrants et sortants ; desserte
+    « éclatée » sur 500 m de rayon. Aucune description des couloirs.
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: stephanelarue_havre_caumartin_2027
+  title: 'stephanelarue.com, « Havre-Caumartin fermera deux ans : ce qui change pour les lignes 3, 9 et les RER A et E », 26/11/2026'
+  url: https://stephanelarue.com/havre-caumartin-fermera-deux-ans-ce-qui-change-pour-les-lignes-3-9-et-les-rer-a-et-e/
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 028cfa83961294b968f71b187844f6c30424bb0d1b36a272738ce86102731423
+  access: ok
+  access_state: ok
+  file: data/raw/stephanelarue_havre_caumartin_2027/page.html
+  layer: pedestrian
+  note: Fermeture de mars 2027 à 2029 ; couloirs vers Auber et vers Haussmann-Saint-Lazare coupés ; trajets de remplacement non publiés.
+  expected_contribution: texte descriptif (dates)
+  useful_pages: []
+- id: cnews_travaux_2027
+  title: 'CNews, « Transports à Paris et en IDF … voici les travaux prévus en 2027 », 25/11/2026'
+  url: https://www.cnews.fr/france/2026-11-25/transports-paris-et-en-idf-rer-metros-tramways-voici-les-travaux-prevus-en-2027
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: a19bcba1bf481a52fa4bb7f7c8164c03892c1f582162133f3cf064950e69fa39
+  access: ok
+  access_state: ok
+  file: data/raw/cnews_travaux_2027/page.html
+  layer: pedestrian
+  note: Reprend le communiqué IDFM (même formule que Time Out) ; périmètre des travaux de Havre-Caumartin.
+  expected_contribution: texte descriptif (dates, périmètre)
+  useful_pages: []
+- id: ici_havre_caumartin_2027
+  title: 'ICI Paris Île-de-France, « Transports : station Havre-Caumartin fermée, grands travaux d''été… voici ce qui nous attend en 2027 »'
+  url: https://www.ici.fr/ile-de-france/transports-station-havre-caumartin-fermee-grands-travaux-d-ete-voici-ce-qui-nous-attend-en-2027-2368686
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: 0d94fb5735894cb46c538cd4e1dcbe12a146a7f3dc76740747b380b669ba7c4b
+  access: ok
+  access_state: ok
+  file: data/raw/ici_havre_caumartin_2027/page.html
+  layer: pedestrian
+  note: 'Parle de passages vers Auber et « la gare Saint-Lazare » (sans doute Haussmann-Saint-Lazare) ; selon la RATP, couloirs trop étroits.'
+  expected_contribution: texte descriptif (dates)
+  useful_pages: []
+- id: idfm_comite_ligne_rer_e_2026_06
+  title: 'Île-de-France Mobilités, comité de ligne RER E du 24/06/2026 (présentation)'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/H-oaVhdINw8A5S0B_Comit%C3%A9ligneRERE24_06_2026.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: robots.txt de www.iledefrance-mobilites.fr refusé (403) ; porté sur a_telecharger_jonction.jsonl. Peut traiter des
+    correspondances pendant la fermeture de Havre-Caumartin.
+  expected_contribution: texte descriptif (cheminements de remplacement 2027-2029)
+  useful_pages: []
+- id: idfm_dpi_2017_rer_e_prolongement
+  title: 'Île-de-France Mobilités, dossier de presse / DPI 2017 « Train E prolongement »'
+  url: https://www.iledefrance-mobilites.fr/medias/portail-idfm/a08e3ef8-7498-4fe6-9db2-c043f38e1ec9_DPI+2017+TRAIN-E-Prolongement.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: robots.txt refusé (403). Intérêt faible pour la jonction (porte sur le prolongement ouest).
+  expected_contribution: texte descriptif
+  useful_pages: []
+- id: sncfgc_affiche_gares_voisines
+  title: 'SNCF Gares & Connexions, affiche « gares voisines » (temps de marche entre gares parisiennes)'
+  url: https://www.garesetconnexions.sncf/sites/default/files/migrate/station/affiche-gares-voisines.pdf
+  format: PDF
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: robots.txt de www.garesetconnexions.sncf refusé (403). Pourrait donner un temps de marche Haussmann-Saint-Lazare - Auber.
+  expected_contribution: texte descriptif (temps de correspondance)
+  useful_pages: []
+- id: sncfgc_haussmann_saint_lazare
+  title: 'SNCF Gares & Connexions, page de la gare Haussmann Saint-Lazare'
+  url: https://www.garesetconnexions.sncf/fr/gares-services/haussmann-saint-lazare
+  format: HTML
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: inaccessible
+  access_state: inaccessible
+  file: null
+  layer: pedestrian
+  note: robots.txt refusé (403). Plan de gare et liste des sorties probables.
+  expected_contribution: plans (plan de gare) ; texte (sorties, ascenseurs)
+  useful_pages: []
+- id: fib2002_andre_fauvel_poquet_gares_eole
+  title: 'D. André, P. Fauvel, R. Poquet, « Conception générale des gares souterraines parisiennes du projet EOLE : Magenta, Haussmann Saint-Lazare », 1er congrès fib, Osaka, 2002, p. 73-74'
+  url: https://structurae.net/de/bauwerke/20007745
+  format: référence bibliographique
+  license: inconnue
+  republishable: non
+  date: '2026-12-13'
+  sha256: null
+  access: not_found
+  access_state: not_found
+  file: null
+  layer: pedestrian
+  note: Référence relevée sur Structurae ; aucune copie en ligne trouvée.
+  expected_contribution: coupes cotées probables
+  useful_pages: []
