@@ -682,12 +682,12 @@ def fixed_points(platforms, hub, journal=None):
             journal += [(st, L, k, t) for k, t in notes]
         for k, f_ in enumerate(fusion):
             key = round(L - STEP_UNDER_FLOOR_LEVEL * k, 2)
-            gen = set(f_.link_kind) if "genre" in f_ else {"platform"}
+            gen = set(f_.link_kind) if "link_kind" in f_ else {"platform"}
             note = None
             if len(fusion) > 1:
                 note = (f"OSM level {L:g} split ({'top' if k == 0 else 'sous-niveau ' + str(k)}): platforms "
                         f"{'/'.join(sorted({ln[i] for i in f_.id}))}")
-            if "voie" in gen:
+            if "track" in gen:
                 note = ((note + " ; ") if note else "") + ("supported by the OSM tracks of this level (no platform with a level for the line): "
                                                            "model rail + 1,0 m")
             pt = _point(f_, ln, L, k, note)

@@ -299,7 +299,7 @@ def compute(rule: Rule, objects: list[dict]) -> tuple[list[str], dict[str, list[
         xy = np.c_[x, y]
         cl = o.get("cl") or ""
         ms = rule.mentions(xy, cl)
-        if o.get("t") == "voie" and cl in ("underground", "covered"):
+        if o.get("t") == "track" and cl in ("underground", "covered"):
             inside = shapely.contains_xy(rule.paris, x, y)
             for li in (o.get("li") or "").split(";"):
                 if li.strip():
