@@ -26,8 +26,7 @@ comes from OpenStreetMap and the ground level from IGN; the depth, however, is c
 Each altitude carries its method (`elevation_document`, `cited`, `interpolation`, `heuristic`…) and an uncertainty in
 meters. **An inferred value is never passed off as a measurement**, and an assumed path (a corridor whose existence
 alone is attested) is shown as such. The actual error is measured by cross-validation: a known station is removed,
-recomputed, and compared. The current figures are in [reports/final.md](reports/final.md), the known gaps in
-[GAPS.md](GAPS.md).
+recomputed, and compared. The current figures and the main limits are in [reports/final.md](reports/final.md).
 
 Do not use this map for construction work, exploration or any decision where the actual position of a structure
 matters.
@@ -76,7 +75,7 @@ downloaded documents go into `data/raw/`, which is not in the repository.
 | `data/interim/` | intermediate products and batches of collected values, each with its source |
 | `reports/` | final report, verifications, captures |
 | `SOURCES.yaml`, `ENTITIES.yaml` | register of sources (license, date, fingerprint) and of stations |
-| `DECISIONS.md`, `GAPS.md`, `V1_BACKLOG.md` | choices made, gaps, possible next steps |
+| `DECISIONS.md` | choices made on each ambiguity |
 | `.claude/agents/` | the roles of the agents that did the work |
 
 ## Contributing

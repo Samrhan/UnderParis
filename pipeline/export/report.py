@@ -271,7 +271,7 @@ def write():
     w("- About half of the stations have no interior: OpenStreetMap describes only their entrances and platforms, and "
       "the project does not invent a typical interior. Where an interior exists, the floors are inferred, not measured; "
       "many are partial or fragmentary, and Nation and Étoile are almost empty.")
-    w("- No data was requested from anyone: that will be the subject of V1 (`V1_BACKLOG.md`).")
+    w("- No data was requested from anyone: that will be the subject of a V1.")
     w("")
     w("## Rejouer")
     w("")

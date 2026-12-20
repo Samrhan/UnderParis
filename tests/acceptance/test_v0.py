@@ -171,4 +171,3 @@ def test_c7_map_built_and_screenshots():
 # 8. Rapports
 def test_c8_reports():
     assert (ROOT / "reports/final.md").stat().st_size > 2000
-    assert (ROOT / "V1_BACKLOG.md").stat().st_size > 500

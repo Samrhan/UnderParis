@@ -1,6 +1,6 @@
 from tests.conftest import ROOT
 
-STEERING = ["SOURCES.yaml", "ENTITIES.yaml", "DECISIONS.md", "GAPS.md", "V1_BACKLOG.md"]
+STEERING = ["SOURCES.yaml", "ENTITIES.yaml", "DECISIONS.md"]
 ROLES = ["eclaireur-sources", "cartographe-osm", "chasseur-profondeurs", "lecteur-documents",
          "documentaliste", "topologue-voies", "modeleur-interieurs", "estimateur",
          "modelisateur", "developpeur-carte", "verificateur"]
