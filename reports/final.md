@@ -141,7 +141,7 @@ Checks from section 11 (`uv run python -m pipeline.checks`, details in `reports/
 - **D-013**: the 10 % disagreement threshold of a batch counts reading errors, not the duplicates, bounds and ranges discarded by rule; only values in agreement with their source serve as anchors.
 - **D-016**: a feature is « non-republishable » only if its route comes from a source with a restrictive or unknown licence, or from a private reading; an elevation taken as a mere value from a cited document is not enough.
 - **D-014**: use of Antigravity as a first-hand reader, under the safeguards described above.
-- **D-018**: the published version of the repository contains no non-publishable feature. A copyrighted track plan had only been used for a private reading of the topology; what was derived from it has been removed, no route had been copied. Downloaded documents are not redistributed. Check: `uv run python -m pipeline.publication verifier`.
+- **D-018**: the published version of the repository contains no non-publishable feature. A copyrighted track plan had only been used for a private reading of the topology; what was derived from it has been removed, no route had been copied. Downloaded documents are not redistributed. Check: `uv run python -m pipeline.publication verify`.
 
 ## Limites principales
 

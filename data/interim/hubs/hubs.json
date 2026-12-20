@@ -37492,9 +37492,9 @@
     ],
     "texts_annotations": [],
     "assumed_part_objects": 0.128,
-    "meters": 1752.8,
-    "assumed_meters": 338.5,
-    "assumed_part_meters": 0.193,
+    "meters": 1719.6,
+    "assumed_meters": 305.4,
+    "assumed_part_meters": 0.178,
     "components": 1,
     "lines": [
      "M14",
@@ -37571,19 +37571,19 @@
     },
     {
      "lines_a": [
-      "M13"
-     ],
-     "lines_b": [
       "M14"
      ],
-     "length_plan_m": 60.0,
+     "lines_b": [
+      "M13"
+     ],
+     "length_plan_m": 29.3,
      "distance_m": 7.2,
-     "height_difference_m": 17.1,
+     "height_difference_m": 7.9,
      "source_id": "regle:correspondance_supposee",
      "evidence": "same station porte_de_clichy served by M14 and M13 (canonical model)",
      "ids": [
-      "poles:porte_de_clichy:supp:corridor:M13_M14",
-      "poles:porte_de_clichy:supp:stair:M13_M14"
+      "poles:porte_de_clichy:supp:corridor:M14_M13",
+      "poles:porte_de_clichy:supp:stair:M14_M13"
      ],
      "long": false,
      "free_junction": false,

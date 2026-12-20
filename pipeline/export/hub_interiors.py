@@ -605,6 +605,15 @@ def platforms_line(platforms, ln, station, line):
     return q[q.line.map(lambda v: line in str(v).split(";"))]
 
 
+def pair_order(d2, za, zb):
+    """Flat indices of the node pairs of two components (d2: squared plan distances, rows A, columns B), in increasing
+    plan distance, then increasing height difference (one OSM node split into several levels gives pairs at the same
+    distance: the one that invents the least stair comes first), then index order. A and B must be in a fixed order
+    (sorted ids), so that the result does not depend on the hash seed."""
+    dz = np.abs(np.asarray(za, dtype=float)[:, None] - np.asarray(zb, dtype=float)[None, :])
+    return np.lexsort((np.arange(d2.size), dz.ravel(), np.asarray(d2).ravel()))
+
+
 def assumed_platform(q):
     """True if all platforms of `q` are assumed typical platforms (D-029), not OpenStreetMap platforms."""
     if not len(q):
@@ -697,7 +706,7 @@ def fixed_points(platforms, hub, journal=None):
                 pt = dict(pt, z=float(np.median(zs)), s=max(prev["s"], pt["s"]), deviation=float(np.ptp(zs)),
                           platforms=sorted(set(prev["platforms"] + pt["platforms"])), lines=sorted(set(prev["lines"] + pt["lines"])),
                           stations=sorted(set(prev["stations"] + pt["stations"])), m=_worst(prev["m"], pt["m"]),
-                          anc=";".join(x for x in {prev["anc"], pt["anc"]} if x) or None, note=prev["note"] or pt["note"])
+                          anc=";".join(sorted({x for a_ in (prev["anc"], pt["anc"]) if a_ for x in a_.split(";")})) or None, note=prev["note"] or pt["note"])
             out[key] = pt
             for i in f_.id:
                 sub[i] = key
@@ -3135,8 +3144,8 @@ def repair_connections(m, sids, canon, platforms, feats, zrows, nodes, edges, di
                             break
                     if pv:
                         break
-                A = [k for k in cs[i][0]]
-                B = [k for k in cs[j][0]]
+                A = sorted(cs[i][0], key=str)      # sorted: a component is a set, whose order changes with the hash seed
+                B = sorted(cs[j][0], key=str)
                 xa = np.array([(N[k]["x"], N[k]["y"]) for k in A])
                 xb = np.array([(N[k]["x"], N[k]["y"]) for k in B])
                 d2 = ((xa[:, None, :] - xb[None, :, :]) ** 2).sum(-1)
@@ -3174,8 +3183,10 @@ def repair_connections(m, sids, canon, platforms, feats, zrows, nodes, edges, di
         # safeguards (rule of this batch, applied to all hubs): no assumed link longer than LINK_MAX m, nor any
         # path that would cut a model track at the same level (neither clearly above nor clearly below the rail); the
         # node pairs of the two components are tried in increasing distance (at most TRIALS_PAIRS), the first pair
-        # without conflict is kept (it is the closest in the usual case, unchanged)
-        order = np.argsort(d2, axis=None)[:TRIALS_PAIRS]
+        # without conflict is kept (it is the closest in the usual case, unchanged). Pairs at the same plan distance
+        # (one OSM node split into several levels) are tried by increasing height difference, so that the path
+        # invents the least stair, then in node-id order: the result no longer depends on the hash seed.
+        order = pair_order(d2, [N[k]["z"] for k in A], [N[k]["z"] for k in B])[:TRIALS_PAIRS]
         choice, first = None, None
         for flat in order:
             ia, ib = np.unravel_index(int(flat), d2.shape)

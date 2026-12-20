@@ -77,7 +77,7 @@ downloaded documents go into `data/raw/`, which is not in the repository.
 | `reports/` | final report, verifications, captures |
 | `SOURCES.yaml`, `ENTITIES.yaml` | register of sources (license, date, fingerprint) and of stations |
 | `DECISIONS.md`, `JOURNAL.md`, `PLAN.md`, `GAPS.md`, `V1_BACKLOG.md` | choices made, work log, status, gaps, possible next steps |
-| `CONSIGNE.md`, `.claude/agents/` | the initial brief and the roles of the agents that did the work |
+| `.claude/agents/` | the roles of the agents that did the work |
 
 ## Contributing
 
@@ -88,8 +88,8 @@ when the document writes it).
 ## How this project was made
 
 The project was run by a main agent (Claude Code) and specialized subagents: searchers for published values,
-document readers, verifiers with a fresh context, modelers. The rules of the game are in
-[CONSIGNE.md](CONSIGNE.md); each choice made on an ambiguity is recorded in [DECISIONS.md](DECISIONS.md).
+document readers, verifiers with a fresh context, modelers. Their roles are in `.claude/agents/`; each choice made on
+an ambiguity is recorded in [DECISIONS.md](DECISIONS.md).
 
 ## Licenses
 

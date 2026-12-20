@@ -731,3 +731,30 @@ remain outside the chain.
 - Two tests of the hub batches (`test_rail_non_integrated`) asserted that no support cites a contribution. Their
   premise became false with this decision. They now require that the contributions cited by
   `anchors.parquet` all belong to `document_supports.TRANSLATION`.
+
+## D-033: assumed links no longer depend on the hash seed (20 December 2026)
+
+**Context.** Rerunning `pipeline.export.hub_interiors` could change the Porte de Clichy M13 - M14 assumed link from one
+run to the next. The nodes of a component came from a Python set, whose order changes with `PYTHONHASHSEED`. The
+same OSM node split into two levels (7 m and 32 m) sits at exactly 7.23 m in plan from the M13 support (24 m). The
+tie went to whichever came first: a 60 m link with 17.1 m of height difference, or a 29.3 m link with 7.9 m.
+
+**Decision.**
+- The nodes of the two components are sorted by id before the pairs are compared.
+- At equal plan distance, the pair with the smallest height difference is tried first (`pair_order`): the assumed path
+  invents the least stair, in keeping with the shortest-path rule. Then index order.
+- The anchors of two stations merged on one level key are joined in sorted order.
+
+**Result.** The seven outputs (hubs.json, the four hub parquet parts, the report) are identical byte for byte for six
+different seeds. Only Porte de Clichy changes: the M13 - M14 link becomes 29.3 m in plan, 7.9 m of height difference
+(assumed metres of the hub 338.5 -> 305.4). Saint-Michel only gets its anchors listed in sorted order. No other hub
+changes: no other exact tie exists. Tests: `tests/test_assumed_link_pair_order.py`.
+
+**Reassembly of the canonical model.** `pipeline.export.canonical` had not been rerun after commit e3ae1a6. Rerunning it
+shows two side effects, both without any change of altitude:
+- 519 vertices of hub floors get back the note « supported by the OSM tracks of this level … model rail + 1,0 m ».
+  The French version wrote it (103 vertices at the time). The translation had disabled the branch (« genre » / « voie »
+  codes), and e3ae1a6 restored the branch.
+- 13 facts of the batch read from `data/interim/depth-hunter/agy_profils.jsonl` get back the batch name `agy_profils`, the
+  stem of that file, as in `data/interim/anchors_detail.parquet`. The translation had renamed the batch in the
+  canonical facts only, which made the canonical model not reproducible from its parts.
