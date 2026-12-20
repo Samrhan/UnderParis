@@ -76,7 +76,7 @@ downloaded documents go into `data/raw/`, which is not in the repository.
 | `data/interim/` | intermediate products and batches of collected values, each with its source |
 | `reports/` | final report, verifications, captures |
 | `SOURCES.yaml`, `ENTITIES.yaml` | register of sources (license, date, fingerprint) and of stations |
-| `DECISIONS.md`, `JOURNAL.md`, `PLAN.md`, `GAPS.md`, `V1_BACKLOG.md` | choices made, work log, status, gaps, possible next steps |
+| `DECISIONS.md`, `GAPS.md`, `V1_BACKLOG.md` | choices made, gaps, possible next steps |
 | `.claude/agents/` | the roles of the agents that did the work |
 
 ## Contributing
