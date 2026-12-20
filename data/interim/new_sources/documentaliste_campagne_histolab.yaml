@@ -9,7 +9,7 @@
   access: ok
   access_state: ok
   file: null
-  note: robots.txt entièrement commenté (aucune interdiction). Consultation libre des revues numérisées, sans compte. Inventaire dans reports/documentalist/campagne_histolab.md.
+  note: robots.txt entièrement commenté (aucune interdiction). Consultation libre des revues numérisées, sans compte. Les numéros lus sont déclarés un par un (identifiants histolab_ratp_*).
 - id: histolab_ratp_per001_196701
   title: RATP, Bulletin d'information et de documentation, Janvier - Février 1967, cote FRAHRATP_PER001_196701 (Histolab)
   url: https://ratp.histolab.fr/uploads/r/null/9/c/f/9cf62a75daea59f7f4fa82ebe6a99bc515f77aee0e94babcd192cff32418e66d/FRAHRATP_PER001_196701.pdf

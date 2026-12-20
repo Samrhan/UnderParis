@@ -10604,7 +10604,7 @@ sources:
   access: ok
   file: null
   layer: null
-  note: robots.txt entièrement commenté (aucune interdiction). Consultation libre des revues numérisées, sans compte. Inventaire dans reports/documentalist/campagne_histolab.md.
+  note: robots.txt entièrement commenté (aucune interdiction). Consultation libre des revues numérisées, sans compte. Les numéros lus sont déclarés un par un (identifiants histolab_ratp_*).
   access_state: ok
   origin_registry: data/interim/new_sources/documentaliste_campagne_histolab.yaml
 - id: histolab_ratp_per001_196701

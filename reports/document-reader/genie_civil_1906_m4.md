@@ -2,7 +2,7 @@
 
 Date : 2026-12-13. Document : Le Génie civil, t. XLVIII, n° 25 (21 avril 1906), article de A. Dumas « Le Métropolitain de
 Paris » (p. 409-428) avec les planches XXV à XXIX (`archiveorg_geniecivil4819unse`). Le Documentaliste de la ligne 4 l'avait
-signalé (`reports/documentalist/campagne_m4.md`). Complément demandé en cours de mission : la planche XXVII (ligne 5).
+signalé (ses faits : `data/interim/documentalist/campagne_m4_faits.jsonl`). Complément demandé en cours de mission : la planche XXVII (ligne 5).
 
 ## Ce qui a été fait
 - **Pages lues sur l'image** (environ 330 dpi) :

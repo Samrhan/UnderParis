@@ -1,7 +1,7 @@
 # Lecteur de documents, lot genie_civil_1898_rer_c
 
 Date : 2026-12-13. Documents : Le Génie civil t. XXXIII (`archiveorg_geniecivil3318unse`) et t. XXXIV
-(`archiveorg_geniecivil3418unse`), repérés par le Documentaliste (`reports/documentalist/campagne_rer_c.md`).
+(`archiveorg_geniecivil3418unse`), repérés par le Documentaliste du RER C (ses faits : `data/interim/documentalist/campagne_rer_c_faits.jsonl`).
 
 ## Ce qui a été fait
 - J'ai téléchargé 16 images de pages depuis archive.org, une requête à la fois avec un délai de 3 s, robots.txt respecté, par

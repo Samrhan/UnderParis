@@ -274,7 +274,7 @@ campaign, closed after four waves: it is opened by the user and focuses first on
   used afterwards; the Documentalists searched on their own.
 - **A subagent's deviation.** The line 7 Documentalist mistakenly made a catalog request on an
   `/api/` path of the Île-de-France Mobilités portal that robots.txt forbids. Nothing was downloaded; the agent stopped
-  of its own accord (`reports/documentalist/campagne_m7.md`). No project data comes from this request.
+  of its own accord and said so in its report. No project data comes from this request.
 - **Usage limit.** The loop was cut off around 02:05-02:30 by the usage limit; four agents were resumed
   after the reset. To save quota, lines 10-11 and 12-14 were grouped and the reading of the RATP
   periodicals limited to about forty issues.

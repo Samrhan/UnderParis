@@ -1,7 +1,7 @@
 # Lecteur de documents, lot histolab_m7_villejuif
 
 Date : 2026-12-13. Trois numéros de revues RATP, téléchargés par le Documentaliste de la ligne 7
-(`reports/documentalist/campagne_m7.md`). Documents sous droits : seuls des faits sont repris, aucune image.
+(ses faits : `data/interim/documentalist/campagne_m7_faits.jsonl`). Documents sous droits : seuls des faits sont repris, aucune image.
 
 ## Ce qui a été fait
 - **Pages lues sur l'image** : rendu à 300 dpi, puis recadrages de 600 à 1400 dpi sur les inscriptions. Les images sont
