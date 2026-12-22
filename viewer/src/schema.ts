@@ -5,6 +5,7 @@ import type {State} from './state';
 import {colorItinerary, strokeOf} from './state';
 import type {Arc, Graph, Node} from './graph';
 import {arcsOfHub} from './graph';
+import {cardAnchored} from './layout';
 import {trn, trl} from './i18n';
 
 const SVG = 'http://www.w3.org/2000/svg';
@@ -221,9 +222,9 @@ export class SchemaTracks {
       const line = (a.line ?? '').split(';')[0].trim();
       const c = readable(this.of.colorLine.get(line) ?? [154, 160, 166], 0.22);
       const stroke = strokeOf(a.object ? methods[a.object.m] : undefined);
-      const el = svg('path', {of: points, class: `arc ${stroke}${a.assumed ? ' suppose' : ''}`, stroke: `rgb(${c[0]},${c[1]},${c[2]})`});
+      const el = svg('path', {d: points, class: `arc ${stroke}${a.assumed ? ' suppose' : ''}`, stroke: `rgb(${c[0]},${c[1]},${c[2]})`});
       gArcs.append(el);
-      const target = svg('path', {of: points, class: 'cible'});
+      const target = svg('path', {d: points, class: 'cible'});
       const id = a.object?.id ?? a.id;
       const t = svg('title');
       t.textContent = [line || 'track', a.refTrack ? trl`track ${a.refTrack}` : null, a.type === 'crossover' ? 'crossover' : null, a.assumed ? trn('assumed') : null, `${Math.round(a.length)} m`].filter(Boolean).join(' · ');
@@ -326,8 +327,8 @@ export class SchemaTracks {
     const north = svg('g', {class: 'nord', transform: `translate(${L - 30},${30})`});
     north.append(
       svg('circle', {r: 21}),
-      svg('path', {of: `M${(-fx).toFixed(1)},${(-fy).toFixed(1)}L${fx.toFixed(1)},${fy.toFixed(1)}`, class: 'fleche-tige'}),
-      svg('path', {of: `M${fx.toFixed(1)},${fy.toFixed(1)}L${(fx * 0.45 - fy * 0.35).toFixed(1)},${(fy * 0.45 + fx * 0.35).toFixed(1)}L${(fx * 0.45 + fy * 0.35).toFixed(1)},${(fy * 0.45 - fx * 0.35).toFixed(1)}Z`, class: 'fleche-pointe'})
+      svg('path', {d: `M${(-fx).toFixed(1)},${(-fy).toFixed(1)}L${fx.toFixed(1)},${fy.toFixed(1)}`, class: 'fleche-tige'}),
+      svg('path', {d: `M${fx.toFixed(1)},${fy.toFixed(1)}L${(fx * 0.45 - fy * 0.35).toFixed(1)},${(fy * 0.45 + fx * 0.35).toFixed(1)}L${(fx * 0.45 + fy * 0.35).toFixed(1)},${(fy * 0.45 - fx * 0.35).toFixed(1)}Z`, class: 'fleche-pointe'})
     );
     const tn = svg('text', {x: (fx * 1.5).toFixed(1), y: (fy * 1.5 + 4).toFixed(1)});
     tn.textContent = 'N';
@@ -387,7 +388,7 @@ export class SchemaTracks {
       return c;
     }
     if (nd.type === 'traverse') {
-      const p = svg('path', {of: `M${x - 3},${y - 3}L${x + 3},${y + 3}M${x - 3},${y + 3}L${x + 3},${y - 3}`, class: 'traversee'});
+      const p = svg('path', {d: `M${x - 3},${y - 3}L${x + 3},${y + 3}M${x - 3},${y + 3}L${x + 3},${y - 3}`, class: 'traversee'});
       t.textContent = trn('Crossing');
       p.append(t);
       return p;
@@ -439,7 +440,7 @@ export class SchemaTracks {
   /** Updates the highlights shared with the 3D view (hover, selection, routes). */
   majState(state: State): void {
     if (this.drawing) {
-      for (const el of this.drawing.querySelectorAll('.survol,.selection,.iti,.iti-actif,.actif')) el.classList.remove('survol', 'selection', 'iti', 'iti-actif', 'active');
+      for (const el of this.drawing.querySelectorAll('.survol,.selection,.iti,.iti-actif,.actif')) el.classList.remove('survol', 'selection', 'iti', 'iti-actif', 'actif');
       if (state.hover) for (const el of this.byObject.get(state.hover) ?? []) el.classList.add('survol');
       if (state.selection) for (const el of this.byObject.get(state.selection) ?? []) el.classList.add('selection');
       this.drawing.classList.toggle('avec-itineraires', state.itineraries.length > 0);
@@ -453,7 +454,7 @@ export class SchemaTracks {
     const l = this.list;
     l.replaceChildren();
     if (state.switch == null) {
-      l.append(note(trn("Click a switch (white dot) to list the routes that pass through it up to the next stopping points or buffer stops. Wheel: zoom; drag: pan; double-click: reframe.")));
+      l.append(note(cardAnchored() ? trn('Tap a switch (white dot) to see its routes.') : trn("Click a switch (white dot) to list the routes that pass through it up to the next stopping points or buffer stops. Wheel: zoom; drag: pan; double-click: reframe.")));
       return;
     }
     const nd = this.g.nodes[state.switch];
@@ -476,7 +477,7 @@ export class SchemaTracks {
       const li = document.createElement('li');
       const b = document.createElement('button');
       b.type = 'button';
-      b.className = state.activeItinerary === k ? 'active' : '';
+      b.className = state.activeItinerary === k ? 'actif' : '';
       const c = colorItinerary(k);
       b.style.setProperty('--c', `rgb(${c.join(',')})`);
       // end: station and track when they are known (otherwise the type of end: buffer stop, exploration limit…)
@@ -522,7 +523,7 @@ export class SchemaTracks {
       const c = colorItinerary(k);
       const of = it.arcs.map(i => this.partsArc.get(i)).filter(Boolean).join('');
       for (const i of it.arcs) this.byArc.get(i)?.classList.add('iti');
-      if (of) this.gIti!.append(svg('path', {of, class: state.activeItinerary === k ? 'trace-iti actif' : 'trace-iti', stroke: `rgb(${c.join(',')})`}));
+      if (of) this.gIti!.append(svg('path', {d: of, class: state.activeItinerary === k ? 'trace-iti actif' : 'trace-iti', stroke: `rgb(${c.join(',')})`}));
     });
   }
 

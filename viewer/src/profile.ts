@@ -435,7 +435,7 @@ export class PanelProfile {
       lastS = q.s;
     }
     closeEarth(lastS);
-    s.append(svg('path', {of: earth, class: 'terre'}));
+    s.append(svg('path', {d: earth, class: 'terre'}));
     // graduations
     const axes = svg('g', {class: 'axes'});
     for (let z = zb; z <= zh + 1e-6; z += stepZ) {
@@ -465,7 +465,7 @@ export class PanelProfile {
       ofGround += `${lev ? 'M' : 'L'}${x(q.s).toFixed(1)},${y(q.z).toFixed(1)}`;
       lev = false;
     }
-    s.append(svg('path', {of: ofGround, class: 'sol'}));
+    s.append(svg('path', {d: ofGround, class: 'sol'}));
     // stations: line from the ground to the rail, slanted name above
     const gSt = svg('g', {class: 'stations'});
     let xLast = -Infinity;
@@ -499,12 +499,12 @@ export class PanelProfile {
       else seg.push(q);
     }
     clear();
-    s.append(svg('path', {of: band, class: 'bande', fill: cl}));
+    s.append(svg('path', {d: band, class: 'bande', fill: cl}));
     // rail: one section per run of segments of the same style; a segment takes the least reliable style of its two ends
     const gRail = svg('g', {class: 'rail', stroke: cl});
     let current: Stroke | null = null, ofRail = '';
     const push = () => {
-      if (ofRail && current) gRail.append(svg('path', {of: ofRail, 'stroke-dasharray': DASHES_SVG[current]}));
+      if (ofRail && current) gRail.append(svg('path', {d: ofRail, 'stroke-dasharray': DASHES_SVG[current]}));
       ofRail = '';
     };
     for (let i = 0; i < p.points.length - 1; i++) {
@@ -525,7 +525,7 @@ export class PanelProfile {
     for (const q of p.points) {
       if (q.anchor == null) continue;
       const xx = x(q.s), yy = y(q.z);
-      gAn.append(svg('path', {of: `M${xx},${yy - 5}L${xx + 4},${yy}L${xx},${yy + 5}L${xx - 4},${yy}Z`}));
+      gAn.append(svg('path', {d: `M${xx},${yy - 5}L${xx + 4},${yy}L${xx},${yy + 5}L${xx - 4},${yy}Z`}));
     }
     s.append(gAn);
     this.cursor = svg('g', {class: 'curseur', visibility: 'hidden'});
@@ -577,7 +577,7 @@ export class PanelProfile {
       el.textContent = t;
       this.reading.append(el);
     };
-    l('big', depth != null ? trl`${estimated ? '≈ ' : ''}${fr(Math.abs(depth))} m ${depth >= 0 ? trn('below the ground') : trn('above the ground')}` : trn('unknown depth (no ground)'));
+    l('gros', depth != null ? trl`${estimated ? '≈ ' : ''}${fr(Math.abs(depth))} m ${depth >= 0 ? trn('below the ground') : trn('above the ground')}` : trn('unknown depth (no ground)'));
     l('', `rail ${fr(q.z, 1)} m NGF${q.sigma != null ? ` ± ${fr(q.sigma, 1)} m` : ''}${q.zsol != null ? trl` · ground ${fr(q.zsol, 1)} m` : ''}`);
     l('', trl`${CAPTION_METHOD[q.method] ?? (q.method || trn('method not given'))}`);
     if (an) l('', trl`supported by a published fact [${an.facts.map(f => f.id).join(', ')}]`);

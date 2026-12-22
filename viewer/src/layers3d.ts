@@ -259,6 +259,7 @@ const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 
 const sectionExt = new ExtensionSection();
 const dashesExt = new PathStyleExtension({dash: true, highPrecisionDash: true});
+const TERRAIN_TINT = 89; // 35 % of the hypsometric colours
 const ALWAYS_FRONT = {depthCompare: 'always', depthWriteEnabled: false} as const;
 
 export function buildLayers(of: Data, state: State, opt: OptionsLayers): Layer[] {
@@ -355,9 +356,12 @@ export function buildLayers(of: Data, state: State, opt: OptionsLayers): Layer[]
         mesh: opt.terrain as never,
         _instanced: false,
         getPosition: [0, 0, 0],
-        getColor: [255, 255, 255, 255],
+        // dark tint: a veil that leaves the network readable
+        getColor: [TERRAIN_TINT, TERRAIN_TINT, TERRAIN_TINT, 255],
         opacity: state.opacityTerrain,
-        material: false,
+        // the mesh carries its own shading and no normals. `material: false` would not switch the lighting off
+        // (luma.gl 9.4 falls back on its default material): undefined shading, a pale band near the camera
+        material: {unlit: true},
         pickable: false,
         extensions: [sectionExt],
         section

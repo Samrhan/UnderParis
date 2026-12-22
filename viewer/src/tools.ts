@@ -2,6 +2,7 @@
 // first-use tip, reading map (colour, line style, vertical exaggeration).
 import {gradientCss, DEPTH_MAX, ELEVATED_COLOR, UNKNOWN_COLOR} from './depth';
 import {trn, trl} from './i18n';
+import {cardAnchored} from './layout';
 
 export interface Place {
   id: string;
@@ -50,7 +51,7 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
   // ---------------- search (accessible drop-down list, accent-insensitive)
   const bar = el('div', {class: 'outils-carte'});
   const box = el('div', {class: 'recherche', role: 'search'});
-  const field = el('input', {type: 'search', placeholder: trn('Station or hub…  ( / )'), 'aria-label': trn('Search for a station or a hub'), role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'recherche-liste', 'aria-autocomplete': 'list', autocomplete: 'off', spellcheck: 'false'});
+  const field = el('input', {type: 'search', placeholder: cardAnchored() ? trn('Station or hub…') : trn('Station or hub…  ( / )'), 'aria-label': trn('Search for a station or a hub'), role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'recherche-liste', 'aria-autocomplete': 'list', autocomplete: 'off', spellcheck: 'false'});
   const list = el('ul', {id: 'recherche-liste', role: 'listbox', 'aria-label': trn('Results')});
   list.hidden = true;
   box.append(field, list);
@@ -136,7 +137,15 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
   const buttonHelp = el('button', {type: 'button', class: 'bouton-aide', title: trn('Help: gestures and shortcuts (?)'), 'aria-label': trn('Help: gestures and shortcuts'), 'aria-expanded': 'false', 'aria-controls': 'help'}, '?');
   const help = el('div', {id: 'help', class: 'aide', role: 'dialog', 'aria-label': trn('Gestures and shortcuts')});
   help.hidden = true;
-  const linesHelp: [string, string][] = [
+  const linesHelp: [string, string][] = cardAnchored() ? [
+    [trn('One finger'), trn('pan')],
+    [trn('Pinch'), trn('zoom')],
+    [trn('Turn two fingers'), trn('rotate')],
+    [trn('Slide two fingers up or down'), trn('tilt')],
+    [trn('Tap an object'), trn('see its depth')],
+    [trn('Tap a station'), trn('open the station or the hub')],
+    [trn('Double-tap an object'), trn('centre the view on it (then rotate around it)')]
+  ] : [
     [trn('Drag'), trn('pan')],
     [trn('Right-click + drag (or Ctrl + drag)'), trn('rotate and tilt')],
     [trn('Wheel'), trn('zoom')],
@@ -173,9 +182,10 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
   }
   if (!view) {
     const tip = el('div', {class: 'astuce', role: 'note'});
-    tip.append(
-      el('span', {}, trn('Drag: pan')), el('span', {}, trn('Right-click + drag: rotate, tilt')), el('span', {}, trn('Double-click on an object: centre')), el('span', {}, trn('?: help'))
-    );
+    const texts = cardAnchored()
+      ? [trn('Tap an object: depth'), trn('Two fingers: rotate, tilt')]
+      : [trn('Drag: pan'), trn('Right-click + drag: rotate, tilt'), trn('Double-click on an object: centre'), trn('?: help')];
+    tip.append(...texts.map(t => el('span', {}, t)));
     frame.append(tip);
     const remove = () => {
       tip.classList.add('partie');
@@ -208,7 +218,7 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
   barRampe.style.background = gradientCss();
   const ticks = el('div', {class: 'rampe-graduations'});
   for (let p = 0; p <= DEPTH_MAX; p += p < 20 ? 5 : 10) {
-    const t = el('span', {}, p === 0 ? 'ground' : `${p}`);
+    const t = el('span', {}, p === 0 ? trn('ground') : `${p}`);
     t.style.left = `${(p / DEPTH_MAX) * 100}%`;
     ticks.append(t);
   }
@@ -264,6 +274,27 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
     }
   });
 
+  // ---------------- phone: one bar at the bottom; the legend and the views open above it, one at a time
+  const barPhone = el('div', {class: 'barre-mobile', role: 'group', 'aria-label': trn('Map tools')});
+  const sheets = {legende: el('button', {type: 'button', 'aria-expanded': 'false', title: trn('Legend and heights')}, trn('Legend')), vues: el('button', {type: 'button', 'aria-expanded': 'false', title: trn('Predefined views')}, trn('Views'))};
+  const openSheet = (s: keyof typeof sheets | '') => {
+    frame.dataset.feuille = s;
+    for (const [k, b] of Object.entries(sheets)) b.setAttribute('aria-expanded', String(k === s));
+  };
+  for (const k of ['legende', 'vues'] as const) sheets[k].addEventListener('click', () => openSheet(frame.dataset.feuille === k ? '' : k));
+  const bProfilePhone = el('button', {type: 'button', 'aria-pressed': 'false', title: trn('Long profile')}, trn('Profile'));
+  bProfilePhone.addEventListener('click', () => {
+    openSheet('');
+    r.toggleProfile();
+  });
+  barPhone.append(sheets.legende, sheets.vues, bProfilePhone);
+  frame.append(barPhone);
+  // touching the map closes what is open above it
+  frame.querySelector('.maplibregl-canvas-container')?.addEventListener('pointerdown', () => {
+    openSheet('');
+    if (cardAnchored()) toggleHelp(false);
+  });
+
   // ---------------- keyboard shortcuts (outside input fields)
   document.addEventListener('keydown', e => {
     const target = e.target as HTMLElement;
@@ -292,7 +323,7 @@ export function createTools(frame: HTMLElement, places: Place[], r: CallbacksToo
       rampe.hidden = !depth;
       valExag.textContent = `×${fr(r.exag(), r.exag() % 1 ? 1 : 0)}`;
       valExag.title = r.exag() === 1 ? trn('true scale') : trl`heights multiplied by ${fr(r.exag(), 1)} relative to ground distances`;
-      bProfile.setAttribute('aria-pressed', String(r.openProfile()));
+      for (const b of [bProfile, bProfilePhone]) b.setAttribute('aria-pressed', String(r.openProfile()));
     }
   };
 }

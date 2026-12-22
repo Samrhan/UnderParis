@@ -25,9 +25,9 @@ import type {Graph} from './graph';
 import {SchemaTracks} from './schema';
 import {createPanel, h} from './panel';
 import {labelsSet, labelsHub, graduation, terminus} from './labels';
-import {plugLayout} from './layout';
+import {cardAnchored, isPhone, plugLayout} from './layout';
 import type {Panel, Carried} from './panel';
-import {trn, trl} from './i18n';
+import {objectName, trn, trl} from './i18n';
 
 interface Report {
   pret: boolean;
@@ -134,22 +134,30 @@ function start(of: Data) {
   // double-click recentres on the targeted object (see below); elsewhere it zooms, as usual
   map.doubleClickZoom.disable();
   Object.defineProperty(window, '__map', {value: map, configurable: true}); // for the trials and the captures
-  map.addControl(new ScaleControl({unit: 'metric'}), 'bottom-right');
-  // source credits, always visible (ODbL, Licence Ouverte); the online OSM background adds its own
-  map.addControl(new AttributionControl({compact: false, customAttribution: [
+  map.addControl(new ScaleControl({unit: 'metric', maxWidth: isPhone() ? 64 : 100}), 'bottom-right');
+  // source credits, always visible (ODbL, Licence Ouverte); the online OSM background adds its own.
+  // On a phone: shown for 8 s at the start, then folded behind « i » (or at the first movement)
+  map.addControl(new AttributionControl({compact: isPhone(), customAttribution: [
     trn('© OpenStreetMap contributors (ODbL), IGN, Apur, Ville de Paris, IDFM, Wikidata, Wikipedia'),
     `<a href="https://github.com/Samrhan/UnderParis/blob/main/DATA_LICENSES.md" target="_blank" rel="noopener">${trn('licenses')}</a>`,
     `<a href="https://github.com/Samrhan/UnderParis/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${trn('contribute')}</a>`,
     trn('estimated altitudes')
   ]}), 'bottom-right');
+  if (isPhone()) setTimeout(() => {
+    const credits = document.querySelector('#carte .maplibregl-ctrl-attrib');
+    credits?.classList.remove('maplibregl-compact-show');
+    credits?.removeAttribute('open');
+  }, 8000);
   map.on('error', e => flag(`MapLibre : ${e.error?.message ?? trn('unknown error')}`));
 
   let nRendered = 0;
   const overlay = new MapboxOverlay({
     interleaved: false,
     layers: [],
-    pickingRadius: 4,
-    onHover: (info: PickingInfo) => survol3d(info),
+    pickingRadius: cardAnchored() ? 14 : 4, // a finger is less precise than a pointer
+    onHover: (info: PickingInfo) => {
+      if (!cardAnchored()) survol3d(info); // no hover on a touch screen: the card opens on tap (clic3d)
+    },
     onClick: (info: PickingInfo) => clic3d(info),
     getCursor: ({isHovering}: {isHovering: boolean}) => (isHovering ? 'pointer' : 'grab'),
     onAfterRender: () => {
@@ -369,7 +377,7 @@ function start(of: Data) {
       // its mast is placed on the ground at the left edge of the current view, to stay visible
       if (state.graduation && !state.deviation) {
         const vp = view();
-        const foot = vp.unproject([Math.min(90, vp.width * 0.1), vp.height * 0.62]);
+        const foot = vp.unproject([Math.max(72, Math.min(90, vp.width * 0.1)), vp.height * 0.62]);
         if (Number.isFinite(foot[0])) grad = graduation(of, scene, s, hub.objects.filter(filter), [foot[0], foot[1]]);
       }
     }
@@ -399,7 +407,7 @@ function start(of: Data) {
       probe = {
         vertex: [q.lon, q.lat, scene.zr(null, q.z) + dz],
         ground: q.zsol != null ? [q.lon, q.lat, scene.zr(null, q.zsol) + dz] : null,
-        text: depth == null ? trn('ground unknown') : trl`${q.estimated ? '≈ ' : ''}${fr(Math.abs(depth))} m ${depth >= 0 ? trn('below the ground') : trn('above the ground')}`
+        text: cardAnchored() ? '' /* said by the card, or by the profile */ : depth == null ? trn('ground unknown') : trl`${q.estimated ? '≈ ' : ''}${fr(Math.abs(depth))} m ${depth >= 0 ? trn('below the ground') : trn('above the ground')}`
       };
     }
     const datum: [number, number, number] | null = state.datum ? [state.datum[0], state.datum[1], scene.zr(null, groundA(of, state.datum[0], state.datum[1]) ?? m.zref) + 2] : null;
@@ -462,10 +470,12 @@ function start(of: Data) {
     const missing = LAYERS.filter(c => !(m.layers[c]?.objects > 0)).map(c => CAPTION_LAYER[c].toLowerCase());
     const s = station();
     const head = state.mode === 'overview' ? trn('Overview') : trl`${state.mode === 'station' ? trn('Station') : trn('Track plan')} · ${s ? s.display_name : trn('no station')}`;
-    elBanner.textContent = trl`${head} · ${total.toLocaleString('fr-FR')} objects rendered · exaggeration ×${fr(state.exag)}` +
+    const detail = trl` · ${total.toLocaleString('fr-FR')} objects rendered · exaggeration ×${fr(state.exag)}` +
       (state.mode !== 'overview' && state.deviation ? trl` · levels spread by ${state.deviation} m (NGF scale hidden)` : '') +
       (state.ortho ? trn(' · near-orthographic projection') : '') +
       (missing.length ? trl` · layers missing from the data: ${missing.join(', ')}` : '');
+    elBanner.replaceChildren(head, h('span', {class: 'detail'}, detail));
+    elBanner.classList.add('courant'); // reduced on a phone
   }
 
   /** Starting view of the current mode. */
@@ -534,6 +544,7 @@ function start(of: Data) {
 
   function changeMode() {
     document.body.dataset.mode = state.mode;
+    closeCard();
     elSchema.hidden = state.mode !== 'tracks';
     state.switch = null;
     state.itineraries = [];
@@ -647,6 +658,10 @@ function start(of: Data) {
     }
     const o = objectOf(info);
     state.selection = o && state.selection !== o.id ? o.id : null;
+    if (cardAnchored()) {
+      if (state.selection) survol3d(info);
+      else closeCard();
+    }
     // profile open: clicking a track of another line shows the profile of that line
     if (o && state.profile && o.lines.length && !o.lines.includes(state.profile) && (o.layer === 'metro' || o.layer === 'rer')) {
       state.profile = o.lines[0];
@@ -689,9 +704,10 @@ function start(of: Data) {
     const st = o.st ? of.stationById.get(o.st)?.display_name ?? o.st : null;
     // object of a large hub: identifier `poles:<hub>:…`
     const gp = o.id.startsWith('poles:') ? of.hubById.get(o.id.split(':')[1]) : undefined;
+    const anchored = cardAnchored(); // short card: nothing said twice
     const title = [CAPTION_TYPE[o.t] ?? o.t, o.li?.replace(/;/g, ' / '), o.rv ? trl`track ${o.rv}` : null].filter(Boolean).join(' · ');
     const lines: Node[] = [h('strong', {}, title)];
-    const underTitle = [o.display_name && o.display_name !== o.li ? o.display_name : null, st].filter(Boolean).join(' — ');
+    const underTitle = [o.display_name && o.display_name !== o.li && !(anchored && o.display_name === `Métro ${o.li?.slice(1)}`) ? objectName(o.display_name) : null, st].filter(Boolean).join(' — ');
     if (underTitle) lines.push(h('div', {}, underTitle));
     // at the top: the depth, in large type; « ≈ » and the method when it is not a published or dimensioned value
     const strokeM = strokeOf(method);
@@ -756,20 +772,52 @@ function start(of: Data) {
     const docHall = o.t === 'hall' && !!o.dp;   // hall documented by a text: level set by the project, not by OSM
     if (o.nv != null) add(gp ? trn('Level') : trn('OSM level'), gp ? trl`${fr(o.nv, Number.isInteger(o.nv) ? 0 : 1)} (${docHall ? trn('storey chosen by the project, see « Written / assumed »') : trn('OpenStreetMap storey')}; displayed rank ${o.rank > 0 ? '+' : ''}${o.rank})` : String(o.nv));
     if (gp) add(isLargeHub(gp) ? trn('Hub') : trn('Interior'), trl`${gp.display_name} — ${docHall ? trn('hall missing from OpenStreetMap, known from texts: floor according to « Written / assumed »') : trn('floor inferred from the OSM storey, fitted to the ground and the model platforms')}: not a measured elevation`);
-    const marks = [o.sup ? (labelTrace ?? (cata && /footprint of the shaft unknown/.test(o.doc ?? '') ? trn('assumed shaft: shape and footprint not known') : trn('assumed path'))) : null, method === 'heuristic' ? trn('estimated altitude (typical value), not a measurement') : null, o.aer ? trn('elevated') : null, o.cl, o.rep ? null : trn('path not republishable (source licence)')].filter(Boolean).join(' · ');
-    lines.push(dl);
-    if (marks) lines.push(h('div', {class: o.sup || !o.rep ? 'note alerte' : 'note'}, marks));
+    const marks = [o.sup ? (labelTrace ?? (cata && /footprint of the shaft unknown/.test(o.doc ?? '') ? trn('assumed shaft: shape and footprint not known') : trn('assumed path'))) : null, method === 'heuristic' && !anchored ? trn('estimated altitude (typical value), not a measurement') : null, o.aer ? trn('elevated') : null, o.cl && !(anchored && o.cl === 'underground') ? trn(o.cl) : null, o.rep ? null : trn('path not republishable (source licence)')].filter(Boolean).join(' · ');
+    const elMarks = marks ? h('div', {class: o.sup || !o.rep ? 'note alerte' : 'note'}, marks) : null;
+    // anchored card: what matters first (depth, its nature, what is assumed), the rest on request
+    if (anchored) lines.push(...(elMarks ? [elMarks] : []), h('details', {}, h('summary', {}, trn('Details and sources')), dl));
+    else lines.push(dl, ...(elMarks ? [elMarks] : []));
     return lines;
   }
 
   function showTooltip(x: number, y: number, content: Node[]) {
+    const anchored = cardAnchored();
     elTooltip.replaceChildren(...content);
     elTooltip.hidden = false;
+    elTooltip.classList.toggle('ancree', anchored);
+    elTooltip.setAttribute('role', anchored ? 'region' : 'tooltip');
+    if (anchored) {
+      elTooltip.setAttribute('aria-label', trn('Object card'));
+      elTooltip.prepend(h('button', {type: 'button', class: 'fermer-fiche', 'aria-label': trn('Close the card'), onclick: () => {
+        state.selection = null;
+        closeCard();
+        majLayers(false);
+      }}, '×'));
+      elTooltip.style.left = elTooltip.style.top = '';
+      elTooltip.scrollTop = 0;
+      // the touched point stays visible above the card
+      const hidden = y - (elTooltip.offsetTop - 30);
+      if (hidden > 0 && !orientation.underHorizon) map.panBy([0, hidden], {duration: 300});
+      return;
+    }
     const frame = elTooltip.parentElement!.getBoundingClientRect();
     const l = elTooltip.offsetWidth, ht = elTooltip.offsetHeight;
     elTooltip.style.left = `${Math.max(8, Math.min(x + 14, frame.width - l - 8))}px`;
     elTooltip.style.top = `${Math.max(8, Math.min(y + 14, frame.height - ht - 8))}px`;
   }
+
+  /** Closes the anchored card and forgets the point it described. */
+  function closeCard() {
+    elTooltip.hidden = true;
+    state.hover = null;
+    if (!state.profile) state.probe = null;
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || !cardAnchored() || elTooltip.hidden) return;
+    state.selection = null;
+    closeCard();
+    majLayers(false);
+  });
 
   // ---- track plan
   let sizeSchema = '';
@@ -814,6 +862,7 @@ function start(of: Data) {
     waitingMovement = window.setTimeout(() => majLayers(false), 120);
   });
   map.on('mouseout', () => {
+    if (cardAnchored()) return;
     elTooltip.hidden = true;
     if (state.probe && !state.profile) {
       state.probe = null;
@@ -899,6 +948,7 @@ function start(of: Data) {
         state.datum = c;
         majLayers(false);
         orientation.goA({center: c, zoom: 15}, 1000);
+        elBanner.classList.remove('courant');
         elBanner.textContent = trl`${l.display_name}: click its station (circled dot) to open it`;
         return;
       }

@@ -5,6 +5,10 @@ import {trn} from './i18n';
 // plan moves under the 3D view.
 
 const NARROW = '(max-width: 999px)';
+/** Phone: one compact bar at the bottom, one sheet at a time (same condition as in style.css). */
+export const isPhone = () => window.matchMedia('(max-width: 640px), (max-height: 480px) and (hover: none)').matches;
+/** No hover (or no room for it): the object card opens on tap and is anchored at the bottom of the map. */
+export const cardAnchored = () => isPhone() || window.matchMedia('(hover: none)').matches;
 const read = (key: string): string | null => {
   try {
     return localStorage.getItem(key);
@@ -31,7 +35,7 @@ export function plugLayout(o: {app: HTMLElement; panel: HTMLElement; scene: HTML
   const body = document.body;
 
   // ---- settings panel
-  const open = h('button', {type: 'button', id: 'ouvrir-panneau', class: 'bouton-flottant', 'aria-controls': 'panel', 'aria-expanded': 'false', title: trn('Show the settings')}, trn('☰ Settings'));
+  const open = h('button', {type: 'button', id: 'ouvrir-panneau', class: 'bouton-flottant', 'aria-controls': 'panneau', 'aria-expanded': 'false', title: trn('Show the settings')}, trn('☰ Settings'));
   o.frameMap.append(open);
   const background = h('div', {id: 'voile-panneau', 'aria-hidden': 'true'});
   o.app.append(background);
@@ -42,6 +46,7 @@ export function plugLayout(o: {app: HTMLElement; panel: HTMLElement; scene: HTML
     if (remember) write(`underparis.panneau.${category()}`, folded ? 'folded' : 'open');
   };
   const statePanel = () => {
+    if (isPhone()) return true; // it would hide the whole map at each opening of the page
     const v = read(`underparis.panneau.${category()}`);
     return v ? v === 'folded' : mq.matches;
   };
@@ -121,7 +126,7 @@ export function plugLayout(o: {app: HTMLElement; panel: HTMLElement; scene: HTML
 
   return {
     buttonPanel() {
-      const b = h('button', {type: 'button', class: 'replier-panneau', 'aria-controls': 'panel', 'aria-expanded': String(!body.classList.contains('panneau-replie')), title: trn('Collapse the settings (Esc on small screens)')}, trn('‹ Collapse'));
+      const b = h('button', {type: 'button', class: 'replier-panneau', 'aria-controls': 'panneau', 'aria-expanded': String(!body.classList.contains('panneau-replie')), title: trn('Collapse the settings (Esc on small screens)')}, trn('‹ Collapse'));
       b.addEventListener('click', () => {
         applyPanel(true, true);
         open.focus();

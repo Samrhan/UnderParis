@@ -283,10 +283,10 @@ button.puce {
   stroke: #e6ebf1;
   stroke-width: 2.4;
 }
-.trait.tirets {
+.trait.dashes {
   stroke-dasharray: 8 4;
 }
-.trait.pointilles {
+.trait.dotted {
   stroke-dasharray: 1.6 4;
   stroke-linecap: round;
 }
@@ -409,7 +409,7 @@ select:focus-visible,
 /* ---------- plan de voies ---------- */
 #schema {
   position: relative;
-  flex: 0 0 var(--taille-schema, 46%);
+  flex: 0 0 var(--schema-size, 46%);
   min-width: 260px;
   display: flex;
   flex-direction: column;
@@ -464,10 +464,10 @@ select:focus-visible,
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
-.arc.tirets {
+.arc.dashes {
   stroke-dasharray: 8 4;
 }
-.arc.pointilles {
+.arc.dotted {
   stroke-dasharray: 0.1 5;
   stroke-linecap: round;
 }
@@ -618,12 +618,12 @@ select:focus-visible,
   background: var(--c);
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
-.nuance.trait {
+.nuance.stroke {
   height: 4px;
   border: 0;
   border-radius: 2px;
 }
-.nuance.rond {
+.nuance.round {
   width: 11px;
   height: 11px;
   border-radius: 50%;
@@ -647,7 +647,7 @@ body.redimensionne .poignee-schema {
   background: var(--accent);
   outline: none;
 }
-body[data-mode='voies'] .poignee-schema {
+body[data-mode='tracks'] .poignee-schema {
   display: block;
 }
 body.redimensionne {
@@ -818,7 +818,7 @@ body.schema-replie .poignee-schema {
   body.panneau-replie #voile-panneau {
     display: none;
   }
-  body[data-mode='voies'] #scene {
+  body[data-mode='tracks'] #scene {
     flex-direction: column;
   }
   #carte-cadre {
@@ -830,9 +830,9 @@ body.schema-replie .poignee-schema {
     cursor: row-resize;
   }
   #schema,
-  body[data-mode='voies'] #schema {
+  body[data-mode='tracks'] #schema {
     order: 2;
-    flex: 0 0 var(--taille-schema, 46%);
+    flex: 0 0 var(--schema-size, 46%);
     min-width: 0;
     min-height: 0;
     border-right: 0;
@@ -1015,7 +1015,7 @@ body.panneau-replie .outils-carte {
   font-weight: 600;
   cursor: pointer;
 }
-.vues button.court {
+.vues button.short {
   padding: 4px 7px;
   min-width: 24px;
 }
@@ -1263,18 +1263,18 @@ body.panneau-replie .aide {
   width: 22px;
   border-top: 2px solid #e6ebf1;
 }
-.nature.tirets i {
+.nature.dashes i {
   border-top-style: dashed;
 }
-.nature.pointilles i {
+.nature.dotted i {
   border-top-style: dotted;
 }
-.nature.pointilles {
+.nature.dotted {
   color: var(--alerte);
 }
 
 /* ---------- profil en long ---------- */
-#profil {
+#profile {
   position: absolute;
   z-index: 6;
   left: 0;
@@ -1286,18 +1286,18 @@ body.panneau-replie .aide {
   display: flex;
   flex-direction: column;
 }
-#profil header {
+#profile header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 2px 10px;
   padding: 6px 44px 4px 12px;
 }
-#profil h2 {
+#profile h2 {
   font-size: 13px;
   margin: 0;
 }
-#profil select {
+#profile select {
   width: auto;
   background: #1a222d;
   color: var(--texte);
@@ -1306,7 +1306,7 @@ body.panneau-replie .aide {
   font: inherit;
   padding: 1px 4px;
 }
-#profil header > .note {
+#profile header > .note {
   flex: 1 1 300px;
   font-size: 11.5px;
   margin: 0;
@@ -1454,7 +1454,7 @@ body.panneau-replie .aide {
   .vues .sep {
     display: none;
   }
-  body[data-mode='voies'] .lecture {
+  body[data-mode='tracks'] .lecture {
     display: none;
   }
 }
@@ -1502,3 +1502,312 @@ body.panneau-replie .aide {
 }
 .bouton-langue[aria-pressed='true'] { text-decoration: none; font-weight: 600; cursor: default; }
 .langue a { color: #e8d9a8; }
+
+/* ---------- object card anchored at the bottom (touch screens, phones) ---------- */
+#infobulle.ancree {
+  z-index: 9;
+  left: 10px;
+  right: 10px;
+  bottom: calc(var(--bas) + 10px);
+  max-width: 460px;
+  max-height: min(60%, calc(100% - var(--bas) - 76px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  pointer-events: auto;
+  padding: 11px 14px 6px;
+  border-radius: 12px;
+  background: #0f141b;
+  font-size: 14px;
+}
+#infobulle.ancree strong {
+  display: block;
+  padding-right: 40px;
+  font-size: 15px;
+}
+#infobulle.ancree .prof-gros .valeur {
+  font-size: 24px;
+}
+#infobulle.ancree .prof-gros .unite,
+#infobulle.ancree .prof-gros .sigma {
+  font-size: 14px;
+}
+#infobulle.ancree .nature,
+#infobulle.ancree .note {
+  font-size: 13px;
+}
+#infobulle.ancree summary {
+  padding: 10px 0;
+  color: #8ec5ff;
+  font-weight: 600;
+  cursor: pointer;
+}
+#infobulle.ancree dl {
+  display: block;
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+#infobulle.ancree dt {
+  font-size: 12px;
+}
+#infobulle.ancree dd {
+  margin: 0 0 7px;
+}
+.fermer-fiche {
+  position: sticky;
+  float: right;
+  top: -11px;
+  margin: -11px -14px 0 0;
+  width: 44px;
+  height: 44px;
+  background: #0f141b;
+  color: var(--texte);
+  border: 0;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+.barre-mobile {
+  display: none;
+}
+
+/* ---------- phone: search at the top, one bar at the bottom, one sheet at a time ----------
+   same condition as isPhone() in layout.ts */
+@media (max-width: 640px), (max-height: 480px) and (hover: none) {
+  /* under 16 px, iOS zooms the whole page when a field takes the focus */
+  input,
+  select,
+  #profile select {
+    font-size: 16px;
+  }
+  .bouton-flottant {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    font-size: 0;
+  }
+  .bouton-flottant::before {
+    content: '☰';
+    font-size: 18px;
+  }
+  .outils-carte,
+  body.panneau-replie .outils-carte {
+    left: 62px;
+    right: 10px;
+    bottom: 0; /* full height: the « views » sheet is placed from its bottom */
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  .recherche {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+  }
+  .recherche input {
+    height: 44px;
+  }
+  .recherche li {
+    padding: 10px 8px;
+  }
+  .bouton-aide {
+    flex: none;
+    width: 44px;
+    height: 44px;
+  }
+  .aide,
+  body.panneau-replie .aide {
+    left: 10px;
+    right: 10px;
+    top: 62px;
+    max-width: none;
+  }
+  .aide dl {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 12px;
+    font-size: 14px;
+  }
+  .fiche-pole summary {
+    padding: 8px 0;
+    color: #8ec5ff;
+    font-weight: 600;
+  }
+  .astuce {
+    top: 64px;
+    width: max-content;
+  }
+
+  /* right-hand column: zoom and compass only (two fingers and « Views » do the rest) */
+  #carte .maplibregl-ctrl-top-right {
+    top: 56px;
+  }
+  .ctrl-orientation {
+    display: none !important;
+  }
+  #carte .maplibregl-ctrl-top-right button {
+    width: 40px;
+    height: 40px;
+  }
+  #carte .maplibregl-ctrl-attrib {
+    max-width: calc(100vw - 20px);
+  }
+  /* the scale sits next to the bottom bar, the credits above it */
+  #carte .maplibregl-ctrl-scale {
+    margin: 32px 10px 14px 0;
+  }
+
+  .barre-mobile {
+    position: absolute;
+    z-index: 5;
+    left: 10px;
+    bottom: calc(var(--bas) + 10px);
+    display: flex;
+    background: #121922;
+    border: 1px solid var(--bord);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  }
+  .barre-mobile button {
+    height: 44px;
+    padding: 0 14px;
+    background: transparent;
+    color: var(--texte);
+    border: 0;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .barre-mobile button + button {
+    border-left: 1px solid var(--bord);
+  }
+  .barre-mobile button[aria-expanded='true'],
+  .barre-mobile button[aria-pressed='true'] {
+    background: var(--accent);
+    color: #11161d;
+  }
+  .barre-mobile button:focus-visible {
+    outline-offset: -3px;
+  }
+
+  /* the two sheets, closed by default */
+  .lecture,
+  .vues {
+    display: none;
+  }
+  [data-feuille='legende'] .lecture,
+  body[data-mode='tracks'] [data-feuille='legende'] .lecture,
+  [data-feuille='vues'] .vues {
+    position: absolute;
+    z-index: 8;
+    left: 10px;
+    right: 10px;
+    bottom: calc(var(--bas) + 64px);
+    width: auto;
+    max-width: 460px;
+    background: #0f141b;
+    border-radius: 12px;
+  }
+  [data-feuille='legende'] .lecture,
+  body[data-mode='tracks'] [data-feuille='legende'] .lecture {
+    display: flex;
+    gap: 12px;
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+  .lecture .note {
+    font-size: 13px;
+  }
+  .lecture.replie .rampe:not([hidden]) {
+    display: block !important;
+  }
+  .lecture.replie .lecture-traits {
+    display: flex !important;
+  }
+  .lecture-replier,
+  .lecture-exag .bouton-profil {
+    display: none;
+  }
+  .segmente {
+    flex: 1 1 auto;
+  }
+  .segmente button,
+  .lecture-exag button {
+    height: 40px;
+    font-size: 14px;
+  }
+  .segmente button {
+    flex: 1 1 0;
+  }
+  .lecture-exag button {
+    width: 48px;
+  }
+  [data-feuille='vues'] .vues {
+    left: -52px; /* the bar of tools starts after the settings button */
+    right: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+    padding: 8px;
+  }
+  .vues .sep {
+    display: none;
+  }
+  .vues button,
+  .vues button.short {
+    height: 44px;
+    padding: 0 4px;
+    font-size: 14px;
+  }
+  /* first row: start, top, oblique, below; second row: the four sides */
+  .vues button:nth-of-type(n + 4):nth-of-type(-n + 7) {
+    order: 1;
+  }
+
+  /* long profile: the drawing first; the line styles are in the legend sheet */
+  #carte-cadre {
+    --h-profil: clamp(230px, 40%, 340px);
+  }
+  #profile header > .note:not(.profil-legende),
+  .profil-legende span:nth-child(-n + 3),
+  .profil-legende .profil-rues {
+    display: none;
+  }
+  .profil-fermer {
+    top: 0;
+    right: 0;
+    width: 44px;
+    height: 44px;
+    background: transparent;
+    border: 0;
+    font-size: 22px;
+  }
+  .profil-cadre {
+    touch-action: none; /* sliding a finger reads the profile */
+  }
+
+  /* track plan: name, lines, drawing */
+  #schema header .note {
+    display: none;
+  }
+  .schema-bascule {
+    min-width: 44px;
+    height: 36px;
+  }
+  .schema-itineraires {
+    flex-basis: 28%;
+  }
+
+  /* status line: only what helps to know where one is */
+  #bandeau {
+    top: 64px;
+    bottom: auto;
+    max-width: calc(100% - 74px);
+    font-size: 13px;
+  }
+  body[data-mode='overview'] #bandeau.courant,
+  #bandeau.courant .detail {
+    display: none;
+  }
+}

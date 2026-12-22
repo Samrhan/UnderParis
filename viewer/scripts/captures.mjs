@@ -81,6 +81,36 @@ const NARROW = [
   {mode: 'tracks', display_name: 'narrow_tracks', width: 800, height: 1000}
 ];
 
+// Phone (touch screen, no hover): the card opens on tap and stays short, the bottom bar opens one sheet at a time.
+const PHONE = {width: 390, height: 720, touch: true};
+const PHONES = [
+  {
+    ...PHONE, mode: 'overview', display_name: 'phone_card',
+    action: async page => {
+      await page.evaluate(() => window.__map.jumpTo({center: [2.3958, 48.8484], zoom: 15, pitch: 58}));
+      await page.waitForTimeout(1500);
+      // a tap on the first object met while going down the middle of the map
+      for (let y = 330; y < 560; y += 12) {
+        await page.touchscreen.tap(182, y);
+        await page.waitForTimeout(400);
+        if (await page.locator('#infobulle.ancree').isVisible()) break;
+      }
+      if (!(await page.locator('#infobulle.ancree').isVisible())) throw new Error('no card after a tap on an object');
+      if (await page.locator('#infobulle dl').isVisible()) throw new Error('card details not folded');
+    }
+  },
+  {
+    ...PHONE, mode: 'overview', display_name: 'phone_legend', query: 'color=depth',
+    action: async page => {
+      await page.locator('.barre-mobile button').nth(1).tap();
+      await page.locator('.barre-mobile button').nth(0).tap();
+      if (await page.locator('.vues').isVisible()) throw new Error('two sheets open at the same time');
+    }
+  },
+  {...PHONE, mode: 'overview', display_name: 'phone_profile', query: 'profile=M14'},
+  {...PHONE, mode: 'tracks', display_name: 'phone_tracks', query: 'station=nation'}
+];
+
 // Large hubs in station mode (deep link `&hub=<id>`): additional captures, outside viewer_check.json.
 const HUBS = ['gare_de_lyon', 'gare_du_nord', 'saint_lazare_auber_opera'].map(id => ({mode: 'station', display_name: `hub_${id}`, query: `hub=${id}`}));
 // Stations whose interior is modelled outside the large hubs (deep link `&station=<id>`): one « complet », one
@@ -122,8 +152,8 @@ const CATACOMBS = {
   }
 };
 
-async function capture(browser, base, mode, {display_name = mode, width = 1600, height = 1000, query = '', action = null} = {}) {
-  const context = await browser.newContext({viewport: {width: width, height: height}, deviceScaleFactor: 1, locale: 'fr-FR'});
+async function capture(browser, base, mode, {display_name = mode, width = 1600, height = 1000, query = '', action = null, touch = false} = {}) {
+  const context = await browser.newContext({viewport: {width: width, height: height}, deviceScaleFactor: 1, locale: 'fr-FR', hasTouch: touch, isMobile: touch});
   // the first-use tip (gestures) would hide part of the map: marked as already seen
   await context.addInitScript(() => {
     try {
@@ -175,6 +205,17 @@ async function capture(browser, base, mode, {display_name = mode, width = 1600, 
     if (action) await action(page);
     await page.waitForTimeout(1200); // lets the last frames settle
     state = await page.evaluate(() => JSON.parse(JSON.stringify(window.__underparis)));
+    // what an error-free console does not say: drawings without geometry, page wider than the screen
+    const faults = await page.evaluate(() => {
+      const out = [];
+      const empty = document.querySelectorAll('svg path:not([d])').length;
+      if (empty) out.push(`${empty} svg path(s) without « d »`);
+      if (document.documentElement.scrollWidth > window.innerWidth) out.push(`page wider than the window (${document.documentElement.scrollWidth} px)`);
+      const profile = document.getElementById('profile');
+      if (profile && !profile.hidden && getComputedStyle(profile).position !== 'absolute') out.push('long profile without its style');
+      return out;
+    });
+    faults.forEach(note);
   } catch (err) {
     note(`chargement : ${String(err.message).split('\n')[0]}`);
     state = await page.evaluate(() => (window.__underparis ? JSON.parse(JSON.stringify(window.__underparis)) : null)).catch(() => null);
@@ -206,7 +247,7 @@ async function main() {
       console.log(`${mode.padEnd(9)} errors: ${r.errors.length}  rendered: ${LAYERS.map(c => `${c}=${Number(r.layers[c]) || 0}`).join(' ')}  capture: ${(size / 1024).toFixed(0)} kB`);
       for (const e of r.errors) console.log(`    - ${e}`);
     }
-    for (const e of NARROW) {
+    for (const e of [...NARROW, ...PHONES]) {
       const r = await capture(browser, base, e.mode, e);
       const size = existsSync(r.image) ? statSync(r.image).size : 0;
       console.log(`${e.display_name} (${e.width} x ${e.height}) errors: ${r.errors.length}  capture: ${(size / 1024).toFixed(0)} kB`);

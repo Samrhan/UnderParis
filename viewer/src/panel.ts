@@ -3,6 +3,7 @@ import {LAYERS, COLOR_LAYER, COLOR_TYPE, duplicateOfLargeHub, isLargeHub, hexToR
 import type {LayerName, Data} from './data';
 import type {State, Mode} from './state';
 import type {Lang} from './i18n';
+import {isPhone} from './layout';
 import {trn, trl, lang, setLang} from './i18n';
 
 type Child = Node | string | null | undefined | false;
@@ -140,14 +141,18 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
       : trl`${nSup} assumed path${nSup > 1 ? 's' : ''} out of ${p.objects_models} (${pc(p.assumed_part_objects ?? nSup / Math.max(1, p.objects_models))} of the spaces${p.assumed_part_meters != null ? `, ${pc(p.assumed_part_meters)} ${trn('of the length')}` : ''}), drawn as pale line${nSup > 1 ? 's' : ''}${assumedOrigin(p, nSup)}.`;
     const src = p.source_id ? m.sources[p.source_id] : undefined;
     const texts = p.texts ?? [], textsAnnot = p.texts_annotations ?? [];
+    // what is assumed and where it comes from: on request on a phone, in full elsewhere
+    const origin = [
+      assumed ? h('p', {class: 'note'}, assumed) : null,
+      h('p', {class: 'note'}, trl`Path source: OpenStreetMap${src?.license ? ` — ${src.license}` : ' (ODbL)'}${texts.length ? trl`; objects added from texts (position and path assumed): ${texts.join(' ; ')}` : ''}${textsAnnot.length ? trl`; OpenStreetMap objects annotated by texts: ${textsAnnot.join(' ; ')}` : ''}.`),
+      h('p', {class: 'note'}, p.sentence_altitudes ?? trn('Altitudes inferred from the OpenStreetMap floors, fitted on the ground and the platforms: not measured elevations (uncertainty from a few metres to more than 15 m, see the tooltip).'))
+    ].filter(x => x != null);
     cardHub.replaceChildren(...([
       bulletsLines(p.lines),
       h('p', {class: 'note'}, trl`${nTypes || p.objects_models} passenger spaces shown${types ? ' : ' + types : ''}.`),
       members.length > 1 ? h('p', {class: 'note'}, trl`Groups ${members.length} model stations: ${members.join(', ')}.`) : null,
       h('p', {class: partial(p.quality) ? 'note alerte' : 'note'}, QUALITY[p.quality] ?? trl`Quality: ${p.quality}.`),
-      assumed ? h('p', {class: 'note'}, assumed) : null,
-      h('p', {class: 'note'}, trl`Path source: OpenStreetMap${src?.license ? ` — ${src.license}` : ' (ODbL)'}${texts.length ? trl`; objects added from texts (position and path assumed): ${texts.join(' ; ')}` : ''}${textsAnnot.length ? trl`; OpenStreetMap objects annotated by texts: ${textsAnnot.join(' ; ')}` : ''}.`),
-      h('p', {class: 'note'}, p.sentence_altitudes ?? trn('Altitudes inferred from the OpenStreetMap floors, fitted on the ground and the platforms: not measured elevations (uncertainty from a few metres to more than 15 m, see the tooltip).'))
+      ...(isPhone() ? [h('details', {}, h('summary', {}, trn('Details and sources')), ...origin)] : origin)
     ] as (HTMLElement | null)[]).filter((x): x is HTMLElement => !!x));
   };
   const blockStation = h('section', {class: 'bloc'}, h('label', {for: 'choix-station', class: 'titre'}, trn('Displayed station or hub')), choice, cardHub);
