@@ -27,7 +27,7 @@ import {createPanel, h} from './panel';
 import {labelsSet, labelsHub, graduation, terminus} from './labels';
 import {cardAnchored, isPhone, plugLayout} from './layout';
 import type {Panel, Carried} from './panel';
-import {objectName, trn, trl} from './i18n';
+import {dataText, trn, trl} from './i18n';
 
 interface Report {
   pret: boolean;
@@ -707,7 +707,7 @@ function start(of: Data) {
     const anchored = cardAnchored(); // short card: nothing said twice
     const title = [CAPTION_TYPE[o.t] ?? o.t, o.li?.replace(/;/g, ' / '), o.rv ? trl`track ${o.rv}` : null].filter(Boolean).join(' · ');
     const lines: Node[] = [h('strong', {}, title)];
-    const underTitle = [o.display_name && o.display_name !== o.li && !(anchored && o.display_name === `Métro ${o.li?.slice(1)}`) ? objectName(o.display_name) : null, st].filter(Boolean).join(' — ');
+    const underTitle = [o.display_name && o.display_name !== o.li && !(anchored && o.display_name === `Métro ${o.li?.slice(1)}`) ? o.display_name : null, st].filter(Boolean).join(' — ');
     if (underTitle) lines.push(h('div', {}, underTitle));
     // at the top: the depth, in large type; « ≈ » and the method when it is not a published or dimensioned value
     const strokeM = strokeOf(method);
@@ -736,16 +736,16 @@ function start(of: Data) {
     // catacombs: number of steps and length of the real route, read from the object's text (nothing is
     // fixed here), shown early: the gallery tooltip is long
     const cata = o.layer === 'catacombs';
-    const treads = cata ? o.doc?.match(/(\d+) marches à (\p{L}+)( \([^)]*\))?/u) : null;
-    const route = cata ? o.doc?.match(/parcours réel fait environ ([\d,.]+ ?k?m)/) : null;
+    const treads = cata ? o.doc?.match(/(\d+) (?:marches|steps) ((?:à|going) \p{L}+)( \([^)]*\))?/u) : null;
+    const route = cata ? o.doc?.match(/(?:parcours réel fait environ|real route is about) ([\d,.]+ ?k?m)/) : null;
     const labelTrace = route ? trl`assumed path: real route of about ${route[1]}, path not known` : null;
-    if (treads) add(trn('Steps'), trl`${treads[1]} to ${treads[2]}${treads[3] ?? ''}`);
+    if (treads) add(trn('Steps'), `${treads[1]} ${treads[2]}${treads[3] ?? ''}`);
     if (route) add(trn('Path'), trl`assumed — real route of about ${route[1]}, path not known`);
     // anchor: published fact (depth or altitude) on which this altitude rests
     const iAn = atVertex(o.an ?? null, best);
     const an = iAn != null && iAn >= 0 ? m.anchors?.[iAn] : undefined;
     if (an) {
-      const desc = an.facts.map(f => [f.value?.replace(/_/g, ' ').replace(/^altitude ngf /i, trn('altitude ')).replace(/^altitude niveau /i, trn('altitude of level ')), f.object && f.object !== 'unknown' ? `(${f.object})` : null, f.source ? `— ${f.source}${f.page ? ` p. ${f.page}` : ''}` : null, `[${f.id}]`].filter(Boolean).join(' ')).join(' ; ');
+      const desc = an.facts.map(f => [f.value && dataText(f.value).replace(/_/g, ' ').replace(/^altitude ngf /i, trn('altitude ')).replace(/^altitude floor level /i, trn('altitude of level ')), f.object && f.object !== 'unknown' ? `(${dataText(f.object)})` : null, f.source ? `— ${f.source}${f.page ? ` p. ${f.page}` : ''}` : null, `[${f.id}]`].filter(Boolean).join(' ')).join(' ; ');
       const direct = method === 'cited' || method === 'elevation_document';
       add(direct ? trn('Published depth') : trn('Based on'), trl`${direct ? '' : trn('published value: ')}${desc}${an.rep ? '' : trn(' (document with unstated licence: only the value is reused)')}`);
     }
@@ -772,7 +772,7 @@ function start(of: Data) {
     const docHall = o.t === 'hall' && !!o.dp;   // hall documented by a text: level set by the project, not by OSM
     if (o.nv != null) add(gp ? trn('Level') : trn('OSM level'), gp ? trl`${fr(o.nv, Number.isInteger(o.nv) ? 0 : 1)} (${docHall ? trn('storey chosen by the project, see « Written / assumed »') : trn('OpenStreetMap storey')}; displayed rank ${o.rank > 0 ? '+' : ''}${o.rank})` : String(o.nv));
     if (gp) add(isLargeHub(gp) ? trn('Hub') : trn('Interior'), trl`${gp.display_name} — ${docHall ? trn('hall missing from OpenStreetMap, known from texts: floor according to « Written / assumed »') : trn('floor inferred from the OSM storey, fitted to the ground and the model platforms')}: not a measured elevation`);
-    const marks = [o.sup ? (labelTrace ?? (cata && /footprint of the shaft unknown/.test(o.doc ?? '') ? trn('assumed shaft: shape and footprint not known') : trn('assumed path'))) : null, method === 'heuristic' && !anchored ? trn('estimated altitude (typical value), not a measurement') : null, o.aer ? trn('elevated') : null, o.cl && !(anchored && o.cl === 'underground') ? trn(o.cl) : null, o.rep ? null : trn('path not republishable (source licence)')].filter(Boolean).join(' · ');
+    const marks = [o.sup ? (labelTrace ?? (cata && /footprint of the shaft unknown|emprise du puits non connues/.test(o.doc ?? '') ? trn('assumed shaft: shape and footprint not known') : trn('assumed path'))) : null, method === 'heuristic' && !anchored ? trn('estimated altitude (typical value), not a measurement') : null, o.aer ? trn('elevated') : null, o.cl && !(anchored && o.cl === 'underground') ? trn(o.cl) : null, o.rep ? null : trn('path not republishable (source licence)')].filter(Boolean).join(' · ');
     const elMarks = marks ? h('div', {class: o.sup || !o.rep ? 'note alerte' : 'note'}, marks) : null;
     // anchored card: what matters first (depth, its nature, what is assumed), the rest on request
     if (anchored) lines.push(...(elMarks ? [elMarks] : []), h('details', {}, h('summary', {}, trn('Details and sources')), dl));

@@ -1,6 +1,6 @@
 // Interface language: French by default, English on request (panel toggle, or ?lang=en in the address).
 // The choice is kept in localStorage. Texts are written in English in the code; FR / FR_T give the French.
-import {FR, FR_NAMES, FR_NAME_STARTS, FR_T} from './i18n_fr';
+import {FR, FR_T} from './i18n_fr';
 
 export type Lang = 'fr' | 'en';
 const KEY = 'underparis.lang';
@@ -33,10 +33,14 @@ export function trn(s: string): string {
   return lang === 'fr' ? (FR[s] ?? s) : s;
 }
 
-/** Name of an object of the data: the few generic names written in English by the pipeline, in the current language. */
-export function objectName(s: string): string {
-  if (lang !== 'fr') return s;
-  return FR_NAMES[s] ?? FR_NAME_STARTS.reduce((t, [en, fr]) => (t.startsWith(en) ? fr + t.slice(en.length) : t), s);
+let dataFr: Record<string, string> = {};
+/** French of the texts written in English in the data (texts_fr.json, pipeline.export.french_texts), given at loading. */
+export function setDataTexts(texts: Record<string, string>): void {
+  dataFr = texts;
+}
+/** Text of the data (name, documented text, caption…) in the current language. */
+export function dataText(s: string): string {
+  return lang === 'fr' ? (dataFr[s] ?? s) : s;
 }
 
 /** Tagged template: trl`… ${x} …`, translated as a whole with the same slots. */

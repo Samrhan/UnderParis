@@ -4,7 +4,7 @@ import type {LayerName, Data} from './data';
 import type {State, Mode} from './state';
 import type {Lang} from './i18n';
 import {isPhone} from './layout';
-import {trn, trl, lang, setLang} from './i18n';
+import {dataText, trn, trl, lang, setLang} from './i18n';
 
 type Child = Node | string | null | undefined | false;
 
@@ -145,7 +145,7 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
     const origin = [
       assumed ? h('p', {class: 'note'}, assumed) : null,
       h('p', {class: 'note'}, trl`Path source: OpenStreetMap${src?.license ? ` — ${src.license}` : ' (ODbL)'}${texts.length ? trl`; objects added from texts (position and path assumed): ${texts.join(' ; ')}` : ''}${textsAnnot.length ? trl`; OpenStreetMap objects annotated by texts: ${textsAnnot.join(' ; ')}` : ''}.`),
-      h('p', {class: 'note'}, p.sentence_altitudes ?? trn('Altitudes inferred from the OpenStreetMap floors, fitted on the ground and the platforms: not measured elevations (uncertainty from a few metres to more than 15 m, see the tooltip).'))
+      h('p', {class: 'note'}, p.sentence_altitudes ? dataText(p.sentence_altitudes) : trn('Altitudes inferred from the OpenStreetMap floors, fitted on the ground and the platforms: not measured elevations (uncertainty from a few metres to more than 15 m, see the tooltip).'))
     ].filter(x => x != null);
     cardHub.replaceChildren(...([
       bulletsLines(p.lines),
@@ -246,7 +246,7 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
       state.floor_level = k === 0 ? null : floor_levels[k - 1]?.rank ?? null;
       maj('scene');
     }});
-  const cDeviation = cursor('deviation', trn('Exploded view (spacing per level)'), 0, 40, 1, () => state.deviation, v => (state.deviation = v), v => (v ? `+${fr(v)} m` : 'none'), 'scene');
+  const cDeviation = cursor('deviation', trn('Exploded view (spacing per level)'), 0, 40, 1, () => state.deviation, v => (state.deviation = v), v => (v ? `+${fr(v)} m` : trn('no gap')), 'scene');
   const kContext = caseA(trn('Neighbourhood (outside the hub, faded with distance)'), () => state.context, v => (state.context = v), 'scene', trn('Objects outside the hub: paler and paler as they get further from the hub (transparent beyond 260 m), lines only.'));
   const kGrad = caseA(trn('Altitude scale (m NGF)'), () => state.graduation, v => (state.graduation = v), 'layers', trn('Graduated mast at the south-west corner of the hub: read the altitude without relying on the perspective. Hidden in exploded view.'));
   const blockFloorLevels = h('section', {class: 'bloc'},
@@ -292,8 +292,8 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
   const nonRep = LAYERS.reduce((s, c) => s + (m.layers[c]?.non_republishable ?? 0), 0);
   const foot = h('footer', {},
     h('p', {class: 'note'}, trl`Data exported on ${date}. Sources: OpenStreetMap contributors (ODbL), IGN RGE ALTI, project register.`),
-    ...(m.contributed_accesses?.attributions ?? []).map(t => h('p', {class: 'note'}, `${t}.`)),
-    ...(m.street_profile?.attributions ?? []).map(t => h('p', {class: 'note'}, `${t}.`)),
+    ...(m.contributed_accesses?.attributions ?? []).map(t => h('p', {class: 'note'}, `${dataText(t)}.`)),
+    ...(m.street_profile?.attributions ?? []).map(t => h('p', {class: 'note'}, `${dataText(t)}.`)),
     nonRep ? h('p', {class: 'note alerte'}, trl`${nonRep} object${nonRep > 1 ? 's' : ''} whose path comes from a non-republishable source: to be removed before any publication online.`) : null);
 
   root.replaceChildren(

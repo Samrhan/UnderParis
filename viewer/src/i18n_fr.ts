@@ -1,5 +1,6 @@
 // French texts of the viewer, keyed by the English text (generated from the translation memory; edit by hand).
 export const FR: Record<string, string> = {
+ "no gap": "aucun",
  "Details and sources": "Détails et sources",
  "Close the card": "Fermer la fiche",
  "Object card": "Fiche de l’objet",
@@ -451,12 +452,6 @@ export const FR_T: Record<string, string[] | {p: string[]; o: number[]}> = {
   " espaces voyageurs montrés",
   "."
  ],
- "\u0001 to \u0001\u0001": [
-  "",
-  " à ",
-  "",
-  ""
- ],
  "\u0001 · \u0001": [
   "",
   " · ",
@@ -698,22 +693,3 @@ export const FR_T: Record<string, string[] | {p: string[]; o: number[]}> = {
   " m)"
  ]
 };
-
-/** Generic object names written by the pipeline (the others are proper names, left as they are). */
-export const FR_NAMES: Record<string, string> = {
- "Former quarries zone (PLU sector)": "Zone d’anciennes carrières (secteur du PLU)",
- "Antéludien gypsum zone (PLU sector)": "Zone de gypse antéludien (secteur du PLU)",
- "Assumed basic sewer under the street centreline": "Égout élémentaire supposé, sous l’axe de la rue",
- "assumed platform (typical platform, assumed position and layout)": "quai supposé (quai type, position et tracé supposés)",
- "surface tie of the lift": "raccord de l’ascenseur en surface",
- "assumed join to the platform": "raccord supposé au quai",
- "Catacombs: visitor entrance (1 Avenue du Colonel Henri Rol Tanguy)": "Catacombes : entrée des visiteurs (1 avenue du Colonel Henri Rol-Tanguy)",
- "Catacombs: visitor exit (21 bis Avenue René Coty)": "Catacombes : sortie des visiteurs (21 bis avenue René-Coty)",
- "Catacombs: descent staircase (131 steps)": "Catacombes : escalier de descente (131 marches)",
- "Catacombs: ascent staircase (112 steps)": "Catacombes : escalier de remontée (112 marches)",
- "Catacombs: gallery of the visitor route (assumed layout)": "Catacombes : galerie du parcours de visite (tracé supposé)",
-};
-export const FR_NAME_STARTS: [string, string][] = [
- ["assumed interchange ", "correspondance supposée "],
- ["documented interchange ", "correspondance documentée "],
-];

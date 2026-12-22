@@ -8,7 +8,7 @@ import {atVertex, readable, M_BY_DEG_LAT, mByDegLon, groundA} from './data';
 import type {Graph} from './graph';
 import {CAPTION_METHOD, strokeOf} from './state';
 import type {Stroke} from './state';
-import {trn, trl, lang} from './i18n';
+import {dataText, trn, trl, lang} from './i18n';
 
 export interface PointProfile {
   /** abscissa along the route, m */
@@ -343,7 +343,7 @@ export class PanelProfile {
       const r = document.createElement('span');
       r.className = 'profil-rues';
       r.textContent = trn('street name: inferred from the map, Paris only');
-      r.title = trl`The name of the street above the rail (« sous la rue… », « croise… », « au-dessus du boulevard… ») is a ${of.manifest.street_profile.method}. Nothing is shown when the rule is not certain (under buildings, outside Paris).`;
+      r.title = trl`The name of the street above the rail (« sous la rue… », « croise… », « au-dessus du boulevard… ») is a ${dataText(of.manifest.street_profile.method)}. Nothing is shown when the rule is not certain (under buildings, outside Paris).`;
       legend.append(r);
       void loadStreets(of).then(x => (this.streets = x));
     }

@@ -159,7 +159,7 @@ uv run python -m pipeline.inference.anchors        # published depths -> rail al
 uv run python -m pipeline.inference.altitudes       # naive estimate, fit, cross-validation
 uv run python -m pipeline.export.network && uv run python -m pipeline.export.secondary
 uv run python -m pipeline.export.pilot_interior && uv run python -m pipeline.export.hub_interiors && uv run python -m pipeline.export.canonical
-uv run python -m pipeline.checks && uv run python -m pipeline.export.tiles
+uv run python -m pipeline.checks && uv run python -m pipeline.export.tiles && uv run python -m pipeline.export.french_texts
 uv run pytest tests -q
 cd viewer && npm run build && npm run captures
 ```

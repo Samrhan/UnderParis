@@ -38,6 +38,7 @@ You need [uv](https://docs.astral.sh/uv/) (Python 3.12) and Node.js 20 or later.
 ```bash
 uv sync
 uv run python -m pipeline.export.tiles
+uv run python -m pipeline.export.french_texts   # French of the rules and texts shown by the map
 cd viewer && npm install && npm run dev
 ```
 

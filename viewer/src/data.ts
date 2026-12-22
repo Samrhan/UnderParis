@@ -1,6 +1,6 @@
 // Loading of the static files produced by `uv run python -m pipeline.export.tiles`.
 import type {FeatureCollection} from 'geojson';
-import {trn, trl} from './i18n';
+import {dataText, lang, setDataTexts, trn, trl} from './i18n';
 
 export const LAYERS = ['metro', 'rer', 'pedestrian', 'quarries', 'sewers', 'catacombs'] as const;
 export type LayerName = (typeof LAYERS)[number];
@@ -232,6 +232,8 @@ export interface Manifest {
   contributed_accesses?: {confirmed: number; footprints: number; added: number; attributions: string[]} | null;
   /** names of the Paris streets above the rails, for the profile (pipeline.export.street_profile; null without inputs) */
   street_profile?: {file: string; method: string; attributions: string[]} | null;
+  /** French of the rules and texts of the data (pipeline.export.french_texts) */
+  french_texts?: string;
   gauges: Record<string, {value: number; sigma: number; status: string}>;
   files: Record<string, number>;
 }
@@ -274,6 +276,9 @@ async function json<T>(display_name: string): Promise<T> {
   return (await r.json()) as T;
 }
 
+/** Fields of an object written in English by the pipeline and shown as they are. */
+const TEXTS = ['display_name', 'doc', 'dp', 'ml', 'na', 'fr'] as const;
+
 const EMPTY_GRAPH = (): RawGraph => ({
   nodes: {id: [], t: [], lon: [], lat: [], z: [], zs: [], li: [], st: [], sup: []},
   arcs: {id: [], u: [], v: [], t: [], li: [], st: [], rv: [], f: [], lg: [], sup: []}
@@ -281,6 +286,7 @@ const EMPTY_GRAPH = (): RawGraph => ({
 
 export async function load(): Promise<Data> {
   const manifest = await json<Manifest>('manifest.json');
+  const french = lang === 'fr' && manifest.french_texts ? json<{rules: string[]; texts: Record<string, string>}>(manifest.french_texts) : null;
   const colorLine = new Map<string, RGB>(manifest.lines.map(l => [l.id, hexToRgb(l.color)]));
   const [layers, graph, stations, water, rawHubs, terrainBin] = await Promise.all([
     Promise.all(LAYERS.map(c => json<{layer: LayerName; common?: Partial<RawObject>; objects: RawObject[]}>(manifest.layers[c]?.file ?? `layers/${c}.json`))),
@@ -300,12 +306,19 @@ export async function load(): Promise<Data> {
       : Promise.resolve(null)
   ]);
 
+  if (french) {
+    const f = await french;
+    manifest.rules = f.rules;
+    setDataTexts(f.texts);
+  }
+
   const objects: MapObject[] = [];
   const byId = new Map<string, MapObject[]>();
   layers.forEach((file, k) => {
     const layer = LAYERS[k];
     for (const raw of file.objects ?? []) {
       const b: RawObject = {...DEFAULTS, ...file.common, ...raw};
+      for (const k of TEXTS) if (b[k]) b[k] = dataText(b[k]!); // in the language of the interface from here on
       const rings = (b.g === 'P' ? (b.c as number[][]) : [b.c as number[]]).filter(a => a.length >= 3);
       if (!rings.length) continue;
       let w = Infinity, s = Infinity, e = -Infinity, nn = -Infinity, zmin = Infinity, zmax = -Infinity, zs = 0, n = 0;

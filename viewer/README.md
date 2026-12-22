@@ -8,6 +8,7 @@ no third-party service requiring a key. Offline by default: the background (wate
 ```sh
 # from the repository root: exports the canonical model to viewer/public/data/ (rerun whenever it changes)
 uv run python -m pipeline.export.tiles
+uv run python -m pipeline.export.french_texts   # texts_fr.json: French of the rules and texts of the data (default interface)
 cd viewer
 npm install        # once
 npm run dev        # http://127.0.0.1:5173

@@ -281,7 +281,7 @@ def write():
     w("uv run python -m pipeline.inference.altitudes       # naive estimate, fit, cross-validation")
     w("uv run python -m pipeline.export.network && uv run python -m pipeline.export.secondary")
     w("uv run python -m pipeline.export.pilot_interior && uv run python -m pipeline.export.hub_interiors && uv run python -m pipeline.export.canonical")
-    w("uv run python -m pipeline.checks && uv run python -m pipeline.export.tiles")
+    w("uv run python -m pipeline.checks && uv run python -m pipeline.export.tiles && uv run python -m pipeline.export.french_texts")
     w("uv run pytest tests -q")
     w("cd viewer && npm run build && npm run captures")
     w("```")
