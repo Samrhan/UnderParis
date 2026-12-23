@@ -84,7 +84,7 @@ def write():
       f"of the IGN terrain. Underground, the sourced share is {_pct(s_sout[0])}.")
     w(f"- Features whose route itself is assumed: {int(f.assumed.sum())} out of {len(f)} "
       f"({_pct(f.assumed.mean())}); excluding quarries and sewers: "
-      f"{int(f[~f.layer.isin(['quarries', 'sewers'])].assumed.sum())} sur {int((~f.layer.isin(['quarries', 'sewers'])).sum())}.")
+      f"{int(f[~f.layer.isin(['quarries', 'sewers'])].assumed.sum())} out of {int((~f.layer.isin(['quarries', 'sewers'])).sum())}.")
     w(f"- Stated uncertainty (one standard deviation) on the rail altitude underground: median {sout.sigma.median():.1f} m, "
       f"9th decile {sout.sigma.quantile(0.9):.1f} m.")
     if val.get("n_anchors", 0) >= 3:
@@ -183,7 +183,7 @@ def write():
         w("- RER platform tracks: 1A, 1B, 3, Z, 4, 2B, 2A and four platforms, taken from OpenStreetMap; crossovers between "
           "tracks B and D attested by OSM to the north and south. Levels: elevations from a 2011 section (35,5 / 31,1 / 27,0 / 21,5 / "
           "17,6 m, NGF datum probable but not written) and platforms at +12,50 NGF (opinion of the Autorité environnementale, 2012).")
-        w("- Details of the passenger spaces, of what is attested and what is assumed: `reports/modeleur-interieurs/clh.md`.")
+        w("- Details of the passenger spaces, of what is attested and what is assumed: `reports/interior-modeler/clh.md`.")
     w("")
     fp = ROOT / "data/interim/hubs/hubs.json"
     if fp.exists():
@@ -260,9 +260,9 @@ def write():
     w("- **D-018**: the published version of the repository contains no non-publishable feature. A copyrighted track plan "
       "had only been used for a private reading of the topology; what "
       "was derived from it has been removed, no route had been copied. Downloaded documents are not redistributed. "
-      "Check: `uv run python -m pipeline.publication verifier`.")
+      "Check: `uv run python -m pipeline.publication verify`.")
     w("")
-    w("## Limites principales")
+    w("## Main limits")
     w("")
     w("- Underground, an altitude without a nearby anchor is a typical value corrected by constraints: it can be "
       "wrong by several metres, and the displayed uncertainty says so.")
@@ -273,7 +273,7 @@ def write():
       "many are partial or fragmentary, and Nation and Étoile are almost empty.")
     w("- No data was requested from anyone: that will be the subject of a V1.")
     w("")
-    w("## Rejouer")
+    w("## Replay")
     w("")
     w("```bash")
     w("uv run python -m pipeline.inference.rail_graph     # rail graph from the OSM cache")

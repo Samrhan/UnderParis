@@ -47,7 +47,7 @@ const modeInitial: Mode = modeRequested && MODES.includes(modeRequested) ? modeR
 const report: Report = (window.__underparis = {pret: false, mode: modeInitial, stats: {layers: emptyStats()}, errors: []});
 
 // texts of index.html (written in French there) in the interface language
-document.title = trn('Sous Paris — local 3D map (V0)');
+document.title = trn('Sous Paris: 3D map of the metro and RER');
 document.getElementById('panneau')?.setAttribute('aria-label', trn('Map settings'));
 document.getElementById('schema')?.setAttribute('aria-label', trn('Track plan'));
 const elBanner = document.getElementById('bandeau')!;

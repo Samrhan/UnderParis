@@ -297,7 +297,7 @@ export function createPanel(root: HTMLElement, of: Data, state: State, maj: (p: 
     nonRep ? h('p', {class: 'note alerte'}, trl`${nonRep} object${nonRep > 1 ? 's' : ''} whose path comes from a non-republishable source: to be removed before any publication online.`) : null);
 
   root.replaceChildren(
-    h('header', {class: 'entete-panneau'}, h('div', {}, h('h1', {}, 'Sous Paris'), h('p', {class: 'note'}, trn('Local 3D map of the underground — V0. Altitudes in metres NGF.')),
+    h('header', {class: 'entete-panneau'}, h('div', {}, h('h1', {}, 'Sous Paris'), h('p', {class: 'note'}, trn('3D map of the metro and RER, with estimated depths. Altitudes in metres NGF.')),
       h('p', {class: 'note langue', role: 'group', 'aria-label': trn('Language')}, langButton('fr', 'Français'), ' · ', langButton('en', 'English'), ' · ',
         h('a', {href: 'https://github.com/Samrhan/UnderParis/blob/main/CONTRIBUTING.md', target: '_blank', rel: 'noopener'}, trn('Contribute')))), buttonCollapse ?? null),
     h('nav', {class: 'onglets', role: 'tablist', 'aria-label': trn('Mode')}, ...tabs),

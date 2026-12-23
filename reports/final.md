@@ -14,12 +14,12 @@ This map is a **realistic estimate**, not a survey. The plan routes come from Op
 | **Underground tracks only** (594 km) | 5 % | 73 % | 22 % |
 | Metro (4741 objects, by count) | 25 % | 52 % | 23 % |
 | RER (3935 objects, by count) | 49 % | 25 % | 25 % |
-| Passenger spaces (8453 objects, by count) | 22 % | 59 % | 19 % |
-| Quarries | absent | | |
-| Sewers | absent | | |
+| Passenger spaces (8454 objects, by count) | 22 % | 59 % | 19 % |
+| Quarries (3915 objects, by count) | 0 % | 0 % | 100 % |
+| Sewers (23565 objects, by count) | 0 % | 0 % | 100 % |
 
 - The « sourced » share of tracks is almost entirely made up of **open-air** sections, whose altitude is that of the IGN terrain. Underground, the sourced share is 5 %.
-- Features whose route itself is assumed: 1009 out of 17134 (6 %); excluding quarries and sewers: 1009 sur 17134.
+- Features whose route itself is assumed: 28489 out of 44615 (64 %); excluding quarries and sewers: 1009 out of 17135.
 - Stated uncertainty (one standard deviation) on the rail altitude underground: median 2.7 m, 9th decile 5.3 m.
 - Cross-validation on 184 published depths (one station removed at a time): median error **1.9 m** after the fit versus 2.9 m for the naive estimate (means 2.7 m and 4.1 m). Widening factor applied to the uncertainties: 1.42.
 - The **sewers** are entirely assumed (a typical sewer under the centreline of every street in Paris, no public route). The **quarries** are regulatory perimeters from the PLU extruded to a typical depth: they say where voids may exist, not where they are.
@@ -42,17 +42,19 @@ Then open the address shown (http://localhost:5173 by default). Modes: `?mode=ov
 | Metro | platform | 804 | 405 |
 | Metro | switch | 305 | 0 |
 | Metro | track | 3632 | 3 |
-| Passenger spaces | access | 1779 | 0 |
+| Passenger spaces | access | 1780 | 0 |
 | Passenger spaces | corridor | 3467 | 181 |
 | Passenger spaces | elevator | 259 | 3 |
 | Passenger spaces | escalator | 778 | 67 |
 | Passenger spaces | hall | 655 | 24 |
 | Passenger spaces | stair | 1515 | 321 |
+| Quarries | zone | 3915 | 3915 |
 | RER | platform | 263 | 2 |
 | RER | switch | 588 | 0 |
 | RER | track | 3084 | 0 |
+| Sewers | tunnel | 23565 | 23565 |
 
-- Altitudes recorded: 116020; by method: {'heuristic': 44408, 'interpolated': 29283, 'cited': 25971, 'floor_level_converted': 14519, 'elevation_document': 1839}.
+- Altitudes recorded: 116021; by method: {'heuristic': 44408, 'interpolated': 29283, 'cited': 25972, 'floor_level_converted': 14519, 'elevation_document': 1839}.
 - Rail graph: 6406 nodes, 6716 edges; pedestrian graph: 10208 nodes, 14887 edges.
 - Reference stations matched to OSM: 413 out of 414 (100 %). The reference list is the Apur one completed with Wikidata, since the Île-de-France Mobilités one is closed to robots.
 
@@ -78,7 +80,7 @@ Then open the address shown (http://localhost:5173 by default). Modes: `?mode=ov
 - 422 features; assumed: 6 (1 %). By type: {'stair': 112, 'escalator': 93, 'hall': 89, 'corridor': 43, 'track': 36, 'access': 19, 'platform': 18, 'elevator': 11, 'switch': 1}.
 - Altitude methods: {'floor_level_converted': 221, 'elevation_document': 88, 'cited': 63, 'interpolated': 40, 'heuristic': 10}.
 - RER platform tracks: 1A, 1B, 3, Z, 4, 2B, 2A and four platforms, taken from OpenStreetMap; crossovers between tracks B and D attested by OSM to the north and south. Levels: elevations from a 2011 section (35,5 / 31,1 / 27,0 / 21,5 / 17,6 m, NGF datum probable but not written) and platforms at +12,50 NGF (opinion of the Autorité environnementale, 2012).
-- Details of the passenger spaces, of what is attested and what is assumed: `reports/modeleur-interieurs/clh.md`.
+- Details of the passenger spaces, of what is attested and what is assumed: `reports/interior-modeler/clh.md`.
 
 ## Station interiors (outside the pilot)
 
@@ -143,7 +145,7 @@ Checks from section 11 (`uv run python -m pipeline.checks`, details in `reports/
 - **D-014**: use of Antigravity as a first-hand reader, under the safeguards described above.
 - **D-018**: the published version of the repository contains no non-publishable feature. A copyrighted track plan had only been used for a private reading of the topology; what was derived from it has been removed, no route had been copied. Downloaded documents are not redistributed. Check: `uv run python -m pipeline.publication verify`.
 
-## Limites principales
+## Main limits
 
 - Underground, an altitude without a nearby anchor is a typical value corrected by constraints: it can be wrong by several metres, and the displayed uncertainty says so.
 - OpenStreetMap `layer` and `level` values are not altitudes; they contradict each other in places.
@@ -151,7 +153,7 @@ Checks from section 11 (`uv run python -m pipeline.checks`, details in `reports/
 - About half of the stations have no interior: OpenStreetMap describes only their entrances and platforms, and the project does not invent a typical interior. Where an interior exists, the floors are inferred, not measured; many are partial or fragmentary, and Nation and Étoile are almost empty.
 - No data was requested from anyone: that will be the subject of a V1.
 
-## Rejouer
+## Replay
 
 ```bash
 uv run python -m pipeline.inference.rail_graph     # rail graph from the OSM cache
